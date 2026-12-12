@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">ແຜນທີ່ປຸ່ມ</string>
     <string name="item_file_exported">ສົ່ງອອກແລ້ວ</string>
     <string name="item_file_export_failed">ສົ່ງອອກບໍ່ໄດ້</string>
-    <string name="item_file_not_read">ໄຟລ໌ນີ້ບໍ່ແມ່ນໄຟລ໌ລາຍການຂອງ SandFly ຫຼື ອ່ານບໍ່ໄດ້</string>
+    <string name="item_file_not_read">ໄຟລ໌ນີ້ບໍ່ແມ່ນໄຟລ໌ລາຍການຂອງ Access Tech Screen Reader ຫຼື ອ່ານບໍ່ໄດ້</string>
     <string name="item_file_settings_file">ນີ້ແມ່ນໄຟລ໌ການຕັ້ງຄ່າ. ນຳເຂົ້າດ້ວຍ ສຳຮອງ ແລະ ກູ້ຄືນ > ນໍາເຂົ້າການຕັ້ງຄ່າ</string>
-    <string name="item_file_newer">ໄຟລ໌ນີ້ມາຈາກ SandFly ເວີຊັນໃໝ່ກວ່າ</string>
+    <string name="item_file_newer">ໄຟລ໌ນີ້ມາຈາກ Access Tech Screen Reader ເວີຊັນໃໝ່ກວ່າ</string>
     <string name="item_file_nothing_imported">ບໍ່ໄດ້ນຳເຂົ້າຫຍັງ</string>
     <string name="item_file_imported">ນຳເຂົ້າແລ້ວ <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">ບໍ່ໄດ້ລວມ:</string>

@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">የመስመሩን መጨረሻ ገምግም</string>
     <string name="keycombo_menu_review_click">በግምገማ ጠቋሚው ላይ ጠቅ አድርግ</string>
     <string name="keycombo_menu_review_long_click">በግምገማ ጠቋሚው ላይ በረዥሙ ጠቅ አድርግ</string>
-    <string name="keycombo_menu_review_move_to_focus">የግምገማ ጠቋሚን ወደ SandFly ትኩረት አንቀሳቅስ</string>
-    <string name="keycombo_menu_focus_review_cursor">የSandFly ትኩረትን ወደ የግምገማ ጠቋሚ አንቀሳቅስ</string>
+    <string name="keycombo_menu_review_move_to_focus">የግምገማ ጠቋሚን ወደ Access Tech Screen Reader ትኩረት አንቀሳቅስ</string>
+    <string name="keycombo_menu_focus_review_cursor">የAccess Tech Screen Reader ትኩረትን ወደ የግምገማ ጠቋሚ አንቀሳቅስ</string>
     <string name="keycombo_menu_review_cursor_on">የግምገማ ጠቋሚን አብራ</string>
     <string name="keycombo_menu_review_cursor_off">የግምገማ ጠቋሚን አጥፋ</string>
     <string name="keycombo_menu_recognize_screen_text">በማያ ገጽ ላይ ያለ ጽሑፍን ለይቶ ማወቅ</string>
@@ -52,7 +52,7 @@
         <item quantity="one">ቡድን፣ %d ንጥል</item>
         <item quantity="other">ቡድን፣ %d ንጥሎች</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">የSandFly ቁልፍ ሰሌዳ ግቤትን አብራ ወይም አጥፋ</string>
-    <string name="keyboard_input_off">የSandFly ቁልፍ ሰሌዳ ግቤት ጠፍቷል</string>
-    <string name="keyboard_input_on">የSandFly ቁልፍ ሰሌዳ ግቤት በርቷል</string>
+    <string name="keycombo_menu_toggle_keyboard_input">የAccess Tech Screen Reader ቁልፍ ሰሌዳ ግቤትን አብራ ወይም አጥፋ</string>
+    <string name="keyboard_input_off">የAccess Tech Screen Reader ቁልፍ ሰሌዳ ግቤት ጠፍቷል</string>
+    <string name="keyboard_input_on">የAccess Tech Screen Reader ቁልፍ ሰሌዳ ግቤት በርቷል</string>
 </resources>

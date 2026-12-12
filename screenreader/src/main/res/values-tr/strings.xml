@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="sandfly_service_description">SandFly açık olduğunda, cihazınızı ekrana bakmadan kullanabilmeniz için size sesli geri bildirimler sağlar. Bu özellik, görme engelli veya gözleri az gören kullanıcılar için yararlı olabilir.\n\nSandFly\'i kullanarak gezinirken:\n• Öğeler arasında hareket etmek için sağa veya sola kaydırın\n• Bir öğeyi etkinleştirmek için iki kez dokunun\n• Kaydırmak için iki parmağınızı sürükleyin\n\nSandFly\'i kapatmak için:\n• Anahtara dokunun. Bir dış çizgi görürsünüz. Anahtara iki kez dokunun.\n• Onay mesajında Tamam\'a dokunun. Ardından, Tamam\'a iki kez dokunun.</string>
-  <string name="sandfly_service_html_description"><![CDATA[SandFly açık olduğunda, cihazınızı ekrana bakmadan kullanabilmeniz için sözlü geri bildirim sağlar. SandFly, ekranın zor görüldüğü durumlar veya ekranı görmekte zorluk yaşayan kullanıcılar için tasarlanmıştır.<br><br><b>SandFly nasıl kullanılır?</b><br>• Öğeler arasında gezinmek için sağa veya sola kaydırın<br>• Bir öğeyi etkinleştirmek için iki kez dokunun<br>• Kaydırmak için iki parmağınızı sürükleyin<br><b>SandFly nasıl kapatılır?</b><br>1. Ayarlar\'da <b>SandFly özelliğini kullan</b>\'a dokunun. Bir dış çizgi gösterilir. Bu çizgiye iki kez dokunun.<br>2. Onay mesajında <b>Durdur</b>\'a dokunun. Bir dış çizgi görürsünüz. Bu çizgiye iki kez dokunun.]]></string>
+  <string name="sandfly_service_description">Access Tech Screen Reader açık olduğunda, cihazınızı ekrana bakmadan kullanabilmeniz için size sesli geri bildirimler sağlar. Bu özellik, görme engelli veya gözleri az gören kullanıcılar için yararlı olabilir.\n\nAccess Tech Screen Reader\'i kullanarak gezinirken:\n• Öğeler arasında hareket etmek için sağa veya sola kaydırın\n• Bir öğeyi etkinleştirmek için iki kez dokunun\n• Kaydırmak için iki parmağınızı sürükleyin\n\nAccess Tech Screen Reader\'i kapatmak için:\n• Anahtara dokunun. Bir dış çizgi görürsünüz. Anahtara iki kez dokunun.\n• Onay mesajında Tamam\'a dokunun. Ardından, Tamam\'a iki kez dokunun.</string>
+  <string name="sandfly_service_html_description"><![CDATA[Access Tech Screen Reader açık olduğunda, cihazınızı ekrana bakmadan kullanabilmeniz için sözlü geri bildirim sağlar. Access Tech Screen Reader, ekranın zor görüldüğü durumlar veya ekranı görmekte zorluk yaşayan kullanıcılar için tasarlanmıştır.<br><br><b>Access Tech Screen Reader nasıl kullanılır?</b><br>• Öğeler arasında gezinmek için sağa veya sola kaydırın<br>• Bir öğeyi etkinleştirmek için iki kez dokunun<br>• Kaydırmak için iki parmağınızı sürükleyin<br><b>Access Tech Screen Reader nasıl kapatılır?</b><br>1. Ayarlar\'da <b>Access Tech Screen Reader özelliğini kullan</b>\'a dokunun. Bir dış çizgi gösterilir. Bu çizgiye iki kez dokunun.<br>2. Onay mesajında <b>Durdur</b>\'a dokunun. Bir dış çizgi görürsünüz. Bu çizgiye iki kez dokunun.]]></string>
   <string name="sandfly_service_summary">Öğelerin sesli okunmasını duymak için ekran okuyucu kullanın</string>
-  <string name="sandfly_preferences_title">SandFly ayarları</string>
+  <string name="sandfly_preferences_title">Access Tech Screen Reader ayarları</string>
   <string name="tts_preferences_title">Metin okuma</string>
   <string name="language_options">Diller</string>
   <string name="spoken_language">Konuşma dili</string>
@@ -13,7 +13,7 @@
   <string name="label_manager_summary_title">Özel etiketleri yönetin</string>
   <string name="label_manager_package_title">%1$s için Etiketleri Yönetin</string>
   <string name="manage_label">Etiketi yönet</string>
-  <string name="label_manager_no_packages_message">Şu anda özel etiket yok\n\n<b>Özel etiket nasıl oluşturulur?</b>\nEtiketsiz bir resme gidip SandFly menüsünden etiket ekleyin</string>
+  <string name="label_manager_no_packages_message">Şu anda özel etiket yok\n\n<b>Özel etiket nasıl oluşturulur?</b>\nEtiketsiz bir resme gidip Access Tech Screen Reader menüsünden etiket ekleyin</string>
   <string name="label_manager_timestamp_text">Son değiştirildiği tarih: %1$s</string>
   <string name="search_mode_cancel">Arama iptal edildi.</string>
   <string name="notification_type_status_started">Başladı</string>
@@ -68,7 +68,7 @@
   <string name="summary_pref_allow_frequent_content_change_announcement">İndirme, arabayla yol tarifini takip etme ve benzeri işlemler sırasında yapılan güncellemeleri içerir. Bu ayar kapatıldığında daha az sıklıkta da olsa güncellemeleri almaya devam edersiniz.</string>
   <string name="title_pref_explore_by_touch">Dokunarak keşfet</string>
   <string name="title_pref_category_controls">Kontroller</string>
-  <string name="title_pref_category_reduce_latency_summary">Bu ayarlar, ekrana dokunduktan sonra SandFly\'nin daha hızlı yanıt vermesini sağlar</string>
+  <string name="title_pref_category_reduce_latency_summary">Bu ayarlar, ekrana dokunduktan sonra Access Tech Screen Reader\'nin daha hızlı yanıt vermesini sağlar</string>
   <string name="reset_latency_settings_title">Tüm gecikme ayarlarını sıfırla</string>
   <string name="title_pref_single_tap">Etkinleştirmek için bir kez dokunun</string>
   <string name="summary_pref_single_tap">Etkinleştirmek için, odaklanılan öğeye bir kez dokunun. İki kez dokunmaya göre daha hızlı gezinme.</string>
@@ -85,7 +85,7 @@
   <string name="title_pref_category_manage_focus_indicator">Odak göstergesi</string>
   <string name="title_pref_category_manage_gestures">Hareketler</string>
   <string name="title_pref_manage_labels">Özel etiketler</string>
-  <string name="title_pref_category_context_menu">SandFly menüsü</string>
+  <string name="title_pref_category_context_menu">Access Tech Screen Reader menüsü</string>
   <string name="title_pref_category_selector_menu">Okuma kontrolleri</string>
   <string name="title_pref_category_navigation_menu">Gezinme seçeneklerini düzenle</string>
   <string name="title_pref_manage_keyboard_shortcuts">Klavye kısayolları</string>
@@ -95,13 +95,13 @@
   <string name="title_pref_show_tos">Hizmet Şartları</string>
   <string name="title_pref_show_privacy_policy">Gizlilik politikası</string>
   <string name="title_pref_category_fingerprint_touch_shortcuts">Parmak izi hareketleri</string>
-  <string name="title_pref_category_tutorial">SandFly eğitimi</string>
+  <string name="title_pref_category_tutorial">Access Tech Screen Reader eğitimi</string>
   <string name="title_pref_category_help_no_tutorial">Yardım</string>
   <string name="title_pref_advanced_settings">Gelişmiş ayarlar</string>
-  <string name="title_pref_show_exit_watermark">SandFly\'i kapatma talimatlarını göster</string>
-  <string name="summary_pref_show_exit_watermark">SandFly açıldığında nasıl kapatılacağı gösterilir</string>
-  <string name="sandfly_exit_watermark_text">SandFly açık. Kapatmak için iki parmağınızı ekranda 5 saniye basılı tutun. Bu mesajın artık gösterilmemesi için 3 parmağınızla dokunarak SandFly menüsünü açın.</string>
-  <string name="sandfly_exit_watermark_hint_text">SandFly\'in açık olduğunu belirten banner gösteriliyor. SandFly\'i kapatmak için 2 parmağınızı ekranda 5 saniye basılı tutun. Bu banner\'ı kaldırmak için SandFly Ayarları\'na gidin.</string>
+  <string name="title_pref_show_exit_watermark">Access Tech Screen Reader\'i kapatma talimatlarını göster</string>
+  <string name="summary_pref_show_exit_watermark">Access Tech Screen Reader açıldığında nasıl kapatılacağı gösterilir</string>
+  <string name="sandfly_exit_watermark_text">Access Tech Screen Reader açık. Kapatmak için iki parmağınızı ekranda 5 saniye basılı tutun. Bu mesajın artık gösterilmemesi için 3 parmağınızla dokunarak Access Tech Screen Reader menüsünü açın.</string>
+  <string name="sandfly_exit_watermark_hint_text">Access Tech Screen Reader\'in açık olduğunu belirten banner gösteriliyor. Access Tech Screen Reader\'i kapatmak için 2 parmağınızı ekranda 5 saniye basılı tutun. Bu banner\'ı kaldırmak için Access Tech Screen Reader Ayarları\'na gidin.</string>
   <string name="reset_gesture_settings_title">Hareket ayarlarını sıfırlama</string>
   <string name="one_finger_gestures_title">1 parmak</string>
   <string name="one_finger_back_forth_gestures_title">1 parmakla yapılan ileri ve geri hareketler</string>
@@ -117,7 +117,7 @@
   <string name="pref_verbosity_preset_change">%1$s ayrıntı düzeyi şimdi etkin.</string>
   <string name="pref_gesture_set_entry_0">0</string>
   <string name="pref_gesture_set_entry_1">1</string>
-  <string name="keycombo_keymap_changes_instruction_title">SandFly tuş eşlemenizi güncelleyin</string>
+  <string name="keycombo_keymap_changes_instruction_title">Access Tech Screen Reader tuş eşlemenizi güncelleyin</string>
   <string name="keycombo_keymap_changes_activity_content">Klavye kısayollarını kullanmaya devam etmek için Ayarlar\'a gidip klasik tuş eşlemeden varsayılan tuş eşlemeye geçin.
       &lt;br&gt;&lt;br&gt;&lt;b&gt;Varsayılan tuş eşlemenin farkı nedir?&lt;/b&gt;
       &lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Daha fazla gezinme ve web\'de gezinme işlemi sunar.&lt;/li&gt;
@@ -134,7 +134,7 @@
   <string name="keycombo_menu_announce_active_keymap">%1$s şu anda aktif.</string>
   <string name="keycombo_menu_announce_reset_keymap">Tuş eşleme sıfırlandı.</string>
   <string name="keycombo_announce_shortcut_not_supported">Kısayol desteklenmiyor</string>
-  <string name="value_new_keymap">SandFly tuş eşlemesi</string>
+  <string name="value_new_keymap">Access Tech Screen Reader tuş eşlemesi</string>
   <string name="keycombo_menu_category_navigation">Gezinme işlemleri</string>
   <string name="keycombo_menu_navigate_up">Önceki kategoriye git (okuma kontrollerine göre)</string>
   <string name="keycombo_menu_navigate_down">Sonraki kategoriye git (okuma kontrollerine göre)</string>
@@ -181,12 +181,12 @@
   <string name="keycombo_menu_other_show_link_list">Bağlantı listesini göster</string>
   <string name="keycombo_menu_other_show_control_list">Kontrol listesini göster</string>
   <string name="keycombo_menu_other_show_table_list">Tablo listesini göster</string>
-  <string name="keycombo_menu_other_sandfly_context_menu">SandFly menüsünü göster</string>
+  <string name="keycombo_menu_other_sandfly_context_menu">Access Tech Screen Reader menüsünü göster</string>
   <string name="keycombo_menu_other_custom_actions">İşlemleri göster</string>
   <string name="keycombo_menu_other_language_options">Yüklü dilleri göster</string>
   <string name="keycombo_menu_other_copy_last_spoken_phrase">Son söylenen ifadeyi kopyala</string>
   <string name="keycombo_menu_other_open_tts_settings">Metin okuma ayarlarını aç</string>
-  <string name="keycombo_menu_other_open_sandfly_settings">SandFly ayarlarını aç</string>
+  <string name="keycombo_menu_other_open_sandfly_settings">Access Tech Screen Reader ayarlarını aç</string>
   <string name="keycombo_menu_other_report_issue">Geri bildirim gönder</string>
   <string name="keycombo_menu_other_cycle_typing_echo">Yazma yankısı seviyeleri rasında geçiş yap</string>
   <string name="keycombo_menu_other_show_keyboard_shortcuts_dialog">Klavye kısayolları listesini göster</string>
@@ -284,7 +284,7 @@
   <string name="pref_node_desc_order_title">Öğe ayrıntılarının sırası</string>
   <string name="pref_time_feedback_format_title">Saat biçimi</string>
   <string name="title_pref_latency_reduction">Gecikmeyi azalt</string>
-  <string name="sandfly_latency_reduction_summary">Ekrana dokunduktan sonra SandFly\'nin daha hızlı yanıt vermesini sağlayın</string>
+  <string name="sandfly_latency_reduction_summary">Ekrana dokunduktan sonra Access Tech Screen Reader\'nin daha hızlı yanıt vermesini sağlayın</string>
   <string name="summary_pref_intonation">Silinen harfleri daha ince bir sesle oku</string>
   <string name="title_pref_brailledisplay">Braille ekran</string>
   <string name="title_pref_brailleime">Braille klavye</string>
@@ -310,14 +310,14 @@
   <string name="title_pref_typing_confirmation">Yazma yöntemi</string>
   <string name="title_pref_typing_long_tap_duration">Yazı yazarken dokunup basılı tutma gecikmesi</string>
   <string name="title_pref_touch_explore_timeout">Yazma odağı gecikmesi</string>
-  <string name="message_pref_touch_explore_latency">Daha kısa bir gecikme, klavyeye dokunduktan sonra SandFly\'nin daha erken konuşmasını sağlar.\n\nBir gecikme seçin</string>
+  <string name="message_pref_touch_explore_latency">Daha kısa bir gecikme, klavyeye dokunduktan sonra Access Tech Screen Reader\'nin daha erken konuşmasını sağlar.\n\nBir gecikme seçin</string>
   <string name="title_pref_touch_focus_timeout">Odaklanma gecikmesi</string>
-  <string name="title_pref_sandfly_gesture_detection">SandFly\'teki hareketleri işleme</string>
-  <string name="toast_pref_sandfly_gesture_detection">Ayarı etkinleştirmek için SandFly\'i kapatıp tekrar açın.</string>
+  <string name="title_pref_sandfly_gesture_detection">Access Tech Screen Reader\'teki hareketleri işleme</string>
+  <string name="toast_pref_sandfly_gesture_detection">Ayarı etkinleştirmek için Access Tech Screen Reader\'i kapatıp tekrar açın.</string>
   <string name="title_pref_auto_image_captioning">Otomatik açıklamalar</string>
   <string name="title_pref_gemini_settings">Gemini ayarları</string>
   <string name="title_pref_gemini_enabled">Gemini sesli komutlar</string>
-  <string name="title_pref_category_automatic_description_summary">SandFly menüsündeki \"Resmi açıkla\" seçeneğini kullanarak yapay zeka destekli ayrıntılı resim açıklamaları alabilirsiniz.\n\nBir resme veya simgeye odaklandığınızda da otomatik açıklamalar alabilirsiniz. Otomatik açıklamalar, internet bağlantısı olmadan çalışır.</string>
+  <string name="title_pref_category_automatic_description_summary">Access Tech Screen Reader menüsündeki \"Resmi açıkla\" seçeneğini kullanarak yapay zeka destekli ayrıntılı resim açıklamaları alabilirsiniz.\n\nBir resme veya simgeye odaklandığınızda da otomatik açıklamalar alabilirsiniz. Otomatik açıklamalar, internet bağlantısı olmadan çalışır.</string>
   <string name="title_pref_icon_detection">Otomatik simge açıklamaları</string>
   <string name="title_pref_image_description">Otomatik resim açıklamaları</string>
   <string name="title_pref_text_recognition">Resimlerdeki metinlerle ilgili otomatik açıklamalar</string>
@@ -349,8 +349,8 @@
   <string name="summary_pref_gemini_support_disabled">Gemini devre dışı bırakıldı</string>
   <string name="screen_dimmed">Ekran gizlendi</string>
   <string name="screen_brightness_restored">Ekran gösteriliyor</string>
-  <string name="screen_dimming_exit_instruction_line1">SandFly erişilebilirlik hizmeti ekranı gizledi</string>
-  <string name="screen_dimming_exit_instruction_line2">Bunu değiştirmek için SandFly menüsünü açmak üzere \"<xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> hareketini yapın, ardından \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\" öğesini seçin ve iki kez dokunun.</string>
+  <string name="screen_dimming_exit_instruction_line1">Access Tech Screen Reader erişilebilirlik hizmeti ekranı gizledi</string>
+  <string name="screen_dimming_exit_instruction_line2">Bunu değiştirmek için Access Tech Screen Reader menüsünü açmak üzere \"<xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> hareketini yapın, ardından \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\" öğesini seçin ve iki kez dokunun.</string>
   <string name="shortcut_title_basic_navigation">Temel Gezinme</string>
   <string name="shortcut_title_system_actions">Sistem işlemleri</string>
   <string name="shortcut_title_reading_control">Okuma</string>
@@ -378,7 +378,7 @@
   <string name="shortcut_notifications">Bildirimler</string>
   <string name="shortcut_quick_settings">Hızlı Ayarlar</string>
   <string name="shortcut_show_custom_actions">Özel işlemleri göster</string>
-  <string name="shortcut_sandfly_breakout">SandFly menüsünü aç</string>
+  <string name="shortcut_sandfly_breakout">Access Tech Screen Reader menüsünü aç</string>
   <string name="shortcut_pause_or_resume_feedback">Konuşmayı duraklat veya devam ettir</string>
   <string name="shortcut_toggle_voice_feedback">Sesi etkinleştir veya devre dışı bırak</string>
   <string name="shortcut_read_from_top">Ekranın başından başlayarak oku</string>
@@ -393,10 +393,10 @@
   <string name="shortcut_perform_click_action">Etkinleştir</string>
   <string name="shortcut_perform_double_click_action">Çift tıklama</string>
   <string name="shortcut_perform_long_click_action">Dokunup basılı tut</string>
-  <string name="sandfly_menu_title">SandFly menüsü</string>
+  <string name="sandfly_menu_title">Access Tech Screen Reader menüsü</string>
   <string name="sandfly_menu_close_button_text">@string/close_string</string>
   <string name="sandfly_menu_more_options_text">Kurulumu tamamladıktan veya cihazınızın kilidini açtıktan sonra daha fazla menü seçeneği sunulur</string>
-  <string name="sandfly_menu_title_content_description">SandFly menüsü. SandFly menüsündeki seçenekleri keşfetmek için sağa kaydırın.\n\nEğitime geri dönmek için 2 parmağınızı kullanarak ekranınızın kenarından sola veya sağa doğru kaydırın.</string>
+  <string name="sandfly_menu_title_content_description">Access Tech Screen Reader menüsü. Access Tech Screen Reader menüsündeki seçenekleri keşfetmek için sağa kaydırın.\n\nEğitime geri dönmek için 2 parmağınızı kullanarak ekranınızın kenarından sola veya sağa doğru kaydırın.</string>
   <string name="shortcut_show_language_options">Konuşma dilini değiştir</string>
   <string name="shortcut_select_next_setting">Sonraki okuma kontrolü</string>
   <string name="shortcut_select_previous_setting">Önceki okuma kontrolü</string>
@@ -474,7 +474,7 @@
   <string name="title_show_screen_search">Ekranda ara</string>
   <string name="title_show_voice_commands">Sesli komutlar</string>
   <string name="title_show_keyboard_shortcuts">Klavye kısayolları</string>
-  <string name="sandfly_show_sandfly_settings">SandFly ayarları</string>
+  <string name="sandfly_show_sandfly_settings">Access Tech Screen Reader ayarları</string>
   <string name="title_show_braille_display_settings">Braille ekran ayarları</string>
   <string name="title_granularity_default">Varsayılan gezinme</string>
   <string name="title_action_dismiss">Kapat</string>
@@ -493,15 +493,15 @@
   <string name="summary_granularity">Karakter, kelime, satır veya diğer ölçütlere göre okur</string>
   <string name="summary_read_from_top">En yukarıdan başlayarak ekrandaki tüm öğeleri okur</string>
   <string name="summary_read_from_current">Odaklanan öğeden başlayarak ekrandaki tüm öğeleri okur</string>
-  <string name="summary_copy_last_spoken_phrase">Metni yapıştırabilmeniz için SandFly\'in söylediği son ifadeyi panoya kopyalar</string>
-  <string name="summary_spell_last_spoken_phrase">SandFly\'in söylediği son ifadeyi harf harf kodlar</string>
-  <string name="summary_repeat_last_spoken_phrase">SandFly\'in söylediği son ifadeyi tekrar dinletir</string>
+  <string name="summary_copy_last_spoken_phrase">Metni yapıştırabilmeniz için Access Tech Screen Reader\'in söylediği son ifadeyi panoya kopyalar</string>
+  <string name="summary_spell_last_spoken_phrase">Access Tech Screen Reader\'in söylediği son ifadeyi harf harf kodlar</string>
+  <string name="summary_repeat_last_spoken_phrase">Access Tech Screen Reader\'in söylediği son ifadeyi tekrar dinletir</string>
   <string name="summary_perform_screen_search">Bir metni ekranda bulabilmek için o metni arama terimi olarak girin</string>
-  <string name="summary_voice_commands">SandFly\'i sesinizle kontrol edin.</string>
+  <string name="summary_voice_commands">Access Tech Screen Reader\'i sesinizle kontrol edin.</string>
   <string name="summary_show_hide_screen">Herkese açık yerlerde başkalarının ekranınızı görememesi için ekranı gizler. Ekranınızı gizledikten sonra normal durumuna döndürür.</string>
   <string name="summary_control_speak_time">Ekranı açtığınızda saatin söylenip söylenmeyeceği ayarını değiştirin</string>
   <string name="summary_show_keyboard_shortcuts_preferences">Klavye kısayolları listesini açar</string>
-  <string name="summary_sandfly_preferences">SandFly ayarlarını açar</string>
+  <string name="summary_sandfly_preferences">Access Tech Screen Reader ayarlarını açar</string>
   <string name="summary_braile_display_preferences">Braille ekran ayarlarını açar</string>
   <string name="summary_system_actions">Tüm uygulamalara ve Hızlı Ayarlar\'a gidin</string>
   <string name="summary_tts_settings">Metin okuma ayarlarını açar</string>
@@ -542,14 +542,14 @@
   <string name="summary_row">Tablodaki satırlar arasında geçiş yapın</string>
   <string name="summary_column">Tablodaki sütunlar arasında geçiş yapın</string>
   <string name="summary_granularity_default">Tek seferde bir öğe okur</string>
-  <string name="summary_speech_rate">SandFly\'in konuşma hızını değiştirir</string>
+  <string name="summary_speech_rate">Access Tech Screen Reader\'in konuşma hızını değiştirir</string>
   <string name="summary_selector_menu_verbosity">Tuş, kullanım ipucu vb.nin sesli okunup okunmayacağını belirleyin</string>
   <string name="summary_selector_menu_punctuation">Noktalama işaretleri ve sembollerin sesli okunup okunmayacağını belirleyin</string>
   <string name="summary_language">Konuşma dilini, mevcut metin okuma dillerinden birine ayarlayın</string>
   <string name="summary_sound_feedback">Gezinmeniz sırasında, bir işlemi onaylayan bip sesi gibi ses efektlerini duymanızı sağlar</string>
   <string name="summary_vibration_feedback">Öğe seçmek gibi işlemler için titreşimleri hissetmenizi sağlar. Uygulama veya sistem kaynaklı titreşimleri etkilemez.</string>
   <string name="summary_hide_screen">Başkalarının görmemesi için ekranı gizleyin</string>
-  <string name="summary_audio_ducking">SandFly konuştuğunda çalan diğer seslerin seviyesini kısar</string>
+  <string name="summary_audio_ducking">Access Tech Screen Reader konuştuğunda çalan diğer seslerin seviyesini kısar</string>
   <string name="summary_support_scroll_seq">İleri veya geri kaydırır</string>
   <string name="summary_support_change_a11y_volume">Erişilebilirlik ses düzeyini artırın veya azaltın</string>
   <string name="summary_support_change_touch_explore_latency">Yazma odağı gecikmesini artırın veya azaltın</string>
@@ -558,7 +558,7 @@
   <string name="summary_screen_overview_no_actions">Ekrandaki içeriğin özetini dinleyin</string>
   <string name="summary_image_caption">Seçilen resimdeki metin ve simgeler sesli okunur</string>
   <string name="summary_typo_suggestions">İmleç bir yazım hatasının üzerindeyken gösterilir</string>
-  <string name="summary_cache_keyboard_keys">SandFly, yazarken gecikmeyi azaltmak için duyuruları önceden yükler</string>
+  <string name="summary_cache_keyboard_keys">Access Tech Screen Reader, yazarken gecikmeyi azaltmak için duyuruları önceden yükler</string>
   <string name="summary_cache_keyboard_keys_disabled">Bu özelliği kullanmak için Google Metin Okuma özelliğini kullanın</string>
   <string name="title_pref_shortcut_up">Yukarı hızlıca kaydırma</string>
   <string name="title_pref_shortcut_up_xr">İkincil elin avuç içini içe doğru çevirme, kıstırma ve yukarı kaydırma</string>
@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android fiziksel klavye ayarları</string>
   <string name="title_pref_keypad_letter_keys">Harf tuşları tuş takımı düğmelerine basar</string>
   <string name="title_pref_enter_sends_messages">Enter mesaj gönderir</string>
-  <string name="sandfly_keyboard_name">SandFly klavyesi</string>
+  <string name="sandfly_keyboard_name">Access Tech Screen Reader klavyesi</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Basılı tutulan tuşların yazdığı</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt karakteri</item>
@@ -660,7 +660,7 @@
   <string name="sandfly_keyboard_chooser_item">%1$s, %2$d / %3$d</string>
   <string name="sandfly_keyboard_no_matches">Eşleşme yok</string>
   <string name="sandfly_keyboard_chooser_closed">Kapatıldı</string>
-  <string name="sandfly_keyboard_needed">Metin alanında SandFly klavyesi gerekir</string>
+  <string name="sandfly_keyboard_needed">Metin alanında Access Tech Screen Reader klavyesi gerekir</string>
   <string name="shortcut_toggle_editing_mode">Düzenleme modunu aç veya kapat</string>
   <string name="sandfly_keyboard_editing_mode_on">Düzenleme modu açık</string>
   <string name="sandfly_keyboard_editing_mode_off">Düzenleme modu kapalı</string>
@@ -686,7 +686,7 @@
   <string name="label_dialog_text">Bu öğe için etiket olarak kullanılacak metni girin\nDahili görünüm adı: %1$s</string>
   <string name="label_dialog_edit_hint">Etiket metni</string>
   <string name="label_import">Özel etiketleri içe aktar</string>
-  <string name="label_import_dialog_title">Özel etiketleri SandFly\'a aktar</string>
+  <string name="label_import_dialog_title">Özel etiketleri Access Tech Screen Reader\'a aktar</string>
   <string name="label_import_dialog_message">Çakışma durumunda mevcut etiketlerin geçersiz kılınmasını mı yoksa atlanmasını mı istediğinizi seçin</string>
   <string name="label_import_dialog_skip">Atla</string>
   <string name="label_import_dialog_override">Geçersiz kıl</string>
@@ -699,7 +699,7 @@
   <string name="label_choose_app_to_import">Etiketleri içe aktaracak uygulamayı seçin:</string>
   <string name="label_choose_app_to_export">Etiketleri dışa aktarmak için uygulama seçin:</string>
   <string name="dialog_title_dim_screen">Ekran gizlensin mi?</string>
-  <string name="dialog_message_dim_screen">Bu seçenek, daha fazla gizlilik sağlamak için ekranı kapatır. Ekranı tekrar açmayla ilgili mesajlar veya SandFly benzeri erişilebilirlik özelliklerine ait menüler gibi bazı içerikler yine de gösterilebilir.</string>
+  <string name="dialog_message_dim_screen">Bu seçenek, daha fazla gizlilik sağlamak için ekranı kapatır. Ekranı tekrar açmayla ilgili mesajlar veya Access Tech Screen Reader benzeri erişilebilirlik özelliklerine ait menüler gibi bazı içerikler yine de gösterilebilir.</string>
   <string name="button_disable_all_events">Tümünü devre dışı bırak</string>
   <string name="button_enable_all_events">Tümünü etkinleştir</string>
   <string name="dialog_title_disable_exploration">Dokunarak Keşfetme özelliği devre dışı bırakılsın mı?</string>
@@ -716,7 +716,7 @@
   <string name="dialog_title_diagnosis_mode">Teşhis modu etkinleştirilsin mi?</string>
   <string name="dialog_message_diagnosis_mode">Teşhis modu, hata ayıklamaya yardımcı olur.  Teşhis modu, ekran içeriklerinin sistem günlüklerine kaydedilebilmesi için 4 parmakla dokunma hareketini geçersiz kılar.  Ekran içeriklerinde kişisel bilgi bulunabilir. \n\n Teşhis modunu etkinleştirmek istiyor musunuz?</string>
   <string name="title_request_phone_permission">Telefon erişimine izin verilsin mi?</string>
-  <string name="message_request_phone_permission">Bu izin, SandFly\'in telefon görüşmeleriniz esnasında duyuruları azaltmasına yardımcı olur</string>
+  <string name="message_request_phone_permission">Bu izin, Access Tech Screen Reader\'in telefon görüşmeleriniz esnasında duyuruları azaltmasına yardımcı olur</string>
   <string name="continue_button">Devam</string>
   <string name="links">Bağlantılar</string>
   <string name="start_of_page">Öncesinde başka %1$s yok</string>
@@ -772,7 +772,7 @@
   <string name="title_pref_a11y_volume">Erişilebilirlik ses düzeyi</string>
   <string name="title_pref_touch_explore_latency">Yazma odağı gecikmesi</string>
   <string name="title_pref_touch_focus_latency">Odaklanma gecikmesi</string>
-  <string name="message_pref_touch_focus_latency">Daha kısa bir gecikme, ekrana dokunduktan sonra SandFly\'nin daha erken konuşmasını sağlar</string>
+  <string name="message_pref_touch_focus_latency">Daha kısa bir gecikme, ekrana dokunduktan sonra Access Tech Screen Reader\'nin daha erken konuşmasını sağlar</string>
   <string name="message_pref_typing_method_prefix">Yazarken gecikmenin en az olmasını sağlamak üzere \"Herhangi bir tuşu seçmek için önce basılı tutup sonra parmağınızı kaldırın\" seçeneğini belirleyin.</string>
   <string name="message_pref_typing_method_postfix">Dilediğiniz zaman bölünmüş dokunma özelliğini kullanarak da yazabilirsiniz. Bunu yapmak için bir parmağınızla herhangi bir tuşu seçip diğer parmağınızla ekrana dokunun.</string>
   <string name="title_pref_sandfly_speech_rate">Konuşma hızı</string>
@@ -802,13 +802,13 @@
   <string name="msg_matches_found">{matches,plural, =0{Bu ekranda eşleşme yok}=1{# eşleşme}other{# eşleşme}}</string>
   <string name="msg_no_matches">Bu ekranda eşleşme yok</string>
   <string name="dialog_title_continuous_reading_mode">Kesintisiz okumanın işleyiş şekli</string>
-  <string name="dialog_message_continuous_reading_mode">\"Baştan başlayarak oku\" veya \"Odaklanan öğeden oku\" seçeneğini belirledikten sonra metin okunurken önceki ya da sonraki öğeye gidebilirsiniz. Bu şekilde kolaylıkla geri veya ileri atlayabilirsiniz.\n\nSandFly\'in konuşma ses düzeyini ayarlamak için sesi artırma veya sesi azaltma tuşuna basın.</string>
+  <string name="dialog_message_continuous_reading_mode">\"Baştan başlayarak oku\" veya \"Odaklanan öğeden oku\" seçeneğini belirledikten sonra metin okunurken önceki ya da sonraki öğeye gidebilirsiniz. Bu şekilde kolaylıkla geri veya ileri atlayabilirsiniz.\n\nAccess Tech Screen Reader\'in konuşma ses düzeyini ayarlamak için sesi artırma veya sesi azaltma tuşuna basın.</string>
   <string name="always_show_this_message_label">Bu mesajı her zaman göster</string>
-  <string name="dialog_title_voice_commands">SandFly\'i kontrol etmek için sesli komutları kullanın</string>
-  <string name="dialog_message_voice_commands">Söyleyebileceğiniz bazı komutlar:\n\n• Kopyala\n• Odaklanan öğeden oku\n• Bul [kaydet]\n• [Daha hızlı] konuş\n• SandFly ayarları\n\nTüm sesli komutların listesi için \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" deyin</string>
+  <string name="dialog_title_voice_commands">Access Tech Screen Reader\'i kontrol etmek için sesli komutları kullanın</string>
+  <string name="dialog_message_voice_commands">Söyleyebileceğiniz bazı komutlar:\n\n• Kopyala\n• Odaklanan öğeden oku\n• Bul [kaydet]\n• [Daha hızlı] konuş\n• Access Tech Screen Reader ayarları\n\nTüm sesli komutların listesi için \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" deyin</string>
   <string name="start_voice_command">Sesli komutları kullan</string>
-  <string name="dialog_title_pass_through_mode">Sistem hareketlerini kullanmak için SandFly hareketlerini atlayın</string>
-  <string name="dialog_message_pass_through_mode">Zil sesi duyduğunuzda SandFly tarafından desteklenmeyen sistem hareketini kullanabilirsiniz. Bu, geçiş hareketi olarak bilinir.</string>
+  <string name="dialog_title_pass_through_mode">Sistem hareketlerini kullanmak için Access Tech Screen Reader hareketlerini atlayın</string>
+  <string name="dialog_message_pass_through_mode">Zil sesi duyduğunuzda Access Tech Screen Reader tarafından desteklenmeyen sistem hareketini kullanabilirsiniz. Bu, geçiş hareketi olarak bilinir.</string>
   <string name="hint_pass_through_mode_on_for_keyboard_shortcuts">Basılacak bir sonraki tuş yoksayılacak</string>
   <string name="screen_search_hint_type_search_screen">Ekranda ara</string>
   <string name="screen_search_hint_type_search_headings">Başlıklarda ara</string>
@@ -817,7 +817,7 @@
   <string name="screen_search_hint_type_search_controls">Kontrollerde ara</string>
   <string name="screen_search_hint_type_search_tables">Tablolarda ara</string>
   <string name="sandfly_notification_channel_name">@string/sandfly_label</string>
-  <string name="sandfly_notification_channel_description">SandFly\'in Bildirim Kanalı</string>
+  <string name="sandfly_notification_channel_description">Access Tech Screen Reader\'in Bildirim Kanalı</string>
   <string name="speech_pitch_maximum">En yüksek ses tonu</string>
   <string name="speech_pitch_minimum">En düşük ses tonu</string>
   <string name="reset_speech_rate_and_pitch">Konuşma hızını ve ses tonunu sıfırlayın</string>
@@ -831,13 +831,13 @@
   <string name="adjust_granularity_hint">%2$s bazında okumak için %1$s hareketini yapın</string>
   <string name="adjust_typo_hint">Öneriler için %1$s.</string>
   <string name="use_action_hint">İşlemi gerçekleştirmek için iki kez dokunun</string>
-  <string name="no_adjust_setting_gesture">Bunu kullanmak için SandFly ayarlarına gidip \"<xliff:g example="selected setting next action">%1$s</xliff:g>\" seçeneğine hareket ekleyin</string>
-  <string name="no_navigate_typo_gesture">Bunu kullanmak için SandFly ayarlarına gidip yazım denetimine özel bir hareket ekleyin</string>
+  <string name="no_adjust_setting_gesture">Bunu kullanmak için Access Tech Screen Reader ayarlarına gidip \"<xliff:g example="selected setting next action">%1$s</xliff:g>\" seçeneğine hareket ekleyin</string>
+  <string name="no_navigate_typo_gesture">Bunu kullanmak için Access Tech Screen Reader ayarlarına gidip yazım denetimine özel bir hareket ekleyin</string>
   <string name="use_spelling_suggestion_hint">Metni değiştirmek için iki kez dokunun</string>
   <string name="screen_search_keyword_hint">anahtar kelime %1$s</string>
-  <string name="screen_search_no_keyword_hint">Henüz anahtar kelime yok. Yeni bir arama başlatmak için 3 parmağınızla dokunup basılı tutun veya SandFly menüsünden ekranda ara özelliğini açın.</string>
-  <string name="screen_search_no_keyword_hint_pre_r">Henüz anahtar kelime yok. Yeni bir arama başlatmak için sola, ardından aşağı kaydırın veya SandFly menüsünden ekranda ara özelliğini açın.</string>
-  <string name="switch_to_braille_keyboard_failure_msg">Braille klavyesi açık değil. SandFly ayarlarına gidin, Braille klavyesini kurup tekrar deneyin.</string>
+  <string name="screen_search_no_keyword_hint">Henüz anahtar kelime yok. Yeni bir arama başlatmak için 3 parmağınızla dokunup basılı tutun veya Access Tech Screen Reader menüsünden ekranda ara özelliğini açın.</string>
+  <string name="screen_search_no_keyword_hint_pre_r">Henüz anahtar kelime yok. Yeni bir arama başlatmak için sola, ardından aşağı kaydırın veya Access Tech Screen Reader menüsünden ekranda ara özelliğini açın.</string>
+  <string name="switch_to_braille_keyboard_failure_msg">Braille klavyesi açık değil. Access Tech Screen Reader ayarlarına gidin, Braille klavyesini kurup tekrar deneyin.</string>
   <string name="suggestions_window_available">Öneri mevcut</string>
   <string name="suggestions_window_available_with_gesture">Öneri mevcut. Erişmek için %1$s</string>
   <string name="heads_up_window_available">Bildirim mevcut</string>
@@ -851,25 +851,25 @@
   <string name="training_finish_button">Son</string>
   <string name="training_navigate_up">Yukarı git</string>
   <string name="training_tip">İpucu</string>
-  <string name="tv_training_overview_step_title">SandFly nasıl çalışır?</string>
+  <string name="tv_training_overview_step_title">Access Tech Screen Reader nasıl çalışır?</string>
   <string name="tv_training_overview_step_summary">Access Tech Screen Reader, Google\'nin TalkBack\'sini temel alan bir ekran okuyucudur. Ekrandaki metni yüksek sesle okur ve sesli geri bildirimde bulunur, böylece cihazınızı ekrana bakmadan kullanabilirsiniz.\n\nAccess Tech Screen Reader açıkken, bazen ek bilgi veya bağlam eklenerek ekrandaki seçilen öğe yüksek sesle söylenir.\n\nDevam etmek için Seç\'e basın. Seç düğmesi, uzaktan kumandanızın üst kısmındaki büyük, dairesel düğme olan yön tuşlarının ortasında bulunur.</string>
   <string name="tv_training_remote_step_title">Uzaktan kumandanızı kullanma</string>
   <string name="tv_training_remote_step_summary">Uzaktan kumandanızın üst tarafındaki yuvarlak biçimli yön tuşlarını kullanarak ekranda gezinin. Seçmek için uzaktan kumandanızın üst tarafındaki yön tuşlarının ortasına basın.\n\nİkinci satırın sol tarafında geri düğmesi bulunur. Sesli Asistan düğmesi sağdadır.\n\nÜçüncü satırın sol tarafında ana sayfa düğmesi bulunur. Mikrofonu kapatma düğmesi sağdadır.\n\nDördüncü satırın sol tarafında YouTube kısayolu bulunur. Netflix kısayolu sağdadır.\n\nAlt satırda iki küçük düğme bulunur. Soldaki, güç düğmesidir. Sağdaki, televizyonunuzun giriş menüsünü açar.\n\nSes düğmeleri uzaktan kumandanın sağ tarafındadır.\n\nDevam etmek için seç düğmesine basın.</string>
-  <string name="tv_training_shortcut_step_title">SandFly kısayolu</string>
-  <string name="tv_training_shortcut_step_summary">SandFly kısayoluna erişmek için aşağı ve geri düğmelerini aynı anda 3 saniye basılı tutun. Bunu yaptığınızda SandFly açılır veya kapanır.\n\nBu kısayola televizyonunuzun ayarlarından da erişebilirsiniz.\n\nDevam etmek için seç düğmesine basın.</string>
-  <string name="new_feature_in_sandfly_title">SandFly\'teki yeni özellikler</string>
+  <string name="tv_training_shortcut_step_title">Access Tech Screen Reader kısayolu</string>
+  <string name="tv_training_shortcut_step_summary">Access Tech Screen Reader kısayoluna erişmek için aşağı ve geri düğmelerini aynı anda 3 saniye basılı tutun. Bunu yaptığınızda Access Tech Screen Reader açılır veya kapanır.\n\nBu kısayola televizyonunuzun ayarlarından da erişebilirsiniz.\n\nDevam etmek için seç düğmesine basın.</string>
+  <string name="new_feature_in_sandfly_title">Access Tech Screen Reader\'teki yeni özellikler</string>
   <string name="exit_tutorial_title">İncelemeyi bitirdiniz mi?</string>
-  <string name="exit_tutorial_content">Eğiticiye istediğiniz zaman SandFly ayarlarından geri dönebilirsiniz.</string>
-  <string name="exit_onboarding_content">Yeni özellikleri incelemek için dilediğiniz zaman SandFly ayarlarına geri dönebilirsiniz.</string>
+  <string name="exit_tutorial_content">Eğiticiye istediğiniz zaman Access Tech Screen Reader ayarlarından geri dönebilirsiniz.</string>
+  <string name="exit_onboarding_content">Yeni özellikleri incelemek için dilediğiniz zaman Access Tech Screen Reader ayarlarına geri dönebilirsiniz.</string>
   <string name="keep_reviewing_tutorial_button">İncelemeye devam et</string>
-  <string name="welcome_to_updated_sandfly_title">Güncellenen SandFly\'e hoş geldiniz</string>
+  <string name="welcome_to_updated_sandfly_title">Güncellenen Access Tech Screen Reader\'e hoş geldiniz</string>
   <string name="navigation_heading">Gezinme</string>
   <string name="setting_selector_heading">Okuma kontrolleri</string>
   <string name="new_shortcut_gesture_pause_or_play_media_text">Bir video veya müzik uygulamasında medyayı duraklatmak veya çalmak için 2 parmağınızla ekrana iki kez dokunun. Şimdi deneyin.</string>
   <string name="new_shortcut_gesture_pause_or_play_media_subtext">Diğer uygulamalar, sesli aramayı cevaplama veya sonlandırma gibi işlemler için bu hareketi kullanabilir. Bu hareketi tüm uygulamalar desteklemeyebilir.</string>
   <string name="new_shortcut_gesture_pause_media_announcement">Medya duraklatıldı veya oynatılıyor. Genellikle bu işlem, mevcut videoyu oynatır veya müziği çalar ya da duraklatır. Devam etmek için sağa kaydırın.</string>
-  <string name="new_shortcut_gesture_stop_speech_text">SandFly\'in konuşmasını geçici olarak duraklatmak için 2 parmağınızla dokunun.</string>
-  <string name="new_shortcut_gesture_stop_speech_announcement">SandFly konuşması duraklatıldı. Genellikle bu işlem, SandFly\'in söylediği ifadenin duraklatılmasını sağlar. Devam etmek için sağa kaydırın.</string>
+  <string name="new_shortcut_gesture_stop_speech_text">Access Tech Screen Reader\'in konuşmasını geçici olarak duraklatmak için 2 parmağınızla dokunun.</string>
+  <string name="new_shortcut_gesture_stop_speech_announcement">Access Tech Screen Reader konuşması duraklatıldı. Genellikle bu işlem, Access Tech Screen Reader\'in söylediği ifadenin duraklatılmasını sağlar. Devam etmek için sağa kaydırın.</string>
   <string name="new_shortcut_gesture_copy_text_text">Metni kopyalamak için 3 parmağınızla ekrana iki kez dokunun.</string>
   <string name="new_shortcut_gesture_copy_text_announcement">Metin kopyalandı. Genellikle bu işlem, seçtiğiniz metni kopyalar. Devam etmek için sağa kaydırın.</string>
   <string name="new_shortcut_gesture_paste_text_text">Metni yapıştırmak için 3 parmakla ekrana üç kez dokunun.</string>
@@ -879,27 +879,27 @@
   <string name="new_shortcut_gesture_selection_mode_text">Metin seçimini başlatmak veya sonlandırmak için 2 parmağınızla ekrana dokunun ve basılı tutun.</string>
   <string name="new_shortcut_gesture_selection_mode_on_announcement">Seçim modu kapalı. Genellikle bu işlem, giriş alanında olduğunuzda metin seçim modunu başlatır veya durdurur. Devam etmek için sağa kaydırın.</string>
   <string name="new_shortcut_gesture_reading_menu_text">Okuma kontrollerini kullanmak için 3 parmakla sola veya sağa kaydırın. Ayrıca 3 parmakla yukarı veya aşağı da kaydırabilirsiniz.</string>
-  <string name="new_shortcut_gesture_note">Not: Bazı hareketlerinizi özelleştirdiğiniz için bu bilgiler doğru olmayabilir. Hareketlerinizi gözden geçirmek için SandFly ayarlarına gidin.</string>
-  <string name="welcome_to_android11_text">SandFly\'in daha hızlı ve daha kolay kullanılabilmesi için yeni hareketler eklendi.\n\nYeni hareketleri bu ekranda deneyebilirsiniz. Bu bilgileri istediğiniz zaman SandFly ayarlarında inceleyebilirsiniz.</string>
-  <string name="new_gesture_notification_title">SandFly\'teki yeni hareketler</string>
-  <string name="new_gesture_notification_content">Yeni hareketlerle SandFly\'i nasıl daha hızlı kullanabileceğinizi öğrenmek için .dokununun</string>
+  <string name="new_shortcut_gesture_note">Not: Bazı hareketlerinizi özelleştirdiğiniz için bu bilgiler doğru olmayabilir. Hareketlerinizi gözden geçirmek için Access Tech Screen Reader ayarlarına gidin.</string>
+  <string name="welcome_to_android11_text">Access Tech Screen Reader\'in daha hızlı ve daha kolay kullanılabilmesi için yeni hareketler eklendi.\n\nYeni hareketleri bu ekranda deneyebilirsiniz. Bu bilgileri istediğiniz zaman Access Tech Screen Reader ayarlarında inceleyebilirsiniz.</string>
+  <string name="new_gesture_notification_title">Access Tech Screen Reader\'teki yeni hareketler</string>
+  <string name="new_gesture_notification_content">Yeni hareketlerle Access Tech Screen Reader\'i nasıl daha hızlı kullanabileceğinizi öğrenmek için .dokununun</string>
   <string name="dump_node_tree_description">Düğüm ağacı günlüklere yazdırıldı.</string>
   <string name="report_gesture_description">Son gerçekleştirilen hareketler aşağıda verilmiştir. Lütfen hangi hareketin yanlış olduğunu ve hareketten ne beklendiğini bildirin.</string>
-  <string name="update_welcome_sandfly_16.1">Bu SandFly güncellemesiyle birlikte, \"Ekranı açıklama\" özelliği artık daha fazla dilde destekleniyor, ayrıca SandFly\'in kullanımını kolaylaştıran diğer kalite iyileştirmeleri de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra SandFly ayarları &gt; SandFly\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
-  <string name="update_welcome_sandfly_16.1_tts">Bu SandFly güncellemesiyle birlikte, \"Ekranı açıklama\" özelliği artık daha fazla dilde destekleniyor, ayrıca SandFly\'in kullanımını kolaylaştıran diğer kalite iyileştirmeleri de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra SandFly ayarlarından SandFly\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
+  <string name="update_welcome_sandfly_16.1">Bu Access Tech Screen Reader güncellemesiyle birlikte, \"Ekranı açıklama\" özelliği artık daha fazla dilde destekleniyor, ayrıca Access Tech Screen Reader\'in kullanımını kolaylaştıran diğer kalite iyileştirmeleri de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra Access Tech Screen Reader ayarları &gt; Access Tech Screen Reader\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
+  <string name="update_welcome_sandfly_16.1_tts">Bu Access Tech Screen Reader güncellemesiyle birlikte, \"Ekranı açıklama\" özelliği artık daha fazla dilde destekleniyor, ayrıca Access Tech Screen Reader\'in kullanımını kolaylaştıran diğer kalite iyileştirmeleri de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra Access Tech Screen Reader ayarlarından Access Tech Screen Reader\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
   <string name="shortcut_for_dictation_title">Sesle yazma kısayolu</string>
   <string name="shortcut_for_dictation_content">Gboard\'u kullanırken artık iki parmağınızla iki kez dokunarak sesle yazmayı başlatabilir veya durdurabilirsiniz.
 &lt;br&gt;
 &lt;br&gt;&lt;a href=\"https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin\"&gt;Google Play\'den Gboard\'un&lt;/a&gt; en yeni sürümünü yüklediğinizden emin olun.</string>
   <string name="shortcut_for_dictation_content_without_google_play">Gboard ekrandayken artık iki parmağınızla iki kez dokunarak sesle yazmayı başlatabilir ve ardından iki parmağınızla iki kez dokunarak durdurabilirsiniz.</string>
   <string name="announcing_text_formatting_title">Metin biçimlendirmesini duyurma</string>
-  <string name="announcing_text_formatting_header">SandFly artık kalın, italik ve metin rengi gibi metin biçimlendirme değişikliklerini duyurabilir. Başlamak için:</string>
-  <string name="announcing_text_formatting_option1">Biçimlendirme içeren öğeye odaklanın, SandFly menüsünü açın ve \"Metin biçimlendirmesini açıkla\"yı seçin veya</string>
+  <string name="announcing_text_formatting_header">Access Tech Screen Reader artık kalın, italik ve metin rengi gibi metin biçimlendirme değişikliklerini duyurabilir. Başlamak için:</string>
+  <string name="announcing_text_formatting_option1">Biçimlendirme içeren öğeye odaklanın, Access Tech Screen Reader menüsünü açın ve \"Metin biçimlendirmesini açıkla\"yı seçin veya</string>
   <string name="announcing_text_formatting_option2">Biçimlendirme değişikliklerinin duyurulmasını etkinleştirecek veya devre dışı bırakacak metin biçimlendirme için okuma kontrolü ekleyin.</string>
   <string name="announcing_text_formatting_middle">Denemeye hazır olduğunuzda biçimlendirilmiş metin örneğini aşağıda bulabilirsiniz:</string>
   <string name="announcing_text_formatting_tail">Biçimlendirilmiş metnin duyurulma şeklini değiştirmek istiyorsanız %1$s bölümüne gidebilirsiniz.</string>
-  <string name="text_formatting_options_settings_path">SandFly ayarları &gt; Ayrıntı düzeyi &gt; Metin biçimlendirme seçenekleri</string>
-  <string name="text_formatting_options_settings_path_tts">SandFly ayarlarındaki Ayrıntı düzeyi, ardından Metin biçimlendirme seçenekleri</string>
+  <string name="text_formatting_options_settings_path">Access Tech Screen Reader ayarları &gt; Ayrıntı düzeyi &gt; Metin biçimlendirme seçenekleri</string>
+  <string name="text_formatting_options_settings_path_tts">Access Tech Screen Reader ayarlarındaki Ayrıntı düzeyi, ardından Metin biçimlendirme seçenekleri</string>
   <string name="announcing_text_formatiing_sample">Bu metin &lt;b&gt;kalın&lt;/b&gt; harflerle ve kendinden emin bir tonla yazılmış.
 &lt;br&gt;Bu metin ise &lt;u&gt;altı çizili&lt;/u&gt; olarak ve fısıldar gibi yazılmış.&lt;br&gt;
 &lt;br&gt;&lt;span style=\"background-color:#f08080;\"&gt;Güller kırmızıdır&lt;/span&gt;, tam bir klasiktir ama sevilir,
@@ -910,30 +910,30 @@
 &lt;br&gt;
 &lt;br&gt;Çeşit çeşit renkler şölen havası verir,
 &lt;br&gt;&lt;font color=\"#db372d\"&gt;Ateş kırmızısından&lt;/font&gt; &lt;font color=\"#128937\"&gt;koyu yeşile&lt;/font&gt; kadar değişiklik gösterir.</string>
-  <string name="update_welcome_sandfly_16.2">Bu SandFly güncellemesiyle birlikte, fiziksel klavyeler için yeni \"Gelişmiş tuş eşleme\", metin biçimlendirme duyuruları desteği ve yeniden tasarlanmış ayarlar düzeni gibi özelliklerin yanı sıra SandFly\'in kullanımını kolaylaştıran diğer iyileştirmeler de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra SandFly ayarları &gt; SandFly\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
-  <string name="update_welcome_sandfly_16.2_tts">Bu SandFly güncellemesiyle birlikte, fiziksel klavyeler için yeni \"Gelişmiş tuş eşleme\", metin biçimlendirme duyuruları desteği ve yeniden tasarlanmış ayarlar düzeni gibi özelliklerin yanı sıra SandFly\'in kullanımını kolaylaştıran diğer iyileştirmeler de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra SandFly ayarlarında SandFly\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
+  <string name="update_welcome_sandfly_16.2">Bu Access Tech Screen Reader güncellemesiyle birlikte, fiziksel klavyeler için yeni \"Gelişmiş tuş eşleme\", metin biçimlendirme duyuruları desteği ve yeniden tasarlanmış ayarlar düzeni gibi özelliklerin yanı sıra Access Tech Screen Reader\'in kullanımını kolaylaştıran diğer iyileştirmeler de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra Access Tech Screen Reader ayarları &gt; Access Tech Screen Reader\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
+  <string name="update_welcome_sandfly_16.2_tts">Bu Access Tech Screen Reader güncellemesiyle birlikte, fiziksel klavyeler için yeni \"Gelişmiş tuş eşleme\", metin biçimlendirme duyuruları desteği ve yeniden tasarlanmış ayarlar düzeni gibi özelliklerin yanı sıra Access Tech Screen Reader\'in kullanımını kolaylaştıran diğer iyileştirmeler de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra Access Tech Screen Reader ayarlarında Access Tech Screen Reader\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
   <string name="new_settings_layout_title">Yeni ayarlar düzeni</string>
   <string name="new_settings_layout_text">Ayar grupları, özelliklerin daha kolay bulunabileceği şekilde güncellendi. Ayrıca, klavye ayarları gibi yeni ayar kategorileri de sunuldu.</string>
   <string name="split_tap_everywhere_title">Bölünmüş dokunma özelliğini istediğiniz yerde kullanın</string>
   <string name="split_tap_everywhere_text">Artık klavye dışında bile öğeleri etkinleştirmek için bölünmüş dokunma özelliğini istediğiniz yerde kullanabilirsiniz. Bu özelliği kullanmak için bir parmağınızla ekranda gezinin. Ardından ilk parmağınızı kaldırmadan başka bir parmağınızla ekrana dokunarak o anda odaklanılan öğeyi etkinleştirin.</string>
   <string name="keyboard_enhanced_keymap_title">Klavye: Gelişmiş tuş eşleme</string>
-  <string name="keyboard_enhanced_keymap_text">SandFly artık fiziksel klavyeler için çeşitli yeni komutlar ve kısayollar içeren bir \"Gelişmiş tuş haritasına\" sahip. Bu geliştirme, fiziksel klavye kullanan SandFly kullanıcılar için daha verimli web navigasyonu, kolaylaştırılmış navigasyon ve etkileşim için bir \"gözatma modu\" içerir. <xliff:g id="settings_path">%1$s</xliff:g>\'de \"Gelişmiş tuş haritasına\" geçebilirsiniz.\n\nBraille ekranı kullanıyorsanız, Braille ekranınızdan doğrudan içerikte geçiş yapmak için yeni göz atma modu kısayollarını da kullanabilirsiniz. Bu değişikliğe uyum sağlamak için bazı Braille ekran kısayolları değiştirildi. Tüm Braille ekran kısayollarının listesini <xliff:g id="braille_display_settings_path">%2$s</xliff:g>\'de görebilirsiniz.</string>
-  <string name="keyboard_shortcuts_link">SandFly ayarları &gt; Klavye kısayolları</string>
-  <string name="keyboard_shortcuts_link_tts">SandFly ayarlarındaki Klavye kısayolları</string>
+  <string name="keyboard_enhanced_keymap_text">Access Tech Screen Reader artık fiziksel klavyeler için çeşitli yeni komutlar ve kısayollar içeren bir \"Gelişmiş tuş haritasına\" sahip. Bu geliştirme, fiziksel klavye kullanan Access Tech Screen Reader kullanıcılar için daha verimli web navigasyonu, kolaylaştırılmış navigasyon ve etkileşim için bir \"gözatma modu\" içerir. <xliff:g id="settings_path">%1$s</xliff:g>\'de \"Gelişmiş tuş haritasına\" geçebilirsiniz.\n\nBraille ekranı kullanıyorsanız, Braille ekranınızdan doğrudan içerikte geçiş yapmak için yeni göz atma modu kısayollarını da kullanabilirsiniz. Bu değişikliğe uyum sağlamak için bazı Braille ekran kısayolları değiştirildi. Tüm Braille ekran kısayollarının listesini <xliff:g id="braille_display_settings_path">%2$s</xliff:g>\'de görebilirsiniz.</string>
+  <string name="keyboard_shortcuts_link">Access Tech Screen Reader ayarları &gt; Klavye kısayolları</string>
+  <string name="keyboard_shortcuts_link_tts">Access Tech Screen Reader ayarlarındaki Klavye kısayolları</string>
   <string name="braille_display_settings_link">Braille ekran ayarları</string>
   <string name="keyboard_smart_browse_mode_title">Klavye: Akıllı tarayıcı modu</string>
-  <string name="keyboard_smart_browse_mode_text">SandFly akıllı tarayıcı modu, web\'de gezinirken fiziksel klavye ile yazmanıza yardımcı olmak için düzenleme alanında tarayıcı modunu devre dışı bırakır. Ardından, web\'de düzenleme yapılmayan bir alana geçtiğinizde verimli şekilde göz atmaya devam edebilmeniz için tekrar etkinleştirilir. \"Akıllı tarayıcı modu\"nu etkinleştirmek veya devre dışı bırakmak için <xliff:g id="settings_path">%1$s</xliff:g> bölümüne gidebilirsiniz.</string>
+  <string name="keyboard_smart_browse_mode_text">Access Tech Screen Reader akıllı tarayıcı modu, web\'de gezinirken fiziksel klavye ile yazmanıza yardımcı olmak için düzenleme alanında tarayıcı modunu devre dışı bırakır. Ardından, web\'de düzenleme yapılmayan bir alana geçtiğinizde verimli şekilde göz atmaya devam edebilmeniz için tekrar etkinleştirilir. \"Akıllı tarayıcı modu\"nu etkinleştirmek veya devre dışı bırakmak için <xliff:g id="settings_path">%1$s</xliff:g> bölümüne gidebilirsiniz.</string>
   <string name="keyboard_tutorial_title">Klavye eğitimi</string>
-  <string name="keyboard_tutorial_text">SandFly\'te artık fiziksel klavye kullanırken \"Gelişmiş tuş eşleme\" özelliğinin klavye kısayollarını ve komutlarını öğrenmenize yardımcı olmak için tasarlanmış bir Klavye Eğitimi bulunuyor. Eğitime erişmek için <xliff:g id="settings_path">%1$s</xliff:g> bölümüne gidin.</string>
+  <string name="keyboard_tutorial_text">Access Tech Screen Reader\'te artık fiziksel klavye kullanırken \"Gelişmiş tuş eşleme\" özelliğinin klavye kısayollarını ve komutlarını öğrenmenize yardımcı olmak için tasarlanmış bir Klavye Eğitimi bulunuyor. Eğitime erişmek için <xliff:g id="settings_path">%1$s</xliff:g> bölümüne gidin.</string>
   <string name="tutorial_entry_point_title">Eğitim</string>
-  <string name="welcome_to_sandfly_title">SandFly\'e hoş geldiniz</string>
-  <string name="sandfly_is_on">SandFly açık</string>
-  <string name="sandfly_turn_off_description">SandFly, ekranınızdaki içeriği sesli okur ve cihazınızda gezinme şeklinizi değiştirir. Bu özelliği kapatmak için \"SandFly\'i kapat\" seçeneğine 2 kere dokunun.</string>
-  <string name="turn_off_sandfly">SandFly\'i kapat</string>
+  <string name="welcome_to_sandfly_title">Access Tech Screen Reader\'e hoş geldiniz</string>
+  <string name="sandfly_is_on">Access Tech Screen Reader açık</string>
+  <string name="sandfly_turn_off_description">Access Tech Screen Reader, ekranınızdaki içeriği sesli okur ve cihazınızda gezinme şeklinizi değiştirir. Bu özelliği kapatmak için \"Access Tech Screen Reader\'i kapat\" seçeneğine 2 kere dokunun.</string>
+  <string name="turn_off_sandfly">Access Tech Screen Reader\'i kapat</string>
   <string name="tap_again_to_turn_off">Devre dışı bırakmak için tekrar dokunun</string>
-  <string name="sandfly_turn_off_description_pointer_and_touch">SandFly, ekranınızdaki içeriği sesli okur ve cihazınızda gezinme şeklinizi değiştirir. Bu özelliği kapatmak için \"SandFly\'i kapat\"ı seçin veya 2 kez dokunun.</string>
-  <string name="welcome_to_sandfly_text">SandFly, cihazınızı ekrana bakmadan kullanabilmeniz için sözlü geri bildirim sağlar. SandFly, ekranı görmekte zorluk yaşayan kullanıcılar için faydalı olabilir. \n\nSes seviyesi tuşlarını kullanarak SandFly\'i hızlıca açmak veya kapatmak istiyorsanız SandFly ayarları &gt; SandFly kısayolu bölümünden kısayol oluşturabilirsiniz.\n\nSandFly açıkken ekranda odaklanılan öğe sesli olarak söylenir.\n\nSağa kaydırmak sonraki öğeye, sola kaydırmak önceki öğeye gitmenizi sağlar.\n\nSonraki düğmesini bulmak için şimdi sağa kaydırın.</string>
-  <string name="welcome_to_sandfly_text_tts">SandFly, cihazınızı ekrana bakmadan kullanabilmeniz için sözlü geri bildirim sağlar. SandFly, ekranı görmekte zorluk yaşayan kullanıcılar için faydalı olabilir. \n\nSes seviyesi tuşlarını kullanarak SandFly\'i hızlıca açmak veya kapatmak istiyorsanız SandFly ayarlarında kısayol oluşturabilirsiniz.\n\nSandFly açıkken ekranda odaklanılan öğe sesli olarak söylenir.\n\nSağa kaydırmak sonraki öğeye, sola kaydırmak önceki öğeye gitmenizi sağlar.\n\nSonraki düğmesini bulmak için şimdi sağa kaydırın.</string>
+  <string name="sandfly_turn_off_description_pointer_and_touch">Access Tech Screen Reader, ekranınızdaki içeriği sesli okur ve cihazınızda gezinme şeklinizi değiştirir. Bu özelliği kapatmak için \"Access Tech Screen Reader\'i kapat\"ı seçin veya 2 kez dokunun.</string>
+  <string name="welcome_to_sandfly_text">Access Tech Screen Reader, cihazınızı ekrana bakmadan kullanabilmeniz için sözlü geri bildirim sağlar. Access Tech Screen Reader, ekranı görmekte zorluk yaşayan kullanıcılar için faydalı olabilir. \n\nSes seviyesi tuşlarını kullanarak Access Tech Screen Reader\'i hızlıca açmak veya kapatmak istiyorsanız Access Tech Screen Reader ayarları &gt; Access Tech Screen Reader kısayolu bölümünden kısayol oluşturabilirsiniz.\n\nAccess Tech Screen Reader açıkken ekranda odaklanılan öğe sesli olarak söylenir.\n\nSağa kaydırmak sonraki öğeye, sola kaydırmak önceki öğeye gitmenizi sağlar.\n\nSonraki düğmesini bulmak için şimdi sağa kaydırın.</string>
+  <string name="welcome_to_sandfly_text_tts">Access Tech Screen Reader, cihazınızı ekrana bakmadan kullanabilmeniz için sözlü geri bildirim sağlar. Access Tech Screen Reader, ekranı görmekte zorluk yaşayan kullanıcılar için faydalı olabilir. \n\nSes seviyesi tuşlarını kullanarak Access Tech Screen Reader\'i hızlıca açmak veya kapatmak istiyorsanız Access Tech Screen Reader ayarlarında kısayol oluşturabilirsiniz.\n\nAccess Tech Screen Reader açıkken ekranda odaklanılan öğe sesli olarak söylenir.\n\nSağa kaydırmak sonraki öğeye, sola kaydırmak önceki öğeye gitmenizi sağlar.\n\nSonraki düğmesini bulmak için şimdi sağa kaydırın.</string>
   <string name="welcome_to_sandfly_page_idle_announcement">Hemen sağa kaydırarak Sonraki düğmesini bulun</string>
   <string name="explore_by_touch_title">Keşfetmek için parmağınızı sürükleyin</string>
   <string name="explore_by_touch_text">Parmağınızı ekran boyunca sürükleyerek de bir öğeye odaklanabilirsiniz.\n\nBu hareketi şimdi ekrana dokunup \"Sonraki\" düğmesini bulana kadar parmağınızı sol alt köşeye doğru sürükleyerek deneyin.</string>
@@ -942,7 +942,7 @@
   <string name="scrolling_item_text">İki parmağınızla yukarı veya aşağı kaydırmayı deneyin</string>
   <string name="scrolling_text_completed">Tebrikler! Ekranın en altına kadar kaydırdınız.\n\nSonraki düğmesini bulmak için sağa kaydırın.</string>
   <string name="system_gestures_title">Sistem hareketlerine bir parmağınızı ekleyin</string>
-  <string name="system_gestures_text">Bu durumda SandFly\'i kullanırken bir parmağınız yerine iki parmağınızı kullanarak ekranın alt kısmından yukarı doğru kaydırıp ana ekrana gidebilirsiniz.\n\nBu hareketleri denemeye başladığınızda eğitim kapatılır. Dolayısıyla, eğiticiyi tamamlayana kadar beklemeniz önerilir.</string>
+  <string name="system_gestures_text">Bu durumda Access Tech Screen Reader\'i kullanırken bir parmağınız yerine iki parmağınızı kullanarak ekranın alt kısmından yukarı doğru kaydırıp ana ekrana gidebilirsiniz.\n\nBu hareketleri denemeye başladığınızda eğitim kapatılır. Dolayısıyla, eğiticiyi tamamlayana kadar beklemeniz önerilir.</string>
   <string name="system_gestures_home_text">Ana ekrana gitmek için iki parmağınızla ekranınızın altından yukarı doğru kaydırın.</string>
   <string name="system_gestures_overview_screen_text">En son kullandığınız uygulamalara gitmek için iki parmağınızla ekranınızın alt kısmından yukarıya kaydırıp basılı tutun. Sonra bırakın. Bu, sizi genel bakış ekranına götürür.</string>
   <string name="system_gestures_back_text">Geri gitmek için iki parmağınızla ekranınızın sol veya sağ kenarından başlayıp ortaya kaydırın.</string>
@@ -950,18 +950,18 @@
   <string name="system_gestures_open_notifications_text_for_3_button_navigation">Bildirimleri açmak için iki parmağınızla ekranın üstünden aşağıya kaydırın. Ardından, iki parmağınızla tekrar yukarıya kaydırarak bildirimleri kapatabilirsiniz.\n\nŞimdi deneyin.</string>
   <string name="system_gestures_accessibility_shortcut_text">Erişilebilirlik kısayolunu açmak için üç parmağınızla ekranının alt kısmından yukarıya kaydırın.</string>
   <string name="adjusting_volume_title">Ses düzeyini ayarlayın</string>
-  <string name="adjusting_volume_head">SandFly konuşmasının ses düzeyine, erişilebilirlik ses düzeyi denir. Bu ses düzeyi, medya ses düzeyinden ayrı bir şekilde ayarlanır.\n\nErişilebilirlik ses düzeyini ayarlamak için:</string>
+  <string name="adjusting_volume_head">Access Tech Screen Reader konuşmasının ses düzeyine, erişilebilirlik ses düzeyi denir. Bu ses düzeyi, medya ses düzeyinden ayrı bir şekilde ayarlanır.\n\nErişilebilirlik ses düzeyini ayarlamak için:</string>
   <string name="adjusting_volume_first_instruction">Bir parmağınızı ekranda tutun</string>
   <string name="adjusting_volume_second_instruction">Parmağınızı ekranda tutarken cihazınızın yan tarafındaki sesi artırma veya sesi azaltma tuşuna basın</string>
   <string name="adjusting_volume_tail">Birkaç saniye sonra yeni erişilebilirlik ses düzeyini duyarsınız.\n\nErişilebilirlik ses düzeyini şimdi ayarlamayı deneyin.</string>
   <string name="menus_title">Menüleri ve kontrolleri kullanın</string>
-  <string name="menus_sandfly_menu_text">SandFly menüsünde sık ihtiyaç duyabileceğiniz ayarlar ve kontroller yer alır.\n\nŞimdi 3 parmağınızla ekrana dokunarak SandFly menüsünü açın.</string>
-  <string name="menus_sandfly_menu_text_pre_r">SandFly menüsünde sık ihtiyaç duyabileceğiniz ayarlar ve kontroller yer alır.\n\nŞimdi aşağıya, ardından sağa kaydırarak SandFly menüsünü açın.</string>
-  <string name="menus_selector_text">Bu kısayollar, gezinme tercihinizi karakter yerine kelime bazında yapmak veya SandFly\'in konuşma hızını değiştirmek gibi ayarları hızlıca değiştirmenize yardımcı olabilir.\n\nOkuma kontrollerinizi hızlıca değiştirmek için 3 parmağınızla sola veya sağa kaydırın.\n\nSandFly menüsünü ve okuma kontrollerinizi daha sonra SandFly ayarlarında özelleştirebilirsiniz.</string>
-  <string name="menus_selector_text_pre_r">Bu kısayollar, gezinme tercihinizi karakter yerine kelime bazında yapmak veya SandFly\'in konuşma hızını değiştirmek gibi ayarları hızlıca değiştirmenize yardımcı olabilir.\n\nOkuma kontrollerinizi hızlıca değiştirmek için aşağıya, sonra tekrar yukarıya kaydırın.\n\nSandFly menüsünü ve okuma kontrollerinizi daha sonra SandFly ayarlarında özelleştirebilirsiniz.</string>
+  <string name="menus_sandfly_menu_text">Access Tech Screen Reader menüsünde sık ihtiyaç duyabileceğiniz ayarlar ve kontroller yer alır.\n\nŞimdi 3 parmağınızla ekrana dokunarak Access Tech Screen Reader menüsünü açın.</string>
+  <string name="menus_sandfly_menu_text_pre_r">Access Tech Screen Reader menüsünde sık ihtiyaç duyabileceğiniz ayarlar ve kontroller yer alır.\n\nŞimdi aşağıya, ardından sağa kaydırarak Access Tech Screen Reader menüsünü açın.</string>
+  <string name="menus_selector_text">Bu kısayollar, gezinme tercihinizi karakter yerine kelime bazında yapmak veya Access Tech Screen Reader\'in konuşma hızını değiştirmek gibi ayarları hızlıca değiştirmenize yardımcı olabilir.\n\nOkuma kontrollerinizi hızlıca değiştirmek için 3 parmağınızla sola veya sağa kaydırın.\n\nAccess Tech Screen Reader menüsünü ve okuma kontrollerinizi daha sonra Access Tech Screen Reader ayarlarında özelleştirebilirsiniz.</string>
+  <string name="menus_selector_text_pre_r">Bu kısayollar, gezinme tercihinizi karakter yerine kelime bazında yapmak veya Access Tech Screen Reader\'in konuşma hızını değiştirmek gibi ayarları hızlıca değiştirmenize yardımcı olabilir.\n\nOkuma kontrollerinizi hızlıca değiştirmek için aşağıya, sonra tekrar yukarıya kaydırın.\n\nAccess Tech Screen Reader menüsünü ve okuma kontrollerinizi daha sonra Access Tech Screen Reader ayarlarında özelleştirebilirsiniz.</string>
   <string name="all_set_title">Hepsi bu kadar.</string>
-  <string name="all_set_text">SandFly\'i kullanmaya hazırsınız.\n\nDiğer konularla ilgili bilgi almaya devam edebilir veya bu bilgileri SandFly ayarlarında istediğiniz zaman inceleyebilirsiniz.</string>
-  <string name="sandfly_tutorial_text">Konu seçmek için sağa kaydırın. En iyi deneyim için başlamadan önce SandFly\'i açın.</string>
+  <string name="all_set_text">Access Tech Screen Reader\'i kullanmaya hazırsınız.\n\nDiğer konularla ilgili bilgi almaya devam edebilir veya bu bilgileri Access Tech Screen Reader ayarlarında istediğiniz zaman inceleyebilirsiniz.</string>
+  <string name="sandfly_tutorial_text">Konu seçmek için sağa kaydırın. En iyi deneyim için başlamadan önce Access Tech Screen Reader\'i açın.</string>
   <string name="basic_navigation_link_text">Temel gezinme</string>
   <string name="basic_navigation_link_subtext">Öğeler arasında geçiş yapın, kaydırın, menüleri kullanın ve daha fazlasını yapın</string>
   <string name="text_editing_link_text">Metin düzenleme</string>
@@ -971,14 +971,14 @@
   <string name="image_description_link_text">Resim açıklamaları</string>
   <string name="image_description_link_subtext">Resimlerin açıklamalarını almayı deneyin.</string>
   <string name="voice_commands_link_text">Sesli komutlar</string>
-  <string name="voice_commands_link_subtext">SandFly\'i sesinizle kontrol edin.</string>
+  <string name="voice_commands_link_subtext">Access Tech Screen Reader\'i sesinizle kontrol edin.</string>
   <string name="screen_search_link_text">Ekranda bul</string>
   <string name="screen_search_link_subtext">Ekranda belirli öğeleri arayın.</string>
   <string name="additional_tips_link_text">Günlük görevler</string>
   <string name="additional_tips_link_subtext">Telefon araması yapmayı, mesaj göndermeyi ve diğer işlemleri nasıl yapacağınızı öğrenin</string>
   <string name="practice_gestures_link_text">Hareketler için alıştırma yapma</string>
   <string name="practice_gestures_link_subtext">Neler yaptıklarını öğrenmek için farklı hareketleri deneyin</string>
-  <string name="choose_tutorial_title">SandFly ile nasıl etkileşim kurmak istediğinizi seçin</string>
+  <string name="choose_tutorial_title">Access Tech Screen Reader ile nasıl etkileşim kurmak istediğinizi seçin</string>
   <string name="touch_tutorial_button">Dokunma eğitimi</string>
   <string name="keyboard_tutorial_button">Klavye eğitimi</string>
   <string name="using_text_boxes_title">Metin kutularını kullanma</string>
@@ -988,23 +988,23 @@
   <string name="typing_text_title">Metin yazma</string>
   <string name="basic_typing_text_text">Metin kutusundayken ekranınızın alt kısmında bir klavye açılır.</string>
   <string name="typing_text_text">Parmağınızı klavye üzerinde hareket ettirin. Yazmak istediğiniz harfi duyduğunuzda parmağınızı kaldırın.\n\nAşağıdaki metin kutusunu etkinleştirip adınızı yazmayı deneyin.</string>
-  <string name="typing_text_with_braille_keyboard_text">Braille klavyeyle de yazabilirsiniz. Braille klavyeyi SandFly ayarlarında bulabilirsiniz.</string>
+  <string name="typing_text_with_braille_keyboard_text">Braille klavyeyle de yazabilirsiniz. Braille klavyeyi Access Tech Screen Reader ayarlarında bulabilirsiniz.</string>
   <string name="other_ways_to_type_title">Diğer yazma yöntemleri</string>
-  <string name="other_ways_to_type_text">SandFly\'te yazmanın başka yolları da vardır. Örneğin, bir harf girmek için iki kez dokunabilirsiniz.</string>
-  <string name="basic_other_ways_to_type_text">SandFly\'da yazmanın başka yolları da var. Örneğin, bir harf girmek için iki kez dokunabilirsiniz. Bunu daha sonra SandFly ayarları &gt; Dokunmatik klavye &gt; Yazma yöntemi bölümünden değiştirebilirsiniz.</string>
-  <string name="basic_other_ways_to_type_text_tts">SandFly\'da yazmanın başka yolları da var. Örneğin, bir harf girmek için iki kez dokunabilirsiniz. Bunu daha sonra SandFly ayarları, ardından Dokunmatik klavye, ardından Yazma yöntemi bölümünden değiştirebilirsiniz.</string>
+  <string name="other_ways_to_type_text">Access Tech Screen Reader\'te yazmanın başka yolları da vardır. Örneğin, bir harf girmek için iki kez dokunabilirsiniz.</string>
+  <string name="basic_other_ways_to_type_text">Access Tech Screen Reader\'da yazmanın başka yolları da var. Örneğin, bir harf girmek için iki kez dokunabilirsiniz. Bunu daha sonra Access Tech Screen Reader ayarları &gt; Dokunmatik klavye &gt; Yazma yöntemi bölümünden değiştirebilirsiniz.</string>
+  <string name="basic_other_ways_to_type_text_tts">Access Tech Screen Reader\'da yazmanın başka yolları da var. Örneğin, bir harf girmek için iki kez dokunabilirsiniz. Bunu daha sonra Access Tech Screen Reader ayarları, ardından Dokunmatik klavye, ardından Yazma yöntemi bölümünden değiştirebilirsiniz.</string>
   <string name="change_typing_preference_text">Yazma tercihini değiştirin</string>
   <string name="moving_cursor_title">İmleci hareket ettirme</string>
   <string name="moving_cursor_text">Bir metin kutusunu etkinleştirdiğinizde aşağı veya yukarı kaydırarak imleci harfler arasında hareket ettirebilirsiniz.\n\nAşağıdaki metin kutusunda deneyin.</string>
-  <string name="edit_box_text">SandFly\'e hoş geldiniz</string>
+  <string name="edit_box_text">Access Tech Screen Reader\'e hoş geldiniz</string>
   <string name="selecting_text_title">Metin seçme</string>
   <string name="selecting_text_text">İmleci, metin kutusunda seçmek istediğiniz metnin başladığı yere taşıyın.\n\nSeçim modunu başlatmak için 2 parmakla iki kez dokunun ve basılı tutun. Ardından imleci metnin sonuna taşıyın. Seçim modunu bitirmek için tekrar 2 parmakla iki kez dokunup basılı tutun.\n\nAşağıdaki metin kutusunda \"Hoş geldiniz\" kelimesini seçmeyi deneyin.</string>
-  <string name="selecting_text_text_pre_r">İmleci, metin kutusunda seçmek istediğiniz metnin başladığı yere taşıyın.\n\nSandFly menüsünü açmak için parmağınızı aşağı, ardından sağa kaydırın. İşlemlere iki kez dokunun, ardından seçim modunu başlatın. İmleci metnin sonuna taşıyın.\n\nSandFly menüsünü tekrar açın, ardından seçim modunu sonlandırmak için düzenleme seçeneklerine iki kez dokunun.\n\nAşağıdaki metin kutusunda \"Hoş geldiniz\" kelimesini seçmeyi deneyin.</string>
+  <string name="selecting_text_text_pre_r">İmleci, metin kutusunda seçmek istediğiniz metnin başladığı yere taşıyın.\n\nAccess Tech Screen Reader menüsünü açmak için parmağınızı aşağı, ardından sağa kaydırın. İşlemlere iki kez dokunun, ardından seçim modunu başlatın. İmleci metnin sonuna taşıyın.\n\nAccess Tech Screen Reader menüsünü tekrar açın, ardından seçim modunu sonlandırmak için düzenleme seçeneklerine iki kez dokunun.\n\nAşağıdaki metin kutusunda \"Hoş geldiniz\" kelimesini seçmeyi deneyin.</string>
   <string name="copy_cut_paste_title">Kopyalama, kesme ve yapıştırma</string>
   <string name="copy_text">Metni seçtikten sonra 3 parmakla iki kez dokunarak kopyalayın.\n\nAşağıdaki metin kutusunda bir kelimeyi kopyalamayı deneyin.</string>
   <string name="cut_paste_text">Metni kesmek için 3 parmakla iki kez dokunup basılı tutun.\n\nMetni yapıştırmak için 3 parmakla üç kez dokunun.\n\nAşağıdaki metin kutusuna bir kelimeyi yapıştırmayı deneyin.</string>
-  <string name="copy_text_pre_r">Metni seçtikten sonra SandFly menüsünde kopyalayabilirsiniz. SandFly menüsünü açmak için parmağınızı aşağı, ardından sağa kaydırın. İşlemlere iki kez dokunun, ardından kopyalayın.\n\nAşağıdaki metin kutusunda kelime kopyalamayı deneyin.</string>
-  <string name="cut_paste_text_pre_r">Metni kesmek veya yapıştırmak için SandFly menüsünü açıp işlemlere iki kez dokunun.\n\nAşağıdaki metin kutusuna bir kelime yapıştırmayı deneyin.</string>
+  <string name="copy_text_pre_r">Metni seçtikten sonra Access Tech Screen Reader menüsünde kopyalayabilirsiniz. Access Tech Screen Reader menüsünü açmak için parmağınızı aşağı, ardından sağa kaydırın. İşlemlere iki kez dokunun, ardından kopyalayın.\n\nAşağıdaki metin kutusunda kelime kopyalamayı deneyin.</string>
+  <string name="cut_paste_text_pre_r">Metni kesmek veya yapıştırmak için Access Tech Screen Reader menüsünü açıp işlemlere iki kez dokunun.\n\nAşağıdaki metin kutusuna bir kelime yapıştırmayı deneyin.</string>
   <string name="edit_box_hint_paste_text">Metni buraya yapıştırın</string>
   <string name="typo_correction_title">Gözden geçirme</string>
   <string name="typo_correction_text">Gözden geçirme özelliğini kullanarak metin kutusunda yazım ve dil bilgisi denetimi yapabilirsiniz.\n\nBu özelliği denemek için yazım hataları içeren aşağıdaki metin kutusuna odaklanın. Ardından, \"Gözden geçirme\" özelliğini görene kadar üç parmağınızla sağa kaydırın.</string>
@@ -1047,9 +1047,9 @@
   <string name="container_item_subtext_pre_r">Sonraki kapsayıcıya geçmek için aşağı kaydırın</string>
   <string name="container_item_exit_subtext_pre_r">Bu kapsayıcıdan çıkmak için aşağı kaydırın</string>
   <string name="voice_commands_title">Sesli komutlar</string>
-  <string name="voice_commands_text">SandFly\'i hızlı bir şekilde kontrol etmek için sesinizi kullanabilirsiniz.\n\nÖrneğin, gezinmeyi değiştirmek, sonraki başlığa geçmek, metin kopyalamak ve daha fazlasını yapmak için bir komut söyleyebilirsiniz.\n\nŞimdi denemek için parmağınızı sağa, ardından yukarı kaydırın.</string>
+  <string name="voice_commands_text">Access Tech Screen Reader\'i hızlı bir şekilde kontrol etmek için sesinizi kullanabilirsiniz.\n\nÖrneğin, gezinmeyi değiştirmek, sonraki başlığa geçmek, metin kopyalamak ve daha fazlasını yapmak için bir komut söyleyebilirsiniz.\n\nŞimdi denemek için parmağınızı sağa, ardından yukarı kaydırın.</string>
   <string name="using_screen_search_title">\"Ekranda ara\" özelliğini kullanma</string>
-  <string name="using_screen_search_text">\"Ekranda ara\" özelliği, ekranda belirli içerikleri aramanıza olanak tanır.\n\nBu özelliği denemek için 3 parmağınızla dokunarak SandFly menüsünü açıp \"Ekranda ara\"yı bulun. \"Sonraki\" gibi bir anahtar kelime yazın ve ekranda bu kelimeyi içeren öğeleri bulun.\n\nSonraki düğmesini bulmak için \"sonraki\" kelimesini aramayı deneyin.</string>
+  <string name="using_screen_search_text">\"Ekranda ara\" özelliği, ekranda belirli içerikleri aramanıza olanak tanır.\n\nBu özelliği denemek için 3 parmağınızla dokunarak Access Tech Screen Reader menüsünü açıp \"Ekranda ara\"yı bulun. \"Sonraki\" gibi bir anahtar kelime yazın ve ekranda bu kelimeyi içeren öğeleri bulun.\n\nSonraki düğmesini bulmak için \"sonraki\" kelimesini aramayı deneyin.</string>
   <string name="screen_search_navigation_title">\"Ekranda ara\" özelliğini kullanarak gezinin</string>
   <string name="screen_search_navigation_text">Bir sonucu seçtikten sonra \"Ekranda ara\" özelliğini kullanarak farklı arama sonuçları arasında hızlıca geçiş yapabilirsiniz.\n\nBunun için 3 parmağınızla sola veya sağa kaydırarak okuma kontrollerini kullanın ve \"Ekranda ara\" öğesini bulun.\n\nŞimdi deneyelim. Aşağıda, her biri \"işlem\" ifadesini içeren 3 düğme bulunuyor. \"Ekranda ara\" özelliğini kullanarak \"işlem\" ifadesini arayın, ardından yine bu özelliği kullanarak düğmeler arasında geçiş yapın.</string>
   <string name="screen_search_action_button_1_text">1. İşlem</string>
@@ -1070,40 +1070,40 @@
   <string name="lookout_text">Lookout, çevrenizdeki nesneler, görseller ve metinler hakkında ayrıntılı bilgi vermek için kameranızı kullanır.  İşaretleri okumak, postaları sıralamak ve daha pek çok işlem için bu uygulamayı kullanabilirsiniz.</string>
   <string name="lookout_tips">Lookout\'ta, denediğiniz göreve bağlı olarak çeşitli modlar vardır. Örneğin, bir metin sayfasını taramak için doküman modunu seçin.</string>
   <string name="checking_notifications_title">Bildirimleri kontrol etme</string>
-  <string name="checking_notifications_text_head">SandFly, yeni bir bildirim aldığınızda bunu duyurur.</string>
+  <string name="checking_notifications_text_head">Access Tech Screen Reader, yeni bir bildirim aldığınızda bunu duyurur.</string>
   <string name="checking_notifications_step_one">Bildirime erişmek için önce dört parmağınızla aşağı doğru kaydırın.</string>
   <string name="checking_notifications_step_two">Ardından, bildirimde gezinmek için sola veya sağa kaydırın.</string>
   <string name="checking_notifications_text_tail">Bildirimleri açık olan uygulamalara göz atmak için Ayarlar &gt; Bildirimler bölümüne gidebilirsiniz.</string>
   <string name="checking_notifications_text_tail_tts">Bildirimleri açık olan uygulamalara göz atmak için Ayarlar\'daki Bildirimler\'e gidebilirsiniz.</string>
   <string name="checking_notifications_tips">Bildirim geçmişinize göz atmak için iki parmağınızla ekranınızın üst kısmından aşağı doğru kaydırın</string>
   <string name="image_description_playground_title">Resim açıklamaları almayı deneyin</string>
-  <string name="image_description_playground_content_one">Bir resme odaklandığınızda SandFly menüsünü açıp \"Resmi açıkla\"yı seçin.\n\nAşağıda bir fotoğraf bulunmaktadır. Bu fotoğrafın açıklamasını almayı deneyin.</string>
-    <string name="image_description_playground_content_two">Görsel açıklaması ayarlarını istediğiniz zaman SandFly ayarları &gt; Görsel ve ekran açıklamaları bölümünden değiştirebilirsiniz.</string>
-    <string name="image_description_playground_content_two_tts">Görüntü açıklaması ayarlarını istediğiniz zaman SandFly ayarlarından, ardından Görsel ve ekran açıklamaları bölümünden değiştirebilirsiniz.</string>
-  <string name="image_description_sample_image_content_description">Örnek resim; SandFly menüsünü açmak için 3 parmakla dokunun, ardından açıklamayı dinlemek için \"Resmi açıkla\"yı seçin.</string>
+  <string name="image_description_playground_content_one">Bir resme odaklandığınızda Access Tech Screen Reader menüsünü açıp \"Resmi açıkla\"yı seçin.\n\nAşağıda bir fotoğraf bulunmaktadır. Bu fotoğrafın açıklamasını almayı deneyin.</string>
+    <string name="image_description_playground_content_two">Görsel açıklaması ayarlarını istediğiniz zaman Access Tech Screen Reader ayarları &gt; Görsel ve ekran açıklamaları bölümünden değiştirebilirsiniz.</string>
+    <string name="image_description_playground_content_two_tts">Görüntü açıklaması ayarlarını istediğiniz zaman Access Tech Screen Reader ayarlarından, ardından Görsel ve ekran açıklamaları bölümünden değiştirebilirsiniz.</string>
+  <string name="image_description_sample_image_content_description">Örnek resim; Access Tech Screen Reader menüsünü açmak için 3 parmakla dokunun, ardından açıklamayı dinlemek için \"Resmi açıkla\"yı seçin.</string>
   <string name="practice_gestures_title">Hareketler için alıştırma yap</string>
   <string name="practice_keyboard_gestures_title">Klavye kısayollarını deneyin</string>
   <string name="pref_gesture_set_key_title">Hareket grubu</string>
-  <string name="practice_gestures_text">Bu ekranda herhangi bir SandFly hareketini deneyerek hareketin ne yaptığını duyabilirsiniz.\n\nEkrana 2 parmakla dokunun. 2, 3 veya 4 parmakla bir, iki veya üç kere dokunarak alıştırma yapmaya devam edin.\n\n2, 3 veya 4 parmakla iki kez dokunup basılı da tutabilirsiniz.</string>
-  <string name="practice_gestures_text_pre_r">Bu ekranda herhangi bir SandFly hareketini deneyerek hareketin ne yaptığını duyabilirsiniz.\n\nİki kaydırma hareketinin dik açı oluşturduğu herhangi bir hareketi deneyebilirsiniz. Örneğin, parmağınızı kaldırmadan aşağı, ardından sağa kaydırın.</string>
-  <string name="practice_keyboard_gestures_text">Fiziksel klavyede bir tuşa veya tuş kombinasyonuna basarak ne işe yaradığını dinleyin. Çıkmak için Ctrl + W tuşlarına veya Escape tuşuna basın.\n\nSandFly hareketlerini burada da deneyebilirsiniz.</string>
+  <string name="practice_gestures_text">Bu ekranda herhangi bir Access Tech Screen Reader hareketini deneyerek hareketin ne yaptığını duyabilirsiniz.\n\nEkrana 2 parmakla dokunun. 2, 3 veya 4 parmakla bir, iki veya üç kere dokunarak alıştırma yapmaya devam edin.\n\n2, 3 veya 4 parmakla iki kez dokunup basılı da tutabilirsiniz.</string>
+  <string name="practice_gestures_text_pre_r">Bu ekranda herhangi bir Access Tech Screen Reader hareketini deneyerek hareketin ne yaptığını duyabilirsiniz.\n\nİki kaydırma hareketinin dik açı oluşturduğu herhangi bir hareketi deneyebilirsiniz. Örneğin, parmağınızı kaldırmadan aşağı, ardından sağa kaydırın.</string>
+  <string name="practice_keyboard_gestures_text">Fiziksel klavyede bir tuşa veya tuş kombinasyonuna basarak ne işe yaradığını dinleyin. Çıkmak için Ctrl + W tuşlarına veya Escape tuşuna basın.\n\nAccess Tech Screen Reader hareketlerini burada da deneyebilirsiniz.</string>
   <string name="button_1">Düğme 1</string>
   <string name="button_2">Düğme 2</string>
   <string name="button_3">Düğme 3</string>
   <string name="button_4">Düğme 4</string>
   <string name="activated_view">%1$s etkinleştirildi</string>
-  <string name="sandfly_inactive_title">SandFly kapalı</string>
-  <string name="sandfly_inactive_warning_message">Bu eğitici içerik SandFly etkin olduğunda daha iyi çalışır. Bu değişikliği Ayarlar\'da yapabilirsiniz.\n\nSandFly kapalı olarak devam ederseniz eğitici içeriğin bazı kısımları beklendiği şekilde çalışmayabilir.</string>
+  <string name="sandfly_inactive_title">Access Tech Screen Reader kapalı</string>
+  <string name="sandfly_inactive_warning_message">Bu eğitici içerik Access Tech Screen Reader etkin olduğunda daha iyi çalışır. Bu değişikliği Ayarlar\'da yapabilirsiniz.\n\nAccess Tech Screen Reader kapalı olarak devam ederseniz eğitici içeriğin bazı kısımları beklendiği şekilde çalışmayabilir.</string>
   <string name="do_not_show_again_check_box">Bunu bir daha gösterme</string>
   <string name="sandfly_inactive_warning_positive_button">Yine de devam et</string>
   <string name="sandfly_inactive_go_to_settings_button">Ayarlar\'a git</string>
   <string name="sandfly_inactive_stay_in_tutorial_button">Eğitimde kal</string>
   <string name="sandfly_inactive_exit_tutorial_button">Eğitimden çık</string>
   <string name="sandfly_inactive_not_now_button">Şimdi değil</string>
-  <string name="sandfly_inactive_message_practice_gestures">Hareketlerle ilgili alıştırma yapmak için önce SandFly\'i etkinleştirin.</string>
-  <string name="sandfly_inactive_message_image_description">Resim açıklamalarını almayı denemek için önce SandFly\'i açın</string>
+  <string name="sandfly_inactive_message_practice_gestures">Hareketlerle ilgili alıştırma yapmak için önce Access Tech Screen Reader\'i etkinleştirin.</string>
+  <string name="sandfly_inactive_message_image_description">Resim açıklamalarını almayı denemek için önce Access Tech Screen Reader\'i açın</string>
   <string name="sandfly_inactive_close_tutorial_button">Eğitimi kapat</string>
-  <string name="wear_training_welcome_paragraph">SandFly etkinken ekranda odaklanılan öğe sesli olarak söylenir.\n\nSağa kaydırma sonraki öğeye, sola kaydırmak önceki öğeye götürür.\n\nSonraki düğmesini bulana kadar sağa kaydırın.</string>
+  <string name="wear_training_welcome_paragraph">Access Tech Screen Reader etkinken ekranda odaklanılan öğe sesli olarak söylenir.\n\nSağa kaydırma sonraki öğeye, sola kaydırmak önceki öğeye götürür.\n\nSonraki düğmesini bulana kadar sağa kaydırın.</string>
   <string name="wear_training_scroll_text" tools:ignore="PluralsCandidate">%1$d parmağınızla yukarı veya aşağı kaydırın.</string>
   <string name="wear_training_go_back_title">Geri dön</string>
   <string name="wear_training_go_back_text" tools:ignore="PluralsCandidate">Geri dönmek istediğinizde %1$d parmağınızı kullanarak ekranın kenarından sağa kaydırın</string>
@@ -1113,7 +1113,7 @@
   <string name="wear_training_volume_up_text">Sağa ve ardından yukarı kaydırın</string>
   <string name="wear_training_volume_down_title">Sesi azalt</string>
   <string name="wear_training_volume_down_text">Sağa ve ardından aşağı kaydırın</string>
-  <string name="wear_training_open_sandfly_menu_title">SandFly menüsünü aç</string>
+  <string name="wear_training_open_sandfly_menu_title">Access Tech Screen Reader menüsünü aç</string>
   <string name="wear_training_open_sandfly_menu_text">Sık kullanabileceğiniz ayarları ve kontrolleri açmak için aşağıya, ardından sağa kaydırın</string>
   <string name="wear_training_typing_title">Yazın</string>
   <string name="wear_training_typing_text1">Klavyeyle yazmak için parmağınızı klavye üzerinde hareket ettirin. Yazmak istediğiniz harfi duyduğunuzda parmağınızı kaldırın.</string>
@@ -1122,8 +1122,8 @@
   <string name="wear_training_typing_text4">Klavyeyi kapatmak ve yazma işlemini iptal etmek için 2 parmağınızla ekranın sol kenarından sağa kaydırın.</string>
   <string name="wear_training_typing_text5">Aşağıdan deneyebilirsiniz.</string>
   <string name="wear_training_typing_practice_button_content_description">Klavyeyle yazma</string>
-  <string name="wear_training_end_tutorial_title">SandFly\'i kullanmaya hazırsınız</string>
-  <string name="wear_new_feature_page_title">Güncellenen SandFly\'e hoş geldiniz</string>
+  <string name="wear_training_end_tutorial_title">Access Tech Screen Reader\'i kullanmaya hazırsınız</string>
+  <string name="wear_new_feature_page_title">Güncellenen Access Tech Screen Reader\'e hoş geldiniz</string>
   <string name="wear_new_feature_page_content">Bazı hata düzeltmeleri yapıldığını ve odağın taşınma şeklinde değişiklik olduğunu göreceksiniz</string>
   <string name="wear_new_feature_page_button_content_description">Son</string>
   <string name="watch_remote_intent_success_confirmation_text">Telefonunuzda açıldı</string>
@@ -1208,7 +1208,7 @@
   <string name="confirm_download_all_image_captioning_message">Desteklenen uygulamalarda bir resme veya simgeye odaklandığınızda kısa açıklamasını duyarsınız</string>
   <string name="confirm_download_checkbox_text">Bunu bir daha gösterme</string>
   <string name="confirm_download_positive_button_text">İndir</string>
-  <string name="confirm_download_negative_button_hint">SandFly yine de resimlerdeki metni açıklamaya devam edebilir</string>
+  <string name="confirm_download_negative_button_hint">Access Tech Screen Reader yine de resimlerdeki metni açıklamaya devam edebilir</string>
   <string name="downloading_icon_detection_hint">Otomatik simge açıklamaları indiriliyor</string>
   <string name="download_icon_detection_successful_hint">Simge açıklamaları indirildi</string>
   <string name="download_icon_detection_failed_hint">Otomatik simge açıklamaları indirilemiyor</string>
@@ -1230,14 +1230,14 @@
   <string name="delete_icon_detection_dialog_title">Otomatik simge açıklamaları silinsin mi?</string>
   <string name="delete_image_description_dialog_title">Otomatik resim açıklamaları silinsin mi?</string>
   <string name="delete_all_image_captioning_dialog_title">Otomatik resim ve simge açıklamaları silinsin mi?</string>
-  <string name="delete_dialog_message">Açıklamaları daha sonra tekrar almak için SandFly ayarlarından bu özelliği indirebilirsiniz.</string>
-  <string name="delete_all_dialog_message">Bu işlem hem simgelerin hem de resimlerin otomatik açıklamalarını siler.\n\nAçıklamaları daha sonra tekrar almak için SandFly ayarlarından bu özellikleri indirebilirsiniz.</string>
+  <string name="delete_dialog_message">Açıklamaları daha sonra tekrar almak için Access Tech Screen Reader ayarlarından bu özelliği indirebilirsiniz.</string>
+  <string name="delete_all_dialog_message">Bu işlem hem simgelerin hem de resimlerin otomatik açıklamalarını siler.\n\nAçıklamaları daha sonra tekrar almak için Access Tech Screen Reader ayarlarından bu özellikleri indirebilirsiniz.</string>
   <string name="delete_dialog_positive_button_text">Sil</string>
   <string name="delete_dialog_negative_button_text">İptal</string>
   <string name="delete_icon_description_hint">Otomatik simge açıklamaları silindi</string>
   <string name="delete_image_description_hint">Otomatik resim açıklamaları silindi</string>
   <string name="delete_all_image_captioning_hint">Otomatik resim ve simge açıklamaları silindi</string>
-  <string name="gemini_enable_dialog_title">SandFly\'te Gemini\'ı kullanın</string>
+  <string name="gemini_enable_dialog_title">Access Tech Screen Reader\'te Gemini\'ı kullanın</string>
   <string name="gemini_disable_dialog_message">Gemini ile ekrandakileri anlama</string>
   <string name="disable_gemini_dialog_subtext">Gemini ile ekrandakileri anlamak için bu özelliği etkinleştirin</string>
   <string name="gemini_error_message">Bir hata oluştu. Tekrar deneyin.</string>
@@ -1297,9 +1297,9 @@
   <string name="browse_mode_off_hint">Tarayıcı modu kapalı</string>
   <string name="browse_mode_double_trigger_modifier">%1$s %1$s</string>
   <string name="title_smart_browse_mode">Akıllı tarayıcı modu</string>
-  <string name="summary_smart_browse_mode">Tarayıcı modunu, bulunduğunuz öğeye göre otomatik olarak açar veya kapatır. Bu işlem, giriş odağını SandFly odağıyla senkronize eder.</string>
+  <string name="summary_smart_browse_mode">Tarayıcı modunu, bulunduğunuz öğeye göre otomatik olarak açar veya kapatır. Bu işlem, giriş odağını Access Tech Screen Reader odağıyla senkronize eder.</string>
   <string name="typing_echo_change_visual_feedback">Fiziksel klavye yankısı: %1$s</string>
-  <string name="sandfly_turn_off_title">SandFly kapatılsın mı?</string>
+  <string name="sandfly_turn_off_title">Access Tech Screen Reader kapatılsın mı?</string>
   <string name="sandfly_turn_off_button">Kapat</string>
   <string name="sandfly_keep_on_button">Açık tut</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
@@ -1313,7 +1313,7 @@
     <string name="summary_selector_switch_tts_engine">Kurulu konuşma motorları arasında geçiş yap</string>
     <string name="title_selector_voice_profile">Ses profili</string>
     <string name="title_pref_voice_profiles">Ses profilleri</string>
-    <string name="voice_profile_default">SandFly varsayılanı</string>
+    <string name="voice_profile_default">Access Tech Screen Reader varsayılanı</string>
     <string name="voice_profile_in_use">Kullanımda: <xliff:g id="name" example="Reading">%1$s</xliff:g></string>
     <string name="spoken_language_unavailable_with_profile">Ses profili kullanılırken konuşulan dil kullanılamıyor</string>
     <string name="speech_engine_unavailable_with_profile">Ses profili kullanılırken konuşma motoru kullanılamıyor</string>
@@ -1358,10 +1358,10 @@
     </string-array>
     <string name="title_pref_speak_in_phrases">Uzun metni cümle cümle gönder</string>
     <string name="summary_pref_speak_in_phrases">Gryphon gibi geç duran konuşma motorları için; böylece kaydırma uzun metni hemen durdurur. Birçok motor ayrı gönderilen cümleler arasında daha uzun duraklar, bu nedenle motorunuz hızlı duruyorsa bunu kapalı bırakın.</string>
-    <string name="battery_optimization_notification_title">Pil optimizasyonu SandFly\'ı durdurabilir</string>
-    <string name="battery_optimization_notification_text">Bu telefonda pil tasarrufu, ekran kapandıktan sonra SandFly\'ı durdurabilir; SandFly yeniden başlatılana kadar konuşmaz. Pil optimizasyonunu açmak için dokunun, Tüm uygulamalar\'ı seçin, SandFly\'ı bulun ve Optimize etme\'yi seçin.</string>
+    <string name="battery_optimization_notification_title">Pil optimizasyonu Access Tech Screen Reader\'ı durdurabilir</string>
+    <string name="battery_optimization_notification_text">Bu telefonda pil tasarrufu, ekran kapandıktan sonra Access Tech Screen Reader\'ı durdurabilir; Access Tech Screen Reader yeniden başlatılana kadar konuşmaz. Pil optimizasyonunu açmak için dokunun, Tüm uygulamalar\'ı seçin, Access Tech Screen Reader\'ı bulun ve Optimize etme\'yi seçin.</string>
     <string name="title_pref_mute_speech_while_recording">Kayıt sırasında sessiz</string>
-    <string name="summary_pref_mute_speech_while_recording">Bir uygulama, kulaklık bağlı olmadan kayıt yaparken, SandFly yalnızca hareketlerinize, tuşlarınıza ve yazmanıza yanıt olarak konuşur ve bildirimler gibi şeyler için sessiz kalır, böylece kaydedilmez.</string>
+    <string name="summary_pref_mute_speech_while_recording">Bir uygulama, kulaklık bağlı olmadan kayıt yaparken, Access Tech Screen Reader yalnızca hareketlerinize, tuşlarınıza ve yazmanıza yanıt olarak konuşur ve bildirimler gibi şeyler için sessiz kalır, böylece kaydedilmez.</string>
     <string name="title_pref_switch_languages">Dili otomatik olarak değiştir</string>
     <string name="title_pref_switch_dialects">Lehçeyi otomatik olarak değiştir</string>
     <string name="category_collapsed">Daraltılmış bölüm</string>
@@ -1372,7 +1372,7 @@
     <string name="template_battery_level_unknown">Pil seviyesi bilinmiyor</string>
     <string name="value_charger_connected">Şarj cihazı bağlı</string>
     <string name="title_pref_screen_announcements">Ekran açık ve kapalı</string>
-    <string name="summary_pref_screen_announcements">Ekran kapatıldığında veya açıldığında ve telefonun kilidi açıldığında SandFly\'nin ne söyleyeceğini seçin</string>
+    <string name="summary_pref_screen_announcements">Ekran kapatıldığında veya açıldığında ve telefonun kilidi açıldığında Access Tech Screen Reader\'nin ne söyleyeceğini seçin</string>
     <string name="title_pref_screen_announcements_over_media">Medya oynatılırken sesli oku</string>
     <string name="title_screen_announcements_screen_off">Ekran kapandığında</string>
     <string name="title_screen_announcements_screen_on">Ekran açıldığında</string>
@@ -1389,24 +1389,24 @@
     <string name="title_pref_navigation">Gezinme</string>
     <string name="title_pref_category_more">Diğer</string>
     <string name="title_pref_reserve_vibration_watch_gestures">Hareketleri Vibration Watch için ayır</string>
-    <string name="summary_pref_reserve_vibration_watch_gestures">SandFly, Samsung Vibration Watch\'un kullanabilmesi için iki parmakla tek ve çift dokunmaları işlemeyi bırakır. Saatinizin erişilebilirlik ayarlarında Vibration Watch\'u etkinleştirin.</string>
+    <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader, Samsung Vibration Watch\'un kullanabilmesi için iki parmakla tek ve çift dokunmaları işlemeyi bırakır. Saatinizin erişilebilirlik ayarlarında Vibration Watch\'u etkinleştirin.</string>
     <string name="title_pref_speakerphone_away_from_ear">Kulaktan uzaktayken hoparlör</string>
     <string name="summary_pref_speakerphone_away_from_ear">Arama sırasında, telefonu kulağınızdan uzaklaştırdığınızda hoparlöre, tekrar kaldırdığınızda ise kulaklığa geçer.</string>
     <string name="summary_pref_speakerphone_needs_permission">Android\'in ekran okuyuculara vermediği bir izin gerekir. Bu izni vermek için bu komutu adb veya Shizuku ile çalıştırın, ardından bu ekrana dönün: %1$s</string>
     <string name="action_copy_command">Komutu kopyala</string>
     <string name="command_copied">Komut kopyalandı</string>
     <string name="title_pref_speech_control">Diğer uygulamaların konuşmasına izin ver</string>
-    <string name="summary_pref_speech_control">İzin verdiğiniz uygulamalar metni SandFly sesinizle söyleyebilir. Cihaz kilitliyken yalnızca kilitliyken de izin verdiğiniz uygulamalar konuşabilir.</string>
+    <string name="summary_pref_speech_control">İzin verdiğiniz uygulamalar metni Access Tech Screen Reader sesinizle söyleyebilir. Cihaz kilitliyken yalnızca kilitliyken de izin verdiğiniz uygulamalar konuşabilir.</string>
     <string name="title_pref_speech_control_sound">Diğer uygulamalar konuşmadan önce ses çal</string>
     <string name="speech_control_apps_category">Uygulamalar</string>
     <string name="speech_control_no_apps">Henüz hiçbir uygulama bağlanmadı.</string>
-    <string name="speech_control_ask_title"><xliff:g id="app" example="Tasker">%1$s</xliff:g>\'nin SandFly aracılığıyla konuşmasına izin verilsin mi?</string>
+    <string name="speech_control_ask_title"><xliff:g id="app" example="Tasker">%1$s</xliff:g>\'nin Access Tech Screen Reader aracılığıyla konuşmasına izin verilsin mi?</string>
     <string name="speech_control_allow">İzin ver</string>
     <string name="speech_control_deny">İzin verme</string>
-    <string name="permission_speak_label">SandFly aracılığıyla konuşma</string>
-    <string name="permission_speak_description">Uygulamanın, metni SandFly sesinizle söylemek için izin istemesine olanak tanır. SandFly, uygulama konuşmadan önce size sorar.</string>
-    <string name="permission_braille_display_label">SandFly için braille ekranı olmayı isteme</string>
-    <string name="permission_braille_display_description">Uygulamanın SandFly için braille ekranı olmayı istemesine izin verir. SandFly\'da izin verirseniz uygulama ekrandaki her şeyi okuyabilir ve cihazınızı kontrol edebilir. SandFly önce size sorar.</string>
+    <string name="permission_speak_label">Access Tech Screen Reader aracılığıyla konuşma</string>
+    <string name="permission_speak_description">Uygulamanın, metni Access Tech Screen Reader sesinizle söylemek için izin istemesine olanak tanır. Access Tech Screen Reader, uygulama konuşmadan önce size sorar.</string>
+    <string name="permission_braille_display_label">Access Tech Screen Reader için braille ekranı olmayı isteme</string>
+    <string name="permission_braille_display_description">Uygulamanın Access Tech Screen Reader için braille ekranı olmayı istemesine izin verir. Access Tech Screen Reader\'da izin verirseniz uygulama ekrandaki her şeyi okuyabilir ve cihazınızı kontrol edebilir. Access Tech Screen Reader önce size sorar.</string>
     <string name="title_pref_phonetic_letters_mode">Harfleri fonetik olarak söyle</string>
     <string name="phonetic_letters_mode_off">Kapalı</string>
     <string name="phonetic_letters_mode_after_letter_delay">Harften sonra, duraklamalı, örneğin “h, Hasan”</string>
@@ -1414,7 +1414,7 @@
     <string name="phonetic_letters_mode_instead_of_letter">Harf yerine, örneğin “Hasan”</string>
     <string name="title_pref_emoji_speech">Emoji</string>
     <string name="emoji_speech_engine">Konuşma motoru okur</string>
-    <string name="emoji_speech_names">SandFly okur</string>
+    <string name="emoji_speech_names">Access Tech Screen Reader okur</string>
     <string name="emoji_speech_none">Yok</string>
     <string name="summary_selector_menu_emoji">Emojilerin okunma şeklini değiştirme</string>
     <string name="emoji_speech_state">Emoji: <xliff:g example="Read by SandFly" id="state">%1$s</xliff:g></string>
@@ -1434,11 +1434,11 @@
     <string name="pref_table_speak_row_column_numbers_summary">Tablo hücrelerinin satır ve sütun numaralarını söyler</string>
     <string name="title_pref_speak_notifications">Bildirimleri sesli olarak söyle</string>
     <string name="summary_pref_speak_notifications">Yeni bildirimleri geldiklerinde sesli okur. Gelen aramalar her zaman okunur.</string>
-    <string name="title_pref_notification_list">SandFly\'ın bildirim listesini kullan</string>
+    <string name="title_pref_notification_list">Access Tech Screen Reader\'ın bildirim listesini kullan</string>
     <string name="title_pref_notification_parts">Bildirim ayrıntıları</string>
     <string name="title_pref_play_installer">Google Play\'den yüklenmiş olarak görün</string>
-    <string name="summary_pref_play_installer">Diğer uygulamalara SandFly\'ın Google Play\'den yüklendiğini bildirir. Bazı bankacılık uygulamaları gibi bazı uygulamalar, başka bir kaynaktan yüklenen erişilebilirlik hizmetlerini kapatır. Shizuku gerektirir ve yalnızca uygulamalara SandFly\'ın kaynağı hakkında verilen bilgiyi değiştirir.</string>
-    <string name="summary_pref_play_installer_pending">Açık, ancak Google Play henüz yükleyici olarak kaydedilmedi. SandFly, Shizuku mevcut olduğunda bunu ayarlar.</string>
+    <string name="summary_pref_play_installer">Diğer uygulamalara Access Tech Screen Reader\'ın Google Play\'den yüklendiğini bildirir. Bazı bankacılık uygulamaları gibi bazı uygulamalar, başka bir kaynaktan yüklenen erişilebilirlik hizmetlerini kapatır. Shizuku gerektirir ve yalnızca uygulamalara Access Tech Screen Reader\'ın kaynağı hakkında verilen bilgiyi değiştirir.</string>
+    <string name="summary_pref_play_installer_pending">Açık, ancak Google Play henüz yükleyici olarak kaydedilmedi. Access Tech Screen Reader, Shizuku mevcut olduğunda bunu ayarlar.</string>
     <string name="notification_part_title">Başlık</string>
     <string name="notification_part_text">Metin</string>
     <string name="notification_part_app">Uygulama adı</string>
@@ -1464,7 +1464,7 @@
         <item quantity="one">%d bildirim</item>
         <item quantity="other">%d bildirim</item>
     </plurals>
-    <string name="title_pref_quick_settings">SandFly\'ın hızlı ayarlarını kullan</string>
+    <string name="title_pref_quick_settings">Access Tech Screen Reader\'ın hızlı ayarlarını kullan</string>
     <string name="title_pref_quick_settings_items">Hızlı ayarlar paneli</string>
     <string name="quick_settings_title">Hızlı ayarlar</string>
     <string name="quick_settings_wifi">Wi-Fi</string>
@@ -1550,7 +1550,7 @@
     <string name="edge_gestures_title">Kenarlar</string>
     <string name="title_pref_vibration_strength">Titreşim gücü</string>
     <string name="title_pref_audio_output_device">Ses çıkış cihazı</string>
-    <string name="dialog_title_audio_output_device">SandFly sesinin nerede çalınacağını seçin</string>
+    <string name="dialog_title_audio_output_device">Access Tech Screen Reader sesinin nerede çalınacağını seçin</string>
     <string name="value_audio_output_device_default">Sistem varsayılanı</string>
     <string name="value_audio_output_device_speaker">Telefon hoparlörü</string>
     <string name="value_audio_output_device_bluetooth_or_wired">Bağlı Bluetooth veya kablolu cihaz</string>
@@ -1562,9 +1562,9 @@
     <string name="value_audio_output_device_usb_device">USB ses cihazı</string>
     <string name="summary_pref_speaker_devices_none">Yok</string>
     <string name="summary_pref_speaker_devices_no_devices">Henüz Bluetooth veya kablolu cihaz bağlı değil</string>
-    <string name="pref_reduce_window_delay_summary">SandFly animasyonlar kapalıyken yeni ekranları daha hızlı okur. Bu, telefonun tamamı için animasyonları kapatır.</string>
+    <string name="pref_reduce_window_delay_summary">Access Tech Screen Reader animasyonlar kapalıyken yeni ekranları daha hızlı okur. Bu, telefonun tamamı için animasyonları kapatır.</string>
     <string name="dialog_message_detailed_ai_description">Seçilen görseller açıklanmak üzere Google\'ın Gemini API\'sine gönderilir. Cihaz içi yapay zeka açıkken bunun yerine bu telefonda açıklanır ve gönderilmez.\n\nÜcretsiz bir API anahtarıyla Google aldıklarını saklayabilir, ürünlerini geliştirmek için kullanabilir ve insanlara inceletebilir. Üretken yapay zeka deneysel olduğundan hata yapacaktır. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> geçerlidir.</string>
-    <string name="dialog_message_detailed_ai_promotion">Ayrıntılı görsel açıklamaları üretken yapay zeka ile oluşturulur. Seçilen görseller açıklanmak üzere Google\'ın Gemini API\'sine gönderilir. Cihaz içi yapay zeka açıkken bunun yerine bu telefonda açıklanır ve gönderilmez.\n\nÜcretsiz bir API anahtarıyla Google aldıklarını saklayabilir, ürünlerini geliştirmek için kullanabilir ve insanlara inceletebilir. Üretken yapay zeka deneysel olduğundan hata yapacaktır. Ayrıntılı görsel açıklamalarını istediğiniz zaman SandFly ayarlarından kapatabilirsiniz.\n\n<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> geçerlidir.</string>
+    <string name="dialog_message_detailed_ai_promotion">Ayrıntılı görsel açıklamaları üretken yapay zeka ile oluşturulur. Seçilen görseller açıklanmak üzere Google\'ın Gemini API\'sine gönderilir. Cihaz içi yapay zeka açıkken bunun yerine bu telefonda açıklanır ve gönderilmez.\n\nÜcretsiz bir API anahtarıyla Google aldıklarını saklayabilir, ürünlerini geliştirmek için kullanabilir ve insanlara inceletebilir. Üretken yapay zeka deneysel olduğundan hata yapacaktır. Ayrıntılı görsel açıklamalarını istediğiniz zaman Access Tech Screen Reader ayarlarından kapatabilirsiniz.\n\n<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> geçerlidir.</string>
     <string name="dialog_message_screen_overview_promotion">Ekranın bir ekran görüntüsü açıklanmak üzere Google\'ın Gemini API\'sine gönderilir ve bu birkaç saniye sürer. Cihaz içi yapay zeka açıkken bunun yerine bu telefonda açıklanır ve gönderilmez.\n\nÜcretsiz bir API anahtarıyla Google aldıklarını saklayabilir, ürünlerini geliştirmek için kullanabilir ve insanlara inceletebilir. Üretken yapay zeka deneysel olduğundan hata yapacaktır. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> geçerlidir.</string>
     <string name="shortcut_title_open_app">Uygulamayı aç</string>
     <string name="shortcut_open_app"><xliff:g id="app_name" example="Gmail">%1$s</xliff:g> uygulamasını aç</string>
@@ -1587,7 +1587,7 @@
     <string name="handwriting_download_failed">El yazısı tanıma indirilemedi. İnternet bağlantısını kontrol edin.</string>
     <string name="handwriting_unsupported_language">El yazısı tanıma bu dilde kullanılamıyor</string>
     <string name="title_pref_handwriting_keyboard">El yazısı klavyesi</string>
-    <string name="summary_pref_handwriting_keyboard">Android klavye ayarlarında SandFly el yazısını açın</string>
+    <string name="summary_pref_handwriting_keyboard">Android klavye ayarlarında Access Tech Screen Reader el yazısını açın</string>
     <string name="title_pref_handwriting_wait">Yazdıktan sonra bekleme süresi</string>
     <string name="value_handwriting_wait_200">0,2 saniye</string>
     <string name="value_handwriting_wait_300">0,3 saniye</string>
@@ -1596,7 +1596,7 @@
     <string name="value_handwriting_wait_600">0,6 saniye</string>
     <string name="value_handwriting_wait_800">0,8 saniye</string>
     <string name="value_handwriting_wait_1000">1 saniye</string>
-    <string name="handwriting_keyboard_name">SandFly el yazısı</string>
+    <string name="handwriting_keyboard_name">Access Tech Screen Reader el yazısı</string>
     <string name="handwriting_space">Boşluk</string>
     <string name="handwriting_new_line">Yeni satır</string>
     <string name="handwriting_tutorial_intro">El yazısı klavyesi eğitimi. Tek parmağınızla ekranın herhangi bir yerine yazın. Bir an durduğunuzda yazdıklarınız girilir. Eğitimi sonlandırmak için üç parmağınızla aşağı kaydırın.</string>
@@ -1676,7 +1676,7 @@
     <string name="value_rotor_step_45">45 derece</string>
     <string name="value_rotor_step_60">60 derece</string>
     <string name="title_pref_low_latency_audio">Düşük gecikmeli ses</string>
-    <string name="summary_pref_low_latency_audio">SandFly\'ın seslerini ve konuşmasını telefonun en hızlı ses yolundan çalar, böylece onları daha erken duyarsınız. Konuşma veya sesler kesilirse ya da yanlış duyulursa kapatın.</string>
+    <string name="summary_pref_low_latency_audio">Access Tech Screen Reader\'ın seslerini ve konuşmasını telefonun en hızlı ses yolundan çalar, böylece onları daha erken duyarsınız. Konuşma veya sesler kesilirse ya da yanlış duyulursa kapatın.</string>
     <string name="value_focus_delay_150ms_default">0,15 saniye (varsayılan)</string>
     <string name="value_focus_delay_10ms_no_delay">Gecikme yok (0,01 saniye)</string>
     <string name="value_focus_delay_25ms">0,025 saniye</string>
@@ -1692,12 +1692,12 @@
     <string name="title_pref_wrap_around">Başa dön</string>
     <string name="summary_pref_wrap_around">Son öğeyi geçmek ilk öğeye, ilk öğeyi geçmek ise son öğeye gider. Kapalıyken bunun yerine sonunda bir ses çalınır.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Takılan dokunarak keşfetmeyi düzelt</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP izni olmadan, SandFly yalnızca dokunarak keşfetmenin takılıp kalabileceğini söyleyebilir. Düzeltmesine izin vermek için şunu çalıştırın: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP izni olmadan, Access Tech Screen Reader yalnızca dokunarak keşfetmenin takılıp kalabileceğini söyleyebilir. Düzeltmesine izin vermek için şunu çalıştırın: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Dokunarak keşfetmeyi düzeltme</string>
     <string name="stuck_touch_exploration_fixed">Dokunarak keşfetme düzeltildi</string>
     <string name="stuck_touch_exploration_not_fixed">Dokunarak keşfetme hâlâ takılıp kalıyor. Sorunu düzeltmek için telefonu yeniden başlatın.</string>
     <string name="stuck_touch_exploration_restart">Dokunarak keşfetme işlemi sıkışmış olabilir. Sorunu düzeltmek için telefonu yeniden başlatın.</string>
-    <string name="stuck_touch_exploration_grant_dump">Dokunarak keşfetme işlemi sıkışmış olabilir. Sorunu düzeltmek için telefonu yeniden başlatın veya düzeltebilmesi için SandFly\'ye ADB ile DUMP iznini verin.</string>
+    <string name="stuck_touch_exploration_grant_dump">Dokunarak keşfetme işlemi sıkışmış olabilir. Sorunu düzeltmek için telefonu yeniden başlatın veya düzeltebilmesi için Access Tech Screen Reader\'ye ADB ile DUMP iznini verin.</string>
     <string name="title_pref_window_names">Pencere adları</string>
     <string name="window_names_always">Her zaman</string>
     <string name="window_names_until_first_item">Her zaman, ilk öğede kesilir</string>
@@ -1746,7 +1746,7 @@
     <string name="template_list_position">Konum <xliff:g id="position" example="2">%1$d</xliff:g> / <xliff:g id="count" example="3">%2$d</xliff:g></string>
     <string name="template_item_details_order_picked_up"><xliff:g id="detail" example="Name">%1$s</xliff:g> alındı. <xliff:g id="position" example="Position 1 of 3">%2$s</xliff:g></string>
     <string name="template_item_details_order_dropped"><xliff:g id="detail" example="Name">%1$s</xliff:g> bırakıldı. <xliff:g id="position" example="Position 2 of 3">%2$s</xliff:g></string>
-    <string name="item_details_order_footer">SandFly bir öğenin ayrıntılarını bu sırayla söyler. Sırayı değiştirmek için bir ayrıntıya dokunup basılı tutun, ardından yukarı veya aşağı sürükleyin. SandFly açıkken iki kez dokunup basılı tutun, ardından sürükleyin. Yukarı taşı ve Aşağı taşı işlemlerini de kullanabilirsiniz.</string>
+    <string name="item_details_order_footer">Access Tech Screen Reader bir öğenin ayrıntılarını bu sırayla söyler. Sırayı değiştirmek için bir ayrıntıya dokunup basılı tutun, ardından yukarı veya aşağı sürükleyin. Access Tech Screen Reader açıkken iki kez dokunup basılı tutun, ardından sürükleyin. Yukarı taşı ve Aşağı taşı işlemlerini de kullanabilirsiniz.</string>
     <string name="title_pref_speak_items_before_scroll">Öğeleri görünüme kaydırılmadan önce söyle</string>
     <string name="gemini_error_api_key">Gemini API anahtarını kabul etmedi. Yapay zeka hizmetleri ayarlarındaki anahtarı kontrol edin.</string>
     <string name="gemini_error_quota">Gemini API anahtarınızın kullanım sınırına ulaşıldı. Daha sonra tekrar deneyin.</string>
@@ -1786,7 +1786,7 @@
     <string name="settings_export_done">Ayarlar dışa aktarıldı. API anahtarları dahil değildir</string>
     <string name="settings_export_failed">Ayarlar dışa aktarılamadı</string>
     <string name="settings_import_done">Ayarlar içe aktarıldı</string>
-    <string name="settings_import_failed">Bu dosya bir SandFly veya Backtalk ayar dosyası değil ya da okunamıyor</string>
+    <string name="settings_import_failed">Bu dosya bir Access Tech Screen Reader veya Backtalk ayar dosyası değil ya da okunamıyor</string>
     <string name="sound_mode_needs_access">Sessiz modunu açıp kapatmak için Rahatsız Etmeyin erişimine izin verin.</string>
     <string name="keycombo_menu_category_arrow_key_nav">Ok tuşlarıyla gezinme</string>
     <string name="arrow_key_nav_toggle">Ok tuşlarıyla gezinmeyi aç veya kapat</string>
@@ -1812,13 +1812,13 @@
     </string-array>
     <string name="title_pref_dictation_auto_stop">Sessizlikten sonra otomatik durdur</string>
     <string name="dictation_ai_same">Yapay zeka hizmetleri ile aynı</string>
-    <string name="navigation_settings_link">SandFly ayarları &gt; Gezinme</string>
-    <string name="navigation_settings_link_tts">SandFly ayarları, ardından Gezinme</string>
+    <string name="navigation_settings_link">Access Tech Screen Reader ayarları &gt; Gezinme</string>
+    <string name="navigation_settings_link_tts">Access Tech Screen Reader ayarları, ardından Gezinme</string>
     <string name="shortcut_reserved_for_vibration_watch">Hareketler bölümünde Vibration Watch için ayrıldı</string>
-    <string name="speech_control_ask_text">Metni SandFly sesinizle söyleyebilir. Bunu Ayarlar, Konuşma, Diğer uygulamaların konuşmasına izin ver bölümünden değiştirebilirsiniz.</string>
-    <string name="sandfly_exit_watermark_text_no_menu_gesture">SandFly açık. Kapatmak için iki parmağınızı ekranda 5 saniye basılı tutun. Bu mesajın artık gösterilmemesi için SandFly ayarları &gt; Duraklatma ve kapatma &gt; SandFly\'i kapatma talimatlarını göster seçeneğini kapatın.</string>
-    <string name="tutorial_link">SandFly ayarları &gt; Yardım ve geri bildirim &gt; SandFly eğitimi</string>
-    <string name="tutorial_link_tts">SandFly ayarları, ardından Yardım ve geri bildirim, ardından SandFly eğitimi</string>
+    <string name="speech_control_ask_text">Metni Access Tech Screen Reader sesinizle söyleyebilir. Bunu Ayarlar, Konuşma, Diğer uygulamaların konuşmasına izin ver bölümünden değiştirebilirsiniz.</string>
+    <string name="sandfly_exit_watermark_text_no_menu_gesture">Access Tech Screen Reader açık. Kapatmak için iki parmağınızı ekranda 5 saniye basılı tutun. Bu mesajın artık gösterilmemesi için Access Tech Screen Reader ayarları &gt; Duraklatma ve kapatma &gt; Access Tech Screen Reader\'i kapatma talimatlarını göster seçeneğini kapatın.</string>
+    <string name="tutorial_link">Access Tech Screen Reader ayarları &gt; Yardım ve geri bildirim &gt; Access Tech Screen Reader eğitimi</string>
+    <string name="tutorial_link_tts">Access Tech Screen Reader ayarları, ardından Yardım ve geri bildirim, ardından Access Tech Screen Reader eğitimi</string>
   <string name="shortcut_add_to_clipboard">Panoya ekle</string>
   <string name="title_clipboard_history">Pano geçmişi</string>
   <string name="clipboard_history_empty">Hiçbir şey kopyalanmadı</string>
@@ -1845,10 +1845,10 @@
   <string name="keycombo_delete_keymap_title"><xliff:g id="keymap_name" example="Custom">%1$s</xliff:g> silinsin mi?</string>
   <string name="keycombo_delete_keymap_button">Sil</string>
   <string name="keycombo_assign_dialog_custom_keymap_instruction">Yeni kısayolun tuşlarına basın.</string>
-    <string name="title_pref_sandfly_wallpaper">SandFly\'ı duvar kağıdı olarak kullan</string>
-    <string name="summary_pref_sandfly_wallpaper_set">SandFly duvar kağıdı olarak ayarlı</string>
+    <string name="title_pref_sandfly_wallpaper">Access Tech Screen Reader\'ı duvar kağıdı olarak kullan</string>
+    <string name="summary_pref_sandfly_wallpaper_set">Access Tech Screen Reader duvar kağıdı olarak ayarlı</string>
     <string name="title_pref_wallpaper_image">Duvar kağıdı resmi</string>
-    <string name="sandfly_wallpaper_description">Pil tasarrufu arka plan uygulamalarını durduran telefonlarda SandFly\'ın çalışmaya devam etmesini sağlar.</string>
+    <string name="sandfly_wallpaper_description">Pil tasarrufu arka plan uygulamalarını durduran telefonlarda Access Tech Screen Reader\'ın çalışmaya devam etmesini sağlar.</string>
     <string name="wallpaper_image_set">Duvar kağıdı resmi ayarlandı</string>
     <string name="wallpaper_image_failed">Bu resim kullanılamıyor</string>
     <string name="title_pref_swipe_hold_time">Kaydırmadan sonra basılı tutma süresi</string>
@@ -1954,10 +1954,10 @@
     <string name="title_pref_announce_full_charge">Tam şarjı bildir</string>
     <string name="battery_fully_charged">Pil tamamen şarj oldu</string>
     <string name="speech_control_locked_app"><xliff:g id="app" example="Tasker">%1$s</xliff:g>, cihaz kilitliyken</string>
-    <string name="speech_control_ask_locked_title"><xliff:g id="app" example="Tasker">%1$s</xliff:g> uygulamasının cihaz kilitliyken SandFly üzerinden konuşmasına izin verilsin mi?</string>
-    <string name="speech_control_ask_locked_text">Uygulama, cihaz kilitliyken metni SandFly sesinizle söyleyebilir. İzin vermek için cihazın kilidinin açık olması gerekir. Bunu Ayarlar, Konuşma, Diğer uygulamaların konuşmasına izin ver bölümünden değiştirebilirsiniz.</string>
-    <string name="permission_speak_when_locked_label">cihaz kilitliyken SandFly üzerinden konuşma</string>
-    <string name="permission_speak_when_locked_description">Uygulamanın, cihaz kilitliyken metni SandFly sesinizle söylemek için izin istemesine olanak tanır. SandFly buna izin vermeden önce size ayrıca sorar.</string>
+    <string name="speech_control_ask_locked_title"><xliff:g id="app" example="Tasker">%1$s</xliff:g> uygulamasının cihaz kilitliyken Access Tech Screen Reader üzerinden konuşmasına izin verilsin mi?</string>
+    <string name="speech_control_ask_locked_text">Uygulama, cihaz kilitliyken metni Access Tech Screen Reader sesinizle söyleyebilir. İzin vermek için cihazın kilidinin açık olması gerekir. Bunu Ayarlar, Konuşma, Diğer uygulamaların konuşmasına izin ver bölümünden değiştirebilirsiniz.</string>
+    <string name="permission_speak_when_locked_label">cihaz kilitliyken Access Tech Screen Reader üzerinden konuşma</string>
+    <string name="permission_speak_when_locked_description">Uygulamanın, cihaz kilitliyken metni Access Tech Screen Reader sesinizle söylemek için izin istemesine olanak tanır. Access Tech Screen Reader buna izin vermeden önce size ayrıca sorar.</string>
     <string name="title_pref_category_back_tap">Arkaya dokunma</string>
     <string name="title_pref_keep_speech_off_casts">Yayın sırasında konuşmayı telefonda tut</string>
     <string name="title_pref_app_shortcuts">Uygulama kısayolları</string>
@@ -2021,7 +2021,7 @@
     <string name="pref_speak_grid_positions_title">Tablo ve ızgara bilgilerini seslendir</string>
     <string name="pref_speak_role_without_pause_title">Öğe türünü duraksamadan seslendir</string>
     <string name="title_pref_speak_actions_available">İşlemler kullanılabilir ifadesini sesli oku</string>
-    <string name="title_pref_overview">SandFly genel bakışını kullan</string>
+    <string name="title_pref_overview">Access Tech Screen Reader genel bakışını kullan</string>
     <string name="title_pref_overview_newest_last">En son uygulama altta</string>
     <string name="title_pref_overview_columns">Sütunlar</string>
     <string name="overview_title">Genel Bakış</string>
@@ -2104,7 +2104,7 @@
     <string name="title_pref_phonetic_letters_review">İnceleme sırasında harfleri fonetik olarak söyle</string>
     <string name="title_pref_phonetic_letters_typing">Yazarken harfleri fonetik olarak söyle</string>
     <string name="overview_shizuku_not_running">Shizuku çalışmıyor</string>
-    <string name="overview_shizuku_not_allowed">Shizuku, SandFly\'ye izin vermiyor</string>
+    <string name="overview_shizuku_not_allowed">Shizuku, Access Tech Screen Reader\'ye izin vermiyor</string>
     <string name="stream_volume_needs_access">Bu ses düzeyini değiştirmek için Rahatsız Etmeyin erişimine izin verin.</string>
     <string name="corner_gestures_title">Köşeler</string>
     <string name="shortcut_move_to_item_below">Alttaki öğeye git</string>
@@ -2168,7 +2168,7 @@
     <item>@string/text_entity_phone</item>
     <item>@string/text_entity_code</item>
   </string-array>
-    <string name="value_keep_models_until_stopped">SandFly durana kadar</string>
+    <string name="value_keep_models_until_stopped">Access Tech Screen Reader durana kadar</string>
     <string name="title_pref_model_download_server">Model indirme sunucusu</string>
     <string name="title_pref_settings_profiles">Ayar profilleri</string>
     <string name="title_pref_new_settings_profile">Yeni ayar profili</string>
@@ -2237,8 +2237,8 @@
     <string name="screen_on_low_battery_20" formatted="false">Yüzde 20\'nin altında</string>
     <string name="screen_on_low_battery_30" formatted="false">Yüzde 30\'un altında</string>
     <string name="screen_on_low_battery_50" formatted="false">Yüzde 50\'nin altında</string>
-    <string name="permission_direct_touch_label">SandFly\'ın uygulamaya doğrudan dokunuş verdiği yerleri seçme</string>
-    <string name="permission_direct_touch_description">Uygulamanın, ön plandayken ekranının bölümleri için SandFly doğrudan dokunuşunu açıp kapatmasına izin verir. Uygulama için doğrudan dokunuşu SandFly ayarlarından kapatabilirsiniz.</string>
+    <string name="permission_direct_touch_label">Access Tech Screen Reader\'ın uygulamaya doğrudan dokunuş verdiği yerleri seçme</string>
+    <string name="permission_direct_touch_description">Uygulamanın, ön plandayken ekranının bölümleri için Access Tech Screen Reader doğrudan dokunuşunu açıp kapatmasına izin verir. Uygulama için doğrudan dokunuşu Access Tech Screen Reader ayarlarından kapatabilirsiniz.</string>
     <string name="punctuation_none">Hiçbiri</string>
     <string name="title_pref_punctuation_none_keep_meaning">Anlamı değiştiren sembolleri söyle</string>
     <string name="title_pref_version_history">Sürüm geçmişi</string>
@@ -2725,7 +2725,7 @@
     <string name="title_pref_wrap_around_reading_controls">Okuma kontrollerinde başa dön</string>
     <string name="title_pref_leave_system_bars">Durum çubuğundan ve gezinme çubuğundan diğer pencerelere geç</string>
     <string name="title_pref_volume_change_silent_while_speaking">Konuşurken konuşma ses düzeyini sessizce değiştir</string>
-    <string name="title_pref_volume_keys_take_all">Tüm ses tuşu basışlarını SandFly işler</string>
+    <string name="title_pref_volume_keys_take_all">Tüm ses tuşu basışlarını Access Tech Screen Reader işler</string>
     <string name="title_pref_volume_keys_hide_panel">Ses düzeyi panelini gizle</string>
     <string name="title_pref_volume_keys_screen_off">Ekran kapalıyken ses tuşu kısayolları</string>
     <string name="title_pref_volume_up_press">Sesi açma tuşuna basma</string>
@@ -2796,7 +2796,7 @@
     <string name="touch_hold_unavailable">Kullanılamıyor</string>
     <string name="touch_hold_no_focus">Odakta öğe yok</string>
     <string name="title_pref_speak_password_characters">Şifre karakterlerini seslendir</string>
-    <string name="summary_pref_speak_password_characters">SandFly klavyesiyle şifre alanlarında yazılan, silinen ve imlecin üzerinden geçtiği karakterleri seslendirir</string>
+    <string name="summary_pref_speak_password_characters">Access Tech Screen Reader klavyesiyle şifre alanlarında yazılan, silinen ve imlecin üzerinden geçtiği karakterleri seslendirir</string>
     <string name="shortcut_spell_password_field">Şifre alanını harf harf oku</string>
     <string name="sandfly_keyboard_password_character"><xliff:g id="position" example="2">%1$d</xliff:g> <xliff:g id="character" example="capital B">%2$s</xliff:g></string>
     <string name="sandfly_keyboard_not_password_field">Şifre alanı değil</string>
@@ -2831,7 +2831,7 @@
     <string name="shortcut_title_app_tiles">Uygulama kutucukları</string>
     <string name="shortcut_title_system_tiles">Sistem kutucukları</string>
     <string name="app_shortcut_needs_shizuku">Uygulama kısayolu için adb veya kablosuz hata ayıklama ile başlatılmış Shizuku gerekir</string>
-    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g>, desteği sonlandırılmış SandFly API adlarını kullanıyor</string>
+    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g>, desteği sonlandırılmış Access Tech Screen Reader API adlarını kullanıyor</string>
     <string name="deprecated_api_replace"><xliff:g id="deprecated_name" example="fyi.quin.backtalk.action.SPEAK">%1$s</xliff:g> yerine <xliff:g id="name" example="io.github.aaron_gh.sandfly.action.SPEAK">%2$s</xliff:g> kullanın.</string>
   <string name="value_focus_delay_500ms">0,5 saniye</string>
   <string name="value_focus_delay_750ms">0,75 saniye</string>
@@ -2873,7 +2873,7 @@
     <string name="announce_caller_once">Bir kez</string>
     <string name="announce_caller_repeat">Çalarken tekrarla</string>
     <string name="title_pref_command_feedback_voice">Komut geri bildirimi ve metin düzenleme için ses</string>
-    <string name="title_pref_command_feedback_over_speech">Komut geri bildirimini SandFly\'ın konuşmasının üzerine oku</string>
+    <string name="title_pref_command_feedback_over_speech">Komut geri bildirimini Access Tech Screen Reader\'ın konuşmasının üzerine oku</string>
     <string name="title_pref_item_types_spoken">Sesli okunacak öğe türleri</string>
     <string name="item_type_link">Bağlantı</string>
     <string name="item_type_tab">Sekme</string>
@@ -2975,7 +2975,7 @@
     <string name="title_pref_voice_phrases_not_understood">Anlaşılmayan ifadeleri kaydet</string>
     <string name="voice_phrases_not_understood_listed">Anlaşılmayan ifadeler listesine eklendi.</string>
     <string name="title_pref_popup_voice">Açılır mesajlar için ses</string>
-    <string name="title_pref_popup_over_speech">Açılır mesajları SandFly\'ın konuşmasının üzerine oku</string>
+    <string name="title_pref_popup_over_speech">Açılır mesajları Access Tech Screen Reader\'ın konuşmasının üzerine oku</string>
     <string name="title_pref_popup_queue">Açılır mesajları sıraya al</string>
     <string name="announce_caller_twice">İki kez</string>
     <string name="announce_caller_three_times">Üç kez</string>
@@ -2998,7 +2998,7 @@
     <string name="title_pref_edge_menu_bottom_switch">Alt kenarı menü olarak kullan</string>
     <string name="edge_submenu_on_top_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, üst kenar</string>
     <string name="edge_submenu_on_bottom_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, alt kenar</string>
-    <string name="summary_pref_play_installer_not_recorded">Açık, ancak SandFly kendini Shizuku ile yeniden yüklediğinde Android, Google Play\'i yükleyici olarak kaydetmedi.</string>
+    <string name="summary_pref_play_installer_not_recorded">Açık, ancak Access Tech Screen Reader kendini Shizuku ile yeniden yüklediğinde Android, Google Play\'i yükleyici olarak kaydetmedi.</string>
     <string name="title_add_last_spoken_phrase_to_clipboard">Son söylenen ifadeyi panoya ekle</string>
     <string name="shortcut_copy_to_start_of_document">Belgenin başına kadar kopyala</string>
     <string name="shortcut_copy_to_end_of_document">Belgenin sonuna kadar kopyala</string>
@@ -3051,7 +3051,7 @@
   <string name="shortcut_zoom_in">Yakınlaştır</string>
   <string name="shortcut_zoom_out">Uzaklaştır</string>
   <string name="title_pref_reset_speech_settings">Konuşma ayarlarını sıfırla</string>
-  <string name="message_reset_speech_settings" formatted="false">Bu işlem konuşma hızını, perdesini ve ses düzeyini 100% olarak, kullanılan sesi ise SandFly varsayılanı olarak ayarlar.</string>
+  <string name="message_reset_speech_settings" formatted="false">Bu işlem konuşma hızını, perdesini ve ses düzeyini 100% olarak, kullanılan sesi ise Access Tech Screen Reader varsayılanı olarak ayarlar.</string>
   <string name="speech_settings_reset">Konuşma ayarları sıfırlandı</string>
   <string name="title_pref_keyboard_echo_voice">Klavye yankısı için ses</string>
   <string name="title_pref_double_tap_after_swipe">Kaydırmadan sonra iki kez dokunma</string>
@@ -3110,11 +3110,11 @@
     <string name="command_perform_gesture_timeout"><xliff:g id="seconds" example="10">%1$d</xliff:g> saniye içinde hareket yapılmadı</string>
     <string name="script_builder_recording_started">Kaydediliyor. Öğeye, ardından ondan sonraki her öğeye (örneğin menü girişlerine) basın, sonra “İşlem kaydediliyor” bildirimini açın.</string>
     <string name="script_builder_recording_unnamed">Kimliği veya etiketi olmayan öğelere basmalar kaydedilmedi.</string>
-    <string name="hide_screen_turned_off_after_stop">Ekranı gizle kapalı. SandFly, ekran gizlendikten hemen sonra kapatıldı.</string>
+    <string name="hide_screen_turned_off_after_stop">Ekranı gizle kapalı. Access Tech Screen Reader, ekran gizlendikten hemen sonra kapatıldı.</string>
     <string name="title_pref_window_names_on_app_change">Pencere adları yalnızca uygulama değiştiğinde</string>
     <string name="directory_rights_message">Yalnızca dağıtma hakkına sahip olduğunuz içeriği karşıya yükleyin: kendi yaptığınız veya paylaşma izniniz olan içerik. Bu, yüklemedeki kod ve sesler gibi her şey için geçerlidir.</string>
     <string name="directory_rights_agree">Kabul et ve karşıya yükle</string>
-    <string name="directory_version_removed"><xliff:g id="version" example="1.2">%1$s</xliff:g> sürümü SandFly tarafından kaldırıldı: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
+    <string name="directory_version_removed"><xliff:g id="version" example="1.2">%1$s</xliff:g> sürümü Access Tech Screen Reader tarafından kaldırıldı: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Braille girişi</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Braille tuşlarına basma</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Braille tuşları</string>
@@ -3152,7 +3152,7 @@
     <string name="directory_no_reviews">Değerlendirme yok</string>
     <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
     <string name="directory_review_edited">düzenlendi: <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">SandFly tarafından kaldırıldı: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
+    <string name="directory_review_removed_reason">Access Tech Screen Reader tarafından kaldırıldı: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_reason">Neden: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_yours">Değerlendirmeniz</string>
     <string name="directory_review_write">Değerlendirme yaz</string>
@@ -3170,7 +3170,7 @@
     <string name="directory_respond">Yanıtla</string>
     <string name="directory_review_revisions">Değerlendirme sürümleri</string>
     <string name="directory_response_revisions">Yanıt sürümleri</string>
-    <string name="directory_review_edited_by_sandfly">SandFly tarafından düzenlendi</string>
+    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader tarafından düzenlendi</string>
     <string name="directory_review_edit">Değerlendirmeyi düzenle</string>
     <string name="directory_review_delete">Değerlendirmeyi sil</string>
     <string name="directory_response_edit">Yanıtı düzenle</string>
@@ -3181,19 +3181,19 @@
     <string name="directory_notification_unread">Okunmadı</string>
     <string name="directory_notification_review_new">Yeni değerlendirme: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_review_edited">Değerlendirme düzenlendi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">SandFly değerlendirmenizi sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">SandFly değerlendirmenizi geri yükledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">SandFly değerlendirmenizi düzenledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">SandFly değerlendirmenizin önceki bir sürümünü sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_deleted">Access Tech Screen Reader değerlendirmenizi sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_restored">Access Tech Screen Reader değerlendirmenizi geri yükledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_support_edited">Access Tech Screen Reader değerlendirmenizi düzenledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader değerlendirmenizin önceki bir sürümünü sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_new">Değerlendirmenize yanıt: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_edited">Değerlendirmenize verilen yanıt düzenlendi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">SandFly bir değerlendirmeye verdiğiniz yanıtı sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">SandFly bir değerlendirmeye verdiğiniz yanıtı geri yükledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">SandFly bir değerlendirmeye verdiğiniz yanıtı düzenledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">SandFly bir değerlendirmeye verdiğiniz yanıtın önceki bir sürümünü sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_deleted">Access Tech Screen Reader bir değerlendirmeye verdiğiniz yanıtı sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_restored">Access Tech Screen Reader bir değerlendirmeye verdiğiniz yanıtı geri yükledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_support_edited">Access Tech Screen Reader bir değerlendirmeye verdiğiniz yanıtı düzenledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader bir değerlendirmeye verdiğiniz yanıtın önceki bir sürümünü sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_review_error_own">Kendi yüklemeleriniz değerlendirilemez.</string>
     <string name="directory_review_error_owner">Yalnızca karşıya yükleyen kişi yanıt verebilir.</string>
-    <string name="directory_review_error_removed">SandFly bunu kaldırdı. Değiştirilemez.</string>
+    <string name="directory_review_error_removed">Access Tech Screen Reader bunu kaldırdı. Değiştirilemez.</string>
     <string name="directory_review_error_text">En fazla 2000 karakter.</string>
     <string name="directory_review_error_revisions">Çok fazla kez düzenlendi.</string>
     <string name="directory_review_error_not_found">Bulunamadı. Silinmiş olabilir.</string>
@@ -3227,7 +3227,7 @@
     <string name="item_detail_description">Açıklama</string>
     <string name="shortcut_toggle_explore_by_touch">Dokunarak keşfetmeyi aç veya kapat</string>
     <string name="explore_by_touch_now_on">Dokunarak keşfet açık</string>
-    <string name="explore_by_touch_now_off">Dokunarak keşfet kapalı. Açmak için bu komutu bir tuşla çalıştırın veya SandFly\'ı kapatıp yeniden açın.</string>
+    <string name="explore_by_touch_now_off">Dokunarak keşfet kapalı. Açmak için bu komutu bir tuşla çalıştırın veya Access Tech Screen Reader\'ı kapatıp yeniden açın.</string>
     <string name="live_recognition_torch">Fener</string>
     <string name="shortcut_list_gestures">Hareketleri listele</string>
     <string name="shortcut_list_app_gestures">Bu uygulamadaki hareketleri listele</string>
@@ -3248,11 +3248,11 @@
     <string name="directory_version">Sürüm <xliff:g id="version" example="2">%1$s</xliff:g></string>
     <string name="directory_installed_version">Sürüm <xliff:g id="version" example="2">%1$s</xliff:g>, yüklü</string>
     <string name="directory_update_available">Sürüm <xliff:g id="version" example="3">%1$s</xliff:g> mevcut, sürüm <xliff:g id="installed" example="2">%2$s</xliff:g> yüklü</string>
-    <string name="account_error_banned">Bu SandFly hesabı yasaklandı.</string>
-    <string name="account_title">SandFly hesabı</string>
+    <string name="account_error_banned">Bu Access Tech Screen Reader hesabı yasaklandı.</string>
+    <string name="account_title">Access Tech Screen Reader hesabı</string>
     <string name="account_not_signed_in">Oturum açılmadı</string>
     <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">SandFly hesabında oturum aç</string>
+    <string name="account_sign_in">Access Tech Screen Reader hesabında oturum aç</string>
     <string name="account_sign_in_message">Her oturum açışınızda bu adrese bir kod gönderilir. Adres başkalarına gösterilmez.</string>
     <string name="account_email">E-posta adresi</string>
     <string name="account_code">Kod</string>
@@ -3267,19 +3267,19 @@
     <string name="account_error_name">Ad 2 ile 40 karakter arasında olmalıdır.</string>
     <string name="account_error_unavailable">Oturum açma e-postaları şu anda gönderilemiyor. Daha sonra tekrar deneyin.</string>
     <string name="account_error_token">Oturum kapatıldı. Yeniden oturum açın.</string>
-    <string name="sandfly_directory">SandFly kataloğu</string>
-    <string name="script_from_directory">SandFly kataloğundan.</string>
-    <string name="directory_upload">SandFly kataloğuna yükle</string>
+    <string name="sandfly_directory">Access Tech Screen Reader kataloğu</string>
+    <string name="script_from_directory">Access Tech Screen Reader kataloğundan.</string>
+    <string name="directory_upload">Access Tech Screen Reader kataloğuna yükle</string>
     <string name="directory_uploading">Karşıya yükleniyor</string>
     <string name="directory_uploaded">Karşıya yüklendi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Yüklü kopyalar bu sürüme ancak SandFly onu imzaladıktan sonra otomatik olarak güncellenir.</string>
-    <string name="directory_theme_needs_version">SandFly kataloğuna yüklemeler için bir sürüm gerekir.</string>
+    <string name="directory_uploaded_script">Yüklü kopyalar bu sürüme ancak Access Tech Screen Reader onu imzaladıktan sonra otomatik olarak güncellenir.</string>
+    <string name="directory_theme_needs_version">Access Tech Screen Reader kataloğuna yüklemeler için bir sürüm gerekir.</string>
     <string name="sound_theme_version">Sürüm</string>
     <string name="sound_theme_set_version">Sürümü ayarla</string>
     <string name="sound_theme_version_value">Sürüm <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Bu hesap SandFly kataloğuna yükleme yapamaz.</string>
+    <string name="directory_error_banned">Bu hesap Access Tech Screen Reader kataloğuna yükleme yapamaz.</string>
     <string name="directory_error_taken">Başka bir hesap bu kimliğe sahip bir komut dosyası veya bu ada sahip bir tema yükledi.</string>
-    <string name="directory_error_removed">SandFly bu öğeyi katalogdan kaldırdı.</string>
+    <string name="directory_error_removed">Access Tech Screen Reader bu öğeyi katalogdan kaldırdı.</string>
     <string name="directory_error_version">Sürüm şundan yüksek olmalıdır: <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
     <string name="directory_error_duplicate">Katalogdaki şu öğeyle aynı: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>.</string>
     <string name="directory_error_large">Dosya çok büyük.</string>
@@ -3295,19 +3295,19 @@
     <string name="directory_install">Yükle</string>
     <string name="directory_report">Bildir</string>
     <string name="directory_report_title">Bildir: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">SandFly\'ın geliştiricisine gönderilir.</string>
+    <string name="directory_report_message">Access Tech Screen Reader\'ın geliştiricisine gönderilir.</string>
     <string name="directory_report_reason">Neden</string>
     <string name="directory_reported">Bildirim gönderildi</string>
     <string name="directory_no_uploads">Karşıya yükleme yok</string>
     <string name="directory_kind_script">Komut dosyası</string>
     <string name="directory_kind_theme">Ses teması</string>
-    <string name="directory_removed_by_sandfly">SandFly tarafından kaldırıldı</string>
+    <string name="directory_removed_by_sandfly">Access Tech Screen Reader tarafından kaldırıldı</string>
     <plurals name="directory_downloads">
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> indirme</item>
         <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> indirme</item>
     </plurals>
     <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> silinsin mi?</string>
-    <string name="directory_delete_message">SandFly kataloğundan kaldırılır. Yüklü kopyalar kalır.</string>
+    <string name="directory_delete_message">Access Tech Screen Reader kataloğundan kaldırılır. Yüklü kopyalar kalır.</string>
     <string name="directory_delete">Sil</string>
     <string name="sound_themes_updates_category">Güncellemeler</string>
     <string name="sound_themes_auto_update">Ses temalarını otomatik olarak güncelle</string>
@@ -3318,12 +3318,12 @@
     <string name="sound_themes_up_to_date">Tüm ses temaları güncel</string>
     <string name="title_pref_resume_volume_key">Devam etmek için ses tuşu basışı</string>
     <string name="value_resume_volume_key_none">Yok</string>
-    <string name="message_resume_keyguard_key">Devam etmek için “SandFly duraklatıldı” bildirimine dokunun, <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> veya kilit ekranı görünecek şekilde telefonu kilitleyip uyandırın.</string>
-    <string name="message_resume_screen_on_key">Devam etmek için “SandFly duraklatıldı” bildirimine dokunun, <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> veya ekranı kapatıp yeniden açın.</string>
-    <string name="message_resume_manual_key">Devam etmek için “SandFly duraklatıldı” bildirimine dokunun veya <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
-    <string name="message_resume_keyguard_no_key">Devam etmek için “SandFly duraklatıldı” bildirimine dokunun veya kilit ekranı görünecek şekilde telefonu kilitleyip uyandırın.</string>
-    <string name="message_resume_screen_on_no_key">Devam etmek için “SandFly duraklatıldı” bildirimine dokunun veya ekranı kapatıp yeniden açın.</string>
-    <string name="message_resume_manual_no_key">Devam etmek için “SandFly duraklatıldı” bildirimine dokunun.</string>
+    <string name="message_resume_keyguard_key">Devam etmek için “Access Tech Screen Reader duraklatıldı” bildirimine dokunun, <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> veya kilit ekranı görünecek şekilde telefonu kilitleyip uyandırın.</string>
+    <string name="message_resume_screen_on_key">Devam etmek için “Access Tech Screen Reader duraklatıldı” bildirimine dokunun, <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> veya ekranı kapatıp yeniden açın.</string>
+    <string name="message_resume_manual_key">Devam etmek için “Access Tech Screen Reader duraklatıldı” bildirimine dokunun veya <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
+    <string name="message_resume_keyguard_no_key">Devam etmek için “Access Tech Screen Reader duraklatıldı” bildirimine dokunun veya kilit ekranı görünecek şekilde telefonu kilitleyip uyandırın.</string>
+    <string name="message_resume_screen_on_no_key">Devam etmek için “Access Tech Screen Reader duraklatıldı” bildirimine dokunun veya ekranı kapatıp yeniden açın.</string>
+    <string name="message_resume_manual_no_key">Devam etmek için “Access Tech Screen Reader duraklatıldı” bildirimine dokunun.</string>
     <string name="resume_press_volume_down_triple">ses kısma düğmesine hızlıca 3 kez basın</string>
     <string name="resume_press_volume_down_double">ses kısma düğmesine hızlıca 2 kez basın</string>
     <string name="resume_press_volume_down_long">ses kısma düğmesini basılı tutun</string>

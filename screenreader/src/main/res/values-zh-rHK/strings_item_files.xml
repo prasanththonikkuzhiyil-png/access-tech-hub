@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">按鍵對應配置</string>
     <string name="item_file_exported">已匯出</string>
     <string name="item_file_export_failed">無法匯出</string>
-    <string name="item_file_not_read">這不是 SandFly 項目檔案，或無法讀取</string>
+    <string name="item_file_not_read">這不是 Access Tech Screen Reader 項目檔案，或無法讀取</string>
     <string name="item_file_settings_file">這是設定檔案。請透過「備份與還原 > 匯入設定」匯入</string>
-    <string name="item_file_newer">此檔案來自較新版本的 SandFly</string>
+    <string name="item_file_newer">此檔案來自較新版本的 Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">未匯入任何內容</string>
     <string name="item_file_imported">已匯入<xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">已略過：</string>

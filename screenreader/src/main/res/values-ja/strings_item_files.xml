@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">キーマップ</string>
     <string name="item_file_exported">エクスポートしました</string>
     <string name="item_file_export_failed">エクスポートできませんでした</string>
-    <string name="item_file_not_read">このファイルは SandFly の項目ファイルではないか、読み取れませんでした</string>
+    <string name="item_file_not_read">このファイルは Access Tech Screen Reader の項目ファイルではないか、読み取れませんでした</string>
     <string name="item_file_settings_file">これは設定ファイルです。バックアップと復元 &gt; 設定のインポートでインポートしてください</string>
-    <string name="item_file_newer">このファイルは新しいバージョンの SandFly のものです</string>
+    <string name="item_file_newer">このファイルは新しいバージョンの Access Tech Screen Reader のものです</string>
     <string name="item_file_nothing_imported">インポートしたものはありません</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> をインポートしました</string>
     <string name="item_file_left_out">除外:</string>

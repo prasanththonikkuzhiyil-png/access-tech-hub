@@ -157,7 +157,9 @@ class ProblemReportFragment : SandFlyBaseFragment(R.xml.problem_report_preferenc
         description = description.text.orEmpty(),
         steps = steps.text,
         email = email.text?.trim(),
-        version = "SandFly ${BuildConfig.SANDFLY_VERSION}, build ${BuildConfig.COMMIT_COUNT}",
+        version =
+          "Access Tech Screen Reader ${BuildConfig.SANDFLY_VERSION}, " +
+            "build ${BuildConfig.COMMIT_COUNT}",
         device = if (device.isChecked) deviceInformation() else emptyList(),
         log = null,
       )

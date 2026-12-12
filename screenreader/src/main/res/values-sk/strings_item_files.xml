@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Klávesové mapy</string>
     <string name="item_file_exported">Exportované</string>
     <string name="item_file_export_failed">Export sa nepodaril</string>
-    <string name="item_file_not_read">Tento súbor nie je súbor položiek SandFly alebo sa nepodarilo prečítať</string>
+    <string name="item_file_not_read">Tento súbor nie je súbor položiek Access Tech Screen Reader alebo sa nepodarilo prečítať</string>
     <string name="item_file_settings_file">Toto je súbor nastavení. Importujte ho cez Zálohovanie a obnovenie &gt; Importovať nastavenia</string>
-    <string name="item_file_newer">Tento súbor pochádza z novšej verzie SandFly</string>
+    <string name="item_file_newer">Tento súbor pochádza z novšej verzie Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Nič sa neimportovalo</string>
     <string name="item_file_imported">Importované: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Vynechané:</string>

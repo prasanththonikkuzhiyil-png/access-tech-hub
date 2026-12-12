@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Mga keymap</string>
     <string name="item_file_exported">Na-export</string>
     <string name="item_file_export_failed">Hindi ma-export</string>
-    <string name="item_file_not_read">Hindi ito item file ng SandFly, o hindi ito mabasa</string>
+    <string name="item_file_not_read">Hindi ito item file ng Access Tech Screen Reader, o hindi ito mabasa</string>
     <string name="item_file_settings_file">Ito ay settings file. I-import ito gamit ang Pag-back up at pag-restore > I-import ang mga setting</string>
-    <string name="item_file_newer">Mula sa mas bagong bersyon ng SandFly ang file na ito</string>
+    <string name="item_file_newer">Mula sa mas bagong bersyon ng Access Tech Screen Reader ang file na ito</string>
     <string name="item_file_nothing_imported">Walang na-import</string>
     <string name="item_file_imported">Na-import: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Hindi isinama:</string>

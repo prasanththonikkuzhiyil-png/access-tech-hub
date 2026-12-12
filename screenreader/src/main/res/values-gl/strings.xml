@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="sandfly_service_description">Cando a función SandFly está activada, ofréceche comentarios de voz para que poidas usar o dispositivo sen mirar a pantalla. Esta función pode resultar útil para persoas cegas ou con pouca visión.\n\nPara desprazarte pola pantalla coa función SandFly:\n•  Pasa o dedo cara á dereita ou cara á esquerda para ir dun elemento a outro.\n•  Toca dúas veces un elemento para activalo.\n•  Arrastra dous dedos para desprazarte.\n\nPara desactivar a función SandFly:\n•  Toca o interruptor. Aparecerá un contorno. Toca dúas veces o interruptor.\n•  Na mensaxe de confirmación, toca Aceptar. A continuación, toca dúas veces Aceptar.</string>
-  <string name="sandfly_service_html_description"><![CDATA[Cando a función SandFly está activada, ofréceche comentarios de voz para que poidas usar o dispositivo sen mirar a pantalla. A función SandFly está deseñada para situacións nas que é difícil mirar a pantalla ou para persoas ás que lles custe vela.<br><br><b>Como se utiliza SandFly?</b><br>• Pasa o dedo cara á dereita ou cara á esquerda para ir dun elemento a outro.<br>• Toca dúas veces un elemento para activalo.<br>• Arrastra dous dedos para desprazarte.<br><b>Como se desactiva SandFly?</b><br>1. En Configuración, toca <b>Utilizar SandFly</b>. Aparecerá un recadro. Tócao dúas veces.<br>2. Na mensaxe de confirmación, toca <b>Deter</b>. Aparecerá un recadro. Tócao dúas veces.]]></string>
+  <string name="sandfly_service_description">Cando a función Access Tech Screen Reader está activada, ofréceche comentarios de voz para que poidas usar o dispositivo sen mirar a pantalla. Esta función pode resultar útil para persoas cegas ou con pouca visión.\n\nPara desprazarte pola pantalla coa función Access Tech Screen Reader:\n•  Pasa o dedo cara á dereita ou cara á esquerda para ir dun elemento a outro.\n•  Toca dúas veces un elemento para activalo.\n•  Arrastra dous dedos para desprazarte.\n\nPara desactivar a función Access Tech Screen Reader:\n•  Toca o interruptor. Aparecerá un contorno. Toca dúas veces o interruptor.\n•  Na mensaxe de confirmación, toca Aceptar. A continuación, toca dúas veces Aceptar.</string>
+  <string name="sandfly_service_html_description"><![CDATA[Cando a función Access Tech Screen Reader está activada, ofréceche comentarios de voz para que poidas usar o dispositivo sen mirar a pantalla. A función Access Tech Screen Reader está deseñada para situacións nas que é difícil mirar a pantalla ou para persoas ás que lles custe vela.<br><br><b>Como se utiliza Access Tech Screen Reader?</b><br>• Pasa o dedo cara á dereita ou cara á esquerda para ir dun elemento a outro.<br>• Toca dúas veces un elemento para activalo.<br>• Arrastra dous dedos para desprazarte.<br><b>Como se desactiva Access Tech Screen Reader?</b><br>1. En Configuración, toca <b>Utilizar Access Tech Screen Reader</b>. Aparecerá un recadro. Tócao dúas veces.<br>2. Na mensaxe de confirmación, toca <b>Deter</b>. Aparecerá un recadro. Tócao dúas veces.]]></string>
   <string name="sandfly_service_summary">Usa un lector de pantalla para oír os elementos lidos en alto</string>
-  <string name="sandfly_preferences_title">Configuración de SandFly</string>
+  <string name="sandfly_preferences_title">Configuración de Access Tech Screen Reader</string>
   <string name="tts_preferences_title">Conversión de texto a voz</string>
   <string name="language_options">Idiomas</string>
   <string name="spoken_language">Idioma falado</string>
@@ -13,7 +13,7 @@
   <string name="label_manager_summary_title">Xestionar etiquetas personalizadas</string>
   <string name="label_manager_package_title">Xestionar etiquetas para %1$s</string>
   <string name="manage_label">Xestionar etiqueta</string>
-  <string name="label_manager_no_packages_message">Agora mesmo non tes etiquetas personalizadas\n\n<b>Como se crea unha etiqueta personalizada?</b>\nAccede a unha imaxe que non estea etiquetada e engádelle unha etiqueta desde o menú de SandFly</string>
+  <string name="label_manager_no_packages_message">Agora mesmo non tes etiquetas personalizadas\n\n<b>Como se crea unha etiqueta personalizada?</b>\nAccede a unha imaxe que non estea etiquetada e engádelle unha etiqueta desde o menú de Access Tech Screen Reader</string>
   <string name="label_manager_timestamp_text">Última modificación: %1$s</string>
   <string name="search_mode_cancel">Busca cancelada.</string>
   <string name="notification_type_status_started">Comezou</string>
@@ -68,7 +68,7 @@
   <string name="summary_pref_allow_frequent_content_change_announcement">Inclúe notificacións ao descargar contido, seguir indicacións para chegar en coche e moito máis. Ao desactivar a opción de configuración, seguirás recibindo notificacións con menos frecuencia.</string>
   <string name="title_pref_explore_by_touch">Exploración táctil</string>
   <string name="title_pref_category_controls">Controis</string>
-  <string name="title_pref_category_reduce_latency_summary">Estas opcións de configuración fan que SandFly responda máis rápido despois de tocar a pantalla</string>
+  <string name="title_pref_category_reduce_latency_summary">Estas opcións de configuración fan que Access Tech Screen Reader responda máis rápido despois de tocar a pantalla</string>
   <string name="reset_latency_settings_title">Restablecer todas as opcións de configuración do retardo</string>
   <string name="title_pref_single_tap">Un só toque para activar</string>
   <string name="summary_pref_single_tap">Para activar un elemento enfocado, dá un toque. Así navegarás máis rápido que con dous toques.</string>
@@ -85,7 +85,7 @@
   <string name="title_pref_category_manage_focus_indicator">Indicador de enfoque</string>
   <string name="title_pref_category_manage_gestures">Xestos</string>
   <string name="title_pref_manage_labels">Etiquetas personalizadas</string>
-  <string name="title_pref_category_context_menu">Menú de SandFly</string>
+  <string name="title_pref_category_context_menu">Menú de Access Tech Screen Reader</string>
   <string name="title_pref_category_selector_menu">Controis de lectura</string>
   <string name="title_pref_category_navigation_menu">Editar opcións de navegación</string>
   <string name="title_pref_manage_keyboard_shortcuts">Atallos de teclado</string>
@@ -95,13 +95,13 @@
   <string name="title_pref_show_tos">Condicións de servizo</string>
   <string name="title_pref_show_privacy_policy">Política de privacidade</string>
   <string name="title_pref_category_fingerprint_touch_shortcuts">Xestos de impresión dixital</string>
-  <string name="title_pref_category_tutorial">Titorial de SandFly</string>
+  <string name="title_pref_category_tutorial">Titorial de Access Tech Screen Reader</string>
   <string name="title_pref_category_help_no_tutorial">Axuda</string>
   <string name="title_pref_advanced_settings">Configuración avanzada</string>
-  <string name="title_pref_show_exit_watermark">Mostrar instrucións para desactivar SandFly</string>
-  <string name="summary_pref_show_exit_watermark">Cando SandFly se activa, mostra como desactivalo</string>
-  <string name="sandfly_exit_watermark_text">A función SandFly está activada. Para desactivala, mantén premida a pantalla con dous dedos durante cinco segundos. Se non queres que se volva mostrar esta mensaxe, toca a pantalla con tres dedos para abrir o menú de SandFly.</string>
-  <string name="sandfly_exit_watermark_hint_text">Móstrase un báner que indica que a función SandFly está activada. Para desactivar SandFly, mantén premida a pantalla con dous dedos durante cinco segundos. Para quitar o báner, vai á configuración de SandFly.</string>
+  <string name="title_pref_show_exit_watermark">Mostrar instrucións para desactivar Access Tech Screen Reader</string>
+  <string name="summary_pref_show_exit_watermark">Cando Access Tech Screen Reader se activa, mostra como desactivalo</string>
+  <string name="sandfly_exit_watermark_text">A función Access Tech Screen Reader está activada. Para desactivala, mantén premida a pantalla con dous dedos durante cinco segundos. Se non queres que se volva mostrar esta mensaxe, toca a pantalla con tres dedos para abrir o menú de Access Tech Screen Reader.</string>
+  <string name="sandfly_exit_watermark_hint_text">Móstrase un báner que indica que a función Access Tech Screen Reader está activada. Para desactivar Access Tech Screen Reader, mantén premida a pantalla con dous dedos durante cinco segundos. Para quitar o báner, vai á configuración de Access Tech Screen Reader.</string>
   <string name="reset_gesture_settings_title">Restablecer configuración dos xestos</string>
   <string name="one_finger_gestures_title">1 dedo</string>
   <string name="one_finger_back_forth_gestures_title">1 dedo para atrás e para diante</string>
@@ -117,7 +117,7 @@
   <string name="pref_verbosity_preset_change">Agora está activa a verbosidade %1$s.</string>
   <string name="pref_gesture_set_entry_0">0</string>
   <string name="pref_gesture_set_entry_1">1</string>
-  <string name="keycombo_keymap_changes_instruction_title">Actualiza o mapa de teclas de SandFly</string>
+  <string name="keycombo_keymap_changes_instruction_title">Actualiza o mapa de teclas de Access Tech Screen Reader</string>
   <string name="keycombo_keymap_changes_activity_content">Para seguir usando os atallos de teclado, cambia o mapa de teclas clásico polo predeterminado en Configuración.
       &lt;br&gt;&lt;br&gt;&lt;b&gt;En que se diferencia o mapa predeterminado?&lt;/b&gt;
       &lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Ten máis accións de navegación web e xeral.&lt;/li&gt;
@@ -134,7 +134,7 @@
   <string name="keycombo_menu_announce_active_keymap">Xa se activou o mapa de teclas %1$s.</string>
   <string name="keycombo_menu_announce_reset_keymap">Restableceuse o mapa de teclas.</string>
   <string name="keycombo_announce_shortcut_not_supported">O atallo non é compatible</string>
-  <string name="value_new_keymap">Mapa de teclas de SandFly</string>
+  <string name="value_new_keymap">Mapa de teclas de Access Tech Screen Reader</string>
   <string name="keycombo_menu_category_navigation">Accións de navegación</string>
   <string name="keycombo_menu_navigate_up">Ir á categoría anterior (segundo os controis de lectura)</string>
   <string name="keycombo_menu_navigate_down">Ir á categoría seguinte (segundo os controis de lectura)</string>
@@ -181,12 +181,12 @@
   <string name="keycombo_menu_other_show_link_list">Mostrar a lista de ligazóns</string>
   <string name="keycombo_menu_other_show_control_list">Mostrar a lista de controis</string>
   <string name="keycombo_menu_other_show_table_list">Mostrar a lista de táboas</string>
-  <string name="keycombo_menu_other_sandfly_context_menu">Mostrar o menú de SandFly</string>
+  <string name="keycombo_menu_other_sandfly_context_menu">Mostrar o menú de Access Tech Screen Reader</string>
   <string name="keycombo_menu_other_custom_actions">Mostrar accións</string>
   <string name="keycombo_menu_other_language_options">Mostrar idiomas instalados</string>
   <string name="keycombo_menu_other_copy_last_spoken_phrase">Copiar última frase pronunciada</string>
   <string name="keycombo_menu_other_open_tts_settings">Abrir a configuración da conversión de texto a voz</string>
-  <string name="keycombo_menu_other_open_sandfly_settings">Abrir configuración de SandFly</string>
+  <string name="keycombo_menu_other_open_sandfly_settings">Abrir configuración de Access Tech Screen Reader</string>
   <string name="keycombo_menu_other_report_issue">Enviar comentarios</string>
   <string name="keycombo_menu_other_cycle_typing_echo">Rotar o eco de escritura</string>
   <string name="keycombo_menu_other_show_keyboard_shortcuts_dialog">Mostrar a lista de atallos de teclado</string>
@@ -284,7 +284,7 @@
   <string name="pref_node_desc_order_title">Orde dos detalles dos elementos</string>
   <string name="pref_time_feedback_format_title">Formato de hora</string>
   <string name="title_pref_latency_reduction">Reducir retardo</string>
-  <string name="sandfly_latency_reduction_summary">Fai que SandFly responda máis rápido despois de tocar a pantalla</string>
+  <string name="sandfly_latency_reduction_summary">Fai que Access Tech Screen Reader responda máis rápido despois de tocar a pantalla</string>
   <string name="summary_pref_intonation">Le as letras eliminadas cunha voz máis aguda</string>
   <string name="title_pref_brailledisplay">Liña braille</string>
   <string name="title_pref_brailleime">Teclado braille</string>
@@ -310,14 +310,14 @@
   <string name="title_pref_typing_confirmation">Preferencia de escritura</string>
   <string name="title_pref_typing_long_tap_duration">Atraso ao escribir da acción de manter premido</string>
   <string name="title_pref_touch_explore_timeout">Retardo do enfoque para escribir</string>
-  <string name="message_pref_touch_explore_latency">Cun retardo máis curto, SandFly le antes despois de tocar o teclado.\n\nEscolle un retardo</string>
+  <string name="message_pref_touch_explore_latency">Cun retardo máis curto, Access Tech Screen Reader le antes despois de tocar o teclado.\n\nEscolle un retardo</string>
   <string name="title_pref_touch_focus_timeout">Retardo do enfoque</string>
-  <string name="title_pref_sandfly_gesture_detection">Controlar xestos en SandFly</string>
-  <string name="toast_pref_sandfly_gesture_detection">Para activar a opción, desactiva a función SandFly e actívaa de novo.</string>
+  <string name="title_pref_sandfly_gesture_detection">Controlar xestos en Access Tech Screen Reader</string>
+  <string name="toast_pref_sandfly_gesture_detection">Para activar a opción, desactiva a función Access Tech Screen Reader e actívaa de novo.</string>
   <string name="title_pref_auto_image_captioning">Descricións automáticas</string>
   <string name="title_pref_gemini_settings">Configuración de Gemini</string>
   <string name="title_pref_gemini_enabled">Comandos de voz de Gemini</string>
-  <string name="title_pref_category_automatic_description_summary">Selecciona a opción \“Describir imaxe\” no menú de SandFly para obter descricións detalladas de imaxes xeradas por IA.\n\nTamén poderás oír descricións automáticas se enfocas unha imaxe ou icona. As descricións automáticas funcionan sen conexión a Internet.</string>
+  <string name="title_pref_category_automatic_description_summary">Selecciona a opción \“Describir imaxe\” no menú de Access Tech Screen Reader para obter descricións detalladas de imaxes xeradas por IA.\n\nTamén poderás oír descricións automáticas se enfocas unha imaxe ou icona. As descricións automáticas funcionan sen conexión a Internet.</string>
   <string name="title_pref_icon_detection">Descricións automáticas das iconas</string>
   <string name="title_pref_image_description">Descricións automáticas das imaxes</string>
   <string name="title_pref_text_recognition">Descricións automáticas do texto das imaxes</string>
@@ -349,8 +349,8 @@
   <string name="summary_pref_gemini_support_disabled">Gemini está desactivado</string>
   <string name="screen_dimmed">Ocultouse a pantalla</string>
   <string name="screen_brightness_restored">Estase mostrando a pantalla</string>
-  <string name="screen_dimming_exit_instruction_line1">O servizo de accesibilidade de SandFly ocultou a pantalla</string>
-  <string name="screen_dimming_exit_instruction_line2">Para cambiar esta opción, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> para abrir o menú de SandFly, selecciona \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\" e toca dúas veces.</string>
+  <string name="screen_dimming_exit_instruction_line1">O servizo de accesibilidade de Access Tech Screen Reader ocultou a pantalla</string>
+  <string name="screen_dimming_exit_instruction_line2">Para cambiar esta opción, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> para abrir o menú de Access Tech Screen Reader, selecciona \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\" e toca dúas veces.</string>
   <string name="shortcut_title_basic_navigation">Navegación básica</string>
   <string name="shortcut_title_system_actions">Accións do sistema</string>
   <string name="shortcut_title_reading_control">Lectura</string>
@@ -378,7 +378,7 @@
   <string name="shortcut_notifications">Notificacións</string>
   <string name="shortcut_quick_settings">Configuración rápida</string>
   <string name="shortcut_show_custom_actions">Mostrar accións personalizadas</string>
-  <string name="shortcut_sandfly_breakout">Abrir o menú de SandFly</string>
+  <string name="shortcut_sandfly_breakout">Abrir o menú de Access Tech Screen Reader</string>
   <string name="shortcut_pause_or_resume_feedback">Pór en pausa ou retomar a voz</string>
   <string name="shortcut_toggle_voice_feedback">Activar ou desactivar a voz</string>
   <string name="shortcut_read_from_top">Ler desde arriba</string>
@@ -393,10 +393,10 @@
   <string name="shortcut_perform_click_action">Activar</string>
   <string name="shortcut_perform_double_click_action">Facer dobre clic</string>
   <string name="shortcut_perform_long_click_action">Tocar e manter premido</string>
-  <string name="sandfly_menu_title">Menú de SandFly</string>
+  <string name="sandfly_menu_title">Menú de Access Tech Screen Reader</string>
   <string name="sandfly_menu_close_button_text">@string/close_string</string>
   <string name="sandfly_menu_more_options_text">Terás máis opcións de menú tras configurar ou desbloquear o dispositivo</string>
-  <string name="sandfly_menu_title_content_description">Menú de SandFly. Pasa o dedo cara á dereita para explorar as opcións do menú de SandFly.\n\nPara volver ao titorial, pasa dous dedos cara á esquerda ou cara á dereita desde o bordo da pantalla.</string>
+  <string name="sandfly_menu_title_content_description">Menú de Access Tech Screen Reader. Pasa o dedo cara á dereita para explorar as opcións do menú de Access Tech Screen Reader.\n\nPara volver ao titorial, pasa dous dedos cara á esquerda ou cara á dereita desde o bordo da pantalla.</string>
   <string name="shortcut_show_language_options">Cambiar idioma falado</string>
   <string name="shortcut_select_next_setting">Control de lectura seguinte</string>
   <string name="shortcut_select_previous_setting">Control de lectura anterior</string>
@@ -474,7 +474,7 @@
   <string name="title_show_screen_search">Busca directa</string>
   <string name="title_show_voice_commands">Comandos de voz</string>
   <string name="title_show_keyboard_shortcuts">Atallos de teclado</string>
-  <string name="sandfly_show_sandfly_settings">Configuración de SandFly</string>
+  <string name="sandfly_show_sandfly_settings">Configuración de Access Tech Screen Reader</string>
   <string name="title_show_braille_display_settings">Configuración da liña braille</string>
   <string name="title_granularity_default">Navegación predeterminada</string>
   <string name="title_action_dismiss">Pechar</string>
@@ -493,15 +493,15 @@
   <string name="summary_granularity">Le o contido por carácter, palabra ou liña, entre outras opcións</string>
   <string name="summary_read_from_top">Le todos os elementos que aparecen en pantalla comezando desde a parte superior</string>
   <string name="summary_read_from_current">Le todos os elementos que aparecen en pantalla comezando desde o elemento enfocado</string>
-  <string name="summary_copy_last_spoken_phrase">Copia no portapapeis a última frase que pronunciou SandFly para que poidas pegar o texto</string>
-  <string name="summary_spell_last_spoken_phrase">Deletrea cada palabra da última frase que pronunciou SandFly</string>
-  <string name="summary_repeat_last_spoken_phrase">Repite a última frase que pronunciou SandFly</string>
+  <string name="summary_copy_last_spoken_phrase">Copia no portapapeis a última frase que pronunciou Access Tech Screen Reader para que poidas pegar o texto</string>
+  <string name="summary_spell_last_spoken_phrase">Deletrea cada palabra da última frase que pronunciou Access Tech Screen Reader</string>
+  <string name="summary_repeat_last_spoken_phrase">Repite a última frase que pronunciou Access Tech Screen Reader</string>
   <string name="summary_perform_screen_search">Escribe un termo de busca para procuralo na pantalla</string>
-  <string name="summary_voice_commands">Controla SandFly coa voz</string>
+  <string name="summary_voice_commands">Controla Access Tech Screen Reader coa voz</string>
   <string name="summary_show_hide_screen">Oculta a pantalla para que non a poidan ver outras persoas en lugares públicos. Despois de ocultala, devólvea ao seu estado normal</string>
   <string name="summary_control_speak_time">Decide se queres que se diga a hora en alto cando actives a pantalla</string>
   <string name="summary_show_keyboard_shortcuts_preferences">Abre a lista dos atallos de teclado</string>
-  <string name="summary_sandfly_preferences">Abre a configuración de SandFly</string>
+  <string name="summary_sandfly_preferences">Abre a configuración de Access Tech Screen Reader</string>
   <string name="summary_braile_display_preferences">Abre a configuración da liña braille</string>
   <string name="summary_system_actions">Vai a todas as aplicacións e a Configuración rápida</string>
   <string name="summary_tts_settings">Abre a configuración da conversión de texto a voz</string>
@@ -542,14 +542,14 @@
   <string name="summary_row">Pasa dunha fila a outra nunha táboa</string>
   <string name="summary_column">Pasa dunha columna a outra nunha táboa</string>
   <string name="summary_granularity_default">Busca os elementos individualmente</string>
-  <string name="summary_speech_rate">Cambia a velocidade de lectura de SandFly</string>
+  <string name="summary_speech_rate">Cambia a velocidade de lectura de Access Tech Screen Reader</string>
   <string name="summary_selector_menu_verbosity">Cambia se as teclas, os consellos de uso e demais se len en voz alta</string>
   <string name="summary_selector_menu_punctuation">Activa ou desactiva a lectura dos símbolos e da puntuación</string>
   <string name="summary_language">Cambia o idioma falado dos idiomas de conversión de texto a voz</string>
   <string name="summary_sound_feedback">Produce efectos sonoros mentres navegas (por exemplo, unha alarma sonora para confirmar unha acción)</string>
   <string name="summary_vibration_feedback">Produce vibracións cando realizas determinadas accións (por exemplo, cando seleccionas un elemento). Esta opción non lles afecta ás vibracións procedentes das aplicacións ou do sistema</string>
   <string name="summary_hide_screen">Ocultarase a pantalla para que non a poidan ver outras persoas</string>
-  <string name="summary_audio_ducking">Baixa o volume doutro audio que se estea reproducindo cando fala SandFly</string>
+  <string name="summary_audio_ducking">Baixa o volume doutro audio que se estea reproducindo cando fala Access Tech Screen Reader</string>
   <string name="summary_support_scroll_seq">Desprázate cara a diante ou cara atrás</string>
   <string name="summary_support_change_a11y_volume">Sobe ou baixa o volume de accesibilidade</string>
   <string name="summary_support_change_touch_explore_latency">Aumenta ou diminúe o retardo do enfoque para escribir</string>
@@ -558,7 +558,7 @@
   <string name="summary_screen_overview_no_actions">Escoita un resumo do contido da pantalla</string>
   <string name="summary_image_caption">Le en voz alta o texto e as iconas dunha imaxe seleccionada</string>
   <string name="summary_typo_suggestions">Móstrase cando o cursor se sitúa sobre un erro ortográfico</string>
-  <string name="summary_cache_keyboard_keys">SandFly carga os avisos con antelación para reducir o retardo cando escribes</string>
+  <string name="summary_cache_keyboard_keys">Access Tech Screen Reader carga os avisos con antelación para reducir o retardo cando escribes</string>
   <string name="summary_cache_keyboard_keys_disabled">Usa a Conversión de Google de texto a voz para gozar desta función</string>
   <string name="title_pref_shortcut_up">Pasar dedo cara arriba</string>
   <string name="title_pref_shortcut_up_xr">Palma non dominante cara a ti, beliscar e pasar o dedo cara arriba</string>
@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Configuración do teclado físico de Android</string>
   <string name="title_pref_keypad_letter_keys">As teclas de letras premen os botóns do teclado numérico</string>
   <string name="title_pref_enter_sends_messages">Intro envía mensaxes</string>
-  <string name="sandfly_keyboard_name">Teclado SandFly</string>
+  <string name="sandfly_keyboard_name">Teclado Access Tech Screen Reader</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Escritura ao manter premida unha tecla</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Carácter Alt</item>
@@ -660,7 +660,7 @@
   <string name="sandfly_keyboard_chooser_item">%1$s, %2$d de %3$d</string>
   <string name="sandfly_keyboard_no_matches">Non hai coincidencias</string>
   <string name="sandfly_keyboard_chooser_closed">Pechado</string>
-  <string name="sandfly_keyboard_needed">Require o teclado SandFly nun campo de texto</string>
+  <string name="sandfly_keyboard_needed">Require o teclado Access Tech Screen Reader nun campo de texto</string>
   <string name="shortcut_toggle_editing_mode">Activar ou desactivar o modo de edición</string>
   <string name="sandfly_keyboard_editing_mode_on">Modo de edición activado</string>
   <string name="sandfly_keyboard_editing_mode_off">Modo de edición desactivado</string>
@@ -686,7 +686,7 @@
   <string name="label_dialog_text">Introduce o texto que queres utilizar como etiqueta para este elemento\nNome interno de visualización: %1$s</string>
   <string name="label_dialog_edit_hint">Texto da etiqueta</string>
   <string name="label_import">Importar etiquetas personalizadas</string>
-  <string name="label_import_dialog_title">Importar etiquetas personalizadas a SandFly</string>
+  <string name="label_import_dialog_title">Importar etiquetas personalizadas a Access Tech Screen Reader</string>
   <string name="label_import_dialog_message">Selecciona se queres ignorar ou omitir as etiquetas existentes en caso de conflito</string>
   <string name="label_import_dialog_skip">Omitir</string>
   <string name="label_import_dialog_override">Ignorar</string>
@@ -699,7 +699,7 @@
   <string name="label_choose_app_to_import">Escolle a aplicación para importar etiquetas.</string>
   <string name="label_choose_app_to_export">Selecciona a aplicación para exportar etiquetas:</string>
   <string name="dialog_title_dim_screen">Queres ocultar a pantalla?</string>
-  <string name="dialog_message_dim_screen">Apagarase a pantalla co obxectivo de mellorar a privacidade. Pode que se sigan mostrando algúns contidos, como mensaxes para volver acender a pantalla ou menús de funcións de accesibilidade (por exemplo, SandFly).</string>
+  <string name="dialog_message_dim_screen">Apagarase a pantalla co obxectivo de mellorar a privacidade. Pode que se sigan mostrando algúns contidos, como mensaxes para volver acender a pantalla ou menús de funcións de accesibilidade (por exemplo, Access Tech Screen Reader).</string>
   <string name="button_disable_all_events">Desactivar todo</string>
   <string name="button_enable_all_events">Activar todo</string>
   <string name="dialog_title_disable_exploration">Queres desactivar a exploración táctil?</string>
@@ -716,7 +716,7 @@
   <string name="dialog_title_diagnosis_mode">Queres activar o modo de diagnóstico?</string>
   <string name="dialog_message_diagnosis_mode">O modo de diagnóstico axuda coa depuración.  Para capturar o contido da pantalla e engadilo aos rexistros do sistema, este modo anula o xesto de tocar con 4 dedos.  Ese contido pode incluír información persoal. \n\n Queres activar o modo de diagnóstico?</string>
   <string name="title_request_phone_permission">Queres permitir o acceso ao teléfono?</string>
-  <string name="message_request_phone_permission">Este permiso axúdalle a SandFly a reducir os avisos cando estás nunha chamada</string>
+  <string name="message_request_phone_permission">Este permiso axúdalle a Access Tech Screen Reader a reducir os avisos cando estás nunha chamada</string>
   <string name="continue_button">Continuar</string>
   <string name="links">Ligazóns</string>
   <string name="start_of_page">Non hai elementos anteriores de tipo %1$s</string>
@@ -772,7 +772,7 @@
   <string name="title_pref_a11y_volume">Volume de accesibilidade</string>
   <string name="title_pref_touch_explore_latency">Retardo do enfoque para escribir</string>
   <string name="title_pref_touch_focus_latency">Retardo do enfoque</string>
-  <string name="message_pref_touch_focus_latency">Cun retardo máis curto, SandFly le antes despois de tocar a pantalla</string>
+  <string name="message_pref_touch_focus_latency">Cun retardo máis curto, Access Tech Screen Reader le antes despois de tocar a pantalla</string>
   <string name="message_pref_typing_method_prefix">Para ter o retardo mínimo ao escribir, escolle a opción \"Manter premida unha tecla para seleccionala e levantar o dedo\"</string>
   <string name="message_pref_typing_method_postfix">Tamén podes usar cando queiras o toque dividido para escribir. Para facelo, mantén premida a pantalla cun dedo para seleccionar calquera tecla e toca a pantalla con outro dedo.</string>
   <string name="title_pref_sandfly_speech_rate">Velocidade da fala</string>
@@ -802,13 +802,13 @@
   <string name="msg_matches_found">{matches,plural, =0{Ningunha coincidencia nesta pantalla}=1{# coincidencia}other{# coincidencias}}</string>
   <string name="msg_no_matches">Non hai coincidencias nesta pantalla</string>
   <string name="dialog_title_continuous_reading_mode">Funcionamento da lectura continua</string>
-  <string name="dialog_message_continuous_reading_mode">Despois de seleccionar Ler desde arriba ou Ler desde o elemento enfocado, poderás ir igualmente ao elemento anterior ou seguinte durante a lectura do texto. Isto permitirache retroceder ou avanzar facilmente.\n\nPara axustar o volume mentres SandFly fala, preme a tecla de subida ou baixada de volume.</string>
+  <string name="dialog_message_continuous_reading_mode">Despois de seleccionar Ler desde arriba ou Ler desde o elemento enfocado, poderás ir igualmente ao elemento anterior ou seguinte durante a lectura do texto. Isto permitirache retroceder ou avanzar facilmente.\n\nPara axustar o volume mentres Access Tech Screen Reader fala, preme a tecla de subida ou baixada de volume.</string>
   <string name="always_show_this_message_label">Mostrar sempre esta mensaxe</string>
-  <string name="dialog_title_voice_commands">Utiliza comandos de voz para controlar SandFly</string>
-  <string name="dialog_message_voice_commands">Aquí tes algúns exemplos do que podes dicir:\n\n• Copia\n• Le a partir do elemento enfocado\n• Busca [gardar]\n• Fala [máis rápido]\n• Configuración de SandFly\n\nDi \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" para ver unha lista con todos os comandos de voz</string>
+  <string name="dialog_title_voice_commands">Utiliza comandos de voz para controlar Access Tech Screen Reader</string>
+  <string name="dialog_message_voice_commands">Aquí tes algúns exemplos do que podes dicir:\n\n• Copia\n• Le a partir do elemento enfocado\n• Busca [gardar]\n• Fala [máis rápido]\n• Configuración de Access Tech Screen Reader\n\nDi \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" para ver unha lista con todos os comandos de voz</string>
   <string name="start_voice_command">Utilizar comandos de voz</string>
-  <string name="dialog_title_pass_through_mode">Omitir os xestos de SandFly para utilizar os do sistema</string>
-  <string name="dialog_message_pass_through_mode">Cando escoites un timbre, podes usar un xesto directo; é dicir, un xesto do sistema que non sexa compatible con SandFly.</string>
+  <string name="dialog_title_pass_through_mode">Omitir os xestos de Access Tech Screen Reader para utilizar os do sistema</string>
+  <string name="dialog_message_pass_through_mode">Cando escoites un timbre, podes usar un xesto directo; é dicir, un xesto do sistema que non sexa compatible con Access Tech Screen Reader.</string>
   <string name="hint_pass_through_mode_on_for_keyboard_shortcuts">Ignorando seguinte pulsación de tecla</string>
   <string name="screen_search_hint_type_search_screen">Busca elementos na pantalla</string>
   <string name="screen_search_hint_type_search_headings">Busca en cabeceiras</string>
@@ -817,7 +817,7 @@
   <string name="screen_search_hint_type_search_controls">Busca controis</string>
   <string name="screen_search_hint_type_search_tables">Busca táboas</string>
   <string name="sandfly_notification_channel_name">@string/sandfly_label</string>
-  <string name="sandfly_notification_channel_description">A canle de notificacións de SandFly</string>
+  <string name="sandfly_notification_channel_description">A canle de notificacións de Access Tech Screen Reader</string>
   <string name="speech_pitch_maximum">Ton da fala máis alto</string>
   <string name="speech_pitch_minimum">Ton da fala máis baixo</string>
   <string name="reset_speech_rate_and_pitch">Restablece a velocidade e o ton da fala</string>
@@ -831,13 +831,13 @@
   <string name="adjust_granularity_hint">%1$s para ler por %2$s</string>
   <string name="adjust_typo_hint">%1$s para ir ás suxestións.</string>
   <string name="use_action_hint">Toca dúas veces para executar a acción</string>
-  <string name="no_adjust_setting_gesture">Se queres utilizar esta función, vai á configuración de SandFly e engade un xesto para \"<xliff:g example="selected setting next action">%1$s</xliff:g>\"</string>
-  <string name="no_navigate_typo_gesture">Se queres usar esta función, vai á configuración de SandFly e engade un xesto para iniciar o corrector ortográfico</string>
+  <string name="no_adjust_setting_gesture">Se queres utilizar esta función, vai á configuración de Access Tech Screen Reader e engade un xesto para \"<xliff:g example="selected setting next action">%1$s</xliff:g>\"</string>
+  <string name="no_navigate_typo_gesture">Se queres usar esta función, vai á configuración de Access Tech Screen Reader e engade un xesto para iniciar o corrector ortográfico</string>
   <string name="use_spelling_suggestion_hint">Toca dúas veces para substituír texto</string>
   <string name="screen_search_keyword_hint">a palabra clave é %1$s</string>
-  <string name="screen_search_no_keyword_hint">Non hai ningunha tecla aínda. Para iniciar outra busca, mantén premido con 3 dedos ou abre a función Busca directa do menú de SandFly.</string>
-  <string name="screen_search_no_keyword_hint_pre_r">Non hai ningunha tecla aínda. Para iniciar outra busca, pasa o dedo cara á esquerda e logo cara abaixo, ou abre a función Busca directa do menú de SandFly.</string>
-  <string name="switch_to_braille_keyboard_failure_msg">O teclado braille non está activado. Vai á configuración de SandFly, actívao e téntao de novo.</string>
+  <string name="screen_search_no_keyword_hint">Non hai ningunha tecla aínda. Para iniciar outra busca, mantén premido con 3 dedos ou abre a función Busca directa do menú de Access Tech Screen Reader.</string>
+  <string name="screen_search_no_keyword_hint_pre_r">Non hai ningunha tecla aínda. Para iniciar outra busca, pasa o dedo cara á esquerda e logo cara abaixo, ou abre a función Busca directa do menú de Access Tech Screen Reader.</string>
+  <string name="switch_to_braille_keyboard_failure_msg">O teclado braille non está activado. Vai á configuración de Access Tech Screen Reader, actívao e téntao de novo.</string>
   <string name="suggestions_window_available">Hai suxestións dispoñibles</string>
   <string name="suggestions_window_available_with_gesture">Hai suxestións dispoñibles. Para acceder a elas, %1$s</string>
   <string name="heads_up_window_available">Notificación dispoñible</string>
@@ -851,25 +851,25 @@
   <string name="training_finish_button">Finalizar</string>
   <string name="training_navigate_up">Desprazarse cara arriba</string>
   <string name="training_tip">Consello</string>
-  <string name="tv_training_overview_step_title">Como funciona SandFly?</string>
+  <string name="tv_training_overview_step_title">Como funciona Access Tech Screen Reader?</string>
   <string name="tv_training_overview_step_summary">Access Tech Screen Reader é un lector de pantalla baseado en TalkBack de Google. Le en voz alta o texto que aparece na pantalla e ofréceche comentarios de voz; así poderás usar o dispositivo sen mirar para a pantalla.\n\nCoa función Access Tech Screen Reader activada, o elemento que selecciones na pantalla pronunciarase en voz alta (en ocasións, incluiranse tamén datos ou contexto adicionais).\n\nPara continuar, preme o botón Seleccionar. Está situado no centro da cruceta, que é o botón grande e circular que está na parte superior do mando a distancia.</string>
   <string name="tv_training_remote_step_title">Como utilizar o mando a distancia?</string>
   <string name="tv_training_remote_step_summary">Móvete pola pantalla co botón de dirección con forma de círculo que está na parte superior do mando a distancia. Para seleccionar un elemento, preme o centro da cruceta, situada na parte superior do mando a distancia.\n\nO botón Atrás está na segunda fila da esquerda. Na parte dereita está o botón do Asistente de voz.\n\nO botón de inicio atópase na terceira fila da esquerda. Na parte dereita está o botón de silenciar.\n\nO atallo de YouTube está situado na cuarta fila da esquerda. Na parte dereita está o atallo de Netflix.\n\nNa fila inferior hai dous botóns pequenos. O da esquerda é o botón de acendido. O da dereita é o botón do menú de entrada da televisión.\n\nOs botóns de volume están situados na parte dereita do mando a distancia.\n\nPara continuar, preme Seleccionar.</string>
-  <string name="tv_training_shortcut_step_title">Atallo de SandFly</string>
-  <string name="tv_training_shortcut_step_summary">Para acceder ao atallo de SandFly, mantén premidos, ao mesmo tempo, o botón Atrás e o botón de ir cara abaixo da cruceta durante 3 segundos. Así activarás ou desactivarás SandFly.\n\nTamén podes acceder a este atallo desde a configuración do televisor.\n\nPara continuar, preme Seleccionar.</string>
-  <string name="new_feature_in_sandfly_title">Funcións novas de SandFly</string>
+  <string name="tv_training_shortcut_step_title">Atallo de Access Tech Screen Reader</string>
+  <string name="tv_training_shortcut_step_summary">Para acceder ao atallo de Access Tech Screen Reader, mantén premidos, ao mesmo tempo, o botón Atrás e o botón de ir cara abaixo da cruceta durante 3 segundos. Así activarás ou desactivarás Access Tech Screen Reader.\n\nTamén podes acceder a este atallo desde a configuración do televisor.\n\nPara continuar, preme Seleccionar.</string>
+  <string name="new_feature_in_sandfly_title">Funcións novas de Access Tech Screen Reader</string>
   <string name="exit_tutorial_title">Terminaches o titorial?</string>
-  <string name="exit_tutorial_content">Podes volver ao titorial en calquera momento na configuración de SandFly.</string>
-  <string name="exit_onboarding_content">Podes revisar as novas funcións en calquera momento na configuración de SandFly.</string>
+  <string name="exit_tutorial_content">Podes volver ao titorial en calquera momento na configuración de Access Tech Screen Reader.</string>
+  <string name="exit_onboarding_content">Podes revisar as novas funcións en calquera momento na configuración de Access Tech Screen Reader.</string>
   <string name="keep_reviewing_tutorial_button">Continuar co titorial</string>
-  <string name="welcome_to_updated_sandfly_title">Dámosche a benvida á versión actualizada de SandFly</string>
+  <string name="welcome_to_updated_sandfly_title">Dámosche a benvida á versión actualizada de Access Tech Screen Reader</string>
   <string name="navigation_heading">Navegación</string>
   <string name="setting_selector_heading">Controis de lectura</string>
   <string name="new_shortcut_gesture_pause_or_play_media_text">Para pór en pausa ou reproducir contido multimedia nunha aplicación de música ou vídeo, toca dúas veces con 2 dedos. Próbao agora.</string>
   <string name="new_shortcut_gesture_pause_or_play_media_subtext">Outras aplicacións poden usar este xesto para realizar accións como responder a unha chamada de teléfono ou finalizala. É posible que este xesto non estea dispoñible en todas as aplicacións.</string>
   <string name="new_shortcut_gesture_pause_media_announcement">Recurso multimedia en pausa ou reprodución. Normalmente, con este axuste porase en pausa ou retomarase a reprodución do vídeo ou da música seleccionados. Pasa o dedo cara á dereita para continuar.</string>
-  <string name="new_shortcut_gesture_stop_speech_text">Para que SandFly deixe de falar temporalmente, toca con 2 dedos.</string>
-  <string name="new_shortcut_gesture_stop_speech_announcement">Detívose a voz de SandFly. Normalmente, esta acción deterá a frase que estea dicindo SandFly. Pasa o dedo cara á dereita para continuar.</string>
+  <string name="new_shortcut_gesture_stop_speech_text">Para que Access Tech Screen Reader deixe de falar temporalmente, toca con 2 dedos.</string>
+  <string name="new_shortcut_gesture_stop_speech_announcement">Detívose a voz de Access Tech Screen Reader. Normalmente, esta acción deterá a frase que estea dicindo Access Tech Screen Reader. Pasa o dedo cara á dereita para continuar.</string>
   <string name="new_shortcut_gesture_copy_text_text">Para copiar texto, toca dúas veces con 3 dedos.</string>
   <string name="new_shortcut_gesture_copy_text_announcement">Copiouse o texto. Normalmente, con esta acción cópiase o texto que seleccionaches. Pasa o dedo cara á dereita para continuar.</string>
   <string name="new_shortcut_gesture_paste_text_text">Para pegar o texto, toca tres veces con 3 dedos.</string>
@@ -879,27 +879,27 @@
   <string name="new_shortcut_gesture_selection_mode_text">Para iniciar ou finalizar o modo de selección de texto, toca dúas veces e mantén premido con 2 dedos.</string>
   <string name="new_shortcut_gesture_selection_mode_on_announcement">Modo de selección activado ou desactivado. Normalmente, con este axuste iniciarase ou deterase o modo de selección cando te atopes nun campo de introdución de texto. Pasa o dedo cara á dereita para continuar.</string>
   <string name="new_shortcut_gesture_reading_menu_text">Para utilizar os controis de lectura, pasa 3 dedos cara á esquerda ou cara á dereita. Tamén podes pasar 3 dedos cara arriba ou cara abaixo.</string>
-  <string name="new_shortcut_gesture_note">Nota: Personalizaches algúns dos teus xestos, polo que é posible que esta información non sexa exacta. Para revisar os teus xestos, accede á configuración de SandFly.</string>
-  <string name="welcome_to_android11_text">Engadíronse xestos novos para que SandFly sexa máis rápido e sinxelo de usar.\n\nPodes probalos nesta pantalla. Podes consultar esta información en calquera momento na configuración de SandFly.</string>
-  <string name="new_gesture_notification_title">Novos xestos en SandFly</string>
-  <string name="new_gesture_notification_content">Toca para consultar como usar SandFly máis rápido cos novos xestos.</string>
+  <string name="new_shortcut_gesture_note">Nota: Personalizaches algúns dos teus xestos, polo que é posible que esta información non sexa exacta. Para revisar os teus xestos, accede á configuración de Access Tech Screen Reader.</string>
+  <string name="welcome_to_android11_text">Engadíronse xestos novos para que Access Tech Screen Reader sexa máis rápido e sinxelo de usar.\n\nPodes probalos nesta pantalla. Podes consultar esta información en calquera momento na configuración de Access Tech Screen Reader.</string>
+  <string name="new_gesture_notification_title">Novos xestos en Access Tech Screen Reader</string>
+  <string name="new_gesture_notification_content">Toca para consultar como usar Access Tech Screen Reader máis rápido cos novos xestos.</string>
   <string name="dump_node_tree_description">A árbore de nós engadiuse aos rexistros.</string>
   <string name="report_gesture_description">Aquí tes xestos que realizaches recentemente. Indica cal está mal e cal sería o correcto.</string>
-  <string name="update_welcome_sandfly_16.1">Esta actualización de SandFly inclúe asistencia en máis idiomas para Describir pantalla e outras melloras na calidade que facilitan o uso.\n\nNas seguintes pantallas terás máis información sobre estes cambios.\n\nPodes consultala máis adiante na configuración de SandFly &gt; sección Funcións novas de SandFly.</string>
-  <string name="update_welcome_sandfly_16.1_tts">Esta actualización de SandFly inclúe asistencia en máis idiomas para Describir pantalla e outras melloras na calidade que facilitan o uso da función.\n\nNas seguintes pantallas terás máis información sobre estes cambios.\n\nPodes consultala máis adiante na configuración de SandFly, na sección Funcións novas de SandFly.</string>
+  <string name="update_welcome_sandfly_16.1">Esta actualización de Access Tech Screen Reader inclúe asistencia en máis idiomas para Describir pantalla e outras melloras na calidade que facilitan o uso.\n\nNas seguintes pantallas terás máis información sobre estes cambios.\n\nPodes consultala máis adiante na configuración de Access Tech Screen Reader &gt; sección Funcións novas de Access Tech Screen Reader.</string>
+  <string name="update_welcome_sandfly_16.1_tts">Esta actualización de Access Tech Screen Reader inclúe asistencia en máis idiomas para Describir pantalla e outras melloras na calidade que facilitan o uso da función.\n\nNas seguintes pantallas terás máis información sobre estes cambios.\n\nPodes consultala máis adiante na configuración de Access Tech Screen Reader, na sección Funcións novas de Access Tech Screen Reader.</string>
   <string name="shortcut_for_dictation_title">Atallo da escritura por voz</string>
   <string name="shortcut_for_dictation_content">Agora, cando uses Gboard, poderás iniciar (ou deter) a función de escritura por voz tocando dúas veces a pantalla con dous dedos.
 &lt;br&gt;
 &lt;br&gt;Cómpre que teñas a versión máis recente de &lt;a href=\"https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin\"&gt;Gboard de Google Play&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_content_without_google_play">Agora, cando Gboard apareza na pantalla, poderás iniciar (ou deter) a función de ditado tocando dúas veces a pantalla.</string>
   <string name="announcing_text_formatting_title">Anuncio do formato de texto</string>
-  <string name="announcing_text_formatting_header">Agora SandFly pode anunciar os cambios no formato dos textos (por exemplo, grosa, cursiva e cor). Para comezar, sigue estes pasos:</string>
-  <string name="announcing_text_formatting_option1">Enfoca o elemento co formato, abre o menú de SandFly e selecciona a opción Describir formato do texto ou</string>
+  <string name="announcing_text_formatting_header">Agora Access Tech Screen Reader pode anunciar os cambios no formato dos textos (por exemplo, grosa, cursiva e cor). Para comezar, sigue estes pasos:</string>
+  <string name="announcing_text_formatting_option1">Enfoca o elemento co formato, abre o menú de Access Tech Screen Reader e selecciona a opción Describir formato do texto ou</string>
   <string name="announcing_text_formatting_option2">Engade un control de lectura para o formato do texto que active ou desactive o anuncio dos cambios de formato.</string>
   <string name="announcing_text_formatting_middle">Cando o teñas todo listo para facer a proba, aquí tes un exemplo de texto formatado:</string>
   <string name="announcing_text_formatting_tail">Se queres cambiar como se anuncian os textos con formato, podes ir a %1$s.</string>
-  <string name="text_formatting_options_settings_path">Configuración de SandFly &gt; Verbosidade &gt; Opcións de formato de texto</string>
-  <string name="text_formatting_options_settings_path_tts">Configuración de SandFly; primeiro vai a Verbosidade e logo a Opcións de formato de texto</string>
+  <string name="text_formatting_options_settings_path">Configuración de Access Tech Screen Reader &gt; Verbosidade &gt; Opcións de formato de texto</string>
+  <string name="text_formatting_options_settings_path_tts">Configuración de Access Tech Screen Reader; primeiro vai a Verbosidade e logo a Opcións de formato de texto</string>
   <string name="announcing_text_formatiing_sample">Este texto está en &lt;b&gt;grosa&lt;/b&gt;, 
 &lt;br&gt;mentres que este está &lt;u&gt;subliñado&lt;/u&gt;.&lt;br&gt;
 &lt;br&gt;&lt;span style=\"background-color:#f08080;\"&gt;As rosas son vermellas&lt;/span&gt;, un clásico dos de antes;
@@ -910,30 +910,30 @@
 &lt;br&gt;
 &lt;br&gt;As cores poden ter tonalidades vibrantes:
 &lt;br&gt;desde o &lt;font color=\"#db372d\"&gt;vermello ardente&lt;/font&gt; ata o agarimo do &lt;font color=\"#128937\"&gt;verde exuberante&lt;/font&gt;.</string>
-  <string name="update_welcome_sandfly_16.2">Esta actualización de SandFly inclúe un novo mapa de teclas mellorado para teclados físicos, compatibilidade con anuncios de formato de texto e un deseño renovado da configuración, ademais doutras melloras para facilitar o uso de SandFly.\n\nNas próximas pantallas terás máis información sobre estes cambios.\n\nPodes consultar os detalles máis adiante en Configuración de SandFly &gt; Funcións novas de SandFly.</string>
-  <string name="update_welcome_sandfly_16.2_tts">Esta actualización de SandFly inclúe un novo mapa de teclas mellorado para teclados físicos, compatibilidade con anuncios de formato de texto e un deseño renovado da configuración, ademais doutras melloras para que SandFly sexa máis fácil de usar.\n\nNas próximas pantallas terás máis información sobre estes cambios.\n\nPodes consultar os detalles máis adiante na configuración de SandFly, na sección Funcións novas de SandFly.</string>
+  <string name="update_welcome_sandfly_16.2">Esta actualización de Access Tech Screen Reader inclúe un novo mapa de teclas mellorado para teclados físicos, compatibilidade con anuncios de formato de texto e un deseño renovado da configuración, ademais doutras melloras para facilitar o uso de Access Tech Screen Reader.\n\nNas próximas pantallas terás máis información sobre estes cambios.\n\nPodes consultar os detalles máis adiante en Configuración de Access Tech Screen Reader &gt; Funcións novas de Access Tech Screen Reader.</string>
+  <string name="update_welcome_sandfly_16.2_tts">Esta actualización de Access Tech Screen Reader inclúe un novo mapa de teclas mellorado para teclados físicos, compatibilidade con anuncios de formato de texto e un deseño renovado da configuración, ademais doutras melloras para que Access Tech Screen Reader sexa máis fácil de usar.\n\nNas próximas pantallas terás máis información sobre estes cambios.\n\nPodes consultar os detalles máis adiante na configuración de Access Tech Screen Reader, na sección Funcións novas de Access Tech Screen Reader.</string>
   <string name="new_settings_layout_title">Novo deseño da configuración</string>
   <string name="new_settings_layout_text">Actualizáronse os grupos de opcións de configuración para que sexa máis fácil atopar as funcións. Tamén hai novas categorías de configuración dispoñibles, como a do teclado.</string>
   <string name="split_tap_everywhere_title">Toque dividido en todas as partes</string>
   <string name="split_tap_everywhere_text">Agora podes usar o toque dividido en todas as partes para activar elementos, mesmo fóra do teclado. Para usalo, explora a pantalla cun dedo e, sen levantalo, tócaa con outro dedo para activar o elemento enfocado.</string>
   <string name="keyboard_enhanced_keymap_title">Teclado: Mapa de teclas mellorado</string>
-  <string name="keyboard_enhanced_keymap_text">Agora SandFly ofrece un mapa de teclas mellorado para teclados físicos, cunha morea de comandos e atallos novos. Esta mellora inclúe un modo de navegación para desprazarse pola Web de forma máis eficiente, ademais de optimizar a navegación e a interacción para as persoas que usen SandFly con teclados físicos. Podes cambiar ao mapa de teclas mellorado en <xliff:g id="settings_path">%1$s</xliff:g>.\n\nSe usas unha liña braille, tamén podes usar os novos atallos do modo de navegación para percorrer o contido directamente desde a liña braille. Cambiáronse algúns atallos da liña braille para adaptarse a este cambio. Podes consultar unha lista de todos os atallos da liña braille en <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
-  <string name="keyboard_shortcuts_link">Configuración de SandFly &gt; Atallos de teclado</string>
-  <string name="keyboard_shortcuts_link_tts">Configuración de SandFly e, a continuación, Atallos de teclado</string>
+  <string name="keyboard_enhanced_keymap_text">Agora Access Tech Screen Reader ofrece un mapa de teclas mellorado para teclados físicos, cunha morea de comandos e atallos novos. Esta mellora inclúe un modo de navegación para desprazarse pola Web de forma máis eficiente, ademais de optimizar a navegación e a interacción para as persoas que usen Access Tech Screen Reader con teclados físicos. Podes cambiar ao mapa de teclas mellorado en <xliff:g id="settings_path">%1$s</xliff:g>.\n\nSe usas unha liña braille, tamén podes usar os novos atallos do modo de navegación para percorrer o contido directamente desde a liña braille. Cambiáronse algúns atallos da liña braille para adaptarse a este cambio. Podes consultar unha lista de todos os atallos da liña braille en <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
+  <string name="keyboard_shortcuts_link">Configuración de Access Tech Screen Reader &gt; Atallos de teclado</string>
+  <string name="keyboard_shortcuts_link_tts">Configuración de Access Tech Screen Reader e, a continuación, Atallos de teclado</string>
   <string name="braille_display_settings_link">Configuración da liña braille</string>
   <string name="keyboard_smart_browse_mode_title">Teclado: Modo de navegación intelixente</string>
-  <string name="keyboard_smart_browse_mode_text">O modo de navegación intelixente de SandFly desactiva o modo de navegación nun campo de edición para axudarche a escribir cun teclado físico cando navegas pola Web. Despois, actívao de novo cando pasas a un campo que non é de edición na Web para que poidas seguir navegando de forma eficiente. Podes activar ou desactivar o modo de navegación intelixente en <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_smart_browse_mode_text">O modo de navegación intelixente de Access Tech Screen Reader desactiva o modo de navegación nun campo de edición para axudarche a escribir cun teclado físico cando navegas pola Web. Despois, actívao de novo cando pasas a un campo que non é de edición na Web para que poidas seguir navegando de forma eficiente. Podes activar ou desactivar o modo de navegación intelixente en <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <string name="keyboard_tutorial_title">Titorial do teclado</string>
-  <string name="keyboard_tutorial_text">Agora SandFly inclúe un titorial deseñado para axudarche a aprender os atallos de teclado e os comandos do mapa de teclas mellorado cando uses un teclado físico. Para acceder ao titorial, vai a <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_tutorial_text">Agora Access Tech Screen Reader inclúe un titorial deseñado para axudarche a aprender os atallos de teclado e os comandos do mapa de teclas mellorado cando uses un teclado físico. Para acceder ao titorial, vai a <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <string name="tutorial_entry_point_title">Titorial</string>
-  <string name="welcome_to_sandfly_title">Dámosche a benvida a SandFly</string>
-  <string name="sandfly_is_on">A función SandFly está activada</string>
-  <string name="sandfly_turn_off_description">SandFly le en alto o contido da túa pantalla e cambia o modo de navegación no dispositivo. Para desactivar esta función, toca 2 veces Desactivar SandFly.</string>
-  <string name="turn_off_sandfly">Desactivar SandFly</string>
+  <string name="welcome_to_sandfly_title">Dámosche a benvida a Access Tech Screen Reader</string>
+  <string name="sandfly_is_on">A función Access Tech Screen Reader está activada</string>
+  <string name="sandfly_turn_off_description">Access Tech Screen Reader le en alto o contido da túa pantalla e cambia o modo de navegación no dispositivo. Para desactivar esta función, toca 2 veces Desactivar Access Tech Screen Reader.</string>
+  <string name="turn_off_sandfly">Desactivar Access Tech Screen Reader</string>
   <string name="tap_again_to_turn_off">Toca de novo para desactivar a función</string>
-  <string name="sandfly_turn_off_description_pointer_and_touch">SandFly le en alto o contido da túa pantalla e cambia o modo de navegación no dispositivo. Para desactivar esta función, selecciona Desactivar SandFly ou tócaa 2 veces.</string>
-  <string name="welcome_to_sandfly_text">SandFly ofréceche comentarios de voz para que poidas usar o dispositivo sen mirar a pantalla. Esta función pode ser útil para as persoas que teñen dificultades para ver a pantalla. \n\nSe queres activar e desactivar SandFly rapidamente coas teclas de volume, podes crear un atallo en Configuración de SandFly &gt; Atallo de SandFly.\n\nCando SandFly está activado, o elemento enfocado na pantalla lese en voz alta.\n\nSe pasas o dedo cara á dereita, irás ao seguinte elemento; se o fas cara á esquerda, irás ao anterior.\n\nPasa o dedo cara á dereita agora para atopar o botón Seguinte.</string>
-  <string name="welcome_to_sandfly_text_tts">SandFly ofréceche comentarios de voz para que poidas usar o dispositivo sen mirar a pantalla. Esta función pode ser útil para as persoas que teñan dificultades para ver a pantalla. \n\nSe queres activar ou desactivar SandFly rapidamente coas teclas de volume, podes crear un atallo. Para facelo, vai a Configuración de SandFly e selecciona a opción Atallo de SandFly.\n\nCando a función SandFly está activada, o elemento enfocado na pantalla lese en voz alta.\n\nSe pasas o dedo cara á dereita, irás ao seguinte elemento; se o fas cara á esquerda, irás ao anterior.\n\nPasa o dedo cara á dereita agora para atopar o botón Seguinte.</string>
+  <string name="sandfly_turn_off_description_pointer_and_touch">Access Tech Screen Reader le en alto o contido da túa pantalla e cambia o modo de navegación no dispositivo. Para desactivar esta función, selecciona Desactivar Access Tech Screen Reader ou tócaa 2 veces.</string>
+  <string name="welcome_to_sandfly_text">Access Tech Screen Reader ofréceche comentarios de voz para que poidas usar o dispositivo sen mirar a pantalla. Esta función pode ser útil para as persoas que teñen dificultades para ver a pantalla. \n\nSe queres activar e desactivar Access Tech Screen Reader rapidamente coas teclas de volume, podes crear un atallo en Configuración de Access Tech Screen Reader &gt; Atallo de Access Tech Screen Reader.\n\nCando Access Tech Screen Reader está activado, o elemento enfocado na pantalla lese en voz alta.\n\nSe pasas o dedo cara á dereita, irás ao seguinte elemento; se o fas cara á esquerda, irás ao anterior.\n\nPasa o dedo cara á dereita agora para atopar o botón Seguinte.</string>
+  <string name="welcome_to_sandfly_text_tts">Access Tech Screen Reader ofréceche comentarios de voz para que poidas usar o dispositivo sen mirar a pantalla. Esta función pode ser útil para as persoas que teñan dificultades para ver a pantalla. \n\nSe queres activar ou desactivar Access Tech Screen Reader rapidamente coas teclas de volume, podes crear un atallo. Para facelo, vai a Configuración de Access Tech Screen Reader e selecciona a opción Atallo de Access Tech Screen Reader.\n\nCando a función Access Tech Screen Reader está activada, o elemento enfocado na pantalla lese en voz alta.\n\nSe pasas o dedo cara á dereita, irás ao seguinte elemento; se o fas cara á esquerda, irás ao anterior.\n\nPasa o dedo cara á dereita agora para atopar o botón Seguinte.</string>
   <string name="welcome_to_sandfly_page_idle_announcement">Pasa o dedo cara á dereita agora para atopar o botón Seguinte</string>
   <string name="explore_by_touch_title">Arrastrar o dedo para explorar</string>
   <string name="explore_by_touch_text">Tamén podes enfocar un elemento arrastrando o dedo pola pantalla.\n\nFai a proba: toca a pantalla e arrastra o dedo cara á esquina inferior esquerda ata que atopes o botón Seguinte.</string>
@@ -942,7 +942,7 @@
   <string name="scrolling_item_text">Proba a desprazarte pasando 2 dedos cara arriba ou cara abaixo</string>
   <string name="scrolling_text_completed">Moi ben! Desprazácheste ata a parte inferior da pantalla.\n\nPasa o dedo cara á dereita para encontrar o botón da páxina seguinte.</string>
   <string name="system_gestures_title">Engadir 1 dedo para usar os xestos do sistema</string>
-  <string name="system_gestures_text">É dicir, cando esteas usando SandFly, poderás ir á pantalla de inicio pasando 2 dedos (e non 1) cara arriba desde a parte inferior.\n\nSe probas estes xestos agora, pecharase o titorial. Recomendámosche que esperes ata rematalo.</string>
+  <string name="system_gestures_text">É dicir, cando esteas usando Access Tech Screen Reader, poderás ir á pantalla de inicio pasando 2 dedos (e non 1) cara arriba desde a parte inferior.\n\nSe probas estes xestos agora, pecharase o titorial. Recomendámosche que esperes ata rematalo.</string>
   <string name="system_gestures_home_text">Para ir á pantalla de inicio, pasa 2 dedos cara arriba desde a parte inferior da pantalla.</string>
   <string name="system_gestures_overview_screen_text">Para ir ás aplicacións recentes, pasa 2 dedos cara arriba desde a parte inferior da pantalla e mantena premida. Logo, sóltaa. Con este xesto accederás á pantalla Visión xeral.</string>
   <string name="system_gestures_back_text">Para volver, pasa 2 dedos cara ao centro da pantalla desde o bordo esquerdo ou dereito.</string>
@@ -950,18 +950,18 @@
   <string name="system_gestures_open_notifications_text_for_3_button_navigation">Para abrir as notificacións, pasa 2 dedos cara abaixo desde a parte superior da pantalla. Despois podes pechalas pasándoos cara arriba.\n\nFai a proba.</string>
   <string name="system_gestures_accessibility_shortcut_text">Para abrir o atallo de accesibilidade, pasa 3 dedos cara arriba desde a parte inferior da pantalla.</string>
   <string name="adjusting_volume_title">Axustar o volume</string>
-  <string name="adjusting_volume_head">O volume da voz de SandFly recibe o nome de \"volume de accesibilidade\". Axústase de forma independente ao volume do contido multimedia.\n\nPara axustar o volume de accesibilidade:</string>
+  <string name="adjusting_volume_head">O volume da voz de Access Tech Screen Reader recibe o nome de \"volume de accesibilidade\". Axústase de forma independente ao volume do contido multimedia.\n\nPara axustar o volume de accesibilidade:</string>
   <string name="adjusting_volume_first_instruction">Mantén 1 dedo na pantalla</string>
   <string name="adjusting_volume_second_instruction">Ao mesmo tempo, preme a tecla de subida ou baixada de volume no lateral do dispositivo</string>
   <string name="adjusting_volume_tail">Ao cabo duns segundos, oirás o novo volume de accesibilidade.\n\nProba a axustalo agora.</string>
   <string name="menus_title">Usar os menús e os controis</string>
-  <string name="menus_sandfly_menu_text">O menú de SandFly inclúe controis e opcións de configuración que podes necesitar a miúdo.\n\nÁbreo agora tocando a pantalla con 3 dedos.</string>
-  <string name="menus_sandfly_menu_text_pre_r">O menú de SandFly inclúe controis e opcións de configuración que podes necesitar a miúdo.\n\nÁbreo agora pasando o dedo cara abaixo e despois cara á dereita.</string>
-  <string name="menus_selector_text">Estes atallos poden axudarche a cambiar rapidamente a configuración (por exemplo, pasar da navegación por caracteres á navegación por palabras ou cambiar a velocidade da fala de SandFly).\n\nPara cambiar rapidamente os controis de lectura, pasa 3 dedos cara á esquerda ou cara á dereita.\n\nMáis tarde podes personalizar o menú de SandFly e os controis de lectura en Configuración de SandFly.</string>
-  <string name="menus_selector_text_pre_r">Estes atallos poden axudarche a cambiar rapidamente a configuración (por exemplo, pasar da navegación por caracteres á navegación por palabras ou cambiar a velocidade da fala de SandFly).\n\nPara cambiar rapidamente os controis de lectura, pasa o dedo cara abaixo e despois cara arriba.\n\nMáis tarde podes personalizar o menú de SandFly e os controis de lectura en Configuración de SandFly</string>
+  <string name="menus_sandfly_menu_text">O menú de Access Tech Screen Reader inclúe controis e opcións de configuración que podes necesitar a miúdo.\n\nÁbreo agora tocando a pantalla con 3 dedos.</string>
+  <string name="menus_sandfly_menu_text_pre_r">O menú de Access Tech Screen Reader inclúe controis e opcións de configuración que podes necesitar a miúdo.\n\nÁbreo agora pasando o dedo cara abaixo e despois cara á dereita.</string>
+  <string name="menus_selector_text">Estes atallos poden axudarche a cambiar rapidamente a configuración (por exemplo, pasar da navegación por caracteres á navegación por palabras ou cambiar a velocidade da fala de Access Tech Screen Reader).\n\nPara cambiar rapidamente os controis de lectura, pasa 3 dedos cara á esquerda ou cara á dereita.\n\nMáis tarde podes personalizar o menú de Access Tech Screen Reader e os controis de lectura en Configuración de Access Tech Screen Reader.</string>
+  <string name="menus_selector_text_pre_r">Estes atallos poden axudarche a cambiar rapidamente a configuración (por exemplo, pasar da navegación por caracteres á navegación por palabras ou cambiar a velocidade da fala de Access Tech Screen Reader).\n\nPara cambiar rapidamente os controis de lectura, pasa o dedo cara abaixo e despois cara arriba.\n\nMáis tarde podes personalizar o menú de Access Tech Screen Reader e os controis de lectura en Configuración de Access Tech Screen Reader</string>
   <string name="all_set_title">Todo listo</string>
-  <string name="all_set_text">Xa tes todo listo para usar SandFly.\n\nPodes seguir aprendendo acerca doutros temas ou consultar esta información de novo cando queiras na configuración de SandFly.</string>
-  <string name="sandfly_tutorial_text">Para seleccionar un tema, pasa o dedo cara á dereita. Para desfrutar da mellor experiencia, activa SandFly antes de comezar.</string>
+  <string name="all_set_text">Xa tes todo listo para usar Access Tech Screen Reader.\n\nPodes seguir aprendendo acerca doutros temas ou consultar esta información de novo cando queiras na configuración de Access Tech Screen Reader.</string>
+  <string name="sandfly_tutorial_text">Para seleccionar un tema, pasa o dedo cara á dereita. Para desfrutar da mellor experiencia, activa Access Tech Screen Reader antes de comezar.</string>
   <string name="basic_navigation_link_text">Navegación básica</string>
   <string name="basic_navigation_link_subtext">Pasa dun elemento a outro, desprázate pola pantalla, utiliza os menús e moito máis</string>
   <string name="text_editing_link_text">Edición de texto</string>
@@ -971,14 +971,14 @@
   <string name="image_description_link_text">Descricións de imaxes</string>
   <string name="image_description_link_subtext">Proba as descricións de imaxes</string>
   <string name="voice_commands_link_text">Comandos de voz</string>
-  <string name="voice_commands_link_subtext">Controla SandFly coa voz</string>
+  <string name="voice_commands_link_subtext">Controla Access Tech Screen Reader coa voz</string>
   <string name="screen_search_link_text">Atopar na pantalla</string>
   <string name="screen_search_link_subtext">Busca elementos concretos na pantalla</string>
   <string name="additional_tips_link_text">Tarefas cotiás</string>
   <string name="additional_tips_link_subtext">Descubre como facer chamadas, enviar mensaxes e moito máis</string>
   <string name="practice_gestures_link_text">Practicar xestos</string>
   <string name="practice_gestures_link_subtext">Proba distintos xestos e aprende para que serven</string>
-  <string name="choose_tutorial_title">Escolla do modo de interacción con SandFly</string>
+  <string name="choose_tutorial_title">Escolla do modo de interacción con Access Tech Screen Reader</string>
   <string name="touch_tutorial_button">Titorial de xestos táctiles</string>
   <string name="keyboard_tutorial_button">Titorial do teclado</string>
   <string name="using_text_boxes_title">Como utilizar as caixas de texto?</string>
@@ -988,23 +988,23 @@
   <string name="typing_text_title">Como escribir texto?</string>
   <string name="basic_typing_text_text">Cando esteas nunha caixa de texto, abrirase un teclado na parte inferior da pantalla.</string>
   <string name="typing_text_text">Despraza o dedo polo teclado. Cando escoites a letra que queres escribir, levántao.\n\nProba a activar a caixa de texto que aparece a continuación e a escribir o teu nome.</string>
-  <string name="typing_text_with_braille_keyboard_text">Tamén podes escribir co teclado braille. Búscao na configuración de SandFly.</string>
+  <string name="typing_text_with_braille_keyboard_text">Tamén podes escribir co teclado braille. Búscao na configuración de Access Tech Screen Reader.</string>
   <string name="other_ways_to_type_title">Outras formas de escribir</string>
-  <string name="other_ways_to_type_text">Hai outras formas de escribir en SandFly. Por exemplo, podes usar o toque dobre para poñer unha letra.</string>
-  <string name="basic_other_ways_to_type_text">Hai outras formas de escribir en SandFly. Por exemplo, podes usar o dobre toque para poñer unha letra. Podes cambiar esta opción máis tarde na configuración de SandFly &gt; Teclado en pantalla &gt; Preferencia de escritura.</string>
-  <string name="basic_other_ways_to_type_text_tts">Hai outras formas de escribir en SandFly. Por exemplo, podes usar o dobre toque para poñer unha letra. Podes cambiar esta opción máis adiante na configuración de SandFly. Selecciona Teclado en pantalla e, a continuación, Preferencia de escritura.</string>
+  <string name="other_ways_to_type_text">Hai outras formas de escribir en Access Tech Screen Reader. Por exemplo, podes usar o toque dobre para poñer unha letra.</string>
+  <string name="basic_other_ways_to_type_text">Hai outras formas de escribir en Access Tech Screen Reader. Por exemplo, podes usar o dobre toque para poñer unha letra. Podes cambiar esta opción máis tarde na configuración de Access Tech Screen Reader &gt; Teclado en pantalla &gt; Preferencia de escritura.</string>
+  <string name="basic_other_ways_to_type_text_tts">Hai outras formas de escribir en Access Tech Screen Reader. Por exemplo, podes usar o dobre toque para poñer unha letra. Podes cambiar esta opción máis adiante na configuración de Access Tech Screen Reader. Selecciona Teclado en pantalla e, a continuación, Preferencia de escritura.</string>
   <string name="change_typing_preference_text">Cambiar preferencia de escritura</string>
   <string name="moving_cursor_title">Como mover o cursor?</string>
   <string name="moving_cursor_text">Unha vez activada unha caixa de texto, podes pasar o dedo cara arriba ou cara abaixo para mover o curso entre as letras.\n\nProba o xesto na seguinte caixa de texto.</string>
-  <string name="edit_box_text">Dámosche a benvida a SandFly</string>
+  <string name="edit_box_text">Dámosche a benvida a Access Tech Screen Reader</string>
   <string name="selecting_text_title">Como seleccionar texto?</string>
   <string name="selecting_text_text">Nunha caixa de texto, pon o cursor ao principio do texto que queres seleccionar.\n\nPara iniciar o modo de selección, toca a pantalla dúas veces con dous dedos e mantena premida. A continuación, despraza o cursor ao final do fragmento. Para finalizar o modo de selección, toca a pantalla dúas veces con dous dedos e mantena premida de novo.\n\nProba a seleccionar \"Dámosche a benvida\" na caixa de texto que aparece a continuación.</string>
-  <string name="selecting_text_text_pre_r">Nunha caixa de texto, pon o cursor ao principio do fragmento que queres seleccionar.\n\nPara abrir o menú de SandFly, pasa o dedo cara abaixo e despois cara á dereita. Toca dúas veces en Accións e, a continuación, inicia o modo de selección. Despraza o cursor ao final do fragmento.\n\nAbre de novo o menú de SandFly e toca dúas veces as accións para finalizar o modo de selección.\n\nProba a seleccionar \"Dámosche a benvida\" na caixa de texto que aparece a continuación.</string>
+  <string name="selecting_text_text_pre_r">Nunha caixa de texto, pon o cursor ao principio do fragmento que queres seleccionar.\n\nPara abrir o menú de Access Tech Screen Reader, pasa o dedo cara abaixo e despois cara á dereita. Toca dúas veces en Accións e, a continuación, inicia o modo de selección. Despraza o cursor ao final do fragmento.\n\nAbre de novo o menú de Access Tech Screen Reader e toca dúas veces as accións para finalizar o modo de selección.\n\nProba a seleccionar \"Dámosche a benvida\" na caixa de texto que aparece a continuación.</string>
   <string name="copy_cut_paste_title">Como copiar, cortar e pegar texto?</string>
   <string name="copy_text">Se, unha vez seleccionado o texto, queres copialo, toca a pantalla dúas veces con tres dedos.\n\nProba a copiar unha palabra da caixa de texto que aparece a continuación.</string>
   <string name="cut_paste_text">Para cortar un fragmento de texto, toca a pantalla dúas veces con tres dedos e mantena premida.\n\nPara pegar o texto, toca a pantalla tres veces con tres dedos.\n\nProba a pegar unha palabra na caixa de texto que aparece a continuación.</string>
-  <string name="copy_text_pre_r">Despois de seleccionar un fragmento de texto, podes copialo a través do menú de SandFly. Para abrir o menú de SandFly, pasa o dedo cara abaixo e despois cara á dereita. Toca dúas veces en Accións e, logo, copia o texto.\n\nProba a copiar unha palabra da caixa de texto que aparece a continuación.</string>
-  <string name="cut_paste_text_pre_r">Para cortar ou pegar un fragmento de texto, abre o menú de SandFly e toca dúas veces en Accións.\n\nProba a pegar unha palabra na caixa de texto que aparece a continuación.</string>
+  <string name="copy_text_pre_r">Despois de seleccionar un fragmento de texto, podes copialo a través do menú de Access Tech Screen Reader. Para abrir o menú de Access Tech Screen Reader, pasa o dedo cara abaixo e despois cara á dereita. Toca dúas veces en Accións e, logo, copia o texto.\n\nProba a copiar unha palabra da caixa de texto que aparece a continuación.</string>
+  <string name="cut_paste_text_pre_r">Para cortar ou pegar un fragmento de texto, abre o menú de Access Tech Screen Reader e toca dúas veces en Accións.\n\nProba a pegar unha palabra na caixa de texto que aparece a continuación.</string>
   <string name="edit_box_hint_paste_text">Pega aquí o texto</string>
   <string name="typo_correction_title">Revisión</string>
   <string name="typo_correction_text">Podes usar a revisión para comprobar a ortografía ou a gramática nas caixas de texto.\n\nFai a proba: enfoca a caixa de texto de abaixo, que contén erros ortográficos. Despois, pasa 3 dedos cara á dereita ata encontrar a función Revisar.</string>
@@ -1047,9 +1047,9 @@
   <string name="container_item_subtext_pre_r">Para ir ao seguinte contedor, pasa o dedo cara abaixo</string>
   <string name="container_item_exit_subtext_pre_r">Para saír deste contedor, pasa o dedo cara abaixo</string>
   <string name="voice_commands_title">Comandos de voz</string>
-  <string name="voice_commands_text">Podes usar a voz para controlar SandFly de forma rápida.\n\nPor exemplo, podes dicir un comando para cambiar o modo de navegación, pasar ao seguinte título, copiar texto e activar moitas outras funcións.\n\nSe queres probalo agora, pasa o dedo cara á dereita e despois cara arriba.</string>
+  <string name="voice_commands_text">Podes usar a voz para controlar Access Tech Screen Reader de forma rápida.\n\nPor exemplo, podes dicir un comando para cambiar o modo de navegación, pasar ao seguinte título, copiar texto e activar moitas outras funcións.\n\nSe queres probalo agora, pasa o dedo cara á dereita e despois cara arriba.</string>
   <string name="using_screen_search_title">Como usar a función Busca directa?</string>
-  <string name="using_screen_search_text">A función Busca directa permíteche buscar contido específico na pantalla.\n\nPara probala, abre o menú de SandFly tocando con tres dedos e selecciona a opción Busca directa. Escribe unha palabra clave, como \"seguinte\", para atopar elementos con ese texto na pantalla.\n\nProba a buscar \"seguinte\" para atopar o seguinte botón.</string>
+  <string name="using_screen_search_text">A función Busca directa permíteche buscar contido específico na pantalla.\n\nPara probala, abre o menú de Access Tech Screen Reader tocando con tres dedos e selecciona a opción Busca directa. Escribe unha palabra clave, como \"seguinte\", para atopar elementos con ese texto na pantalla.\n\nProba a buscar \"seguinte\" para atopar o seguinte botón.</string>
   <string name="screen_search_navigation_title">Navegación coa función Busca directa</string>
   <string name="screen_search_navigation_text">Podes alternar rapidamente entre diferentes resultados de Busca directa despois de seleccionar un resultado.\n\nPara facelo, usa os controis de lectura pasando tres dedos á esquerda ou á dereita ata atopar o elemento chamado Busca directa.\n\nVamos facer unha proba. Abaixo tes unha lista de tres botóns, todos co texto \"acción\" incluído. Busca \"acción\" mediante a Busca directa e, despois, explora os resultados.</string>
   <string name="screen_search_action_button_1_text">Acción 1</string>
@@ -1070,40 +1070,40 @@
   <string name="lookout_text">Lookout usa a cámara para obter detalles sobre os obxectos, as imaxes e o texto da túa contorna.  Podes usar esta aplicación para ler sinais, organizar o correo e moito máis.</string>
   <string name="lookout_tips">Lookout ten distintos modos para as diferentes tarefas que queiras abordar. Por exemplo, se queres escanear unha páxina de texto, selecciona o modo de documentos.</string>
   <string name="checking_notifications_title">Como revisar as notificacións</string>
-  <string name="checking_notifications_text_head">SandFly avisarate cando recibas unha notificación nova.</string>
+  <string name="checking_notifications_text_head">Access Tech Screen Reader avisarate cando recibas unha notificación nova.</string>
   <string name="checking_notifications_step_one">Primeiro, pasa catro dedos cara abaixo para acceder á notificación.</string>
   <string name="checking_notifications_step_two">Despois pasa o dedo cara á esquerda ou cara á dereita para navegar na notificación.</string>
   <string name="checking_notifications_text_tail">Podes comprobar que aplicacións teñen as notificacións activadas en Configuración &gt; Notificacións.</string>
   <string name="checking_notifications_text_tail_tts">Podes comprobar que aplicacións teñen as notificacións activadas na opción Notificacións, en Configuración.</string>
   <string name="checking_notifications_tips">Para revisar o historial de notificacións, pasa dous dedos cara abaixo desde a parte superior da pantalla</string>
   <string name="image_description_playground_title">Probar as descricións de imaxes</string>
-  <string name="image_description_playground_content_one">Despois de enfocar unha imaxe, abre o menú de SandFly e selecciona Describir imaxe.\n\nTes unha foto abaixo. Proba a facer o que che acabamos de indicar.</string>
-    <string name="image_description_playground_content_two">Podes cambiar a opción de descrición de imaxes en calquera momento na configuración de SandFly &gt; Descricións de imaxes e pantalla.</string>
-    <string name="image_description_playground_content_two_tts">Podes cambiar a opción de descrición de imaxes en calquera momento na configuración de SandFly, na opción Descricións de imaxes e pantalla.</string>
-  <string name="image_description_sample_image_content_description">Imaxe de proba: Toca a pantalla con 3 dedos para abrir o menú de SandFly e selecciona a opción Describir imaxe para oír a descrición.</string>
+  <string name="image_description_playground_content_one">Despois de enfocar unha imaxe, abre o menú de Access Tech Screen Reader e selecciona Describir imaxe.\n\nTes unha foto abaixo. Proba a facer o que che acabamos de indicar.</string>
+    <string name="image_description_playground_content_two">Podes cambiar a opción de descrición de imaxes en calquera momento na configuración de Access Tech Screen Reader &gt; Descricións de imaxes e pantalla.</string>
+    <string name="image_description_playground_content_two_tts">Podes cambiar a opción de descrición de imaxes en calquera momento na configuración de Access Tech Screen Reader, na opción Descricións de imaxes e pantalla.</string>
+  <string name="image_description_sample_image_content_description">Imaxe de proba: Toca a pantalla con 3 dedos para abrir o menú de Access Tech Screen Reader e selecciona a opción Describir imaxe para oír a descrición.</string>
   <string name="practice_gestures_title">Practicar xestos</string>
   <string name="practice_keyboard_gestures_title">Practicar os atallos de teclado</string>
   <string name="pref_gesture_set_key_title">Conxunto de xestos</string>
-  <string name="practice_gestures_text">Proba a facer calquera xesto de SandFly diante da pantalla e escoita para que serve.\n\nToca a pantalla con dous dedos. Practica tocando a pantalla unha, dúas ou tres veces con dous, tres ou catro dedos.\n\nTamén podes tocar a pantalla dúas veces con dous, tres ou catro dedos e mantela premida.</string>
-  <string name="practice_gestures_text_pre_r">Proba a facer calquera xesto de SandFly diante da pantalla e escoita para que serve.\n\nProba calquera xesto no que se forme un ángulo recto con dous movementos. Por exemplo, pasa o dedo cara abaixo e logo cara á dereita sen levantalo entre os dous movementos.</string>
-  <string name="practice_keyboard_gestures_text">Preme unha tecla ou unha combinación de teclas do teclado físico para escoitar a súa función. Pulsa Escape ou Control + W para saír.\n\nTamén podes practicar os xestos de SandFly aquí.</string>
+  <string name="practice_gestures_text">Proba a facer calquera xesto de Access Tech Screen Reader diante da pantalla e escoita para que serve.\n\nToca a pantalla con dous dedos. Practica tocando a pantalla unha, dúas ou tres veces con dous, tres ou catro dedos.\n\nTamén podes tocar a pantalla dúas veces con dous, tres ou catro dedos e mantela premida.</string>
+  <string name="practice_gestures_text_pre_r">Proba a facer calquera xesto de Access Tech Screen Reader diante da pantalla e escoita para que serve.\n\nProba calquera xesto no que se forme un ángulo recto con dous movementos. Por exemplo, pasa o dedo cara abaixo e logo cara á dereita sen levantalo entre os dous movementos.</string>
+  <string name="practice_keyboard_gestures_text">Preme unha tecla ou unha combinación de teclas do teclado físico para escoitar a súa función. Pulsa Escape ou Control + W para saír.\n\nTamén podes practicar os xestos de Access Tech Screen Reader aquí.</string>
   <string name="button_1">Botón 1</string>
   <string name="button_2">Botón 2</string>
   <string name="button_3">Botón 3</string>
   <string name="button_4">Botón 4</string>
   <string name="activated_view">Activouse %1$s</string>
-  <string name="sandfly_inactive_title">SandFly está desactivado</string>
-  <string name="sandfly_inactive_warning_message">Este titorial funciona mellor se activas SandFly. Podes cambiar esta opción en Configuración.\n\nSe continuas sen activar SandFly, é posible que algunha parte do titorial non funcione como debería.</string>
+  <string name="sandfly_inactive_title">Access Tech Screen Reader está desactivado</string>
+  <string name="sandfly_inactive_warning_message">Este titorial funciona mellor se activas Access Tech Screen Reader. Podes cambiar esta opción en Configuración.\n\nSe continuas sen activar Access Tech Screen Reader, é posible que algunha parte do titorial non funcione como debería.</string>
   <string name="do_not_show_again_check_box">Non mostrar de novo</string>
   <string name="sandfly_inactive_warning_positive_button">Continuar de todos os modos</string>
   <string name="sandfly_inactive_go_to_settings_button">Ir a Configuración</string>
   <string name="sandfly_inactive_stay_in_tutorial_button">Continuar co titorial</string>
   <string name="sandfly_inactive_exit_tutorial_button">Saír do titorial</string>
   <string name="sandfly_inactive_not_now_button">Agora non</string>
-  <string name="sandfly_inactive_message_practice_gestures">Para probar os xestos, primeiro activa SandFly</string>
-  <string name="sandfly_inactive_message_image_description">Para probar as descricións de imaxes, primeiro activa SandFly</string>
+  <string name="sandfly_inactive_message_practice_gestures">Para probar os xestos, primeiro activa Access Tech Screen Reader</string>
+  <string name="sandfly_inactive_message_image_description">Para probar as descricións de imaxes, primeiro activa Access Tech Screen Reader</string>
   <string name="sandfly_inactive_close_tutorial_button">Pechar titorial</string>
-  <string name="wear_training_welcome_paragraph">Cando SandFly está activado, o elemento enfocado na pantalla lese en voz alta.\n\nSe pasas o dedo cara á dereita, irás ao seguinte elemento. Se o pasas cara á esquerda, irás ao anterior.\n\nPasa o dedo cara á dereita agora ata atopar o botón Seguinte.</string>
+  <string name="wear_training_welcome_paragraph">Cando Access Tech Screen Reader está activado, o elemento enfocado na pantalla lese en voz alta.\n\nSe pasas o dedo cara á dereita, irás ao seguinte elemento. Se o pasas cara á esquerda, irás ao anterior.\n\nPasa o dedo cara á dereita agora ata atopar o botón Seguinte.</string>
   <string name="wear_training_scroll_text" tools:ignore="PluralsCandidate">Pasa %1$d dedos cara arriba ou cara abaixo.</string>
   <string name="wear_training_go_back_title">Atrás</string>
   <string name="wear_training_go_back_text" tools:ignore="PluralsCandidate">Cando queiras volver atrás, pasa %1$d dedos cara á dereita desde o bordo da pantalla.</string>
@@ -1113,7 +1113,7 @@
   <string name="wear_training_volume_up_text">Pasa o dedo cara á dereita e despois cara arriba</string>
   <string name="wear_training_volume_down_title">Baixar volume</string>
   <string name="wear_training_volume_down_text">Pasa o dedo cara á dereita e despois cara abaixo</string>
-  <string name="wear_training_open_sandfly_menu_title">Abrir menú de SandFly</string>
+  <string name="wear_training_open_sandfly_menu_title">Abrir menú de Access Tech Screen Reader</string>
   <string name="wear_training_open_sandfly_menu_text">Para abrir a configuración e os controis que poidas necesitar acotío, pasa o dedo cara abaixo e despois cara á dereita</string>
   <string name="wear_training_typing_title">Escritura</string>
   <string name="wear_training_typing_text1">Para escribir, pasa o dedo polo teclado. Cando oias a letra que queres escribir, levanta o dedo.</string>
@@ -1122,8 +1122,8 @@
   <string name="wear_training_typing_text4">Para pechar o teclado e deixar de escribir, pasa dous dedos á dereita desde o bordo esquerdo da pantalla.</string>
   <string name="wear_training_typing_text5">Próbao máis abaixo.</string>
   <string name="wear_training_typing_practice_button_content_description">Escribir co teclado</string>
-  <string name="wear_training_end_tutorial_title">Xa podes empezar a usar SandFly</string>
-  <string name="wear_new_feature_page_title">Dámosche a benvida á versión actualizada de SandFly</string>
+  <string name="wear_training_end_tutorial_title">Xa podes empezar a usar Access Tech Screen Reader</string>
+  <string name="wear_new_feature_page_title">Dámosche a benvida á versión actualizada de Access Tech Screen Reader</string>
   <string name="wear_new_feature_page_content">Notarás que se corrixiron algúns erros e que cambiou o modo en que se move o foco</string>
   <string name="wear_new_feature_page_button_content_description">Terminar</string>
   <string name="watch_remote_intent_success_confirmation_text">Abriuse no teléfono</string>
@@ -1208,7 +1208,7 @@
   <string name="confirm_download_all_image_captioning_message">Oirás unha descrición breve cando enfoques unha imaxe ou icona nas aplicacións compatibles</string>
   <string name="confirm_download_checkbox_text">Non mostrar de novo</string>
   <string name="confirm_download_positive_button_text">Descargar</string>
-  <string name="confirm_download_negative_button_hint">De todos os xeitos, SandFly pode describir o texto que apareza nas imaxes</string>
+  <string name="confirm_download_negative_button_hint">De todos os xeitos, Access Tech Screen Reader pode describir o texto que apareza nas imaxes</string>
   <string name="downloading_icon_detection_hint">Descargando descricións automáticas de iconas</string>
   <string name="download_icon_detection_successful_hint">Descargáronse as descricións das iconas</string>
   <string name="download_icon_detection_failed_hint">Non se puideron descargar as descricións automáticas de iconas</string>
@@ -1230,14 +1230,14 @@
   <string name="delete_icon_detection_dialog_title">Queres eliminar as descricións automáticas de iconas?</string>
   <string name="delete_image_description_dialog_title">Queres eliminar as descricións automáticas de imaxes?</string>
   <string name="delete_all_image_captioning_dialog_title">Queres eliminar as descricións automáticas de iconas e imaxes?</string>
-  <string name="delete_dialog_message">Se máis adiante queres escoitar estas descricións de novo, podes descargar esta función desde a configuración de SandFly</string>
-  <string name="delete_all_dialog_message">Eliminaranse as descricións automáticas de iconas e imaxes.\n\nPara obtelas de novo máis adiante, podes descargar estas funcións na configuración de SandFly.</string>
+  <string name="delete_dialog_message">Se máis adiante queres escoitar estas descricións de novo, podes descargar esta función desde a configuración de Access Tech Screen Reader</string>
+  <string name="delete_all_dialog_message">Eliminaranse as descricións automáticas de iconas e imaxes.\n\nPara obtelas de novo máis adiante, podes descargar estas funcións na configuración de Access Tech Screen Reader.</string>
   <string name="delete_dialog_positive_button_text">Eliminar</string>
   <string name="delete_dialog_negative_button_text">Cancelar</string>
   <string name="delete_icon_description_hint">Elimináronse as descricións automáticas de iconas</string>
   <string name="delete_image_description_hint">Elimináronse as descricións automáticas de imaxes</string>
   <string name="delete_all_image_captioning_hint">Elimináronse as descricións automáticas de iconas e imaxes</string>
-  <string name="gemini_enable_dialog_title">Usar Gemini en SandFly</string>
+  <string name="gemini_enable_dialog_title">Usar Gemini en Access Tech Screen Reader</string>
   <string name="gemini_disable_dialog_message">Identificación do contido da pantalla con Gemini</string>
   <string name="disable_gemini_dialog_subtext">Activa esta función para permitir a identificación do contido da pantalla con Gemini</string>
   <string name="gemini_error_message">Produciuse un erro. Téntao de novo.</string>
@@ -1297,9 +1297,9 @@
   <string name="browse_mode_off_hint">Modo de navegación desactivado</string>
   <string name="browse_mode_double_trigger_modifier">%1$s %1$s</string>
   <string name="title_smart_browse_mode">Modo de navegación intelixente</string>
-  <string name="summary_smart_browse_mode">Activa ou desactiva automaticamente o modo de navegación en función do elemento no que esteas. Esta opción sincroniza o enfoque de entrada co de SandFly.</string>
+  <string name="summary_smart_browse_mode">Activa ou desactiva automaticamente o modo de navegación en función do elemento no que esteas. Esta opción sincroniza o enfoque de entrada co de Access Tech Screen Reader.</string>
   <string name="typing_echo_change_visual_feedback">Eco do teclado físico: %1$s</string>
-  <string name="sandfly_turn_off_title">Queres desactivar SandFly?</string>
+  <string name="sandfly_turn_off_title">Queres desactivar Access Tech Screen Reader?</string>
   <string name="sandfly_turn_off_button">Desactivar</string>
   <string name="sandfly_keep_on_button">Deixar activada</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
@@ -1311,7 +1311,7 @@
     <string name="summary_selector_switch_tts_engine">Cambia entre os motores de voz instalados</string>
     <string name="title_selector_voice_profile">Perfil de voz</string>
     <string name="title_pref_voice_profiles">Perfís de voz</string>
-    <string name="voice_profile_default">Predeterminado de SandFly</string>
+    <string name="voice_profile_default">Predeterminado de Access Tech Screen Reader</string>
     <string name="voice_profile_in_use">En uso: <xliff:g id="name" example="Reading">%1$s</xliff:g></string>
     <string name="spoken_language_unavailable_with_profile">O idioma falado non está dispoñible mentres se usa un perfil de voz</string>
     <string name="speech_engine_unavailable_with_profile">O motor de voz non está dispoñible mentres se usa un perfil de voz</string>
@@ -1344,10 +1344,10 @@
     <string name="title_pref_speech_pitch">Ton da voz</string>
     <string name="title_pref_speak_in_phrases">Enviar texto longo frase a frase</string>
     <string name="summary_pref_speak_in_phrases">Para motores de voz que tardan en deterse, como Gryphon, de xeito que ao pasar o dedo se deteña o texto longo ao momento. Moitos motores fan pausas máis longas entre frases enviadas por separado, así que deixa isto desactivado se o teu se detén rapidamente.</string>
-    <string name="battery_optimization_notification_title">A optimización da batería pode deter SandFly</string>
-    <string name="battery_optimization_notification_text">Neste teléfono, o aforro de batería pode deter SandFly despois de que se apague a pantalla, e SandFly queda sen voz ata que se reinicia. Toca para abrir a optimización da batería, escolle Todas as aplicacións, busca SandFly e escolle Non optimizar.</string>
+    <string name="battery_optimization_notification_title">A optimización da batería pode deter Access Tech Screen Reader</string>
+    <string name="battery_optimization_notification_text">Neste teléfono, o aforro de batería pode deter Access Tech Screen Reader despois de que se apague a pantalla, e Access Tech Screen Reader queda sen voz ata que se reinicia. Toca para abrir a optimización da batería, escolle Todas as aplicacións, busca Access Tech Screen Reader e escolle Non optimizar.</string>
     <string name="title_pref_mute_speech_while_recording">Silencio durante a gravación</string>
-    <string name="summary_pref_mute_speech_while_recording">Mentres unha aplicación grava sen auriculares conectados, SandFly só le en resposta aos teus xestos, teclas e escritura, e non le elementos como as notificacións, para que non se graven.</string>
+    <string name="summary_pref_mute_speech_while_recording">Mentres unha aplicación grava sen auriculares conectados, Access Tech Screen Reader só le en resposta aos teus xestos, teclas e escritura, e non le elementos como as notificacións, para que non se graven.</string>
     <string name="title_pref_switch_languages">Cambiar idioma automaticamente</string>
     <string name="title_pref_switch_dialects">Cambiar dialecto automaticamente</string>
     <string name="category_collapsed">Contraído</string>
@@ -1358,7 +1358,7 @@
     <string name="template_battery_level_unknown">Nivel de batería descoñecido</string>
     <string name="value_charger_connected">Cargador conectado</string>
     <string name="title_pref_screen_announcements">Acender e apagar a pantalla</string>
-    <string name="summary_pref_screen_announcements">Escolle o que le SandFly cando a pantalla se apaga ou se acende e cando se desbloquea o teléfono</string>
+    <string name="summary_pref_screen_announcements">Escolle o que le Access Tech Screen Reader cando a pantalla se apaga ou se acende e cando se desbloquea o teléfono</string>
     <string name="title_pref_screen_announcements_over_media">Ler durante a reprodución de contido multimedia</string>
     <string name="title_screen_announcements_screen_off">Cando se apaga a pantalla</string>
     <string name="title_screen_announcements_screen_on">Cando se acende a pantalla</string>
@@ -1375,24 +1375,24 @@
     <string name="title_pref_navigation">Navegación</string>
     <string name="title_pref_category_more">Máis</string>
     <string name="title_pref_reserve_vibration_watch_gestures">Reservar xestos para Vibration Watch</string>
-    <string name="summary_pref_reserve_vibration_watch_gestures">SandFly deixa de xestionar os toques únicos e dobres con dous dedos para que Samsung Vibration Watch poida usalos. Activa Vibration Watch na configuración de accesibilidade do reloxo.</string>
+    <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader deixa de xestionar os toques únicos e dobres con dous dedos para que Samsung Vibration Watch poida usalos. Activa Vibration Watch na configuración de accesibilidade do reloxo.</string>
     <string name="title_pref_speakerphone_away_from_ear">Altofalante ao afastar o teléfono da orella</string>
     <string name="summary_pref_speakerphone_away_from_ear">Durante unha chamada, cambia ao altofalante cando afastas o teléfono da orella e volve ao auricular cando o achegas de novo.</string>
     <string name="summary_pref_speakerphone_needs_permission">Necesita un permiso que Android non concede aos lectores de pantalla. Para concedelo, executa este comando con adb ou Shizuku e despois volve a esta pantalla: %1$s</string>
     <string name="action_copy_command">Copiar comando</string>
     <string name="command_copied">Copiouse o comando</string>
     <string name="title_pref_speech_control">Permitir que outras aplicacións falen</string>
-    <string name="summary_pref_speech_control">As aplicacións que permitas poden ler texto coa voz de SandFly. Mentres o dispositivo está bloqueado, só poden falar as aplicacións que tamén permitas co dispositivo bloqueado.</string>
+    <string name="summary_pref_speech_control">As aplicacións que permitas poden ler texto coa voz de Access Tech Screen Reader. Mentres o dispositivo está bloqueado, só poden falar as aplicacións que tamén permitas co dispositivo bloqueado.</string>
     <string name="title_pref_speech_control_sound">Reproducir un son antes de que falen outras aplicacións</string>
     <string name="speech_control_apps_category">Aplicacións</string>
     <string name="speech_control_no_apps">Aínda non se conectou ningunha aplicación.</string>
-    <string name="speech_control_ask_title">Queres permitir que <xliff:g id="app" example="Tasker">%1$s</xliff:g> fale a través de SandFly?</string>
+    <string name="speech_control_ask_title">Queres permitir que <xliff:g id="app" example="Tasker">%1$s</xliff:g> fale a través de Access Tech Screen Reader?</string>
     <string name="speech_control_allow">Permitir</string>
     <string name="speech_control_deny">Non permitir</string>
-    <string name="permission_speak_label">falar a través de SandFly</string>
-    <string name="permission_speak_description">Permite que a aplicación solicite ler texto coa voz de SandFly. SandFly pídeche confirmación antes de que a aplicación poida falar.</string>
-    <string name="permission_braille_display_label">solicitar ser unha liña braille para SandFly</string>
-    <string name="permission_braille_display_description">Permite que a aplicación solicite ser unha liña braille para SandFly. Se o permites en SandFly, pode ler todo o que hai na pantalla e controlar o dispositivo. SandFly pídeche confirmación primeiro.</string>
+    <string name="permission_speak_label">falar a través de Access Tech Screen Reader</string>
+    <string name="permission_speak_description">Permite que a aplicación solicite ler texto coa voz de Access Tech Screen Reader. Access Tech Screen Reader pídeche confirmación antes de que a aplicación poida falar.</string>
+    <string name="permission_braille_display_label">solicitar ser unha liña braille para Access Tech Screen Reader</string>
+    <string name="permission_braille_display_description">Permite que a aplicación solicite ser unha liña braille para Access Tech Screen Reader. Se o permites en Access Tech Screen Reader, pode ler todo o que hai na pantalla e controlar o dispositivo. Access Tech Screen Reader pídeche confirmación primeiro.</string>
     <string name="title_pref_phonetic_letters_mode">Ler letras foneticamente</string>
     <string name="phonetic_letters_mode_off">Desactivado</string>
     <string name="phonetic_letters_mode_after_letter_delay">Despois da letra, cunha pausa, como \"h, Hotel\"</string>
@@ -1400,7 +1400,7 @@
     <string name="phonetic_letters_mode_instead_of_letter">En lugar da letra, como \"Hotel\"</string>
     <string name="title_pref_emoji_speech">Emojis</string>
     <string name="emoji_speech_engine">Lidos polo motor de voz</string>
-    <string name="emoji_speech_names">Lidos por SandFly</string>
+    <string name="emoji_speech_names">Lidos por Access Tech Screen Reader</string>
     <string name="emoji_speech_none">Ningún</string>
     <string name="summary_selector_menu_emoji">Cambia como se len os emojis</string>
     <string name="emoji_speech_state">Emojis: <xliff:g example="Read by SandFly" id="state">%1$s</xliff:g></string>
@@ -1420,7 +1420,7 @@
     <string name="pref_table_speak_row_column_numbers_summary">Le os números de fila e columna das celas das táboas</string>
     <string name="title_pref_speak_notifications">Ler notificacións</string>
     <string name="summary_pref_speak_notifications">Le en voz alta as notificacións novas cando chegan. As chamadas entrantes lense sempre.</string>
-    <string name="title_pref_notification_list">Usar a lista de notificacións de SandFly</string>
+    <string name="title_pref_notification_list">Usar a lista de notificacións de Access Tech Screen Reader</string>
     <string name="title_pref_notification_parts">Detalles das notificacións</string>
     <string name="notification_part_title">Título</string>
     <string name="notification_part_text">Texto</string>
@@ -1447,7 +1447,7 @@
     </plurals>
     <string name="edge_gestures_title">Bordos</string>
     <string name="title_pref_audio_output_device">Dispositivo de saída de audio</string>
-    <string name="dialog_title_audio_output_device">Escolle onde reproducir o son de SandFly</string>
+    <string name="dialog_title_audio_output_device">Escolle onde reproducir o son de Access Tech Screen Reader</string>
     <string name="value_audio_output_device_default">Predeterminado do sistema</string>
     <string name="value_audio_output_device_speaker">Altofalante do teléfono</string>
     <string name="value_audio_output_device_bluetooth_or_wired">Dispositivo Bluetooth ou con cable</string>
@@ -1459,9 +1459,9 @@
     <string name="value_audio_output_device_usb_device">Dispositivo de audio USB</string>
     <string name="summary_pref_speaker_devices_none">Ningún</string>
     <string name="summary_pref_speaker_devices_no_devices">Aínda non se conectou ningún dispositivo Bluetooth ou con cable</string>
-    <string name="pref_reduce_window_delay_summary">SandFly le as pantallas novas máis rápido cando as animacións están desactivadas. Isto desactiva as animacións en todo o teléfono.</string>
+    <string name="pref_reduce_window_delay_summary">Access Tech Screen Reader le as pantallas novas máis rápido cando as animacións están desactivadas. Isto desactiva as animacións en todo o teléfono.</string>
     <string name="dialog_message_detailed_ai_description">As imaxes seleccionadas envíanse á API de Gemini de Google para describilas. Coa IA no dispositivo activada, descríbense neste teléfono e non se envían.\n\nCunha clave da API gratuíta, Google pode conservar o que recibe, usalo para mellorar os seus produtos e facer que o revisen persoas. A IA xenerativa é experimental, polo que cometerá erros. Aplícanse as <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>.</string>
-    <string name="dialog_message_detailed_ai_promotion">As descricións detalladas das imaxes funcionan coa IA xenerativa. As imaxes seleccionadas envíanse á API de Gemini de Google para describilas. Coa IA no dispositivo activada, descríbense neste teléfono e non se envían.\n\nCunha clave da API gratuíta, Google pode conservar o que recibe, usalo para mellorar os seus produtos e facer que o revisen persoas. A IA xenerativa é experimental, polo que cometerá erros. Podes desactivar as descricións detalladas das imaxes en calquera momento na configuración de SandFly.\n\nAplícanse as <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>.</string>
+    <string name="dialog_message_detailed_ai_promotion">As descricións detalladas das imaxes funcionan coa IA xenerativa. As imaxes seleccionadas envíanse á API de Gemini de Google para describilas. Coa IA no dispositivo activada, descríbense neste teléfono e non se envían.\n\nCunha clave da API gratuíta, Google pode conservar o que recibe, usalo para mellorar os seus produtos e facer que o revisen persoas. A IA xenerativa é experimental, polo que cometerá erros. Podes desactivar as descricións detalladas das imaxes en calquera momento na configuración de Access Tech Screen Reader.\n\nAplícanse as <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>.</string>
     <string name="dialog_message_screen_overview_promotion">Envíase unha captura da pantalla á API de Gemini de Google para describila, o que tarda varios segundos. Coa IA no dispositivo activada, descríbese neste teléfono e non se envía.\n\nCunha clave da API gratuíta, Google pode conservar o que recibe, usalo para mellorar os seus produtos e facer que o revisen persoas. A IA xenerativa é experimental, polo que cometerá erros. Aplícanse as <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>.</string>
     <string name="shortcut_title_open_app">Abrir aplicación</string>
     <string name="shortcut_open_app">Abrir <xliff:g id="app_name" example="Gmail">%1$s</xliff:g></string>
@@ -1499,7 +1499,7 @@
     <string name="value_rotor_step_45">45 graos</string>
     <string name="value_rotor_step_60">60 graos</string>
     <string name="title_pref_low_latency_audio">Audio de baixa latencia</string>
-    <string name="summary_pref_low_latency_audio">Reproduce os sons e a voz de SandFly pola vía de audio máis rápida do teléfono para que se oian antes. Desactívao se a voz ou os sons se entrecortan ou soan mal.</string>
+    <string name="summary_pref_low_latency_audio">Reproduce os sons e a voz de Access Tech Screen Reader pola vía de audio máis rápida do teléfono para que se oian antes. Desactívao se a voz ou os sons se entrecortan ou soan mal.</string>
     <string name="value_focus_delay_150ms_default">0,15 segundos (predeterminado)</string>
     <string name="value_focus_delay_10ms_no_delay">Sen retardo (0,01 segundos)</string>
     <string name="value_focus_delay_25ms">0,025 segundos</string>
@@ -1515,12 +1515,12 @@
     <string name="title_pref_wrap_around">Navegación circular</string>
     <string name="summary_pref_wrap_around">Ao pasar o dedo despois do último elemento vaise ao primeiro, e antes do primeiro vaise ao último. Se está desactivada, reprodúcese un son ao final.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Corrixir exploración táctil bloqueada</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Sen o permiso DUMP, SandFly só pode avisar de que a exploración táctil pode estar bloqueada. Para que poida corrixila, executa: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Sen o permiso DUMP, Access Tech Screen Reader só pode avisar de que a exploración táctil pode estar bloqueada. Para que poida corrixila, executa: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Corrixindo a exploración táctil</string>
     <string name="stuck_touch_exploration_fixed">Corrixiuse a exploración táctil</string>
     <string name="stuck_touch_exploration_not_fixed">A exploración táctil segue bloqueada. Reinicia o teléfono para corrixila.</string>
     <string name="stuck_touch_exploration_restart">A exploración táctil pode estar bloqueada. Reinicia o teléfono para corrixila.</string>
-    <string name="stuck_touch_exploration_grant_dump">A exploración táctil pode estar bloqueada. Reinicia o teléfono para corrixila ou concede a SandFly o permiso DUMP con ADB para que poida corrixila.</string>
+    <string name="stuck_touch_exploration_grant_dump">A exploración táctil pode estar bloqueada. Reinicia o teléfono para corrixila ou concede a Access Tech Screen Reader o permiso DUMP con ADB para que poida corrixila.</string>
     <string name="title_pref_window_names">Nomes das ventás</string>
     <string name="window_names_always">Sempre</string>
     <string name="window_names_until_first_item">Sempre, interrompido polo primeiro elemento</string>
@@ -1557,7 +1557,7 @@
     <string name="template_list_position">Posición <xliff:g id="position" example="2">%1$d</xliff:g> de <xliff:g id="count" example="3">%2$d</xliff:g></string>
     <string name="template_item_details_order_picked_up">Colleuse <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 1 of 3">%2$s</xliff:g></string>
     <string name="template_item_details_order_dropped">Soltouse <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 2 of 3">%2$s</xliff:g></string>
-    <string name="item_details_order_footer">SandFly le os detalles dun elemento nesta orde. Para cambiala, mantén premido un detalle e arrástrao cara arriba ou cara abaixo. Con SandFly activado, toca dúas veces e mantén premido, e despois arrastra. Tamén podes usar as accións Mover cara arriba e Mover cara abaixo.</string>
+    <string name="item_details_order_footer">Access Tech Screen Reader le os detalles dun elemento nesta orde. Para cambiala, mantén premido un detalle e arrástrao cara arriba ou cara abaixo. Con Access Tech Screen Reader activado, toca dúas veces e mantén premido, e despois arrastra. Tamén podes usar as accións Mover cara arriba e Mover cara abaixo.</string>
     <string name="title_pref_speak_items_before_scroll">Ler os elementos antes de que se despracen á vista</string>
     <string name="gemini_error_api_key">Gemini non aceptou a clave da API. Comproba a clave na configuración de Servizos de IA.</string>
     <string name="gemini_error_quota">Alcanzouse o límite de uso da túa clave da API de Gemini. Téntao de novo máis tarde.</string>
@@ -1581,11 +1581,11 @@
         <item>@string/speech_stream_call</item>
     </string-array>
     <string name="title_pref_play_installer">Aparece instalado desde Google Play</string>
-    <string name="summary_pref_play_installer">Indica a outras aplicacións que SandFly se instalou desde Google Play. Algunhas aplicacións, como algunhas aplicacións bancarias, desactivan os servizos de accesibilidade instalados desde calquera outra orixe. Require Shizuku e só cambia o que se lles indica ás aplicacións sobre a orixe de SandFly.</string>
-    <string name="summary_pref_play_installer_pending">Activado, pero Google Play aínda non se rexistrou como instalador. SandFly defínao cando Shizuku está dispoñible.</string>
+    <string name="summary_pref_play_installer">Indica a outras aplicacións que Access Tech Screen Reader se instalou desde Google Play. Algunhas aplicacións, como algunhas aplicacións bancarias, desactivan os servizos de accesibilidade instalados desde calquera outra orixe. Require Shizuku e só cambia o que se lles indica ás aplicacións sobre a orixe de Access Tech Screen Reader.</string>
+    <string name="summary_pref_play_installer_pending">Activado, pero Google Play aínda non se rexistrou como instalador. Access Tech Screen Reader defínao cando Shizuku está dispoñible.</string>
     <string name="notification_list_show_all">Mostrar todo</string>
     <string name="notification_list_show_less">Mostrar menos</string>
-    <string name="title_pref_quick_settings">Usar a configuración rápida de SandFly</string>
+    <string name="title_pref_quick_settings">Usar a configuración rápida de Access Tech Screen Reader</string>
     <string name="title_pref_quick_settings_items">Panel de configuración rápida</string>
     <string name="quick_settings_title">Configuración rápida</string>
     <string name="quick_settings_wifi">Wifi</string>
@@ -1688,7 +1688,7 @@
     <string name="handwriting_download_failed">Non se puido descargar o recoñecemento de escritura a man. Comproba a conexión a internet.</string>
     <string name="handwriting_unsupported_language">O recoñecemento de escritura a man non está dispoñible neste idioma</string>
     <string name="title_pref_handwriting_keyboard">Teclado de escritura a man</string>
-    <string name="summary_pref_handwriting_keyboard">Activa a escritura SandFly na configuración do teclado de Android</string>
+    <string name="summary_pref_handwriting_keyboard">Activa a escritura Access Tech Screen Reader na configuración do teclado de Android</string>
     <string name="title_pref_handwriting_wait">Agarda despois de escribir</string>
     <string name="value_handwriting_wait_200">0,2 segundos</string>
     <string name="value_handwriting_wait_300">0,3 segundos</string>
@@ -1697,7 +1697,7 @@
     <string name="value_handwriting_wait_600">0,6 segundos</string>
     <string name="value_handwriting_wait_800">0,8 segundos</string>
     <string name="value_handwriting_wait_1000">1 segundo</string>
-    <string name="handwriting_keyboard_name">Escritura a man SandFly</string>
+    <string name="handwriting_keyboard_name">Escritura a man Access Tech Screen Reader</string>
     <string name="handwriting_space">Espazo</string>
     <string name="handwriting_new_line">Nova liña</string>
     <string name="handwriting_tutorial_intro">Titorial do teclado de escritura a man. Escribe cun dedo en calquera parte da pantalla. O que escribes introdúcese cando te detés un momento. Para rematar o titorial, pasa tres dedos cara abaixo.</string>
@@ -1786,7 +1786,7 @@
     <string name="settings_export_done">Configuración exportada. As claves API non están incluídas</string>
     <string name="settings_export_failed">Non se puido exportar a configuración</string>
     <string name="settings_import_done">Configuración importada</string>
-    <string name="settings_import_failed">Este ficheiro non é un ficheiro de configuración SandFly ou Backtalk ou non se puido ler</string>
+    <string name="settings_import_failed">Este ficheiro non é un ficheiro de configuración Access Tech Screen Reader ou Backtalk ou non se puido ler</string>
     <string name="sound_mode_needs_access">Permite o acceso a Non molestar para activar ou desactivar Silencio.</string>
     <string name="keycombo_menu_category_arrow_key_nav">Navegación coas frechas</string>
     <string name="arrow_key_nav_toggle">Activar ou desactivar a navegación coas frechas</string>
@@ -1812,13 +1812,13 @@
     </string-array>
     <string name="title_pref_dictation_auto_stop">Detención automática tras silencio</string>
     <string name="dictation_ai_same">O mesmo que en Servizos de IA</string>
-    <string name="navigation_settings_link">Configuración de SandFly &gt; Navegación</string>
-    <string name="navigation_settings_link_tts">Configuración de SandFly e, a continuación, Navegación</string>
+    <string name="navigation_settings_link">Configuración de Access Tech Screen Reader &gt; Navegación</string>
+    <string name="navigation_settings_link_tts">Configuración de Access Tech Screen Reader e, a continuación, Navegación</string>
     <string name="shortcut_reserved_for_vibration_watch">Reservado para Vibration Watch en Xestos</string>
-    <string name="speech_control_ask_text">A aplicación pode dicir texto coa voz de SandFly. Podes cambialo en Configuración, Fala, Permitir que outras aplicacións falen.</string>
-    <string name="sandfly_exit_watermark_text_no_menu_gesture">SandFly está activado. Para desactivalo, mantén dous dedos na pantalla durante 5 segundos. Para non mostrar máis esta mensaxe, desactiva Configuración de SandFly &gt; Pausa e desactivación &gt; Mostrar instrucións para desactivar SandFly.</string>
-    <string name="tutorial_link">Configuración de SandFly &gt; Axuda e comentarios &gt; Titorial de SandFly</string>
-    <string name="tutorial_link_tts">Configuración de SandFly e, a continuación, Axuda e comentarios e, a continuación, Titorial de SandFly</string>
+    <string name="speech_control_ask_text">A aplicación pode dicir texto coa voz de Access Tech Screen Reader. Podes cambialo en Configuración, Fala, Permitir que outras aplicacións falen.</string>
+    <string name="sandfly_exit_watermark_text_no_menu_gesture">Access Tech Screen Reader está activado. Para desactivalo, mantén dous dedos na pantalla durante 5 segundos. Para non mostrar máis esta mensaxe, desactiva Configuración de Access Tech Screen Reader &gt; Pausa e desactivación &gt; Mostrar instrucións para desactivar Access Tech Screen Reader.</string>
+    <string name="tutorial_link">Configuración de Access Tech Screen Reader &gt; Axuda e comentarios &gt; Titorial de Access Tech Screen Reader</string>
+    <string name="tutorial_link_tts">Configuración de Access Tech Screen Reader e, a continuación, Axuda e comentarios e, a continuación, Titorial de Access Tech Screen Reader</string>
   <string name="shortcut_add_to_clipboard">Engadir ao portapapeis</string>
   <string name="title_clipboard_history">Historial do portapapeis</string>
   <string name="clipboard_history_empty">Non se copiou nada</string>
@@ -1845,10 +1845,10 @@
   <string name="keycombo_delete_keymap_title">Queres eliminar <xliff:g id="keymap_name" example="Custom">%1$s</xliff:g>?</string>
   <string name="keycombo_delete_keymap_button">Eliminar</string>
   <string name="keycombo_assign_dialog_custom_keymap_instruction">Preme as teclas do novo atallo.</string>
-    <string name="title_pref_sandfly_wallpaper">Usar SandFly como fondo de pantalla</string>
-    <string name="summary_pref_sandfly_wallpaper_set">SandFly é o fondo de pantalla</string>
+    <string name="title_pref_sandfly_wallpaper">Usar Access Tech Screen Reader como fondo de pantalla</string>
+    <string name="summary_pref_sandfly_wallpaper_set">Access Tech Screen Reader é o fondo de pantalla</string>
     <string name="title_pref_wallpaper_image">Imaxe do fondo de pantalla</string>
-    <string name="sandfly_wallpaper_description">Mantén SandFly en funcionamento nos teléfonos cuxo aforro de batería detén as aplicacións en segundo plano.</string>
+    <string name="sandfly_wallpaper_description">Mantén Access Tech Screen Reader en funcionamento nos teléfonos cuxo aforro de batería detén as aplicacións en segundo plano.</string>
     <string name="wallpaper_image_set">Estableceuse a imaxe de fondo</string>
     <string name="wallpaper_image_failed">Non se pode usar esta imaxe</string>
     <string name="title_pref_swipe_hold_time">Tempo de pausa tras pasar o dedo</string>
@@ -1954,10 +1954,10 @@
     <string name="title_pref_announce_full_charge">Anunciar a carga completa</string>
     <string name="battery_fully_charged">Batería cargada por completo</string>
     <string name="speech_control_locked_app"><xliff:g id="app" example="Tasker">%1$s</xliff:g> co dispositivo bloqueado</string>
-    <string name="speech_control_ask_locked_title">Queres permitir que <xliff:g id="app" example="Tasker">%1$s</xliff:g> fale a través de SandFly co dispositivo bloqueado?</string>
-    <string name="speech_control_ask_locked_text">A aplicación pode dicir texto coa voz de SandFly mentres o dispositivo está bloqueado. Para permitilo, o dispositivo debe estar desbloqueado. Podes cambialo en Configuración, Fala, Permitir que outras aplicacións falen.</string>
-    <string name="permission_speak_when_locked_label">falar a través de SandFly co dispositivo bloqueado</string>
-    <string name="permission_speak_when_locked_description">Permite que a aplicación solicite dicir texto coa voz de SandFly mentres o dispositivo está bloqueado. SandFly pregúntache por separado antes de permitilo.</string>
+    <string name="speech_control_ask_locked_title">Queres permitir que <xliff:g id="app" example="Tasker">%1$s</xliff:g> fale a través de Access Tech Screen Reader co dispositivo bloqueado?</string>
+    <string name="speech_control_ask_locked_text">A aplicación pode dicir texto coa voz de Access Tech Screen Reader mentres o dispositivo está bloqueado. Para permitilo, o dispositivo debe estar desbloqueado. Podes cambialo en Configuración, Fala, Permitir que outras aplicacións falen.</string>
+    <string name="permission_speak_when_locked_label">falar a través de Access Tech Screen Reader co dispositivo bloqueado</string>
+    <string name="permission_speak_when_locked_description">Permite que a aplicación solicite dicir texto coa voz de Access Tech Screen Reader mentres o dispositivo está bloqueado. Access Tech Screen Reader pregúntache por separado antes de permitilo.</string>
     <string name="title_pref_category_back_tap">Toque na parte traseira</string>
     <string name="title_pref_keep_speech_off_casts">Manter a voz no teléfono durante a emisión</string>
     <string name="title_pref_app_shortcuts">Atallos de aplicacións</string>
@@ -2021,7 +2021,7 @@
     <string name="pref_speak_grid_positions_title">Dicir información da grella e da táboa</string>
     <string name="pref_speak_role_without_pause_title">Dicir o tipo de elemento sen pausa</string>
     <string name="title_pref_speak_actions_available">Ler Accións dispoñibles</string>
-    <string name="title_pref_overview">Usar a visión xeral de SandFly</string>
+    <string name="title_pref_overview">Usar a visión xeral de Access Tech Screen Reader</string>
     <string name="title_pref_overview_newest_last">Aplicación máis recente abaixo</string>
     <string name="title_pref_overview_columns">Columnas</string>
     <string name="overview_title">Visión xeral</string>
@@ -2092,7 +2092,7 @@
     <string name="title_pref_phonetic_letters_review">Ler letras con exemplos ao revisar</string>
     <string name="title_pref_phonetic_letters_typing">Ler letras con exemplos ao escribir</string>
     <string name="overview_shizuku_not_running">Shizuku non se está executando</string>
-    <string name="overview_shizuku_not_allowed">Shizuku non permite SandFly</string>
+    <string name="overview_shizuku_not_allowed">Shizuku non permite Access Tech Screen Reader</string>
     <string name="stream_volume_needs_access">Permite o acceso a Non molestar para cambiar este volume.</string>
     <string name="corner_gestures_title">Esquinas</string>
     <string name="shortcut_move_to_item_below">Ir ao elemento de abaixo</string>
@@ -2156,7 +2156,7 @@
     <item>@string/text_entity_phone</item>
     <item>@string/text_entity_code</item>
   </string-array>
-    <string name="value_keep_models_until_stopped">Ata que SandFly se deteña</string>
+    <string name="value_keep_models_until_stopped">Ata que Access Tech Screen Reader se deteña</string>
     <string name="title_pref_model_download_server">Servidor de descarga de modelos</string>
     <string name="title_pref_settings_profiles">Perfís de configuración</string>
     <string name="title_pref_new_settings_profile">Novo perfil de configuración</string>
@@ -2236,8 +2236,8 @@
     <string name="screen_on_low_battery_20" formatted="false">Por baixo do 20 %</string>
     <string name="screen_on_low_battery_30" formatted="false">Por baixo do 30 %</string>
     <string name="screen_on_low_battery_50" formatted="false">Por baixo do 50 %</string>
-    <string name="permission_direct_touch_label">escoller onde SandFly dá toque directo á aplicación</string>
-    <string name="permission_direct_touch_description">Permite que a aplicación active ou desactive o toque directo de SandFly en partes da súa pantalla mentres está en primeiro plano. Podes desactivar o toque directo para a aplicación na configuración de SandFly.</string>
+    <string name="permission_direct_touch_label">escoller onde Access Tech Screen Reader dá toque directo á aplicación</string>
+    <string name="permission_direct_touch_description">Permite que a aplicación active ou desactive o toque directo de Access Tech Screen Reader en partes da súa pantalla mentres está en primeiro plano. Podes desactivar o toque directo para a aplicación na configuración de Access Tech Screen Reader.</string>
     <string name="punctuation_none">Ningún</string>
     <string name="title_pref_punctuation_none_keep_meaning">Ler os símbolos que cambian o significado</string>
     <string name="title_pref_version_history">Historial de versións</string>
@@ -2724,7 +2724,7 @@
     <string name="title_pref_wrap_around_reading_controls">Navegación circular nos controis de lectura</string>
     <string name="title_pref_leave_system_bars">Pasar da barra de estado e da barra de navegación a outras ventás</string>
     <string name="title_pref_volume_change_silent_while_speaking">Cambiar o volume da voz sen anuncio mentres fala</string>
-    <string name="title_pref_volume_keys_take_all">SandFly xestiona todas as pulsacións das teclas de volume</string>
+    <string name="title_pref_volume_keys_take_all">Access Tech Screen Reader xestiona todas as pulsacións das teclas de volume</string>
     <string name="title_pref_volume_keys_hide_panel">Ocultar o panel de volume</string>
     <string name="title_pref_volume_keys_screen_off">Atallos das teclas de volume coa pantalla apagada</string>
     <string name="title_pref_volume_up_press">Premer subir volume</string>
@@ -2795,7 +2795,7 @@
     <string name="touch_hold_unavailable">Non dispoñible</string>
     <string name="touch_hold_no_focus">Ningún elemento ten o foco</string>
     <string name="title_pref_speak_password_characters">Dicir caracteres dos contrasinais</string>
-    <string name="summary_pref_speak_password_characters">Co teclado SandFly, di os caracteres escritos, eliminados e percorridos polo cursor nos campos de contrasinal</string>
+    <string name="summary_pref_speak_password_characters">Co teclado Access Tech Screen Reader, di os caracteres escritos, eliminados e percorridos polo cursor nos campos de contrasinal</string>
     <string name="shortcut_spell_password_field">Deletrear o campo de contrasinal</string>
     <string name="sandfly_keyboard_password_character"><xliff:g id="position" example="2">%1$d</xliff:g> <xliff:g id="character" example="capital B">%2$s</xliff:g></string>
     <string name="sandfly_keyboard_not_password_field">Non é un campo de contrasinal</string>
@@ -2830,7 +2830,7 @@
     <string name="shortcut_title_app_tiles">Mosaicos de aplicacións</string>
     <string name="shortcut_title_system_tiles">Mosaicos do sistema</string>
     <string name="app_shortcut_needs_shizuku">O atallo de aplicación precisa Shizuku iniciado mediante adb ou depuración sen fíos</string>
-    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> usa nomes obsoletos da API de SandFly</string>
+    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> usa nomes obsoletos da API de Access Tech Screen Reader</string>
     <string name="deprecated_api_replace">Substitúe <xliff:g id="deprecated_name" example="fyi.quin.backtalk.action.SPEAK">%1$s</xliff:g> por <xliff:g id="name" example="io.github.aaron_gh.sandfly.action.SPEAK">%2$s</xliff:g>.</string>
   <string name="value_focus_delay_500ms">0,5 segundos</string>
   <string name="value_focus_delay_750ms">0,75 segundos</string>
@@ -2872,7 +2872,7 @@
     <string name="announce_caller_once">Unha vez</string>
     <string name="announce_caller_repeat">Repetir mentres soa</string>
     <string name="title_pref_command_feedback_voice">Voz para as respostas de comandos e a edición de texto</string>
-    <string name="title_pref_command_feedback_over_speech">Ler as respostas de comandos por riba da voz de SandFly</string>
+    <string name="title_pref_command_feedback_over_speech">Ler as respostas de comandos por riba da voz de Access Tech Screen Reader</string>
     <string name="title_pref_item_types_spoken">Tipos de elemento que se len</string>
     <string name="item_type_link">Ligazón</string>
     <string name="item_type_tab">Pestana</string>
@@ -2974,7 +2974,7 @@
     <string name="title_pref_voice_phrases_not_understood">Gardar as frases non entendidas</string>
     <string name="voice_phrases_not_understood_listed">Engadida a Frases non entendidas.</string>
     <string name="title_pref_popup_voice">Voz para as mensaxes emerxentes</string>
-    <string name="title_pref_popup_over_speech">Ler as mensaxes emerxentes por riba da voz de SandFly</string>
+    <string name="title_pref_popup_over_speech">Ler as mensaxes emerxentes por riba da voz de Access Tech Screen Reader</string>
     <string name="title_pref_popup_queue">Poñer en cola as mensaxes emerxentes</string>
     <string name="announce_caller_twice">Dúas veces</string>
     <string name="announce_caller_three_times">Tres veces</string>
@@ -2997,7 +2997,7 @@
     <string name="title_pref_edge_menu_bottom_switch">Usar o bordo inferior como menú</string>
     <string name="edge_submenu_on_top_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, bordo superior</string>
     <string name="edge_submenu_on_bottom_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, bordo inferior</string>
-    <string name="summary_pref_play_installer_not_recorded">Activado, pero Android non rexistrou Google Play como instalador cando SandFly se reinstalou mediante Shizuku.</string>
+    <string name="summary_pref_play_installer_not_recorded">Activado, pero Android non rexistrou Google Play como instalador cando Access Tech Screen Reader se reinstalou mediante Shizuku.</string>
     <string name="title_add_last_spoken_phrase_to_clipboard">Engadir última frase pronunciada ao portapapeis</string>
     <string name="shortcut_copy_to_start_of_document">Copiar ata o inicio do documento</string>
     <string name="shortcut_copy_to_end_of_document">Copiar ata o final do documento</string>
@@ -3050,7 +3050,7 @@
   <string name="shortcut_zoom_in">Achegar</string>
   <string name="shortcut_zoom_out">Afastar</string>
   <string name="title_pref_reset_speech_settings">Restablecer a configuración da fala</string>
-  <string name="message_reset_speech_settings" formatted="false">Isto establece a velocidade, o ton e o volume da fala en 100 % e a voz en uso en «Predeterminado de SandFly».</string>
+  <string name="message_reset_speech_settings" formatted="false">Isto establece a velocidade, o ton e o volume da fala en 100 % e a voz en uso en «Predeterminado de Access Tech Screen Reader».</string>
   <string name="speech_settings_reset">Restableceuse a configuración da fala</string>
   <string name="title_pref_keyboard_echo_voice">Voz para o eco do teclado</string>
   <string name="title_pref_double_tap_after_swipe">Tocar dúas veces despois de pasar o dedo</string>
@@ -3109,11 +3109,11 @@
     <string name="command_perform_gesture_timeout">Ningún xesto en <xliff:g id="seconds" example="10">%1$d</xliff:g> segundos</string>
     <string name="script_builder_recording_started">Gravando. Preme o elemento, despois cada elemento posterior, como as entradas dun menú, e logo abre a notificación Gravando unha acción.</string>
     <string name="script_builder_recording_unnamed">Non se gravaron as presións en elementos sen ID nin etiqueta.</string>
-    <string name="hide_screen_turned_off_after_stop">Ocultar pantalla está desactivado. SandFly desactivouse xusto despois de ocultar a pantalla.</string>
+    <string name="hide_screen_turned_off_after_stop">Ocultar pantalla está desactivado. Access Tech Screen Reader desactivouse xusto despois de ocultar a pantalla.</string>
     <string name="title_pref_window_names_on_app_change">Nomes das ventás só ao cambiar de aplicación</string>
     <string name="directory_rights_message">Sube só contido que teñas dereito a distribuír: contido que fixeches ou que tes permiso para compartir. Isto aplícase a todo o que inclúe a subida, como o código e os sons.</string>
     <string name="directory_rights_agree">Aceptar e subir</string>
-    <string name="directory_version_removed">Versión <xliff:g id="version" example="1.2">%1$s</xliff:g> retirada por SandFly: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
+    <string name="directory_version_removed">Versión <xliff:g id="version" example="1.2">%1$s</xliff:g> retirada por Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Entrada braille</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Presións das teclas braille</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Teclas braille</string>
@@ -3151,7 +3151,7 @@
     <string name="directory_no_reviews">Sen recensións</string>
     <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
     <string name="directory_review_edited">editada o <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Eliminada por SandFly: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
+    <string name="directory_review_removed_reason">Eliminada por Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_reason">Motivo: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_yours">A túa recensión</string>
     <string name="directory_review_write">Escribir unha recensión</string>
@@ -3169,7 +3169,7 @@
     <string name="directory_respond">Responder</string>
     <string name="directory_review_revisions">Versións da recensión</string>
     <string name="directory_response_revisions">Versións da resposta</string>
-    <string name="directory_review_edited_by_sandfly">editada por SandFly</string>
+    <string name="directory_review_edited_by_sandfly">editada por Access Tech Screen Reader</string>
     <string name="directory_review_edit">Editar recensión</string>
     <string name="directory_review_delete">Eliminar recensión</string>
     <string name="directory_response_edit">Editar resposta</string>
@@ -3180,19 +3180,19 @@
     <string name="directory_notification_unread">Sen ler</string>
     <string name="directory_notification_review_new">Nova recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_review_edited">Editouse a recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">SandFly eliminou a túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">SandFly restaurou a túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">SandFly editou a túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">SandFly eliminou unha versión anterior da túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_deleted">Access Tech Screen Reader eliminou a túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_restored">Access Tech Screen Reader restaurou a túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_support_edited">Access Tech Screen Reader editou a túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader eliminou unha versión anterior da túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_new">Resposta á túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_edited">Editouse a resposta á túa recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">SandFly eliminou a túa resposta a unha recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">SandFly restaurou a túa resposta a unha recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">SandFly editou a túa resposta a unha recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">SandFly eliminou unha versión anterior da túa resposta a unha recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_deleted">Access Tech Screen Reader eliminou a túa resposta a unha recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_restored">Access Tech Screen Reader restaurou a túa resposta a unha recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_support_edited">Access Tech Screen Reader editou a túa resposta a unha recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader eliminou unha versión anterior da túa resposta a unha recensión de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_review_error_own">Non podes facer recensións do que subiches ti.</string>
     <string name="directory_review_error_owner">Só quen o subiu pode responder.</string>
-    <string name="directory_review_error_removed">SandFly eliminou este contido. Non se pode cambiar.</string>
+    <string name="directory_review_error_removed">Access Tech Screen Reader eliminou este contido. Non se pode cambiar.</string>
     <string name="directory_review_error_text">2000 caracteres como máximo.</string>
     <string name="directory_review_error_revisions">Editouse demasiadas veces.</string>
     <string name="directory_review_error_not_found">Non se atopou. Pode que se eliminase.</string>
@@ -3226,7 +3226,7 @@
     <string name="item_detail_description">Descrición</string>
     <string name="shortcut_toggle_explore_by_touch">Activar ou desactivar a exploración táctil</string>
     <string name="explore_by_touch_now_on">Exploración táctil activada</string>
-    <string name="explore_by_touch_now_off">Exploración táctil desactivada. Para activala, executa este comando cunha tecla ou desactiva e volve activar SandFly.</string>
+    <string name="explore_by_touch_now_off">Exploración táctil desactivada. Para activala, executa este comando cunha tecla ou desactiva e volve activar Access Tech Screen Reader.</string>
     <string name="live_recognition_torch">Lanterna</string>
     <string name="shortcut_list_gestures">Lista de xestos</string>
     <string name="shortcut_list_app_gestures">Lista de xestos desta aplicación</string>
@@ -3247,11 +3247,11 @@
     <string name="directory_version">Versión <xliff:g id="version" example="2">%1$s</xliff:g></string>
     <string name="directory_installed_version">Versión <xliff:g id="version" example="2">%1$s</xliff:g>, instalada</string>
     <string name="directory_update_available">Versión <xliff:g id="version" example="3">%1$s</xliff:g> dispoñible, versión <xliff:g id="installed" example="2">%2$s</xliff:g> instalada</string>
-    <string name="account_error_banned">Esta conta de SandFly está bloqueada.</string>
-    <string name="account_title">Conta de SandFly</string>
+    <string name="account_error_banned">Esta conta de Access Tech Screen Reader está bloqueada.</string>
+    <string name="account_title">Conta de Access Tech Screen Reader</string>
     <string name="account_not_signed_in">Sen iniciar sesión</string>
     <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Iniciar sesión nunha conta de SandFly</string>
+    <string name="account_sign_in">Iniciar sesión nunha conta de Access Tech Screen Reader</string>
     <string name="account_sign_in_message">Cada vez que inicias sesión envíase un código a este enderezo. O enderezo non se mostra a outras persoas.</string>
     <string name="account_email">Enderezo de correo electrónico</string>
     <string name="account_code">Código</string>
@@ -3266,19 +3266,19 @@
     <string name="account_error_name">O nome debe ter de 2 a 40 caracteres.</string>
     <string name="account_error_unavailable">Agora non se poden enviar correos de inicio de sesión. Téntao de novo máis tarde.</string>
     <string name="account_error_token">Pechouse a sesión. Volve iniciar sesión.</string>
-    <string name="sandfly_directory">Directorio de SandFly</string>
-    <string name="script_from_directory">Do directorio de SandFly.</string>
-    <string name="directory_upload">Subir ao directorio de SandFly</string>
+    <string name="sandfly_directory">Directorio de Access Tech Screen Reader</string>
+    <string name="script_from_directory">Do directorio de Access Tech Screen Reader.</string>
+    <string name="directory_upload">Subir ao directorio de Access Tech Screen Reader</string>
     <string name="directory_uploading">Subindo</string>
     <string name="directory_uploaded">Subiuse <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">As copias instaladas actualízanse automaticamente a esta versión só despois de que SandFly a asine.</string>
-    <string name="directory_theme_needs_version">O que se sube ao directorio de SandFly necesita unha versión.</string>
+    <string name="directory_uploaded_script">As copias instaladas actualízanse automaticamente a esta versión só despois de que Access Tech Screen Reader a asine.</string>
+    <string name="directory_theme_needs_version">O que se sube ao directorio de Access Tech Screen Reader necesita unha versión.</string>
     <string name="sound_theme_version">Versión</string>
     <string name="sound_theme_set_version">Definir versión</string>
     <string name="sound_theme_version_value">Versión <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Esta conta non pode subir contido ao directorio de SandFly.</string>
+    <string name="directory_error_banned">Esta conta non pode subir contido ao directorio de Access Tech Screen Reader.</string>
     <string name="directory_error_taken">Outra conta subiu un script con este ID ou un tema con este nome.</string>
-    <string name="directory_error_removed">SandFly retirou este elemento do directorio.</string>
+    <string name="directory_error_removed">Access Tech Screen Reader retirou este elemento do directorio.</string>
     <string name="directory_error_version">A versión debe ser posterior á <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
     <string name="directory_error_duplicate">Igual que <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> do directorio.</string>
     <string name="directory_error_large">O ficheiro é demasiado grande.</string>
@@ -3294,19 +3294,19 @@
     <string name="directory_install">Instalar</string>
     <string name="directory_report">Informar</string>
     <string name="directory_report_title">Informar de <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Envíase ao programador de SandFly.</string>
+    <string name="directory_report_message">Envíase ao programador de Access Tech Screen Reader.</string>
     <string name="directory_report_reason">Motivo</string>
     <string name="directory_reported">Enviouse o informe</string>
     <string name="directory_no_uploads">Non hai subidas</string>
     <string name="directory_kind_script">Script</string>
     <string name="directory_kind_theme">Tema de son</string>
-    <string name="directory_removed_by_sandfly">Retirado por SandFly</string>
+    <string name="directory_removed_by_sandfly">Retirado por Access Tech Screen Reader</string>
     <plurals name="directory_downloads">
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> descarga</item>
         <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> descargas</item>
     </plurals>
     <string name="directory_delete_title">Queres eliminar <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Retírase do directorio de SandFly. As copias instaladas consérvanse.</string>
+    <string name="directory_delete_message">Retírase do directorio de Access Tech Screen Reader. As copias instaladas consérvanse.</string>
     <string name="directory_delete">Eliminar</string>
     <string name="sound_themes_updates_category">Actualizacións</string>
     <string name="sound_themes_auto_update">Actualizar os temas de son automaticamente</string>
@@ -3317,12 +3317,12 @@
     <string name="sound_themes_up_to_date">Todos os temas de son están actualizados</string>
     <string name="title_pref_resume_volume_key">Presión da tecla de volume para retomar</string>
     <string name="value_resume_volume_key_none">Ningunha</string>
-    <string name="message_resume_keyguard_key">Para retomar, toca a notificación SandFly está en pausa, preme <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> ou bloquea e activa o teléfono para que se mostre a pantalla de bloqueo.</string>
-    <string name="message_resume_screen_on_key">Para retomar, toca a notificación SandFly está en pausa, preme <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> ou apaga e volve acender a pantalla.</string>
-    <string name="message_resume_manual_key">Para retomar, toca a notificación SandFly está en pausa ou preme <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
-    <string name="message_resume_keyguard_no_key">Para retomar, toca a notificación SandFly está en pausa ou bloquea e activa o teléfono para que se mostre a pantalla de bloqueo.</string>
-    <string name="message_resume_screen_on_no_key">Para retomar, toca a notificación SandFly está en pausa ou apaga e volve acender a pantalla.</string>
-    <string name="message_resume_manual_no_key">Para retomar, toca a notificación SandFly está en pausa.</string>
+    <string name="message_resume_keyguard_key">Para retomar, toca a notificación Access Tech Screen Reader está en pausa, preme <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> ou bloquea e activa o teléfono para que se mostre a pantalla de bloqueo.</string>
+    <string name="message_resume_screen_on_key">Para retomar, toca a notificación Access Tech Screen Reader está en pausa, preme <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> ou apaga e volve acender a pantalla.</string>
+    <string name="message_resume_manual_key">Para retomar, toca a notificación Access Tech Screen Reader está en pausa ou preme <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
+    <string name="message_resume_keyguard_no_key">Para retomar, toca a notificación Access Tech Screen Reader está en pausa ou bloquea e activa o teléfono para que se mostre a pantalla de bloqueo.</string>
+    <string name="message_resume_screen_on_no_key">Para retomar, toca a notificación Access Tech Screen Reader está en pausa ou apaga e volve acender a pantalla.</string>
+    <string name="message_resume_manual_no_key">Para retomar, toca a notificación Access Tech Screen Reader está en pausa.</string>
     <string name="resume_press_volume_down_triple">a tecla de baixar volume 3 veces rapidamente</string>
     <string name="resume_press_volume_down_double">a tecla de baixar volume 2 veces rapidamente</string>
     <string name="resume_press_volume_down_long">e mantén a tecla de baixar volume</string>

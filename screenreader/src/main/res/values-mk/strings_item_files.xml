@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Распореди на копчиња</string>
     <string name="item_file_exported">Извезено</string>
     <string name="item_file_export_failed">Не може да се извезе</string>
-    <string name="item_file_not_read">Оваа датотека не е датотека со ставки на SandFly или не може да се прочита</string>
+    <string name="item_file_not_read">Оваа датотека не е датотека со ставки на Access Tech Screen Reader или не може да се прочита</string>
     <string name="item_file_settings_file">Ова е датотека со поставки. Увезете ја преку „Резервна копија и враќање“ &gt; „Увези поставки“</string>
-    <string name="item_file_newer">Оваа датотека е од понова верзија на SandFly</string>
+    <string name="item_file_newer">Оваа датотека е од понова верзија на Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Ништо не е увезено</string>
     <string name="item_file_imported">Увезено: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Изоставено:</string>

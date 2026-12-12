@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Amamephu okhiye</string>
     <string name="item_file_exported">Kuthunyelwe</string>
     <string name="item_file_export_failed">Ayikwazanga ukuthumela</string>
-    <string name="item_file_not_read">Lokhu akuyona ifayela yezinto ze-SandFly, noma ayikwazanga ukufundwa</string>
+    <string name="item_file_not_read">Lokhu akuyona ifayela yezinto ze-Access Tech Screen Reader, noma ayikwazanga ukufundwa</string>
     <string name="item_file_settings_file">Leli yifayela lezilungiselelo. Lingenise ngeYenza isipele futhi ubuyise > Ngenisa izilungiselelo</string>
-    <string name="item_file_newer">Leli fayela livela enguqulweni entsha ye-SandFly</string>
+    <string name="item_file_newer">Leli fayela livela enguqulweni entsha ye-Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Akukho okungeniswe</string>
     <string name="item_file_imported">Kungeniswe: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Okushiyiwe:</string>

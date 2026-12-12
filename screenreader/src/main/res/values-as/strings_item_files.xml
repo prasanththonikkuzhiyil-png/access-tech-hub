@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">কীমেপ</string>
     <string name="item_file_exported">ৰপ্তানি কৰা হ’ল</string>
     <string name="item_file_export_failed">ৰপ্তানি কৰিব পৰা নগ’ল</string>
-    <string name="item_file_not_read">এই ফাইল SandFly বস্তুৰ ফাইল নহয়, বা পঢ়িব পৰা নগ’ল</string>
+    <string name="item_file_not_read">এই ফাইল Access Tech Screen Reader বস্তুৰ ফাইল নহয়, বা পঢ়িব পৰা নগ’ল</string>
     <string name="item_file_settings_file">এইটো ছেটিঙৰ ফাইল। ইয়াক বেকআপ আৰু পুনঃস্থাপন &gt; ছেটিংছ আমদানি কৰক ৰ জৰিয়তে আমদানি কৰক</string>
-    <string name="item_file_newer">এই ফাইল SandFly ৰ নতুন সংস্কৰণৰ</string>
+    <string name="item_file_newer">এই ফাইল Access Tech Screen Reader ৰ নতুন সংস্কৰণৰ</string>
     <string name="item_file_nothing_imported">একো আমদানি কৰা হোৱা নাই</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> আমদানি কৰা হ’ল</string>
     <string name="item_file_left_out">বাদ দিয়া হ’ল:</string>

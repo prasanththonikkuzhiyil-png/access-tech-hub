@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="sandfly_service_description">SandFly aktibatuta dagoenean, ahozko argibideak ematen ditu gailua pantailari begiratu gabe erabili ahal izan dezazun. Besteak beste, itsuak diren edo ikusmen-arazoak dituzten erabiltzaileentzat da lagungarria.\n\nSandFly-en bidez nabigatzeko:\n• Pasatu hatza eskuinera edo ezkerrera elementu batetik bestera joateko.\n• Sakatu birritan elementu bat hura aktibatzeko.\n• Arrastatu bi hatz gora edo behera egiteko.\n\nSandFly desaktibatzeko:\n• Sakatu etengailua. Ingerada bat agertuko da. Sakatu birritan etengailua.\n• Berrespen-mezuan, sakatu Ados. Ondoren, sakatu birritan Ados.</string>
-  <string name="sandfly_service_html_description"><![CDATA[SandFly aktibatuta dagoenean, ahozko argibideak ematen ditu, gailua pantailari begiratu gabe erabili ahal izan dezazun. Pantaila ikusteko zailtasuna duten pertsonentzat da aproposa SandFly, baita pantaila ikusi ezin den egoeretan edonork erabiltzeko ere.<br><br><b>SandFly erabiltzeko argibideak</b><br>• Pasatu hatza eskuinera edo ezkerrera elementu batetik bestera joateko.<br>• Sakatu birritan elementu bat hura aktibatzeko.<br>• Arrastatu 2 hatz gora eta behera egiteko.<br><b>SandFly desaktibatzeko argibideak</b><br>1. Ezarpenetan, sakatu <b>Erabili SandFly</b>. Ingerada bat agertuko da. Saka ezazu birritan.<br>2. Berrespen-mezuan, sakatu <b>Gelditu</b>. Ingerada bat agertuko da. Saka ezazu birritan.]]></string>
+  <string name="sandfly_service_description">Access Tech Screen Reader aktibatuta dagoenean, ahozko argibideak ematen ditu gailua pantailari begiratu gabe erabili ahal izan dezazun. Besteak beste, itsuak diren edo ikusmen-arazoak dituzten erabiltzaileentzat da lagungarria.\n\nAccess Tech Screen Reader-en bidez nabigatzeko:\n• Pasatu hatza eskuinera edo ezkerrera elementu batetik bestera joateko.\n• Sakatu birritan elementu bat hura aktibatzeko.\n• Arrastatu bi hatz gora edo behera egiteko.\n\nAccess Tech Screen Reader desaktibatzeko:\n• Sakatu etengailua. Ingerada bat agertuko da. Sakatu birritan etengailua.\n• Berrespen-mezuan, sakatu Ados. Ondoren, sakatu birritan Ados.</string>
+  <string name="sandfly_service_html_description"><![CDATA[Access Tech Screen Reader aktibatuta dagoenean, ahozko argibideak ematen ditu, gailua pantailari begiratu gabe erabili ahal izan dezazun. Pantaila ikusteko zailtasuna duten pertsonentzat da aproposa Access Tech Screen Reader, baita pantaila ikusi ezin den egoeretan edonork erabiltzeko ere.<br><br><b>Access Tech Screen Reader erabiltzeko argibideak</b><br>• Pasatu hatza eskuinera edo ezkerrera elementu batetik bestera joateko.<br>• Sakatu birritan elementu bat hura aktibatzeko.<br>• Arrastatu 2 hatz gora eta behera egiteko.<br><b>Access Tech Screen Reader desaktibatzeko argibideak</b><br>1. Ezarpenetan, sakatu <b>Erabili Access Tech Screen Reader</b>. Ingerada bat agertuko da. Saka ezazu birritan.<br>2. Berrespen-mezuan, sakatu <b>Gelditu</b>. Ingerada bat agertuko da. Saka ezazu birritan.]]></string>
   <string name="sandfly_service_summary">Erabili pantaila-irakurgailu bat elementuak ozen irakurrita entzuteko</string>
-  <string name="sandfly_preferences_title">SandFly-en ezarpenak</string>
+  <string name="sandfly_preferences_title">Access Tech Screen Reader-en ezarpenak</string>
   <string name="tts_preferences_title">Testua ahots bihurtzea</string>
   <string name="language_options">Hizkuntzak</string>
   <string name="spoken_language">Hitz egiteko hizkuntza</string>
@@ -13,7 +13,7 @@
   <string name="label_manager_summary_title">Kudeatu etiketa pertsonalizatuak</string>
   <string name="label_manager_package_title">Kudeatu %1$s aplikazioaren etiketak</string>
   <string name="manage_label">Kudeatu etiketa</string>
-  <string name="label_manager_no_packages_message">Ez dago etiketa pertsonalizaturik.\n\n<b>Nola sortzen dira etiketa pertsonalizatuak?</b>\nJoan etiketarik ez duen irudi batera, eta gehi iezaiozu etiketa bat SandFly-en menuko aukera erabilita.</string>
+  <string name="label_manager_no_packages_message">Ez dago etiketa pertsonalizaturik.\n\n<b>Nola sortzen dira etiketa pertsonalizatuak?</b>\nJoan etiketarik ez duen irudi batera, eta gehi iezaiozu etiketa bat Access Tech Screen Reader-en menuko aukera erabilita.</string>
   <string name="label_manager_timestamp_text">Azken aldatze-data: %1$s</string>
   <string name="search_mode_cancel">Bilaketa bertan behera utzi da.</string>
   <string name="notification_type_status_started">Hasi egin da</string>
@@ -68,7 +68,7 @@
   <string name="summary_pref_allow_frequent_content_change_announcement">Besteak beste, deskargatzen, gidatzeko jarraibideak erabiltzen eta antzeko ekintzetan ari garenean. Ezarpena desaktibatuta egon arren, garapenen berri izaten jarraituko duzu, baina ez horren maiz.</string>
   <string name="title_pref_explore_by_touch">Arakatu sakatuta</string>
   <string name="title_pref_category_controls">Kontrolatzeko aukerak</string>
-  <string name="title_pref_category_reduce_latency_summary">Ezarpen hauen bidez, SandFly-ek bizkorrago erantzuten du pantaila ukitu ondoren</string>
+  <string name="title_pref_category_reduce_latency_summary">Ezarpen hauen bidez, Access Tech Screen Reader-ek bizkorrago erantzuten du pantaila ukitu ondoren</string>
   <string name="reset_latency_settings_title">Berrezarri atzerapen-ezarpen guztiak</string>
   <string name="title_pref_single_tap">Aktibatzeko, sakatu behin</string>
   <string name="summary_pref_single_tap">Fokuratutako elementua aktibatzeko, saka ezazu behin. Birritan sakatuta baino bizkorrago nabigatzen da horrela.</string>
@@ -85,7 +85,7 @@
   <string name="title_pref_category_manage_focus_indicator">Fokuaren adierazlea</string>
   <string name="title_pref_category_manage_gestures">Keinuak</string>
   <string name="title_pref_manage_labels">Etiketa pertsonalizatuak</string>
-  <string name="title_pref_category_context_menu">SandFly-en menua</string>
+  <string name="title_pref_category_context_menu">Access Tech Screen Reader-en menua</string>
   <string name="title_pref_category_selector_menu">Irakurketa kontrolatzeko aukerak</string>
   <string name="title_pref_category_navigation_menu">Editatu nabigazio-aukerak</string>
   <string name="title_pref_manage_keyboard_shortcuts">Lasterbideak</string>
@@ -95,13 +95,13 @@
   <string name="title_pref_show_tos">Zerbitzu-baldintzak</string>
   <string name="title_pref_show_privacy_policy">Pribatutasun-gidalerroak</string>
   <string name="title_pref_category_fingerprint_touch_shortcuts">Hatz-marken keinuak</string>
-  <string name="title_pref_category_tutorial">SandFly-en tutoriala</string>
+  <string name="title_pref_category_tutorial">Access Tech Screen Reader-en tutoriala</string>
   <string name="title_pref_category_help_no_tutorial">Laguntza</string>
   <string name="title_pref_advanced_settings">Ezarpen aurreratuak</string>
-  <string name="title_pref_show_exit_watermark">Erakutsi SandFly desaktibatzeko argibideak</string>
-  <string name="summary_pref_show_exit_watermark">SandFly aktibatzen denean, erakutsi nola desaktibatu</string>
-  <string name="sandfly_exit_watermark_text">SandFly aktibatuta dago. Desaktibatzeko, eduki pantaila 2 hatzekin sakatuta 5 segundoz. Mezu hau erakusteari uzteko, sakatu pantaila 3 hatzekin SandFly-en menua ireki dadin.</string>
-  <string name="sandfly_exit_watermark_hint_text">SandFly aktibatuta dagoela adierazten duen banda-mezu bat agertzen da. SandFly desaktibatzeko, eduki pantaila 2 hatzekin sakatuta 5 segundoz. Banda-mezu hau kentzeko, joan SandFly-en ezarpenetara.</string>
+  <string name="title_pref_show_exit_watermark">Erakutsi Access Tech Screen Reader desaktibatzeko argibideak</string>
+  <string name="summary_pref_show_exit_watermark">Access Tech Screen Reader aktibatzen denean, erakutsi nola desaktibatu</string>
+  <string name="sandfly_exit_watermark_text">Access Tech Screen Reader aktibatuta dago. Desaktibatzeko, eduki pantaila 2 hatzekin sakatuta 5 segundoz. Mezu hau erakusteari uzteko, sakatu pantaila 3 hatzekin Access Tech Screen Reader-en menua ireki dadin.</string>
+  <string name="sandfly_exit_watermark_hint_text">Access Tech Screen Reader aktibatuta dagoela adierazten duen banda-mezu bat agertzen da. Access Tech Screen Reader desaktibatzeko, eduki pantaila 2 hatzekin sakatuta 5 segundoz. Banda-mezu hau kentzeko, joan Access Tech Screen Reader-en ezarpenetara.</string>
   <string name="reset_gesture_settings_title">Berrezarri keinuen ezarpenak</string>
   <string name="one_finger_gestures_title">Hatz bat</string>
   <string name="one_finger_back_forth_gestures_title">Hatz bat aurrera eta atzera</string>
@@ -117,7 +117,7 @@
   <string name="pref_verbosity_preset_change">%1$s da aktibo dagoen adierazgarritasun-maila.</string>
   <string name="pref_gesture_set_entry_0">0</string>
   <string name="pref_gesture_set_entry_1">1</string>
-  <string name="keycombo_keymap_changes_instruction_title">Eguneratu SandFly-en teklen mapa</string>
+  <string name="keycombo_keymap_changes_instruction_title">Eguneratu Access Tech Screen Reader-en teklen mapa</string>
   <string name="keycombo_keymap_changes_activity_content">Lasterbideak erabiltzen jarraitzeko, joan Ezarpenak atalera eta aldatu teklen mapa klasikotik lehenetsira.
       &lt;br&gt;&lt;br&gt;&lt;b&gt;Zergatik da desberdina teklen mapa lehenetsia?&lt;/b&gt;
       &lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Gailuan eta sarean nabigatzeko ekintza gehiago daude.&lt;/li&gt;
@@ -134,7 +134,7 @@
   <string name="keycombo_menu_announce_active_keymap">Aktibo dago %1$s.</string>
   <string name="keycombo_menu_announce_reset_keymap">Berrezarri da teklen mapa.</string>
   <string name="keycombo_announce_shortcut_not_supported">Ez da onartzen lasterbidea</string>
-  <string name="value_new_keymap">SandFly-en teklen mapa</string>
+  <string name="value_new_keymap">Access Tech Screen Reader-en teklen mapa</string>
   <string name="keycombo_menu_category_navigation">Nabigazio-ekintzak</string>
   <string name="keycombo_menu_navigate_up">Joan aurreko kategoriara (irakurketa kontrolatzeko aukeren arabera)</string>
   <string name="keycombo_menu_navigate_down">Joan hurrengo kategoriara (irakurketa kontrolatzeko aukeren arabera)</string>
@@ -181,12 +181,12 @@
   <string name="keycombo_menu_other_show_link_list">Erakutsi esteken zerrenda</string>
   <string name="keycombo_menu_other_show_control_list">Erakutsi kontrolatzeko aukeren zerrenda</string>
   <string name="keycombo_menu_other_show_table_list">Erakutsi taulen zerrenda</string>
-  <string name="keycombo_menu_other_sandfly_context_menu">Erakutsi SandFly-en menua</string>
+  <string name="keycombo_menu_other_sandfly_context_menu">Erakutsi Access Tech Screen Reader-en menua</string>
   <string name="keycombo_menu_other_custom_actions">Erakutsi ekintzak</string>
   <string name="keycombo_menu_other_language_options">Erakutsi instalatutako hizkuntzak</string>
   <string name="keycombo_menu_other_copy_last_spoken_phrase">Kopiatu esandako azken esaldia</string>
   <string name="keycombo_menu_other_open_tts_settings">Ireki testua ahots bihurtzeko eginbidearen ezarpenak</string>
-  <string name="keycombo_menu_other_open_sandfly_settings">Ireki SandFly-en ezarpenak</string>
+  <string name="keycombo_menu_other_open_sandfly_settings">Ireki Access Tech Screen Reader-en ezarpenak</string>
   <string name="keycombo_menu_other_report_issue">Bidali oharrak</string>
   <string name="keycombo_menu_other_cycle_typing_echo">Aldatu idazketa-oihartzuna</string>
   <string name="keycombo_menu_other_show_keyboard_shortcuts_dialog">Erakutsi lasterbideen zerrenda</string>
@@ -284,7 +284,7 @@
   <string name="pref_node_desc_order_title">Elementuaren xehetasunen ordena</string>
   <string name="pref_time_feedback_format_title">Orduaren formatua</string>
   <string name="title_pref_latency_reduction">Murriztu atzerapena</string>
-  <string name="sandfly_latency_reduction_summary">Egin SandFly-ek bizkorrago erantzutea pantaila ukitu ondoren</string>
+  <string name="sandfly_latency_reduction_summary">Egin Access Tech Screen Reader-ek bizkorrago erantzutea pantaila ukitu ondoren</string>
   <string name="summary_pref_intonation">Irakurri ozen ezabatutako hizkiak ahots-tonu altuago bat erabilita</string>
   <string name="title_pref_brailledisplay">Braille-pantaila</string>
   <string name="title_pref_brailleime">Braille-teklatua</string>
@@ -310,14 +310,14 @@
   <string name="title_pref_typing_confirmation">Idazteko aukera hobetsia</string>
   <string name="title_pref_typing_long_tap_duration">Idazterakoan, sakatuta edukitzeko keinuak daukan atzerapena</string>
   <string name="title_pref_touch_explore_timeout">Idazteko fokuratze-atzerapena</string>
-  <string name="message_pref_touch_explore_latency">Atzerapena laburragoa bada, SandFly-ek lehenago hitz egiten du teklatua ukitu ondoren.\n\nAukeratu atzerapen bat</string>
+  <string name="message_pref_touch_explore_latency">Atzerapena laburragoa bada, Access Tech Screen Reader-ek lehenago hitz egiten du teklatua ukitu ondoren.\n\nAukeratu atzerapen bat</string>
   <string name="title_pref_touch_focus_timeout">Fokuratze-atzerapena</string>
-  <string name="title_pref_sandfly_gesture_detection">Kudeatu SandFly-en keinuak</string>
-  <string name="toast_pref_sandfly_gesture_detection">Ezarpena aktibatzeko, desaktibatu SandFly eta, gero, aktiba ezazu berriro.</string>
+  <string name="title_pref_sandfly_gesture_detection">Kudeatu Access Tech Screen Reader-en keinuak</string>
+  <string name="toast_pref_sandfly_gesture_detection">Ezarpena aktibatzeko, desaktibatu Access Tech Screen Reader eta, gero, aktiba ezazu berriro.</string>
   <string name="title_pref_auto_image_captioning">Azalpen automatikoak</string>
   <string name="title_pref_gemini_settings">Gemini-ren ezarpenak</string>
   <string name="title_pref_gemini_enabled">Gemini-ren ahozko aginduak</string>
-  <string name="title_pref_category_automatic_description_summary">Lortu irudien AA bidezko azalpen xehatuak SandFly-en menuan \"Azaldu irudia\" hautatuta.\n\nHalaber, irudi edo ikono bat fokuratuta lor ditzakezu azalpen automatikoak. Azalpen automatikoek ez dute Interneteko konexiorik behar.</string>
+  <string name="title_pref_category_automatic_description_summary">Lortu irudien AA bidezko azalpen xehatuak Access Tech Screen Reader-en menuan \"Azaldu irudia\" hautatuta.\n\nHalaber, irudi edo ikono bat fokuratuta lor ditzakezu azalpen automatikoak. Azalpen automatikoek ez dute Interneteko konexiorik behar.</string>
   <string name="title_pref_icon_detection">Ikonoen azalpen automatikoak</string>
   <string name="title_pref_image_description">Irudien azalpen automatikoak</string>
   <string name="title_pref_text_recognition">Irudietako testuaren azalpen automatikoak</string>
@@ -349,8 +349,8 @@
   <string name="summary_pref_gemini_support_disabled">Gemini desgaituta dago</string>
   <string name="screen_dimmed">Pantaila ezkutatu da</string>
   <string name="screen_brightness_restored">Pantaila ikusgai dago</string>
-  <string name="screen_dimming_exit_instruction_line1">SandFly erabilerraztasun-zerbitzuak pantaila ezkutatu du</string>
-  <string name="screen_dimming_exit_instruction_line2">Hori aldatzeko, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> SandFly-en menua irekitzeko, hautatu \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\" eta sakatu birritan.</string>
+  <string name="screen_dimming_exit_instruction_line1">Access Tech Screen Reader erabilerraztasun-zerbitzuak pantaila ezkutatu du</string>
+  <string name="screen_dimming_exit_instruction_line2">Hori aldatzeko, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> Access Tech Screen Reader-en menua irekitzeko, hautatu \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\" eta sakatu birritan.</string>
   <string name="shortcut_title_basic_navigation">Oinarrizko nabigazioa</string>
   <string name="shortcut_title_system_actions">Sistemaren ekintzak</string>
   <string name="shortcut_title_reading_control">Irakurketa</string>
@@ -378,7 +378,7 @@
   <string name="shortcut_notifications">Jakinarazpenak</string>
   <string name="shortcut_quick_settings">Ezarpen bizkorrak</string>
   <string name="shortcut_show_custom_actions">Erakutsi ekintza pertsonalizatuak</string>
-  <string name="shortcut_sandfly_breakout">Ireki SandFly-en menua</string>
+  <string name="shortcut_sandfly_breakout">Ireki Access Tech Screen Reader-en menua</string>
   <string name="shortcut_pause_or_resume_feedback">Pausatu hizketa edo berrekin iezaiozu</string>
   <string name="shortcut_toggle_voice_feedback">Aktibatu edo desaktibatu hizketa</string>
   <string name="shortcut_read_from_top">Irakurri goitik hasita</string>
@@ -393,10 +393,10 @@
   <string name="shortcut_perform_click_action">Aktibatu</string>
   <string name="shortcut_perform_double_click_action">Egin klik bikoitza</string>
   <string name="shortcut_perform_long_click_action">Eduki sakatuta</string>
-  <string name="sandfly_menu_title">SandFly-en menua</string>
+  <string name="sandfly_menu_title">Access Tech Screen Reader-en menua</string>
   <string name="sandfly_menu_close_button_text">@string/close_string</string>
   <string name="sandfly_menu_more_options_text">Gailua konfiguratu edo desblokeatu ondoren, aukera gehiago egongo dira menuan</string>
-  <string name="sandfly_menu_title_content_description">SandFly-en menua. Pasatu hatza eskuinera SandFly-en menuko aukerak arakatzeko.\n\nTutorialera itzultzeko, pasatu 2 hatz ezkerrera edo eskuinera pantailaren ertzetik.</string>
+  <string name="sandfly_menu_title_content_description">Access Tech Screen Reader-en menua. Pasatu hatza eskuinera Access Tech Screen Reader-en menuko aukerak arakatzeko.\n\nTutorialera itzultzeko, pasatu 2 hatz ezkerrera edo eskuinera pantailaren ertzetik.</string>
   <string name="shortcut_show_language_options">Aldatu hitz egiteko hizkuntza</string>
   <string name="shortcut_select_next_setting">Irakurketa kontrolatzeko hurrengo aukera</string>
   <string name="shortcut_select_previous_setting">Irakurketa kontrolatzeko aurreko aukera</string>
@@ -474,7 +474,7 @@
   <string name="title_show_screen_search">Bilaketa zuzena</string>
   <string name="title_show_voice_commands">Ahozko aginduak</string>
   <string name="title_show_keyboard_shortcuts">Lasterbideak</string>
-  <string name="sandfly_show_sandfly_settings">SandFly-en ezarpenak</string>
+  <string name="sandfly_show_sandfly_settings">Access Tech Screen Reader-en ezarpenak</string>
   <string name="title_show_braille_display_settings">Braille-pantailaren ezarpenak</string>
   <string name="title_granularity_default">Nabigazio lehenetsia</string>
   <string name="title_action_dismiss">Baztertu</string>
@@ -493,15 +493,15 @@
   <string name="summary_granularity">Irakurri karakterez karaktere, hitzez hitz, lerroz lerro eta beste</string>
   <string name="summary_read_from_top">Goitik hasita, irakurri pantailako elementu guztiak</string>
   <string name="summary_read_from_current">Fokuratutako elementutik hasita, irakurri pantailako elementu guztiak</string>
-  <string name="summary_copy_last_spoken_phrase">Kopiatu arbelean SandFly-ek esan duen azken esaldia, testua itsatsi ahal izateko</string>
-  <string name="summary_spell_last_spoken_phrase">Irakurri SandFly-ek esan duen azken esaldia letraz letra</string>
-  <string name="summary_repeat_last_spoken_phrase">Entzun berriro SandFly-ek esan duen azken esaldia</string>
+  <string name="summary_copy_last_spoken_phrase">Kopiatu arbelean Access Tech Screen Reader-ek esan duen azken esaldia, testua itsatsi ahal izateko</string>
+  <string name="summary_spell_last_spoken_phrase">Irakurri Access Tech Screen Reader-ek esan duen azken esaldia letraz letra</string>
+  <string name="summary_repeat_last_spoken_phrase">Entzun berriro Access Tech Screen Reader-ek esan duen azken esaldia</string>
   <string name="summary_perform_screen_search">Idatzi bilaketa-hitz bat testu hori pantailan bilatzeko</string>
-  <string name="summary_voice_commands">Kontrolatu SandFly ahotsarekin</string>
+  <string name="summary_voice_commands">Kontrolatu Access Tech Screen Reader ahotsarekin</string>
   <string name="summary_show_hide_screen">Ezkutatu pantaila, toki publikoetan gainerakoek ez dezaten ikusi. Pantaila ezkutatu eta gero, bueltatu egoera normalera.</string>
   <string name="summary_control_speak_time">Aldatu ordua ozen irakurriko den ala ez pantaila pizten duzunean</string>
   <string name="summary_show_keyboard_shortcuts_preferences">Ireki lasterbideen zerrenda</string>
-  <string name="summary_sandfly_preferences">Ireki SandFly-en ezarpenak</string>
+  <string name="summary_sandfly_preferences">Ireki Access Tech Screen Reader-en ezarpenak</string>
   <string name="summary_braile_display_preferences">Ireki braille-pantailaren ezarpenak</string>
   <string name="summary_system_actions">Joan aplikazio guztien aukerara, eta, ondoren, Ezarpen bizkorretara</string>
   <string name="summary_tts_settings">Ireki testua ahots bihurtzeko eginbidearen ezarpenak</string>
@@ -542,14 +542,14 @@
   <string name="summary_row">Saltatu errenkada batetik bestera taula batean</string>
   <string name="summary_column">Saltatu zutabe batetik bestera taula batean</string>
   <string name="summary_granularity_default">Irakurri elementu bat aldiko</string>
-  <string name="summary_speech_rate">Aldatu SandFly-ek zer abiaduratan hitz egingo duen</string>
+  <string name="summary_speech_rate">Aldatu Access Tech Screen Reader-ek zer abiaduratan hitz egingo duen</string>
   <string name="summary_selector_menu_verbosity">Aldatu teklak, erabilera-aholkuak eta abar ozen irakurtzeko aukera</string>
   <string name="summary_selector_menu_punctuation">Aldatu puntuazioa eta ikurrak ozen esatea nahi den edo ez</string>
   <string name="summary_language">Aldatu hitz egiteko hizkuntza testua ahots bihurtzeko eginbidearen hizkuntzetako batera</string>
   <string name="summary_sound_feedback">Entzun soinu-efektuak nabigatzen ari zarela; esaterako, bip bat ekintza bat berresten duzunean</string>
   <string name="summary_vibration_feedback">Sentitu dardarak elementu bat hautatzen eta antzeko ekintzak egiten dituzunean. Ez du eraginik aplikazioek edo sistemak sortutako dardaretan.</string>
   <string name="summary_hide_screen">Ezkutatu pantaila, besteek ikus ez dezaten</string>
-  <string name="summary_audio_ducking">Jaitsi erreproduzitzen ari diren beste audio batzuen bolumena SandFly-ek hitz egiten duenean</string>
+  <string name="summary_audio_ducking">Jaitsi erreproduzitzen ari diren beste audio batzuen bolumena Access Tech Screen Reader-ek hitz egiten duenean</string>
   <string name="summary_support_scroll_seq">Egin aurrera edo atzera</string>
   <string name="summary_support_change_a11y_volume">Igo edo jaitsi erabilerraztasun-eginbideen bolumena</string>
   <string name="summary_support_change_touch_explore_latency">Areagotu edo murriztu idazteko fokuratze-atzerapena</string>
@@ -558,7 +558,7 @@
   <string name="summary_screen_overview_no_actions">Entzun pantailako edukiaren laburpena</string>
   <string name="summary_image_caption">Irakurri ozen hautatutako irudiko testua eta ikonoak</string>
   <string name="summary_typo_suggestions">Kurtsorea akats ortografiko batean dagoenean agertzen da</string>
-  <string name="summary_cache_keyboard_keys">SandFly-ek aurrez kargatzen ditu iragarpenak, idaztean atzerapen gutxiago egon dadin</string>
+  <string name="summary_cache_keyboard_keys">Access Tech Screen Reader-ek aurrez kargatzen ditu iragarpenak, idaztean atzerapen gutxiago egon dadin</string>
   <string name="summary_cache_keyboard_keys_disabled">Eginbide hau erabiltzeko, erabili Google-ren Testua ahots bihurtzea</string>
   <string name="title_pref_shortcut_up">Pasatu hatza gora</string>
   <string name="title_pref_shortcut_up_xr">Biratu bigarren mailako esku-ahurra zuganantz, atximurkatu eta pasatu hatza gora</string>
@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android-en teklatu fisikoaren ezarpenak</string>
   <string name="title_pref_keypad_letter_keys">Letra-teklek zenbaki-teklatuko botoiak sakatzen dituzte</string>
   <string name="title_pref_enter_sends_messages">Sartu teklak mezuak bidaltzen ditu</string>
-  <string name="sandfly_keyboard_name">SandFly teklatua</string>
+  <string name="sandfly_keyboard_name">Access Tech Screen Reader teklatua</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Sakatuta edukitako teklen idazketa</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt karakterea</item>
@@ -660,7 +660,7 @@
   <string name="sandfly_keyboard_chooser_item">%1$s, %2$d/%3$d</string>
   <string name="sandfly_keyboard_no_matches">Ez dago bat-etortzerik</string>
   <string name="sandfly_keyboard_chooser_closed">Itxita</string>
-  <string name="sandfly_keyboard_needed">SandFly teklatua behar da testu-eremu batean</string>
+  <string name="sandfly_keyboard_needed">Access Tech Screen Reader teklatua behar da testu-eremu batean</string>
   <string name="shortcut_toggle_editing_mode">Aktibatu edo desaktibatu edizio modua</string>
   <string name="sandfly_keyboard_editing_mode_on">Edizio modua aktibatuta</string>
   <string name="sandfly_keyboard_editing_mode_off">Edizio modua desaktibatuta</string>
@@ -686,7 +686,7 @@
   <string name="label_dialog_text">Idatzi elementu honen etiketa gisa erabili beharreko testua.\nIkuspegiaren barneko izena: %1$s</string>
   <string name="label_dialog_edit_hint">Etiketako testua</string>
   <string name="label_import">Inportatu etiketa pertsonalizatuak</string>
-  <string name="label_import_dialog_title">Inportatu etiketa pertsonalizatuak SandFly-era</string>
+  <string name="label_import_dialog_title">Inportatu etiketa pertsonalizatuak Access Tech Screen Reader-era</string>
   <string name="label_import_dialog_message">Gatazkak daudenean, aukeratu lehendik dauden etiketak ordeztu ala saltatu egin nahi dituzun</string>
   <string name="label_import_dialog_skip">Saltatu</string>
   <string name="label_import_dialog_override">Ordeztu</string>
@@ -699,7 +699,7 @@
   <string name="label_choose_app_to_import">Aukeratu etiketak inportatzeko erabili nahi duzun aplikazioa:</string>
   <string name="label_choose_app_to_export">Aukeratu etiketak esportatzeko erabili nahi duzun aplikazioa:</string>
   <string name="dialog_title_dim_screen">Pantaila ezkutatu nahi duzu?</string>
-  <string name="dialog_message_dim_screen">Pantaila itzali egingo da pribatutasuna hobetzeko. Hala ere, baliteke eduki batzuk ikusgai egotea; adibidez, pantaila berriro pizteko mezuak edo SandFly eta beste erabilerraztasun-eginbide batzuk erabiltzeko menuak.</string>
+  <string name="dialog_message_dim_screen">Pantaila itzali egingo da pribatutasuna hobetzeko. Hala ere, baliteke eduki batzuk ikusgai egotea; adibidez, pantaila berriro pizteko mezuak edo Access Tech Screen Reader eta beste erabilerraztasun-eginbide batzuk erabiltzeko menuak.</string>
   <string name="button_disable_all_events">Desgaitu guztiak</string>
   <string name="button_enable_all_events">Gaitu guztiak</string>
   <string name="dialog_title_disable_exploration">\"Arakatu sakatuta\" desgaitu?</string>
@@ -716,7 +716,7 @@
   <string name="dialog_title_diagnosis_mode">Diagnostikoen modua gaitu nahi duzu?</string>
   <string name="dialog_message_diagnosis_mode">Diagnostikoen moduarekin, arazketa ahalbidetzen da.  Diagnostikoen moduak lau hatzekin sakatzeko keinua ordezten du, pantailako edukia kapturatu eta sistemaren erregistroetan gehitzeko.  Baliteke pantailako edukian informazio pertsonala egotea. \n\n Diagnostikoen modua gaitu nahi duzu?</string>
   <string name="title_request_phone_permission">Telefonoa erabiltzeko baimena eman nahi duzu?</string>
-  <string name="message_request_phone_permission">Horrela, SandFly-ek iragarpenak murriztuko ditu deiak abian dituzunean</string>
+  <string name="message_request_phone_permission">Horrela, Access Tech Screen Reader-ek iragarpenak murriztuko ditu deiak abian dituzunean</string>
   <string name="continue_button">Egin aurrera</string>
   <string name="links">Estekak</string>
   <string name="start_of_page">Hau da lehen %1$s</string>
@@ -772,7 +772,7 @@
   <string name="title_pref_a11y_volume">Erabilerraztasun-eginbideen bolumena</string>
   <string name="title_pref_touch_explore_latency">Idazteko fokuratze-atzerapena</string>
   <string name="title_pref_touch_focus_latency">Fokuratze-atzerapena</string>
-  <string name="message_pref_touch_focus_latency">Atzerapena laburragoa bada, SandFly-ek lehenago hitz egiten du pantaila ukitu ondoren</string>
+  <string name="message_pref_touch_focus_latency">Atzerapena laburragoa bada, Access Tech Screen Reader-ek lehenago hitz egiten du pantaila ukitu ondoren</string>
   <string name="message_pref_typing_method_prefix">Idaztean ahalik eta atzerapen txikiena izateko, aukeratu \"Tekla bat hautatzeko, eduki sakatuta hatza eta, gero, jaso ezazu\"</string>
   <string name="message_pref_typing_method_postfix">Halaber, idazteko 2 fasetan sakatzeko eginbidea erabil dezakezu. Horretarako, eduki hatz bat sakatuta edozein tekla hautatzeko eta erabili beste hatz bat pantaila sakatzeko.</string>
   <string name="title_pref_sandfly_speech_rate">Hizketaren abiadura</string>
@@ -802,13 +802,13 @@
   <string name="msg_matches_found">{matches,plural, =0{Ez da aurkitu emaitzarik pantaila honetan}=1{# emaitza}other{# emaitza}}</string>
   <string name="msg_no_matches">Ez da aurkitu emaitzarik pantaila honetan</string>
   <string name="dialog_title_continuous_reading_mode">Nola funtzionatzen du guztia ozen irakurtzeko moduak?</string>
-  <string name="dialog_message_continuous_reading_mode">\"Irakurri goitik hasita\" edo \"Irakurri fokuratutako elementutik hasita\" hautatu ondoren, aurreko edo hurrengo elementura joateko aukera izango duzu testua irakurri bitartean. Horrela, erraz egin dezakezu aurrera eta atzera.\n\nSandFly hitz egiten ari den bitartean bolumena doitzeko, sakatu bolumena igotzeko edo jaisteko botoiak.</string>
+  <string name="dialog_message_continuous_reading_mode">\"Irakurri goitik hasita\" edo \"Irakurri fokuratutako elementutik hasita\" hautatu ondoren, aurreko edo hurrengo elementura joateko aukera izango duzu testua irakurri bitartean. Horrela, erraz egin dezakezu aurrera eta atzera.\n\nAccess Tech Screen Reader hitz egiten ari den bitartean bolumena doitzeko, sakatu bolumena igotzeko edo jaisteko botoiak.</string>
   <string name="always_show_this_message_label">Erakutsi beti mezu hau</string>
-  <string name="dialog_title_voice_commands">Erabili ahozko aginduak SandFly kontrolatzeko</string>
-  <string name="dialog_message_voice_commands">Hona hemen eman ditzakezun zenbait agindu:\n\n• Kopiatu.\n• Irakurri fokuratutako elementutik hasita.\n• Bilatu [gorde].\n• Hitz egin [bizkorrago].\n• SandFly-en ezarpenak.\n\nEsan \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" ahozko agindu guztien zerrenda ikusteko.</string>
+  <string name="dialog_title_voice_commands">Erabili ahozko aginduak Access Tech Screen Reader kontrolatzeko</string>
+  <string name="dialog_message_voice_commands">Hona hemen eman ditzakezun zenbait agindu:\n\n• Kopiatu.\n• Irakurri fokuratutako elementutik hasita.\n• Bilatu [gorde].\n• Hitz egin [bizkorrago].\n• Access Tech Screen Reader-en ezarpenak.\n\nEsan \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" ahozko agindu guztien zerrenda ikusteko.</string>
   <string name="start_voice_command">Erabili ahozko aginduak</string>
-  <string name="dialog_title_pass_through_mode">Saltatu SandFly-en keinuak eta erabili sistemako keinuak</string>
-  <string name="dialog_message_pass_through_mode">Txirrin-hotsa entzutean, SandFly-ek onartzen ez dituen sistemaren keinuak erabil ditzakezu. Halakoei \"ordezko keinu\" deritze.</string>
+  <string name="dialog_title_pass_through_mode">Saltatu Access Tech Screen Reader-en keinuak eta erabili sistemako keinuak</string>
+  <string name="dialog_message_pass_through_mode">Txirrin-hotsa entzutean, Access Tech Screen Reader-ek onartzen ez dituen sistemaren keinuak erabil ditzakezu. Halakoei \"ordezko keinu\" deritze.</string>
   <string name="hint_pass_through_mode_on_for_keyboard_shortcuts">Ez ikusi egingo zaio hurrengo tekla-sakatzeari</string>
   <string name="screen_search_hint_type_search_screen">Bilatu pantailan</string>
   <string name="screen_search_hint_type_search_headings">Bilatu goiburuetan</string>
@@ -817,7 +817,7 @@
   <string name="screen_search_hint_type_search_controls">Bilatu kontrolatzeko aukeretan</string>
   <string name="screen_search_hint_type_search_tables">Bilatu tauletan</string>
   <string name="sandfly_notification_channel_name">@string/sandfly_label</string>
-  <string name="sandfly_notification_channel_description">SandFly-en jakinarazpenen kanala</string>
+  <string name="sandfly_notification_channel_description">Access Tech Screen Reader-en jakinarazpenen kanala</string>
   <string name="speech_pitch_maximum">Hizkeraren tonu altuena</string>
   <string name="speech_pitch_minimum">Hizkeraren tonu baxuena</string>
   <string name="reset_speech_rate_and_pitch">Berrezarri hizketaren abiadura eta tonua</string>
@@ -831,13 +831,13 @@
   <string name="adjust_granularity_hint">%1$s %2$s banaka irakurtzeko</string>
   <string name="adjust_typo_hint">%1$s iradokizunak ikusteko.</string>
   <string name="use_action_hint">Sakatu birritan ekintza gauzatzeko</string>
-  <string name="no_adjust_setting_gesture">Erabiltzeko, joan SandFly-en ezarpenetara eta gehitu keinu bat \"<xliff:g example="selected setting next action">%1$s</xliff:g>\" ekintzarako</string>
-  <string name="no_navigate_typo_gesture">Hau erabiltzeko, joan SandFly-en ezarpenetara eta gehitu ortografia zuzentzeko keinu bat</string>
+  <string name="no_adjust_setting_gesture">Erabiltzeko, joan Access Tech Screen Reader-en ezarpenetara eta gehitu keinu bat \"<xliff:g example="selected setting next action">%1$s</xliff:g>\" ekintzarako</string>
+  <string name="no_navigate_typo_gesture">Hau erabiltzeko, joan Access Tech Screen Reader-en ezarpenetara eta gehitu ortografia zuzentzeko keinu bat</string>
   <string name="use_spelling_suggestion_hint">Sakatu birritan testua ordezteko</string>
   <string name="screen_search_keyword_hint">gako-hitza %1$s da</string>
-  <string name="screen_search_no_keyword_hint">Ez dago gako-hitzik oraindik. Beste bilaketa bat egiteko, eduki 3 hatz sakatuta edo ireki bilaketa zuzena SandFly-en menutik.</string>
-  <string name="screen_search_no_keyword_hint_pre_r">Ez dago gako-hitzik oraindik. Beste bilaketa bat egiteko, pasatu hatza ezkerrera eta, jarraian, behera, edo ireki bilaketa zuzena SandFly-en menutik.</string>
-  <string name="switch_to_braille_keyboard_failure_msg">Braille-teklatua ez dago aktibatuta. Joan SandFly-en ezarpenetara, konfiguratu Braille-teklatua eta saiatu berriro.</string>
+  <string name="screen_search_no_keyword_hint">Ez dago gako-hitzik oraindik. Beste bilaketa bat egiteko, eduki 3 hatz sakatuta edo ireki bilaketa zuzena Access Tech Screen Reader-en menutik.</string>
+  <string name="screen_search_no_keyword_hint_pre_r">Ez dago gako-hitzik oraindik. Beste bilaketa bat egiteko, pasatu hatza ezkerrera eta, jarraian, behera, edo ireki bilaketa zuzena Access Tech Screen Reader-en menutik.</string>
+  <string name="switch_to_braille_keyboard_failure_msg">Braille-teklatua ez dago aktibatuta. Joan Access Tech Screen Reader-en ezarpenetara, konfiguratu Braille-teklatua eta saiatu berriro.</string>
   <string name="suggestions_window_available">Iradokizunak daude</string>
   <string name="suggestions_window_available_with_gesture">Iradokizunak daude. Haiek atzitzeko, %1$s</string>
   <string name="heads_up_window_available">Jakinarazpen bat daukazu</string>
@@ -851,25 +851,25 @@
   <string name="training_finish_button">Amaitu</string>
   <string name="training_navigate_up">Joan gora</string>
   <string name="training_tip">Aholkua</string>
-  <string name="tv_training_overview_step_title">Nola funtzionatzen du SandFly-ek?</string>
+  <string name="tv_training_overview_step_title">Nola funtzionatzen du Access Tech Screen Reader-ek?</string>
   <string name="tv_training_overview_step_summary">Google-ren TalkBack-en oinarritutako pantaila-irakurgailua da Access Tech Screen Reader. Pantailan agertzen den testua ozen irakurtzen du eta ahozko argibideak ematen ditu gailua pantailari begiratu gabe erabili ahal izan dezazun.\n\nAccess Tech Screen Reader aktibatuta badago, pantailan hautatutako elementuak ozen esango ditu; batzuetan, informazio osagarri edo testuinguru eta guzti.\n\nAurrera egiteko, sakatu Hautatu. Urruneko kontrolagailuaren goialdean dago hautatzeko botoia, norabide-gezien botoi zirkular handiaren erdian.</string>
   <string name="tv_training_remote_step_title">Urruneko kontrolagailua erabiltzea</string>
   <string name="tv_training_remote_step_summary">Pantailan zehar mugitzeko, erabili urruneko kontrolagailuaren goialdean dagoen norabide-gezien biribila. Zerbait hautatzeko, sakatu norabide-gezien erdiko botoia.\n\nBigarren errenkadan, atzera egiteko botoia aurkituko duzu ezkerraldean. Eskuinekoa, berriz, Laguntzailea zerbitzuaren botoia da.\n\nHirugarren errenkadan, orri nagusira joateko botoia dago ezkerrean. Audioa desaktibatzeko botoia, aldiz, eskuinean.\n\nLaugarren errenkadan, YouTube-ren lasterbidea dago ezkerrean. Eskuinean, berriz, Netflix-ena dago.\n\nAzkeneko errenkadan, bi botoi txiki daude. Ezkerrekoa etengailua da. Eskuinekoak, berriz, telebistaren sarrera-menua irekitzen du.\n\nBolumen-botoiak kontrolagailuaren eskuineko alboan daude.\n\nAurrera egiteko, sakatu Hautatu.</string>
-  <string name="tv_training_shortcut_step_title">SandFly-en lasterbidea</string>
-  <string name="tv_training_shortcut_step_summary">SandFly-en lasterbidea atzitzeko, sakatu behera eta atzera egiteko botoiak aldi berean, eta eduki itzazu sakatuta 3 segundoz. Horrela, SandFly aktibatu edo desaktibatuko da.\n\nLasterbidea atzitzeko, joan telebistaren ezarpenetara.\n\nAurrera egiteko, sakatu Hautatu.</string>
-  <string name="new_feature_in_sandfly_title">SandFly-en eginbide berriak</string>
+  <string name="tv_training_shortcut_step_title">Access Tech Screen Reader-en lasterbidea</string>
+  <string name="tv_training_shortcut_step_summary">Access Tech Screen Reader-en lasterbidea atzitzeko, sakatu behera eta atzera egiteko botoiak aldi berean, eta eduki itzazu sakatuta 3 segundoz. Horrela, Access Tech Screen Reader aktibatu edo desaktibatuko da.\n\nLasterbidea atzitzeko, joan telebistaren ezarpenetara.\n\nAurrera egiteko, sakatu Hautatu.</string>
+  <string name="new_feature_in_sandfly_title">Access Tech Screen Reader-en eginbide berriak</string>
   <string name="exit_tutorial_title">Tutoriala berrikusten amaitu duzu?</string>
-  <string name="exit_tutorial_content">Tutorialera itzultzeko, joan SandFly-en ezarpenetara.</string>
-  <string name="exit_onboarding_content">Eginbide berriak berrikusteko, joan SandFly-en ezarpenetara.</string>
+  <string name="exit_tutorial_content">Tutorialera itzultzeko, joan Access Tech Screen Reader-en ezarpenetara.</string>
+  <string name="exit_onboarding_content">Eginbide berriak berrikusteko, joan Access Tech Screen Reader-en ezarpenetara.</string>
   <string name="keep_reviewing_tutorial_button">Jarraitu tutoriala berrikusten</string>
-  <string name="welcome_to_updated_sandfly_title">Ongi etorri SandFly-en bertsio eguneratura</string>
+  <string name="welcome_to_updated_sandfly_title">Ongi etorri Access Tech Screen Reader-en bertsio eguneratura</string>
   <string name="navigation_heading">Nabigazioa</string>
   <string name="setting_selector_heading">Irakurketa kontrolatzeko aukerak</string>
   <string name="new_shortcut_gesture_pause_or_play_media_text">Bideo- edo musika-aplikazio batean multimedia-edukia pausatzeko edo erreproduzitzeko, sakatu birritan bi hatzekin. Proba ezazu.</string>
   <string name="new_shortcut_gesture_pause_or_play_media_subtext">Baliteke beste aplikazio batzuek beste ekintza batzuk gauzatzeko erabiltzea keinu hau, hala nola telefono-dei bati erantzuteko edo hura amaitzeko. Baliteke aplikazio guztiek keinu hau ez onartzea.</string>
   <string name="new_shortcut_gesture_pause_media_announcement">Multimedia-edukia pausatu edo erreproduzitu. Normalean, oraingo bideoa edo musika pausatu edo erreproduzituko du horrek. Aurrera egiteko, pasatu hatza eskuinera.</string>
-  <string name="new_shortcut_gesture_stop_speech_text">SandFly aldi baterako isilarazteko, sakatu bi hatzekin.</string>
-  <string name="new_shortcut_gesture_stop_speech_announcement">Gelditu da SandFly-en hizketa. Normalean, SandFly esaten ari den esaldia gelditu egingo da. Aurrera egiteko, pasatu hatza eskuinera.</string>
+  <string name="new_shortcut_gesture_stop_speech_text">Access Tech Screen Reader aldi baterako isilarazteko, sakatu bi hatzekin.</string>
+  <string name="new_shortcut_gesture_stop_speech_announcement">Gelditu da Access Tech Screen Reader-en hizketa. Normalean, Access Tech Screen Reader esaten ari den esaldia gelditu egingo da. Aurrera egiteko, pasatu hatza eskuinera.</string>
   <string name="new_shortcut_gesture_copy_text_text">Testua kopiatzeko, sakatu birritan hiru hatzekin.</string>
   <string name="new_shortcut_gesture_copy_text_announcement">Kopiatu da testua. Normalean, hautatu duzun testua kopiatuko du horrek. Aurrera egiteko, pasatu hatza eskuinera.</string>
   <string name="new_shortcut_gesture_paste_text_text">Testua itsasteko, sakatu hirutan 3 hatzekin.</string>
@@ -879,27 +879,27 @@
   <string name="new_shortcut_gesture_selection_mode_text">Testu-hautapen modua hasteko edo amaitzeko, sakatu birritan eta eduki sakatuta 2 hatzekin.</string>
   <string name="new_shortcut_gesture_selection_mode_on_announcement">Hautapen modua aktibatu edo desaktibatu. Normalean, hautapen modua amaituko du horrek idazketa-eremu batean zaudenean. Aurrera egiteko, pasatu hatza eskuinera.</string>
   <string name="new_shortcut_gesture_reading_menu_text">Irakurketa kontrolatzeko aukerak erabiltzeko, pasatu 3 hatz ezkerretik eskuinera edo eskuinetik ezkerrera. Halaber, gora edo behera pasa ditzakezu 3 hatzak.</string>
-  <string name="new_shortcut_gesture_note">Oharra: keinu batzuk pertsonalizatu egin dituzu; ondorioz, baliteke informazio hau guztiz zehatza ez izatea. Zure keinuak berrikusteko, joan SandFly-en ezarpenetara.</string>
-  <string name="welcome_to_android11_text">Keinu berriak gehitu dira, SandFly arinagoa eta erabiltzeko errazagoa izan dadin.\n\nPantaila honetan proba ditzakezu keinu berriak. Informazio hori berrikusi nahi baduzu, joan SandFly-en ezarpenetara.</string>
-  <string name="new_gesture_notification_title">SandFly eginbidearen keinu berriak</string>
-  <string name="new_gesture_notification_content">Sakatu hau SandFly keinu berriekin azkarrago erabiltzeko argibideak lortzeko.</string>
+  <string name="new_shortcut_gesture_note">Oharra: keinu batzuk pertsonalizatu egin dituzu; ondorioz, baliteke informazio hau guztiz zehatza ez izatea. Zure keinuak berrikusteko, joan Access Tech Screen Reader-en ezarpenetara.</string>
+  <string name="welcome_to_android11_text">Keinu berriak gehitu dira, Access Tech Screen Reader arinagoa eta erabiltzeko errazagoa izan dadin.\n\nPantaila honetan proba ditzakezu keinu berriak. Informazio hori berrikusi nahi baduzu, joan Access Tech Screen Reader-en ezarpenetara.</string>
+  <string name="new_gesture_notification_title">Access Tech Screen Reader eginbidearen keinu berriak</string>
+  <string name="new_gesture_notification_content">Sakatu hau Access Tech Screen Reader keinu berriekin azkarrago erabiltzeko argibideak lortzeko.</string>
   <string name="dump_node_tree_description">Nodo-zuhaitza erregistrotan antolatuta inprimatu da.</string>
   <string name="report_gesture_description">Hona hemen berriki egindako keinuak. Adierazi zein dagoen oker eta zein izan beharko litzateke zuzena.</string>
-  <string name="update_welcome_sandfly_16.1">SandFly-en eguneratze honekin, Azaldu pantaila eginbiderako hizkuntza gehiago gehitu dira, baita SandFly-en erabilera errazten duten beste kalitate-hobekuntza batzuk ere.\n\nHurrengo pantailetan lortuko duzu aldaketa horiei buruzko informazio gehiago.\n\nOndoren informazioa berrikusi nahi baduzu, joan SandFly-en ezarpenak &gt; SandFly-en eginbide berriak atalera.</string>
-  <string name="update_welcome_sandfly_16.1_tts">SandFly-en eguneratze honekin, Azaldu pantaila eginbiderako hizkuntza gehiago gehitu dira, baita SandFly-en erabilera errazten duten beste kalitate-hobekuntza batzuk ere.\n\nHurrengo pantailetan lortuko duzu aldaketa horiei buruzko informazio gehiago.\n\nOndoren informazioa berrikusi nahi baduzu, joan SandFly-en ezarpenetako SandFly-en eginbide berriak atalera.</string>
+  <string name="update_welcome_sandfly_16.1">Access Tech Screen Reader-en eguneratze honekin, Azaldu pantaila eginbiderako hizkuntza gehiago gehitu dira, baita Access Tech Screen Reader-en erabilera errazten duten beste kalitate-hobekuntza batzuk ere.\n\nHurrengo pantailetan lortuko duzu aldaketa horiei buruzko informazio gehiago.\n\nOndoren informazioa berrikusi nahi baduzu, joan Access Tech Screen Reader-en ezarpenak &gt; Access Tech Screen Reader-en eginbide berriak atalera.</string>
+  <string name="update_welcome_sandfly_16.1_tts">Access Tech Screen Reader-en eguneratze honekin, Azaldu pantaila eginbiderako hizkuntza gehiago gehitu dira, baita Access Tech Screen Reader-en erabilera errazten duten beste kalitate-hobekuntza batzuk ere.\n\nHurrengo pantailetan lortuko duzu aldaketa horiei buruzko informazio gehiago.\n\nOndoren informazioa berrikusi nahi baduzu, joan Access Tech Screen Reader-en ezarpenetako Access Tech Screen Reader-en eginbide berriak atalera.</string>
   <string name="shortcut_for_dictation_title">Ahozko idazketarako lasterbidea</string>
   <string name="shortcut_for_dictation_content">Gboard erabiltzen ari zarela, 2 hatzekin birritan sakatuta ahozko idazketa abiarazi edo geldiaraz dezakezu.
 &lt;br&gt;
 &lt;br&gt;Ziurtatu &lt;a href=\"https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin\"&gt;Gboard-en Google Play-ko&lt;/a&gt; azken bertsioa daukazula instalatuta.</string>
   <string name="shortcut_for_dictation_content_without_google_play">Gboard pantailan dagoenean, 2 hatzekin birritan sakatuta diktaketa abiaraziko da, eta gauza bera berriro eginda, gelditu egingo da.</string>
   <string name="announcing_text_formatting_title">Testu-formatua iragartzea</string>
-  <string name="announcing_text_formatting_header">SandFly-ek testu-formatuan dauden aldaketak iragar ditzake; adibidez, letra lodiak eta etzanak, eta testuaren kolorea. Hasteko:</string>
-  <string name="announcing_text_formatting_option1">Fokuratu formatua duen elementua, ireki SandFly-en menua eta hautatu \"Deskribatu testuaren formatua\".</string>
+  <string name="announcing_text_formatting_header">Access Tech Screen Reader-ek testu-formatuan dauden aldaketak iragar ditzake; adibidez, letra lodiak eta etzanak, eta testuaren kolorea. Hasteko:</string>
+  <string name="announcing_text_formatting_option1">Fokuratu formatua duen elementua, ireki Access Tech Screen Reader-en menua eta hautatu \"Deskribatu testuaren formatua\".</string>
   <string name="announcing_text_formatting_option2">Bestela, gehitu testu-formatuen irakurketa kontrolatzeko aukera bat, formatu-aldaketen iragarpena aktibatu edo desaktibatzeko.</string>
   <string name="announcing_text_formatting_middle">Probatzeko prest zaudenean, hona hemen testu formatudunaren adibide bat:</string>
   <string name="announcing_text_formatting_tail">Testu formatuduna iragartzeko modua aldatu nahi baduzu, joan %1$s atalera.</string>
-  <string name="text_formatting_options_settings_path">SandFly-en ezarpenak &gt; Adierazgarritasuna &gt; Testuaren formatu-aukerak</string>
-  <string name="text_formatting_options_settings_path_tts">SandFly-en ezarpenak, Adierazgarritasuna, Testuaren formatu-aukerak</string>
+  <string name="text_formatting_options_settings_path">Access Tech Screen Reader-en ezarpenak &gt; Adierazgarritasuna &gt; Testuaren formatu-aukerak</string>
+  <string name="text_formatting_options_settings_path_tts">Access Tech Screen Reader-en ezarpenak, Adierazgarritasuna, Testuaren formatu-aukerak</string>
   <string name="announcing_text_formatiing_sample">Testu hau letra &lt;b&gt;lodiz&lt;/b&gt; dago, garrasi sendoa.
 &lt;br&gt;Hau, berriz, &lt;u&gt;azpimarratuta&lt;/u&gt; dago, xuxurla hutsa.&lt;br&gt;
 &lt;br&gt;&lt;span style=\"background-color:#f08080;\"&gt;Arrosak gorriak dira&lt;/span&gt;, ohiko moduan.
@@ -910,30 +910,30 @@
 &lt;br&gt;
 &lt;br&gt;Koloreek zipriztin distiratsuak egiten dituzte.
 &lt;br&gt;Dela &lt;font color=\"#db372d\"&gt;gorri bizia&lt;/font&gt;, dela &lt;font color=\"#128937\"&gt;berdearen&lt;/font&gt; kulunka leuna.</string>
-  <string name="update_welcome_sandfly_16.2">SandFly-en eguneratze honekin, teklatu fisikoetarako teklen mapa hobetu berri bat gehitu da, eta, aurrerantzean, testuaren formatu-iragarpenak onartuko dira. Horrez gain, ezarpenen diseinua aldatu da, eta SandFly erabiltzea errazteko beste hobekuntza batzuk egin.\n\nHurrengo pantailetan, aldaketei buruzko informazio gehiago lortuko duzu.\n\nInformazio hori geroago berrikusi nahi baduzu, joan SandFly-en ezarpenak &gt; SandFly-en eginbide berriak atalera.</string>
-  <string name="update_welcome_sandfly_16.2_tts">SandFly-en eguneratze honekin, teklatu fisikoetarako teklen mapa hobetu berri bat gehitu da, eta, aurrerantzean, testuaren formatu-iragarpenak onartuko dira. Horrez gain, ezarpenen diseinua aldatu da, eta SandFly erabiltzea errazteko beste hobekuntza batzuk egin.\n\nHurrengo pantailetan, aldaketei buruzko informazio gehiago lortuko duzu.\n\nInformazio hori geroago berrikusi nahi baduzu, joan SandFly-en ezarpenak atalera eta sakatu SandFly-en eginbide berriak.</string>
+  <string name="update_welcome_sandfly_16.2">Access Tech Screen Reader-en eguneratze honekin, teklatu fisikoetarako teklen mapa hobetu berri bat gehitu da, eta, aurrerantzean, testuaren formatu-iragarpenak onartuko dira. Horrez gain, ezarpenen diseinua aldatu da, eta Access Tech Screen Reader erabiltzea errazteko beste hobekuntza batzuk egin.\n\nHurrengo pantailetan, aldaketei buruzko informazio gehiago lortuko duzu.\n\nInformazio hori geroago berrikusi nahi baduzu, joan Access Tech Screen Reader-en ezarpenak &gt; Access Tech Screen Reader-en eginbide berriak atalera.</string>
+  <string name="update_welcome_sandfly_16.2_tts">Access Tech Screen Reader-en eguneratze honekin, teklatu fisikoetarako teklen mapa hobetu berri bat gehitu da, eta, aurrerantzean, testuaren formatu-iragarpenak onartuko dira. Horrez gain, ezarpenen diseinua aldatu da, eta Access Tech Screen Reader erabiltzea errazteko beste hobekuntza batzuk egin.\n\nHurrengo pantailetan, aldaketei buruzko informazio gehiago lortuko duzu.\n\nInformazio hori geroago berrikusi nahi baduzu, joan Access Tech Screen Reader-en ezarpenak atalera eta sakatu Access Tech Screen Reader-en eginbide berriak.</string>
   <string name="new_settings_layout_title">Ezarpenen diseinu berria</string>
   <string name="new_settings_layout_text">Ezarpenen taldeak eguneratu dira, eginbideak errazago aurkitzeko. Ezarpen-kategoria berri batzuk ere badaude, hala nola teklatuaren ezarpenak.</string>
   <string name="split_tap_everywhere_title">Sakatu 2 fasetan edonon</string>
   <string name="split_tap_everywhere_text">Orain, 2 fasetan sakatzeko eginbidea edonon erabil dezakezu elementuak aktibatzeko, baita teklatutik kanpo ere. Hura erabiltzeko, arakatu pantaila hatz batekin. Gero, hatz hori jaso gabe, sakatu pantaila beste hatz batekin fokuratutako elementua aktibatzeko.</string>
   <string name="keyboard_enhanced_keymap_title">Teklatua: teklen mapa hobetua</string>
-  <string name="keyboard_enhanced_keymap_text">Orain, SandFly-ek \"teklen mapa hobetu\" bat dauka teklatu fisikoetarako, askotariko agindu eta lasterbide berriekin. Hobekuntza horrek sarean modu efizienteagoan nabigatzeko \"arakatze modua\" dakar, eta, horri esker, nabigatzea eta interakzioan jardutea errazagoa da teklatu fisikoak erabili behar dituzten SandFly-en erabiltzaileentzat. \"Teklen mapa hobetua\" erabiltzeko, joan <xliff:g id="settings_path">%1$s</xliff:g> atalera.\n\nBraille-pantaila bat erabiltzen baduzu, arakatze moduko lasterbide berriak ere erabil ditzakezu zuzenean braille-pantailatik nabigatzeko edukian zehar. Braille-pantailaren lasterbide batzuk aldatu egin dira, aldaketa horretara egokitzeko. Braille-pantailaren lasterbide guztien zerrenda ikusteko, joan hona: <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
-  <string name="keyboard_shortcuts_link">SandFly-en ezarpenak &gt; Lasterbideak</string>
-  <string name="keyboard_shortcuts_link_tts">SandFly-en ezarpenak, Lasterbideak</string>
+  <string name="keyboard_enhanced_keymap_text">Orain, Access Tech Screen Reader-ek \"teklen mapa hobetu\" bat dauka teklatu fisikoetarako, askotariko agindu eta lasterbide berriekin. Hobekuntza horrek sarean modu efizienteagoan nabigatzeko \"arakatze modua\" dakar, eta, horri esker, nabigatzea eta interakzioan jardutea errazagoa da teklatu fisikoak erabili behar dituzten Access Tech Screen Reader-en erabiltzaileentzat. \"Teklen mapa hobetua\" erabiltzeko, joan <xliff:g id="settings_path">%1$s</xliff:g> atalera.\n\nBraille-pantaila bat erabiltzen baduzu, arakatze moduko lasterbide berriak ere erabil ditzakezu zuzenean braille-pantailatik nabigatzeko edukian zehar. Braille-pantailaren lasterbide batzuk aldatu egin dira, aldaketa horretara egokitzeko. Braille-pantailaren lasterbide guztien zerrenda ikusteko, joan hona: <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
+  <string name="keyboard_shortcuts_link">Access Tech Screen Reader-en ezarpenak &gt; Lasterbideak</string>
+  <string name="keyboard_shortcuts_link_tts">Access Tech Screen Reader-en ezarpenak, Lasterbideak</string>
   <string name="braille_display_settings_link">Braille-pantailaren ezarpenak</string>
   <string name="keyboard_smart_browse_mode_title">Teklatua: arakatze modu adimenduna</string>
-  <string name="keyboard_smart_browse_mode_text">SandFly-en arakatze modu adimendunak arakatze modua desaktibatzen du editatzeko eremuetan, sarean nabigatzean errazagoa izan dadin teklatu fisikoarekin idaztea. Webguneko eremu editaezin batera joaten zarenean, berriro aktibatzen du, eraginkortasunez arakatzen jarraitu ahal izan dezazun. \"Arakatze modu adimenduna\" aktibatu edo desaktibatzeko, joan <xliff:g id="settings_path">%1$s</xliff:g> atalera.</string>
+  <string name="keyboard_smart_browse_mode_text">Access Tech Screen Reader-en arakatze modu adimendunak arakatze modua desaktibatzen du editatzeko eremuetan, sarean nabigatzean errazagoa izan dadin teklatu fisikoarekin idaztea. Webguneko eremu editaezin batera joaten zarenean, berriro aktibatzen du, eraginkortasunez arakatzen jarraitu ahal izan dezazun. \"Arakatze modu adimenduna\" aktibatu edo desaktibatzeko, joan <xliff:g id="settings_path">%1$s</xliff:g> atalera.</string>
   <string name="keyboard_tutorial_title">Teklatuari buruzko tutoriala</string>
-  <string name="keyboard_tutorial_text">Orain, teklatu fisiko bat erabiltzean teklen mapa hobetuaren lasterbideak eta aginduak erabiltzen ikasteko tutorial bat dakar SandFly-ek. Tutoriala atzitzeko, joan hona: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_tutorial_text">Orain, teklatu fisiko bat erabiltzean teklen mapa hobetuaren lasterbideak eta aginduak erabiltzen ikasteko tutorial bat dakar Access Tech Screen Reader-ek. Tutoriala atzitzeko, joan hona: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <string name="tutorial_entry_point_title">Tutoriala</string>
-  <string name="welcome_to_sandfly_title">Ongi etorri SandFly-era</string>
-  <string name="sandfly_is_on">SandFly aktibatuta dago</string>
-  <string name="sandfly_turn_off_description">SandFly-ek zure pantailako edukia ozen irakurtzen du, eta gailuan nabigatzeko modua aldatzen. Hura desaktibatzeko, sakatu \"Desaktibatu SandFly\" 2 aldiz.</string>
-  <string name="turn_off_sandfly">Desaktibatu SandFly</string>
+  <string name="welcome_to_sandfly_title">Ongi etorri Access Tech Screen Reader-era</string>
+  <string name="sandfly_is_on">Access Tech Screen Reader aktibatuta dago</string>
+  <string name="sandfly_turn_off_description">Access Tech Screen Reader-ek zure pantailako edukia ozen irakurtzen du, eta gailuan nabigatzeko modua aldatzen. Hura desaktibatzeko, sakatu \"Desaktibatu Access Tech Screen Reader\" 2 aldiz.</string>
+  <string name="turn_off_sandfly">Desaktibatu Access Tech Screen Reader</string>
   <string name="tap_again_to_turn_off">Desaktibatzeko, sakatu berriro</string>
-  <string name="sandfly_turn_off_description_pointer_and_touch">SandFly-ek zure pantailako edukia ozen irakurtzen du, eta gailuan nabigatzeko modua aldatzen. Desaktibatzeko, hautatu \"Desaktibatu SandFly\" edo saka ezazu 2 aldiz.</string>
-  <string name="welcome_to_sandfly_text">SandFly-ek ahozko argibideak ematen ditu, gailua pantailari begiratu gabe erabili ahal izan dezazun. Pantaila ikusteko zailtasuna duten pertsonentzat da lagungarria SandFly. \n\nBolumen-botoien bidez SandFly bizkor aktibatu edo desaktibatu nahi baduzu, lasterbide bat konfigura dezakezu SandFly-en ezarpenak &gt; SandFly-en lasterbidea atalean.\n\nSandFly aktibatuta dagoenean, pantailan fokuratutako elementua ozen irakurtzen da.\n\nHatza eskuinera pasatuz gero, hurrengo elementura joango zara; ezkerrera pasatuz gero, ordea, aurrekora.\n\nPasatu hatza eskuinera Hurrengoa botoia aurkitzeko.</string>
-  <string name="welcome_to_sandfly_text_tts">SandFly-ek ahozko argibideak ematen ditu, gailua pantailari begiratu gabe erabili ahal izan dezazun. Pantaila ikusteko zailtasuna duten pertsonentzat da lagungarria SandFly. \n\nBolumen-botoien bidez SandFly bizkor aktibatu edo desaktibatu nahi baduzu, lasterbide bat konfigura dezakezu SandFly-en ezarpenetako SandFly-en lasterbidea atalean.\n\nSandFly aktibatuta dagoenean, pantailan fokuratutako elementua ozen irakurtzen da.\n\nHatza eskuinera pasatuz gero, hurrengo elementura joango zara; ezkerrera pasatuz gero, ordea, aurrekora.\n\nPasatu hatza eskuinera Hurrengoa botoia aurkitzeko.</string>
+  <string name="sandfly_turn_off_description_pointer_and_touch">Access Tech Screen Reader-ek zure pantailako edukia ozen irakurtzen du, eta gailuan nabigatzeko modua aldatzen. Desaktibatzeko, hautatu \"Desaktibatu Access Tech Screen Reader\" edo saka ezazu 2 aldiz.</string>
+  <string name="welcome_to_sandfly_text">Access Tech Screen Reader-ek ahozko argibideak ematen ditu, gailua pantailari begiratu gabe erabili ahal izan dezazun. Pantaila ikusteko zailtasuna duten pertsonentzat da lagungarria Access Tech Screen Reader. \n\nBolumen-botoien bidez Access Tech Screen Reader bizkor aktibatu edo desaktibatu nahi baduzu, lasterbide bat konfigura dezakezu Access Tech Screen Reader-en ezarpenak &gt; Access Tech Screen Reader-en lasterbidea atalean.\n\nAccess Tech Screen Reader aktibatuta dagoenean, pantailan fokuratutako elementua ozen irakurtzen da.\n\nHatza eskuinera pasatuz gero, hurrengo elementura joango zara; ezkerrera pasatuz gero, ordea, aurrekora.\n\nPasatu hatza eskuinera Hurrengoa botoia aurkitzeko.</string>
+  <string name="welcome_to_sandfly_text_tts">Access Tech Screen Reader-ek ahozko argibideak ematen ditu, gailua pantailari begiratu gabe erabili ahal izan dezazun. Pantaila ikusteko zailtasuna duten pertsonentzat da lagungarria Access Tech Screen Reader. \n\nBolumen-botoien bidez Access Tech Screen Reader bizkor aktibatu edo desaktibatu nahi baduzu, lasterbide bat konfigura dezakezu Access Tech Screen Reader-en ezarpenetako Access Tech Screen Reader-en lasterbidea atalean.\n\nAccess Tech Screen Reader aktibatuta dagoenean, pantailan fokuratutako elementua ozen irakurtzen da.\n\nHatza eskuinera pasatuz gero, hurrengo elementura joango zara; ezkerrera pasatuz gero, ordea, aurrekora.\n\nPasatu hatza eskuinera Hurrengoa botoia aurkitzeko.</string>
   <string name="welcome_to_sandfly_page_idle_announcement">Orain, pasatu hatza eskuinera hurrengo botoia aurkitzeko</string>
   <string name="explore_by_touch_title">Arakatzeko, arrastatu hatza</string>
   <string name="explore_by_touch_text">Halaber, pantailako elementu bat fokuratzeko, arrastatu hatza pantailan.\n\nEgin proba orain; horretarako, sakatu pantaila eta arrastatu hatza beheko ezkerreko izkinara Hurrengoa botoia aurkitu arte.</string>
@@ -942,7 +942,7 @@
   <string name="scrolling_item_text">Gora/Behera egiteko, pasatu 2 hatz gora edo behera</string>
   <string name="scrolling_text_completed">Bikain! Pantailaren behealderaino joan zara.\n\nHurrengo botoia ikusteko, pasatu hatza eskuinera.</string>
   <string name="system_gestures_title">Gehitu hatz bat sistemaren keinuetan</string>
-  <string name="system_gestures_text">Hala, SandFly erabiltzean, pantailaren behealdetik gora 2 hatz pasatuta joan zaitezke orri nagusira, bakarra erabili beharrean.\n\nKeinu horiek orain egiten badituzu, tutoriala itxiko da. Hobe duzu tutoriala amaitu arte itxarotea.</string>
+  <string name="system_gestures_text">Hala, Access Tech Screen Reader erabiltzean, pantailaren behealdetik gora 2 hatz pasatuta joan zaitezke orri nagusira, bakarra erabili beharrean.\n\nKeinu horiek orain egiten badituzu, tutoriala itxiko da. Hobe duzu tutoriala amaitu arte itxarotea.</string>
   <string name="system_gestures_home_text">Orri nagusira joateko, pasatu 2 hatz pantailaren behealdetik gora.</string>
   <string name="system_gestures_overview_screen_text">Azkenaldian erabilitako aplikazioetara joateko, pasatu 2 hatz pantailaren behealdetik gora eta eduki pantaila sakatuta. Ondoren, altxatu hatzak. Horrela, Ikuspegi orokorra pantailara joango zara.</string>
   <string name="system_gestures_back_text">Atzera egiteko, pasatu 2 hatz ezkerreko edo eskuineko ertzetik pantailaren erdialdera.</string>
@@ -950,18 +950,18 @@
   <string name="system_gestures_open_notifications_text_for_3_button_navigation">Jakinarazpenak irekitzeko, pasatu 2 hatz pantailaren goialdetik behera. Ondoren, pasatu 2 hatz gora jakinarazpenak ixteko.\n\nProba ezazu.</string>
   <string name="system_gestures_accessibility_shortcut_text">Erabilerraztasun-lasterbidea irekitzeko, pasatu 3 hatz pantailaren behealdetik gora.</string>
   <string name="adjusting_volume_title">Doitu bolumena</string>
-  <string name="adjusting_volume_head">SandFly-en hizketaren bolumenari \"erabilerraztasun-eginbideen bolumen\" deritzo. Multimedia-edukiaren bolumenetik bereiz doitzen da.\n\nErabilerraztasun-eginbideen bolumena doitzeko, egin urrats hauek:</string>
+  <string name="adjusting_volume_head">Access Tech Screen Reader-en hizketaren bolumenari \"erabilerraztasun-eginbideen bolumen\" deritzo. Multimedia-edukiaren bolumenetik bereiz doitzen da.\n\nErabilerraztasun-eginbideen bolumena doitzeko, egin urrats hauek:</string>
   <string name="adjusting_volume_first_instruction">Eduki hatz bat pantailan sakatuta.</string>
   <string name="adjusting_volume_second_instruction">Sakatuta daukazula, sakatu gailuaren alde batean dagoen bolumena igotzeko edo jaisteko botoia.</string>
   <string name="adjusting_volume_tail">Segundo batzuk igarotzean entzungo duzu erabilerraztasun-eginbideen bolumen berria.\n\nDoitu erabilerraztasun-eginbideen bolumena orain.</string>
   <string name="menus_title">Erabili menuak eta kontrolatzeko aukerak</string>
-  <string name="menus_sandfly_menu_text">Agian baliagarriak izango zaizkizun ezarpenak eta kontrolatzeko aukerak daude SandFly-en menuan.\n\nIreki SandFly-en menua pantaila 3 hatzekin sakatuta.</string>
-  <string name="menus_sandfly_menu_text_pre_r">Agian baliagarriak izango zaizkizun ezarpenak eta kontrolatzeko aukerak daude SandFly-en menuan.\n\nIreki SandFly-en menua hatza behera eta, gero, eskuinera pasatuta.</string>
-  <string name="menus_selector_text">Lasterbide hauei esker, bizkor alda ditzakezu ezarpenak; esaterako, karakteretik karakterera beharrean hitz batetik bestera nabigatzea, SandFly-en hizketaren abiadura azkartzea edo mantsotzea, eta abar.\n\nIrakurketa kontrolatzeko aukerak bizkor aldatzearren, pasatu 3 hatz ezkerrera edo eskuinera.\n\nSandFly-en ezarpenetan pertsonaliza ditzakezu SandFly-en menua eta irakurketa kontrolatzeko aukerak.</string>
-  <string name="menus_selector_text_pre_r">Lasterbide hauei esker, bizkor alda ditzakezu ezarpenak; esaterako, karakteretik karakterera beharrean hitz batetik bestera nabigatzea, SandFly-en hizketaren abiadura azkartzea edo mantsotzea, eta abar.\n\nIrakurketa kontrolatzeko aukerak bizkor aldatzearren, pasatu hatza behera eta, gero, gora berriro.\n\nSandFly-en ezarpenetan pertsonaliza ditzakezu SandFly-en menua eta irakurketa kontrolatzeko aukerak.</string>
+  <string name="menus_sandfly_menu_text">Agian baliagarriak izango zaizkizun ezarpenak eta kontrolatzeko aukerak daude Access Tech Screen Reader-en menuan.\n\nIreki Access Tech Screen Reader-en menua pantaila 3 hatzekin sakatuta.</string>
+  <string name="menus_sandfly_menu_text_pre_r">Agian baliagarriak izango zaizkizun ezarpenak eta kontrolatzeko aukerak daude Access Tech Screen Reader-en menuan.\n\nIreki Access Tech Screen Reader-en menua hatza behera eta, gero, eskuinera pasatuta.</string>
+  <string name="menus_selector_text">Lasterbide hauei esker, bizkor alda ditzakezu ezarpenak; esaterako, karakteretik karakterera beharrean hitz batetik bestera nabigatzea, Access Tech Screen Reader-en hizketaren abiadura azkartzea edo mantsotzea, eta abar.\n\nIrakurketa kontrolatzeko aukerak bizkor aldatzearren, pasatu 3 hatz ezkerrera edo eskuinera.\n\nAccess Tech Screen Reader-en ezarpenetan pertsonaliza ditzakezu Access Tech Screen Reader-en menua eta irakurketa kontrolatzeko aukerak.</string>
+  <string name="menus_selector_text_pre_r">Lasterbide hauei esker, bizkor alda ditzakezu ezarpenak; esaterako, karakteretik karakterera beharrean hitz batetik bestera nabigatzea, Access Tech Screen Reader-en hizketaren abiadura azkartzea edo mantsotzea, eta abar.\n\nIrakurketa kontrolatzeko aukerak bizkor aldatzearren, pasatu hatza behera eta, gero, gora berriro.\n\nAccess Tech Screen Reader-en ezarpenetan pertsonaliza ditzakezu Access Tech Screen Reader-en menua eta irakurketa kontrolatzeko aukerak.</string>
   <string name="all_set_title">Dena prest!</string>
-  <string name="all_set_text">SandFly erabiltzeko prest zaude.\n\nJarraitu beste gai batzuei buruz ikasten edo, informazio hau berrikusi nahi baduzu, joan SandFly-en ezarpenetara.</string>
-  <string name="sandfly_tutorial_text">Pasatu hatza eskuinera gai bat hautatzeko. Zerbitzurik onena jasotzeko, aktibatu SandFly hasi aurretik.</string>
+  <string name="all_set_text">Access Tech Screen Reader erabiltzeko prest zaude.\n\nJarraitu beste gai batzuei buruz ikasten edo, informazio hau berrikusi nahi baduzu, joan Access Tech Screen Reader-en ezarpenetara.</string>
+  <string name="sandfly_tutorial_text">Pasatu hatza eskuinera gai bat hautatzeko. Zerbitzurik onena jasotzeko, aktibatu Access Tech Screen Reader hasi aurretik.</string>
   <string name="basic_navigation_link_text">Oinarrizko nabigazioa</string>
   <string name="basic_navigation_link_subtext">Joan elementu batetik bestera, egin gora edo behera, erabili menuak eta beste</string>
   <string name="text_editing_link_text">Testua editatzea</string>
@@ -971,14 +971,14 @@
   <string name="image_description_link_text">Irudi-azalpenak</string>
   <string name="image_description_link_subtext">Saiatu irudien azalpenak eskuratzen</string>
   <string name="voice_commands_link_text">Ahozko aginduak</string>
-  <string name="voice_commands_link_subtext">Kontrolatu SandFly ahotsarekin</string>
+  <string name="voice_commands_link_subtext">Kontrolatu Access Tech Screen Reader ahotsarekin</string>
   <string name="screen_search_link_text">Bilatu pantailan</string>
   <string name="screen_search_link_subtext">Bilatu pantailako elementu jakinak</string>
   <string name="additional_tips_link_text">Eguneroko zereginak</string>
   <string name="additional_tips_link_subtext">Lortu deiak egiteko, mezuak bidaltzeko eta beste gauza batzuk egiteko argibideak</string>
   <string name="practice_gestures_link_text">Praktikatu keinuak</string>
   <string name="practice_gestures_link_subtext">Probatu hainbat keinu eta ikusi haietako bakoitzak zer egiten duen</string>
-  <string name="choose_tutorial_title">Aukeratu nola erabili nahi duzun SandFly</string>
+  <string name="choose_tutorial_title">Aukeratu nola erabili nahi duzun Access Tech Screen Reader</string>
   <string name="touch_tutorial_button">Ukipenari buruzko tutoriala</string>
   <string name="keyboard_tutorial_button">Teklatuari buruzko tutoriala</string>
   <string name="using_text_boxes_title">Testu-koadroak erabiltzea</string>
@@ -988,23 +988,23 @@
   <string name="typing_text_title">Testua idaztea</string>
   <string name="basic_typing_text_text">Testu-koadro batean zaudenean, teklatu bat irekiko da pantailaren behealdean.</string>
   <string name="typing_text_text">Mugitu hatza teklatuan. Idatzi nahi duzun hizkia entzuten duzunean, jaso hatza.\n\nProbatzeko, aktibatu beheko testu-koadroa eta idatzi zure izena.</string>
-  <string name="typing_text_with_braille_keyboard_text">Braille-teklatua ere erabil dezakezu idazteko. SandFly-en ezarpenetan daukazu.</string>
+  <string name="typing_text_with_braille_keyboard_text">Braille-teklatua ere erabil dezakezu idazteko. Access Tech Screen Reader-en ezarpenetan daukazu.</string>
   <string name="other_ways_to_type_title">Idazteko beste modu batzuk</string>
-  <string name="other_ways_to_type_text">SandFly-en idazteko beste modu batzuk daude. Adibidez, birritan saka dezakezu letra bat idazteko.</string>
-  <string name="basic_other_ways_to_type_text">SandFly-en idazteko beste modu batzuk daude. Adibidez, birritan saka dezakezu letra bat idazteko. Aukera hori geroago aldatzeko, joan SandFly-en ezarpenak &gt; Pantailako teklatua &gt; Idazteko aukera hobetsia atalera.</string>
-  <string name="basic_other_ways_to_type_text_tts">SandFly-en idazteko beste modu batzuk daude. Adibidez, birritan saka dezakezu letra bat idazteko. Aukera hori geroago aldatzeko, joan SandFly-en ezarpenak, Pantailako teklatua eta Idazteko aukera hobetsia atalera.</string>
+  <string name="other_ways_to_type_text">Access Tech Screen Reader-en idazteko beste modu batzuk daude. Adibidez, birritan saka dezakezu letra bat idazteko.</string>
+  <string name="basic_other_ways_to_type_text">Access Tech Screen Reader-en idazteko beste modu batzuk daude. Adibidez, birritan saka dezakezu letra bat idazteko. Aukera hori geroago aldatzeko, joan Access Tech Screen Reader-en ezarpenak &gt; Pantailako teklatua &gt; Idazteko aukera hobetsia atalera.</string>
+  <string name="basic_other_ways_to_type_text_tts">Access Tech Screen Reader-en idazteko beste modu batzuk daude. Adibidez, birritan saka dezakezu letra bat idazteko. Aukera hori geroago aldatzeko, joan Access Tech Screen Reader-en ezarpenak, Pantailako teklatua eta Idazteko aukera hobetsia atalera.</string>
   <string name="change_typing_preference_text">Aldatu idazteko hobepenak</string>
   <string name="moving_cursor_title">Kurtsorea mugitzea</string>
   <string name="moving_cursor_text">Testu-koadro bat aktibatu ondoren, hatza gora edo behera pasa dezakezu kurtsorea hizkien artean mugitzeko.\n\nEgin keinu hori beheko testu-koadroan.</string>
-  <string name="edit_box_text">Ongi etorri SandFly-era</string>
+  <string name="edit_box_text">Ongi etorri Access Tech Screen Reader-era</string>
   <string name="selecting_text_title">Testua hautatzea</string>
   <string name="selecting_text_text">Testu-koadroan, eraman kurtsorea hautatu nahi duzun testuaren hasierara.\n\nSaka ezazu birritan eta eduki ezazu 2 hatzekin sakatuta hautapen modua abiarazteko. Ondoren, eraman kurtsorea testuaren amaierara. Sakatu testu-koadroa berriro birritan eta eduki ezazu 2 hatzekin sakatuta hautapen modua amaitzeko.\n\nProbatzeko, hautatu beheko testu-koadroan dagoen \"Ongi\" hitza.</string>
-  <string name="selecting_text_text_pre_r">Testu-koadroan, eraman kurtsorea hautatu nahi duzun testuaren hasierara.\n\nPasatu hatza behera eta gero eskuinera SandFly-en menua irekitzeko. Sakatu birritan ekintzak eta abiarazi hautapen modua. Eraman kurtsorea testuaren amaierara.\n\nIreki SandFly-en menua berriro eta sakatu birritan ekintzak hautapen modutik irteteko.\n\nHautatu beheko testu-koadroan dagoen \"Ongi\" hitza.</string>
+  <string name="selecting_text_text_pre_r">Testu-koadroan, eraman kurtsorea hautatu nahi duzun testuaren hasierara.\n\nPasatu hatza behera eta gero eskuinera Access Tech Screen Reader-en menua irekitzeko. Sakatu birritan ekintzak eta abiarazi hautapen modua. Eraman kurtsorea testuaren amaierara.\n\nIreki Access Tech Screen Reader-en menua berriro eta sakatu birritan ekintzak hautapen modutik irteteko.\n\nHautatu beheko testu-koadroan dagoen \"Ongi\" hitza.</string>
   <string name="copy_cut_paste_title">Kopiatu, ebaki eta itsatsi</string>
   <string name="copy_text">Testua hautatu ondoren, kopia ezazu 3 hatzekin birritan sakatuta.\n\nProbatzeko, kopiatu beheko testu-koadroko hitz bat.</string>
   <string name="cut_paste_text">Testua ebakitzeko, saka ezazu birritan eta eduki ezazu sakatuta 3 hatzekin.\n\nTestua itsasteko, saka ezazu hirutan 3 hatzekin.\n\nProbatzeko, itsatsi hitza beheko testu-koadroan.</string>
-  <string name="copy_text_pre_r">Testua hautatu ondoren, SandFly-en menuan kopia dezakezu. Pasatu hatza behera eta, ondoren, eskuinera SandFly-en menua irekitzeko. Sakatu birritan Ekintzak eta, ondoren, Kopiatu.\n\nProbatzeko, kopiatu beheko testu-koadroko hitz bat.</string>
-  <string name="cut_paste_text_pre_r">Testua kopiatu eta itsasteko, ireki SandFly-en menua eta sakatu birritan Ekintzak.\n\nItsatsi hitza beheko testu-koadroan.</string>
+  <string name="copy_text_pre_r">Testua hautatu ondoren, Access Tech Screen Reader-en menuan kopia dezakezu. Pasatu hatza behera eta, ondoren, eskuinera Access Tech Screen Reader-en menua irekitzeko. Sakatu birritan Ekintzak eta, ondoren, Kopiatu.\n\nProbatzeko, kopiatu beheko testu-koadroko hitz bat.</string>
+  <string name="cut_paste_text_pre_r">Testua kopiatu eta itsasteko, ireki Access Tech Screen Reader-en menua eta sakatu birritan Ekintzak.\n\nItsatsi hitza beheko testu-koadroan.</string>
   <string name="edit_box_hint_paste_text">Itsatsi testua hemen</string>
   <string name="typo_correction_title">Berrikuspena</string>
   <string name="typo_correction_text">Testu-koadro bateko edukiaren ortografia edo gramatika egiaztatzeko, berrikuspena erabil dezakezu.\n\nEginbidea probatzeko, fokuratu ortografia-akatsak dituen beheko testu-koadroa. Ondoren, pasatu 3 hatz eskuinera, \"Berrikuspena\" aurkitzen duzun arte.</string>
@@ -1047,9 +1047,9 @@
   <string name="container_item_subtext_pre_r">Hurrengo edukiontzira joateko, pasatu hatz bat behera</string>
   <string name="container_item_exit_subtext_pre_r">Edukiontzi honetatik irteteko, pasatu hatz bat behera</string>
   <string name="voice_commands_title">Ahozko aginduak</string>
-  <string name="voice_commands_text">SandFly bizkor kontrolatzeko erabil dezakezu ahotsa.\n\nAdibidez, esan agindu bat nabigazioa aldatzeko, hurrengo goiburura joateko, testua kopiatzeko eta beste.\n\nProbatzeko, pasatu hatza eskuinera eta, ondoren, gora.</string>
+  <string name="voice_commands_text">Access Tech Screen Reader bizkor kontrolatzeko erabil dezakezu ahotsa.\n\nAdibidez, esan agindu bat nabigazioa aldatzeko, hurrengo goiburura joateko, testua kopiatzeko eta beste.\n\nProbatzeko, pasatu hatza eskuinera eta, ondoren, gora.</string>
   <string name="using_screen_search_title">Bilaketa zuzena erabiltzea</string>
-  <string name="using_screen_search_text">Bilaketa zuzena eginbideari esker, pantailan elementu jakinak bila ditzakezu.\n\nProbatzeko, ireki SandFly-en menua 3 hatzekin sakatuta, eta bilatu \"Bilaketa zuzena\" menuan. Idatzi gako-hitz bat, hala nola \"hurrengoa\", testu hori daukaten pantailako elementuak bilatzeko.\n\nBilatu \"hurrengoa\" orain, botoi hori aurkitzeko.</string>
+  <string name="using_screen_search_text">Bilaketa zuzena eginbideari esker, pantailan elementu jakinak bila ditzakezu.\n\nProbatzeko, ireki Access Tech Screen Reader-en menua 3 hatzekin sakatuta, eta bilatu \"Bilaketa zuzena\" menuan. Idatzi gako-hitz bat, hala nola \"hurrengoa\", testu hori daukaten pantailako elementuak bilatzeko.\n\nBilatu \"hurrengoa\" orain, botoi hori aurkitzeko.</string>
   <string name="screen_search_navigation_title">Nabigatu bilaketa zuzenaren bidez</string>
   <string name="screen_search_navigation_text">Bilaketa zuzenaren bilaketa-emaitza batetik bestera bizkor mugi zaitezke emaitza bat hautatu ondoren.\n\nHorretarako, erabili irakurketa kontrolatzeko aukerak, 3 hatz ezkerrera edo eskuinera pasatuta, eta bilatu \"Bilaketa zuzena\" izeneko elementua.\n\nProba dezagun. Behean 3 botoiko zerrenda bat dago, eta guztietan \"ekintza\" hitza agertzen da. Bilatu \"ekintza\" bilaketa zuzena erabilita eta, ondoren, nabigatu emaitzen artean.</string>
   <string name="screen_search_action_button_1_text">Ekintza 1</string>
@@ -1070,40 +1070,40 @@
   <string name="lookout_text">Lookout-ek kamera erabiltzen du inguruan dituzun objektuei, irudiei eta testuari buruzko xehetasunak lortzeko.  Seinaleak irakurtzeko, posta ordenatzeko eta beste gauza askotarako erabil dezakezu.</string>
   <string name="lookout_tips">Lookout-ek hainbat modu ditu, egin behar duzun zereginaren arabera. Adibidez, orri bateko testua eskaneatu behar baduzu, hautatu dokumentuen modua.</string>
   <string name="checking_notifications_title">Jakinarazpenak egiaztatzen</string>
-  <string name="checking_notifications_text_head">SandFly-ek iragarpen bat egingo du jakinarazpen bat jasotzen duzun bakoitzean.</string>
+  <string name="checking_notifications_text_head">Access Tech Screen Reader-ek iragarpen bat egingo du jakinarazpen bat jasotzen duzun bakoitzean.</string>
   <string name="checking_notifications_step_one">Lehenik, pasatu 4 hatz beherantz jakinarazpenean sartzeko.</string>
   <string name="checking_notifications_step_two">Ondoren, pasatu hatza ezkerrera edo eskuinera jakinarazpenean nabigatzeko.</string>
   <string name="checking_notifications_text_tail">Jakinarazpenak aktibatuta dauzkaten aplikazioak ikusteko, joan Ezarpenak &gt; Jakinarazpenak atalera.</string>
   <string name="checking_notifications_text_tail_tts">Jakinarazpenak aktibatuta dauzkaten aplikazioak ikusteko, joan Ezarpenak atalera, eta sakatu Jakinarazpenak.</string>
   <string name="checking_notifications_tips">Jakinarazpenen historia ikusteko, pasatu 2 hatz pantailaren goialdetik beherantz</string>
   <string name="image_description_playground_title">Lortu irudien azalpenak</string>
-  <string name="image_description_playground_content_one">Irudi bat fokuratuta daukazula, ireki SandFly-en menua eta hautatu \"Azaldu irudia\".\n\nArgazki bat dago behean. Lortu haren azalpena.</string>
-    <string name="image_description_playground_content_two">Irudien azalpenen ezarpenak aldatzeko, joan SandFly-en ezarpenak &gt; Irudien eta pantailaren azalpenak atalera.</string>
-    <string name="image_description_playground_content_two_tts">Irudien azalpenen ezarpenak aldatzeko, joan SandFly-en ezarpenetako Irudien eta pantailaren azalpenak atalera.</string>
-  <string name="image_description_sample_image_content_description">Probako irudia. Sakatu 3 hatzekin SandFly-en menua irekitzeko eta hautatu \"Azaldu irudia\" azalpen bat entzuteko.</string>
+  <string name="image_description_playground_content_one">Irudi bat fokuratuta daukazula, ireki Access Tech Screen Reader-en menua eta hautatu \"Azaldu irudia\".\n\nArgazki bat dago behean. Lortu haren azalpena.</string>
+    <string name="image_description_playground_content_two">Irudien azalpenen ezarpenak aldatzeko, joan Access Tech Screen Reader-en ezarpenak &gt; Irudien eta pantailaren azalpenak atalera.</string>
+    <string name="image_description_playground_content_two_tts">Irudien azalpenen ezarpenak aldatzeko, joan Access Tech Screen Reader-en ezarpenetako Irudien eta pantailaren azalpenak atalera.</string>
+  <string name="image_description_sample_image_content_description">Probako irudia. Sakatu 3 hatzekin Access Tech Screen Reader-en menua irekitzeko eta hautatu \"Azaldu irudia\" azalpen bat entzuteko.</string>
   <string name="practice_gestures_title">Praktikatu keinuak</string>
   <string name="practice_keyboard_gestures_title">Praktikatu lasterbideak</string>
   <string name="pref_gesture_set_key_title">Keinu multzoa</string>
-  <string name="practice_gestures_text">Probatu SandFly-en edozein keinu pantaila honetan, keinu horrek zer egiten duen entzuteko.\n\nSakatu pantaila bi hatzekin. Jarraitu praktikatzen: bi, hiru edo lau hatz erabilita, sakatu pantaila behin, birritan edo hirutan.\n\nProbatu, baita ere, zer gertatzen den pantaila bi, hiru edo lau hatzekin birritan sakatu, eta sakatuta edukiz gero.</string>
-  <string name="practice_gestures_text_pre_r">Probatu SandFly-en edozein keinu pantaila honetan, keinu horrek zer egiten duen entzuteko.\n\nProbatu hatzarekin ondoz ondoko bi mugimendu eginda angelu zuzen bat sortzen duen edozein keinu. Adibidez, pasatu hatza behera eta gero eskuinera, hatza jaso gabe.</string>
-  <string name="practice_keyboard_gestures_text">Sakatu teklatu fisikoko tekla bat edo tekla-konbinazio bat zer egiten duen entzuteko. Irteteko, sakatu Ktrl + W edo Ihes.\n\nSandFly-en keinuak ere praktika ditzakezu hemen.</string>
+  <string name="practice_gestures_text">Probatu Access Tech Screen Reader-en edozein keinu pantaila honetan, keinu horrek zer egiten duen entzuteko.\n\nSakatu pantaila bi hatzekin. Jarraitu praktikatzen: bi, hiru edo lau hatz erabilita, sakatu pantaila behin, birritan edo hirutan.\n\nProbatu, baita ere, zer gertatzen den pantaila bi, hiru edo lau hatzekin birritan sakatu, eta sakatuta edukiz gero.</string>
+  <string name="practice_gestures_text_pre_r">Probatu Access Tech Screen Reader-en edozein keinu pantaila honetan, keinu horrek zer egiten duen entzuteko.\n\nProbatu hatzarekin ondoz ondoko bi mugimendu eginda angelu zuzen bat sortzen duen edozein keinu. Adibidez, pasatu hatza behera eta gero eskuinera, hatza jaso gabe.</string>
+  <string name="practice_keyboard_gestures_text">Sakatu teklatu fisikoko tekla bat edo tekla-konbinazio bat zer egiten duen entzuteko. Irteteko, sakatu Ktrl + W edo Ihes.\n\nAccess Tech Screen Reader-en keinuak ere praktika ditzakezu hemen.</string>
   <string name="button_1">1. botoia</string>
   <string name="button_2">2. botoia</string>
   <string name="button_3">3. botoia</string>
   <string name="button_4">4. botoia</string>
   <string name="activated_view">Aktibatu da %1$s</string>
-  <string name="sandfly_inactive_title">SandFly desaktibatuta dago</string>
-  <string name="sandfly_inactive_warning_message">Tutorialak SandFly aktibatuta dagoenean funtzionatzen du hoberen. Aldaketa hori egiteko, joan ezarpenetara.\n\nSandFly desaktibatuta dagoela aurrera egin nahi baduzu, baliteke tutorialaren zati batzuek ongi ez funtzionatzea.</string>
+  <string name="sandfly_inactive_title">Access Tech Screen Reader desaktibatuta dago</string>
+  <string name="sandfly_inactive_warning_message">Tutorialak Access Tech Screen Reader aktibatuta dagoenean funtzionatzen du hoberen. Aldaketa hori egiteko, joan ezarpenetara.\n\nAccess Tech Screen Reader desaktibatuta dagoela aurrera egin nahi baduzu, baliteke tutorialaren zati batzuek ongi ez funtzionatzea.</string>
   <string name="do_not_show_again_check_box">Ez erakutsi berriro</string>
   <string name="sandfly_inactive_warning_positive_button">Egin aurrera halere</string>
   <string name="sandfly_inactive_go_to_settings_button">Joan Ezarpenak atalera</string>
   <string name="sandfly_inactive_stay_in_tutorial_button">Gelditu tutorialean</string>
   <string name="sandfly_inactive_exit_tutorial_button">Irten tutorialetik</string>
   <string name="sandfly_inactive_not_now_button">Orain ez</string>
-  <string name="sandfly_inactive_message_practice_gestures">Keinuak praktikatzeko, aktibatu SandFly</string>
-  <string name="sandfly_inactive_message_image_description">Irudien azalpenak eskuratzen saiatzeko, aktibatu SandFly</string>
+  <string name="sandfly_inactive_message_practice_gestures">Keinuak praktikatzeko, aktibatu Access Tech Screen Reader</string>
+  <string name="sandfly_inactive_message_image_description">Irudien azalpenak eskuratzen saiatzeko, aktibatu Access Tech Screen Reader</string>
   <string name="sandfly_inactive_close_tutorial_button">Itxi tutoriala</string>
-  <string name="wear_training_welcome_paragraph">SandFly aktibatuta dagoenean, pantailan fokuratutako elementua ozen irakurtzen da.\n\nHatza eskuinera pasatuz gero, hurrengo elementura joango zara. Hatza ezkerrera pasatuz gero, berriz, aurreko elementura joango zara.\n\nPasatu hatza eskuinera hurrengo botoia aurkitu arte.</string>
+  <string name="wear_training_welcome_paragraph">Access Tech Screen Reader aktibatuta dagoenean, pantailan fokuratutako elementua ozen irakurtzen da.\n\nHatza eskuinera pasatuz gero, hurrengo elementura joango zara. Hatza ezkerrera pasatuz gero, berriz, aurreko elementura joango zara.\n\nPasatu hatza eskuinera hurrengo botoia aurkitu arte.</string>
   <string name="wear_training_scroll_text" tools:ignore="PluralsCandidate">Pasatu %1$d hatz gora edo behera.</string>
   <string name="wear_training_go_back_title">Atzera egin</string>
   <string name="wear_training_go_back_text" tools:ignore="PluralsCandidate">Atzera egin nahi duzunean, pasatu %1$d hatz eskuinera pantailaren ertzetik.</string>
@@ -1113,7 +1113,7 @@
   <string name="wear_training_volume_up_text">Pasatu hatza eskuinera eta, gero, gora</string>
   <string name="wear_training_volume_down_title">Bolumena jaitsi</string>
   <string name="wear_training_volume_down_text">Pasatu hatza eskuinera eta, gero, behera</string>
-  <string name="wear_training_open_sandfly_menu_title">SandFly-en menua ireki</string>
+  <string name="wear_training_open_sandfly_menu_title">Access Tech Screen Reader-en menua ireki</string>
   <string name="wear_training_open_sandfly_menu_text">Agian maiz beharko dituzun ezarpenak eta kontrolatzeko aukerak irekitzeko, pasatu hatza behera eta, gero, eskuinera</string>
   <string name="wear_training_typing_title">Idaztea</string>
   <string name="wear_training_typing_text1">Teklatuarekin idazteko, mugitu hatza teklatuan. Idatzi nahi duzun hizkia entzuten duzunean, jaso hatza.</string>
@@ -1122,8 +1122,8 @@
   <string name="wear_training_typing_text4">Teklatua itxi eta idazteari uzteko, pasatu 2 hatz eskuinerantz pantailaren ezkerreko ertzetik.</string>
   <string name="wear_training_typing_text5">Probatu behean.</string>
   <string name="wear_training_typing_practice_button_content_description">Teklatuarekin idaztea</string>
-  <string name="wear_training_end_tutorial_title">SandFly erabiltzen hasteko prest zaude</string>
-  <string name="wear_new_feature_page_title">Ongi etorri SandFly-en bertsio eguneratura</string>
+  <string name="wear_training_end_tutorial_title">Access Tech Screen Reader erabiltzen hasteko prest zaude</string>
+  <string name="wear_new_feature_page_title">Ongi etorri Access Tech Screen Reader-en bertsio eguneratura</string>
   <string name="wear_new_feature_page_content">Akats batzuk konpondu ditugu, eta fokua mugitzeko modua aldatu</string>
   <string name="wear_new_feature_page_button_content_description">Amaitu</string>
   <string name="watch_remote_intent_success_confirmation_text">Ireki da telefonoan</string>
@@ -1208,7 +1208,7 @@
   <string name="confirm_download_all_image_captioning_message">Azalpen labur bat entzungo duzu aplikazio bateragarrietan irudi edo ikono bat fokuratzean</string>
   <string name="confirm_download_checkbox_text">Ez erakutsi berriro</string>
   <string name="confirm_download_positive_button_text">Deskargatu</string>
-  <string name="confirm_download_negative_button_hint">SandFly-ek irudietako testua azaltzen jarrai dezake</string>
+  <string name="confirm_download_negative_button_hint">Access Tech Screen Reader-ek irudietako testua azaltzen jarrai dezake</string>
   <string name="downloading_icon_detection_hint">Ikonoen azalpen automatikoak deskargatzen</string>
   <string name="download_icon_detection_successful_hint">Deskargatu dira ikonoen azalpenak</string>
   <string name="download_icon_detection_failed_hint">Ikonoen azalpen automatikoak ezin dira deskargatu</string>
@@ -1230,14 +1230,14 @@
   <string name="delete_icon_detection_dialog_title">Ikonoen azalpen automatikoak ezabatu nahi dituzu?</string>
   <string name="delete_image_description_dialog_title">Irudien azalpen automatikoak ezabatu nahi dituzu?</string>
   <string name="delete_all_image_captioning_dialog_title">Irudi eta ikonoen azalpen automatikoak ezabatu nahi dituzu?</string>
-  <string name="delete_dialog_message">Azalpenak berriro lortzeko, deskargatu eginbide hori SandFly-en ezarpenetik</string>
-  <string name="delete_all_dialog_message">Ikono eta irudien azalpen automatikoak ezabatuko dira.\n\nGeroago azalpenak berriro lortu nahi badituzu, deskargatu eginbide horiek SandFly-en ezarpenetan.</string>
+  <string name="delete_dialog_message">Azalpenak berriro lortzeko, deskargatu eginbide hori Access Tech Screen Reader-en ezarpenetik</string>
+  <string name="delete_all_dialog_message">Ikono eta irudien azalpen automatikoak ezabatuko dira.\n\nGeroago azalpenak berriro lortu nahi badituzu, deskargatu eginbide horiek Access Tech Screen Reader-en ezarpenetan.</string>
   <string name="delete_dialog_positive_button_text">Ezabatu</string>
   <string name="delete_dialog_negative_button_text">Utzi</string>
   <string name="delete_icon_description_hint">Ezabatu dira ikonoen azalpen automatikoak</string>
   <string name="delete_image_description_hint">Ezabatu dira irudien azalpen automatikoak</string>
   <string name="delete_all_image_captioning_hint">Ezabatu dira irudi eta ikonoen azalpen automatikoak</string>
-  <string name="gemini_enable_dialog_title">Erabili Gemini SandFly-en</string>
+  <string name="gemini_enable_dialog_title">Erabili Gemini Access Tech Screen Reader-en</string>
   <string name="gemini_disable_dialog_message">Gemini bidez pantaila ulertzea</string>
   <string name="disable_gemini_dialog_subtext">Aktiba ezazu Gemini bidez pantaila ulertzeko aukera gaitzeko</string>
   <string name="gemini_error_message">Arazoren bat izan da. Saiatu berriro.</string>
@@ -1297,9 +1297,9 @@
   <string name="browse_mode_off_hint">Arakatze modua desaktibatuta</string>
   <string name="browse_mode_double_trigger_modifier">%1$s %1$s</string>
   <string name="title_smart_browse_mode">Arakatze modu adimenduna</string>
-  <string name="summary_smart_browse_mode">Arakatze modua automatikoki aktibatzen edo desaktibatzen da, fokuratuta daukazun elementuaren arabera. Horrela, idatzitakoaren fokuratzea eta SandFly-en fokuratzea sinkronizatu egiten dira.</string>
+  <string name="summary_smart_browse_mode">Arakatze modua automatikoki aktibatzen edo desaktibatzen da, fokuratuta daukazun elementuaren arabera. Horrela, idatzitakoaren fokuratzea eta Access Tech Screen Reader-en fokuratzea sinkronizatu egiten dira.</string>
   <string name="typing_echo_change_visual_feedback">Tekla fisiko bakoitza entzuteko aukera: %1$s</string>
-  <string name="sandfly_turn_off_title">SandFly desaktibatu nahi duzu?</string>
+  <string name="sandfly_turn_off_title">Access Tech Screen Reader desaktibatu nahi duzu?</string>
   <string name="sandfly_turn_off_button">Desaktibatu</string>
   <string name="sandfly_keep_on_button">Mantendu aktibatuta</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
@@ -1311,7 +1311,7 @@
     <string name="summary_selector_switch_tts_engine">Aldatu instalatutako hizketa-motor batetik bestera</string>
     <string name="title_selector_voice_profile">Ahots-profila</string>
     <string name="title_pref_voice_profiles">Ahots-profilak</string>
-    <string name="voice_profile_default">SandFly-en lehenetsia</string>
+    <string name="voice_profile_default">Access Tech Screen Reader-en lehenetsia</string>
     <string name="voice_profile_in_use">Erabiltzen ari dena: <xliff:g id="name" example="Reading">%1$s</xliff:g></string>
     <string name="spoken_language_unavailable_with_profile">Hitz egiteko hizkuntza ez dago erabilgarri ahots-profil bat erabili bitartean</string>
     <string name="speech_engine_unavailable_with_profile">Hizketa-motorra ez dago erabilgarri ahots-profil bat erabili bitartean</string>
@@ -1344,10 +1344,10 @@
     <string name="title_pref_speech_pitch">Hizketaren tonua</string>
     <string name="title_pref_speak_in_phrases">Bidali testu luzeak esaldiz esaldi</string>
     <string name="summary_pref_speak_in_phrases">Gelditzen motelak diren hizketa-motorretarako da (adibidez, Gryphon); horrela, hatza pasatzean testu luzeak berehala gelditzen dira. Motor askok etenaldi luzeagoak egiten dituzte bereiz bidalitako esaldien artean; beraz, zurea bizkor gelditzen bada, utzi hau desaktibatuta.</string>
-    <string name="battery_optimization_notification_title">Bateria-optimizazioak SandFly geldi dezake</string>
-    <string name="battery_optimization_notification_text">Telefono honetan, bateria-aurreztaileak SandFly geldi dezake pantaila itzali ondoren, eta, beraz, ez du hitz egingo berrabiarazi arte. Sakatu bateria-optimizazioa irekitzeko, aukeratu Aplikazio guztiak, bilatu SandFly eta aukeratu Ez optimizatu.</string>
+    <string name="battery_optimization_notification_title">Bateria-optimizazioak Access Tech Screen Reader geldi dezake</string>
+    <string name="battery_optimization_notification_text">Telefono honetan, bateria-aurreztaileak Access Tech Screen Reader geldi dezake pantaila itzali ondoren, eta, beraz, ez du hitz egingo berrabiarazi arte. Sakatu bateria-optimizazioa irekitzeko, aukeratu Aplikazio guztiak, bilatu Access Tech Screen Reader eta aukeratu Ez optimizatu.</string>
     <string name="title_pref_mute_speech_while_recording">Isilik grabatu bitartean</string>
-    <string name="summary_pref_mute_speech_while_recording">Aplikazio batek entzungailurik konektatu gabe grabatzen duen bitartean, SandFly-ek zure keinu, tekla eta idazketei erantzuteko soilik hitz egiten du, eta isilik geratzen da jakinarazpenak eta antzekoak iristean, graba ez daitezen.</string>
+    <string name="summary_pref_mute_speech_while_recording">Aplikazio batek entzungailurik konektatu gabe grabatzen duen bitartean, Access Tech Screen Reader-ek zure keinu, tekla eta idazketei erantzuteko soilik hitz egiten du, eta isilik geratzen da jakinarazpenak eta antzekoak iristean, graba ez daitezen.</string>
     <string name="title_pref_switch_languages">Aldatu hizkuntza automatikoki</string>
     <string name="title_pref_switch_dialects">Aldatu dialektoa automatikoki</string>
     <string name="category_collapsed">Tolestuta</string>
@@ -1358,7 +1358,7 @@
     <string name="template_battery_level_unknown">Bateria-maila ezezaguna</string>
     <string name="value_charger_connected">Kargagailua konektatuta</string>
     <string name="title_pref_screen_announcements">Pantaila piztea eta itzaltzea</string>
-    <string name="summary_pref_screen_announcements">Aukeratu SandFly-ek zer esaten duen pantaila itzali edo piztean eta telefonoa desblokeatzean</string>
+    <string name="summary_pref_screen_announcements">Aukeratu Access Tech Screen Reader-ek zer esaten duen pantaila itzali edo piztean eta telefonoa desblokeatzean</string>
     <string name="title_pref_screen_announcements_over_media">Irakurri ozen multimedia erreproduzitzen den bitartean</string>
     <string name="title_screen_announcements_screen_off">Pantaila itzaltzean</string>
     <string name="title_screen_announcements_screen_on">Pantaila piztean</string>
@@ -1375,24 +1375,24 @@
     <string name="title_pref_navigation">Nabigazioa</string>
     <string name="title_pref_category_more">Gehiago</string>
     <string name="title_pref_reserve_vibration_watch_gestures">Gorde keinuak Vibration Watch-erako</string>
-    <string name="summary_pref_reserve_vibration_watch_gestures">SandFly-ek ez ditu kudeatuko bi hatzekin behin eta birritan sakatzeko keinuak, Samsung Vibration Watch-ek erabil ditzan. Gaitu Vibration Watch erlojuaren erabilerraztasun-ezarpenetan.</string>
+    <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader-ek ez ditu kudeatuko bi hatzekin behin eta birritan sakatzeko keinuak, Samsung Vibration Watch-ek erabil ditzan. Gaitu Vibration Watch erlojuaren erabilerraztasun-ezarpenetan.</string>
     <string name="title_pref_speakerphone_away_from_ear">Bozgorailua belarritik urruntzean</string>
     <string name="summary_pref_speakerphone_away_from_ear">Dei batean, bozgorailura aldatzen da telefonoa belarritik urruntzen duzunean, eta entzungailura itzultzen da berriro belarrira hurbiltzen duzunean.</string>
     <string name="summary_pref_speakerphone_needs_permission">Android-ek pantaila-irakurgailuei ematen ez dien baimen bat behar du. Baimena emateko, exekutatu agindu hau adb edo Shizuku erabilita, eta itzuli pantaila honetara: %1$s</string>
     <string name="action_copy_command">Kopiatu agindua</string>
     <string name="command_copied">Kopiatu da agindua</string>
     <string name="title_pref_speech_control">Eman beste aplikazioei hitz egiteko baimena</string>
-    <string name="summary_pref_speech_control">Baimena ematen diezun aplikazioek testua esan dezakete SandFly-en ahotsarekin. Gailua blokeatuta dagoen bitartean, blokeatuta dagoenerako ere baimena ematen diezun aplikazioek soilik hitz egin dezakete.</string>
+    <string name="summary_pref_speech_control">Baimena ematen diezun aplikazioek testua esan dezakete Access Tech Screen Reader-en ahotsarekin. Gailua blokeatuta dagoen bitartean, blokeatuta dagoenerako ere baimena ematen diezun aplikazioek soilik hitz egin dezakete.</string>
     <string name="title_pref_speech_control_sound">Erreproduzitu soinu bat beste aplikazioek hitz egin aurretik</string>
     <string name="speech_control_apps_category">Aplikazioak</string>
     <string name="speech_control_no_apps">Oraindik ez da aplikaziorik konektatu.</string>
-    <string name="speech_control_ask_title"><xliff:g id="app" example="Tasker">%1$s</xliff:g> aplikazioari SandFly-en bidez hitz egiteko baimena eman nahi diozu?</string>
+    <string name="speech_control_ask_title"><xliff:g id="app" example="Tasker">%1$s</xliff:g> aplikazioari Access Tech Screen Reader-en bidez hitz egiteko baimena eman nahi diozu?</string>
     <string name="speech_control_allow">Eman baimena</string>
     <string name="speech_control_deny">Ez eman baimenik</string>
-    <string name="permission_speak_label">hitz egin SandFly-en bidez</string>
-    <string name="permission_speak_description">Aplikazioak testua SandFly-en ahotsarekin esateko baimena eska dezake. Aplikazioak hitz egin aurretik, SandFly-ek baimena eskatuko dizu.</string>
-    <string name="permission_braille_display_label">eskatu SandFly-en braille-pantaila izatea</string>
-    <string name="permission_braille_display_description">Aplikazioak SandFly-en braille-pantaila izatea eska dezake. SandFly-en baimena ematen badiozu, pantailako guztia irakur dezake eta gailua kontrola dezake. SandFly-ek baimena eskatuko dizu lehenik.</string>
+    <string name="permission_speak_label">hitz egin Access Tech Screen Reader-en bidez</string>
+    <string name="permission_speak_description">Aplikazioak testua Access Tech Screen Reader-en ahotsarekin esateko baimena eska dezake. Aplikazioak hitz egin aurretik, Access Tech Screen Reader-ek baimena eskatuko dizu.</string>
+    <string name="permission_braille_display_label">eskatu Access Tech Screen Reader-en braille-pantaila izatea</string>
+    <string name="permission_braille_display_description">Aplikazioak Access Tech Screen Reader-en braille-pantaila izatea eska dezake. Access Tech Screen Reader-en baimena ematen badiozu, pantailako guztia irakur dezake eta gailua kontrola dezake. Access Tech Screen Reader-ek baimena eskatuko dizu lehenik.</string>
     <string name="title_pref_phonetic_letters_mode">Irakurri hizkiak fonetikoki</string>
     <string name="phonetic_letters_mode_off">Desaktibatuta</string>
     <string name="phonetic_letters_mode_after_letter_delay">Hizkiaren ondoren, atzerapenarekin; adibidez, \"h, hotel\"</string>
@@ -1400,7 +1400,7 @@
     <string name="phonetic_letters_mode_instead_of_letter">Hizkiaren ordez; adibidez, \"hotel\"</string>
     <string name="title_pref_emoji_speech">Emojiak</string>
     <string name="emoji_speech_engine">Hizketa-motorrak irakurrita</string>
-    <string name="emoji_speech_names">SandFly-ek irakurrita</string>
+    <string name="emoji_speech_names">Access Tech Screen Reader-ek irakurrita</string>
     <string name="emoji_speech_none">Bat ere ez</string>
     <string name="summary_selector_menu_emoji">Aldatu emojiak irakurtzeko modua</string>
     <string name="emoji_speech_state">Emojiak: <xliff:g example="Read by SandFly" id="state">%1$s</xliff:g></string>
@@ -1420,7 +1420,7 @@
     <string name="pref_table_speak_row_column_numbers_summary">Esan taulako gelaxken errenkada- eta zutabe-zenbakiak</string>
     <string name="title_pref_speak_notifications">Irakurri ozen jakinarazpenak</string>
     <string name="summary_pref_speak_notifications">Irakurri ozen jakinarazpen berriak iristen direnean. Sarrerako deiak beti irakurtzen dira.</string>
-    <string name="title_pref_notification_list">Erabili SandFly-en jakinarazpen-zerrenda</string>
+    <string name="title_pref_notification_list">Erabili Access Tech Screen Reader-en jakinarazpen-zerrenda</string>
     <string name="title_pref_notification_parts">Jakinarazpenen xehetasunak</string>
     <string name="notification_part_title">Izenburua</string>
     <string name="notification_part_text">Testua</string>
@@ -1447,7 +1447,7 @@
     </plurals>
     <string name="edge_gestures_title">Ertzak</string>
     <string name="title_pref_audio_output_device">Audio-irteerako gailua</string>
-    <string name="dialog_title_audio_output_device">Aukeratu non erreproduzitu SandFly-en audioa</string>
+    <string name="dialog_title_audio_output_device">Aukeratu non erreproduzitu Access Tech Screen Reader-en audioa</string>
     <string name="value_audio_output_device_default">Sistemaren lehenetsia</string>
     <string name="value_audio_output_device_speaker">Telefonoaren bozgorailua</string>
     <string name="value_audio_output_device_bluetooth_or_wired">Konektatutako Bluetooth edo kable bidezko gailua</string>
@@ -1459,9 +1459,9 @@
     <string name="value_audio_output_device_usb_device">USB audio-gailua</string>
     <string name="summary_pref_speaker_devices_none">Bat ere ez</string>
     <string name="summary_pref_speaker_devices_no_devices">Ez da Bluetooth edo kable bidezko gailurik konektatu oraindik</string>
-    <string name="pref_reduce_window_delay_summary">SandFly-ek bizkorrago irakurtzen ditu pantaila berriak animazioak desaktibatuta daudenean. Telefono osoko animazioak desaktibatzen ditu honek.</string>
+    <string name="pref_reduce_window_delay_summary">Access Tech Screen Reader-ek bizkorrago irakurtzen ditu pantaila berriak animazioak desaktibatuta daudenean. Telefono osoko animazioak desaktibatzen ditu honek.</string>
     <string name="dialog_message_detailed_ai_description">Hautatutako irudiak Google-ren Gemini API-ra bidaltzen dira azal daitezen. Gailuko AA aktibatuta badago, telefono honetan azaltzen dira eta ez dira bidaltzen.\n\nDoako API gako batekin, Google-k jasotzen duena gorde dezake, bere produktuak hobetzeko erabil dezake eta pertsonek berrikus dezakete. AA generatiboa esperimentala da; beraz, akatsak egingo ditu. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> aplikatzen dira.</string>
-    <string name="dialog_message_detailed_ai_promotion">Irudien azalpen xehatuek AA generatiboa erabiltzen dute. Hautatutako irudiak Google-ren Gemini API-ra bidaltzen dira azal daitezen. Gailuko AA aktibatuta badago, telefono honetan azaltzen dira eta ez dira bidaltzen.\n\nDoako API gako batekin, Google-k jasotzen duena gorde dezake, bere produktuak hobetzeko erabil dezake eta pertsonek berrikus dezakete. AA generatiboa esperimentala da; beraz, akatsak egingo ditu. Irudien azalpen xehatuak edonoiz desaktiba ditzakezu SandFly-en ezarpenetan.\n\n<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> aplikatzen dira.</string>
+    <string name="dialog_message_detailed_ai_promotion">Irudien azalpen xehatuek AA generatiboa erabiltzen dute. Hautatutako irudiak Google-ren Gemini API-ra bidaltzen dira azal daitezen. Gailuko AA aktibatuta badago, telefono honetan azaltzen dira eta ez dira bidaltzen.\n\nDoako API gako batekin, Google-k jasotzen duena gorde dezake, bere produktuak hobetzeko erabil dezake eta pertsonek berrikus dezakete. AA generatiboa esperimentala da; beraz, akatsak egingo ditu. Irudien azalpen xehatuak edonoiz desaktiba ditzakezu Access Tech Screen Reader-en ezarpenetan.\n\n<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> aplikatzen dira.</string>
     <string name="dialog_message_screen_overview_promotion">Pantailaren argazki bat Google-ren Gemini API-ra bidaltzen da azal dadin, eta zenbait segundo behar ditu. Gailuko AA aktibatuta badago, telefono honetan azaltzen da eta ez da bidaltzen.\n\nDoako API gako batekin, Google-k jasotzen duena gorde dezake, bere produktuak hobetzeko erabil dezake eta pertsonek berrikus dezakete. AA generatiboa esperimentala da; beraz, akatsak egingo ditu. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> aplikatzen dira.</string>
     <string name="shortcut_title_open_app">Ireki aplikazioa</string>
     <string name="shortcut_open_app">Ireki <xliff:g id="app_name" example="Gmail">%1$s</xliff:g></string>
@@ -1499,7 +1499,7 @@
     <string name="value_rotor_step_45">45 gradu</string>
     <string name="value_rotor_step_60">60 gradu</string>
     <string name="title_pref_low_latency_audio">Latentzia txikiko audioa</string>
-    <string name="summary_pref_low_latency_audio">Erreproduzitu SandFly-en soinuak eta hizketa telefonoaren audio-bide bizkorrenetik, lehenago entzuteko. Hizketa edo soinuak eteten badira edo gaizki entzuten badira, desaktibatu.</string>
+    <string name="summary_pref_low_latency_audio">Erreproduzitu Access Tech Screen Reader-en soinuak eta hizketa telefonoaren audio-bide bizkorrenetik, lehenago entzuteko. Hizketa edo soinuak eteten badira edo gaizki entzuten badira, desaktibatu.</string>
     <string name="value_focus_delay_150ms_default">0,15 segundo (lehenetsia)</string>
     <string name="value_focus_delay_10ms_no_delay">Atzerapenik gabe (0,01 segundo)</string>
     <string name="value_focus_delay_25ms">0,025 segundo</string>
@@ -1515,12 +1515,12 @@
     <string name="title_pref_wrap_around">Nabigazio ziklikoa</string>
     <string name="summary_pref_wrap_around">Azken elementutik aurrera eginez gero, lehenengora joaten da, eta lehenengotik atzera eginez gero, azkenera. Desaktibatuta dagoenean, soinu bat erreproduzitzen da amaieran.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Konpondu blokeatutako ukipen bidezko arakatzea</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP baimenik gabe, SandFly-ek ukipen bidezko arakatzea blokeatuta egon daitekeela esan dezake soilik. Konpon dezan, exekutatu hau: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP baimenik gabe, Access Tech Screen Reader-ek ukipen bidezko arakatzea blokeatuta egon daitekeela esan dezake soilik. Konpon dezan, exekutatu hau: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Ukipen bidezko arakatzea konpontzen</string>
     <string name="stuck_touch_exploration_fixed">Konpondu da ukipen bidezko arakatzea</string>
     <string name="stuck_touch_exploration_not_fixed">Ukipen bidezko arakatzea blokeatuta dago oraindik. Konpontzeko, berrabiarazi telefonoa.</string>
     <string name="stuck_touch_exploration_restart">Baliteke ukipen bidezko arakatzea blokeatuta egotea. Konpontzeko, berrabiarazi telefonoa.</string>
-    <string name="stuck_touch_exploration_grant_dump">Baliteke ukipen bidezko arakatzea blokeatuta egotea. Konpontzeko, berrabiarazi telefonoa, edo eman DUMP baimena SandFly-i ADB bidez, hark konpon dezan.</string>
+    <string name="stuck_touch_exploration_grant_dump">Baliteke ukipen bidezko arakatzea blokeatuta egotea. Konpontzeko, berrabiarazi telefonoa, edo eman DUMP baimena Access Tech Screen Reader-i ADB bidez, hark konpon dezan.</string>
     <string name="title_pref_window_names">Leihoen izenak</string>
     <string name="window_names_always">Beti</string>
     <string name="window_names_until_first_item">Beti, lehen elementuak etenda</string>
@@ -1557,7 +1557,7 @@
     <string name="template_list_position"><xliff:g id="position" example="2">%1$d</xliff:g>/<xliff:g id="count" example="3">%2$d</xliff:g> posizioa</string>
     <string name="template_item_details_order_picked_up"><xliff:g id="detail" example="Name">%1$s</xliff:g> hartu da. <xliff:g id="position" example="Position 1 of 3">%2$s</xliff:g></string>
     <string name="template_item_details_order_dropped"><xliff:g id="detail" example="Name">%1$s</xliff:g> utzi da. <xliff:g id="position" example="Position 2 of 3">%2$s</xliff:g></string>
-    <string name="item_details_order_footer">SandFly-ek ordena honetan esaten ditu elementuen xehetasunak. Aldatzeko, eduki sakatuta xehetasun bat eta arrastatu gora edo behera. SandFly aktibatuta dagoela, sakatu birritan eta eduki sakatuta, eta arrastatu. Eraman gora eta Eraman behera ekintzak ere erabil ditzakezu.</string>
+    <string name="item_details_order_footer">Access Tech Screen Reader-ek ordena honetan esaten ditu elementuen xehetasunak. Aldatzeko, eduki sakatuta xehetasun bat eta arrastatu gora edo behera. Access Tech Screen Reader aktibatuta dagoela, sakatu birritan eta eduki sakatuta, eta arrastatu. Eraman gora eta Eraman behera ekintzak ere erabil ditzakezu.</string>
     <string name="title_pref_speak_items_before_scroll">Irakurri ozen elementuak ikusgai egon aurretik</string>
     <string name="gemini_error_api_key">Gemini-k ez du onartu API gakoa. Egiaztatu gakoa AI zerbitzuak ataleko ezarpenetan.</string>
     <string name="gemini_error_quota">Gemini-ren API gakoaren erabilera-mugara iritsi zara. Saiatu berriro geroago.</string>
@@ -1581,11 +1581,11 @@
         <item>@string/speech_stream_call</item>
     </string-array>
     <string name="title_pref_play_installer">Agertu Google Play-tik instalatuta</string>
-    <string name="summary_pref_play_installer">Beste aplikazioei jakinarazten die SandFly Google Play-tik instalatu dela. Aplikazio batzuek (adibidez, banku-aplikazio batzuek) beste edozein iturburutatik instalatutako erabilerraztasun-zerbitzuak desaktibatzen dituzte. Shizuku behar du, eta SandFly-en jatorriari buruz aplikazioei esaten zaiena soilik aldatzen du.</string>
-    <string name="summary_pref_play_installer_pending">Aktibatuta, baina Google Play ez dago oraindik instalatzaile gisa erregistratuta. SandFly-ek ezartzen du Shizuku erabilgarri dagoenean.</string>
+    <string name="summary_pref_play_installer">Beste aplikazioei jakinarazten die Access Tech Screen Reader Google Play-tik instalatu dela. Aplikazio batzuek (adibidez, banku-aplikazio batzuek) beste edozein iturburutatik instalatutako erabilerraztasun-zerbitzuak desaktibatzen dituzte. Shizuku behar du, eta Access Tech Screen Reader-en jatorriari buruz aplikazioei esaten zaiena soilik aldatzen du.</string>
+    <string name="summary_pref_play_installer_pending">Aktibatuta, baina Google Play ez dago oraindik instalatzaile gisa erregistratuta. Access Tech Screen Reader-ek ezartzen du Shizuku erabilgarri dagoenean.</string>
     <string name="notification_list_show_all">Erakutsi guztiak</string>
     <string name="notification_list_show_less">Erakutsi gutxiago</string>
-    <string name="title_pref_quick_settings">Erabili SandFly-en ezarpen azkarrak</string>
+    <string name="title_pref_quick_settings">Erabili Access Tech Screen Reader-en ezarpen azkarrak</string>
     <string name="title_pref_quick_settings_items">Ezarpen bizkorreko panela</string>
     <string name="quick_settings_title">Ezarpen bizkorrak</string>
     <string name="quick_settings_wifi">Wifia</string>
@@ -1688,7 +1688,7 @@
     <string name="handwriting_download_failed">Ezin izan da deskargatu eskuz idatzitakoa ezagutzeko eginbidea. Egiaztatu Interneteko konexioa.</string>
     <string name="handwriting_unsupported_language">Eskuz idatzitakoa ezagutzeko aukera ez dago erabilgarri hizkuntza honetan</string>
     <string name="title_pref_handwriting_keyboard">Eskuz idazteko teklatua</string>
-    <string name="summary_pref_handwriting_keyboard">Aktibatu SandFly eskuzko idazketa Android teklatuaren ezarpenetan</string>
+    <string name="summary_pref_handwriting_keyboard">Aktibatu Access Tech Screen Reader eskuzko idazketa Android teklatuaren ezarpenetan</string>
     <string name="title_pref_handwriting_wait">Itxaron idatzi ondoren</string>
     <string name="value_handwriting_wait_200">0,2 segundo</string>
     <string name="value_handwriting_wait_300">0,3 segundo</string>
@@ -1697,7 +1697,7 @@
     <string name="value_handwriting_wait_600">0,6 segundo</string>
     <string name="value_handwriting_wait_800">0,8 segundo</string>
     <string name="value_handwriting_wait_1000">1 segundo</string>
-    <string name="handwriting_keyboard_name">SandFly eskuzko idazkera</string>
+    <string name="handwriting_keyboard_name">Access Tech Screen Reader eskuzko idazkera</string>
     <string name="handwriting_space">Zuriunea</string>
     <string name="handwriting_new_line">Lerro berria</string>
     <string name="handwriting_tutorial_intro">Eskuz idazteko teklatuaren tutoriala. Idatzi hatz batekin pantailako edozein lekutan. Idazten duzuna testu gisa sartzen da une batez gelditzen zarenean. Tutoriala amaitzeko, pasatu hiru hatz behera.</string>
@@ -1786,7 +1786,7 @@
     <string name="settings_export_done">Ezarpenak esportatu dira. API gakoak ez dira sartzen</string>
     <string name="settings_export_failed">Ezin izan dira ezarpenak esportatu</string>
     <string name="settings_import_done">Ezarpenak inportatu dira</string>
-    <string name="settings_import_failed">Fitxategi hau ez da SandFly edo Backtalk ezarpen fitxategi bat, edo ezin izan da irakurri</string>
+    <string name="settings_import_failed">Fitxategi hau ez da Access Tech Screen Reader edo Backtalk ezarpen fitxategi bat, edo ezin izan da irakurri</string>
     <string name="sound_mode_needs_access">Eman Ez molestatu modurako sarbidea Isilik aktibatzeko edo desaktibatzeko.</string>
     <string name="keycombo_menu_category_arrow_key_nav">Gezi-teklen bidezko nabigazioa</string>
     <string name="arrow_key_nav_toggle">Aktibatu edo desaktibatu gezi-teklen bidezko nabigazioa</string>
@@ -1812,13 +1812,13 @@
     </string-array>
     <string name="title_pref_dictation_auto_stop">Isilunearen ondoren automatikoki gelditu</string>
     <string name="dictation_ai_same">AI zerbitzuak ataleko bera</string>
-    <string name="navigation_settings_link">SandFly-en ezarpenak &gt; Nabigazioa</string>
-    <string name="navigation_settings_link_tts">SandFly-en ezarpenak, Nabigazioa</string>
+    <string name="navigation_settings_link">Access Tech Screen Reader-en ezarpenak &gt; Nabigazioa</string>
+    <string name="navigation_settings_link_tts">Access Tech Screen Reader-en ezarpenak, Nabigazioa</string>
     <string name="shortcut_reserved_for_vibration_watch">Vibration Watch-erako gordeta, Keinuak atalean</string>
-    <string name="speech_control_ask_text">Testua SandFly-en ahotsarekin esan dezake. Ezarpenak, Hizketa, Eman beste aplikazioei hitz egiteko baimena atalean alda dezakezu.</string>
-    <string name="sandfly_exit_watermark_text_no_menu_gesture">SandFly aktibatuta dago. Desaktibatzeko, eduki 2 hatz pantailan 5 segundoz. Mezu hau erakusteari uzteko, desaktibatu SandFly-en ezarpenak &gt; Pausatu eta desaktibatu &gt; Erakutsi SandFly desaktibatzeko argibideak.</string>
-    <string name="tutorial_link">SandFly-en ezarpenak &gt; Laguntza eta iritziak &gt; SandFly-en tutoriala</string>
-    <string name="tutorial_link_tts">SandFly-en ezarpenak, Laguntza eta iritziak, SandFly-en tutoriala</string>
+    <string name="speech_control_ask_text">Testua Access Tech Screen Reader-en ahotsarekin esan dezake. Ezarpenak, Hizketa, Eman beste aplikazioei hitz egiteko baimena atalean alda dezakezu.</string>
+    <string name="sandfly_exit_watermark_text_no_menu_gesture">Access Tech Screen Reader aktibatuta dago. Desaktibatzeko, eduki 2 hatz pantailan 5 segundoz. Mezu hau erakusteari uzteko, desaktibatu Access Tech Screen Reader-en ezarpenak &gt; Pausatu eta desaktibatu &gt; Erakutsi Access Tech Screen Reader desaktibatzeko argibideak.</string>
+    <string name="tutorial_link">Access Tech Screen Reader-en ezarpenak &gt; Laguntza eta iritziak &gt; Access Tech Screen Reader-en tutoriala</string>
+    <string name="tutorial_link_tts">Access Tech Screen Reader-en ezarpenak, Laguntza eta iritziak, Access Tech Screen Reader-en tutoriala</string>
   <string name="shortcut_add_to_clipboard">Gehitu arbelean</string>
   <string name="title_clipboard_history">Arbelaren historia</string>
   <string name="clipboard_history_empty">Ez da ezer kopiatu</string>
@@ -1845,10 +1845,10 @@
   <string name="keycombo_delete_keymap_title"><xliff:g id="keymap_name" example="Custom">%1$s</xliff:g> ezabatu nahi duzu?</string>
   <string name="keycombo_delete_keymap_button">Ezabatu</string>
   <string name="keycombo_assign_dialog_custom_keymap_instruction">Sakatu lasterbide berriaren teklak.</string>
-    <string name="title_pref_sandfly_wallpaper">Erabili SandFly horma-paper gisa</string>
-    <string name="summary_pref_sandfly_wallpaper_set">SandFly da horma-papera</string>
+    <string name="title_pref_sandfly_wallpaper">Erabili Access Tech Screen Reader horma-paper gisa</string>
+    <string name="summary_pref_sandfly_wallpaper_set">Access Tech Screen Reader da horma-papera</string>
     <string name="title_pref_wallpaper_image">Horma-paperaren irudia</string>
-    <string name="sandfly_wallpaper_description">SandFly exekutatzen mantentzen du bateria-aurrezleak atzeko planoko aplikazioak gelditzen dituen telefonoetan.</string>
+    <string name="sandfly_wallpaper_description">Access Tech Screen Reader exekutatzen mantentzen du bateria-aurrezleak atzeko planoko aplikazioak gelditzen dituen telefonoetan.</string>
     <string name="wallpaper_image_set">Ezarri da horma-paperaren irudia</string>
     <string name="wallpaper_image_failed">Ezin da erabili irudi hau</string>
     <string name="title_pref_swipe_hold_time">Hatza pasatu ondoren eusteko denbora</string>
@@ -1954,10 +1954,10 @@
     <string name="title_pref_announce_full_charge">Iragarri karga osatu dela</string>
     <string name="battery_fully_charged">Bateria guztiz kargatuta dago</string>
     <string name="speech_control_locked_app"><xliff:g id="app" example="Tasker">%1$s</xliff:g> gailua blokeatuta dagoenean</string>
-    <string name="speech_control_ask_locked_title"><xliff:g id="app" example="Tasker">%1$s</xliff:g> aplikazioari SandFly-en bidez hitz egiteko baimena eman nahi diozu gailua blokeatuta dagoenean?</string>
-    <string name="speech_control_ask_locked_text">Testua SandFly-en ahotsarekin esan dezake gailua blokeatuta dagoen bitartean. Baimena emateko, gailuak desblokeatuta egon behar du. Ezarpenak, Hizketa, Eman beste aplikazioei hitz egiteko baimena atalean alda dezakezu.</string>
-    <string name="permission_speak_when_locked_label">hitz egin SandFly-en bidez gailua blokeatuta dagoenean</string>
-    <string name="permission_speak_when_locked_description">Gailua blokeatuta dagoen bitartean testua SandFly-en ahotsarekin esateko baimena eskatzea ahalbidetzen dio aplikazioari. SandFly-ek aparte galdetuko dizu baimena eman aurretik.</string>
+    <string name="speech_control_ask_locked_title"><xliff:g id="app" example="Tasker">%1$s</xliff:g> aplikazioari Access Tech Screen Reader-en bidez hitz egiteko baimena eman nahi diozu gailua blokeatuta dagoenean?</string>
+    <string name="speech_control_ask_locked_text">Testua Access Tech Screen Reader-en ahotsarekin esan dezake gailua blokeatuta dagoen bitartean. Baimena emateko, gailuak desblokeatuta egon behar du. Ezarpenak, Hizketa, Eman beste aplikazioei hitz egiteko baimena atalean alda dezakezu.</string>
+    <string name="permission_speak_when_locked_label">hitz egin Access Tech Screen Reader-en bidez gailua blokeatuta dagoenean</string>
+    <string name="permission_speak_when_locked_description">Gailua blokeatuta dagoen bitartean testua Access Tech Screen Reader-en ahotsarekin esateko baimena eskatzea ahalbidetzen dio aplikazioari. Access Tech Screen Reader-ek aparte galdetuko dizu baimena eman aurretik.</string>
     <string name="title_pref_category_back_tap">Atzeko aldea sakatzea</string>
     <string name="title_pref_keep_speech_off_casts">Mantendu hizketa telefonoan edukia igortzean</string>
     <string name="title_pref_app_shortcuts">Aplikazioen lasterbideak</string>
@@ -2021,7 +2021,7 @@
     <string name="pref_speak_grid_positions_title">Esan sareten eta taulen informazioa</string>
     <string name="pref_speak_role_without_pause_title">Esan elementu-mota etenaldirik gabe</string>
     <string name="title_pref_speak_actions_available">Irakurri ozen Ekintzak erabilgarri daude</string>
-    <string name="title_pref_overview">Erabili SandFly-ren ikuspegi orokorra</string>
+    <string name="title_pref_overview">Erabili Access Tech Screen Reader-ren ikuspegi orokorra</string>
     <string name="title_pref_overview_newest_last">Azken aplikazioa behean</string>
     <string name="title_pref_overview_columns">Zutabeak</string>
     <string name="overview_title">Ikuspegi orokorra</string>
@@ -2092,7 +2092,7 @@
     <string name="title_pref_phonetic_letters_review">Irakurri letrak fonetikoki berrikusterakoan</string>
     <string name="title_pref_phonetic_letters_typing">Irakurri letrak fonetikoki idaztean</string>
     <string name="overview_shizuku_not_running">Shizuku ez dago martxan</string>
-    <string name="overview_shizuku_not_allowed">Shizuku-k ez dio SandFly-ri uzten</string>
+    <string name="overview_shizuku_not_allowed">Shizuku-k ez dio Access Tech Screen Reader-ri uzten</string>
     <string name="stream_volume_needs_access">Baimendu Ez molestatu modurako sarbidea bolumen hau aldatzeko.</string>
     <string name="corner_gestures_title">Izkinak</string>
     <string name="shortcut_move_to_item_below">Joan beheko elementura</string>
@@ -2156,7 +2156,7 @@
         <item>@string/text_entity_phone</item>
         <item>@string/text_entity_code</item>
     </string-array>
-    <string name="value_keep_models_until_stopped">SandFly gelditu arte</string>
+    <string name="value_keep_models_until_stopped">Access Tech Screen Reader gelditu arte</string>
     <string name="title_pref_model_download_server">Ereduen deskarga-zerbitzaria</string>
     <string name="title_pref_settings_profiles">Ezarpen-profilak</string>
     <string name="title_pref_new_settings_profile">Ezarpen-profil berria</string>
@@ -2236,8 +2236,8 @@
     <string name="screen_on_low_battery_20" formatted="false">% 20 baino gutxiago</string>
     <string name="screen_on_low_battery_30" formatted="false">% 30 baino gutxiago</string>
     <string name="screen_on_low_battery_50" formatted="false">% 50 baino gutxiago</string>
-    <string name="permission_direct_touch_label">aukeratu SandFly-ek aplikazioari non ematen dion ukipen zuzena</string>
-    <string name="permission_direct_touch_description">Aplikazioak SandFly-en ukipen zuzena aktibatu edo desaktibatu dezake bere pantailaren zatietan, aurrean dagoen bitartean. SandFly-en ezarpenetan desaktiba dezakezu aplikazioaren ukipen zuzena.</string>
+    <string name="permission_direct_touch_label">aukeratu Access Tech Screen Reader-ek aplikazioari non ematen dion ukipen zuzena</string>
+    <string name="permission_direct_touch_description">Aplikazioak Access Tech Screen Reader-en ukipen zuzena aktibatu edo desaktibatu dezake bere pantailaren zatietan, aurrean dagoen bitartean. Access Tech Screen Reader-en ezarpenetan desaktiba dezakezu aplikazioaren ukipen zuzena.</string>
     <string name="punctuation_none">Bat ere ez</string>
     <string name="title_pref_punctuation_none_keep_meaning">Esan esanahia aldatzen duten ikurrak</string>
     <string name="title_pref_version_history">Bertsioen historia</string>
@@ -2724,7 +2724,7 @@
     <string name="title_pref_wrap_around_reading_controls">Nabigazio ziklikoa irakurketa kontrolatzeko aukeretan</string>
     <string name="title_pref_leave_system_bars">Joan egoera-barratik eta nabigazio-barratik beste leiho batzuetara</string>
     <string name="title_pref_volume_change_silent_while_speaking">Aldatu hizketaren bolumena isilean hitz egitean</string>
-    <string name="title_pref_volume_keys_take_all">SandFly-ek kudeatzen ditu bolumen-teklen sakatze guztiak</string>
+    <string name="title_pref_volume_keys_take_all">Access Tech Screen Reader-ek kudeatzen ditu bolumen-teklen sakatze guztiak</string>
     <string name="title_pref_volume_keys_hide_panel">Ezkutatu bolumen-panela</string>
     <string name="title_pref_volume_keys_screen_off">Bolumen-teklen lasterbideak pantaila itzalita dagoenean</string>
     <string name="title_pref_volume_up_press">Bolumena igotzeko teklaren sakatzea</string>
@@ -2795,7 +2795,7 @@
     <string name="touch_hold_unavailable">Ez dago erabilgarri</string>
     <string name="touch_hold_no_focus">Ez dago elementu fokuraturik</string>
     <string name="title_pref_speak_password_characters">Esan pasahitzaren karaktereak</string>
-    <string name="summary_pref_speak_password_characters">SandFly teklatuarekin, pasahitz-eremuetan idatzitako, ezabatutako eta kurtsoreak igarotako karaktereak esaten ditu</string>
+    <string name="summary_pref_speak_password_characters">Access Tech Screen Reader teklatuarekin, pasahitz-eremuetan idatzitako, ezabatutako eta kurtsoreak igarotako karaktereak esaten ditu</string>
     <string name="shortcut_spell_password_field">Letrakatu pasahitz-eremua</string>
     <string name="sandfly_keyboard_password_character"><xliff:g id="position" example="2">%1$d</xliff:g> <xliff:g id="character" example="capital B">%2$s</xliff:g></string>
     <string name="sandfly_keyboard_not_password_field">Ez da pasahitz-eremu bat</string>
@@ -2830,7 +2830,7 @@
     <string name="shortcut_title_app_tiles">Aplikazioen fitxak</string>
     <string name="shortcut_title_system_tiles">Sistemaren fitxak</string>
     <string name="app_shortcut_needs_shizuku">Aplikazio-lasterbideak adb edo hari gabeko arazketa bidez abiarazitako Shizuku behar du</string>
-    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> aplikazioak SandFly APIaren izen zaharkituak erabiltzen ditu</string>
+    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> aplikazioak Access Tech Screen Reader APIaren izen zaharkituak erabiltzen ditu</string>
     <string name="deprecated_api_replace">Ordeztu <xliff:g id="deprecated_name" example="fyi.quin.backtalk.action.SPEAK">%1$s</xliff:g> <xliff:g id="name" example="io.github.aaron_gh.sandfly.action.SPEAK">%2$s</xliff:g> izenarekin.</string>
   <string name="value_focus_delay_500ms">0,5 segundo</string>
   <string name="value_focus_delay_750ms">0,75 segundo</string>
@@ -2872,7 +2872,7 @@
     <string name="announce_caller_once">Behin</string>
     <string name="announce_caller_repeat">Errepikatu jotzen duen bitartean</string>
     <string name="title_pref_command_feedback_voice">Aginduen erantzunaren eta testua editatzearen ahotsa</string>
-    <string name="title_pref_command_feedback_over_speech">Irakurri aginduen erantzuna SandFly-ren hizketaren gainetik</string>
+    <string name="title_pref_command_feedback_over_speech">Irakurri aginduen erantzuna Access Tech Screen Reader-ren hizketaren gainetik</string>
     <string name="title_pref_item_types_spoken">Ozen irakurri beharreko elementu motak</string>
     <string name="item_type_link">Esteka</string>
     <string name="item_type_tab">Fitxa</string>
@@ -2974,7 +2974,7 @@
     <string name="title_pref_voice_phrases_not_understood">Gorde ulertu gabeko esaldiak</string>
     <string name="voice_phrases_not_understood_listed">Ulertu gabeko esaldiak zerrendara gehitu da.</string>
     <string name="title_pref_popup_voice">Mezu gainerakorren ahotsa</string>
-    <string name="title_pref_popup_over_speech">Irakurri mezu gainerakorrak SandFly-ren hizketaren gainetik</string>
+    <string name="title_pref_popup_over_speech">Irakurri mezu gainerakorrak Access Tech Screen Reader-ren hizketaren gainetik</string>
     <string name="title_pref_popup_queue">Jarri mezu gainerakorrak ilaran</string>
     <string name="announce_caller_twice">Bitan</string>
     <string name="announce_caller_three_times">Hirutan</string>
@@ -2997,7 +2997,7 @@
     <string name="title_pref_edge_menu_bottom_switch">Erabili beheko ertza menu gisa</string>
     <string name="edge_submenu_on_top_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, goiko ertza</string>
     <string name="edge_submenu_on_bottom_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, beheko ertza</string>
-    <string name="summary_pref_play_installer_not_recorded">Aktibatuta, baina Android-ek ez du Google Play instalatzaile gisa erregistratu SandFly-ek Shizuku bidez bere burua berriro instalatu duenean.</string>
+    <string name="summary_pref_play_installer_not_recorded">Aktibatuta, baina Android-ek ez du Google Play instalatzaile gisa erregistratu Access Tech Screen Reader-ek Shizuku bidez bere burua berriro instalatu duenean.</string>
     <string name="title_add_last_spoken_phrase_to_clipboard">Gehitu esandako azken esaldia arbelean</string>
     <string name="shortcut_copy_to_start_of_document">Kopiatu dokumentuaren hasieraraino</string>
     <string name="shortcut_copy_to_end_of_document">Kopiatu dokumentuaren amaieraraino</string>
@@ -3050,7 +3050,7 @@
   <string name="shortcut_zoom_in">Handiagotu</string>
   <string name="shortcut_zoom_out">Txikiagotu</string>
   <string name="title_pref_reset_speech_settings">Berrezarri hizketaren ezarpenak</string>
-  <string name="message_reset_speech_settings" formatted="false">Honek hizketaren abiadura, tonua eta bolumena % 100era ezartzen ditu, eta erabilitako ahotsa SandFly-en lehenetsira.</string>
+  <string name="message_reset_speech_settings" formatted="false">Honek hizketaren abiadura, tonua eta bolumena % 100era ezartzen ditu, eta erabilitako ahotsa Access Tech Screen Reader-en lehenetsira.</string>
   <string name="speech_settings_reset">Hizketaren ezarpenak berrezarri dira</string>
   <string name="title_pref_keyboard_echo_voice">Teklatuaren oihartzunaren ahotsa</string>
   <string name="title_pref_double_tap_after_swipe">Birritan sakatu hatza pasatu ondoren</string>
@@ -3109,11 +3109,11 @@
     <string name="command_perform_gesture_timeout">Ez da keinurik egin <xliff:g id="seconds" example="10">%1$d</xliff:g> segundotan</string>
     <string name="script_builder_recording_started">Grabatzen. Sakatu elementua, gero haren ondorengo elementu bakoitza (adibidez, menuko sarrerak), eta ireki \"Ekintza bat grabatzen\" jakinarazpena.</string>
     <string name="script_builder_recording_unnamed">IDrik edo etiketarik gabeko elementuetan egindako sakatzeak ez dira grabatu.</string>
-    <string name="hide_screen_turned_off_after_stop">Ezkutatu pantaila desaktibatuta dago. Pantaila ezkutatu eta berehala desaktibatu da SandFly.</string>
+    <string name="hide_screen_turned_off_after_stop">Ezkutatu pantaila desaktibatuta dago. Pantaila ezkutatu eta berehala desaktibatu da Access Tech Screen Reader.</string>
     <string name="title_pref_window_names_on_app_change">Leihoen izenak aplikazioa aldatzean soilik</string>
     <string name="directory_rights_message">Kargatu banatzeko eskubidea duzun edukia soilik: zuk sortutako edukia edo partekatzeko baimena duzuna. Kargako guztiari aplikatzen zaio, hala nola kodeari eta soinuei.</string>
     <string name="directory_rights_agree">Onartu eta kargatu</string>
-    <string name="directory_version_removed">SandFly-k <xliff:g id="version" example="1.2">%1$s</xliff:g> bertsioa kendu du: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
+    <string name="directory_version_removed">Access Tech Screen Reader-k <xliff:g id="version" example="1.2">%1$s</xliff:g> bertsioa kendu du: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Braille-idazketa</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Braille-teklen sakatzeak</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Braille-teklak</string>
@@ -3151,7 +3151,7 @@
     <string name="directory_no_reviews">Ez dago iritzirik</string>
     <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
     <string name="directory_review_edited">editatze-data: <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">SandFly-k kendu du: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
+    <string name="directory_review_removed_reason">Access Tech Screen Reader-k kendu du: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_reason">Arrazoia: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_yours">Zure iritzia</string>
     <string name="directory_review_write">Idatzi iritzi bat</string>
@@ -3169,7 +3169,7 @@
     <string name="directory_respond">Erantzun</string>
     <string name="directory_review_revisions">Iritziaren bertsioak</string>
     <string name="directory_response_revisions">Erantzunaren bertsioak</string>
-    <string name="directory_review_edited_by_sandfly">SandFly-k editatua</string>
+    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader-k editatua</string>
     <string name="directory_review_edit">Editatu iritzia</string>
     <string name="directory_review_delete">Ezabatu iritzia</string>
     <string name="directory_response_edit">Editatu erantzuna</string>
@@ -3180,19 +3180,19 @@
     <string name="directory_notification_unread">Irakurri gabea</string>
     <string name="directory_notification_review_new">Iritzi berria: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_review_edited">Iritzia editatu da: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">SandFly-k zure iritzia ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">SandFly-k zure iritzia leheneratu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">SandFly-k zure iritzia editatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">SandFly-k zure iritziaren aurreko bertsio bat ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_deleted">Access Tech Screen Reader-k zure iritzia ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_restored">Access Tech Screen Reader-k zure iritzia leheneratu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_support_edited">Access Tech Screen Reader-k zure iritzia editatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader-k zure iritziaren aurreko bertsio bat ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_new">Zure iritziari erantzun diote: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_edited">Zure iritziaren erantzuna editatu da: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">SandFly-k iritzi bati emandako zure erantzuna ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">SandFly-k iritzi bati emandako zure erantzuna leheneratu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">SandFly-k iritzi bati emandako zure erantzuna editatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">SandFly-k iritzi bati emandako zure erantzunaren aurreko bertsio bat ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_deleted">Access Tech Screen Reader-k iritzi bati emandako zure erantzuna ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_restored">Access Tech Screen Reader-k iritzi bati emandako zure erantzuna leheneratu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_support_edited">Access Tech Screen Reader-k iritzi bati emandako zure erantzuna editatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader-k iritzi bati emandako zure erantzunaren aurreko bertsio bat ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_review_error_own">Ezin duzu zuk kargatutakoaren iritzirik eman.</string>
     <string name="directory_review_error_owner">Kargatu duenak soilik erantzun dezake.</string>
-    <string name="directory_review_error_removed">SandFly-k kendu du. Ezin da aldatu.</string>
+    <string name="directory_review_error_removed">Access Tech Screen Reader-k kendu du. Ezin da aldatu.</string>
     <string name="directory_review_error_text">Gehienez 2000 karaktere.</string>
     <string name="directory_review_error_revisions">Gehiegitan editatu da.</string>
     <string name="directory_review_error_not_found">Ez da aurkitu. Baliteke ezabatu izana.</string>
@@ -3226,7 +3226,7 @@
     <string name="item_detail_description">Azalpena</string>
     <string name="shortcut_toggle_explore_by_touch">Aktibatu edo desaktibatu Arakatu sakatuta</string>
     <string name="explore_by_touch_now_on">Arakatu sakatuta aktibatuta</string>
-    <string name="explore_by_touch_now_off">Arakatu sakatuta desaktibatuta. Aktibatzeko, exekutatu agindu hau tekla batekin, edo desaktibatu eta aktibatu berriro SandFly.</string>
+    <string name="explore_by_touch_now_off">Arakatu sakatuta desaktibatuta. Aktibatzeko, exekutatu agindu hau tekla batekin, edo desaktibatu eta aktibatu berriro Access Tech Screen Reader.</string>
     <string name="live_recognition_torch">Linterna</string>
     <string name="shortcut_list_gestures">Keinuen zerrenda</string>
     <string name="shortcut_list_app_gestures">Aplikazio honetako keinuen zerrenda</string>
@@ -3247,11 +3247,11 @@
     <string name="directory_version"><xliff:g id="version" example="2">%1$s</xliff:g> bertsioa</string>
     <string name="directory_installed_version"><xliff:g id="version" example="2">%1$s</xliff:g> bertsioa, instalatuta</string>
     <string name="directory_update_available"><xliff:g id="version" example="3">%1$s</xliff:g> bertsioa erabilgarri, <xliff:g id="installed" example="2">%2$s</xliff:g> bertsioa instalatuta</string>
-    <string name="account_error_banned">SandFly kontu hau debekatuta dago.</string>
-    <string name="account_title">SandFly kontua</string>
+    <string name="account_error_banned">Access Tech Screen Reader kontu hau debekatuta dago.</string>
+    <string name="account_title">Access Tech Screen Reader kontua</string>
     <string name="account_not_signed_in">Saioa hasi gabe</string>
     <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Hasi saioa SandFly kontu batean</string>
+    <string name="account_sign_in">Hasi saioa Access Tech Screen Reader kontu batean</string>
     <string name="account_sign_in_message">Saioa hasten duzun bakoitzean kode bat bidaltzen da helbide honetara. Helbidea ez zaie besteei erakusten.</string>
     <string name="account_email">Helbide elektronikoa</string>
     <string name="account_code">Kodea</string>
@@ -3266,19 +3266,19 @@
     <string name="account_error_name">Izenak 2 eta 40 karaktere artean izan behar ditu.</string>
     <string name="account_error_unavailable">Ezin da saioa hasteko mezu elektronikorik bidali orain. Saiatu berriro geroago.</string>
     <string name="account_error_token">Saioa amaitu da. Hasi saioa berriro.</string>
-    <string name="sandfly_directory">SandFly direktorioa</string>
-    <string name="script_from_directory">SandFly direktoriotik.</string>
-    <string name="directory_upload">Kargatu SandFly direktoriora</string>
+    <string name="sandfly_directory">Access Tech Screen Reader direktorioa</string>
+    <string name="script_from_directory">Access Tech Screen Reader direktoriotik.</string>
+    <string name="directory_upload">Kargatu Access Tech Screen Reader direktoriora</string>
     <string name="directory_uploading">Kargatzen</string>
     <string name="directory_uploaded">Kargatu da <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Instalatutako kopiak automatikoki eguneratzen dira bertsio honetara SandFly-k sinatu ondoren soilik.</string>
-    <string name="directory_theme_needs_version">SandFly direktoriora kargatzeko, bertsio bat behar da.</string>
+    <string name="directory_uploaded_script">Instalatutako kopiak automatikoki eguneratzen dira bertsio honetara Access Tech Screen Reader-k sinatu ondoren soilik.</string>
+    <string name="directory_theme_needs_version">Access Tech Screen Reader direktoriora kargatzeko, bertsio bat behar da.</string>
     <string name="sound_theme_version">Bertsioa</string>
     <string name="sound_theme_set_version">Ezarri bertsioa</string>
     <string name="sound_theme_version_value"><xliff:g id="version" example="1.2">%1$s</xliff:g> bertsioa</string>
-    <string name="directory_error_banned">Kontu honek ezin du ezer kargatu SandFly direktoriora.</string>
+    <string name="directory_error_banned">Kontu honek ezin du ezer kargatu Access Tech Screen Reader direktoriora.</string>
     <string name="directory_error_taken">Beste kontu batek ID hau duen script bat edo izen hau duen gai bat kargatu du.</string>
-    <string name="directory_error_removed">SandFly-k direktoriotik kendu du elementu hau.</string>
+    <string name="directory_error_removed">Access Tech Screen Reader-k direktoriotik kendu du elementu hau.</string>
     <string name="directory_error_version">Bertsioak <xliff:g id="version" example="1.2">%1$s</xliff:g> baino handiagoa izan behar du.</string>
     <string name="directory_error_duplicate">Direktorioko hau bezalakoa da: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_error_large">Fitxategia handiegia da.</string>
@@ -3294,19 +3294,19 @@
     <string name="directory_install">Instalatu</string>
     <string name="directory_report">Salatu</string>
     <string name="directory_report_title">Salatu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">SandFly-ren garatzaileari bidaltzen zaio.</string>
+    <string name="directory_report_message">Access Tech Screen Reader-ren garatzaileari bidaltzen zaio.</string>
     <string name="directory_report_reason">Arrazoia</string>
     <string name="directory_reported">Bidali da salaketa</string>
     <string name="directory_no_uploads">Ez dago kargarik</string>
     <string name="directory_kind_script">Scripta</string>
     <string name="directory_kind_theme">Soinu-gaia</string>
-    <string name="directory_removed_by_sandfly">SandFly-k kendua</string>
+    <string name="directory_removed_by_sandfly">Access Tech Screen Reader-k kendua</string>
     <plurals name="directory_downloads">
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> deskarga</item>
         <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> deskarga</item>
     </plurals>
     <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ezabatu nahi duzu?</string>
-    <string name="directory_delete_message">SandFly direktoriotik kentzen da. Instalatutako kopiak ez dira ezabatzen.</string>
+    <string name="directory_delete_message">Access Tech Screen Reader direktoriotik kentzen da. Instalatutako kopiak ez dira ezabatzen.</string>
     <string name="directory_delete">Ezabatu</string>
     <string name="sound_themes_updates_category">Eguneratzeak</string>
     <string name="sound_themes_auto_update">Eguneratu soinu-gaiak automatikoki</string>
@@ -3317,12 +3317,12 @@
     <string name="sound_themes_up_to_date">Soinu-gai guztiak eguneratuta daude</string>
     <string name="title_pref_resume_volume_key">Berrekiteko bolumen-botoiaren sakatzea</string>
     <string name="value_resume_volume_key_none">Bat ere ez</string>
-    <string name="message_resume_keyguard_key">Berrekiteko, sakatu \"SandFly pausatuta dago\" jakinarazpena, sakatu <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>, edo blokeatu eta esnarazi telefonoa pantaila blokeatua ager dadin.</string>
-    <string name="message_resume_screen_on_key">Berrekiteko, sakatu \"SandFly pausatuta dago\" jakinarazpena, sakatu <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>, edo itzali eta piztu berriro pantaila.</string>
-    <string name="message_resume_manual_key">Berrekiteko, sakatu \"SandFly pausatuta dago\" jakinarazpena edo sakatu <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
-    <string name="message_resume_keyguard_no_key">Berrekiteko, sakatu \"SandFly pausatuta dago\" jakinarazpena, edo blokeatu eta esnarazi telefonoa pantaila blokeatua ager dadin.</string>
-    <string name="message_resume_screen_on_no_key">Berrekiteko, sakatu \"SandFly pausatuta dago\" jakinarazpena, edo itzali eta piztu berriro pantaila.</string>
-    <string name="message_resume_manual_no_key">Berrekiteko, sakatu \"SandFly pausatuta dago\" jakinarazpena.</string>
+    <string name="message_resume_keyguard_key">Berrekiteko, sakatu \"Access Tech Screen Reader pausatuta dago\" jakinarazpena, sakatu <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>, edo blokeatu eta esnarazi telefonoa pantaila blokeatua ager dadin.</string>
+    <string name="message_resume_screen_on_key">Berrekiteko, sakatu \"Access Tech Screen Reader pausatuta dago\" jakinarazpena, sakatu <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>, edo itzali eta piztu berriro pantaila.</string>
+    <string name="message_resume_manual_key">Berrekiteko, sakatu \"Access Tech Screen Reader pausatuta dago\" jakinarazpena edo sakatu <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
+    <string name="message_resume_keyguard_no_key">Berrekiteko, sakatu \"Access Tech Screen Reader pausatuta dago\" jakinarazpena, edo blokeatu eta esnarazi telefonoa pantaila blokeatua ager dadin.</string>
+    <string name="message_resume_screen_on_no_key">Berrekiteko, sakatu \"Access Tech Screen Reader pausatuta dago\" jakinarazpena, edo itzali eta piztu berriro pantaila.</string>
+    <string name="message_resume_manual_no_key">Berrekiteko, sakatu \"Access Tech Screen Reader pausatuta dago\" jakinarazpena.</string>
     <string name="resume_press_volume_down_triple">bolumena jaisteko botoia 3 aldiz bizkor</string>
     <string name="resume_press_volume_down_double">bolumena jaisteko botoia 2 aldiz bizkor</string>
     <string name="resume_press_volume_down_long">eta eduki sakatuta bolumena jaisteko botoia</string>

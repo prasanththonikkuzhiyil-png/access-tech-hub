@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">Tutoriel sur le clavier SandFly</string>
+    <string name="sandfly_keyboard_tutorial_title">Tutoriel sur le clavier Access Tech Screen Reader</string>
     <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="Next item">%1$s</xliff:g> n\'a pas de raccourci clavier. Attribuez-en un dans Commandes ou utilisez « Ignorer l\'étape ».</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Action">%1$s</xliff:g> deux fois</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Leçon terminée. Appuyez sur <xliff:g id="keys" example="Meta + Space">%1$s</xliff:g> pour commencer la leçon suivante.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">Appuyez sur <xliff:g id="keys" example="Meta + Down arrow">%1$s</xliff:g> pour passer au mot suivant. Avancez de trois mots.</string>
     <string name="sandfly_keyboard_tutorial_characters">Changez la commande de lecture pour <xliff:g id="reading_control" example="Characters">%2$s</xliff:g>. Appuyez sur <xliff:g id="keys" example="Meta + Down arrow">%1$s</xliff:g> pour avancer d\'un caractère.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">Appuyez sur <xliff:g id="keys" example="Meta + Down arrow">%1$s</xliff:g> pour passer à l\'en-tête suivant. Accédez à <xliff:g id="heading" example="Weekend">%2$s</xliff:g>.</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly peut lire de l\'élément sélectionné jusqu\'à la fin de l\'écran. Ctrl arrête la lecture.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Access Tech Screen Reader peut lire de l\'élément sélectionné jusqu\'à la fin de l\'écran. Ctrl arrête la lecture.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">Appuyez sur <xliff:g id="keys" example="Meta + Ctrl + R">%1$s</xliff:g> pour lire à partir de l\'élément sélectionné.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Les listes n\'affichent qu\'une partie de leurs éléments à la fois. Passer au-delà du dernier élément affiché fait défiler la liste.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">Appuyez sur <xliff:g id="keys" example="Meta + Right arrow">%1$s</xliff:g> jusqu\'à <xliff:g id="item" example="Item 15">%2$s</xliff:g>.</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">Appuyez sur <xliff:g id="keys" example="Meta + H">%1$s</xliff:g> pour accéder à l\'écran d\'accueil.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">Appuyez sur <xliff:g id="keys" example="Meta + Tab">%1$s</xliff:g> pour afficher les applications récentes. Alt+Tabulation permet de passer d\'une application à l\'autre.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">Appuyez sur <xliff:g id="keys" example="Meta + N">%1$s</xliff:g> pour ouvrir les notifications.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">Appuyez sur <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> pour ouvrir le menu SandFly. Parcourez ses commandes. Échap ferme le menu.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">Appuyez sur <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> pour ouvrir le menu Access Tech Screen Reader. Parcourez ses commandes. Échap ferme le menu.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Appuyez sur Échap pour fermer le menu.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Liste des raccourcis clavier</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly liste chaque raccourci clavier avec sa commande.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Access Tech Screen Reader liste chaque raccourci clavier avec sa commande.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">Appuyez sur <xliff:g id="keys" example="Meta + Shift + /">%1$s</xliff:g> pour ouvrir la liste. Échap la ferme.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Appuyez sur Échap pour fermer la liste.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">Appuyez sur <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> pour copier dans le presse-papiers le dernier texte énoncé par SandFly.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">Appuyez sur <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> pour copier dans le presse-papiers le dernier texte énoncé par Access Tech Screen Reader.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">Appuyez sur <xliff:g id="keys" example="Meta + Ctrl + /">%1$s</xliff:g> pour rechercher du texte à l\'écran. Dans cette leçon, le tutoriel indique ce que fait la commande au lieu de l\'exécuter.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Mode Parcourir</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">En mode Parcourir, une simple lettre permet de passer à l\'élément suivant d\'un type donné, par exemple H pour les en-têtes, K pour les liens et B pour les boutons. Maj avec la lettre permet de revenir en arrière. Le mode Parcourir est désactivé pendant que vous tapez dans un champ de texte.</string>

@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Einde van regel lezen</string>
     <string name="keycombo_menu_review_click">Klikken bij leescursor</string>
     <string name="keycombo_menu_review_long_click">Lang klikken bij leescursor</string>
-    <string name="keycombo_menu_review_move_to_focus">Leescursor naar SandFly-focus verplaatsen</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFly-focus naar leescursor verplaatsen</string>
+    <string name="keycombo_menu_review_move_to_focus">Leescursor naar Access Tech Screen Reader-focus verplaatsen</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Reader-focus naar leescursor verplaatsen</string>
     <string name="keycombo_menu_review_cursor_on">Leescursor aanzetten</string>
     <string name="keycombo_menu_review_cursor_off">Leescursor uitzetten</string>
     <string name="keycombo_menu_recognize_screen_text">Tekst op scherm herkennen</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Groep, %d item</item>
         <item quantity="other">Groep, %d items</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly-toetsenbordinvoer aan- of uitzetten</string>
-    <string name="keyboard_input_off">SandFly-toetsenbordinvoer uit</string>
-    <string name="keyboard_input_on">SandFly-toetsenbordinvoer aan</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader-toetsenbordinvoer aan- of uitzetten</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader-toetsenbordinvoer uit</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader-toetsenbordinvoer aan</string>
 </resources>

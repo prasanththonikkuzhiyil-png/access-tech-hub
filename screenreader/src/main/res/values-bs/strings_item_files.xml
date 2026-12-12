@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Mape tipki</string>
     <string name="item_file_exported">Izvezeno</string>
     <string name="item_file_export_failed">Izvoz nije uspio</string>
-    <string name="item_file_not_read">Ova datoteka nije datoteka stavki SandFlya ili se nije mogla pročitati</string>
+    <string name="item_file_not_read">Ova datoteka nije datoteka stavki Access Tech Screen Readera ili se nije mogla pročitati</string>
     <string name="item_file_settings_file">Ovo je datoteka postavki. Uvezite je putem Sigurnosno kopiranje i vraćanje &gt; Uvezi postavke</string>
-    <string name="item_file_newer">Ova datoteka potječe iz novije verzije SandFlya</string>
+    <string name="item_file_newer">Ova datoteka potječe iz novije verzije Access Tech Screen Readera</string>
     <string name="item_file_nothing_imported">Ništa nije uvezeno</string>
     <string name="item_file_imported">Uvezeno: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Izostavljeno:</string>

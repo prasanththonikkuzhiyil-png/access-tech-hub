@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">لائن کے اختتام کا جائزہ لیں</string>
     <string name="keycombo_menu_review_click">جائزہ کرسر پر کلک کریں</string>
     <string name="keycombo_menu_review_long_click">جائزہ کرسر پر طویل کلک کریں</string>
-    <string name="keycombo_menu_review_move_to_focus">جائزہ کرسر کو SandFly فوکس پر منتقل کریں</string>
-    <string name="keycombo_menu_focus_review_cursor">‏SandFly فوکس کو جائزہ کرسر پر منتقل کریں</string>
+    <string name="keycombo_menu_review_move_to_focus">جائزہ کرسر کو Access Tech Screen Reader فوکس پر منتقل کریں</string>
+    <string name="keycombo_menu_focus_review_cursor">‏Access Tech Screen Reader فوکس کو جائزہ کرسر پر منتقل کریں</string>
     <string name="keycombo_menu_review_cursor_on">جائزہ کرسر آن کریں</string>
     <string name="keycombo_menu_review_cursor_off">جائزہ کرسر آف کریں</string>
     <string name="keycombo_menu_recognize_screen_text">اسکرین پر ٹیکسٹ کی شناخت کریں</string>
@@ -52,7 +52,7 @@
         <item quantity="one">گروپ، %d آئٹم</item>
         <item quantity="other">گروپ، %d آئٹمز</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly کی بورڈ ان پٹ آن یا آف کریں</string>
-    <string name="keyboard_input_off">SandFly کی بورڈ ان پٹ آف ہے</string>
-    <string name="keyboard_input_on">SandFly کی بورڈ ان پٹ آن ہے</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader کی بورڈ ان پٹ آن یا آف کریں</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader کی بورڈ ان پٹ آف ہے</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader کی بورڈ ان پٹ آن ہے</string>
 </resources>

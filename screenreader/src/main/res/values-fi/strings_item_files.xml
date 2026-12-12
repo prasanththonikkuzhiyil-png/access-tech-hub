@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Näppäinkartat</string>
     <string name="item_file_exported">Viety</string>
     <string name="item_file_export_failed">Vienti epäonnistui</string>
-    <string name="item_file_not_read">Tämä tiedosto ei ole SandFlyn kohdetiedosto tai sitä ei voitu lukea</string>
+    <string name="item_file_not_read">Tämä tiedosto ei ole Access Tech Screen Readern kohdetiedosto tai sitä ei voitu lukea</string>
     <string name="item_file_settings_file">Tämä on asetustiedosto. Tuo se kohdasta Varmuuskopiointi ja palautus &gt; Tuo asetukset</string>
-    <string name="item_file_newer">Tämä tiedosto on SandFlyn uudemmasta versiosta</string>
+    <string name="item_file_newer">Tämä tiedosto on Access Tech Screen Readern uudemmasta versiosta</string>
     <string name="item_file_nothing_imported">Mitään ei tuotu</string>
     <string name="item_file_imported">Tuotu: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Jätetty pois:</string>

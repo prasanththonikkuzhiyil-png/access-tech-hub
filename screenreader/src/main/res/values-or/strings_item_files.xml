@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">କୀମ୍ୟାପ</string>
     <string name="item_file_exported">ରପ୍ତାନି ହେଲା</string>
     <string name="item_file_export_failed">ରପ୍ତାନି ହୋଇପାରିଲା ନାହିଁ</string>
-    <string name="item_file_not_read">ଏହା SandFly ଆଇଟମ ଫାଇଲ ନୁହେଁ, ବା ପଢ଼ାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="item_file_not_read">ଏହା Access Tech Screen Reader ଆଇଟମ ଫାଇଲ ନୁହେଁ, ବା ପଢ଼ାଯାଇପାରିଲା ନାହିଁ</string>
     <string name="item_file_settings_file">ଏହା ଏକ ସେଟିଂସ ଫାଇଲ। ଏହାକୁ ବ୍ୟାକଅପ ଓ ରିଷ୍ଟୋର &gt; ସେଟିଂସମୂହ ଆମଦାନୀ କରନ୍ତୁ ରେ ଆମଦାନୀ କରନ୍ତୁ</string>
-    <string name="item_file_newer">ଏହି ଫାଇଲ SandFly ର ନୂଆ ସଂସ୍କରଣର</string>
+    <string name="item_file_newer">ଏହି ଫାଇଲ Access Tech Screen Reader ର ନୂଆ ସଂସ୍କରଣର</string>
     <string name="item_file_nothing_imported">କିଛି ଆମଦାନୀ ହେଲା ନାହିଁ</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> ଆମଦାନୀ ହେଲା</string>
     <string name="item_file_left_out">ଛାଡ଼ି ଦିଆଗଲା:</string>

@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Lesa enda línu</string>
     <string name="keycombo_menu_review_click">Smella við yfirlestrarbendil</string>
     <string name="keycombo_menu_review_long_click">Smella og halda inni við yfirlestrarbendil</string>
-    <string name="keycombo_menu_review_move_to_focus">Færa yfirlestrarbendil á SandFly-fókus</string>
-    <string name="keycombo_menu_focus_review_cursor">Færa SandFly-fókus á yfirlestrarbendil</string>
+    <string name="keycombo_menu_review_move_to_focus">Færa yfirlestrarbendil á Access Tech Screen Reader-fókus</string>
+    <string name="keycombo_menu_focus_review_cursor">Færa Access Tech Screen Reader-fókus á yfirlestrarbendil</string>
     <string name="keycombo_menu_review_cursor_on">Kveikja á yfirlestrarbendli</string>
     <string name="keycombo_menu_review_cursor_off">Slökkva á yfirlestrarbendli</string>
     <string name="keycombo_menu_recognize_screen_text">Greina texta á skjánum</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Hópur, %d atriði</item>
         <item quantity="other">Hópur, %d atriði</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Kveikja eða slökkva á lyklaborðsinnslætti SandFly</string>
-    <string name="keyboard_input_off">Slökkt á lyklaborðsinnslætti SandFly</string>
-    <string name="keyboard_input_on">Kveikt á lyklaborðsinnslætti SandFly</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Kveikja eða slökkva á lyklaborðsinnslætti Access Tech Screen Reader</string>
+    <string name="keyboard_input_off">Slökkt á lyklaborðsinnslætti Access Tech Screen Reader</string>
+    <string name="keyboard_input_on">Kveikt á lyklaborðsinnslætti Access Tech Screen Reader</string>
 </resources>

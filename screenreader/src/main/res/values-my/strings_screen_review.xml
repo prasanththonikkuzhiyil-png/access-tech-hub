@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">စာကြောင်းအဆုံးကို ပြန်ကြည့်ပါ</string>
     <string name="keycombo_menu_review_click">ပြန်ကြည့် ကာဆာတွင် နှိပ်ပါ</string>
     <string name="keycombo_menu_review_long_click">ပြန်ကြည့် ကာဆာတွင် ကြာရှည်စွာနှိပ်ပါ</string>
-    <string name="keycombo_menu_review_move_to_focus">ပြန်ကြည့် ကာဆာကို SandFly ဆုံချက်သို့ ရွှေ့ပါ</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFly ဆုံချက်ကို ပြန်ကြည့် ကာဆာသို့ ရွှေ့ပါ</string>
+    <string name="keycombo_menu_review_move_to_focus">ပြန်ကြည့် ကာဆာကို Access Tech Screen Reader ဆုံချက်သို့ ရွှေ့ပါ</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Reader ဆုံချက်ကို ပြန်ကြည့် ကာဆာသို့ ရွှေ့ပါ</string>
     <string name="keycombo_menu_review_cursor_on">ပြန်ကြည့် ကာဆာ ဖွင့်ပါ</string>
     <string name="keycombo_menu_review_cursor_off">ပြန်ကြည့် ကာဆာ ပိတ်ပါ</string>
     <string name="keycombo_menu_recognize_screen_text">စခရင်ပေါ်ရှိ စာသားကို မှတ်သိရန်</string>
@@ -51,7 +51,7 @@
     <plurals name="object_navigation_group">
         <item quantity="other">အုပ်စု၊ အရာ %d ခု</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly လက်ကွက်ထည့်သွင်းမှုကို ဖွင့်ရန် (သို့) ပိတ်ရန်</string>
-    <string name="keyboard_input_off">SandFly လက်ကွက်ထည့်သွင်းမှုကို ပိတ်ထားသည်</string>
-    <string name="keyboard_input_on">SandFly လက်ကွက်ထည့်သွင်းမှုကို ဖွင့်ထားသည်</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader လက်ကွက်ထည့်သွင်းမှုကို ဖွင့်ရန် (သို့) ပိတ်ရန်</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader လက်ကွက်ထည့်သွင်းမှုကို ပိတ်ထားသည်</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader လက်ကွက်ထည့်သွင်းမှုကို ဖွင့်ထားသည်</string>
 </resources>

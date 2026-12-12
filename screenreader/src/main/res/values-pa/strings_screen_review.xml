@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">ਲਾਈਨ ਦੇ ਅੰਤ ਦੀ ਸਮੀਖਿਆ ਕਰੋ</string>
     <string name="keycombo_menu_review_click">ਸਮੀਖਿਆ ਕਰਸਰ \'ਤੇ ਕਲਿੱਕ ਕਰੋ</string>
     <string name="keycombo_menu_review_long_click">ਸਮੀਖਿਆ ਕਰਸਰ \'ਤੇ ਦੇਰ ਤੱਕ ਕਲਿੱਕ ਕਰੋ</string>
-    <string name="keycombo_menu_review_move_to_focus">ਸਮੀਖਿਆ ਕਰਸਰ ਨੂੰ SandFly ਫੋਕਸ \'ਤੇ ਲਿਜਾਓ</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFly ਫੋਕਸ ਨੂੰ ਸਮੀਖਿਆ ਕਰਸਰ \'ਤੇ ਲਿਜਾਓ</string>
+    <string name="keycombo_menu_review_move_to_focus">ਸਮੀਖਿਆ ਕਰਸਰ ਨੂੰ Access Tech Screen Reader ਫੋਕਸ \'ਤੇ ਲਿਜਾਓ</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Reader ਫੋਕਸ ਨੂੰ ਸਮੀਖਿਆ ਕਰਸਰ \'ਤੇ ਲਿਜਾਓ</string>
     <string name="keycombo_menu_review_cursor_on">ਸਮੀਖਿਆ ਕਰਸਰ ਚਾਲੂ ਕਰੋ</string>
     <string name="keycombo_menu_review_cursor_off">ਸਮੀਖਿਆ ਕਰਸਰ ਬੰਦ ਕਰੋ</string>
     <string name="keycombo_menu_recognize_screen_text">ਸਕ੍ਰੀਨ \'ਤੇ ਲਿਖਤ ਦੀ ਪਛਾਣ ਕਰੋ</string>
@@ -52,7 +52,7 @@
         <item quantity="one">ਗਰੁੱਪ, %d ਆਈਟਮ</item>
         <item quantity="other">ਗਰੁੱਪ, %d ਆਈਟਮਾਂ</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly ਕੀ-ਬੋਰਡ ਇਨਪੁੱਟ ਚਾਲੂ ਜਾਂ ਬੰਦ ਕਰੋ</string>
-    <string name="keyboard_input_off">SandFly ਕੀ-ਬੋਰਡ ਇਨਪੁੱਟ ਬੰਦ ਹੈ</string>
-    <string name="keyboard_input_on">SandFly ਕੀ-ਬੋਰਡ ਇਨਪੁੱਟ ਚਾਲੂ ਹੈ</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader ਕੀ-ਬੋਰਡ ਇਨਪੁੱਟ ਚਾਲੂ ਜਾਂ ਬੰਦ ਕਰੋ</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader ਕੀ-ਬੋਰਡ ਇਨਪੁੱਟ ਬੰਦ ਹੈ</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader ਕੀ-ਬੋਰਡ ਇਨਪੁੱਟ ਚਾਲੂ ਹੈ</string>
 </resources>

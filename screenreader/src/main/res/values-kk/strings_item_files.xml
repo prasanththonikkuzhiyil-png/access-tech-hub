@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Перне карталары</string>
     <string name="item_file_exported">Экспортталды</string>
     <string name="item_file_export_failed">Экспорттау мүмкін болмады</string>
-    <string name="item_file_not_read">Бұл файл SandFly элемент файлы емес немесе оқылмады</string>
+    <string name="item_file_not_read">Бұл файл Access Tech Screen Reader элемент файлы емес немесе оқылмады</string>
     <string name="item_file_settings_file">Бұл параметрлер файлы. Оны Сақтық көшірме және қалпына келтіру &gt; Параметрлерді импорттау арқылы импорттаңыз</string>
-    <string name="item_file_newer">Бұл файл SandFly қолданбасының жаңарақ нұсқасынан</string>
+    <string name="item_file_newer">Бұл файл Access Tech Screen Reader қолданбасының жаңарақ нұсқасынан</string>
     <string name="item_file_nothing_imported">Ештеңе импортталмады</string>
     <string name="item_file_imported">Импортталды: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Қалдырылғандар:</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">SandFly-ის კლავიატურის სახელმძღვანელო</string>
+    <string name="sandfly_keyboard_tutorial_title">Access Tech Screen Reader-ის კლავიატურის სახელმძღვანელო</string>
     <string name="sandfly_keyboard_tutorial_no_key">„<xliff:g id="command" example="Next item">%1$s</xliff:g>“-ს კლავიატურის მალსახმობი არ აქვს. მიანიჭეთ მალსახმობი აქ: „ბრძანებები“, ან გამოიყენეთ „ნაბიჯის გამოტოვება“.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Action">%1$s</xliff:g> ორჯერ</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">გაკვეთილი დასრულდა. დააჭირეთ „<xliff:g id="keys" example="Action + Space">%1$s</xliff:g>“ შემდეგი გაკვეთილის დასაწყებად.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">დააჭირეთ „<xliff:g id="keys" example="Action + Down arrow">%1$s</xliff:g>“ შემდეგ სიტყვაზე გადასასვლელად. გადადით სამი სიტყვით.</string>
     <string name="sandfly_keyboard_tutorial_characters">შეცვალეთ კითხვის მართვის საშუალება „<xliff:g id="reading_control" example="Characters">%2$s</xliff:g>“-ზე. დააჭირეთ „<xliff:g id="keys" example="Action + Down arrow">%1$s</xliff:g>“ ერთი სიმბოლოთი გადასაადგილებლად.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">დააჭირეთ „<xliff:g id="keys" example="Action + Down arrow">%1$s</xliff:g>“ შემდეგ სათაურზე გადასასვლელად. გადადით სათაურზე „<xliff:g id="heading" example="Weekend">%2$s</xliff:g>“.</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly-ს შეუძლია წაიკითხოს ფოკუსში მოქცეული ერთეულიდან ეკრანის ბოლომდე. Ctrl კითხვას აჩერებს.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Access Tech Screen Reader-ს შეუძლია წაიკითხოს ფოკუსში მოქცეული ერთეულიდან ეკრანის ბოლომდე. Ctrl კითხვას აჩერებს.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">დააჭირეთ „<xliff:g id="keys" example="Action + Ctrl + R">%1$s</xliff:g>“ ფოკუსში მოქცეული ერთეულიდან წასაკითხად.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">სიები ერთდროულად მხოლოდ ზოგიერთ ერთეულს აჩვენებს. ბოლო ნაჩვენები ერთეულის შემდეგ გადასვლა სიას გადაახვევს.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">დააჭირეთ „<xliff:g id="keys" example="Action + Right arrow">%1$s</xliff:g>“, სანამ არ მიაღწევთ ერთეულს „<xliff:g id="item" example="Item 15">%2$s</xliff:g>“.</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">დააჭირეთ „<xliff:g id="keys" example="Action + H">%1$s</xliff:g>“ მთავარ ეკრანზე გადასასვლელად.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">დააჭირეთ „<xliff:g id="keys" example="Action + Tab">%1$s</xliff:g>“ ბოლოს გამოყენებული აპების საჩვენებლად. Alt + Tab აპებს შორის გადართავს.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">დააჭირეთ „<xliff:g id="keys" example="Action + N">%1$s</xliff:g>“ შეტყობინებების გასახსნელად.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">დააჭირეთ „<xliff:g id="keys" example="Action + Ctrl + M">%1$s</xliff:g>“ SandFly-ის მენიუს გასახსნელად. გადაადგილდით მის ბრძანებებს შორის. Esc მენიუს ხურავს.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">დააჭირეთ „<xliff:g id="keys" example="Action + Ctrl + M">%1$s</xliff:g>“ Access Tech Screen Reader-ის მენიუს გასახსნელად. გადაადგილდით მის ბრძანებებს შორის. Esc მენიუს ხურავს.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">დააჭირეთ Esc-ს მენიუს დასახურად.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">კლავიატურის მალსახმობების სია</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly ჩამოთვლის ყველა კლავიატურის მალსახმობს მისი ბრძანებით.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Access Tech Screen Reader ჩამოთვლის ყველა კლავიატურის მალსახმობს მისი ბრძანებით.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">დააჭირეთ „<xliff:g id="keys" example="Action + Shift + /">%1$s</xliff:g>“ სიის გასახსნელად. Esc მას ხურავს.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">დააჭირეთ Esc-ს სიის დასახურად.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">დააჭირეთ „<xliff:g id="keys" example="Action + Ctrl + C">%1$s</xliff:g>“ SandFly-ის მიერ წარმოთქმული ბოლო ტექსტის გაცვლის ბუფერში დასაკოპირებლად.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">დააჭირეთ „<xliff:g id="keys" example="Action + Ctrl + C">%1$s</xliff:g>“ Access Tech Screen Reader-ის მიერ წარმოთქმული ბოლო ტექსტის გაცვლის ბუფერში დასაკოპირებლად.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">დააჭირეთ „<xliff:g id="keys" example="Action + Ctrl + /">%1$s</xliff:g>“ ეკრანზე ტექსტის მოსაძებნად. ამ გაკვეთილში სახელმძღვანელო შესრულების ნაცვლად ამბობს, რას აკეთებს ბრძანება.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">დათვალიერების რეჟიმი</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">დათვალიერების რეჟიმში ცალკეული ასოები გადადის გარკვეული ტიპის შემდეგ ერთეულზე, მაგალითად H სათაურებისთვის, K ბმულებისთვის და B ღილაკებისთვის. Shift ასოსთან ერთად უკან გადადის. დათვალიერების რეჟიმი გამოირთვება, სანამ ტექსტის ველში კრეფთ.</string>

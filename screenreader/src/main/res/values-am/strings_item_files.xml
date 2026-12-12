@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">የቁልፍ ካርታዎች</string>
     <string name="item_file_exported">ተልኳል</string>
     <string name="item_file_export_failed">መላክ አልተቻለም</string>
-    <string name="item_file_not_read">ይህ የSandFly ንጥል ፋይል አይደለም፣ ወይም ሊነበብ አልቻለም</string>
+    <string name="item_file_not_read">ይህ የAccess Tech Screen Reader ንጥል ፋይል አይደለም፣ ወይም ሊነበብ አልቻለም</string>
     <string name="item_file_settings_file">ይህ የቅንብሮች ፋይል ነው። በምትኬ አስቀምጥ እና ወደነበረበት መልስ > ቅንብሮችን አስመጣ ያስመጡት</string>
-    <string name="item_file_newer">ይህ ፋይል ከአዲስ የSandFly ስሪት ነው</string>
+    <string name="item_file_newer">ይህ ፋይል ከአዲስ የAccess Tech Screen Reader ስሪት ነው</string>
     <string name="item_file_nothing_imported">ምንም አልተመጣም</string>
     <string name="item_file_imported">ተመጥቷል፦ <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">የቀሩ፦</string>

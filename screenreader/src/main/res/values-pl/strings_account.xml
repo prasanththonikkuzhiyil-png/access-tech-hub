@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="account_title">Konto SandFly</string>
+    <string name="account_title">Konto Access Tech Screen Reader</string>
     <string name="account_not_signed_in">Nie zalogowano</string>
     <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Zaloguj się na konto SandFly</string>
+    <string name="account_sign_in">Zaloguj się na konto Access Tech Screen Reader</string>
     <string name="account_sign_in_message">Przy każdym logowaniu otrzymasz kod na ten adres. Inni użytkownicy nie zobaczą Twojego adresu.</string>
     <string name="account_email">Adres e-mail</string>
     <string name="account_code">Kod</string>
@@ -17,6 +17,6 @@
     <string name="account_error_code">Kod jest nieprawidłowy lub stracił ważność.</string>
     <string name="account_error_name">Nazwa musi mieć od 2 do 40 znaków.</string>
     <string name="account_error_unavailable">W tej chwili nie można wysłać wiadomości z kodem logowania. Spróbuj ponownie później.</string>
-    <string name="account_error_banned">To konto SandFly zostało zablokowane.</string>
+    <string name="account_error_banned">To konto Access Tech Screen Reader zostało zablokowane.</string>
     <string name="account_error_token">Wylogowano Cię. Zaloguj się ponownie.</string>
 </resources>

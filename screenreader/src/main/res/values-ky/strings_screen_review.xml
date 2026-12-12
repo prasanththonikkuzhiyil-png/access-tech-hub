@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Саптын аягын карап чыгуу</string>
     <string name="keycombo_menu_review_click">Карап чыгуу курсорунда чыкылдатуу</string>
     <string name="keycombo_menu_review_long_click">Карап чыгуу курсорунда узакка басып чыкылдатуу</string>
-    <string name="keycombo_menu_review_move_to_focus">Карап чыгуу курсорун SandFly фокусуна жылдыруу</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFly фокусун карап чыгуу курсоруна жылдыруу</string>
+    <string name="keycombo_menu_review_move_to_focus">Карап чыгуу курсорун Access Tech Screen Reader фокусуна жылдыруу</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Reader фокусун карап чыгуу курсоруна жылдыруу</string>
     <string name="keycombo_menu_review_cursor_on">Карап чыгуу курсорун күйгүзүү</string>
     <string name="keycombo_menu_review_cursor_off">Карап чыгуу курсорун өчүрүү</string>
     <string name="keycombo_menu_recognize_screen_text">Экрандагы текстти таануу</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Топ, %d нерсе</item>
         <item quantity="other">Топ, %d нерсе</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly баскычтоп киргизүүсүн күйгүзүү же өчүрүү</string>
-    <string name="keyboard_input_off">SandFly баскычтоп киргизүүсү өчүк</string>
-    <string name="keyboard_input_on">SandFly баскычтоп киргизүүсү күйүк</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader баскычтоп киргизүүсүн күйгүзүү же өчүрүү</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader баскычтоп киргизүүсү өчүк</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader баскычтоп киргизүүсү күйүк</string>
 </resources>

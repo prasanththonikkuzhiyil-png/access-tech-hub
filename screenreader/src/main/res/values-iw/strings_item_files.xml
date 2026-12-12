@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">מפות מקשים</string>
     <string name="item_file_exported">יוצא</string>
     <string name="item_file_export_failed">הייצוא נכשל</string>
-    <string name="item_file_not_read">הקובץ הזה אינו קובץ פריטים של SandFly או שלא ניתן היה לקרוא אותו</string>
+    <string name="item_file_not_read">הקובץ הזה אינו קובץ פריטים של Access Tech Screen Reader או שלא ניתן היה לקרוא אותו</string>
     <string name="item_file_settings_file">זה קובץ הגדרות. אפשר לייבא אותו דרך גיבוי ושחזור &gt; ייבוא הגדרות</string>
-    <string name="item_file_newer">הקובץ הזה הוא מגרסה חדשה יותר של SandFly</string>
+    <string name="item_file_newer">הקובץ הזה הוא מגרסה חדשה יותר של Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">לא יובא דבר</string>
     <string name="item_file_imported">יובאו: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">לא נכללו:</string>

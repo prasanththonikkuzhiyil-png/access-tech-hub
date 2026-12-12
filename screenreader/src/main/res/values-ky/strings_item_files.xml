@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Баскыч карталары</string>
     <string name="item_file_exported">Экспорттолду</string>
     <string name="item_file_export_failed">Экспорттоо мүмкүн болгон жок</string>
-    <string name="item_file_not_read">Бул файл SandFly объект файлы эмес же окулган жок</string>
+    <string name="item_file_not_read">Бул файл Access Tech Screen Reader объект файлы эмес же окулган жок</string>
     <string name="item_file_settings_file">Бул параметрлер файлы. Аны Камдык көчүрмө жана калыбына келтирүү &gt; Жөндөөлөрдү импорттоо аркылуу импорттоңуз</string>
-    <string name="item_file_newer">Бул файл SandFly\'дин жаңыраак версиясынан</string>
+    <string name="item_file_newer">Бул файл Access Tech Screen Reader\'дин жаңыраак версиясынан</string>
     <string name="item_file_nothing_imported">Эч нерсе импорттолгон жок</string>
     <string name="item_file_imported">Импорттолду: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Калтырылгандар:</string>

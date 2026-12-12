@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Klahvikaardid</string>
     <string name="item_file_exported">Eksporditud</string>
     <string name="item_file_export_failed">Eksportimine ebaõnnestus</string>
-    <string name="item_file_not_read">See fail ei ole SandFly üksuste fail või seda ei saanud lugeda</string>
+    <string name="item_file_not_read">See fail ei ole Access Tech Screen Reader üksuste fail või seda ei saanud lugeda</string>
     <string name="item_file_settings_file">See on seadete fail. Importige see jaotises Varundamine ja taastamine &gt; Impordi seaded</string>
-    <string name="item_file_newer">See fail pärineb SandFlyi uuemast versioonist</string>
+    <string name="item_file_newer">See fail pärineb Access Tech Screen Readeri uuemast versioonist</string>
     <string name="item_file_nothing_imported">Midagi ei imporditud</string>
     <string name="item_file_imported">Imporditud: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Välja jäetud:</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">SandFly-Tastatur-Tutorial</string>
+    <string name="sandfly_keyboard_tutorial_title">Access Tech Screen Reader-Tastatur-Tutorial</string>
     <string name="sandfly_keyboard_tutorial_no_key">„<xliff:g id="command" example="Nächstes Element">%1$s</xliff:g>“ hat keine Tastenkombination. Weise unter „Befehle“ eine zu oder verwende „Schritt überspringen“.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Aktion">%1$s</xliff:g> zweimal</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Lektion abgeschlossen. Drücke <xliff:g id="keys" example="Meta + Leertaste">%1$s</xliff:g>, um die nächste Lektion zu starten.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">Drücke <xliff:g id="keys" example="Meta + Abwärtspfeil">%1$s</xliff:g>, um zum nächsten Wort zu wechseln. Geh drei Wörter weiter.</string>
     <string name="sandfly_keyboard_tutorial_characters">Ändere die Vorleseoption in „<xliff:g id="reading_control" example="Zeichen">%2$s</xliff:g>“. Drücke <xliff:g id="keys" example="Meta + Abwärtspfeil">%1$s</xliff:g>, um ein Zeichen weiterzugehen.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">Drücke <xliff:g id="keys" example="Meta + Abwärtspfeil">%1$s</xliff:g>, um zur nächsten Überschrift zu springen. Spring zu „<xliff:g id="heading" example="Wochenende">%2$s</xliff:g>“.</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly kann vom Element im Fokus bis zum Ende des Bildschirms vorlesen. Strg stoppt das Vorlesen.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Access Tech Screen Reader kann vom Element im Fokus bis zum Ende des Bildschirms vorlesen. Strg stoppt das Vorlesen.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">Drücke <xliff:g id="keys" example="Meta + Strg + R">%1$s</xliff:g>, um ab dem Element im Fokus vorzulesen.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Listen zeigen jeweils nur einen Teil ihrer Einträge. Das Weitergehen über den letzten angezeigten Eintrag hinaus scrollt die Liste.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">Drücke <xliff:g id="keys" example="Meta + Rechtspfeil">%1$s</xliff:g>, bis du „<xliff:g id="item" example="Eintrag 15">%2$s</xliff:g>“ erreichst.</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">Drücke <xliff:g id="keys" example="Meta + H">%1$s</xliff:g>, um zum Startbildschirm zu gehen.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">Drücke <xliff:g id="keys" example="Meta + Tab">%1$s</xliff:g>, um die zuletzt verwendeten Apps anzuzeigen. Alt + Tab wechselt zwischen Apps.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">Drücke <xliff:g id="keys" example="Meta + N">%1$s</xliff:g>, um die Benachrichtigungen zu öffnen.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">Drücke <xliff:g id="keys" example="Meta + Strg + M">%1$s</xliff:g>, um das SandFly-Menü zu öffnen. Geh durch seine Befehle. Esc schließt das Menü.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">Drücke <xliff:g id="keys" example="Meta + Strg + M">%1$s</xliff:g>, um das Access Tech Screen Reader-Menü zu öffnen. Geh durch seine Befehle. Esc schließt das Menü.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Drücke Esc, um das Menü zu schließen.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Liste der Tastenkombinationen</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly listet jede Tastenkombination mit ihrem Befehl auf.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Access Tech Screen Reader listet jede Tastenkombination mit ihrem Befehl auf.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">Drücke <xliff:g id="keys" example="Meta + Umschalt + /">%1$s</xliff:g>, um die Liste zu öffnen. Esc schließt sie.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Drücke Esc, um die Liste zu schließen.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">Drücke <xliff:g id="keys" example="Meta + Strg + C">%1$s</xliff:g>, um den zuletzt von SandFly gesprochenen Text in die Zwischenablage zu kopieren.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">Drücke <xliff:g id="keys" example="Meta + Strg + C">%1$s</xliff:g>, um den zuletzt von Access Tech Screen Reader gesprochenen Text in die Zwischenablage zu kopieren.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">Drücke <xliff:g id="keys" example="Meta + Strg + /">%1$s</xliff:g>, um auf dem Bildschirm nach Text zu suchen. In dieser Lektion sagt das Tutorial stattdessen, was die Tastenkombination tut.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Browsemodus</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">Im Browsemodus springen einzelne Buchstaben zum nächsten Element einer Art, etwa H für Überschriften, K für Links und B für Schaltflächen. Umschalt mit dem Buchstaben springt zurück. Der Browsemodus wird deaktiviert, während du in einem Textfeld schreibst.</string>

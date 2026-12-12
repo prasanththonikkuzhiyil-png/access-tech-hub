@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Гарны зураглалууд</string>
     <string name="item_file_exported">Экспортлогдлоо</string>
     <string name="item_file_export_failed">Экспортлож чадсангүй</string>
-    <string name="item_file_not_read">Энэ файл SandFly-н зүйлсийн файл биш эсвэл уншигдсангүй</string>
+    <string name="item_file_not_read">Энэ файл Access Tech Screen Reader-н зүйлсийн файл биш эсвэл уншигдсангүй</string>
     <string name="item_file_settings_file">Энэ бол тохиргооны файл. Үүнийг Нөөцлөх ба сэргээх &gt; Тохиргоог импортлох замаар импортлоно уу</string>
-    <string name="item_file_newer">Энэ файл SandFly-н илүү шинэ хувилбарынх</string>
+    <string name="item_file_newer">Энэ файл Access Tech Screen Reader-н илүү шинэ хувилбарынх</string>
     <string name="item_file_nothing_imported">Юу ч импортлогдсонгүй</string>
     <string name="item_file_imported">Импортлогдсон: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Орхигдсон:</string>

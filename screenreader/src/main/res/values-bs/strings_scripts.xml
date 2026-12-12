@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="title_pref_scripts">Skripte</string>
-    <string name="summary_pref_scripts">Promjena načina rada SandFlya u aplikacijama</string>
+    <string name="summary_pref_scripts">Promjena načina rada Access Tech Screen Readera u aplikacijama</string>
     <string name="script_import">Uvezi skriptu</string>
-    <string name="script_install_label">Instaliraj SandFly skriptu</string>
+    <string name="script_install_label">Instaliraj Access Tech Screen Reader skriptu</string>
     <string name="script_import_nothing">Nema fajla skripte za instaliranje.</string>
     <string name="script_import_cannot_open">Fajl se nije mogao otvoriti.</string>
     <string name="script_import_repository">Ovaj link vodi na cijeli repozitorij. Otvorite skriptu koju želite, a zatim podijelite njen link.</string>
@@ -27,13 +27,13 @@
     <string name="script_author">Autor: <xliff:g id="author">%1$s</xliff:g></string>
     <string name="script_install_title">Instalirati <xliff:g id="name">%1$s</xliff:g>?</string>
     <string name="script_install_can">Može:</string>
-    <string name="script_signed">Potpisao SandFly.</string>
-    <string name="script_signature_changed">SandFly potpis se ne podudara: promijenjeno nakon potpisivanja ili ga nije potpisao SandFly.</string>
-    <string name="script_unsigned">Nije potpisao SandFly.</string>
+    <string name="script_signed">Potpisao Access Tech Screen Reader.</string>
+    <string name="script_signature_changed">Access Tech Screen Reader potpis se ne podudara: promijenjeno nakon potpisivanja ili ga nije potpisao Access Tech Screen Reader.</string>
+    <string name="script_unsigned">Nije potpisao Access Tech Screen Reader.</string>
     <string name="script_from_file">Iz fajla.</string>
     <string name="script_from_link">Sa linka <xliff:g id="link">%1$s</xliff:g>.</string>
     <string name="script_from_source">Iz izvora skripti <xliff:g id="source">%1$s</xliff:g>.</string>
-    <string name="script_from_sandfly">Uključeno u SandFly.</string>
+    <string name="script_from_sandfly">Uključeno u Access Tech Screen Reader.</string>
     <string name="script_install_no_permissions">Nisu potrebna odobrenja.</string>
     <string name="script_install_button">Instaliraj</string>
     <string name="script_update_title">Ažurirati <xliff:g id="name">%1$s</xliff:g> na verziju <xliff:g id="version">%2$s</xliff:g>?</string>
@@ -47,15 +47,15 @@
     <string name="script_permission_sensitive"><xliff:g id="permission">%1$s</xliff:g>. Dozvolite samo za pouzdane skripte.</string>
     <string name="script_permission_screen">Čitanje ekrana</string>
     <string name="script_permission_actions">Klikanje, klizanje, pisanje i pomjeranje fokusa</string>
-    <string name="script_permission_speech">Čitanje i promjena govora SandFlya</string>
+    <string name="script_permission_speech">Čitanje i promjena govora Access Tech Screen Readera</string>
     <string name="script_permission_passwords">Čitanje polja za lozinku</string>
-    <string name="script_permission_input">Dodavanje pokreta, tipki, stavki menija i kontrola za čitanje, kao i pokretanje SandFly komandi</string>
+    <string name="script_permission_input">Dodavanje pokreta, tipki, stavki menija i kontrola za čitanje, kao i pokretanje Access Tech Screen Reader komandi</string>
     <string name="script_permission_network">Korištenje interneta</string>
     <string name="script_permission_clipboard">Čitanje i promjena međumemorije</string>
     <string name="script_permission_notifications">Čitanje i promjena izgovorenih obavještenja</string>
     <string name="script_permission_events">Uvid u svu aktivnost u svakoj aplikaciji, uključujući pisanje</string>
     <string name="script_permission_dialogs">Prikazivanje dijaloga preko bilo koje aplikacije</string>
-    <string name="script_permission_java">Pokretanje Java koda sa svim pristupom SandFlya, u svakoj aplikaciji</string>
+    <string name="script_permission_java">Pokretanje Java koda sa svim pristupom Access Tech Screen Readera, u svakoj aplikaciji</string>
     <string name="script_dialog_title"><xliff:g id="script">%1$s</xliff:g>: <xliff:g id="title">%2$s</xliff:g></string>
     <string name="script_enabled">Uključi</string>
     <string name="script_permissions_title">Odobrenja</string>
@@ -70,7 +70,7 @@
     <string name="script_move_down">Pokreni kasnije</string>
     <string name="script_order_summary">Redoslijed za skripte koje mijenjaju isti govor. Skripte aplikacija se pokreću prve.</string>
     <string name="script_log">Zapisnik</string>
-    <string name="script_log_summary">Izlaz i greške od pokretanja SandFlya</string>
+    <string name="script_log_summary">Izlaz i greške od pokretanja Access Tech Screen Readera</string>
     <string name="script_clear_storage">Obriši pohranjene podatke</string>
     <string name="script_storage_cleared">Pohranjeni podaci su obrisani</string>
     <string name="script_remove">Ukloni</string>
@@ -82,9 +82,9 @@
     <string name="script_log_copy">Kopiraj zapisnik</string>
     <string name="script_log_copied">Zapisnik je kopiran</string>
     <string name="script_log_entry"><xliff:g id="time">%1$s</xliff:g>, <xliff:g id="level">%2$s</xliff:g></string>
-    <string name="script_api_too_old">Potreban je API za skripte <xliff:g id="needed">%1$d</xliff:g> ili noviji. Ovaj SandFly ima <xliff:g id="current">%2$d</xliff:g>, pa neki dijelovi možda neće raditi.</string>
-    <string name="script_api_untested">Testirano do API-ja za skripte <xliff:g id="tested">%1$d</xliff:g>. Ovaj SandFly ima <xliff:g id="current">%2$d</xliff:g>, pa možda neće raditi kako se očekuje.</string>
-    <string name="script_state_incompatible">Možda neće raditi s ovim SandFlyom</string>
+    <string name="script_api_too_old">Potreban je API za skripte <xliff:g id="needed">%1$d</xliff:g> ili noviji. Ovaj Access Tech Screen Reader ima <xliff:g id="current">%2$d</xliff:g>, pa neki dijelovi možda neće raditi.</string>
+    <string name="script_api_untested">Testirano do API-ja za skripte <xliff:g id="tested">%1$d</xliff:g>. Ovaj Access Tech Screen Reader ima <xliff:g id="current">%2$d</xliff:g>, pa možda neće raditi kako se očekuje.</string>
+    <string name="script_state_incompatible">Možda neće raditi s ovim Access Tech Screen Readerom</string>
     <string name="script_api_range">API za skripte od <xliff:g id="min">%1$d</xliff:g> do <xliff:g id="tested">%2$d</xliff:g></string>
     <string name="script_compatibility_title">Kompatibilnost</string>
     <string name="script_install_anyway">Ipak instaliraj</string>
@@ -106,10 +106,10 @@
     <string name="script_keys_sandfly_modifier">Modifikacijska tipka SandFlya</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, zatim <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Komande</string>
-    <string name="script_commands_summary">Pokreti i tipke pokrenute skripte imaju prednost pred onima SandFlya. Isključite ih da zadržite one SandFlya.</string>
+    <string name="script_commands_summary">Pokreti i tipke pokrenute skripte imaju prednost pred onima Access Tech Screen Readera. Isključite ih da zadržite one Access Tech Screen Readera.</string>
     <string name="script_binding_gesture">Pokret: <xliff:g id="gesture">%1$s</xliff:g></string>
     <string name="script_binding_keys">Tipke: <xliff:g id="keys">%1$s</xliff:g></string>
-    <string name="script_binding_menu">Meni SandFlya</string>
+    <string name="script_binding_menu">Meni Access Tech Screen Readera</string>
     <string name="script_binding_control">Kontrole za čitanje</string>
     <string name="script_binding_none">Nema</string>
     <string name="script_binding_turn_on">Uključi</string>
@@ -169,7 +169,7 @@
     <string name="item_details_script">Detalji za skripte</string>
     <string name="item_details_app">Aplikacija</string>
     <string name="script_permission_system">Povratak nazad ili na početni ekran, otvaranje obavještenja, prikazivanje liste aplikacija, otvaranje aplikacija, postavki i linkova, slanje Intent objekata aplikacijama, promjena jačine zvuka, načina zvona i postavki uređaja kao što su Wi-Fi i svjetiljka, upravljanje medijima, postavljanje tajmera i alarma te započinjanje poziva i poruka</string>
-    <string name="script_from_code">Uneseno u SandFlyu.</string>
+    <string name="script_from_code">Uneseno u Access Tech Screen Readeru.</string>
     <string name="script_code_view">Prikaži kôd</string>
     <string name="script_code_edit">Uredi kôd</string>
     <string name="script_code_new">Nova skripta iz kôda</string>
@@ -186,6 +186,6 @@
     <string name="script_share">Dijeli</string>
     <string name="script_share_failed">Dijeljenje skripte nije uspjelo</string>
     <string name="script_permission_files">Čitanje, mijenjanje i brisanje datoteka u zajedničkoj pohrani</string>
-    <string name="script_files_access">Ova skripta treba „Pristup svim datotekama“ za SandFly.</string>
+    <string name="script_files_access">Ova skripta treba „Pristup svim datotekama“ za Access Tech Screen Reader.</string>
     <string name="script_files_access_java">Skripte koje izvršavaju Java kod također dobivaju ovaj pristup: <xliff:g id="scripts" example="Notes, Timer">%1$s</xliff:g></string>
 </resources>

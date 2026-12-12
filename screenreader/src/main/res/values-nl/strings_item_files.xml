@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Keymaps</string>
     <string name="item_file_exported">Geëxporteerd</string>
     <string name="item_file_export_failed">Exporteren mislukt</string>
-    <string name="item_file_not_read">Dit bestand is geen SandFly-itembestand of kon niet worden gelezen</string>
+    <string name="item_file_not_read">Dit bestand is geen Access Tech Screen Reader-itembestand of kon niet worden gelezen</string>
     <string name="item_file_settings_file">Dit is een instellingenbestand. Importeer het via Back-up en herstel &gt; Instellingen importeren</string>
-    <string name="item_file_newer">Dit bestand komt uit een nieuwere versie van SandFly</string>
+    <string name="item_file_newer">Dit bestand komt uit een nieuwere versie van Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Niets geïmporteerd</string>
     <string name="item_file_imported">Geïmporteerd: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Weggelaten:</string>

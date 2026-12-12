@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">लाइनको अन्त्य रिभ्यु गर्नुहोस्</string>
     <string name="keycombo_menu_review_click">रिभ्यु कर्सरमा क्लिक गर्नुहोस्</string>
     <string name="keycombo_menu_review_long_click">रिभ्यु कर्सरमा लामो समयसम्म क्लिक गर्नुहोस्</string>
-    <string name="keycombo_menu_review_move_to_focus">रिभ्यु कर्सर SandFly फोकसमा सार्नुहोस्</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFly फोकस रिभ्यु कर्सरमा सार्नुहोस्</string>
+    <string name="keycombo_menu_review_move_to_focus">रिभ्यु कर्सर Access Tech Screen Reader फोकसमा सार्नुहोस्</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Reader फोकस रिभ्यु कर्सरमा सार्नुहोस्</string>
     <string name="keycombo_menu_review_cursor_on">रिभ्यु कर्सर अन गर्नुहोस्</string>
     <string name="keycombo_menu_review_cursor_off">रिभ्यु कर्सर अफ गर्नुहोस्</string>
     <string name="keycombo_menu_recognize_screen_text">स्क्रिनमा भएको टेक्स्ट पहिचान गर्नुहोस्</string>
@@ -52,7 +52,7 @@
         <item quantity="one">समूह, %d वस्तु</item>
         <item quantity="other">समूह, %d वस्तुहरू</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly किबोर्ड इनपुट अन वा अफ गर्नुहोस्</string>
-    <string name="keyboard_input_off">SandFly किबोर्ड इनपुट अफ गरिएको छ</string>
-    <string name="keyboard_input_on">SandFly किबोर्ड इनपुट अन गरिएको छ</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader किबोर्ड इनपुट अन वा अफ गर्नुहोस्</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader किबोर्ड इनपुट अफ गरिएको छ</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader किबोर्ड इनपुट अन गरिएको छ</string>
 </resources>

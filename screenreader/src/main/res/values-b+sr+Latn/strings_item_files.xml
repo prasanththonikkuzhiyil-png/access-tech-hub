@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Rasporedi tastera</string>
     <string name="item_file_exported">Izvezeno</string>
     <string name="item_file_export_failed">Izvoz nije uspeo</string>
-    <string name="item_file_not_read">Ova datoteka nije SandFly datoteka sa stavkama ili ne može da se pročita</string>
+    <string name="item_file_not_read">Ova datoteka nije Access Tech Screen Reader datoteka sa stavkama ili ne može da se pročita</string>
     <string name="item_file_settings_file">Ovo je datoteka sa podešavanjima. Uvezite je pomoću opcije „Rezervna kopija i vraćanje“ &gt; „Uvezi podešavanja“</string>
-    <string name="item_file_newer">Ova datoteka je iz novije verzije SandFly-a</string>
+    <string name="item_file_newer">Ova datoteka je iz novije verzije Access Tech Screen Reader-a</string>
     <string name="item_file_nothing_imported">Ništa nije uvezeno</string>
     <string name="item_file_imported">Uvezeno: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Izostavljeno:</string>

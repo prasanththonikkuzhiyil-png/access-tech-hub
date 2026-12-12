@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Revizuiește sfârșitul rândului</string>
     <string name="keycombo_menu_review_click">Dă clic la cursorul de revizuire</string>
     <string name="keycombo_menu_review_long_click">Dă un clic lung la cursorul de revizuire</string>
-    <string name="keycombo_menu_review_move_to_focus">Mută cursorul de revizuire la focalizarea SandFly</string>
-    <string name="keycombo_menu_focus_review_cursor">Mută focalizarea SandFly la cursorul de revizuire</string>
+    <string name="keycombo_menu_review_move_to_focus">Mută cursorul de revizuire la focalizarea Access Tech Screen Reader</string>
+    <string name="keycombo_menu_focus_review_cursor">Mută focalizarea Access Tech Screen Reader la cursorul de revizuire</string>
     <string name="keycombo_menu_review_cursor_on">Activează cursorul de revizuire</string>
     <string name="keycombo_menu_review_cursor_off">Dezactivează cursorul de revizuire</string>
     <string name="keycombo_menu_recognize_screen_text">Recunoaște textul de pe ecran</string>
@@ -53,7 +53,7 @@
         <item quantity="few">Grup, %d elemente</item>
         <item quantity="other">Grup, %d de elemente</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Activează sau dezactivează intrarea de la tastatură SandFly</string>
-    <string name="keyboard_input_off">Intrarea de la tastatură SandFly dezactivată</string>
-    <string name="keyboard_input_on">Intrarea de la tastatură SandFly activată</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Activează sau dezactivează intrarea de la tastatură Access Tech Screen Reader</string>
+    <string name="keyboard_input_off">Intrarea de la tastatură Access Tech Screen Reader dezactivată</string>
+    <string name="keyboard_input_on">Intrarea de la tastatură Access Tech Screen Reader activată</string>
 </resources>

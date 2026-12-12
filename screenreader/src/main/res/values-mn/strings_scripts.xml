@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="title_pref_scripts">Скриптүүд</string>
-    <string name="summary_pref_scripts">SandFly-н апп дотор ажиллах байдлыг өөрчлөх</string>
+    <string name="summary_pref_scripts">Access Tech Screen Reader-н апп дотор ажиллах байдлыг өөрчлөх</string>
     <string name="script_import">Скрипт импортлох</string>
-    <string name="script_install_label">SandFly скрипт суулгах</string>
+    <string name="script_install_label">Access Tech Screen Reader скрипт суулгах</string>
     <string name="script_import_nothing">Суулгах скрипт файл алга.</string>
     <string name="script_import_cannot_open">Файлыг нээж чадсангүй.</string>
     <string name="script_import_repository">Энэ холбоос нь бүхэл бүтэн агуулах юм. Хүссэн скриптээ нээгээд холбоосыг нь хуваалцаарай.</string>
@@ -27,13 +27,13 @@
     <string name="script_author">Зохиогч: <xliff:g id="author">%1$s</xliff:g></string>
     <string name="script_install_title"><xliff:g id="name">%1$s</xliff:g> суулгах уу?</string>
     <string name="script_install_can">Хийж чадах зүйлс:</string>
-    <string name="script_signed">SandFly гарын үсэг зурсан.</string>
-    <string name="script_signature_changed">SandFly-н гарын үсэг таарахгүй байна: гарын үсэг зурсны дараа өөрчлөгдсөн, эсвэл SandFly гарын үсэг зураагүй.</string>
-    <string name="script_unsigned">SandFly гарын үсэг зураагүй.</string>
+    <string name="script_signed">Access Tech Screen Reader гарын үсэг зурсан.</string>
+    <string name="script_signature_changed">Access Tech Screen Reader-н гарын үсэг таарахгүй байна: гарын үсэг зурсны дараа өөрчлөгдсөн, эсвэл Access Tech Screen Reader гарын үсэг зураагүй.</string>
+    <string name="script_unsigned">Access Tech Screen Reader гарын үсэг зураагүй.</string>
     <string name="script_from_file">Файлаас.</string>
     <string name="script_from_link"><xliff:g id="link">%1$s</xliff:g> холбоосоос.</string>
     <string name="script_from_source"><xliff:g id="source">%1$s</xliff:g> скриптийн эх сурвалжаас.</string>
-    <string name="script_from_sandfly">SandFly-д багтсан.</string>
+    <string name="script_from_sandfly">Access Tech Screen Reader-д багтсан.</string>
     <string name="script_install_no_permissions">Зөвшөөрөл шаардлагагүй.</string>
     <string name="script_install_button">Суулгах</string>
     <string name="script_update_title"><xliff:g id="name">%1$s</xliff:g>-г <xliff:g id="version">%2$s</xliff:g> болгож шинэчлэх үү?</string>
@@ -47,15 +47,15 @@
     <string name="script_permission_sensitive"><xliff:g id="permission">%1$s</xliff:g>. Зөвхөн итгэмжит скриптэд зөвшөөрнө үү.</string>
     <string name="script_permission_screen">Дэлгэцийг унших</string>
     <string name="script_permission_actions">Дарах, гүйлгэх, бичих, фокусыг зөөх</string>
-    <string name="script_permission_speech">SandFly-н яриаг авах, өөрчлөх</string>
+    <string name="script_permission_speech">Access Tech Screen Reader-н яриаг авах, өөрчлөх</string>
     <string name="script_permission_passwords">Нууц үгийн талбарыг унших</string>
-    <string name="script_permission_input">Зангаа, товч, цэсийн зүйл, уншилтын хяналт нэмэх, SandFly-н тушаалуудыг ажиллуулах</string>
+    <string name="script_permission_input">Зангаа, товч, цэсийн зүйл, уншилтын хяналт нэмэх, Access Tech Screen Reader-н тушаалуудыг ажиллуулах</string>
     <string name="script_permission_network">Интернет ашиглах</string>
     <string name="script_permission_clipboard">Түр санах ойг уншиж, өөрчлөх</string>
     <string name="script_permission_notifications">Уншигдах мэдэгдлийг унших, өөрчлөх</string>
     <string name="script_permission_events">Апп бүрийн бүх үйлдлийг, бичихийг оролцуулан харах</string>
     <string name="script_permission_dialogs">Ямар ч програм дээр харилцах цонхыг харуулах</string>
-    <string name="script_permission_java">Апп бүрт SandFly-н бүх хандалтаар Java код ажиллуулах</string>
+    <string name="script_permission_java">Апп бүрт Access Tech Screen Reader-н бүх хандалтаар Java код ажиллуулах</string>
     <string name="script_dialog_title"><xliff:g id="script">%1$s</xliff:g>: <xliff:g id="title">%2$s</xliff:g></string>
     <string name="script_enabled">Асаах</string>
     <string name="script_permissions_title">Зөвшөөрөл</string>
@@ -70,7 +70,7 @@
     <string name="script_move_down">Дараа ажиллуулах</string>
     <string name="script_order_summary">Ижил яриаг өөрчилдөг скриптүүдийн дараалал. Аппын скриптүүд эхэлж ажиллана.</string>
     <string name="script_log">Бүртгэл</string>
-    <string name="script_log_summary">SandFly эхэлснээс хойшхи гаралт болон алдаа</string>
+    <string name="script_log_summary">Access Tech Screen Reader эхэлснээс хойшхи гаралт болон алдаа</string>
     <string name="script_clear_storage">Хадгалагдсан өгөгдлийг арилгах</string>
     <string name="script_storage_cleared">Хадгалсан өгөгдлийг устгасан</string>
     <string name="script_remove">Устгах</string>
@@ -82,9 +82,9 @@
     <string name="script_log_copy">Бүртгэлийг хуулах</string>
     <string name="script_log_copied">Бүртгэлийг хуулсан</string>
     <string name="script_log_entry"><xliff:g id="time">%1$s</xliff:g>, <xliff:g id="level">%2$s</xliff:g></string>
-    <string name="script_api_too_old">Скрипт API <xliff:g id="needed">%1$d</xliff:g> буюу түүнээс шинэ хувилбар шаардлагатай. Энэ SandFly-д <xliff:g id="current">%2$d</xliff:g> байгаа тул зарим хэсэг ажиллахгүй байж магадгүй.</string>
-    <string name="script_api_untested">Скрипт API <xliff:g id="tested">%1$d</xliff:g> хүртэл туршсан. Энэ SandFly-д <xliff:g id="current">%2$d</xliff:g> байгаа тул хүлээгдэж буй байдлаар ажиллахгүй байж магадгүй.</string>
-    <string name="script_state_incompatible">SandFly-н энэ хувилбартай ажиллахгүй байж магадгүй</string>
+    <string name="script_api_too_old">Скрипт API <xliff:g id="needed">%1$d</xliff:g> буюу түүнээс шинэ хувилбар шаардлагатай. Энэ Access Tech Screen Reader-д <xliff:g id="current">%2$d</xliff:g> байгаа тул зарим хэсэг ажиллахгүй байж магадгүй.</string>
+    <string name="script_api_untested">Скрипт API <xliff:g id="tested">%1$d</xliff:g> хүртэл туршсан. Энэ Access Tech Screen Reader-д <xliff:g id="current">%2$d</xliff:g> байгаа тул хүлээгдэж буй байдлаар ажиллахгүй байж магадгүй.</string>
+    <string name="script_state_incompatible">Access Tech Screen Reader-н энэ хувилбартай ажиллахгүй байж магадгүй</string>
     <string name="script_api_range">Скрипт API <xliff:g id="min">%1$d</xliff:g> - <xliff:g id="tested">%2$d</xliff:g></string>
     <string name="script_compatibility_title">Тохиромжтой байдал</string>
     <string name="script_install_anyway">Ямар ч байсан суулгах</string>
@@ -106,10 +106,10 @@
     <string name="script_keys_sandfly_modifier">SandFly өөрчлөгч товч</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, дараа нь <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Тушаалууд</string>
-    <string name="script_commands_summary">Ажиллаж буй скриптийн зангаа, товчлуурууд SandFly-н зангаа, товчлууруудаас давуу эрхтэй. SandFly-н зангаа эсвэл товчийг үлдээхийн тулд скриптийнхийг унтраана уу.</string>
+    <string name="script_commands_summary">Ажиллаж буй скриптийн зангаа, товчлуурууд Access Tech Screen Reader-н зангаа, товчлууруудаас давуу эрхтэй. Access Tech Screen Reader-н зангаа эсвэл товчийг үлдээхийн тулд скриптийнхийг унтраана уу.</string>
     <string name="script_binding_gesture">Зангаа: <xliff:g id="gesture">%1$s</xliff:g></string>
     <string name="script_binding_keys">Товчлуурууд: <xliff:g id="keys">%1$s</xliff:g></string>
-    <string name="script_binding_menu">SandFly цэс</string>
+    <string name="script_binding_menu">Access Tech Screen Reader цэс</string>
     <string name="script_binding_control">Уншилтын хяналт</string>
     <string name="script_binding_none">Байхгүй</string>
     <string name="script_binding_turn_on">Асаах</string>
@@ -168,7 +168,7 @@
     <string name="item_details_script">Скриптийн дэлгэрэнгүй</string>
     <string name="item_details_app">Апп</string>
     <string name="script_permission_system">Буцах эсвэл нүүр дэлгэц рүү очих, мэдэгдэл нээх, аппын жагсаалт харуулах, апп, тохиргоо болон холбоос нээх, апп руу Intent илгээх, дууны түвшин, хонхны горим болон Wi-Fi, гар чийдэн зэрэг төхөөрөмжийн тохиргоог өөрчлөх, медиаг удирдах, таймер болон сэрүүлэг тохируулах, дуудлага болон мессеж эхлүүлэх</string>
-    <string name="script_from_code">SandFly-д оруулсан.</string>
+    <string name="script_from_code">Access Tech Screen Reader-д оруулсан.</string>
     <string name="script_code_view">Код харах</string>
     <string name="script_code_edit">Код засах</string>
     <string name="script_code_new">Кодоос шинэ скрипт</string>
@@ -185,6 +185,6 @@
     <string name="script_share">Хуваалцах</string>
     <string name="script_share_failed">Скриптийг хуваалцаж чадсангүй</string>
     <string name="script_permission_files">Хуваалцсан хадгалах зай дахь файлыг унших, өөрчлөх, устгах</string>
-    <string name="script_files_access">Энэ скрипт SandFly-д «Бүх файлд хандах» эрх шаардана.</string>
+    <string name="script_files_access">Энэ скрипт Access Tech Screen Reader-д «Бүх файлд хандах» эрх шаардана.</string>
     <string name="script_files_access_java">Java код ажиллуулдаг скриптүүд мөн энэ эрхийг авна: <xliff:g id="scripts" example="Notes, Timer">%1$s</xliff:g></string>
 </resources>

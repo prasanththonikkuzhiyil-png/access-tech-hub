@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">סקירת סוף השורה</string>
     <string name="keycombo_menu_review_click">לחיצה במיקום סמן הסקירה</string>
     <string name="keycombo_menu_review_long_click">לחיצה ארוכה במיקום סמן הסקירה</string>
-    <string name="keycombo_menu_review_move_to_focus">העברת סמן הסקירה למיקוד של SandFly</string>
-    <string name="keycombo_menu_focus_review_cursor">העברת המיקוד של SandFly לסמן הסקירה</string>
+    <string name="keycombo_menu_review_move_to_focus">העברת סמן הסקירה למיקוד של Access Tech Screen Reader</string>
+    <string name="keycombo_menu_focus_review_cursor">העברת המיקוד של Access Tech Screen Reader לסמן הסקירה</string>
     <string name="keycombo_menu_review_cursor_on">הפעלת סמן הסקירה</string>
     <string name="keycombo_menu_review_cursor_off">השבתת סמן הסקירה</string>
     <string name="keycombo_menu_recognize_screen_text">זיהוי טקסט במסך</string>
@@ -53,7 +53,7 @@
         <item quantity="two">קבוצה, %d פריטים</item>
         <item quantity="other">קבוצה, %d פריטים</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">הפעלה או השבתה של קלט המקלדת ב-SandFly</string>
-    <string name="keyboard_input_off">קלט המקלדת ב-SandFly מושבת</string>
-    <string name="keyboard_input_on">קלט המקלדת ב-SandFly מופעל</string>
+    <string name="keycombo_menu_toggle_keyboard_input">הפעלה או השבתה של קלט המקלדת ב-Access Tech Screen Reader</string>
+    <string name="keyboard_input_off">קלט המקלדת ב-Access Tech Screen Reader מושבת</string>
+    <string name="keyboard_input_on">קלט המקלדת ב-Access Tech Screen Reader מופעל</string>
 </resources>

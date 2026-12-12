@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Раскладки клавиш</string>
     <string name="item_file_exported">Экспортировано</string>
     <string name="item_file_export_failed">Не удалось экспортировать</string>
-    <string name="item_file_not_read">Этот файл не является файлом объектов SandFly или не удалось его прочитать</string>
+    <string name="item_file_not_read">Этот файл не является файлом объектов Access Tech Screen Reader или не удалось его прочитать</string>
     <string name="item_file_settings_file">Это файл настроек. Импортируйте его через «Резервное копирование и восстановление > Импортировать настройки»</string>
-    <string name="item_file_newer">Этот файл создан в более новой версии SandFly</string>
+    <string name="item_file_newer">Этот файл создан в более новой версии Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Ничего не импортировано</string>
     <string name="item_file_imported">Импортировано: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Пропущено:</string>

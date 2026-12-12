@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Tuş haritaları</string>
     <string name="item_file_exported">Dışa aktarıldı</string>
     <string name="item_file_export_failed">Dışa aktarılamadı</string>
-    <string name="item_file_not_read">Bu dosya bir SandFly öğe dosyası değil veya okunamadı</string>
+    <string name="item_file_not_read">Bu dosya bir Access Tech Screen Reader öğe dosyası değil veya okunamadı</string>
     <string name="item_file_settings_file">Bu bir ayar dosyası. Yedekleme ve geri yükleme &gt; Ayarları içe aktar ile içe aktarın</string>
-    <string name="item_file_newer">Bu dosya SandFly\'nin daha yeni bir sürümünden</string>
+    <string name="item_file_newer">Bu dosya Access Tech Screen Reader\'nin daha yeni bir sürümünden</string>
     <string name="item_file_nothing_imported">Hiçbir şey içe aktarılmadı</string>
     <string name="item_file_imported">İçe aktarıldı: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Dışarıda bırakılanlar:</string>

@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Berrikusi lerroaren amaiera</string>
     <string name="keycombo_menu_review_click">Egin klik berrikuspen-kurtsorean</string>
     <string name="keycombo_menu_review_long_click">Sakatu luze berrikuspen-kurtsorean</string>
-    <string name="keycombo_menu_review_move_to_focus">Eraman berrikuspen-kurtsorea SandFly-en fokura</string>
-    <string name="keycombo_menu_focus_review_cursor">Eraman SandFly-en fokua berrikuspen-kurtsorera</string>
+    <string name="keycombo_menu_review_move_to_focus">Eraman berrikuspen-kurtsorea Access Tech Screen Reader-en fokura</string>
+    <string name="keycombo_menu_focus_review_cursor">Eraman Access Tech Screen Reader-en fokua berrikuspen-kurtsorera</string>
     <string name="keycombo_menu_review_cursor_on">Aktibatu berrikuspen-kurtsorea</string>
     <string name="keycombo_menu_review_cursor_off">Desaktibatu berrikuspen-kurtsorea</string>
     <string name="keycombo_menu_recognize_screen_text">Ezagutu pantailako testua</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Taldea, %d elementu</item>
         <item quantity="other">Taldea, %d elementu</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Aktibatu edo desaktibatu SandFly-en teklatu-sarrera</string>
-    <string name="keyboard_input_off">Desaktibatu da SandFly-en teklatu-sarrera</string>
-    <string name="keyboard_input_on">Aktibatu da SandFly-en teklatu-sarrera</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Aktibatu edo desaktibatu Access Tech Screen Reader-en teklatu-sarrera</string>
+    <string name="keyboard_input_off">Desaktibatu da Access Tech Screen Reader-en teklatu-sarrera</string>
+    <string name="keyboard_input_on">Aktibatu da Access Tech Screen Reader-en teklatu-sarrera</string>
 </resources>

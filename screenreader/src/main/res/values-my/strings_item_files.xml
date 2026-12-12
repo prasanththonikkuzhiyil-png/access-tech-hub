@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">ကီးမြေပုံများ</string>
     <string name="item_file_exported">ထုတ်ပြီး</string>
     <string name="item_file_export_failed">မထုတ်နိုင်ပါ</string>
-    <string name="item_file_not_read">ဤဖိုင်သည် SandFly အရာဖိုင် မဟုတ်ပါ သို့မဟုတ် ဖတ်၍မရပါ</string>
+    <string name="item_file_not_read">ဤဖိုင်သည် Access Tech Screen Reader အရာဖိုင် မဟုတ်ပါ သို့မဟုတ် ဖတ်၍မရပါ</string>
     <string name="item_file_settings_file">ဤသည်မှာ ဆက်တင်ဖိုင် ဖြစ်သည်။ အရန်သိမ်းခြင်းနှင့် ပြန်ယူခြင်း > ဆက်တင်များကို တင်သွင်းပါ ဖြင့် တင်သွင်းပါ</string>
-    <string name="item_file_newer">ဤဖိုင်သည် SandFly ၏ ပိုသစ်သော ဗားရှင်းမှ ဖြစ်သည်</string>
+    <string name="item_file_newer">ဤဖိုင်သည် Access Tech Screen Reader ၏ ပိုသစ်သော ဗားရှင်းမှ ဖြစ်သည်</string>
     <string name="item_file_nothing_imported">ဘာမှ မတင်သွင်းရပါ</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> တင်သွင်းပြီး</string>
     <string name="item_file_left_out">ချန်လှပ်ထားသည်-</string>

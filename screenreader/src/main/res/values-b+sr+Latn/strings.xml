@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="sandfly_service_description">Kada je uključen, SandFly pruža govorne povratne informacije da biste mogli da koristite uređaj bez gledanja u ekran. To može da bude korisno za slepe i slabovide korisnike.\n\nDa biste se kretali pomoću SandFly-a:\n• Prevlačite ulevo ili udesno da biste se kretali između stavki\n• Dodirnite dvaput da biste aktivirali stavku\n• Prevlačite dva prsta da biste se pomerali\n\nDa biste isključili SandFly:\n• Dodirnite prekidač. Videćete okvir. Dvaput dodirnite prekidač.\n• Na poruci potvrde dodirnite Potvrdi. Zatim dvaput dodirnite Potvrdi.</string>
-  <string name="sandfly_service_html_description"><![CDATA[Kada je SandFly uključen, daje vam govorne povratne informacije da biste mogli da koristite uređaj bez gledanja u ekran. SandFly je predviđen za situacije ili osobe koje imaju problema da vide ekran.<br><br><b>Kako da koristite SandFly</b><br>• Prevucite nadesno ili nalevo da biste se kretali između stavki<br>• Dodirnite dvaput da biste aktivirali stavkum<br>• Prevlačite pomoću 2 prsta da biste skrolovali<br><b>Kako da isključite SandFly</b><br>1. U Podešavanjima dodirnite <b>Koristi SandFly</b>. Pojaviće se okvir. Dvaput ga dodirnite.<br>2. U poruci potvrde dodirnite <b>Zaustavi</b>. Pojaviće se okvir. Dvaput ga dodirnite.]]></string>
+  <string name="sandfly_service_description">Kada je uključen, Access Tech Screen Reader pruža govorne povratne informacije da biste mogli da koristite uređaj bez gledanja u ekran. To može da bude korisno za slepe i slabovide korisnike.\n\nDa biste se kretali pomoću Access Tech Screen Reader-a:\n• Prevlačite ulevo ili udesno da biste se kretali između stavki\n• Dodirnite dvaput da biste aktivirali stavku\n• Prevlačite dva prsta da biste se pomerali\n\nDa biste isključili Access Tech Screen Reader:\n• Dodirnite prekidač. Videćete okvir. Dvaput dodirnite prekidač.\n• Na poruci potvrde dodirnite Potvrdi. Zatim dvaput dodirnite Potvrdi.</string>
+  <string name="sandfly_service_html_description"><![CDATA[Kada je Access Tech Screen Reader uključen, daje vam govorne povratne informacije da biste mogli da koristite uređaj bez gledanja u ekran. Access Tech Screen Reader je predviđen za situacije ili osobe koje imaju problema da vide ekran.<br><br><b>Kako da koristite Access Tech Screen Reader</b><br>• Prevucite nadesno ili nalevo da biste se kretali između stavki<br>• Dodirnite dvaput da biste aktivirali stavkum<br>• Prevlačite pomoću 2 prsta da biste skrolovali<br><b>Kako da isključite Access Tech Screen Reader</b><br>1. U Podešavanjima dodirnite <b>Koristi Access Tech Screen Reader</b>. Pojaviće se okvir. Dvaput ga dodirnite.<br>2. U poruci potvrde dodirnite <b>Zaustavi</b>. Pojaviće se okvir. Dvaput ga dodirnite.]]></string>
   <string name="sandfly_service_summary">Koristite čitač ekrana da biste čuli stavke naglas</string>
-  <string name="sandfly_preferences_title">Podešavanja SandFly-a</string>
+  <string name="sandfly_preferences_title">Podešavanja Access Tech Screen Reader-a</string>
   <string name="tts_preferences_title">Pretvaranje teksta u govor</string>
   <string name="language_options">Jezici</string>
   <string name="spoken_language">Govorni jezik</string>
@@ -13,7 +13,7 @@
   <string name="label_manager_summary_title">Upravljajte prilagođenim oznakama</string>
   <string name="label_manager_package_title">Upravljanje oznakama za %1$s</string>
   <string name="manage_label">Upravljajte oznakom</string>
-  <string name="label_manager_no_packages_message">Trenutno nema prilagođenih oznaka\n\n<b>Kako da napravite prilagođenu oznaku</b>\nIdite na neoznačenu sliku i dodajte oznaku iz SandFly menija</string>
+  <string name="label_manager_no_packages_message">Trenutno nema prilagođenih oznaka\n\n<b>Kako da napravite prilagođenu oznaku</b>\nIdite na neoznačenu sliku i dodajte oznaku iz Access Tech Screen Reader menija</string>
   <string name="label_manager_timestamp_text">Poslednji put je izmenjeno %1$s</string>
   <string name="search_mode_cancel">Pretraga je otkazana.</string>
   <string name="notification_type_status_started">Započeto</string>
@@ -68,7 +68,7 @@
   <string name="summary_pref_allow_frequent_content_change_announcement">Obuhvata promene tokom učitavanja, praćenja uputstava za vožnju i drugo. Kada je ovo podešavanje isključeno, i dalje ćete dobijati obaveštenja, ali ređe.</string>
   <string name="title_pref_explore_by_touch">Istraživanje dodirom</string>
   <string name="title_pref_category_controls">Kontrole</string>
-  <string name="title_pref_category_reduce_latency_summary">Ova podešavanja omogućavaju da SandFly reaguje brže nakon što dodirnete ekran</string>
+  <string name="title_pref_category_reduce_latency_summary">Ova podešavanja omogućavaju da Access Tech Screen Reader reaguje brže nakon što dodirnete ekran</string>
   <string name="reset_latency_settings_title">Resetuj sva podešavanja kašnjenja</string>
   <string name="title_pref_single_tap">Aktiviranje jednim dodirom</string>
   <string name="summary_pref_single_tap">Dodirnite jednom fokusiranu stavku da biste je aktivirali. Brže kretanje nego sa dvostrukim dodirom.</string>
@@ -85,7 +85,7 @@
   <string name="title_pref_category_manage_focus_indicator">Indikator fokusa</string>
   <string name="title_pref_category_manage_gestures">Pokreti</string>
   <string name="title_pref_manage_labels">Prilagođene oznake</string>
-  <string name="title_pref_category_context_menu">SandFly meni</string>
+  <string name="title_pref_category_context_menu">Access Tech Screen Reader meni</string>
   <string name="title_pref_category_selector_menu">Kontrole čitanja</string>
   <string name="title_pref_category_navigation_menu">Izmenite opcije navigacije</string>
   <string name="title_pref_manage_keyboard_shortcuts">Tasterske prečice</string>
@@ -95,13 +95,13 @@
   <string name="title_pref_show_tos">Uslovi korišćenja usluge</string>
   <string name="title_pref_show_privacy_policy">Politika privatnosti</string>
   <string name="title_pref_category_fingerprint_touch_shortcuts">Pokreti za otisak prsta</string>
-  <string name="title_pref_category_tutorial">Vodič za SandFly</string>
+  <string name="title_pref_category_tutorial">Vodič za Access Tech Screen Reader</string>
   <string name="title_pref_category_help_no_tutorial">Pomoć</string>
   <string name="title_pref_advanced_settings">Napredna podešavanja</string>
-  <string name="title_pref_show_exit_watermark">Prikaži uputstva za isključivanje SandFly-a</string>
-  <string name="summary_pref_show_exit_watermark">Kada se SandFly uključi, prikazuje se kako da se isključi</string>
-  <string name="sandfly_exit_watermark_text">SandFly je uključen. Da biste ga isključili, držite 2 prsta na ekranu 5 sekundi. Da biste prekinuli prikazivanje ove poruke, dodirnite sa 3 prsta i otvorite SandFly meni.</string>
-  <string name="sandfly_exit_watermark_hint_text">Prikazuje se baner koji ukazuje da je SandFly uključen. Da biste isključili SandFly, držite 2 prsta na ekranu 5 sekundi. Da biste uklonili ovaj baner, idite u Podešavanja SandFly-a.</string>
+  <string name="title_pref_show_exit_watermark">Prikaži uputstva za isključivanje Access Tech Screen Reader-a</string>
+  <string name="summary_pref_show_exit_watermark">Kada se Access Tech Screen Reader uključi, prikazuje se kako da se isključi</string>
+  <string name="sandfly_exit_watermark_text">Access Tech Screen Reader je uključen. Da biste ga isključili, držite 2 prsta na ekranu 5 sekundi. Da biste prekinuli prikazivanje ove poruke, dodirnite sa 3 prsta i otvorite Access Tech Screen Reader meni.</string>
+  <string name="sandfly_exit_watermark_hint_text">Prikazuje se baner koji ukazuje da je Access Tech Screen Reader uključen. Da biste isključili Access Tech Screen Reader, držite 2 prsta na ekranu 5 sekundi. Da biste uklonili ovaj baner, idite u Podešavanja Access Tech Screen Reader-a.</string>
   <string name="reset_gesture_settings_title">Resetujte podešavanja pokreta</string>
   <string name="one_finger_gestures_title">1 prst</string>
   <string name="one_finger_back_forth_gestures_title">Napred i nazad sa 1 prstom</string>
@@ -117,7 +117,7 @@
   <string name="pref_verbosity_preset_change">Sada je aktivan %1$s obim govora.</string>
   <string name="pref_gesture_set_entry_0">0</string>
   <string name="pref_gesture_set_entry_1">1</string>
-  <string name="keycombo_keymap_changes_instruction_title">Ažurirajte raspored tastera za SandFly</string>
+  <string name="keycombo_keymap_changes_instruction_title">Ažurirajte raspored tastera za Access Tech Screen Reader</string>
   <string name="keycombo_keymap_changes_activity_content">Za nastavak korišćenja tasterskih prečica idite u Podešavanja i pređite sa klasičnog na podrazumevani raspored tastera.
       &lt;br&gt;&lt;br&gt;&lt;b&gt;Po čemu se podrazumevani raspored tastera razlikuje?&lt;/b&gt;
       &lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Nudi više radnji kretanja i radnji kretanja vebom.&lt;/li&gt;
@@ -134,7 +134,7 @@
   <string name="keycombo_menu_announce_active_keymap">Raspored tastera %1$s je sada aktivan.</string>
   <string name="keycombo_menu_announce_reset_keymap">Raspored tastera je resetovan.</string>
   <string name="keycombo_announce_shortcut_not_supported">Prečica nije podržana</string>
-  <string name="value_new_keymap">Raspored tastera SandFly</string>
+  <string name="value_new_keymap">Raspored tastera Access Tech Screen Reader</string>
   <string name="keycombo_menu_category_navigation">Radnje za navigaciju</string>
   <string name="keycombo_menu_navigate_up">Pređi na prethodnu kategoriju (na osnovu kontrola čitanja)</string>
   <string name="keycombo_menu_navigate_down">Pređi na sledeću kategoriju (na osnovu kontrola čitanja)</string>
@@ -181,12 +181,12 @@
   <string name="keycombo_menu_other_show_link_list">Prikaži listu linkova</string>
   <string name="keycombo_menu_other_show_control_list">Prikaži listu kontrola</string>
   <string name="keycombo_menu_other_show_table_list">Prikaži listu tabela</string>
-  <string name="keycombo_menu_other_sandfly_context_menu">Prikaži SandFly meni</string>
+  <string name="keycombo_menu_other_sandfly_context_menu">Prikaži Access Tech Screen Reader meni</string>
   <string name="keycombo_menu_other_custom_actions">Prikazivanje radnji</string>
   <string name="keycombo_menu_other_language_options">Prikaži instalirane jezike</string>
   <string name="keycombo_menu_other_copy_last_spoken_phrase">Kopiraj poslednju izgovorenu frazu</string>
   <string name="keycombo_menu_other_open_tts_settings">Otvori podešavanja pretvaranja teksta u govor</string>
-  <string name="keycombo_menu_other_open_sandfly_settings">Otvaranje podešavanja SandFly-a</string>
+  <string name="keycombo_menu_other_open_sandfly_settings">Otvaranje podešavanja Access Tech Screen Reader-a</string>
   <string name="keycombo_menu_other_report_issue">Pošalji povratne informacije</string>
   <string name="keycombo_menu_other_cycle_typing_echo">Menjaj eho unosa</string>
   <string name="keycombo_menu_other_show_keyboard_shortcuts_dialog">Prikaži listu tasterskih prečica</string>
@@ -284,7 +284,7 @@
   <string name="pref_node_desc_order_title">Redosled detalja stavke</string>
   <string name="pref_time_feedback_format_title">Format vremena</string>
   <string name="title_pref_latency_reduction">Smanji kašnjenje</string>
-  <string name="sandfly_latency_reduction_summary">Neka SandFly odgovori brže nakon što dodirnete ekran</string>
+  <string name="sandfly_latency_reduction_summary">Neka Access Tech Screen Reader odgovori brže nakon što dodirnete ekran</string>
   <string name="summary_pref_intonation">Izbrisana slova će se izgovarati višim glasom</string>
   <string name="title_pref_brailledisplay">Brajev ekran</string>
   <string name="title_pref_brailleime">Tastatura sa Brajevom azbukom</string>
@@ -310,14 +310,14 @@
   <string name="title_pref_typing_confirmation">Metod kucanja</string>
   <string name="title_pref_typing_long_tap_duration">Kašnjenje dodira i zadržavanja dok kucate</string>
   <string name="title_pref_touch_explore_timeout">Kašnjenje fokusa kucanja</string>
-  <string name="message_pref_touch_explore_latency">Kraće kašnjenje čini da SandFly govori brže nakon što dodirnete tastaturu.\n\nIzaberite kašnjenje</string>
+  <string name="message_pref_touch_explore_latency">Kraće kašnjenje čini da Access Tech Screen Reader govori brže nakon što dodirnete tastaturu.\n\nIzaberite kašnjenje</string>
   <string name="title_pref_touch_focus_timeout">Kašnjenje fokusa</string>
-  <string name="title_pref_sandfly_gesture_detection">Upravljanje pokretima u SandFly-u</string>
-  <string name="toast_pref_sandfly_gesture_detection">Isključite, pa ponovo uključite SandFly da biste aktivirali ovo podešavanje.</string>
+  <string name="title_pref_sandfly_gesture_detection">Upravljanje pokretima u Access Tech Screen Reader-u</string>
+  <string name="toast_pref_sandfly_gesture_detection">Isključite, pa ponovo uključite Access Tech Screen Reader da biste aktivirali ovo podešavanje.</string>
   <string name="title_pref_auto_image_captioning">Automatski opisi</string>
   <string name="title_pref_gemini_settings">Gemini podešavanja</string>
   <string name="title_pref_gemini_enabled">Glasovne komande za Gemini</string>
-  <string name="title_pref_category_automatic_description_summary">U SandFly meniju izaberite „Opiši sliku“ da biste dobijali detaljne opise slika koje pruža veštačka inteligencija.\n\nAutomatske opise možete da dobijate i kada fokusirate sliku ili ikonu. Automatski opisi rade bez internet veze.</string>
+  <string name="title_pref_category_automatic_description_summary">U Access Tech Screen Reader meniju izaberite „Opiši sliku“ da biste dobijali detaljne opise slika koje pruža veštačka inteligencija.\n\nAutomatske opise možete da dobijate i kada fokusirate sliku ili ikonu. Automatski opisi rade bez internet veze.</string>
   <string name="title_pref_icon_detection">Automatski opisi ikona</string>
   <string name="title_pref_image_description">Automatski opisi slika</string>
   <string name="title_pref_text_recognition">Automatski opisi teksta na slikama</string>
@@ -349,8 +349,8 @@
   <string name="summary_pref_gemini_support_disabled">Gemini je onemogućen</string>
   <string name="screen_dimmed">Ekran je sakriven</string>
   <string name="screen_brightness_restored">Ekran se prikazuje</string>
-  <string name="screen_dimming_exit_instruction_line1">Usluga pristupačnosti SandFly je sakrila ekran</string>
-  <string name="screen_dimming_exit_instruction_line2">Da biste promenili ovo, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> za otvaranje SandFly menija, izaberite opciju <xliff:g id="menu item" example="show screen">%2$s</xliff:g>, pa dvaput dodirnite.</string>
+  <string name="screen_dimming_exit_instruction_line1">Usluga pristupačnosti Access Tech Screen Reader je sakrila ekran</string>
+  <string name="screen_dimming_exit_instruction_line2">Da biste promenili ovo, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> za otvaranje Access Tech Screen Reader menija, izaberite opciju <xliff:g id="menu item" example="show screen">%2$s</xliff:g>, pa dvaput dodirnite.</string>
   <string name="shortcut_title_basic_navigation">Osnovno kretanje</string>
   <string name="shortcut_title_system_actions">Sistemske radnje</string>
   <string name="shortcut_title_reading_control">Čitanje</string>
@@ -378,7 +378,7 @@
   <string name="shortcut_notifications">Obaveštenja</string>
   <string name="shortcut_quick_settings">Brza podešavanja</string>
   <string name="shortcut_show_custom_actions">Prikaži prilagođene radnje</string>
-  <string name="shortcut_sandfly_breakout">Otvori SandFly meni</string>
+  <string name="shortcut_sandfly_breakout">Otvori Access Tech Screen Reader meni</string>
   <string name="shortcut_pause_or_resume_feedback">Pauziraj ili nastavi govor</string>
   <string name="shortcut_toggle_voice_feedback">Uključi ili isključi govor</string>
   <string name="shortcut_read_from_top">Čitaj od vrha</string>
@@ -393,10 +393,10 @@
   <string name="shortcut_perform_click_action">Aktiviranje</string>
   <string name="shortcut_perform_double_click_action">Dvostruki klik</string>
   <string name="shortcut_perform_long_click_action">Dodir i zadržavanje</string>
-  <string name="sandfly_menu_title">SandFly meni</string>
+  <string name="sandfly_menu_title">Access Tech Screen Reader meni</string>
   <string name="sandfly_menu_close_button_text">@string/close_string</string>
   <string name="sandfly_menu_more_options_text">Još opcija menija biće dostupno kad podesite ili otključate uređaj</string>
-  <string name="sandfly_menu_title_content_description">SandFly meni. Prevucite udesno da biste istražili opcije u SandFly meniju.\n\nDa biste se vratili na vodič, prevucite od ivice ekrana ulevo ili udesno pomoću 2 prsta.</string>
+  <string name="sandfly_menu_title_content_description">Access Tech Screen Reader meni. Prevucite udesno da biste istražili opcije u Access Tech Screen Reader meniju.\n\nDa biste se vratili na vodič, prevucite od ivice ekrana ulevo ili udesno pomoću 2 prsta.</string>
   <string name="shortcut_show_language_options">Promeni govorni jezik</string>
   <string name="shortcut_select_next_setting">Sledeća kontrola čitanja</string>
   <string name="shortcut_select_previous_setting">Prethodna kontrola čitanja</string>
@@ -474,7 +474,7 @@
   <string name="title_show_screen_search">Pretraga ekrana</string>
   <string name="title_show_voice_commands">Glasovne komande</string>
   <string name="title_show_keyboard_shortcuts">Tasterske prečice</string>
-  <string name="sandfly_show_sandfly_settings">Podešavanja SandFly-a</string>
+  <string name="sandfly_show_sandfly_settings">Podešavanja Access Tech Screen Reader-a</string>
   <string name="title_show_braille_display_settings">Podešavanja za Brajev ekran</string>
   <string name="title_granularity_default">Podrazumevana navigacija</string>
   <string name="title_action_dismiss">Odbaci</string>
@@ -493,15 +493,15 @@
   <string name="summary_granularity">Čita pojedinačne znakove, reči, redove i drugo</string>
   <string name="summary_read_from_top">Čita sve stavke na ekranu počev od vrha</string>
   <string name="summary_read_from_current">Čita sve stavke na ekranu počev od fokusirane stavke</string>
-  <string name="summary_copy_last_spoken_phrase">Kopira poslednju frazu koju je SandFly izgovorio u privremenu memoriju da biste mogli da nalepite tekst</string>
-  <string name="summary_spell_last_spoken_phrase">Izgovara svako slovo poslednje fraze koju je SandFly izgovorio</string>
-  <string name="summary_repeat_last_spoken_phrase">Omogućava da ponovo čujete poslednju frazu koju je SandFly izgovorio</string>
+  <string name="summary_copy_last_spoken_phrase">Kopira poslednju frazu koju je Access Tech Screen Reader izgovorio u privremenu memoriju da biste mogli da nalepite tekst</string>
+  <string name="summary_spell_last_spoken_phrase">Izgovara svako slovo poslednje fraze koju je Access Tech Screen Reader izgovorio</string>
+  <string name="summary_repeat_last_spoken_phrase">Omogućava da ponovo čujete poslednju frazu koju je Access Tech Screen Reader izgovorio</string>
   <string name="summary_perform_screen_search">Omogućava vam da unesete termin za pretragu da biste pronašli taj tekst na ekranu</string>
-  <string name="summary_voice_commands">Kontrolišite SandFly glasom</string>
+  <string name="summary_voice_commands">Kontrolišite Access Tech Screen Reader glasom</string>
   <string name="summary_show_hide_screen">Sakriva ekran da drugi ljudi ne bi mogli da ga vide na javnim mestima. Posle skrivanja ekrana vraća ga u normalno stanje.</string>
   <string name="summary_control_speak_time">Promenite da li se vreme izgovara naglas kada uključite ekran</string>
   <string name="summary_show_keyboard_shortcuts_preferences">Otvara listu tasterskih prečica</string>
-  <string name="summary_sandfly_preferences">Otvara podešavanja SandFly-a</string>
+  <string name="summary_sandfly_preferences">Otvara podešavanja Access Tech Screen Reader-a</string>
   <string name="summary_braile_display_preferences">Otvara podešavanja Brajevog ekrana</string>
   <string name="summary_system_actions">Otvaranje svih aplikacija i Brzih podešavanja</string>
   <string name="summary_tts_settings">Otvara podešavanja pretvaranja teksta u govor</string>
@@ -542,14 +542,14 @@
   <string name="summary_row">Prelazite sa jednog na drugi red u tabeli</string>
   <string name="summary_column">Prelazite sa jedne na drugu kolonu u tabeli</string>
   <string name="summary_granularity_default">Čita jednu po jednu stavku</string>
-  <string name="summary_speech_rate">Menja brzinu govora za SandFly</string>
+  <string name="summary_speech_rate">Menja brzinu govora za Access Tech Screen Reader</string>
   <string name="summary_selector_menu_verbosity">Menja da li se tasteri, saveti o korišćenju i drugo čitaju naglas</string>
   <string name="summary_selector_menu_punctuation">Promenite da li se znaci interpunkcije i simboli čitaju naglas</string>
   <string name="summary_language">Menja govorni jezik na dostupne jezike za pretvaranje teksta u govor</string>
   <string name="summary_sound_feedback">Slušajte zvučne efekte pri kretanju, na primer, zvučni signal za potvrdu radnje</string>
   <string name="summary_vibration_feedback">Omogućava da osetite vibriranje za radnje, na primer izbor stavke. Ne utiče na vibriranje koje potiče od aplikacije ili sistema.</string>
   <string name="summary_hide_screen">Sakriva ekran da drugi ne bi mogli da ga vide</string>
-  <string name="summary_audio_ducking">Smanjuje jačinu drugih zvukova dok SandFly govori</string>
+  <string name="summary_audio_ducking">Smanjuje jačinu drugih zvukova dok Access Tech Screen Reader govori</string>
   <string name="summary_support_scroll_seq">Pomerajte unapred ili unazad</string>
   <string name="summary_support_change_a11y_volume">Povećajte ili smanjite jačinu zvuka za pristupačnost</string>
   <string name="summary_support_change_touch_explore_latency">Povećajte ili smanjite kašnjenje fokusa pri kucanju</string>
@@ -558,7 +558,7 @@
   <string name="summary_screen_overview_no_actions">Poslušajte rezime sadržaja na ekranu</string>
   <string name="summary_image_caption">Izgovaranje teksta i ikona na izabranoj slici</string>
   <string name="summary_typo_suggestions">Prikazuje se kada je kursor na slovnoj grešci</string>
-  <string name="summary_cache_keyboard_keys">SandFly unapred učitava obaveštenja da bi smanjio kašnjenje kada kucate</string>
+  <string name="summary_cache_keyboard_keys">Access Tech Screen Reader unapred učitava obaveštenja da bi smanjio kašnjenje kada kucate</string>
   <string name="summary_cache_keyboard_keys_disabled">Koristite Google pretvaranje teksta u govor da biste koristili ovu funkciju</string>
   <string name="title_pref_shortcut_up">Prevlačenje nagore</string>
   <string name="title_pref_shortcut_up_xr">Drugi dlan prema sebi, uštinite i prevucite nagore</string>
@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android podešavanja fizičke tastature</string>
   <string name="title_pref_keypad_letter_keys">Tasteri sa slovima pritiskaju dugmad numeričke tastature</string>
   <string name="title_pref_enter_sends_messages">Enter šalje poruke</string>
-  <string name="sandfly_keyboard_name">SandFly tastatura</string>
+  <string name="sandfly_keyboard_name">Access Tech Screen Reader tastatura</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Unos držanjem tastera</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt znak</item>
@@ -660,7 +660,7 @@
   <string name="sandfly_keyboard_chooser_item">%1$s, %2$d od %3$d</string>
   <string name="sandfly_keyboard_no_matches">Nema podudaranja</string>
   <string name="sandfly_keyboard_chooser_closed">Zatvoreno</string>
-  <string name="sandfly_keyboard_needed">Potrebna je SandFly tastatura u polju za tekst</string>
+  <string name="sandfly_keyboard_needed">Potrebna je Access Tech Screen Reader tastatura u polju za tekst</string>
   <string name="shortcut_toggle_editing_mode">Uključi ili isključi režim uređivanja</string>
   <string name="sandfly_keyboard_editing_mode_on">Režim uređivanja je uključen</string>
   <string name="sandfly_keyboard_editing_mode_off">Režim uređivanja je isključen</string>
@@ -686,7 +686,7 @@
   <string name="label_dialog_text">Unesite tekst koji će se koristiti kao oznaka za ovaj element\nNaziv internog prikaza: %1$s</string>
   <string name="label_dialog_edit_hint">Tekst oznake</string>
   <string name="label_import">Uvezi prilagođene oznake</string>
-  <string name="label_import_dialog_title">Uvoz prilagođenih oznaka u SandFly</string>
+  <string name="label_import_dialog_title">Uvoz prilagođenih oznaka u Access Tech Screen Reader</string>
   <string name="label_import_dialog_message">Odaberite da li želite da zamenite ili preskočite postojeće oznake u slučaju neusklađenosti</string>
   <string name="label_import_dialog_skip">Preskoči</string>
   <string name="label_import_dialog_override">Zameni</string>
@@ -699,7 +699,7 @@
   <string name="label_choose_app_to_import">Izaberite aplikaciju za uvoz oznaka:</string>
   <string name="label_choose_app_to_export">Izaberite aplikaciju da biste izveli oznake:</string>
   <string name="dialog_title_dim_screen">Želite da sakrijete ekran?</string>
-  <string name="dialog_message_dim_screen">Ovim isključujete ekran da biste poboljšali privatnost. Određeni sadržaj može i dalje da se prikazuje, poput poruka za ponovno uključivanje ekrana ili menija za funkcije pristupačnosti poput SandFly-a.</string>
+  <string name="dialog_message_dim_screen">Ovim isključujete ekran da biste poboljšali privatnost. Određeni sadržaj može i dalje da se prikazuje, poput poruka za ponovno uključivanje ekrana ili menija za funkcije pristupačnosti poput Access Tech Screen Reader-a.</string>
   <string name="button_disable_all_events">Onemogući sve</string>
   <string name="button_enable_all_events">Omogući sve</string>
   <string name="dialog_title_disable_exploration">Želite li da onemogućite Istraživanje dodirom?</string>
@@ -716,7 +716,7 @@
   <string name="dialog_title_diagnosis_mode">Želite da omogućite režim dijagnoze?</string>
   <string name="dialog_message_diagnosis_mode">Režim dijagnoze pomaže pri otklanjanju grešaka.  Režim dijagnoze zamenjuje dodir pokretom sa 4 prsta da bi se sadržaj ekrana snimio u sistemske evidencije.  Sadržaj ekrana može da obuhvata lične podatke. \n\n Želite li da omogućite režim dijagnoze?</string>
   <string name="title_request_phone_permission">Želite da dozvolite pristup telefonu?</string>
-  <string name="message_request_phone_permission">Ovo pomaže da SandFly smanji broj obaveštenja kada imate poziv</string>
+  <string name="message_request_phone_permission">Ovo pomaže da Access Tech Screen Reader smanji broj obaveštenja kada imate poziv</string>
   <string name="continue_button">Nastavi</string>
   <string name="links">Linkovi</string>
   <string name="start_of_page">Nema prethodne stavke %1$s</string>
@@ -772,7 +772,7 @@
   <string name="title_pref_a11y_volume">Jačina zvuka za pristupačnost</string>
   <string name="title_pref_touch_explore_latency">Kašnjenje fokusa kucanja</string>
   <string name="title_pref_touch_focus_latency">Kašnjenje fokusa</string>
-  <string name="message_pref_touch_focus_latency">Kraće odlaganje čini da SandFly govori brže nakon što dodirnete ekran</string>
+  <string name="message_pref_touch_focus_latency">Kraće odlaganje čini da Access Tech Screen Reader govori brže nakon što dodirnete ekran</string>
   <string name="message_pref_typing_method_prefix">Da biste imali najmanje kašnjenje pri kucanju, odaberite „Zadržite prst da biste izabrali taster, pa podignite“</string>
   <string name="message_pref_typing_method_postfix">Za kucanje uvek možete da koristite i podeljeni dodir. Da biste to uradili, zadržite jedan prst da biste izabrali taster, a drugim prstom dodirnite ekran.</string>
   <string name="title_pref_sandfly_speech_rate">Brzina govora</string>
@@ -802,13 +802,13 @@
   <string name="msg_matches_found">{matches,plural, =0{Nema podudaranja na ovom ekranu}=1{# podudaranje}one{# podudaranje}few{# podudaranja}other{# podudaranja}}</string>
   <string name="msg_no_matches">Nema podudaranja na ovom ekranu</string>
   <string name="dialog_title_continuous_reading_mode">Kako funkcioniše neprekidno čitanje</string>
-  <string name="dialog_message_continuous_reading_mode">Kada izaberete Čitaj od vrha ili Čitaj od fokusirane stavke, i dalje možete da pređete na prethodnu ili sledeću stavku dok se tekst čita. To vam omogućava da se lako krećete napred ili nazad kroz tekst.\n\nDa biste prilagodili jačinu zvuka dok SandFly govori, pritisnite dugme za pojačavanje ili smanjivanje zvuka.</string>
+  <string name="dialog_message_continuous_reading_mode">Kada izaberete Čitaj od vrha ili Čitaj od fokusirane stavke, i dalje možete da pređete na prethodnu ili sledeću stavku dok se tekst čita. To vam omogućava da se lako krećete napred ili nazad kroz tekst.\n\nDa biste prilagodili jačinu zvuka dok Access Tech Screen Reader govori, pritisnite dugme za pojačavanje ili smanjivanje zvuka.</string>
   <string name="always_show_this_message_label">Uvek prikazuj ovu poruku</string>
-  <string name="dialog_title_voice_commands">Kontrolišite SandFly pomoću glasovnih komandi</string>
-  <string name="dialog_message_voice_commands">Evo nekih stvari koje možete reći:\n\n• Kopiraj\n• Čitaj od fokusirane stavke\n• Pronađi [sačuvaj]\n• Govori [brže]\n• Podešavanja SandFly-a\n\nRecite „<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>“ za listu svih glasovnih komandi</string>
+  <string name="dialog_title_voice_commands">Kontrolišite Access Tech Screen Reader pomoću glasovnih komandi</string>
+  <string name="dialog_message_voice_commands">Evo nekih stvari koje možete reći:\n\n• Kopiraj\n• Čitaj od fokusirane stavke\n• Pronađi [sačuvaj]\n• Govori [brže]\n• Podešavanja Access Tech Screen Reader-a\n\nRecite „<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>“ za listu svih glasovnih komandi</string>
   <string name="start_voice_command">Koristite glasovne komande</string>
-  <string name="dialog_title_pass_through_mode">Preskočite SandFly pokrete da biste koristili sistemske pokrete</string>
-  <string name="dialog_message_pass_through_mode">Kada čujete zvonce, možete da koristite sistemski pokret koji SandFly ne podržava. To se naziva pokret za prolazak.</string>
+  <string name="dialog_title_pass_through_mode">Preskočite Access Tech Screen Reader pokrete da biste koristili sistemske pokrete</string>
+  <string name="dialog_message_pass_through_mode">Kada čujete zvonce, možete da koristite sistemski pokret koji Access Tech Screen Reader ne podržava. To se naziva pokret za prolazak.</string>
   <string name="hint_pass_through_mode_on_for_keyboard_shortcuts">Ignoriše se sledeći pritisak na taster</string>
   <string name="screen_search_hint_type_search_screen">Pretražite ekran</string>
   <string name="screen_search_hint_type_search_headings">Pretražite naslove</string>
@@ -817,7 +817,7 @@
   <string name="screen_search_hint_type_search_controls">Pretražite kontrole</string>
   <string name="screen_search_hint_type_search_tables">Pretražite tabele</string>
   <string name="sandfly_notification_channel_name">@string/sandfly_label</string>
-  <string name="sandfly_notification_channel_description">Kanal za obaveštenja za SandFly</string>
+  <string name="sandfly_notification_channel_description">Kanal za obaveštenja za Access Tech Screen Reader</string>
   <string name="speech_pitch_maximum">Najviša visina tona govora</string>
   <string name="speech_pitch_minimum">Najniža visina tona govora</string>
   <string name="reset_speech_rate_and_pitch">Resetujte brzinu i jačinu govora</string>
@@ -831,13 +831,13 @@
   <string name="adjust_granularity_hint">%1$s da biste pročitali do: %2$s</string>
   <string name="adjust_typo_hint">%1$s za predloge.</string>
   <string name="use_action_hint">Dvaput dodirnite da biste obavili radnju</string>
-  <string name="no_adjust_setting_gesture">Da biste koristili ovo, idite u Podešavanja SandFly-a i dodajte pokret za „<xliff:g example="selected setting next action">%1$s</xliff:g>“</string>
-  <string name="no_navigate_typo_gesture">Da biste koristili ovo, idite u Podešavanja SandFly-a i dodajte pokret za proveru pravopisa</string>
+  <string name="no_adjust_setting_gesture">Da biste koristili ovo, idite u Podešavanja Access Tech Screen Reader-a i dodajte pokret za „<xliff:g example="selected setting next action">%1$s</xliff:g>“</string>
+  <string name="no_navigate_typo_gesture">Da biste koristili ovo, idite u Podešavanja Access Tech Screen Reader-a i dodajte pokret za proveru pravopisa</string>
   <string name="use_spelling_suggestion_hint">Dodirnite dvaput da biste zamenili tekst</string>
   <string name="screen_search_keyword_hint">ključna reč je %1$s</string>
-  <string name="screen_search_no_keyword_hint">Još nema ključne reči. Da biste započeli novu pretragu, dodirnite i zadržite pomoću 3 prsta ili otvorite pretragu ekrana u SandFly meniju.</string>
-  <string name="screen_search_no_keyword_hint_pre_r">Još nema ključne reči. Da biste započeli novu pretragu, prevucite nalevo, pa nadole, ili otvorite pretragu ekrana u SandFly meniju.</string>
-  <string name="switch_to_braille_keyboard_failure_msg">Tastatura sa Brajevom azbukom nije uključena. Idite u Podešavanja SandFly-a, podesite je i probajte opet.</string>
+  <string name="screen_search_no_keyword_hint">Još nema ključne reči. Da biste započeli novu pretragu, dodirnite i zadržite pomoću 3 prsta ili otvorite pretragu ekrana u Access Tech Screen Reader meniju.</string>
+  <string name="screen_search_no_keyword_hint_pre_r">Još nema ključne reči. Da biste započeli novu pretragu, prevucite nalevo, pa nadole, ili otvorite pretragu ekrana u Access Tech Screen Reader meniju.</string>
+  <string name="switch_to_braille_keyboard_failure_msg">Tastatura sa Brajevom azbukom nije uključena. Idite u Podešavanja Access Tech Screen Reader-a, podesite je i probajte opet.</string>
   <string name="suggestions_window_available">Dostupni su predlozi</string>
   <string name="suggestions_window_available_with_gesture">Dostupni su predlozi. Da biste pristupili, %1$s</string>
   <string name="heads_up_window_available">Obaveštenje je dostupno</string>
@@ -851,25 +851,25 @@
   <string name="training_finish_button">Gotovo</string>
   <string name="training_navigate_up">Idite nagore</string>
   <string name="training_tip">Savet:</string>
-  <string name="tv_training_overview_step_title">Kako SandFly radi</string>
+  <string name="tv_training_overview_step_title">Kako Access Tech Screen Reader radi</string>
   <string name="tv_training_overview_step_summary">Access Tech Screen Reader je čitač ekrana zasnovan na Google-ovom TalkBack-u. Čita naglas tekst na ekranu i daje govorne povratne informacije, tako da uređaj možete da koristite bez gledanja u ekran.\n\nKada je Access Tech Screen Reader uključen, izabrana stavka na ekranu se izgovara naglas, ponekad sa dodatnim informacijama ili kontekstom.\n\nPritisnite Izaberi da biste nastavili. Dugme Izaberi nalazi se u sredini tastera za smer, a to je veliko, okruglo dugme na vrhu daljinskog upravljača.</string>
   <string name="tv_training_remote_step_title">Korišćenje daljinskog</string>
   <string name="tv_training_remote_step_summary">Krećite se ekranom pomoću okruglog dugmeta za smer u vrhu daljinskog upravljača. Da biste izabrali, pritisnite sredinu dugmeta za smer u vrhu daljinskog upravljača.\n\nU drugom redu na levoj strani nalazi se dugme Nazad. Na desnoj strani nalazi se glasovno dugme za Pomoćnik.\n\nU trećem redu na levoj strani nalazi se dugme Početak. Na desnoj strani je dugme za prekid zvuka.\n\nU četvrtom redu na levoj strani nalazi se prečica za YouTube. Na desnoj strani je prečica za Netflix.\n\nU poslednjem redu nalaze se dva mala dugmeta. Levo dugme je dugme za uključivanje. Desno dugme otvara meni za unos na TV-u.\n\nDugmad za jačinu zvuka nalaze se sa desne strane daljinskog upravljača.\n\nPritisnite dugme za izbor da biste nastavili.</string>
-  <string name="tv_training_shortcut_step_title">Prečica za SandFly</string>
-  <string name="tv_training_shortcut_step_summary">Da biste pristupili prečici za SandFly, istovremeno pritisnite dugmad za nadole i Nazad i zadržite ih 3 sekunde. Ovo će uključiti ili isključiti SandFly.\n\nOvoj prečici možete da pristupite i u okviru TV podešavanja.\n\nPritisnite dugme za izbor da biste nastavili.</string>
-  <string name="new_feature_in_sandfly_title">Nove funkcije u SandFly-u</string>
+  <string name="tv_training_shortcut_step_title">Prečica za Access Tech Screen Reader</string>
+  <string name="tv_training_shortcut_step_summary">Da biste pristupili prečici za Access Tech Screen Reader, istovremeno pritisnite dugmad za nadole i Nazad i zadržite ih 3 sekunde. Ovo će uključiti ili isključiti Access Tech Screen Reader.\n\nOvoj prečici možete da pristupite i u okviru TV podešavanja.\n\nPritisnite dugme za izbor da biste nastavili.</string>
+  <string name="new_feature_in_sandfly_title">Nove funkcije u Access Tech Screen Reader-u</string>
   <string name="exit_tutorial_title">Završili ste pregled?</string>
-  <string name="exit_tutorial_content">Uvek možete da se vratite u ovaj vodič u podešavanjima SandFly-a.</string>
-  <string name="exit_onboarding_content">Uvek možete da se vratite u podešavanja SandFly-a i pregledate nove funkcije.</string>
+  <string name="exit_tutorial_content">Uvek možete da se vratite u ovaj vodič u podešavanjima Access Tech Screen Reader-a.</string>
+  <string name="exit_onboarding_content">Uvek možete da se vratite u podešavanja Access Tech Screen Reader-a i pregledate nove funkcije.</string>
   <string name="keep_reviewing_tutorial_button">Nastavi sa pregledom</string>
-  <string name="welcome_to_updated_sandfly_title">Dobro došli u ažurirani SandFly</string>
+  <string name="welcome_to_updated_sandfly_title">Dobro došli u ažurirani Access Tech Screen Reader</string>
   <string name="navigation_heading">Navigacija</string>
   <string name="setting_selector_heading">Kontrole čitanja</string>
   <string name="new_shortcut_gesture_pause_or_play_media_text">Da biste pauzirali ili puštali medije u aplikaciji za video ili muziku, dvaput dodirnite pomoću 2 prsta. Isprobajte.</string>
   <string name="new_shortcut_gesture_pause_or_play_media_subtext">U drugim aplikacijama možete da koristite ovaj pokret za javljanje na telefonski poziv ili prekidanje veze. Neke aplikacije možda ne podržavaju ovaj pokret.</string>
   <string name="new_shortcut_gesture_pause_media_announcement">Mediji su pauzirani ili se reprodukuju. Obično se na ovaj način pauzira ili reprodukuje aktuelni video ili muzika. Prevucite nadesno da biste nastavili.</string>
-  <string name="new_shortcut_gesture_stop_speech_text">Da biste SandFly-u privremeno onemogućili da priča, dodirnite pomoću 2 prsta.</string>
-  <string name="new_shortcut_gesture_stop_speech_announcement">Govor SandFly-a je zaustavljen. Obično se ovako zaustavlja izgovor aktuelne fraze u SandFly-u. Prevucite nadesno da biste nastavili.</string>
+  <string name="new_shortcut_gesture_stop_speech_text">Da biste Access Tech Screen Reader-u privremeno onemogućili da priča, dodirnite pomoću 2 prsta.</string>
+  <string name="new_shortcut_gesture_stop_speech_announcement">Govor Access Tech Screen Reader-a je zaustavljen. Obično se ovako zaustavlja izgovor aktuelne fraze u Access Tech Screen Reader-u. Prevucite nadesno da biste nastavili.</string>
   <string name="new_shortcut_gesture_copy_text_text">Da biste kopirali tekst, dvaput dodirnite pomoću 3 prsta.</string>
   <string name="new_shortcut_gesture_copy_text_announcement">Tekst je kopiran. Ovo će obično kopirati tekst koji ste izabrali. Prevucite nadesno da biste nastavili.</string>
   <string name="new_shortcut_gesture_paste_text_text">Da biste nalepili tekst, triput dodirnite pomoću 3 prsta.</string>
@@ -879,27 +879,27 @@
   <string name="new_shortcut_gesture_selection_mode_text">Da biste pokrenuli ili zaustavili režim izbora teksta, dvaput dodirnite i zadržite pomoću 2 prsta.</string>
   <string name="new_shortcut_gesture_selection_mode_on_announcement">Režim izbora je uključen ili isključen. Obično se na ovaj način pokreće ili zaustavlja režim izbora teksta kada se nalazite u polju za unos. Prevucite nadesno da biste nastavili.</string>
   <string name="new_shortcut_gesture_reading_menu_text">Da biste koristili kontrole čitanja, prevucite nalevo ili nadesno pomoću tri prsta. Možete i da prevučete nagore ili nadole pomoću tri prsta.</string>
-  <string name="new_shortcut_gesture_note">Napomena: Prilagodili ste neke pokrete, pa ove informacije možda nisu tačne. Da biste pregledali pokrete, idite u Podešavanja SandFly-a.</string>
-  <string name="welcome_to_android11_text">Dodali smo nove pokrete da bi SandFly bio brži i lakši za upotrebu.\n\nNa ovom ekranu možete da ih isprobate. Uvek možete da pregledate ove informacije u podešavanjima SandFly-a.</string>
-  <string name="new_gesture_notification_title">Novi pokreti u SandFly-u</string>
-  <string name="new_gesture_notification_content">Dodirnite da biste saznali kako da brže koristite SandFly pomoću novih pokreta.</string>
+  <string name="new_shortcut_gesture_note">Napomena: Prilagodili ste neke pokrete, pa ove informacije možda nisu tačne. Da biste pregledali pokrete, idite u Podešavanja Access Tech Screen Reader-a.</string>
+  <string name="welcome_to_android11_text">Dodali smo nove pokrete da bi Access Tech Screen Reader bio brži i lakši za upotrebu.\n\nNa ovom ekranu možete da ih isprobate. Uvek možete da pregledate ove informacije u podešavanjima Access Tech Screen Reader-a.</string>
+  <string name="new_gesture_notification_title">Novi pokreti u Access Tech Screen Reader-u</string>
+  <string name="new_gesture_notification_content">Dodirnite da biste saznali kako da brže koristite Access Tech Screen Reader pomoću novih pokreta.</string>
   <string name="dump_node_tree_description">Stablo sa čvorovima je odštampano u evidenciju.</string>
   <string name="report_gesture_description">Evo nekih pokreta koje ste nedavno obavili. Prijavite pokret koji je netačan i šta se očekuje.</string>
-  <string name="update_welcome_sandfly_16.1">Ovo ažuriranje SandFly-a donosi podršku na više jezika za „Opiši ekran“ i druga poboljšanja kvaliteta koja olakšavaju korišćenje SandFly-a.\n\nViše o ovim promenama možete da saznate na sledećih nekoliko ekrana.\n\nOve informacije možete kasnije da pregledate ako otvorite Podešavanja SandFly-a &gt; Nove funkcije u SandFly-u.</string>
-  <string name="update_welcome_sandfly_16.1_tts">Ovo ažuriranje SandFly-a donosi podršku na više jezika za „Opiši ekran“ i druga poboljšanja kvaliteta koja olakšavaju korišćenje SandFly-a.\n\nViše o ovim promenama možete da saznate na sledećih nekoliko ekrana.\n\nOve informacije možete kasnije da pregledate ako otvorite Podešavanja SandFly-a, pa Nove funkcije u SandFly-u.</string>
+  <string name="update_welcome_sandfly_16.1">Ovo ažuriranje Access Tech Screen Reader-a donosi podršku na više jezika za „Opiši ekran“ i druga poboljšanja kvaliteta koja olakšavaju korišćenje Access Tech Screen Reader-a.\n\nViše o ovim promenama možete da saznate na sledećih nekoliko ekrana.\n\nOve informacije možete kasnije da pregledate ako otvorite Podešavanja Access Tech Screen Reader-a &gt; Nove funkcije u Access Tech Screen Reader-u.</string>
+  <string name="update_welcome_sandfly_16.1_tts">Ovo ažuriranje Access Tech Screen Reader-a donosi podršku na više jezika za „Opiši ekran“ i druga poboljšanja kvaliteta koja olakšavaju korišćenje Access Tech Screen Reader-a.\n\nViše o ovim promenama možete da saznate na sledećih nekoliko ekrana.\n\nOve informacije možete kasnije da pregledate ako otvorite Podešavanja Access Tech Screen Reader-a, pa Nove funkcije u Access Tech Screen Reader-u.</string>
   <string name="shortcut_for_dictation_title">Prečica za unos teksta glasom</string>
   <string name="shortcut_for_dictation_content">Dok koristite Gboard, sada možete da pokrenete ili zaustavite unos teksta glasom pomoću dvostrukog dodira sa dva prsta.
 &lt;br&gt;
 &lt;br&gt;Uverite se da imate najnoviju verziju &lt;a href=\"https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin\"&gt;Gboard-a sa Google Play-a&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_content_without_google_play">Kada je Gboard na ekranu, možete da pokrenete i zaustavite glasovno diktiranje koristeći dvostruki dodir sa dva prsta.</string>
   <string name="announcing_text_formatting_title">Saopštenja o formatiranju teksta</string>
-  <string name="announcing_text_formatting_header">SandFly sada može da saopštava promene u formatiranju teksta, poput podebljanog teksta, kurziva i boje teksta. Da biste započeli:</string>
-  <string name="announcing_text_formatting_option1">Fokusirajte stavku sa formatiranjem, otvorite SandFly meni i izaberite Opiši formatiranje teksta ili</string>
+  <string name="announcing_text_formatting_header">Access Tech Screen Reader sada može da saopštava promene u formatiranju teksta, poput podebljanog teksta, kurziva i boje teksta. Da biste započeli:</string>
+  <string name="announcing_text_formatting_option1">Fokusirajte stavku sa formatiranjem, otvorite Access Tech Screen Reader meni i izaberite Opiši formatiranje teksta ili</string>
   <string name="announcing_text_formatting_option2">Dodajte kontrolu čitanja za formatiranje teksta koja će uključivati ili isključivati saopštenje o promenama formatiranja.</string>
   <string name="announcing_text_formatting_middle">Kada budete spremni da isprobate, evo primera formatiranog teksta:</string>
   <string name="announcing_text_formatting_tail">Ako želite da promenite način na koji se najavljuje formatirani tekst, idite na %1$s.</string>
-  <string name="text_formatting_options_settings_path">Podešavanja SandFly-a &gt; Obim govora &gt; Opcije formatiranja teksta</string>
-  <string name="text_formatting_options_settings_path_tts">Podešavanja SandFly-a, pa Obim govora, pa Opcije formatiranja teksta</string>
+  <string name="text_formatting_options_settings_path">Podešavanja Access Tech Screen Reader-a &gt; Obim govora &gt; Opcije formatiranja teksta</string>
+  <string name="text_formatting_options_settings_path_tts">Podešavanja Access Tech Screen Reader-a, pa Obim govora, pa Opcije formatiranja teksta</string>
   <string name="announcing_text_formatiing_sample">Ovaj tekst je &lt;b&gt;podebljan&lt;/b&gt;, kao uzvik glasan,
 &lt;br&gt;a ovaj &lt;u&gt;podvučen&lt;/u&gt;, šapat to je krasan.&lt;br&gt;
 &lt;br&gt;&lt;span style=\"background-color:#f08080;\"&gt;Ruže su crvene&lt;/span&gt;, lepotice prave,
@@ -910,30 +910,30 @@
 &lt;br&gt;
 &lt;br&gt;Na sve strane boje živopisne stoje,
 &lt;br&gt;od &lt;font color=\"#db372d\"&gt;jarko crvene&lt;/font&gt; do &lt;font color=\"#128937\"&gt;smaragdno zelene&lt;/font&gt;.</string>
-  <string name="update_welcome_sandfly_16.2">Ovo ažuriranje SandFly-a uvodi novi poboljšani raspored tastera za fizičke tastature, podršku za obaveštenja o formatiranju teksta i redizajnirani raspored podešavanja, kao i druga poboljšanja koja olakšavaju korišćenje SandFly-a.\n\nViše o ovim promenama možete da saznate na sledećih nekoliko ekrana.\n\nOve informacije možete kasnije da pregledate u delu Podešavanja SandFly-a &gt; Nove funkcije u SandFly-u.</string>
-  <string name="update_welcome_sandfly_16.2_tts">Ovo ažuriranje SandFly-a uvodi novi poboljšani raspored tastera za fizičke tastature, podršku za obaveštenja o formatiranju teksta i redizajnirani raspored podešavanja, kao i druga poboljšanja koja olakšavaju korišćenje SandFly-a.\n\nViše o ovim promenama možete da saznate na sledećih nekoliko ekrana.\n\nOve informacije možete kasnije da pregledate u delu Podešavanja SandFly-a, pa Nove funkcije u SandFly-u.</string>
+  <string name="update_welcome_sandfly_16.2">Ovo ažuriranje Access Tech Screen Reader-a uvodi novi poboljšani raspored tastera za fizičke tastature, podršku za obaveštenja o formatiranju teksta i redizajnirani raspored podešavanja, kao i druga poboljšanja koja olakšavaju korišćenje Access Tech Screen Reader-a.\n\nViše o ovim promenama možete da saznate na sledećih nekoliko ekrana.\n\nOve informacije možete kasnije da pregledate u delu Podešavanja Access Tech Screen Reader-a &gt; Nove funkcije u Access Tech Screen Reader-u.</string>
+  <string name="update_welcome_sandfly_16.2_tts">Ovo ažuriranje Access Tech Screen Reader-a uvodi novi poboljšani raspored tastera za fizičke tastature, podršku za obaveštenja o formatiranju teksta i redizajnirani raspored podešavanja, kao i druga poboljšanja koja olakšavaju korišćenje Access Tech Screen Reader-a.\n\nViše o ovim promenama možete da saznate na sledećih nekoliko ekrana.\n\nOve informacije možete kasnije da pregledate u delu Podešavanja Access Tech Screen Reader-a, pa Nove funkcije u Access Tech Screen Reader-u.</string>
   <string name="new_settings_layout_title">Novi raspored podešavanja</string>
   <string name="new_settings_layout_text">Grupe podešavanja su ažurirane da biste lakše pronalazili funkcije. Dostupne su i nove kategorije podešavanja, kao što su podešavanja tastature.</string>
   <string name="split_tap_everywhere_title">Podeljeni dodir svuda</string>
   <string name="split_tap_everywhere_text">Sada možete da koristite podeljeni dodir svuda da biste aktivirali stavke, čak i van tastature. Da biste ga koristili, istražite ekran jednim prstom, pa bez podizanja prvog prsta dodirnite ekran drugim prstom da biste aktivirali stavku koja je trenutno u fokusu.</string>
   <string name="keyboard_enhanced_keymap_title">Tastatura: poboljšani raspored tastera</string>
-  <string name="keyboard_enhanced_keymap_text">SandFly sada ima „Poboljšanu mapu tastature“ za fizičke tastature, koja sadrži niz novih komandi i prečica. Ovo poboljšanje uključuje „režim pregledanja“ za efikasniju navigaciju vebom, pojednostavljenu navigaciju i interakciju za SandFly korisnike koji se oslanjaju na fizičke tastature. Možete da pređete na „Poboljšanu mapu tastature“ u <xliff:g id="settings_path">%1$s</xliff:g>.\n\nAko koristite Brajev ekran, možete da koristite i nove prečice u režimu pretraživanja da biste prelazili kroz sadržaj direktno sa vašeg Brajevog ekrana. Neke prečice Brajevog ekrana su promenjene da bi se prilagodile ovoj promeni. Možete videti listu svih prečica Brajevog ekrana u <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
-  <string name="keyboard_shortcuts_link">Podešavanja SandFly-a &gt; Tasterske prečice</string>
-  <string name="keyboard_shortcuts_link_tts">Podešavanja SandFly-a, pa Tasterske prečice</string>
+  <string name="keyboard_enhanced_keymap_text">Access Tech Screen Reader sada ima „Poboljšanu mapu tastature“ za fizičke tastature, koja sadrži niz novih komandi i prečica. Ovo poboljšanje uključuje „režim pregledanja“ za efikasniju navigaciju vebom, pojednostavljenu navigaciju i interakciju za Access Tech Screen Reader korisnike koji se oslanjaju na fizičke tastature. Možete da pređete na „Poboljšanu mapu tastature“ u <xliff:g id="settings_path">%1$s</xliff:g>.\n\nAko koristite Brajev ekran, možete da koristite i nove prečice u režimu pretraživanja da biste prelazili kroz sadržaj direktno sa vašeg Brajevog ekrana. Neke prečice Brajevog ekrana su promenjene da bi se prilagodile ovoj promeni. Možete videti listu svih prečica Brajevog ekrana u <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
+  <string name="keyboard_shortcuts_link">Podešavanja Access Tech Screen Reader-a &gt; Tasterske prečice</string>
+  <string name="keyboard_shortcuts_link_tts">Podešavanja Access Tech Screen Reader-a, pa Tasterske prečice</string>
   <string name="braille_display_settings_link">Podešavanja Brajevog ekrana</string>
   <string name="keyboard_smart_browse_mode_title">Tastatura: Pametni režim pregledanja</string>
-  <string name="keyboard_smart_browse_mode_text">Pametni režim pregledanja SandFly-a isključuje režim pregledanja u polju za izmenu da biste lakše kucali pomoću fizičke tastature kada pregledate veb. Zatim ga ponovo uključuje kada na vebu pređete na polje koje nije za izmenu da biste mogli efikasno da nastavite sa pregledanjem. Pametni režim pregledanja možete da uključite ili isključite u delu <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_smart_browse_mode_text">Pametni režim pregledanja Access Tech Screen Reader-a isključuje režim pregledanja u polju za izmenu da biste lakše kucali pomoću fizičke tastature kada pregledate veb. Zatim ga ponovo uključuje kada na vebu pređete na polje koje nije za izmenu da biste mogli efikasno da nastavite sa pregledanjem. Pametni režim pregledanja možete da uključite ili isključite u delu <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <string name="keyboard_tutorial_title">Vodič za tastaturu</string>
-  <string name="keyboard_tutorial_text">SandFly sada obuhvata vodič za tastaturu koji je osmišljen da vam pomogne da naučite tasterske prečice i komande za poboljšani raspored tastera kada koristite fizičku tastaturu. Da biste pristupili vodiču, idite u: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_tutorial_text">Access Tech Screen Reader sada obuhvata vodič za tastaturu koji je osmišljen da vam pomogne da naučite tasterske prečice i komande za poboljšani raspored tastera kada koristite fizičku tastaturu. Da biste pristupili vodiču, idite u: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <string name="tutorial_entry_point_title">Vodič</string>
-  <string name="welcome_to_sandfly_title">Dobro došli u SandFly</string>
-  <string name="sandfly_is_on">SandFly je uključen</string>
-  <string name="sandfly_turn_off_description">SandFly čita sadržaj sa ekrana naglas i menja kako kretanje uređajem funkcioniše. Da biste ga isključili, dodirnite Isključi SandFly dva puta.</string>
-  <string name="turn_off_sandfly">Isključi SandFly</string>
+  <string name="welcome_to_sandfly_title">Dobro došli u Access Tech Screen Reader</string>
+  <string name="sandfly_is_on">Access Tech Screen Reader je uključen</string>
+  <string name="sandfly_turn_off_description">Access Tech Screen Reader čita sadržaj sa ekrana naglas i menja kako kretanje uređajem funkcioniše. Da biste ga isključili, dodirnite Isključi Access Tech Screen Reader dva puta.</string>
+  <string name="turn_off_sandfly">Isključi Access Tech Screen Reader</string>
   <string name="tap_again_to_turn_off">Ponovo dodirnite da biste isključili</string>
-  <string name="sandfly_turn_off_description_pointer_and_touch">SandFly čita sadržaj sa ekrana naglas i menja način na koji funkcioniše kretanje uređajem. Da biste ga isključili, izaberite Isključi SandFly ili ga dodirnite 2 puta.</string>
-  <string name="welcome_to_sandfly_text">SandFly vam daje govorne povratne informacije da biste mogli da koristite uređaj bez gledanja u ekran. SandFly može da bude koristan za osobe koje ne mogu dobro da vide ekran. \n\nAko želite da brzo uključite ili isključite SandFly pomoću tastera za jačinu zvuka, možete da podesite prečicu u Podešavanjima SandFly-a &gt; Prečica za SandFly.\n\nKada je SandFly uključen, fokusirana stavka na ekranu se izgovara naglas.\n\nPrevlačenjem udesno prelazite na sledeću stavku, a prevlačenjem ulevo na prethodnu.\n\nPrevucite udesno da biste pronašli sledeće dugme.</string>
-  <string name="welcome_to_sandfly_text_tts">SandFly vam daje govorne povratne informacije da biste mogli da koristite uređaj bez gledanja u ekran. SandFly može da bude koristan za osobe koje ne mogu dobro da vide ekran. \n\nAko želite brzo da uključite ili isključite SandFly pomoću tastera za jačinu zvuka, možete da podesite prečicu u delu Podešavanja SandFly-a, pa Prečica za SandFly.\n\nKada je SandFly uključen, fokusirana stavka na ekranu se izgovara naglas.\n\nPrevlačenjem udesno prelazite na sledeću stavku, a prevlačenjem ulevo na prethodnu.\n\nPrevucite udesno da biste pronašli sledeće dugme.</string>
+  <string name="sandfly_turn_off_description_pointer_and_touch">Access Tech Screen Reader čita sadržaj sa ekrana naglas i menja način na koji funkcioniše kretanje uređajem. Da biste ga isključili, izaberite Isključi Access Tech Screen Reader ili ga dodirnite 2 puta.</string>
+  <string name="welcome_to_sandfly_text">Access Tech Screen Reader vam daje govorne povratne informacije da biste mogli da koristite uređaj bez gledanja u ekran. Access Tech Screen Reader može da bude koristan za osobe koje ne mogu dobro da vide ekran. \n\nAko želite da brzo uključite ili isključite Access Tech Screen Reader pomoću tastera za jačinu zvuka, možete da podesite prečicu u Podešavanjima Access Tech Screen Reader-a &gt; Prečica za Access Tech Screen Reader.\n\nKada je Access Tech Screen Reader uključen, fokusirana stavka na ekranu se izgovara naglas.\n\nPrevlačenjem udesno prelazite na sledeću stavku, a prevlačenjem ulevo na prethodnu.\n\nPrevucite udesno da biste pronašli sledeće dugme.</string>
+  <string name="welcome_to_sandfly_text_tts">Access Tech Screen Reader vam daje govorne povratne informacije da biste mogli da koristite uređaj bez gledanja u ekran. Access Tech Screen Reader može da bude koristan za osobe koje ne mogu dobro da vide ekran. \n\nAko želite brzo da uključite ili isključite Access Tech Screen Reader pomoću tastera za jačinu zvuka, možete da podesite prečicu u delu Podešavanja Access Tech Screen Reader-a, pa Prečica za Access Tech Screen Reader.\n\nKada je Access Tech Screen Reader uključen, fokusirana stavka na ekranu se izgovara naglas.\n\nPrevlačenjem udesno prelazite na sledeću stavku, a prevlačenjem ulevo na prethodnu.\n\nPrevucite udesno da biste pronašli sledeće dugme.</string>
   <string name="welcome_to_sandfly_page_idle_announcement">Prevucite udesno da biste pronašli sledeće dugme</string>
   <string name="explore_by_touch_title">Prevucite prstom da biste istražili</string>
   <string name="explore_by_touch_text">Možete i da fokusirate stavku prevlačenjem prsta preko ekrana.\n\nProbajte tako što ćete dodirnuti ekran i prevlačiti ka donjem levom uglu dok ne pronađete dugme Dalje.</string>
@@ -942,7 +942,7 @@
   <string name="scrolling_item_text">Pokušajte da skrolujete prevlačeći nagore ili nadole pomoću 2 prsta</string>
   <string name="scrolling_text_completed">Odlično! Skrolovali ste do dna ekrana.\n\nPrevucite udesno da biste pronašli sledeće dugme.</string>
   <string name="system_gestures_title">Dodajte jedan prst sistemskim pokretima</string>
-  <string name="system_gestures_text">To znači da kada koristite SandFly, možete da odete na početni ekran prevlačenjem nagore od dna pomoću 2 prsta umesto jednog.\n\nIsprobavanje ovih pokreta će zatvoriti vodič. Možda bi prvo trebalo da dovršite vodič.</string>
+  <string name="system_gestures_text">To znači da kada koristite Access Tech Screen Reader, možete da odete na početni ekran prevlačenjem nagore od dna pomoću 2 prsta umesto jednog.\n\nIsprobavanje ovih pokreta će zatvoriti vodič. Možda bi prvo trebalo da dovršite vodič.</string>
   <string name="system_gestures_home_text">Da biste otišli na početni ekran, prevucite nagore od dna ekrana pomoću 2 prsta.</string>
   <string name="system_gestures_overview_screen_text">Da biste otišli na nedavne aplikacije, prevucite nagore od dna ekrana pomoću 2 prsta i zadržite. Zatim otpustite. Tako ćete otići na ekran Pregled.</string>
   <string name="system_gestures_back_text">Da biste se vratili nazad, prevucite od leve ili desne ivice prema sredini ekrana pomoću 2 prsta.</string>
@@ -950,18 +950,18 @@
   <string name="system_gestures_open_notifications_text_for_3_button_navigation">Da biste otvorili obaveštenja, prevucite nadole od vrha ekrana pomoću 2 prsta. Zatim možete da zatvorite obaveštenja ponovnim prevlačenjem nagore pomoću 2 prsta.\n\nIsprobajte.</string>
   <string name="system_gestures_accessibility_shortcut_text">Da biste otvorili prečicu za pristupačnost, prevucite nagore od dna ekrana pomoću 3 prsta.</string>
   <string name="adjusting_volume_title">Prilagodite jačinu zvuka</string>
-  <string name="adjusting_volume_head">Jačina zvuka SandFly govora se zove jačina zvuka za pristupačnost. Prilagođava se odvojeno od jačine zvuka medija.\n\nDa biste prilagodili jačinu zvuka za pristupačnost:</string>
+  <string name="adjusting_volume_head">Jačina zvuka Access Tech Screen Reader govora se zove jačina zvuka za pristupačnost. Prilagođava se odvojeno od jačine zvuka medija.\n\nDa biste prilagodili jačinu zvuka za pristupačnost:</string>
   <string name="adjusting_volume_first_instruction">Držite jedan prst na ekranu</string>
   <string name="adjusting_volume_second_instruction">Istovremeno pritiskajte dugme za pojačavanje ili smanjivanje zvuka na bočnoj strani uređaja</string>
   <string name="adjusting_volume_tail">Novu jačinu zvuka za pristupačnost ćete čuti posle nekoliko sekundi.\n\nProbajte da prilagodite jačinu zvuka za pristupačnost.</string>
   <string name="menus_title">Koristite menije i kontrole</string>
-  <string name="menus_sandfly_menu_text">SandFly meni obuhvata podešavanja i kontrole koji mogu često da vam trebaju.\n\nOtvorite SandFly meni odmah tako što ćete dodirnuti ekran pomoću 3 prsta.</string>
-  <string name="menus_sandfly_menu_text_pre_r">SandFly meni obuhvata podešavanja i kontrole koji često mogu da vam trebaju.\n\nOtvorite SandFly meni odmah prevlačenjem nadole, pa udesno.</string>
-  <string name="menus_selector_text">Ove prečice mogu da vam pomognu da brzo menjate podešavanja, poput prelaska sa znakova na reči u navigaciji ili menjanja brzine govora za SandFly.\n\nDa biste brzo menjali kontrole čitanja, prevucite ulevo ili udesno pomoću 3 prsta.\n\nMožete da prilagodite SandFly meni i kontrole čitanja kasnije u podešavanjima SandFly-a.</string>
-  <string name="menus_selector_text_pre_r">Ove prečice mogu da vam pomognu da brzo menjate podešavanja, poput prelaska sa znakova na reči u navigaciji ili menjanja brzine govora za SandFly.\n\nDa biste brzo menjali kontrole čitanja, prevucite nadole, pa ponovo nagore.\n\nMožete da prilagodite SandFly meni i kontrole čitanja kasnije u podešavanjima SandFly-a.</string>
+  <string name="menus_sandfly_menu_text">Access Tech Screen Reader meni obuhvata podešavanja i kontrole koji mogu često da vam trebaju.\n\nOtvorite Access Tech Screen Reader meni odmah tako što ćete dodirnuti ekran pomoću 3 prsta.</string>
+  <string name="menus_sandfly_menu_text_pre_r">Access Tech Screen Reader meni obuhvata podešavanja i kontrole koji često mogu da vam trebaju.\n\nOtvorite Access Tech Screen Reader meni odmah prevlačenjem nadole, pa udesno.</string>
+  <string name="menus_selector_text">Ove prečice mogu da vam pomognu da brzo menjate podešavanja, poput prelaska sa znakova na reči u navigaciji ili menjanja brzine govora za Access Tech Screen Reader.\n\nDa biste brzo menjali kontrole čitanja, prevucite ulevo ili udesno pomoću 3 prsta.\n\nMožete da prilagodite Access Tech Screen Reader meni i kontrole čitanja kasnije u podešavanjima Access Tech Screen Reader-a.</string>
+  <string name="menus_selector_text_pre_r">Ove prečice mogu da vam pomognu da brzo menjate podešavanja, poput prelaska sa znakova na reči u navigaciji ili menjanja brzine govora za Access Tech Screen Reader.\n\nDa biste brzo menjali kontrole čitanja, prevucite nadole, pa ponovo nagore.\n\nMožete da prilagodite Access Tech Screen Reader meni i kontrole čitanja kasnije u podešavanjima Access Tech Screen Reader-a.</string>
   <string name="all_set_title">Gotovo!</string>
-  <string name="all_set_text">Spremni ste da koristite SandFly.\n\nNastavite da se upoznajete sa drugim temama ili pregledajte ove informacije u bilo kom trenutku u podešavanjima SandFly-a.</string>
-  <string name="sandfly_tutorial_text">Prevucite udesno da biste izabrali temu. Za najbolji doživljaj, uključite SandFly pre nego što počnete.</string>
+  <string name="all_set_text">Spremni ste da koristite Access Tech Screen Reader.\n\nNastavite da se upoznajete sa drugim temama ili pregledajte ove informacije u bilo kom trenutku u podešavanjima Access Tech Screen Reader-a.</string>
+  <string name="sandfly_tutorial_text">Prevucite udesno da biste izabrali temu. Za najbolji doživljaj, uključite Access Tech Screen Reader pre nego što počnete.</string>
   <string name="basic_navigation_link_text">Osnovno kretanje</string>
   <string name="basic_navigation_link_subtext">Pomerajte se između stavki, skrolujte, koristite menije i drugo</string>
   <string name="text_editing_link_text">Menjanje teksta</string>
@@ -971,14 +971,14 @@
   <string name="image_description_link_text">Opisi slika</string>
   <string name="image_description_link_subtext">Pokušajte da dobijete opise za slike</string>
   <string name="voice_commands_link_text">Glasovne komande</string>
-  <string name="voice_commands_link_subtext">Kontrolišite SandFly glasom</string>
+  <string name="voice_commands_link_subtext">Kontrolišite Access Tech Screen Reader glasom</string>
   <string name="screen_search_link_text">Pronađi na ekranu</string>
   <string name="screen_search_link_subtext">Potražite određene stavke na ekranu</string>
   <string name="additional_tips_link_text">Svakodnevni zadaci</string>
   <string name="additional_tips_link_subtext">Saznajte kako da upućujete pozive, šaljete poruke i drugo</string>
   <string name="practice_gestures_link_text">Vežbanje pokreta</string>
   <string name="practice_gestures_link_subtext">Probajte različite pokrete da biste naučili odgovarajuće radnje</string>
-  <string name="choose_tutorial_title">Odaberite kako želite da komunicirate sa SandFly-om</string>
+  <string name="choose_tutorial_title">Odaberite kako želite da komunicirate sa Access Tech Screen Reader-om</string>
   <string name="touch_tutorial_button">Vodič za dodir</string>
   <string name="keyboard_tutorial_button">Vodič za tastaturu</string>
   <string name="using_text_boxes_title">Korišćenje okvira za tekst</string>
@@ -988,23 +988,23 @@
   <string name="typing_text_title">Unošenje teksta</string>
   <string name="basic_typing_text_text">Kada otvorite okvir za tekst, tastatura se otvara u dnu ekrana.</string>
   <string name="typing_text_text">Pomerajte prst po tastaturi. Kada čujete slovo koje želite da unesete, podignite prst.\n\nProbajte da aktivirate okvir za tekst u nastavku i unesite ime.</string>
-  <string name="typing_text_with_braille_keyboard_text">Možete da unosite tekst i pomoću tastature sa Brajevom azbukom. Pronađite je u podešavanjima SandFly-a.</string>
+  <string name="typing_text_with_braille_keyboard_text">Možete da unosite tekst i pomoću tastature sa Brajevom azbukom. Pronađite je u podešavanjima Access Tech Screen Reader-a.</string>
   <string name="other_ways_to_type_title">Drugi načini unosa teksta</string>
-  <string name="other_ways_to_type_text">Postoje i drugi načini za unos teksta u SandFly-u. Na primer, možete da koristite dvostruki dodir da biste uneli slovo.</string>
-  <string name="basic_other_ways_to_type_text">Postoje i drugi načini kucanja u SandFly-u. Na primer, slovo možete da unesete dvostrukim dodirom. To možete kasnije da promenite u Podešavanja SandFly-a &gt; Tastatura na ekranu &gt; Metod kucanja.</string>
-  <string name="basic_other_ways_to_type_text_tts">Postoje i drugi načini kucanja u SandFly-u. Na primer, slovo možete da unesete dvostrukim dodirom. To možete kasnije da promenite u podešavanjima SandFly-a, zatim Tastatura na ekranu, zatim Metod kucanja.</string>
+  <string name="other_ways_to_type_text">Postoje i drugi načini za unos teksta u Access Tech Screen Reader-u. Na primer, možete da koristite dvostruki dodir da biste uneli slovo.</string>
+  <string name="basic_other_ways_to_type_text">Postoje i drugi načini kucanja u Access Tech Screen Reader-u. Na primer, slovo možete da unesete dvostrukim dodirom. To možete kasnije da promenite u Podešavanja Access Tech Screen Reader-a &gt; Tastatura na ekranu &gt; Metod kucanja.</string>
+  <string name="basic_other_ways_to_type_text_tts">Postoje i drugi načini kucanja u Access Tech Screen Reader-u. Na primer, slovo možete da unesete dvostrukim dodirom. To možete kasnije da promenite u podešavanjima Access Tech Screen Reader-a, zatim Tastatura na ekranu, zatim Metod kucanja.</string>
   <string name="change_typing_preference_text">Promeni podešavanje unosa teksta</string>
   <string name="moving_cursor_title">Pomeranje kursora</string>
   <string name="moving_cursor_text">Kada aktivirate okvir za tekst, možete da pomerate kursor između slova prevlačenjem nagore ili nadole.\n\nProbajte to u okviru za tekst u nastavku.</string>
-  <string name="edit_box_text">Dobro došli u SandFly</string>
+  <string name="edit_box_text">Dobro došli u Access Tech Screen Reader</string>
   <string name="selecting_text_title">Biranje teksta</string>
   <string name="selecting_text_text">U okviru za tekst pomerite kursor na početak teksta koji želite da izaberete.\n\nDvaput dodirnite i zadržite pomoću 2 prsta da biste pokrenuli režim izbora. Zatim pomerite kursor na kraj teksta. Ponovo dvaput dodirnite i zadržite pomoću 2 prsta da biste zaustavili režim izbora.\n\nProbajte da izaberete reč Dobro došli u okviru za tekst u nastavku.</string>
-  <string name="selecting_text_text_pre_r">U okviru za tekst pomerite kursor na početak teksta koji želite da izaberete.\n\nPrevucite nadole, pa udesno, da biste otvorili SandFly meni. Dvaput dodirnite radnje, pa pokrenite režim izbora. Pomerite kursor na kraj teksta.\n\nPonovo otvorite SandFly meni, pa dvaput dodirnite radnje da biste zaustavili režim izbora.\n\nProbajte da izaberete reč Dobro došli u okviru za tekst u nastavku.</string>
+  <string name="selecting_text_text_pre_r">U okviru za tekst pomerite kursor na početak teksta koji želite da izaberete.\n\nPrevucite nadole, pa udesno, da biste otvorili Access Tech Screen Reader meni. Dvaput dodirnite radnje, pa pokrenite režim izbora. Pomerite kursor na kraj teksta.\n\nPonovo otvorite Access Tech Screen Reader meni, pa dvaput dodirnite radnje da biste zaustavili režim izbora.\n\nProbajte da izaberete reč Dobro došli u okviru za tekst u nastavku.</string>
   <string name="copy_cut_paste_title">Kopiranje, isecanje i nalepljivanje</string>
   <string name="copy_text">Kada izaberete tekst, kopirajte ga tako što ćete dvaput dodirnuti pomoću 3 prsta.\n\nProbajte da kopirate reč u okviru za tekst u nastavku.</string>
   <string name="cut_paste_text">Da biste isekli tekst, dvaput dodirnite i zadržite pomoću 3 prsta.\n\nDa biste nalepili tekst, triput dodirnite pomoću 3 prsta.\n\nProbajte da nalepite reč u okviru za tekst u nastavku.</string>
-  <string name="copy_text_pre_r">Kada izaberete tekst, možete da ga kopirate u SandFly meni. Prevucite nadole, pa udesno, da biste otvorili SandFly meni. Dvaput dodirnite radnje, pa kopirajte.\n\nProbajte da kopirate reč u okviru za tekst u nastavku.</string>
-  <string name="cut_paste_text_pre_r">Da biste isekli ili nalepili tekst, otvorite SandFly meni i dvaput dodirnite radnje.\n\nProbajte da nalepite reč koju ste kopirali u okviru za tekst u nastavku.</string>
+  <string name="copy_text_pre_r">Kada izaberete tekst, možete da ga kopirate u Access Tech Screen Reader meni. Prevucite nadole, pa udesno, da biste otvorili Access Tech Screen Reader meni. Dvaput dodirnite radnje, pa kopirajte.\n\nProbajte da kopirate reč u okviru za tekst u nastavku.</string>
+  <string name="cut_paste_text_pre_r">Da biste isekli ili nalepili tekst, otvorite Access Tech Screen Reader meni i dvaput dodirnite radnje.\n\nProbajte da nalepite reč koju ste kopirali u okviru za tekst u nastavku.</string>
   <string name="edit_box_hint_paste_text">Nalepite tekst ovde</string>
   <string name="typo_correction_title">Korektura</string>
   <string name="typo_correction_text">Možete da koristite korekturu da biste proverili pravopis ili gramatiku u okviru za tekst.\n\nDa biste to isprobali, postavite fokus na okvir za tekst u nastavku koji sadrži pravopisne greške. Zatim prevlačite udesno pomoću 3 prsta dok ne budete videli „Korektura“.</string>
@@ -1047,9 +1047,9 @@
   <string name="container_item_subtext_pre_r">Da biste prešli na sledeći kontejner, prevucite nadole</string>
   <string name="container_item_exit_subtext_pre_r">Da biste izašli iz ovog kontejnera, prevucite nadole</string>
   <string name="voice_commands_title">Glasovne komande</string>
-  <string name="voice_commands_text">Možete da koristite glas da biste brzo kontrolisali SandFly.\n\nNa primer, izgovorite komandu da biste promenili navigaciju, prešli na sledeći naslov, kopirali tekst i drugo.\n\nDa biste isprobali odmah, prevucite udesno, pa nagore.</string>
+  <string name="voice_commands_text">Možete da koristite glas da biste brzo kontrolisali Access Tech Screen Reader.\n\nNa primer, izgovorite komandu da biste promenili navigaciju, prešli na sledeći naslov, kopirali tekst i drugo.\n\nDa biste isprobali odmah, prevucite udesno, pa nagore.</string>
   <string name="using_screen_search_title">Korišćenje pretrage ekrana</string>
-  <string name="using_screen_search_text">Funkcija pretrage ekrana vam omogućava da tražite određeni sadržaj na ekranu.\n\nDa biste je isprobali, dodirnite ekran pomoću 3 prsta da biste otvorili SandFly meni, pa u njemu pronađite pretragu ekrana. Unesite ključnu reč, na primer „dalje“, da biste na ekranu pronašli stavke sa tim tekstom.\n\nPokušajte sada da potražite „dalje“ kako biste pronašli dugme Dalje.</string>
+  <string name="using_screen_search_text">Funkcija pretrage ekrana vam omogućava da tražite određeni sadržaj na ekranu.\n\nDa biste je isprobali, dodirnite ekran pomoću 3 prsta da biste otvorili Access Tech Screen Reader meni, pa u njemu pronađite pretragu ekrana. Unesite ključnu reč, na primer „dalje“, da biste na ekranu pronašli stavke sa tim tekstom.\n\nPokušajte sada da potražite „dalje“ kako biste pronašli dugme Dalje.</string>
   <string name="screen_search_navigation_title">Krećite se pomoću pretrage ekrana</string>
   <string name="screen_search_navigation_text">Kada izaberete rezultat, možete brzo da prelazite sa jednog rezultata pretrage na drugi u pretrazi ekrana.\n\nDa biste to uradili, koristite kontrole čitanja listanjem nalevo ili nadesno pomoću 3 prsta i pronađite stavku pod nazivom pretraga ekrana.\n\nHajde da isprobamo. U nastavku je lista od 3 dugmeta od kojih svako sadrži reč „radnja“. Potražite reč „radnja“ pomoću pretrage ekrana, pa se krećite koristeći pretragu ekrana da biste prelazili sa jednog na drugo dugme.</string>
   <string name="screen_search_action_button_1_text">Radnja 1</string>
@@ -1070,40 +1070,40 @@
   <string name="lookout_text">Lookout koristi kameru da bi dobio detalje o predmetima, slikama i tekstu u okolini.  Pomoću njega možete da čitate znakove, sortirate poštu i drugo.</string>
   <string name="lookout_tips">Lookout ima nekoliko režima u zavisnosti od zadatka koji pokušavate da obavite. Na primer, da biste skenirali stranicu teksta, izaberite režim za dokumente.</string>
   <string name="checking_notifications_title">Proverite obaveštenja</string>
-  <string name="checking_notifications_text_head">SandFly će vam reći kada dobijete novo obaveštenje.</string>
+  <string name="checking_notifications_text_head">Access Tech Screen Reader će vam reći kada dobijete novo obaveštenje.</string>
   <string name="checking_notifications_step_one">Prvo prevucite nadole pomoću 4 prsta da biste otvorili obaveštenje.</string>
   <string name="checking_notifications_step_two">Zatim prevucite ulevo ili udesno da biste se kretali u obaveštenju.</string>
   <string name="checking_notifications_text_tail">Da biste proverili za koje aplikacije su omogućena obaveštenja, idite u Podešavanja &gt; Obaveštenja.</string>
   <string name="checking_notifications_text_tail_tts">Da biste proverili za koje aplikacije su omogućena obaveštenja, otvorite Podešavanja, pa Obaveštenja.</string>
   <string name="checking_notifications_tips">Da biste proverili istoriju obaveštenja, prevucite nadole od vrha ekrana pomoću 2 prsta</string>
   <string name="image_description_playground_title">Pokušajte da dobijete opise slika</string>
-  <string name="image_description_playground_content_one">Kada fokusirate sliku, otvorite SandFly meni i izaberite Opiši sliku.\n\nU nastavku je jedna slika. Pokušajte da dobijete opis za nju.</string>
-  <string name="image_description_playground_content_two">Podešavanja opisa slika možete u bilo kom trenutku da promenite u Podešavanja SandFly-a &gt; Opisi slika i ekrana.</string>
-  <string name="image_description_playground_content_two_tts">Podešavanja opisa slika možete da promenite u bilo kom trenutku u podešavanjima SandFly-a, a zatim u odeljku „Opisi slika i ekrana“.</string>
-  <string name="image_description_sample_image_content_description">Primer slike; dodirnite pomoću 3 prsta da biste otvorili SandFly meni, pa izaberite Opiši sliku da biste čuli opis.</string>
+  <string name="image_description_playground_content_one">Kada fokusirate sliku, otvorite Access Tech Screen Reader meni i izaberite Opiši sliku.\n\nU nastavku je jedna slika. Pokušajte da dobijete opis za nju.</string>
+  <string name="image_description_playground_content_two">Podešavanja opisa slika možete u bilo kom trenutku da promenite u Podešavanja Access Tech Screen Reader-a &gt; Opisi slika i ekrana.</string>
+  <string name="image_description_playground_content_two_tts">Podešavanja opisa slika možete da promenite u bilo kom trenutku u podešavanjima Access Tech Screen Reader-a, a zatim u odeljku „Opisi slika i ekrana“.</string>
+  <string name="image_description_sample_image_content_description">Primer slike; dodirnite pomoću 3 prsta da biste otvorili Access Tech Screen Reader meni, pa izaberite Opiši sliku da biste čuli opis.</string>
   <string name="practice_gestures_title">Vežbanje pokreta</string>
   <string name="practice_keyboard_gestures_title">Vežbajte tasterske prečice</string>
   <string name="pref_gesture_set_key_title">Skup pokreta</string>
-  <string name="practice_gestures_text">Isprobajte bilo koji SandFly pokret na ovom ekranu da biste čuli odgovarajuću radnju.\n\nDodirnite ekran pomoću 2 prsta. Nastavite da vežbate tako što ćete dodirnuti ekran jednom, dvaput ili tri puta pomoću 1, 2, 3 ili 4 prsta.\n\nMožete i da dvaput dodirnete i zadržite pomoću 2, 3 ili 4 prsta.</string>
-  <string name="practice_gestures_text_pre_r">Isprobajte bilo koji SandFly pokret na ovom ekranu da biste čuli odgovarajuću radnju.\n\nIsprobajte bilo koji pokret pri kom dva prevlačenja formriraju pravi ugao. Na primer, prevucite nadole, pa udesno, bez podizanja prsta.</string>
-  <string name="practice_keyboard_gestures_text">Pritisnite taster ili kombinaciju tastera na fizičkoj tastaturi da biste čuli njihovu funkciju. Pritisnite Ctrl + W ili Escape da biste izašli.\n\nOvde možete da vežbate i SandFly pokrete.</string>
+  <string name="practice_gestures_text">Isprobajte bilo koji Access Tech Screen Reader pokret na ovom ekranu da biste čuli odgovarajuću radnju.\n\nDodirnite ekran pomoću 2 prsta. Nastavite da vežbate tako što ćete dodirnuti ekran jednom, dvaput ili tri puta pomoću 1, 2, 3 ili 4 prsta.\n\nMožete i da dvaput dodirnete i zadržite pomoću 2, 3 ili 4 prsta.</string>
+  <string name="practice_gestures_text_pre_r">Isprobajte bilo koji Access Tech Screen Reader pokret na ovom ekranu da biste čuli odgovarajuću radnju.\n\nIsprobajte bilo koji pokret pri kom dva prevlačenja formriraju pravi ugao. Na primer, prevucite nadole, pa udesno, bez podizanja prsta.</string>
+  <string name="practice_keyboard_gestures_text">Pritisnite taster ili kombinaciju tastera na fizičkoj tastaturi da biste čuli njihovu funkciju. Pritisnite Ctrl + W ili Escape da biste izašli.\n\nOvde možete da vežbate i Access Tech Screen Reader pokrete.</string>
   <string name="button_1">Dugme 1</string>
   <string name="button_2">Dugme 2</string>
   <string name="button_3">Dugme 3</string>
   <string name="button_4">Dugme 4</string>
   <string name="activated_view">Aktivirano: %1$s</string>
-  <string name="sandfly_inactive_title">SandFly je isključen</string>
-  <string name="sandfly_inactive_warning_message">Ovaj vodič najbolje radi kada je uključen SandFly. To možete da promenite u Podešavanjima.\n\nAko nastavite sa isključenom funkcijom SandFly, delovi vodiča možda neće raditi kao što je predviđeno.</string>
+  <string name="sandfly_inactive_title">Access Tech Screen Reader je isključen</string>
+  <string name="sandfly_inactive_warning_message">Ovaj vodič najbolje radi kada je uključen Access Tech Screen Reader. To možete da promenite u Podešavanjima.\n\nAko nastavite sa isključenom funkcijom Access Tech Screen Reader, delovi vodiča možda neće raditi kao što je predviđeno.</string>
   <string name="do_not_show_again_check_box">Ne prikazuj ovo ponovo</string>
   <string name="sandfly_inactive_warning_positive_button">Ipak nastavi</string>
   <string name="sandfly_inactive_go_to_settings_button">Otvori Podešavanja</string>
   <string name="sandfly_inactive_stay_in_tutorial_button">Ostani u vodiču</string>
   <string name="sandfly_inactive_exit_tutorial_button">Izađi iz vodiča</string>
   <string name="sandfly_inactive_not_now_button">Ne sada</string>
-  <string name="sandfly_inactive_message_practice_gestures">Da biste vežbali pokrete, prvo uključite SandFly</string>
-  <string name="sandfly_inactive_message_image_description">Da biste pokušali da dobijete opise slika, prvo uključite SandFly</string>
+  <string name="sandfly_inactive_message_practice_gestures">Da biste vežbali pokrete, prvo uključite Access Tech Screen Reader</string>
+  <string name="sandfly_inactive_message_image_description">Da biste pokušali da dobijete opise slika, prvo uključite Access Tech Screen Reader</string>
   <string name="sandfly_inactive_close_tutorial_button">Zatvori vodič</string>
-  <string name="wear_training_welcome_paragraph">Kada je SandFly uključen, fokusirana stavka na ekranu se izgovara naglas.\n\nPrevlačenjem udesno prelazite na sledeću stavku, a prevlačenjem ulevo na prethodnu.\n\nPrevucite udesno da biste pronašli sledeće dugme.</string>
+  <string name="wear_training_welcome_paragraph">Kada je Access Tech Screen Reader uključen, fokusirana stavka na ekranu se izgovara naglas.\n\nPrevlačenjem udesno prelazite na sledeću stavku, a prevlačenjem ulevo na prethodnu.\n\nPrevucite udesno da biste pronašli sledeće dugme.</string>
   <string name="wear_training_scroll_text" tools:ignore="PluralsCandidate">Prevlačite nagore ili nadole pomoću %1$d prsta.</string>
   <string name="wear_training_go_back_title">Idite nazad</string>
   <string name="wear_training_go_back_text" tools:ignore="PluralsCandidate">Kada želite da se vratite, koristite %1$d prsta da biste prevlačili udesno sa ivice ekrana.</string>
@@ -1113,7 +1113,7 @@
   <string name="wear_training_volume_up_text">Prevucite udesno, pa nagore</string>
   <string name="wear_training_volume_down_title">Smanjite zvuk</string>
   <string name="wear_training_volume_down_text">Prevucite udesno, pa nadole</string>
-  <string name="wear_training_open_sandfly_menu_title">Otvorite SandFly meni</string>
+  <string name="wear_training_open_sandfly_menu_title">Otvorite Access Tech Screen Reader meni</string>
   <string name="wear_training_open_sandfly_menu_text">Da biste otvorili podešavanja i kontrole koji su vam često potrebni, prevucite nadole, pa udesno</string>
   <string name="wear_training_typing_title">Unos teksta</string>
   <string name="wear_training_typing_text1">Da biste kucali pomoću tastature, pomerajte prst po njoj. Kada čujete slovo koje želite da unesete, podignite prst.</string>
@@ -1122,8 +1122,8 @@
   <string name="wear_training_typing_text4">Da biste zatvorili tastaturu i otkazali unos teksta, prevucite nadesno od leve ivice ekrana pomoću 2 prsta.</string>
   <string name="wear_training_typing_text5">Isprobajte ispod.</string>
   <string name="wear_training_typing_practice_button_content_description">Unos teksta pomoću tastature</string>
-  <string name="wear_training_end_tutorial_title">Spremni ste da počnete da koristite SandFly</string>
-  <string name="wear_new_feature_page_title">Dobro došli u ažurirani SandFly</string>
+  <string name="wear_training_end_tutorial_title">Spremni ste da počnete da koristite Access Tech Screen Reader</string>
+  <string name="wear_new_feature_page_title">Dobro došli u ažurirani Access Tech Screen Reader</string>
   <string name="wear_new_feature_page_content">Videćete ispravke grešaka i promene načina na koji se fokus premešta</string>
   <string name="wear_new_feature_page_button_content_description">Završi</string>
   <string name="watch_remote_intent_success_confirmation_text">Otvoreno je na telefonu</string>
@@ -1208,7 +1208,7 @@
   <string name="confirm_download_all_image_captioning_message">Čućete kratak opis kada fokusirate sliku ili ikonu u podržanim aplikacijama</string>
   <string name="confirm_download_checkbox_text">Ne prikazuj ovo ponovo</string>
   <string name="confirm_download_positive_button_text">Preuzmi</string>
-  <string name="confirm_download_negative_button_hint">SandFly i dalje može da opisuje tekst sa slika</string>
+  <string name="confirm_download_negative_button_hint">Access Tech Screen Reader i dalje može da opisuje tekst sa slika</string>
   <string name="downloading_icon_detection_hint">Preuzimaju se automatski opisi ikona</string>
   <string name="download_icon_detection_successful_hint">Opisi ikona su preuzeti</string>
   <string name="download_icon_detection_failed_hint">Preuzimanje automatskih opisa ikona nije uspelo</string>
@@ -1230,14 +1230,14 @@
   <string name="delete_icon_detection_dialog_title">Želite da izbrišete automatske opise ikona?</string>
   <string name="delete_image_description_dialog_title">Želite da izbrišete automatske opise slika?</string>
   <string name="delete_all_image_captioning_dialog_title">Želite da izbrišete automatske opise slika i ikona?</string>
-  <string name="delete_dialog_message">Da biste kasnije ponovo dobili opise, možete da preuzmete ovu funkciju iz podešavanja SandFly-a</string>
-  <string name="delete_all_dialog_message">Time se brišu automatski opisi ikona i slika.\n\nDa biste kasnije ponovo dobili opise, možete da preuzmete ove funkcije iz podešavanja SandFly-a.</string>
+  <string name="delete_dialog_message">Da biste kasnije ponovo dobili opise, možete da preuzmete ovu funkciju iz podešavanja Access Tech Screen Reader-a</string>
+  <string name="delete_all_dialog_message">Time se brišu automatski opisi ikona i slika.\n\nDa biste kasnije ponovo dobili opise, možete da preuzmete ove funkcije iz podešavanja Access Tech Screen Reader-a.</string>
   <string name="delete_dialog_positive_button_text">Izbriši</string>
   <string name="delete_dialog_negative_button_text">Otkaži</string>
   <string name="delete_icon_description_hint">Automatski opisi ikona su izbrisani</string>
   <string name="delete_image_description_hint">Automatski opisi slika su izbrisani</string>
   <string name="delete_all_image_captioning_hint">Automatski opisi slika i ikona su izbrisani</string>
-  <string name="gemini_enable_dialog_title">Koristite Gemini u SandFly-u</string>
+  <string name="gemini_enable_dialog_title">Koristite Gemini u Access Tech Screen Reader-u</string>
   <string name="gemini_disable_dialog_message">Razumevanje sadržaja ekrana uz Gemini</string>
   <string name="disable_gemini_dialog_subtext">Uključite da biste omogućili razumevanje sadržaja ekrana uz Gemini</string>
   <string name="gemini_error_message">Došlo je do greške. Probajte ponovo.</string>
@@ -1297,9 +1297,9 @@
   <string name="browse_mode_off_hint">Režim pregledanja je isključen</string>
   <string name="browse_mode_double_trigger_modifier">%1$s %1$s</string>
   <string name="title_smart_browse_mode">Pametni režim pregledanja</string>
-  <string name="summary_smart_browse_mode">Automatski uključuje ili isključuje režim pregledanja na osnovu stavke na kojoj se nalazite. Time se sinhronizuje fokus unosa sa fokusom SandFly-a.</string>
+  <string name="summary_smart_browse_mode">Automatski uključuje ili isključuje režim pregledanja na osnovu stavke na kojoj se nalazite. Time se sinhronizuje fokus unosa sa fokusom Access Tech Screen Reader-a.</string>
   <string name="typing_echo_change_visual_feedback">Eho fizičke tastature: %1$s</string>
-  <string name="sandfly_turn_off_title">Želite da isključite SandFly?</string>
+  <string name="sandfly_turn_off_title">Želite da isključite Access Tech Screen Reader?</string>
   <string name="sandfly_turn_off_button">Isključi</string>
   <string name="sandfly_keep_on_button">Ne isključuj</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
@@ -1313,7 +1313,7 @@
     <string name="summary_selector_switch_tts_engine">Prebacivanje između instaliranih govornih mašina</string>
     <string name="title_selector_voice_profile">Glasovni profil</string>
     <string name="title_pref_voice_profiles">Glasovni profili</string>
-    <string name="voice_profile_default">Podrazumevano za SandFly</string>
+    <string name="voice_profile_default">Podrazumevano za Access Tech Screen Reader</string>
     <string name="voice_profile_in_use">U upotrebi: <xliff:g id="name" example="Reading">%1$s</xliff:g></string>
     <string name="spoken_language_unavailable_with_profile">Govorni jezik je nedostupan dok se koristi glasovni profil</string>
     <string name="speech_engine_unavailable_with_profile">Govorni mehanizam nije dostupan dok koristite glasovni profil</string>
@@ -1358,10 +1358,10 @@
     </string-array>
     <string name="title_pref_speak_in_phrases">Šalji dugačak tekst rečenicu po rečenicu</string>
     <string name="summary_pref_speak_in_phrases">Za govorne mehanizme koji se sporo zaustavljaju, kao što je Gryphon, da prevlačenje odmah zaustavi dug tekst. Mnogi mehanizmi prave dužu pauzu između rečenica poslatih zasebno, pa ovo ostavite isključeno ako se vaš mehanizam brzo zaustavlja.</string>
-    <string name="battery_optimization_notification_title">Optimizacija baterije može da zaustavi SandFly</string>
-    <string name="battery_optimization_notification_text">Na ovom telefonu ušteda baterije može da zaustavi SandFly kada se ekran isključi, pa SandFly ćuti dok se ponovo ne pokrene. Dodirnite da biste otvorili optimizaciju baterije, izaberite Sve aplikacije, pronađite SandFly i izaberite Ne optimizuj.</string>
+    <string name="battery_optimization_notification_title">Optimizacija baterije može da zaustavi Access Tech Screen Reader</string>
+    <string name="battery_optimization_notification_text">Na ovom telefonu ušteda baterije može da zaustavi Access Tech Screen Reader kada se ekran isključi, pa Access Tech Screen Reader ćuti dok se ponovo ne pokrene. Dodirnite da biste otvorili optimizaciju baterije, izaberite Sve aplikacije, pronađite Access Tech Screen Reader i izaberite Ne optimizuj.</string>
     <string name="title_pref_mute_speech_while_recording">Tiho tokom snimanja</string>
-    <string name="summary_pref_mute_speech_while_recording">Dok aplikacija snima bez priključenih slušalica, SandFly govori samo kao odgovor na vaše pokrete, tastere i kucanje, i ostaje tih za stvari kao što su obaveštenja, tako da se ne snimaju.</string>
+    <string name="summary_pref_mute_speech_while_recording">Dok aplikacija snima bez priključenih slušalica, Access Tech Screen Reader govori samo kao odgovor na vaše pokrete, tastere i kucanje, i ostaje tih za stvari kao što su obaveštenja, tako da se ne snimaju.</string>
     <string name="title_pref_switch_languages">Automatski menjaj jezik</string>
     <string name="title_pref_switch_dialects">Automatski menjaj dijalekt</string>
     <string name="category_collapsed">Skupljeni odeljak</string>
@@ -1372,7 +1372,7 @@
     <string name="template_battery_level_unknown">Nivo baterije nepoznat</string>
     <string name="value_charger_connected">Punjač je povezan</string>
     <string name="title_pref_screen_announcements">Uključivanje i isključivanje ekrana</string>
-    <string name="summary_pref_screen_announcements">Odaberite šta SandFly kaže kada se ekran isključi ili uključi i kada je telefon otključan</string>
+    <string name="summary_pref_screen_announcements">Odaberite šta Access Tech Screen Reader kaže kada se ekran isključi ili uključi i kada je telefon otključan</string>
     <string name="title_pref_screen_announcements_over_media">Izgovori tokom reprodukcije medija</string>
     <string name="title_screen_announcements_screen_off">Kada se ekran isključi</string>
     <string name="title_screen_announcements_screen_on">Kada se ekran uključi</string>
@@ -1389,24 +1389,24 @@
     <string name="title_pref_navigation">Navigacija</string>
     <string name="title_pref_category_more">Više</string>
     <string name="title_pref_reserve_vibration_watch_gestures">Rezerviši pokrete za Vibration Watch</string>
-    <string name="summary_pref_reserve_vibration_watch_gestures">SandFly više ne obrađuje jednostruke i dvostruke dodire sa dva prsta da bi ih Samsung Vibration Watch mogao koristiti. Uključite Vibration Watch u podešavanjima pristupačnosti sata.</string>
+    <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader više ne obrađuje jednostruke i dvostruke dodire sa dva prsta da bi ih Samsung Vibration Watch mogao koristiti. Uključite Vibration Watch u podešavanjima pristupačnosti sata.</string>
     <string name="title_pref_speakerphone_away_from_ear">Zvučnik kada telefon nije uz uvo</string>
     <string name="summary_pref_speakerphone_away_from_ear">Tokom poziva prebacuje na zvučnik kada odmaknete telefon od uha, a nazad na slušalicu kada ga ponovo prinesete uhu.</string>
     <string name="summary_pref_speakerphone_needs_permission">Potrebna je dozvola koju Android ne daje čitačima ekrana. Da biste je dodelili, pokrenite ovu komandu pomoću adb-a ili Shizuku-a, pa se vratite na ovaj ekran: %1$s</string>
     <string name="action_copy_command">Kopiraj komandu</string>
     <string name="command_copied">Komanda je kopirana</string>
     <string name="title_pref_speech_control">Dozvoli drugim aplikacijama da govore</string>
-    <string name="summary_pref_speech_control">Aplikacije kojima dozvolite mogu da izgovaraju tekst glasom koji SandFly koristi. Dok je uređaj zaključan, govore samo aplikacije kojima ste to dozvolili i za zaključan uređaj.</string>
+    <string name="summary_pref_speech_control">Aplikacije kojima dozvolite mogu da izgovaraju tekst glasom koji Access Tech Screen Reader koristi. Dok je uređaj zaključan, govore samo aplikacije kojima ste to dozvolili i za zaključan uređaj.</string>
     <string name="title_pref_speech_control_sound">Pusti zvuk pre nego što druge aplikacije progovore</string>
     <string name="speech_control_apps_category">Aplikacije</string>
     <string name="speech_control_no_apps">Još se nijedna aplikacija nije povezala.</string>
-    <string name="speech_control_ask_title">Dozvoliti <xliff:g id="app" example="Tasker">%1$s</xliff:g> da govori kroz SandFly?</string>
+    <string name="speech_control_ask_title">Dozvoliti <xliff:g id="app" example="Tasker">%1$s</xliff:g> da govori kroz Access Tech Screen Reader?</string>
     <string name="speech_control_allow">Dozvoli</string>
     <string name="speech_control_deny">Ne dozvoli</string>
-    <string name="permission_speak_label">govor preko SandFly-a</string>
-    <string name="permission_speak_description">Dozvoljava aplikaciji da traži da izgovori tekst vašim glasom SandFly-a. SandFly vas pita pre nego što aplikacija može da govori.</string>
-    <string name="permission_braille_display_label">zahtev da bude Brajev ekran za SandFly</string>
-    <string name="permission_braille_display_description">Dozvoljava aplikaciji da zatraži da bude Brajev ekran za SandFly. Ako to dozvolite u SandFly-u, aplikacija može da čita sve na ekranu i da upravlja uređajem. SandFly vas prvo pita.</string>
+    <string name="permission_speak_label">govor preko Access Tech Screen Reader-a</string>
+    <string name="permission_speak_description">Dozvoljava aplikaciji da traži da izgovori tekst vašim glasom Access Tech Screen Reader-a. Access Tech Screen Reader vas pita pre nego što aplikacija može da govori.</string>
+    <string name="permission_braille_display_label">zahtev da bude Brajev ekran za Access Tech Screen Reader</string>
+    <string name="permission_braille_display_description">Dozvoljava aplikaciji da zatraži da bude Brajev ekran za Access Tech Screen Reader. Ako to dozvolite u Access Tech Screen Reader-u, aplikacija može da čita sve na ekranu i da upravlja uređajem. Access Tech Screen Reader vas prvo pita.</string>
     <string name="title_pref_phonetic_letters_mode">Izgovaraj slova fonetski</string>
     <string name="phonetic_letters_mode_off">Isključeno</string>
     <string name="phonetic_letters_mode_after_letter_delay">Posle slova, sa pauzom, npr. „h, Hristina“</string>
@@ -1414,7 +1414,7 @@
     <string name="phonetic_letters_mode_instead_of_letter">Umesto slova, npr. „Hristina“</string>
     <string name="title_pref_emoji_speech">Emodži</string>
     <string name="emoji_speech_engine">Čita govorni mehanizam</string>
-    <string name="emoji_speech_names">Čita SandFly</string>
+    <string name="emoji_speech_names">Čita Access Tech Screen Reader</string>
     <string name="emoji_speech_none">Ništa</string>
     <string name="summary_selector_menu_emoji">Promeni način čitanja emodžija</string>
     <string name="emoji_speech_state">Emodži: <xliff:g example="Read by SandFly" id="state">%1$s</xliff:g></string>
@@ -1434,11 +1434,11 @@
     <string name="pref_table_speak_row_column_numbers_summary">Izgovara brojeve reda i kolone za ćelije tabele</string>
     <string name="title_pref_speak_notifications">Izgovaraj obaveštenja</string>
     <string name="summary_pref_speak_notifications">Čitanje novih obaveštenja naglas kada stignu. Dolazni pozivi se uvek čitaju.</string>
-    <string name="title_pref_notification_list">Koristi listu obaveštenja SandFly-a</string>
+    <string name="title_pref_notification_list">Koristi listu obaveštenja Access Tech Screen Reader-a</string>
     <string name="title_pref_notification_parts">Detalji obaveštenja</string>
     <string name="title_pref_play_installer">Prikazuj kao instalirano iz Google Play-a</string>
-    <string name="summary_pref_play_installer">Obaveštava druge aplikacije da je SandFly instaliran sa Google Play-a. Neke aplikacije, na primer neke bankarske aplikacije, isključuju usluge pristupačnosti instalirane iz bilo kog drugog izvora. Potreban je Shizuku i menja se samo ono što se aplikacijama saopštava o poreklu SandFly-a.</string>
-    <string name="summary_pref_play_installer_pending">Uključeno, ali Google Play još nije upisan kao instalater. SandFly to podešava kada je Shizuku dostupan.</string>
+    <string name="summary_pref_play_installer">Obaveštava druge aplikacije da je Access Tech Screen Reader instaliran sa Google Play-a. Neke aplikacije, na primer neke bankarske aplikacije, isključuju usluge pristupačnosti instalirane iz bilo kog drugog izvora. Potreban je Shizuku i menja se samo ono što se aplikacijama saopštava o poreklu Access Tech Screen Reader-a.</string>
+    <string name="summary_pref_play_installer_pending">Uključeno, ali Google Play još nije upisan kao instalater. Access Tech Screen Reader to podešava kada je Shizuku dostupan.</string>
     <string name="notification_part_title">Naslov</string>
     <string name="notification_part_text">Tekst</string>
     <string name="notification_part_app">Naziv aplikacije</string>
@@ -1465,7 +1465,7 @@
         <item quantity="few">%d obaveštenja</item>
         <item quantity="other">%d obaveštenja</item>
     </plurals>
-    <string name="title_pref_quick_settings">Koristi brza podešavanja SandFly-a</string>
+    <string name="title_pref_quick_settings">Koristi brza podešavanja Access Tech Screen Reader-a</string>
     <string name="title_pref_quick_settings_items">Panel za brza podešavanja</string>
     <string name="quick_settings_title">Brza podešavanja</string>
     <string name="quick_settings_wifi">Wi-Fi</string>
@@ -1554,7 +1554,7 @@
     <string name="edge_gestures_title">Ivice</string>
     <string name="title_pref_vibration_strength">Snaga vibracija</string>
     <string name="title_pref_audio_output_device">Audio izlazni uređaj</string>
-    <string name="dialog_title_audio_output_device">Izaberite gde se pušta zvuk SandFly-a</string>
+    <string name="dialog_title_audio_output_device">Izaberite gde se pušta zvuk Access Tech Screen Reader-a</string>
     <string name="value_audio_output_device_default">Podrazumevano za sistem</string>
     <string name="value_audio_output_device_speaker">Telefonski zvučnik</string>
     <string name="value_audio_output_device_bluetooth_or_wired">Povezani Bluetooth ili žičani uređaj</string>
@@ -1566,9 +1566,9 @@
     <string name="value_audio_output_device_usb_device">USB audio uređaj</string>
     <string name="summary_pref_speaker_devices_none">Ništa</string>
     <string name="summary_pref_speaker_devices_no_devices">Još nema povezanih Bluetooth ili žičanih uređaja</string>
-    <string name="pref_reduce_window_delay_summary">SandFly brže čita nove ekrane kada su animacije isključene. Ovo isključuje animacije za ceo telefon.</string>
+    <string name="pref_reduce_window_delay_summary">Access Tech Screen Reader brže čita nove ekrane kada su animacije isključene. Ovo isključuje animacije za ceo telefon.</string>
     <string name="dialog_message_detailed_ai_description">Izabrane slike se radi opisivanja šalju Google-ovom Gemini API-ju. Kada je uključen AI na uređaju, one se umesto toga opisuju na ovom telefonu i ne šalju se.\n\nUz besplatni API ključ, Google može da zadrži ono što primi, da to koristi za poboljšanje svojih proizvoda i da da ljudima da to pregledaju. Generativni AI je eksperimentalan, pa će praviti greške. Važe <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>.</string>
-    <string name="dialog_message_detailed_ai_promotion">Detaljne opise slika pravi generativni AI. Izabrane slike se radi opisivanja šalju Google-ovom Gemini API-ju. Kada je uključen AI na uređaju, one se umesto toga opisuju na ovom telefonu i ne šalju se.\n\nUz besplatni API ključ, Google može da zadrži ono što primi, da to koristi za poboljšanje svojih proizvoda i da da ljudima da to pregledaju. Generativni AI je eksperimentalan, pa će praviti greške. Detaljne opise slika možete da isključite u bilo kom trenutku u podešavanjima SandFly-a.\n\nVaže <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>.</string>
+    <string name="dialog_message_detailed_ai_promotion">Detaljne opise slika pravi generativni AI. Izabrane slike se radi opisivanja šalju Google-ovom Gemini API-ju. Kada je uključen AI na uređaju, one se umesto toga opisuju na ovom telefonu i ne šalju se.\n\nUz besplatni API ključ, Google može da zadrži ono što primi, da to koristi za poboljšanje svojih proizvoda i da da ljudima da to pregledaju. Generativni AI je eksperimentalan, pa će praviti greške. Detaljne opise slika možete da isključite u bilo kom trenutku u podešavanjima Access Tech Screen Reader-a.\n\nVaže <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>.</string>
     <string name="dialog_message_screen_overview_promotion">Snimak ekrana se radi opisivanja šalje Google-ovom Gemini API-ju, što traje nekoliko sekundi. Kada je uključen AI na uređaju, on se umesto toga opisuje na ovom telefonu i ne šalje se.\n\nUz besplatni API ključ, Google može da zadrži ono što primi, da to koristi za poboljšanje svojih proizvoda i da da ljudima da to pregledaju. Generativni AI je eksperimentalan, pa će praviti greške. Važe <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>.</string>
     <string name="shortcut_title_open_app">Otvori aplikaciju</string>
     <string name="shortcut_open_app">Otvori <xliff:g id="app_name" example="Gmail">%1$s</xliff:g></string>
@@ -1591,7 +1591,7 @@
     <string name="handwriting_download_failed">Nije moguće preuzeti prepoznavanje rukopisa. Proverite internet vezu.</string>
     <string name="handwriting_unsupported_language">Prepoznavanje rukopisa nije dostupno na ovom jeziku</string>
     <string name="title_pref_handwriting_keyboard">Tastatura za rukopis</string>
-    <string name="summary_pref_handwriting_keyboard">Uključite SandFly rukopis u podešavanjima tastature Android</string>
+    <string name="summary_pref_handwriting_keyboard">Uključite Access Tech Screen Reader rukopis u podešavanjima tastature Android</string>
     <string name="title_pref_handwriting_wait">Sačekajte nakon pisanja</string>
     <string name="value_handwriting_wait_200">0,2 sekunde</string>
     <string name="value_handwriting_wait_300">0,3 sekunde</string>
@@ -1600,7 +1600,7 @@
     <string name="value_handwriting_wait_600">0,6 sekundi</string>
     <string name="value_handwriting_wait_800">0,8 sekundi</string>
     <string name="value_handwriting_wait_1000">1 sekunda</string>
-    <string name="handwriting_keyboard_name">SandFly rukopis</string>
+    <string name="handwriting_keyboard_name">Access Tech Screen Reader rukopis</string>
     <string name="handwriting_space">Razmak</string>
     <string name="handwriting_new_line">Novi red</string>
     <string name="handwriting_tutorial_intro">Vodič za tastaturu za rukopis. Pišite jednim prstom bilo gde na ekranu. Ono što napišete unosi se kada na trenutak zastanete. Da biste završili vodič, prevucite nadole sa tri prsta.</string>
@@ -1680,7 +1680,7 @@
     <string name="value_rotor_step_45">45 stepeni</string>
     <string name="value_rotor_step_60">60 stepeni</string>
     <string name="title_pref_low_latency_audio">Zvuk sa malim kašnjenjem</string>
-    <string name="summary_pref_low_latency_audio">Pušta zvukove i govor SandFly-a najbržom audio putanjom telefona da biste ih čuli ranije. Isključite ako se govor ili zvuci prekidaju ili zvuče pogrešno.</string>
+    <string name="summary_pref_low_latency_audio">Pušta zvukove i govor Access Tech Screen Reader-a najbržom audio putanjom telefona da biste ih čuli ranije. Isključite ako se govor ili zvuci prekidaju ili zvuče pogrešno.</string>
     <string name="value_focus_delay_150ms_default">0,15 sekundi (podrazumevano)</string>
     <string name="value_focus_delay_10ms_no_delay">Bez kašnjenja (0,01 sekundi)</string>
     <string name="value_focus_delay_25ms">0,025 sekundi</string>
@@ -1696,12 +1696,12 @@
     <string name="title_pref_wrap_around">Kružno kretanje</string>
     <string name="summary_pref_wrap_around">Prevlačenjem preko poslednje stavke prelazi se na prvu, a posle prve ide na poslednju. Kada je isključeno, na kraju se čuje zvuk.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Popravi zaglavljeno istraživanje dodirom</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Bez dozvole DUMP, SandFly može samo da kaže da je istraživanje dodirom možda zaglavljeno. Da bi SandFly mogao to da popravi, pokrenite: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Bez dozvole DUMP, Access Tech Screen Reader može samo da kaže da je istraživanje dodirom možda zaglavljeno. Da bi Access Tech Screen Reader mogao to da popravi, pokrenite: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Popravljanje istraživanja dodirom</string>
     <string name="stuck_touch_exploration_fixed">Istraživanje dodirom je ispravljeno</string>
     <string name="stuck_touch_exploration_not_fixed">Istraživanje dodirom je i dalje zaglavljeno. Ponovo pokrenite telefon da biste to popravili.</string>
     <string name="stuck_touch_exploration_restart">Istraživanje dodirom je možda zaglavljeno. Ponovo pokrenite telefon da biste to popravili.</string>
-    <string name="stuck_touch_exploration_grant_dump">Istraživanje dodirom je možda zaglavljeno. Ponovo pokrenite telefon da biste to popravili ili dajte SandFly-u dozvolu DUMP pomoću ADB-a da bi mogao to da popravi.</string>
+    <string name="stuck_touch_exploration_grant_dump">Istraživanje dodirom je možda zaglavljeno. Ponovo pokrenite telefon da biste to popravili ili dajte Access Tech Screen Reader-u dozvolu DUMP pomoću ADB-a da bi mogao to da popravi.</string>
     <string name="title_pref_window_names">Imena prozora</string>
     <string name="window_names_always">Uvek</string>
     <string name="window_names_until_first_item">Uvek, prekida ih prva stavka</string>
@@ -1750,7 +1750,7 @@
     <string name="template_list_position">Pozicija <xliff:g id="position" example="2">%1$d</xliff:g> od <xliff:g id="count" example="3">%2$d</xliff:g></string>
     <string name="template_item_details_order_picked_up">Podignuto: <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 1 of 3">%2$s</xliff:g></string>
     <string name="template_item_details_order_dropped">Ispušteno <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 2 of 3">%2$s</xliff:g></string>
-    <string name="item_details_order_footer">SandFly kaže detalje stavke ovim redosledom. Da biste ga promenili, dodirnite i držite detalj, a zatim ga prevucite nagore ili nadole. Sa uključenim SandFly, dvaput dodirnite i zadržite, a zatim prevucite. Takođe možete koristiti akcije Pomeri nagore i Pomeri nadole.</string>
+    <string name="item_details_order_footer">Access Tech Screen Reader kaže detalje stavke ovim redosledom. Da biste ga promenili, dodirnite i držite detalj, a zatim ga prevucite nagore ili nadole. Sa uključenim Access Tech Screen Reader, dvaput dodirnite i zadržite, a zatim prevucite. Takođe možete koristiti akcije Pomeri nagore i Pomeri nadole.</string>
     <string name="title_pref_speak_items_before_scroll">Izgovaraj stavke pre nego što se pomaknu u prikaz</string>
     <string name="gemini_error_api_key">Gemini nije prihvatio API ključ. Proverite ključ u podešavanjima „AI usluge“.</string>
     <string name="gemini_error_quota">Ograničenje upotrebe vašeg Gemini API ključa je dostignuto. Pokušajte ponovo kasnije.</string>
@@ -1790,7 +1790,7 @@
     <string name="settings_export_done">Podešavanja su izvezena. API ključevi nisu uključeni</string>
     <string name="settings_export_failed">Podešavanja nisu mogla da se izvezu</string>
     <string name="settings_import_done">Podešavanja su uvezena</string>
-    <string name="settings_import_failed">Ova datoteka nije datoteka za podešavanja SandFly ili Backtalk ili nije mogla da se pročita</string>
+    <string name="settings_import_failed">Ova datoteka nije datoteka za podešavanja Access Tech Screen Reader ili Backtalk ili nije mogla da se pročita</string>
     <string name="arrow_key_nav_assign_instruction">Pritisnite taster ili dva tastera zajedno, sa modifikatorskim tasterima ili bez njih. Backspace – brisanje, Ctrl + Backspace – vraćanje na podrazumevano, Enter – čuvanje, Escape – otkazivanje.</string>
     <string name="arrow_key_nav_off">Navigacija strelicama je isključena</string>
     <string name="arrow_key_nav_on">Navigacija strelicama je uključena</string>
@@ -1816,13 +1816,13 @@
     <string name="sound_mode_needs_access">Dozvolite pristup režimu „Ne uznemiravaj“ da biste uključivali i isključivali „Bez zvuka“.</string>
     <string name="title_pref_dictation_auto_stop">Automatsko zaustavljanje posle tišine</string>
     <string name="dictation_ai_same">Isto kao „AI usluge“</string>
-    <string name="navigation_settings_link">Podešavanja SandFly-a &gt; Navigacija</string>
-    <string name="navigation_settings_link_tts">Podešavanja SandFly-a, pa Navigacija</string>
+    <string name="navigation_settings_link">Podešavanja Access Tech Screen Reader-a &gt; Navigacija</string>
+    <string name="navigation_settings_link_tts">Podešavanja Access Tech Screen Reader-a, pa Navigacija</string>
     <string name="shortcut_reserved_for_vibration_watch">Rezervisano za Vibration Watch u odeljku „Pokreti“</string>
-    <string name="speech_control_ask_text">Može da izgovara tekst glasom koji SandFly koristi. To možete da promenite u odeljku „Podešavanja“, „Govor“, „Dozvoli drugim aplikacijama da govore“.</string>
-    <string name="sandfly_exit_watermark_text_no_menu_gesture">SandFly je uključen. Da biste ga isključili, držite 2 prsta na ekranu 5 sekundi. Da biste prekinuli prikazivanje ove poruke, isključite Podešavanja SandFly-a &gt; Pauza i isključivanje &gt; Prikaži uputstva za isključivanje SandFly-a.</string>
-    <string name="tutorial_link">Podešavanja SandFly-a &gt; Pomoć i povratne informacije &gt; Vodič za SandFly</string>
-    <string name="tutorial_link_tts">Podešavanja SandFly-a, pa Pomoć i povratne informacije, pa Vodič za SandFly</string>
+    <string name="speech_control_ask_text">Može da izgovara tekst glasom koji Access Tech Screen Reader koristi. To možete da promenite u odeljku „Podešavanja“, „Govor“, „Dozvoli drugim aplikacijama da govore“.</string>
+    <string name="sandfly_exit_watermark_text_no_menu_gesture">Access Tech Screen Reader je uključen. Da biste ga isključili, držite 2 prsta na ekranu 5 sekundi. Da biste prekinuli prikazivanje ove poruke, isključite Podešavanja Access Tech Screen Reader-a &gt; Pauza i isključivanje &gt; Prikaži uputstva za isključivanje Access Tech Screen Reader-a.</string>
+    <string name="tutorial_link">Podešavanja Access Tech Screen Reader-a &gt; Pomoć i povratne informacije &gt; Vodič za Access Tech Screen Reader</string>
+    <string name="tutorial_link_tts">Podešavanja Access Tech Screen Reader-a, pa Pomoć i povratne informacije, pa Vodič za Access Tech Screen Reader</string>
   <string name="shortcut_add_to_clipboard">Dodaj u privremenu memoriju</string>
   <string name="title_clipboard_history">Istorija privremene memorije</string>
   <string name="clipboard_history_empty">Ništa nije kopirano</string>
@@ -1849,10 +1849,10 @@
   <string name="keycombo_delete_keymap_title">Želite li da izbrišete <xliff:g id="keymap_name" example="Custom">%1$s</xliff:g>?</string>
   <string name="keycombo_delete_keymap_button">Izbriši</string>
   <string name="keycombo_assign_dialog_custom_keymap_instruction">Pritisnite tastere nove prečice.</string>
-    <string name="title_pref_sandfly_wallpaper">Korišćenje SandFly-a kao pozadine</string>
-    <string name="summary_pref_sandfly_wallpaper_set">SandFly je pozadina</string>
+    <string name="title_pref_sandfly_wallpaper">Korišćenje Access Tech Screen Reader-a kao pozadine</string>
+    <string name="summary_pref_sandfly_wallpaper_set">Access Tech Screen Reader je pozadina</string>
     <string name="title_pref_wallpaper_image">Slika pozadine</string>
-    <string name="sandfly_wallpaper_description">Održava SandFly pokrenutim na telefonima čija ušteda baterije zaustavlja aplikacije u pozadini.</string>
+    <string name="sandfly_wallpaper_description">Održava Access Tech Screen Reader pokrenutim na telefonima čija ušteda baterije zaustavlja aplikacije u pozadini.</string>
     <string name="wallpaper_image_set">Slika pozadine je podešena</string>
     <string name="wallpaper_image_failed">Ova slika ne može da se koristi</string>
     <string name="title_pref_swipe_hold_time">Vreme zadržavanja posle prevlačenja</string>
@@ -1958,10 +1958,10 @@
     <string name="title_pref_announce_full_charge">Najavi kada je baterija puna</string>
     <string name="battery_fully_charged">Baterija je potpuno napunjena</string>
     <string name="speech_control_locked_app"><xliff:g id="app" example="Tasker">%1$s</xliff:g> dok je uređaj zaključan</string>
-    <string name="speech_control_ask_locked_title">Dozvoliti <xliff:g id="app" example="Tasker">%1$s</xliff:g> da govori kroz SandFly dok je uređaj zaključan?</string>
-    <string name="speech_control_ask_locked_text">Može da izgovara tekst glasom koji SandFly koristi dok je uređaj zaključan. Za „Dozvoli” uređaj mora da bude otključan. To možete da promenite u odeljku „Podešavanja”, „Govor”, „Dozvoli drugim aplikacijama da govore”.</string>
-    <string name="permission_speak_when_locked_label">govor preko SandFly-a dok je uređaj zaključan</string>
-    <string name="permission_speak_when_locked_description">Dozvoljava aplikaciji da traži da izgovara tekst vašim glasom SandFly-a dok je uređaj zaključan. SandFly vas posebno pita pre nego što aplikacija to može.</string>
+    <string name="speech_control_ask_locked_title">Dozvoliti <xliff:g id="app" example="Tasker">%1$s</xliff:g> da govori kroz Access Tech Screen Reader dok je uređaj zaključan?</string>
+    <string name="speech_control_ask_locked_text">Može da izgovara tekst glasom koji Access Tech Screen Reader koristi dok je uređaj zaključan. Za „Dozvoli” uređaj mora da bude otključan. To možete da promenite u odeljku „Podešavanja”, „Govor”, „Dozvoli drugim aplikacijama da govore”.</string>
+    <string name="permission_speak_when_locked_label">govor preko Access Tech Screen Reader-a dok je uređaj zaključan</string>
+    <string name="permission_speak_when_locked_description">Dozvoljava aplikaciji da traži da izgovara tekst vašim glasom Access Tech Screen Reader-a dok je uređaj zaključan. Access Tech Screen Reader vas posebno pita pre nego što aplikacija to može.</string>
     <string name="title_pref_category_back_tap">Dodir na poleđini</string>
     <string name="title_pref_keep_speech_off_casts">Zadrži govor na telefonu tokom prebacivanja ekrana</string>
     <string name="title_pref_app_shortcuts">Prečice aplikacija</string>
@@ -2025,7 +2025,7 @@
     <string name="pref_speak_grid_positions_title">Izgovori informacije o mreži i tabeli</string>
     <string name="pref_speak_role_without_pause_title">Izgovori vrstu stavke bez pauze</string>
     <string name="title_pref_speak_actions_available">Izgovori „Radnje su dostupne“</string>
-    <string name="title_pref_overview">Koristi SandFly pregled</string>
+    <string name="title_pref_overview">Koristi Access Tech Screen Reader pregled</string>
     <string name="title_pref_overview_newest_last">Najskorija aplikacija na dnu</string>
     <string name="title_pref_overview_columns">Kolone</string>
     <string name="overview_title">Pregled</string>
@@ -2097,7 +2097,7 @@
     <string name="title_pref_phonetic_letters_review">Izgovaraj slova fonetski pri pregledanju</string>
     <string name="title_pref_phonetic_letters_typing">Izgovaraj slova fonetski pri kucanju</string>
     <string name="overview_shizuku_not_running">Shizuku nije pokrenut</string>
-    <string name="overview_shizuku_not_allowed">Shizuku ne dozvoljava SandFly</string>
+    <string name="overview_shizuku_not_allowed">Shizuku ne dozvoljava Access Tech Screen Reader</string>
     <string name="stream_volume_needs_access">Dozvolite pristup režimu „Ne uznemiravaj“ da biste promenili ovu jačinu zvuka.</string>
     <string name="corner_gestures_title">Uglovi</string>
     <string name="shortcut_move_to_item_below">Pređi na stavku ispod</string>
@@ -2161,7 +2161,7 @@
     <item>@string/text_entity_phone</item>
     <item>@string/text_entity_code</item>
   </string-array>
-    <string name="value_keep_models_until_stopped">Dok se SandFly ne zaustavi</string>
+    <string name="value_keep_models_until_stopped">Dok se Access Tech Screen Reader ne zaustavi</string>
     <string name="title_pref_model_download_server">Server za preuzimanje modela</string>
     <string name="title_pref_settings_profiles">Profili podešavanja</string>
     <string name="title_pref_new_settings_profile">Novi profil podešavanja</string>
@@ -2242,8 +2242,8 @@
     <string name="screen_on_low_battery_20" formatted="false">Ispod 20%</string>
     <string name="screen_on_low_battery_30" formatted="false">Ispod 30%</string>
     <string name="screen_on_low_battery_50" formatted="false">Ispod 50%</string>
-    <string name="permission_direct_touch_label">biranje gde SandFly aplikaciji daje direktan dodir</string>
-    <string name="permission_direct_touch_description">Omogućava aplikaciji da uključi ili isključi direktan dodir SandFly-a za delove svog ekrana dok je u prvom planu. Direktan dodir za aplikaciju možete da isključite u podešavanjima SandFly-a.</string>
+    <string name="permission_direct_touch_label">biranje gde Access Tech Screen Reader aplikaciji daje direktan dodir</string>
+    <string name="permission_direct_touch_description">Omogućava aplikaciji da uključi ili isključi direktan dodir Access Tech Screen Reader-a za delove svog ekrana dok je u prvom planu. Direktan dodir za aplikaciju možete da isključite u podešavanjima Access Tech Screen Reader-a.</string>
     <string name="punctuation_none">Ništa</string>
     <string name="title_pref_punctuation_none_keep_meaning">Izgovaraj simbole koji menjaju značenje</string>
     <string name="title_pref_version_history">Istorija verzija</string>
@@ -2733,7 +2733,7 @@
     <string name="title_pref_wrap_around_reading_controls">Kružno kretanje u kontrolama čitanja</string>
     <string name="title_pref_leave_system_bars">Prelazi sa statusne trake i trake za navigaciju u druge prozore</string>
     <string name="title_pref_volume_change_silent_while_speaking">Menjaj jačinu govora bez najave tokom govora</string>
-    <string name="title_pref_volume_keys_take_all">SandFly obrađuje svaki pritisak tastera za jačinu zvuka</string>
+    <string name="title_pref_volume_keys_take_all">Access Tech Screen Reader obrađuje svaki pritisak tastera za jačinu zvuka</string>
     <string name="title_pref_volume_keys_hide_panel">Sakrij panel za jačinu zvuka</string>
     <string name="title_pref_volume_keys_screen_off">Prečice tastera za jačinu zvuka pri isključenom ekranu</string>
     <string name="title_pref_volume_up_press">Pritisak na taster za pojačavanje zvuka</string>
@@ -2806,7 +2806,7 @@
     <string name="touch_hold_unavailable">Nije dostupno</string>
     <string name="touch_hold_no_focus">Nijedna stavka nema fokus</string>
     <string name="title_pref_speak_password_characters">Izgovaraj znakove lozinke</string>
-    <string name="summary_pref_speak_password_characters">Uz SandFly tastaturu izgovara znakove unete, izbrisane i pređene kursorom u poljima za lozinku</string>
+    <string name="summary_pref_speak_password_characters">Uz Access Tech Screen Reader tastaturu izgovara znakove unete, izbrisane i pređene kursorom u poljima za lozinku</string>
     <string name="shortcut_spell_password_field">Izgovori svako slovo polja za lozinku</string>
     <string name="sandfly_keyboard_password_character"><xliff:g id="position" example="2">%1$d</xliff:g> <xliff:g id="character" example="capital B">%2$s</xliff:g></string>
     <string name="sandfly_keyboard_not_password_field">Ovo nije polje za lozinku</string>
@@ -2841,7 +2841,7 @@
     <string name="shortcut_title_app_tiles">Pločice aplikacija</string>
     <string name="shortcut_title_system_tiles">Sistemske pločice</string>
     <string name="app_shortcut_needs_shizuku">Prečica aplikacije zahteva Shizuku pokrenut preko adb-a ili bežičnog otklanjanja grešaka</string>
-    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> koristi zastarele nazive SandFly API-ja</string>
+    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> koristi zastarele nazive Access Tech Screen Reader API-ja</string>
     <string name="deprecated_api_replace">Zamenite <xliff:g id="deprecated_name" example="fyi.quin.backtalk.action.SPEAK">%1$s</xliff:g> sa <xliff:g id="name" example="io.github.aaron_gh.sandfly.action.SPEAK">%2$s</xliff:g>.</string>
   <string name="value_focus_delay_500ms">0,5 sekundi</string>
   <string name="value_focus_delay_750ms">0,75 sekundi</string>
@@ -2883,7 +2883,7 @@
     <string name="announce_caller_once">Jednom</string>
     <string name="announce_caller_repeat">Ponavljaj dok zvoni</string>
     <string name="title_pref_command_feedback_voice">Glas za povratne informacije komandi i menjanje teksta</string>
-    <string name="title_pref_command_feedback_over_speech">Čitaj povratne informacije komandi preko govora SandFly-a</string>
+    <string name="title_pref_command_feedback_over_speech">Čitaj povratne informacije komandi preko govora Access Tech Screen Reader-a</string>
     <string name="title_pref_item_types_spoken">Tipovi stavki za izgovaranje</string>
     <string name="item_type_link">Link</string>
     <string name="item_type_tab">Kartica</string>
@@ -2986,7 +2986,7 @@
     <string name="title_pref_voice_phrases_not_understood">Čuvaj nerazumljene fraze</string>
     <string name="voice_phrases_not_understood_listed">Dodato u Nerazumljene fraze.</string>
     <string name="title_pref_popup_voice">Glas za iskačuće poruke</string>
-    <string name="title_pref_popup_over_speech">Čitaj iskačuće poruke preko govora SandFly-a</string>
+    <string name="title_pref_popup_over_speech">Čitaj iskačuće poruke preko govora Access Tech Screen Reader-a</string>
     <string name="title_pref_popup_queue">Stavljaj iskačuće poruke u red čekanja</string>
     <string name="announce_caller_twice">Dva puta</string>
     <string name="announce_caller_three_times">Tri puta</string>
@@ -3009,7 +3009,7 @@
     <string name="title_pref_edge_menu_bottom_switch">Koristi donju ivicu kao meni</string>
     <string name="edge_submenu_on_top_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, gornja ivica</string>
     <string name="edge_submenu_on_bottom_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, donja ivica</string>
-    <string name="summary_pref_play_installer_not_recorded">Uključeno, ali Android nije upisao Google Play kao instalater kada je SandFly ponovo instalirao sebe preko Shizuku-a.</string>
+    <string name="summary_pref_play_installer_not_recorded">Uključeno, ali Android nije upisao Google Play kao instalater kada je Access Tech Screen Reader ponovo instalirao sebe preko Shizuku-a.</string>
     <string name="title_add_last_spoken_phrase_to_clipboard">Dodaj poslednju izgovorenu frazu u privremenu memoriju</string>
     <string name="shortcut_copy_to_start_of_document">Kopiraj do početka dokumenta</string>
     <string name="shortcut_copy_to_end_of_document">Kopiraj do kraja dokumenta</string>
@@ -3065,7 +3065,7 @@
   <string name="shortcut_zoom_in">Uvećaj</string>
   <string name="shortcut_zoom_out">Umanji</string>
   <string name="title_pref_reset_speech_settings">Poništi podešavanja govora</string>
-  <string name="message_reset_speech_settings" formatted="false">Ovim se brzina, visina i jačina govora postavljaju na 100%, a glas koji se koristi na podrazumevano za SandFly.</string>
+  <string name="message_reset_speech_settings" formatted="false">Ovim se brzina, visina i jačina govora postavljaju na 100%, a glas koji se koristi na podrazumevano za Access Tech Screen Reader.</string>
   <string name="speech_settings_reset">Podešavanja govora su poništena</string>
   <string name="title_pref_keyboard_echo_voice">Glas za jeku tastature</string>
   <string name="title_pref_double_tap_after_swipe">Dvostruki dodir nakon prevlačenja</string>
@@ -3124,11 +3124,11 @@
     <string name="command_perform_gesture_timeout">Nema pokreta u roku od <xliff:g id="seconds" example="10">%1$d</xliff:g> s</string>
     <string name="script_builder_recording_started">Snimanje. Pritisnite stavku, zatim svaku stavku posle nje, na primer stavke menija, pa otvorite obaveštenje „Snimanje radnje“.</string>
     <string name="script_builder_recording_unnamed">Pritisci na stavke bez ID-a ili oznake nisu snimljeni.</string>
-    <string name="hide_screen_turned_off_after_stop">„Sakrij ekran“ je isključeno. SandFly je isključen odmah nakon što je ekran sakriven.</string>
+    <string name="hide_screen_turned_off_after_stop">„Sakrij ekran“ je isključeno. Access Tech Screen Reader je isključen odmah nakon što je ekran sakriven.</string>
     <string name="title_pref_window_names_on_app_change">Nazivi prozora samo pri promeni aplikacije</string>
     <string name="directory_rights_message">Otpremajte samo sadržaj koji imate pravo da distribuirate: sadržaj koji ste napravili ili za čije deljenje imate dozvolu. Ovo važi za sve u otpremanju, na primer za kôd i zvukove.</string>
     <string name="directory_rights_agree">Prihvati i otpremi</string>
-    <string name="directory_version_removed">Verziju <xliff:g id="version" example="1.2">%1$s</xliff:g> je uklonio SandFly: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
+    <string name="directory_version_removed">Verziju <xliff:g id="version" example="1.2">%1$s</xliff:g> je uklonio Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Unos Brajevom azbukom</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Pritisci Brajevih tastera</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Brajevi tasteri</string>
@@ -3166,7 +3166,7 @@
     <string name="directory_no_reviews">Nema recenzija</string>
     <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
     <string name="directory_review_edited">izmenjeno <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Uklonio SandFly: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
+    <string name="directory_review_removed_reason">Uklonio Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_reason">Razlog: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_yours">Vaša recenzija</string>
     <string name="directory_review_write">Napiši recenziju</string>
@@ -3184,7 +3184,7 @@
     <string name="directory_respond">Odgovori</string>
     <string name="directory_review_revisions">Verzije recenzije</string>
     <string name="directory_response_revisions">Verzije odgovora</string>
-    <string name="directory_review_edited_by_sandfly">izmenio SandFly</string>
+    <string name="directory_review_edited_by_sandfly">izmenio Access Tech Screen Reader</string>
     <string name="directory_review_edit">Izmeni recenziju</string>
     <string name="directory_review_delete">Izbriši recenziju</string>
     <string name="directory_response_edit">Izmeni odgovor</string>
@@ -3195,19 +3195,19 @@
     <string name="directory_notification_unread">Nepročitano</string>
     <string name="directory_notification_review_new">Nova recenzija za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_review_edited">Recenzija za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> je izmenjena</string>
-    <string name="directory_notification_review_deleted">SandFly je izbrisao vašu recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">SandFly je vratio vašu recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">SandFly je izmenio vašu recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">SandFly je izbrisao raniju verziju vaše recenzije za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_deleted">Access Tech Screen Reader je izbrisao vašu recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_restored">Access Tech Screen Reader je vratio vašu recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_support_edited">Access Tech Screen Reader je izmenio vašu recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader je izbrisao raniju verziju vaše recenzije za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_new">Odgovor na vašu recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_edited">Odgovor na vašu recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> je izmenjen</string>
-    <string name="directory_notification_response_deleted">SandFly je izbrisao vaš odgovor na recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">SandFly je vratio vaš odgovor na recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">SandFly je izmenio vaš odgovor na recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">SandFly je izbrisao raniju verziju vašeg odgovora na recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_deleted">Access Tech Screen Reader je izbrisao vaš odgovor na recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_restored">Access Tech Screen Reader je vratio vaš odgovor na recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_support_edited">Access Tech Screen Reader je izmenio vaš odgovor na recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader je izbrisao raniju verziju vašeg odgovora na recenziju za <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_review_error_own">Ne možete da pišete recenzije za svoja otpremanja.</string>
     <string name="directory_review_error_owner">Samo onaj ko je otpremio može da odgovori.</string>
-    <string name="directory_review_error_removed">SandFly je ovo uklonio. Ne može da se menja.</string>
+    <string name="directory_review_error_removed">Access Tech Screen Reader je ovo uklonio. Ne može da se menja.</string>
     <string name="directory_review_error_text">Najviše 2000 znakova.</string>
     <string name="directory_review_error_revisions">Izmenjeno previše puta.</string>
     <string name="directory_review_error_not_found">Nije pronađeno. Možda je izbrisano.</string>
@@ -3244,7 +3244,7 @@
     <string name="item_detail_description">Opis</string>
     <string name="shortcut_toggle_explore_by_touch">Uključi ili isključi Istraživanje dodirom</string>
     <string name="explore_by_touch_now_on">Istraživanje dodirom je uključeno</string>
-    <string name="explore_by_touch_now_off">Istraživanje dodirom je isključeno. Da biste ga uključili, pokrenite ovu komandu tasterom ili isključite i uključite SandFly.</string>
+    <string name="explore_by_touch_now_off">Istraživanje dodirom je isključeno. Da biste ga uključili, pokrenite ovu komandu tasterom ili isključite i uključite Access Tech Screen Reader.</string>
     <string name="live_recognition_torch">Lampica</string>
     <string name="shortcut_list_gestures">Lista pokreta</string>
     <string name="shortcut_list_app_gestures">Lista pokreta u ovoj aplikaciji</string>
@@ -3265,11 +3265,11 @@
     <string name="directory_version">Verzija <xliff:g id="version" example="2">%1$s</xliff:g></string>
     <string name="directory_installed_version">Verzija <xliff:g id="version" example="2">%1$s</xliff:g>, instalirano</string>
     <string name="directory_update_available">Dostupna je verzija <xliff:g id="version" example="3">%1$s</xliff:g>, instalirana je verzija <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Ovaj SandFly nalog je blokiran.</string>
-    <string name="account_title">SandFly nalog</string>
+    <string name="account_error_banned">Ovaj Access Tech Screen Reader nalog je blokiran.</string>
+    <string name="account_title">Access Tech Screen Reader nalog</string>
     <string name="account_not_signed_in">Niste prijavljeni</string>
     <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Prijava na SandFly nalog</string>
+    <string name="account_sign_in">Prijava na Access Tech Screen Reader nalog</string>
     <string name="account_sign_in_message">Pri svakoj prijavi na ovu adresu se šalje kôd. Adresa se ne prikazuje drugima.</string>
     <string name="account_email">Imejl adresa</string>
     <string name="account_code">Kôd</string>
@@ -3284,19 +3284,19 @@
     <string name="account_error_name">Ime mora da ima od 2 do 40 znakova.</string>
     <string name="account_error_unavailable">Imejlovi za prijavu trenutno ne mogu da se pošalju. Probajte ponovo kasnije.</string>
     <string name="account_error_token">Odjavljeni ste. Prijavite se ponovo.</string>
-    <string name="sandfly_directory">SandFly katalog</string>
-    <string name="script_from_directory">Iz SandFly kataloga.</string>
-    <string name="directory_upload">Otpremi u SandFly katalog</string>
+    <string name="sandfly_directory">Access Tech Screen Reader katalog</string>
+    <string name="script_from_directory">Iz Access Tech Screen Reader kataloga.</string>
+    <string name="directory_upload">Otpremi u Access Tech Screen Reader katalog</string>
     <string name="directory_uploading">Otpremanje</string>
     <string name="directory_uploaded">Otpremljeno: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Instalirane kopije se automatski ažuriraju na ovu verziju tek kada je SandFly potpiše.</string>
-    <string name="directory_theme_needs_version">Za otpremanje u SandFly katalog potrebna je verzija.</string>
+    <string name="directory_uploaded_script">Instalirane kopije se automatski ažuriraju na ovu verziju tek kada je Access Tech Screen Reader potpiše.</string>
+    <string name="directory_theme_needs_version">Za otpremanje u Access Tech Screen Reader katalog potrebna je verzija.</string>
     <string name="sound_theme_version">Verzija</string>
     <string name="sound_theme_set_version">Podesi verziju</string>
     <string name="sound_theme_version_value">Verzija <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Ovaj nalog ne može da otprema u SandFly katalog.</string>
+    <string name="directory_error_banned">Ovaj nalog ne može da otprema u Access Tech Screen Reader katalog.</string>
     <string name="directory_error_taken">Drugi nalog je otpremio skriptu sa ovim ID-om ili temu sa ovim nazivom.</string>
-    <string name="directory_error_removed">SandFly je uklonio ovu stavku iz kataloga.</string>
+    <string name="directory_error_removed">Access Tech Screen Reader je uklonio ovu stavku iz kataloga.</string>
     <string name="directory_error_version">Verzija mora da bude viša od <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
     <string name="directory_error_duplicate">Isto kao <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> u katalogu.</string>
     <string name="directory_error_large">Datoteka je prevelika.</string>
@@ -3312,20 +3312,20 @@
     <string name="directory_install">Instaliraj</string>
     <string name="directory_report">Prijavi</string>
     <string name="directory_report_title">Prijavi <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Šalje se programeru aplikacije SandFly.</string>
+    <string name="directory_report_message">Šalje se programeru aplikacije Access Tech Screen Reader.</string>
     <string name="directory_report_reason">Razlog</string>
     <string name="directory_reported">Prijava je poslata</string>
     <string name="directory_no_uploads">Nema otpremanja</string>
     <string name="directory_kind_script">Skripta</string>
     <string name="directory_kind_theme">Zvučna tema</string>
-    <string name="directory_removed_by_sandfly">Uklonio SandFly</string>
+    <string name="directory_removed_by_sandfly">Uklonio Access Tech Screen Reader</string>
     <plurals name="directory_downloads">
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> preuzimanje</item>
         <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> preuzimanja</item>
         <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> preuzimanja</item>
     </plurals>
     <string name="directory_delete_title">Želite li da izbrišete <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Uklanja se iz SandFly kataloga. Instalirane kopije ostaju.</string>
+    <string name="directory_delete_message">Uklanja se iz Access Tech Screen Reader kataloga. Instalirane kopije ostaju.</string>
     <string name="directory_delete">Izbriši</string>
     <string name="sound_themes_updates_category">Ažuriranja</string>
     <string name="sound_themes_auto_update">Automatski ažuriraj zvučne teme</string>
@@ -3337,12 +3337,12 @@
     <string name="sound_themes_up_to_date">Sve zvučne teme su ažurne</string>
     <string name="title_pref_resume_volume_key">Pritisak tastera za jačinu zvuka za nastavak</string>
     <string name="value_resume_volume_key_none">Ništa</string>
-    <string name="message_resume_keyguard_key">Da biste nastavili, dodirnite obaveštenje „SandFly je pauziran“, pritisnite <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> ili zaključajte i probudite telefon tako da se prikaže zaključani ekran.</string>
-    <string name="message_resume_screen_on_key">Da biste nastavili, dodirnite obaveštenje „SandFly je pauziran“, pritisnite <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> ili isključite i ponovo uključite ekran.</string>
-    <string name="message_resume_manual_key">Da biste nastavili, dodirnite obaveštenje „SandFly je pauziran“ ili pritisnite <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
-    <string name="message_resume_keyguard_no_key">Da biste nastavili, dodirnite obaveštenje „SandFly je pauziran“ ili zaključajte i probudite telefon tako da se prikaže zaključani ekran.</string>
-    <string name="message_resume_screen_on_no_key">Da biste nastavili, dodirnite obaveštenje „SandFly je pauziran“ ili isključite i ponovo uključite ekran.</string>
-    <string name="message_resume_manual_no_key">Da biste nastavili, dodirnite obaveštenje „SandFly je pauziran“.</string>
+    <string name="message_resume_keyguard_key">Da biste nastavili, dodirnite obaveštenje „Access Tech Screen Reader je pauziran“, pritisnite <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> ili zaključajte i probudite telefon tako da se prikaže zaključani ekran.</string>
+    <string name="message_resume_screen_on_key">Da biste nastavili, dodirnite obaveštenje „Access Tech Screen Reader je pauziran“, pritisnite <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> ili isključite i ponovo uključite ekran.</string>
+    <string name="message_resume_manual_key">Da biste nastavili, dodirnite obaveštenje „Access Tech Screen Reader je pauziran“ ili pritisnite <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
+    <string name="message_resume_keyguard_no_key">Da biste nastavili, dodirnite obaveštenje „Access Tech Screen Reader je pauziran“ ili zaključajte i probudite telefon tako da se prikaže zaključani ekran.</string>
+    <string name="message_resume_screen_on_no_key">Da biste nastavili, dodirnite obaveštenje „Access Tech Screen Reader je pauziran“ ili isključite i ponovo uključite ekran.</string>
+    <string name="message_resume_manual_no_key">Da biste nastavili, dodirnite obaveštenje „Access Tech Screen Reader je pauziran“.</string>
     <string name="resume_press_volume_down_triple">taster za smanjenje jačine zvuka 3 puta brzo</string>
     <string name="resume_press_volume_down_double">taster za smanjenje jačine zvuka 2 puta brzo</string>
     <string name="resume_press_volume_down_long">i zadržite taster za smanjenje jačine zvuka</string>

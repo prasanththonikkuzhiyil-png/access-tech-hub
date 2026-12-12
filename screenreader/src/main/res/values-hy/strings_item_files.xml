@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Ստեղնային դասավորություններ</string>
     <string name="item_file_exported">Արտահանվեց</string>
     <string name="item_file_export_failed">Չհաջողվեց արտահանել</string>
-    <string name="item_file_not_read">Այս ֆայլը SandFly-ի տարրերի ֆայլ չէ կամ չհաջողվեց կարդալ</string>
+    <string name="item_file_not_read">Այս ֆայլը Access Tech Screen Reader-ի տարրերի ֆայլ չէ կամ չհաջողվեց կարդալ</string>
     <string name="item_file_settings_file">Սա կարգավորումների ֆայլ է։ Ներմուծեք այն՝ Պահուստավորում և վերականգնում &gt; Ներմուծել կարգավորումները</string>
-    <string name="item_file_newer">Այս ֆայլը SandFly-ի ավելի նոր տարբերակից է</string>
+    <string name="item_file_newer">Այս ֆայլը Access Tech Screen Reader-ի ավելի նոր տարբերակից է</string>
     <string name="item_file_nothing_imported">Ոչինչ չներմուծվեց</string>
     <string name="item_file_imported">Ներմուծվեց՝ <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Բաց թողնվեց՝</string>

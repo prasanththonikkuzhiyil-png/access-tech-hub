@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Taustiņu kartes</string>
     <string name="item_file_exported">Eksportēts</string>
     <string name="item_file_export_failed">Nevarēja eksportēt</string>
-    <string name="item_file_not_read">Šis nav SandFly vienumu fails, vai arī to nevarēja nolasīt</string>
+    <string name="item_file_not_read">Šis nav Access Tech Screen Reader vienumu fails, vai arī to nevarēja nolasīt</string>
     <string name="item_file_settings_file">Šis ir iestatījumu fails. Importējiet to sadaļā Dublēšana un atjaunošana &gt; Importēt iestatījumus</string>
-    <string name="item_file_newer">Šis fails ir no jaunākas SandFly versijas</string>
+    <string name="item_file_newer">Šis fails ir no jaunākas Access Tech Screen Reader versijas</string>
     <string name="item_file_nothing_imported">Nekas netika importēts</string>
     <string name="item_file_imported">Importēts: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Izlaists:</string>

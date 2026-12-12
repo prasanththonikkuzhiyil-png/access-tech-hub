@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Клавишни карти</string>
     <string name="item_file_exported">Експортирано</string>
     <string name="item_file_export_failed">Експортирането не бе успешно</string>
-    <string name="item_file_not_read">Този файл не е файл с елементи на SandFly или не можа да бъде прочетен</string>
+    <string name="item_file_not_read">Този файл не е файл с елементи на Access Tech Screen Reader или не можа да бъде прочетен</string>
     <string name="item_file_settings_file">Това е файл с настройки. Импортирайте го от Резервно копие и възстановяване &gt; Импортиране на настройки</string>
-    <string name="item_file_newer">Този файл е от по-нова версия на SandFly</string>
+    <string name="item_file_newer">Този файл е от по-нова версия на Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Нищо не е импортирано</string>
     <string name="item_file_imported">Импортирано: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Пропуснато:</string>

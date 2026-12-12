@@ -26,7 +26,11 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class UpdateCheckerTest {
-  private fun release(build: Int, vararg commits: String, apk: String = "sandfly.apk"): String =
+  private fun release(
+    build: Int,
+    vararg commits: String,
+    apk: String = UpdateChecker.PHONE_APK_NAME,
+  ): String =
     JSONObject()
       .put("body", (listOf("build: $build", "") + commits.map { "- $it" }).joinToString("\n"))
       .put(
@@ -47,7 +51,7 @@ class UpdateCheckerTest {
       .put("url", "https://api.github.com/repos/a/b/releases/assets/1")
     val update = UpdateChecker.parseRelease(json.toString(), 10, "")
     assertEquals("https://api.github.com/repos/a/b/releases/assets/1", update!!.apiDownloadUrl)
-    assertEquals("https://example.com/sandfly.apk", update.downloadUrl)
+    assertEquals("https://example.com/${UpdateChecker.PHONE_APK_NAME}", update.downloadUrl)
   }
 
   @Test
@@ -101,11 +105,11 @@ class UpdateCheckerTest {
 
   @Test
   fun moveIsOfferedWhateverTheBuild() {
-    val json = release(5, "bbbbbbb SandFly", "aaaaaaa Old", apk = "sandfly.apk")
+    val json = release(5, "bbbbbbb Two", "aaaaaaa Old", apk = UpdateChecker.MOVE_PHONE_APK_NAME)
     val move = UpdateChecker.parseMove(json, "aaaaaaa0")
     assertTrue(move!!.move)
     assertEquals(5, move.build)
-    assertEquals("https://example.com/sandfly.apk", move.downloadUrl)
+    assertEquals("https://example.com/${UpdateChecker.MOVE_PHONE_APK_NAME}", move.downloadUrl)
     assertEquals(listOf("SandFly"), move.changes)
   }
 
@@ -144,7 +148,7 @@ class UpdateCheckerTest {
   fun eachDeviceGetsItsOwnBuild() {
     val json = releaseWithBothBuilds(11)
     assertEquals(
-      "https://example.com/sandfly.apk",
+      "https://example.com/${UpdateChecker.PHONE_APK_NAME}",
       UpdateChecker.parseRelease(json, 10, "", UpdateChecker.PHONE_APK_NAME)!!.downloadUrl,
     )
     assertEquals(

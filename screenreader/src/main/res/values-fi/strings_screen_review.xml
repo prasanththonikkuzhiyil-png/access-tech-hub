@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Tarkastele rivin loppua</string>
     <string name="keycombo_menu_review_click">Klikkaa tarkastelukohdistimen kohdalla</string>
     <string name="keycombo_menu_review_long_click">Klikkaa pitkään tarkastelukohdistimen kohdalla</string>
-    <string name="keycombo_menu_review_move_to_focus">Siirrä tarkastelukohdistin SandFly-korostukseen</string>
-    <string name="keycombo_menu_focus_review_cursor">Siirrä SandFly-korostus tarkastelukohdistimeen</string>
+    <string name="keycombo_menu_review_move_to_focus">Siirrä tarkastelukohdistin Access Tech Screen Reader-korostukseen</string>
+    <string name="keycombo_menu_focus_review_cursor">Siirrä Access Tech Screen Reader-korostus tarkastelukohdistimeen</string>
     <string name="keycombo_menu_review_cursor_on">Laita tarkastelukohdistin päälle</string>
     <string name="keycombo_menu_review_cursor_off">Laita tarkastelukohdistin pois päältä</string>
     <string name="keycombo_menu_recognize_screen_text">Tunnista näytön teksti</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Ryhmä, %d kohde</item>
         <item quantity="other">Ryhmä, %d kohdetta</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Laita SandFly-näppäimistösyöte päälle tai pois päältä</string>
-    <string name="keyboard_input_off">SandFly-näppäimistösyöte pois päältä</string>
-    <string name="keyboard_input_on">SandFly-näppäimistösyöte päällä</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Laita Access Tech Screen Reader-näppäimistösyöte päälle tai pois päältä</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader-näppäimistösyöte pois päältä</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader-näppäimistösyöte päällä</string>
 </resources>

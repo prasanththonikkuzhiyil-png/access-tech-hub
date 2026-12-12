@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Վերանայել տողի վերջը</string>
     <string name="keycombo_menu_review_click">Սեղմել վերանայման կուրսորի վրա</string>
     <string name="keycombo_menu_review_long_click">Երկար սեղմել վերանայման կուրսորի վրա</string>
-    <string name="keycombo_menu_review_move_to_focus">Տեղափոխել վերանայման կուրսորը SandFly-ի ֆոկուսին</string>
-    <string name="keycombo_menu_focus_review_cursor">Տեղափոխել SandFly-ի ֆոկուսը վերանայման կուրսորին</string>
+    <string name="keycombo_menu_review_move_to_focus">Տեղափոխել վերանայման կուրսորը Access Tech Screen Reader-ի ֆոկուսին</string>
+    <string name="keycombo_menu_focus_review_cursor">Տեղափոխել Access Tech Screen Reader-ի ֆոկուսը վերանայման կուրսորին</string>
     <string name="keycombo_menu_review_cursor_on">Միացնել վերանայման կուրսորը</string>
     <string name="keycombo_menu_review_cursor_off">Անջատել վերանայման կուրսորը</string>
     <string name="keycombo_menu_recognize_screen_text">Ճանաչել էկրանի տեքստը</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Խումբ, %d տարր</item>
         <item quantity="other">Խումբ, %d տարր</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Միացնել/անջատել SandFly-ի ստեղնաշարի կառավարումը</string>
-    <string name="keyboard_input_off">SandFly-ի ստեղնաշարի կառավարումն անջատված է</string>
-    <string name="keyboard_input_on">SandFly-ի ստեղնաշարի կառավարումը միացված է</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Միացնել/անջատել Access Tech Screen Reader-ի ստեղնաշարի կառավարումը</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader-ի ստեղնաշարի կառավարումն անջատված է</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader-ի ստեղնաշարի կառավարումը միացված է</string>
 </resources>

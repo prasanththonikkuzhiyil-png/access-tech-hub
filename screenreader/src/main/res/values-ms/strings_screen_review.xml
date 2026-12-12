@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Semak hujung baris</string>
     <string name="keycombo_menu_review_click">Klik pada kursor semakan</string>
     <string name="keycombo_menu_review_long_click">Klik panjang pada kursor semakan</string>
-    <string name="keycombo_menu_review_move_to_focus">Alih kursor semakan ke fokus SandFly</string>
-    <string name="keycombo_menu_focus_review_cursor">Alih fokus SandFly ke kursor semakan</string>
+    <string name="keycombo_menu_review_move_to_focus">Alih kursor semakan ke fokus Access Tech Screen Reader</string>
+    <string name="keycombo_menu_focus_review_cursor">Alih fokus Access Tech Screen Reader ke kursor semakan</string>
     <string name="keycombo_menu_review_cursor_on">Hidupkan kursor semakan</string>
     <string name="keycombo_menu_review_cursor_off">Matikan kursor semakan</string>
     <string name="keycombo_menu_recognize_screen_text">Kenali teks pada skrin</string>
@@ -51,7 +51,7 @@
     <plurals name="object_navigation_group">
         <item quantity="other">Kumpulan, %d item</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Hidupkan atau matikan input papan kekunci SandFly</string>
-    <string name="keyboard_input_off">Input papan kekunci SandFly dimatikan</string>
-    <string name="keyboard_input_on">Input papan kekunci SandFly dihidupkan</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Hidupkan atau matikan input papan kekunci Access Tech Screen Reader</string>
+    <string name="keyboard_input_off">Input papan kekunci Access Tech Screen Reader dimatikan</string>
+    <string name="keyboard_input_on">Input papan kekunci Access Tech Screen Reader dihidupkan</string>
 </resources>

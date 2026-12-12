@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Revisar o final da liña</string>
     <string name="keycombo_menu_review_click">Facer clic no cursor de revisión</string>
     <string name="keycombo_menu_review_long_click">Facer un clic longo no cursor de revisión</string>
-    <string name="keycombo_menu_review_move_to_focus">Mover o cursor de revisión ao foco de SandFly</string>
-    <string name="keycombo_menu_focus_review_cursor">Mover o foco de SandFly ao cursor de revisión</string>
+    <string name="keycombo_menu_review_move_to_focus">Mover o cursor de revisión ao foco de Access Tech Screen Reader</string>
+    <string name="keycombo_menu_focus_review_cursor">Mover o foco de Access Tech Screen Reader ao cursor de revisión</string>
     <string name="keycombo_menu_review_cursor_on">Activar o cursor de revisión</string>
     <string name="keycombo_menu_review_cursor_off">Desactivar o cursor de revisión</string>
     <string name="keycombo_menu_recognize_screen_text">Recoñecer texto na pantalla</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Grupo, %d elemento</item>
         <item quantity="other">Grupo, %d elementos</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Activar ou desactivar a entrada de teclado de SandFly</string>
-    <string name="keyboard_input_off">Desactivouse a entrada de teclado de SandFly</string>
-    <string name="keyboard_input_on">Activouse a entrada de teclado de SandFly</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Activar ou desactivar a entrada de teclado de Access Tech Screen Reader</string>
+    <string name="keyboard_input_off">Desactivouse a entrada de teclado de Access Tech Screen Reader</string>
+    <string name="keyboard_input_on">Activouse a entrada de teclado de Access Tech Screen Reader</string>
 </resources>

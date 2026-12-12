@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Sơ đồ bàn phím</string>
     <string name="item_file_exported">Đã xuất</string>
     <string name="item_file_export_failed">Không xuất được</string>
-    <string name="item_file_not_read">Tệp này không phải tệp mục của SandFly hoặc không đọc được</string>
+    <string name="item_file_not_read">Tệp này không phải tệp mục của Access Tech Screen Reader hoặc không đọc được</string>
     <string name="item_file_settings_file">Đây là tệp cài đặt. Hãy nhập tệp bằng Sao lưu và khôi phục &gt; Nhập cài đặt</string>
-    <string name="item_file_newer">Tệp này thuộc phiên bản SandFly mới hơn</string>
+    <string name="item_file_newer">Tệp này thuộc phiên bản Access Tech Screen Reader mới hơn</string>
     <string name="item_file_nothing_imported">Không nhập gì</string>
     <string name="item_file_imported">Đã nhập <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Đã bỏ qua:</string>

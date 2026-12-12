@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Prohlížecí kurzor: konec řádku</string>
     <string name="keycombo_menu_review_click">Kliknout na místě prohlížecího kurzoru</string>
     <string name="keycombo_menu_review_long_click">Dlouze kliknout na místě prohlížecího kurzoru</string>
-    <string name="keycombo_menu_review_move_to_focus">Přesunout prohlížecí kurzor na fokus SandFly</string>
-    <string name="keycombo_menu_focus_review_cursor">Přesunout fokus SandFly na prohlížecí kurzor</string>
+    <string name="keycombo_menu_review_move_to_focus">Přesunout prohlížecí kurzor na fokus Access Tech Screen Reader</string>
+    <string name="keycombo_menu_focus_review_cursor">Přesunout fokus Access Tech Screen Reader na prohlížecí kurzor</string>
     <string name="keycombo_menu_review_cursor_on">Zapnout prohlížecí kurzor</string>
     <string name="keycombo_menu_review_cursor_off">Vypnout prohlížecí kurzor</string>
     <string name="keycombo_menu_recognize_screen_text">Rozpoznat text na obrazovce</string>
@@ -54,7 +54,7 @@
         <item quantity="many">Skupina, %d položky</item>
         <item quantity="other">Skupina, %d položek</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Zapnout nebo vypnout ovládání klávesnice SandFly</string>
-    <string name="keyboard_input_off">Ovládání klávesnice SandFly je vypnuto</string>
-    <string name="keyboard_input_on">Ovládání klávesnice SandFly je zapnuto</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Zapnout nebo vypnout ovládání klávesnice Access Tech Screen Reader</string>
+    <string name="keyboard_input_off">Ovládání klávesnice Access Tech Screen Reader je vypnuto</string>
+    <string name="keyboard_input_on">Ovládání klávesnice Access Tech Screen Reader je zapnuto</string>
 </resources>

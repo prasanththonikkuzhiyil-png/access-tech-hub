@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Teklen mapak</string>
     <string name="item_file_exported">Esportatu da</string>
     <string name="item_file_export_failed">Ezin izan da esportatu</string>
-    <string name="item_file_not_read">Fitxategi hau ez da SandFly-en elementu-fitxategi bat, edo ezin izan da irakurri</string>
+    <string name="item_file_not_read">Fitxategi hau ez da Access Tech Screen Reader-en elementu-fitxategi bat, edo ezin izan da irakurri</string>
     <string name="item_file_settings_file">Hau ezarpenen fitxategi bat da. Inportatu Babeskopia eta leheneratzea &gt; Inportatu ezarpenak aukeran</string>
-    <string name="item_file_newer">Fitxategi hau SandFly-en bertsio berriago batekoa da</string>
+    <string name="item_file_newer">Fitxategi hau Access Tech Screen Reader-en bertsio berriago batekoa da</string>
     <string name="item_file_nothing_imported">Ez da ezer inportatu</string>
     <string name="item_file_imported">Inportatu da: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Kanpoan utzi da:</string>

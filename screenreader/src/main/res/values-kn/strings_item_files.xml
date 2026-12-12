@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">ಕೀಮ್ಯಾಪ್‌ಗಳು</string>
     <string name="item_file_exported">ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಾಡಲಾಗಿದೆ</string>
     <string name="item_file_export_failed">ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
-    <string name="item_file_not_read">ಈ ಫೈಲ್ SandFly ಐಟಂ ಫೈಲ್ ಅಲ್ಲ, ಅಥವಾ ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="item_file_not_read">ಈ ಫೈಲ್ Access Tech Screen Reader ಐಟಂ ಫೈಲ್ ಅಲ್ಲ, ಅಥವಾ ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
     <string name="item_file_settings_file">ಇದು ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಫೈಲ್. ಬ್ಯಾಕಪ್ ಮತ್ತು ಮರುಸ್ಥಾಪನೆ &gt; ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಇಂಪೋರ್ಟ್ ಮಾಡಿ ಮೂಲಕ ಇದನ್ನು ಇಂಪೋರ್ಟ್ ಮಾಡಿ</string>
-    <string name="item_file_newer">ಈ ಫೈಲ್ SandFly ನ ಹೊಸ ಆವೃತ್ತಿಯದ್ದು</string>
+    <string name="item_file_newer">ಈ ಫೈಲ್ Access Tech Screen Reader ನ ಹೊಸ ಆವೃತ್ತಿಯದ್ದು</string>
     <string name="item_file_nothing_imported">ಏನೂ ಇಂಪೋರ್ಟ್ ಆಗಿಲ್ಲ</string>
     <string name="item_file_imported">ಇಂಪೋರ್ಟ್ ಮಾಡಲಾಗಿದೆ: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">ಬಿಟ್ಟುಹೋದವು:</string>

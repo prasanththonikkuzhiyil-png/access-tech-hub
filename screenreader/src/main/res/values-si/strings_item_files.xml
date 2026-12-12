@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">යතුරු සිතියම්</string>
     <string name="item_file_exported">නිර්යාත කරන ලදී</string>
     <string name="item_file_export_failed">නිර්යාත කළ නොහැකි විය</string>
-    <string name="item_file_not_read">මෙය SandFly අයිතම ගොනුවක් නොවේ, නැතහොත් කියවිය නොහැකි විය</string>
+    <string name="item_file_not_read">මෙය Access Tech Screen Reader අයිතම ගොනුවක් නොවේ, නැතහොත් කියවිය නොහැකි විය</string>
     <string name="item_file_settings_file">මෙය සැකසුම් ගොනුවකි. එය උපස්ථ කිරීම සහ ප්‍රතිසාධනය &gt; සැකසීම් ආයාත කරන්න මගින් ආයාත කරන්න</string>
-    <string name="item_file_newer">මෙම ගොනුව SandFly හි අලුත් අනුවාදයකිනි</string>
+    <string name="item_file_newer">මෙම ගොනුව Access Tech Screen Reader හි අලුත් අනුවාදයකිනි</string>
     <string name="item_file_nothing_imported">කිසිවක් ආයාත නොකරන ලදී</string>
     <string name="item_file_imported">ආයාත කරන ලදී: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">ඉවත ලූ දේ:</string>

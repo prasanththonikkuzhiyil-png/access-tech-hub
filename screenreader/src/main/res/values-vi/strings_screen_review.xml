@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Duyệt cuối dòng</string>
     <string name="keycombo_menu_review_click">Nhấp tại con trỏ duyệt</string>
     <string name="keycombo_menu_review_long_click">Nhấp và giữ tại con trỏ duyệt</string>
-    <string name="keycombo_menu_review_move_to_focus">Chuyển con trỏ duyệt tới tiêu điểm SandFly</string>
-    <string name="keycombo_menu_focus_review_cursor">Chuyển tiêu điểm SandFly tới con trỏ duyệt</string>
+    <string name="keycombo_menu_review_move_to_focus">Chuyển con trỏ duyệt tới tiêu điểm Access Tech Screen Reader</string>
+    <string name="keycombo_menu_focus_review_cursor">Chuyển tiêu điểm Access Tech Screen Reader tới con trỏ duyệt</string>
     <string name="keycombo_menu_review_cursor_on">Bật con trỏ duyệt</string>
     <string name="keycombo_menu_review_cursor_off">Tắt con trỏ duyệt</string>
     <string name="keycombo_menu_recognize_screen_text">Nhận dạng văn bản trên màn hình</string>
@@ -51,7 +51,7 @@
     <plurals name="object_navigation_group">
         <item quantity="other">Nhóm, %d mục</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Bật hoặc tắt tính năng nhập bằng bàn phím SandFly</string>
-    <string name="keyboard_input_off">Tính năng nhập bằng bàn phím SandFly đang tắt</string>
-    <string name="keyboard_input_on">Tính năng nhập bằng bàn phím SandFly đang bật</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Bật hoặc tắt tính năng nhập bằng bàn phím Access Tech Screen Reader</string>
+    <string name="keyboard_input_off">Tính năng nhập bằng bàn phím Access Tech Screen Reader đang tắt</string>
+    <string name="keyboard_input_on">Tính năng nhập bằng bàn phím Access Tech Screen Reader đang bật</string>
 </resources>

@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Peta tombol</string>
     <string name="item_file_exported">Diekspor</string>
     <string name="item_file_export_failed">Tidak dapat mengekspor</string>
-    <string name="item_file_not_read">File ini bukan file item SandFly, atau tidak dapat dibaca</string>
+    <string name="item_file_not_read">File ini bukan file item Access Tech Screen Reader, atau tidak dapat dibaca</string>
     <string name="item_file_settings_file">Ini file setelan. Impor dengan Cadangkan dan pulihkan &gt; Impor setelan</string>
-    <string name="item_file_newer">File ini berasal dari SandFly versi yang lebih baru</string>
+    <string name="item_file_newer">File ini berasal dari Access Tech Screen Reader versi yang lebih baru</string>
     <string name="item_file_nothing_imported">Tidak ada yang diimpor</string>
     <string name="item_file_imported">Diimpor: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Dilewati:</string>

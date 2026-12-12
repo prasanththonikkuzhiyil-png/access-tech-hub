@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="sandfly_service_description">Wakati SandFly imewashwa, hutoa maelezo yanayotamkwa ili uweze kutumia kifaa chako bila kuangalia skrini. Hali hii inaweza kuwasaidia vipofu au watu wenye uwezo mdogo wa kuona.\n\nIli utumie SandFly:\n•  Telezesha kidole kulia au kushoto ili usogeze kati ya vipengee.\n•  Gusa mara mbili ili uwashe kipengee\n•  Buruta vidole viwili ili usogeze\n\nIli uzime SandFly:\n•  Gusa swichi. Utaona mstari.  Gusa swichi mara mbili.\n•  Kwenye ujumbe wa kuthibitisha, gusa SAWA. Kisha gusa SAWA mara mbili.</string>
-  <string name="sandfly_service_html_description"><![CDATA[Ukiwasha kipengele cha SandFly, hutoa maelezo yanayotamkwa ili uweze kutumia kifaa chako bila kuangalia skrini. Kipengele cha SandFly kinakusudiwa kutumiwa katika hali au na watu walio na matatizo ya kuona maudhui kwenye skrini.<br><br><b>Jinsi ya kutumia kipengele cha SandFly</b><br>• Telezesha kidole kulia au kushoto ili upitie vipengee<br>• Gusa mara mbili ili uwashe kipengee<br>• Buruta vidole viwili ili usogeze<br><b>Jinsi ya kuzima kipengele cha SandFly</b><br>1. Kwenye Mipangilio, gusa <b>Tumia SandFly</b>. Utaona mstari. Gusa mara mbili.<br>2. Kwenye ujumbe wa kuthibitisha, gusa <b>Sitisha</b>. Utaona mstari. Gusa mara mbili.]]></string>
+  <string name="sandfly_service_description">Wakati Access Tech Screen Reader imewashwa, hutoa maelezo yanayotamkwa ili uweze kutumia kifaa chako bila kuangalia skrini. Hali hii inaweza kuwasaidia vipofu au watu wenye uwezo mdogo wa kuona.\n\nIli utumie Access Tech Screen Reader:\n•  Telezesha kidole kulia au kushoto ili usogeze kati ya vipengee.\n•  Gusa mara mbili ili uwashe kipengee\n•  Buruta vidole viwili ili usogeze\n\nIli uzime Access Tech Screen Reader:\n•  Gusa swichi. Utaona mstari.  Gusa swichi mara mbili.\n•  Kwenye ujumbe wa kuthibitisha, gusa SAWA. Kisha gusa SAWA mara mbili.</string>
+  <string name="sandfly_service_html_description"><![CDATA[Ukiwasha kipengele cha Access Tech Screen Reader, hutoa maelezo yanayotamkwa ili uweze kutumia kifaa chako bila kuangalia skrini. Kipengele cha Access Tech Screen Reader kinakusudiwa kutumiwa katika hali au na watu walio na matatizo ya kuona maudhui kwenye skrini.<br><br><b>Jinsi ya kutumia kipengele cha Access Tech Screen Reader</b><br>• Telezesha kidole kulia au kushoto ili upitie vipengee<br>• Gusa mara mbili ili uwashe kipengee<br>• Buruta vidole viwili ili usogeze<br><b>Jinsi ya kuzima kipengele cha Access Tech Screen Reader</b><br>1. Kwenye Mipangilio, gusa <b>Tumia Access Tech Screen Reader</b>. Utaona mstari. Gusa mara mbili.<br>2. Kwenye ujumbe wa kuthibitisha, gusa <b>Sitisha</b>. Utaona mstari. Gusa mara mbili.]]></string>
   <string name="sandfly_service_summary">Tumia kisoma skrini ili usikie vipengee vikitamkwa kwa sauti</string>
-  <string name="sandfly_preferences_title">Mipangilio ya SandFly</string>
+  <string name="sandfly_preferences_title">Mipangilio ya Access Tech Screen Reader</string>
   <string name="tts_preferences_title">Kusoma maandishi kwa sauti</string>
   <string name="language_options">Lugha</string>
   <string name="spoken_language">Lugha inayozungumzwa</string>
@@ -13,7 +13,7 @@
   <string name="label_manager_summary_title">Dhibiti lebo maalumu</string>
   <string name="label_manager_package_title">Simamia Lebo za %1$s</string>
   <string name="manage_label">Dhibiti lebo</string>
-  <string name="label_manager_no_packages_message">Kwa sasa hakuna lebo maalumu\n\n<b>Jinsi ya kutengeneza lebo maalumu</b>\nNenda kwenye picha isiyo na lebo kisha weka lebo kupitia Menyu ya SandFly</string>
+  <string name="label_manager_no_packages_message">Kwa sasa hakuna lebo maalumu\n\n<b>Jinsi ya kutengeneza lebo maalumu</b>\nNenda kwenye picha isiyo na lebo kisha weka lebo kupitia Menyu ya Access Tech Screen Reader</string>
   <string name="label_manager_timestamp_text">Mara ya mwisho ilirekebishwa %1$s</string>
   <string name="search_mode_cancel">Utafutaji umeghairiwa.</string>
   <string name="notification_type_status_started">Imeanza</string>
@@ -68,7 +68,7 @@
   <string name="summary_pref_allow_frequent_content_change_announcement">Inajumuisha taarifa wakati wa kupakua, kufuata maelekezo ya safari kwa gari na zaidi. Ukizima, bado utapata taarifa mara chache.</string>
   <string name="title_pref_explore_by_touch">Chunguza kwa kugusa</string>
   <string name="title_pref_category_controls">Vidhibiti</string>
-  <string name="title_pref_category_reduce_latency_summary">Mipangilio hii hufanya SandFly kujibu haraka baada ya kugusa skrini</string>
+  <string name="title_pref_category_reduce_latency_summary">Mipangilio hii hufanya Access Tech Screen Reader kujibu haraka baada ya kugusa skrini</string>
   <string name="reset_latency_settings_title">Badilisha mipangilio yote ya muda wa kusubiri</string>
   <string name="title_pref_single_tap">Gusa mara moja ili uanze kutumia</string>
   <string name="summary_pref_single_tap">Gusa mara moja kipengee unacholenga ili ukifungue. Usogezaji wa haraka zaidi ukilinganishwa na kugusa mara mbili.</string>
@@ -85,7 +85,7 @@
   <string name="title_pref_category_manage_focus_indicator">Kiashiria cha umakini</string>
   <string name="title_pref_category_manage_gestures">Ishara</string>
   <string name="title_pref_manage_labels">Lebo maalum</string>
-  <string name="title_pref_category_context_menu">Menyu ya SandFly</string>
+  <string name="title_pref_category_context_menu">Menyu ya Access Tech Screen Reader</string>
   <string name="title_pref_category_selector_menu">Vidhibiti vya kusoma</string>
   <string name="title_pref_category_navigation_menu">Badilisha chaguo za kusogeza</string>
   <string name="title_pref_manage_keyboard_shortcuts">Mikato ya kibodi</string>
@@ -95,13 +95,13 @@
   <string name="title_pref_show_tos">Sheria na Masharti</string>
   <string name="title_pref_show_privacy_policy">Sera ya faragha</string>
   <string name="title_pref_category_fingerprint_touch_shortcuts">Ishara za alama ya kidole</string>
-  <string name="title_pref_category_tutorial">Mafunzo ya SandFly</string>
+  <string name="title_pref_category_tutorial">Mafunzo ya Access Tech Screen Reader</string>
   <string name="title_pref_category_help_no_tutorial">Usaidizi</string>
   <string name="title_pref_advanced_settings">Mipangilio ya kina</string>
-  <string name="title_pref_show_exit_watermark">Onyesha maagizo ya kuzima SandFly</string>
-  <string name="summary_pref_show_exit_watermark">SandFly inapowashwa, huonyesha jinsi ya kuizima</string>
-  <string name="sandfly_exit_watermark_text">Umewasha SandFly. Shikilia skrini kwa sekunde 5 ukitumia vidole 2 ili uizime. Ili uache kuonyesha ujumbe huu, gusa ukitumia vidole 3 ili ufungue menyu ya SandFly.</string>
-  <string name="sandfly_exit_watermark_hint_text">Inaonyesha bango linaloashiria kuwa umewasha kipengele cha SandFly. Shikilia vidole 2 kwenye skrini kwa sekunde 5 ili uzime kipengele cha SandFly. Nenda kwenye Mipangilio ya SandFly ili uondoe bango hili.</string>
+  <string name="title_pref_show_exit_watermark">Onyesha maagizo ya kuzima Access Tech Screen Reader</string>
+  <string name="summary_pref_show_exit_watermark">Access Tech Screen Reader inapowashwa, huonyesha jinsi ya kuizima</string>
+  <string name="sandfly_exit_watermark_text">Umewasha Access Tech Screen Reader. Shikilia skrini kwa sekunde 5 ukitumia vidole 2 ili uizime. Ili uache kuonyesha ujumbe huu, gusa ukitumia vidole 3 ili ufungue menyu ya Access Tech Screen Reader.</string>
+  <string name="sandfly_exit_watermark_hint_text">Inaonyesha bango linaloashiria kuwa umewasha kipengele cha Access Tech Screen Reader. Shikilia vidole 2 kwenye skrini kwa sekunde 5 ili uzime kipengele cha Access Tech Screen Reader. Nenda kwenye Mipangilio ya Access Tech Screen Reader ili uondoe bango hili.</string>
   <string name="reset_gesture_settings_title">Badilisha mipangilio ya ishara</string>
   <string name="one_finger_gestures_title">Kidole kimoja</string>
   <string name="one_finger_back_forth_gestures_title">Ishara za kidole kimoja za nyuma na mbele</string>
@@ -117,7 +117,7 @@
   <string name="pref_verbosity_preset_change">Sasa umewasha kipengele cha %1$s cha maneno mengi.</string>
   <string name="pref_gesture_set_entry_0">0</string>
   <string name="pref_gesture_set_entry_1">1</string>
-  <string name="keycombo_keymap_changes_instruction_title">Sasisha ramani ya vitufe kwenye SandFly</string>
+  <string name="keycombo_keymap_changes_instruction_title">Sasisha ramani ya vitufe kwenye Access Tech Screen Reader</string>
   <string name="keycombo_keymap_changes_activity_content">Ili uendelee kutumia mikato ya kibodi, nenda kwenye Mipangilio kisha uteue ramani chaguomsingi ya vitufe badala ya ramani ya kawaida ya vitufe.
       &lt;br&gt;&lt;br&gt;&lt;b&gt;Je, ramani chaguomsingi ya vitufe ni tofauti vipi?&lt;/b&gt;
       &lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Ina chaguo zaidi za usogezaji na usogezaji kwenye wavuti.&lt;/li&gt;
@@ -134,7 +134,7 @@
   <string name="keycombo_menu_announce_active_keymap">%1$s sasa imewashwa.</string>
   <string name="keycombo_menu_announce_reset_keymap">Imeweka upya maana ya kundi la vitufe.</string>
   <string name="keycombo_announce_shortcut_not_supported">Huwezi kutumia njia ya mkato</string>
-  <string name="value_new_keymap">Ramani ya vitufe ya SandFly</string>
+  <string name="value_new_keymap">Ramani ya vitufe ya Access Tech Screen Reader</string>
   <string name="keycombo_menu_category_navigation">Vitendo vya usogezaji</string>
   <string name="keycombo_menu_navigate_up">Sogeza kwenye aina iliyotangulia (kulingana na vidhibiti vya kusoma)</string>
   <string name="keycombo_menu_navigate_down">Sogeza kwenye aina inayofuata (kulingana na vidhibiti vya kusoma)</string>
@@ -181,12 +181,12 @@
   <string name="keycombo_menu_other_show_link_list">Onyesha orodha ya viungo</string>
   <string name="keycombo_menu_other_show_control_list">Onyesha orodha ya vidhibiti</string>
   <string name="keycombo_menu_other_show_table_list">Onyesha orodha ya majedwali</string>
-  <string name="keycombo_menu_other_sandfly_context_menu">Onyesha Menyu ya SandFly</string>
+  <string name="keycombo_menu_other_sandfly_context_menu">Onyesha Menyu ya Access Tech Screen Reader</string>
   <string name="keycombo_menu_other_custom_actions">Onyesha vitendo</string>
   <string name="keycombo_menu_other_language_options">Onyesha lugha zilizosakinishwa</string>
   <string name="keycombo_menu_other_copy_last_spoken_phrase">Nakili kauli ya mwisho iliyotamkwa</string>
   <string name="keycombo_menu_other_open_tts_settings">Fungua mipangilio ya kusoma maandishi kwa sauti</string>
-  <string name="keycombo_menu_other_open_sandfly_settings">Fungua mipangilio ya SandFly</string>
+  <string name="keycombo_menu_other_open_sandfly_settings">Fungua mipangilio ya Access Tech Screen Reader</string>
   <string name="keycombo_menu_other_report_issue">Tuma maoni</string>
   <string name="keycombo_menu_other_cycle_typing_echo">Badili kati ya sauti za kuandika</string>
   <string name="keycombo_menu_other_show_keyboard_shortcuts_dialog">Onyesha orodha mikato ya kibodi</string>
@@ -284,7 +284,7 @@
   <string name="pref_node_desc_order_title">Mpangilio wa maelezo ya kipengee</string>
   <string name="pref_time_feedback_format_title">Mfumo wa saa</string>
   <string name="title_pref_latency_reduction">Punguza muda wa kusubiri</string>
-  <string name="sandfly_latency_reduction_summary">Hufanya SandFly ijibu haraka baada ya kugusa skrini</string>
+  <string name="sandfly_latency_reduction_summary">Hufanya Access Tech Screen Reader ijibu haraka baada ya kugusa skrini</string>
   <string name="summary_pref_intonation">Tamka herufi zilizofutwa kwa sauti kali zaidi</string>
   <string name="title_pref_brailledisplay">Skrini ya nukta nundu</string>
   <string name="title_pref_brailleime">Kibodi ya nukta nundu</string>
@@ -310,14 +310,14 @@
   <string name="title_pref_typing_confirmation">Mbinu ya kuandika</string>
   <string name="title_pref_typing_long_tap_duration">Gusa na ushikilie ili kuchelewesha wakati wa kuandika</string>
   <string name="title_pref_touch_explore_timeout">Muda wa kusubiri kabla ya kuandika</string>
-  <string name="message_pref_touch_explore_latency">Kukawia kwa muda mfupi zaidi hufanya SandFly kuongea haraka baada ya kugusa kibodi.\n\nChagua kuchelewa</string>
+  <string name="message_pref_touch_explore_latency">Kukawia kwa muda mfupi zaidi hufanya Access Tech Screen Reader kuongea haraka baada ya kugusa kibodi.\n\nChagua kuchelewa</string>
   <string name="title_pref_touch_focus_timeout">Muda wa kusubiri kabla ya kutekeleza</string>
-  <string name="title_pref_sandfly_gesture_detection">Shughulikia ishara katika SandFly</string>
-  <string name="toast_pref_sandfly_gesture_detection">Zima kisha uwashe tena SandFly ili kuweka mipangilio.</string>
+  <string name="title_pref_sandfly_gesture_detection">Shughulikia ishara katika Access Tech Screen Reader</string>
+  <string name="toast_pref_sandfly_gesture_detection">Zima kisha uwashe tena Access Tech Screen Reader ili kuweka mipangilio.</string>
   <string name="title_pref_auto_image_captioning">Maelezo ya kiotomatiki</string>
   <string name="title_pref_gemini_settings">Mipangilio ya Gemini</string>
   <string name="title_pref_gemini_enabled">Amri za sauti za Gemini</string>
-  <string name="title_pref_category_automatic_description_summary">Pata maelezo ya kina ya picha ya AI unapochagua \“Toa maelezo kuhusu picha\” kwenye menyu ya SandFly.\n\nUnaweza pia kupata maelezo ya kiotomatiki ukiangazia picha au aikoni. Kipengele cha maelezo ya kiotomatiki hufanya kazi bila muunganisho wa intaneti.</string>
+  <string name="title_pref_category_automatic_description_summary">Pata maelezo ya kina ya picha ya AI unapochagua \“Toa maelezo kuhusu picha\” kwenye menyu ya Access Tech Screen Reader.\n\nUnaweza pia kupata maelezo ya kiotomatiki ukiangazia picha au aikoni. Kipengele cha maelezo ya kiotomatiki hufanya kazi bila muunganisho wa intaneti.</string>
   <string name="title_pref_icon_detection">Maelezo ya aikoni yanayowekwa kiotomatiki</string>
   <string name="title_pref_image_description">Maelezo ya picha yanayowekwa kiotomatiki</string>
   <string name="title_pref_text_recognition">Maelezo ya maandishi katika picha yanayowekwa kiotomatiki</string>
@@ -349,8 +349,8 @@
   <string name="summary_pref_gemini_support_disabled">Gemini imezimwa</string>
   <string name="screen_dimmed">Skrini imefichwa</string>
   <string name="screen_brightness_restored">Inaonyesha skrini</string>
-  <string name="screen_dimming_exit_instruction_line1">Huduma ya zana za ufikivu ya SandFly imeficha skrini</string>
-  <string name="screen_dimming_exit_instruction_line2">Ili ubadilishe hili, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> ili ufungue menyu ya SandFly, teua \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\", kisha uguse mara mbili.</string>
+  <string name="screen_dimming_exit_instruction_line1">Huduma ya zana za ufikivu ya Access Tech Screen Reader imeficha skrini</string>
+  <string name="screen_dimming_exit_instruction_line2">Ili ubadilishe hili, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> ili ufungue menyu ya Access Tech Screen Reader, teua \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\", kisha uguse mara mbili.</string>
   <string name="shortcut_title_basic_navigation">Usogezaji wa Msingi</string>
   <string name="shortcut_title_system_actions">Vitendo vya mfumo</string>
   <string name="shortcut_title_reading_control">Kusoma</string>
@@ -378,7 +378,7 @@
   <string name="shortcut_notifications">Arifa</string>
   <string name="shortcut_quick_settings">Mipangilio ya Haraka</string>
   <string name="shortcut_show_custom_actions">Onyesha vitendo maalum</string>
-  <string name="shortcut_sandfly_breakout">Fungua menyu ya SandFly</string>
+  <string name="shortcut_sandfly_breakout">Fungua menyu ya Access Tech Screen Reader</string>
   <string name="shortcut_pause_or_resume_feedback">Simamisha au uendeleze matamshi</string>
   <string name="shortcut_toggle_voice_feedback">Washa au uzime matamshi</string>
   <string name="shortcut_read_from_top">Soma kutoka juu</string>
@@ -393,10 +393,10 @@
   <string name="shortcut_perform_click_action">Washa</string>
   <string name="shortcut_perform_double_click_action">Bofya mara mbili</string>
   <string name="shortcut_perform_long_click_action">Gusa na ushikilie</string>
-  <string name="sandfly_menu_title">Menyu ya SandFly</string>
+  <string name="sandfly_menu_title">Menyu ya Access Tech Screen Reader</string>
   <string name="sandfly_menu_close_button_text">@string/close_string</string>
   <string name="sandfly_menu_more_options_text">Chaguo zaidi za menyu zinapatikana ukimaliza kuweka mipangilio au kufungua kifaa chako</string>
-  <string name="sandfly_menu_title_content_description">Menyu ya SandFly. Telezesha kidole kulia ili ugundue chaguo katika menyu ya SandFly.\n\nIli urudi kwenye mafunzo, tumia vidole 2 kutelezesha kushoto au kulia kutoka kwenye ukingo wa skrini yako.</string>
+  <string name="sandfly_menu_title_content_description">Menyu ya Access Tech Screen Reader. Telezesha kidole kulia ili ugundue chaguo katika menyu ya Access Tech Screen Reader.\n\nIli urudi kwenye mafunzo, tumia vidole 2 kutelezesha kushoto au kulia kutoka kwenye ukingo wa skrini yako.</string>
   <string name="shortcut_show_language_options">Badilisha lugha inayotamkwa</string>
   <string name="shortcut_select_next_setting">Kidhibiti kinachofuata cha kusoma</string>
   <string name="shortcut_select_previous_setting">Kidhibiti kilichotangulia cha kusoma</string>
@@ -474,7 +474,7 @@
   <string name="title_show_screen_search">Utafutaji kwenye skrini</string>
   <string name="title_show_voice_commands">Amri za sauti</string>
   <string name="title_show_keyboard_shortcuts">Mikato ya kibodi</string>
-  <string name="sandfly_show_sandfly_settings">Mipangilio ya SandFly</string>
+  <string name="sandfly_show_sandfly_settings">Mipangilio ya Access Tech Screen Reader</string>
   <string name="title_show_braille_display_settings">Mipangilio ya skrini ya nukta nundu</string>
   <string name="title_granularity_default">Usogezaji chaguomsingi</string>
   <string name="title_action_dismiss">Ondoa</string>
@@ -493,15 +493,15 @@
   <string name="summary_granularity">Soma kulingana na herufi, neno, mistari na zaidi</string>
   <string name="summary_read_from_top">Soma vipengee vyote kwenye skrini ukianzia juu</string>
   <string name="summary_read_from_current">Soma vipengee vyote kwenye skrini ukianzia kwenye kipengee kilichoangaziwa</string>
-  <string name="summary_copy_last_spoken_phrase">Nakili kauli ya mwisho iliyotamkwa na SandFly kwenye ubao wa kunakili ili uweze kubandika maandishi</string>
-  <string name="summary_spell_last_spoken_phrase">Endeleza kila herufi ya kauli ya mwisho iliyotamkwa na SandFly</string>
-  <string name="summary_repeat_last_spoken_phrase">Sikiliza kauli ya mwisho iliyotamkwa na SandFly tena</string>
+  <string name="summary_copy_last_spoken_phrase">Nakili kauli ya mwisho iliyotamkwa na Access Tech Screen Reader kwenye ubao wa kunakili ili uweze kubandika maandishi</string>
+  <string name="summary_spell_last_spoken_phrase">Endeleza kila herufi ya kauli ya mwisho iliyotamkwa na Access Tech Screen Reader</string>
+  <string name="summary_repeat_last_spoken_phrase">Sikiliza kauli ya mwisho iliyotamkwa na Access Tech Screen Reader tena</string>
   <string name="summary_perform_screen_search">Weka hoja ya utafutaji ili upate maandishi haya kwenye skrini</string>
-  <string name="summary_voice_commands">Dhibiti SandFly ukitumia sauti yako</string>
+  <string name="summary_voice_commands">Dhibiti Access Tech Screen Reader ukitumia sauti yako</string>
   <string name="summary_show_hide_screen">Ficha skrini yako ili isionekane kwa wengine ukiwa katika maeneo ya umma. Baada ya kuficha skrini yako, irejeshe katika hali ya kawaida.</string>
   <string name="summary_control_speak_time">Badilisha iwapo ungependa wakati utamkwe kwa sauti unapowasha skrini</string>
   <string name="summary_show_keyboard_shortcuts_preferences">Fungua orodha ya mikato ya kibodi</string>
-  <string name="summary_sandfly_preferences">Fungua mipangilio ya SandFly</string>
+  <string name="summary_sandfly_preferences">Fungua mipangilio ya Access Tech Screen Reader</string>
   <string name="summary_braile_display_preferences">Fungua mipangilio ya skrini ya nukta nundu</string>
   <string name="summary_system_actions">Nenda kwenye Mipangilio ya Haraka na programu zote</string>
   <string name="summary_tts_settings">Fungua mipangilio ya kusoma maandishi kwa sauti</string>
@@ -542,14 +542,14 @@
   <string name="summary_row">Ruka kati ya safu mlalo kwenye jedwali</string>
   <string name="summary_column">Ruka kati ya safu wima kwenye jedwali</string>
   <string name="summary_granularity_default">Soma kipengee kimoja kimoja</string>
-  <string name="summary_speech_rate">Badilisha kasi ya jinsi SandFly inavyozungumza</string>
+  <string name="summary_speech_rate">Badilisha kasi ya jinsi Access Tech Screen Reader inavyozungumza</string>
   <string name="summary_selector_menu_verbosity">Badilisha ikiwa vitufe, vidokezo vya matumizi na mengine yanasomwa kwa sauti</string>
   <string name="summary_selector_menu_punctuation">Chagua iwapo uakifishaji na ishara zinasomwa kwa sauti</string>
   <string name="summary_language">Badilisha lugha inayozungumzwa kwenye orodha ya lugha zinazopatikana za kusoma maandishi kwa sauti</string>
   <string name="summary_sound_feedback">Sikia madoido ya sauti unaposogeza, kama vile mlio wa kuthibitisha kitendo</string>
   <string name="summary_vibration_feedback">Hisi mitetemo ya vitendo kama vile kuchagua kipengee. Haiathiri mitetemo inayotoka kwenye programu au mfumo.</string>
   <string name="summary_hide_screen">Ficha skrini yako isionekane kwa wengine</string>
-  <string name="summary_audio_ducking">Punguza kiwango cha sauti zingine zinazocheza wakati SandFly inazungumza</string>
+  <string name="summary_audio_ducking">Punguza kiwango cha sauti zingine zinazocheza wakati Access Tech Screen Reader inazungumza</string>
   <string name="summary_support_scroll_seq">Sogeza mbele au nyuma</string>
   <string name="summary_support_change_a11y_volume">Ongeza au upunguze kiwango cha ufikivu</string>
   <string name="summary_support_change_touch_explore_latency">Ongeza au upunguze muda wa kusubiri kabla ya kutekeleza</string>
@@ -558,7 +558,7 @@
   <string name="summary_screen_overview_no_actions">Sikia muhtasari wa maudhui yaliyo kwenye skrini</string>
   <string name="summary_image_caption">Tamka maandishi na aikoni zilizo ndani ya picha iliyochaguliwa</string>
   <string name="summary_typo_suggestions">Huonyesha wakati kiteuzi kipo kwenye kosa la tahajia</string>
-  <string name="summary_cache_keyboard_keys">SandFly hupakia mapema matangazo ili kupunguza ucheleweshaji unapoandika</string>
+  <string name="summary_cache_keyboard_keys">Access Tech Screen Reader hupakia mapema matangazo ili kupunguza ucheleweshaji unapoandika</string>
   <string name="summary_cache_keyboard_keys_disabled">Tumia Huduma ya Google ya Kusoma Maandishi kwa Sauti ili utumie kipengele hiki</string>
   <string name="title_pref_shortcut_up">Telezesha kidole juu</string>
   <string name="title_pref_shortcut_up_xr">Geuza kiganja cha mkono usiotumia sana kuelekea ndani, bana na utelezeshe juu</string>
@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Mipangilio ya kibodi halisi ya Android</string>
   <string name="title_pref_keypad_letter_keys">Vitufe vya herufi hubonyeza vitufe vya kibodi ya nambari</string>
   <string name="title_pref_enter_sends_messages">Enter hutuma ujumbe</string>
-  <string name="sandfly_keyboard_name">Kibodi ya SandFly</string>
+  <string name="sandfly_keyboard_name">Kibodi ya Access Tech Screen Reader</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Kuandika kwa vitufe vilivyoshikiliwa</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Herufi ya Alt</item>
@@ -660,7 +660,7 @@
   <string name="sandfly_keyboard_chooser_item">%1$s, %2$d kati ya %3$d</string>
   <string name="sandfly_keyboard_no_matches">Hakuna zinazolingana</string>
   <string name="sandfly_keyboard_chooser_closed">Imefungwa</string>
-  <string name="sandfly_keyboard_needed">Inahitaji kibodi ya SandFly katika sehemu ya maandishi</string>
+  <string name="sandfly_keyboard_needed">Inahitaji kibodi ya Access Tech Screen Reader katika sehemu ya maandishi</string>
   <string name="shortcut_toggle_editing_mode">Washa au zima hali ya kuhariri</string>
   <string name="sandfly_keyboard_editing_mode_on">Hali ya kuhariri imewashwa</string>
   <string name="sandfly_keyboard_editing_mode_off">Hali ya kuhariri imezimwa</string>
@@ -686,7 +686,7 @@
   <string name="label_dialog_text">Weka maandishi yatakayotumika kama lebo ya kipengele hiki\nJina la mwonekano wa ndani: %1$s</string>
   <string name="label_dialog_edit_hint">Weka maandishi ya lebo</string>
   <string name="label_import">Ingiza lebo maalum</string>
-  <string name="label_import_dialog_title">Leta lebo maalum kwenye SandFly</string>
+  <string name="label_import_dialog_title">Leta lebo maalum kwenye Access Tech Screen Reader</string>
   <string name="label_import_dialog_message">Chagua ikiwa unataka kubatilisha au kuacha kutumia lebo zilizopo ikiwa zinakinzana</string>
   <string name="label_import_dialog_skip">Ruka</string>
   <string name="label_import_dialog_override">Batilisha</string>
@@ -699,7 +699,7 @@
   <string name="label_choose_app_to_import">Chagua programu ya kupakia lebo.</string>
   <string name="label_choose_app_to_export">Chagua programu itakayohamisha lebo:</string>
   <string name="dialog_title_dim_screen">Ungependa kuficha skrini?</string>
-  <string name="dialog_message_dim_screen">Hatua hii huzima skrini ili kuboresha faragha. Baadhi ya maudhui bado yanaweza kuonyeshwa, kama vile ujumbe wa kuwasha skrini tena au menyu za vipengele vya ufikivu kama vile SandFly.</string>
+  <string name="dialog_message_dim_screen">Hatua hii huzima skrini ili kuboresha faragha. Baadhi ya maudhui bado yanaweza kuonyeshwa, kama vile ujumbe wa kuwasha skrini tena au menyu za vipengele vya ufikivu kama vile Access Tech Screen Reader.</string>
   <string name="button_disable_all_events">Zima zote</string>
   <string name="button_enable_all_events">Washa zote</string>
   <string name="dialog_title_disable_exploration">Ungependa kuzima kipengee cha Chunguza kwa Kugusa?</string>
@@ -716,7 +716,7 @@
   <string name="dialog_title_diagnosis_mode">Ungependa kuwasha hali ya uchunguzi?</string>
   <string name="dialog_message_diagnosis_mode">Hali ya uchunguzi husaidia kutatua  Hali ya uchunguzi hubatilisha kugusa kwa ishara kwa vidole vinne, ili kunasa maudhui ya skrini na kuweka kwenye kumbukumbu za mfumo.  Maudhui ya skrini yanaweza kujumuisha taarifa binafsi. \n\n Unataka kuwasha kipengele cha hali ya uchunguzi?</string>
   <string name="title_request_phone_permission">Ungependa kuruhusu ufikiaji wa simu?</string>
-  <string name="message_request_phone_permission">Hatu hii husaidida SandFly kupunguza matangazo unapowasiliana kwenye simu</string>
+  <string name="message_request_phone_permission">Hatu hii husaidida Access Tech Screen Reader kupunguza matangazo unapowasiliana kwenye simu</string>
   <string name="continue_button">Endelea</string>
   <string name="links">Viungo</string>
   <string name="start_of_page">Hakuna %1$s iliyotangulia</string>
@@ -772,7 +772,7 @@
   <string name="title_pref_a11y_volume">Sauti ya zana za ufikivu</string>
   <string name="title_pref_touch_explore_latency">Muda wa kusubiri kabla ya kuandika</string>
   <string name="title_pref_touch_focus_latency">Muda wa kusubiri kabla ya kutekeleza</string>
-  <string name="message_pref_touch_focus_latency">Kucheleweshwa kwa muda mfupi hufanya SandFly kuongea haraka baada ya kugusa skrini</string>
+  <string name="message_pref_touch_focus_latency">Kucheleweshwa kwa muda mfupi hufanya Access Tech Screen Reader kuongea haraka baada ya kugusa skrini</string>
   <string name="message_pref_typing_method_prefix">Ili utumie ucheleweshaji wa kiwango cha chini zaidi unapoandika, chagua \"Shikilia kwa kidole ili uteue kitufe chochote, kisha uinue\"</string>
   <string name="message_pref_typing_method_postfix">Unaweza pia kutumia mguso wa kugawa ili uandike wakati wowote. Ili ufanye hivi, shikilia kwa kidole kimoja ili uchague kitufe chochote na utumie kidole kingine kugusa skrini.</string>
   <string name="title_pref_sandfly_speech_rate">Kasi ya kutamka</string>
@@ -802,13 +802,13 @@
   <string name="msg_matches_found">{matches,plural, =0{Haikupata matokeo yanayolingana kwenye skrini hii}=1{Tukio # linalingana}other{Matukio # yanalingana}}</string>
   <string name="msg_no_matches">Haikupata matokeo yanayolingana na hoja yako kwenye skrini</string>
   <string name="dialog_title_continuous_reading_mode">Jinsi kusoma mfululizo kunavyofanya kazi</string>
-  <string name="dialog_message_continuous_reading_mode">Baada ya kuchagua “Soma kutoka juu” au “Soma kuanzia kipengee kilichoangaziwa”, bado unaweza kwenda kwenye kipengee kilichotangulia au kinachofuata wakati maandishi yanasomwa. Hii inakuwezesha kurudi nyuma au kuruka mbele kwa urahisi.\n\nIli kurekebisha sauti wakati SandFly inazungumza, bonyeza kitufe cha kuongeza sauti au kupunguza sauti.</string>
+  <string name="dialog_message_continuous_reading_mode">Baada ya kuchagua “Soma kutoka juu” au “Soma kuanzia kipengee kilichoangaziwa”, bado unaweza kwenda kwenye kipengee kilichotangulia au kinachofuata wakati maandishi yanasomwa. Hii inakuwezesha kurudi nyuma au kuruka mbele kwa urahisi.\n\nIli kurekebisha sauti wakati Access Tech Screen Reader inazungumza, bonyeza kitufe cha kuongeza sauti au kupunguza sauti.</string>
   <string name="always_show_this_message_label">Onyesha ujumbe huu kila wakati</string>
-  <string name="dialog_title_voice_commands">Tumia amri za sauti ili udhibiti SandFly</string>
-  <string name="dialog_message_voice_commands">Haya ni baadhi ya mambo ambayo unaweza kusema:\n\n• Nakili\n• Soma kuanzia kipengee kilichoangaziwa\n• Tafuta [hifadhi]\n• Ongea [kwa kasi]\n• Mipangilio ya SandFly\n\nTamka \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" ili upate orodha ya amri zote za sauti</string>
+  <string name="dialog_title_voice_commands">Tumia amri za sauti ili udhibiti Access Tech Screen Reader</string>
+  <string name="dialog_message_voice_commands">Haya ni baadhi ya mambo ambayo unaweza kusema:\n\n• Nakili\n• Soma kuanzia kipengee kilichoangaziwa\n• Tafuta [hifadhi]\n• Ongea [kwa kasi]\n• Mipangilio ya Access Tech Screen Reader\n\nTamka \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" ili upate orodha ya amri zote za sauti</string>
   <string name="start_voice_command">Tumia amri za sauti</string>
-  <string name="dialog_title_pass_through_mode">Ruka ishara za SandFly ili utumie ishara za mfumo</string>
-  <string name="dialog_message_pass_through_mode">Ukisikia sauti ya kengele, unaweza kutumia ishara ya mfumo isiyotumika kwenye SandFly. Hii inajulikana kama ishara ya mfumo.</string>
+  <string name="dialog_title_pass_through_mode">Ruka ishara za Access Tech Screen Reader ili utumie ishara za mfumo</string>
+  <string name="dialog_message_pass_through_mode">Ukisikia sauti ya kengele, unaweza kutumia ishara ya mfumo isiyotumika kwenye Access Tech Screen Reader. Hii inajulikana kama ishara ya mfumo.</string>
   <string name="hint_pass_through_mode_on_for_keyboard_shortcuts">Inapuuza kitufe kinachofuata kubonyezwa</string>
   <string name="screen_search_hint_type_search_screen">Tafuta kwenye skrini</string>
   <string name="screen_search_hint_type_search_headings">Tafuta kwenye vichwa</string>
@@ -817,7 +817,7 @@
   <string name="screen_search_hint_type_search_controls">Tafuta kwenye vidhibiti</string>
   <string name="screen_search_hint_type_search_tables">Tafuta kwenye majedwali</string>
   <string name="sandfly_notification_channel_name">@string/sandfly_label</string>
-  <string name="sandfly_notification_channel_description">Kituo cha Arifa cha SandFly</string>
+  <string name="sandfly_notification_channel_description">Kituo cha Arifa cha Access Tech Screen Reader</string>
   <string name="speech_pitch_maximum">Kiimbo cha matamshi cha juu zaidi</string>
   <string name="speech_pitch_minimum">Kiimbo cha matamshi cha chini zaidi</string>
   <string name="reset_speech_rate_and_pitch">Weka upya kiwango na kasi ya kutamka</string>
@@ -831,13 +831,13 @@
   <string name="adjust_granularity_hint">%1$s ili usome kulingana na %2$s</string>
   <string name="adjust_typo_hint">%1$s ili uone mapendekezo.</string>
   <string name="use_action_hint">Gusa mara mbili ili utekeleze kitendo</string>
-  <string name="no_adjust_setting_gesture">Ili utumie hali hii, nenda kwenye mipangilio ya SandFly na uweke ishara ya \'<xliff:g example="selected setting next action">%1$s</xliff:g>\'</string>
-  <string name="no_navigate_typo_gesture">Ili utumie hali hii, nenda kwenye mipangilio ya SandFly na uweke ishara ya kikagua tahajia</string>
+  <string name="no_adjust_setting_gesture">Ili utumie hali hii, nenda kwenye mipangilio ya Access Tech Screen Reader na uweke ishara ya \'<xliff:g example="selected setting next action">%1$s</xliff:g>\'</string>
+  <string name="no_navigate_typo_gesture">Ili utumie hali hii, nenda kwenye mipangilio ya Access Tech Screen Reader na uweke ishara ya kikagua tahajia</string>
   <string name="use_spelling_suggestion_hint">Gusa mara mbili ili ubadilishe matini</string>
   <string name="screen_search_keyword_hint">neno muhimu ni %1$s</string>
-  <string name="screen_search_no_keyword_hint">Bado hakuna neno muhimu. Ili utafute hoja mpya, gusa na ushikilie kwa vidole vitatu au ufungue kipengele cha utafutaji kwenye skrini katika menyu ya SandFly.</string>
-  <string name="screen_search_no_keyword_hint_pre_r">Bado hakuna neno muhimu. Ili utafute hoja mpya, telezesha kidole kushoto kisha chini au ufungue kipengele cha utafutaji kwenye skrini katika menyu ya SandFly.</string>
-  <string name="switch_to_braille_keyboard_failure_msg">Hujawasha kibodi ya Nukta nundu. Nenda kwenye mipangilio ya SandFly, weka mipangilio ya kibodi ya Nukta nundu na ujaribu tena.</string>
+  <string name="screen_search_no_keyword_hint">Bado hakuna neno muhimu. Ili utafute hoja mpya, gusa na ushikilie kwa vidole vitatu au ufungue kipengele cha utafutaji kwenye skrini katika menyu ya Access Tech Screen Reader.</string>
+  <string name="screen_search_no_keyword_hint_pre_r">Bado hakuna neno muhimu. Ili utafute hoja mpya, telezesha kidole kushoto kisha chini au ufungue kipengele cha utafutaji kwenye skrini katika menyu ya Access Tech Screen Reader.</string>
+  <string name="switch_to_braille_keyboard_failure_msg">Hujawasha kibodi ya Nukta nundu. Nenda kwenye mipangilio ya Access Tech Screen Reader, weka mipangilio ya kibodi ya Nukta nundu na ujaribu tena.</string>
   <string name="suggestions_window_available">Mapendekezo yanapatikana</string>
   <string name="suggestions_window_available_with_gesture">Mapendekezo yanapatikana Ili ufikie, %1$s</string>
   <string name="heads_up_window_available">Umepokea arifa</string>
@@ -851,25 +851,25 @@
   <string name="training_finish_button">Kamilisha</string>
   <string name="training_navigate_up">Sogeza juu</string>
   <string name="training_tip">Kidokezo</string>
-  <string name="tv_training_overview_step_title">Jinsi SandFly inavyofanya kazi</string>
+  <string name="tv_training_overview_step_title">Jinsi Access Tech Screen Reader inavyofanya kazi</string>
   <string name="tv_training_overview_step_summary">Access Tech Screen Reader ni kisoma skrini kinachotokana na TalkBack ya Google. Husoma kwa sauti maandishi yaliyo kwenye skrini na kukupa maoni yanayotamkwa, ili uweze kutumia kifaa bila kuangalia skrini.\n\nAccess Tech Screen Reader ikiwa imewashwa, kipengee kilichochaguliwa kwenye skrini hutamkwa kwa sauti, wakati mwingine pamoja na maelezo au muktadha wa ziada.\n\nBonyeza Chagua ili uendelee. Kitufe cha Chagua kiko katikati ya kitufe cha mwelekeo, ambacho ni kitufe kikubwa cha mviringo kilicho juu ya kidhibiti cha mbali.</string>
   <string name="tv_training_remote_step_title">Ukitumia kiunga mbali chako</string>
   <string name="tv_training_remote_step_summary">Sogeza kwenye skrini ukitumia kitufe cha kuelekeza chenye umbo la mduara, kilicho upande wa juu wa kidhibiti chako cha mbali. Ili uchague, bonyeza katikati mwa kitufe cha kuelekeza kilichopo upande wa juu wa kidhibiti chako cha mbali.\n\nKwenye safu mlalo ya pili upande wa kushoto, kuna kitufe cha kurudi nyuma. Kwenye upande wa kulia kuna kitufe cha Maagizo ya sauti.\n\nKatika safu mlalo ya tatu kwenye upande wa kushoto, kuna kitufe cha ukurasa wa mwanzo. Kwenye upande wa kulia kuna kitufe cha kuzima sauti.\n\nKatika safu mlalo ya nne kwenye upande wa kushoto, kuna kitufe cha njia ya mkato ya YouTube. Kwenye upande wa kulia kuna kitufe cha njia ya mkato ya Netflix.\n\nKatika safu mlalo ya mwisho kuna vitufe viwili vidogo. Kitufe cha kushoto ni cha kuwasha/kuzima. Kitufe cha kulia kitafungua menyu ya kuingiza data kwenye TV.\n\nVitufe vya sauti vinapatikana upande wa kulia wa kidhibiti cha mbali.\n\nBonyeza Chagua ili uendelee.</string>
-  <string name="tv_training_shortcut_step_title">Njia ya mkato ya SandFly</string>
-  <string name="tv_training_shortcut_step_summary">Ili ufikie njia ya mkato ya SandFly, bonyeza na ushikilie kwa pamoja kitufe cha chini na cha kurudi nyuma, kwa sekunde 3. Hatua hii itawasha au kuzima SandFly.\n\nUnaweza pia kufikia njia hii ya mkato katika mipangilio ya TV yako.\n\nBonyeza Chagua ili uendelee.</string>
-  <string name="new_feature_in_sandfly_title">Vipengele vipya kwenye SandFly</string>
+  <string name="tv_training_shortcut_step_title">Njia ya mkato ya Access Tech Screen Reader</string>
+  <string name="tv_training_shortcut_step_summary">Ili ufikie njia ya mkato ya Access Tech Screen Reader, bonyeza na ushikilie kwa pamoja kitufe cha chini na cha kurudi nyuma, kwa sekunde 3. Hatua hii itawasha au kuzima Access Tech Screen Reader.\n\nUnaweza pia kufikia njia hii ya mkato katika mipangilio ya TV yako.\n\nBonyeza Chagua ili uendelee.</string>
+  <string name="new_feature_in_sandfly_title">Vipengele vipya kwenye Access Tech Screen Reader</string>
   <string name="exit_tutorial_title">Je, umekamilisha kupitia?</string>
-  <string name="exit_tutorial_content">Unaweza kuendelea na mafunzo wakati wowote katika mipangilio ya SandFly.</string>
-  <string name="exit_onboarding_content">Unaweza kurejea wakati wowote ili ukague vipengele vipya katika mipangilio ya SandFly.</string>
+  <string name="exit_tutorial_content">Unaweza kuendelea na mafunzo wakati wowote katika mipangilio ya Access Tech Screen Reader.</string>
+  <string name="exit_onboarding_content">Unaweza kurejea wakati wowote ili ukague vipengele vipya katika mipangilio ya Access Tech Screen Reader.</string>
   <string name="keep_reviewing_tutorial_button">Endelea kupitia</string>
-  <string name="welcome_to_updated_sandfly_title">Karibu kwenye toleo jipya la SandFly</string>
+  <string name="welcome_to_updated_sandfly_title">Karibu kwenye toleo jipya la Access Tech Screen Reader</string>
   <string name="navigation_heading">Usogezaji</string>
   <string name="setting_selector_heading">Vidhibiti vya kusoma</string>
   <string name="new_shortcut_gesture_pause_or_play_media_text">Ili usimamishe au ucheze maudhui katika programu ya video au muziki, gusa mara mbili ukitumia vidole viwili. Ijaribu sasa.</string>
   <string name="new_shortcut_gesture_pause_or_play_media_subtext">Programu zingine zinaweza kutumia ishara hii katika matukio kama vile kujibu au kukata simu. Huenda ishara hii isitumiwe na programu zote.</string>
   <string name="new_shortcut_gesture_pause_media_announcement">Maudhui yamesimamishwa au yanacheza. Kwa kawaida, hatua hii itasimamisha au kucheza video au muziki unaocheza sasa. Telezesha kidole kulia ili uendelee.</string>
-  <string name="new_shortcut_gesture_stop_speech_text">Ili usimamishe SandFly isizungumze kwa muda, gusa kwa vidole viwili.</string>
-  <string name="new_shortcut_gesture_stop_speech_announcement">Matamshi ya SandFly yamesimamishwa. Kwa kawaida hatua hii itasimamisha maneno ya sasa yanayotamkwa na SandFly. Telezesha kidole kulia ili uendelee.</string>
+  <string name="new_shortcut_gesture_stop_speech_text">Ili usimamishe Access Tech Screen Reader isizungumze kwa muda, gusa kwa vidole viwili.</string>
+  <string name="new_shortcut_gesture_stop_speech_announcement">Matamshi ya Access Tech Screen Reader yamesimamishwa. Kwa kawaida hatua hii itasimamisha maneno ya sasa yanayotamkwa na Access Tech Screen Reader. Telezesha kidole kulia ili uendelee.</string>
   <string name="new_shortcut_gesture_copy_text_text">Ili unakili maandishi, gusa mara mbili kwa vidole vitatu.</string>
   <string name="new_shortcut_gesture_copy_text_announcement">Maandishi yamenakiliwa. Kwa kawaida, hatua hii itanakili maandishi ambayo umechagua. Telezesha kidole kulia ili uendelee.</string>
   <string name="new_shortcut_gesture_paste_text_text">Ili ubandike maandishi, gusa mara tatu ukitumia vidole vitatu.</string>
@@ -879,27 +879,27 @@
   <string name="new_shortcut_gesture_selection_mode_text">Ili uanzishe au usimamishe hali ya kuchagua maandishi, gusa mara mbili na ushikilie ukitumia vidole viwili.</string>
   <string name="new_shortcut_gesture_selection_mode_on_announcement">Hali ya kuchagua imewashwa au imezimwa. Kwa kawaida, hatua hii itaanzisha au kusimamisha hali ya kuchagua maandishi unapokuwa katika sehemu ya kuweka maandishi. Telezesha kidole kulia ili uendelee.</string>
   <string name="new_shortcut_gesture_reading_menu_text">Ili utumie vidhibiti vya kusoma, telezesha vidole vitatu kushoto au kulia. Unaweza pia kutelezesha vidole vitatu juu au chini.</string>
-  <string name="new_shortcut_gesture_note">Kumbuka: Umeweka mapendeleo kwenye baadhi ya ishara zako, kwa hivyo huenda maelezo haya yasiwe sahihi. Ili ukague ishara zako, nenda kwenye mipangilio ya SandFly.</string>
-  <string name="welcome_to_android11_text">Tumeongeza ishara mpya ili kuongeza kasi ya SandFly na kuifanya iwe rahisi kuitumia.\n\nKwenye skrini hii, unaweza kuzifanyia majaribio ishara mpya. Unaweza kukagua maelezo haya katika mipangilio ya SandFly wakati wowote.</string>
-  <string name="new_gesture_notification_title">Ishara mpya katika SandFly</string>
-  <string name="new_gesture_notification_content">Gusa ili upate maelezo kuhusu jinsi ya kutumia SandFly haraka ukitumia ishara mpya.</string>
+  <string name="new_shortcut_gesture_note">Kumbuka: Umeweka mapendeleo kwenye baadhi ya ishara zako, kwa hivyo huenda maelezo haya yasiwe sahihi. Ili ukague ishara zako, nenda kwenye mipangilio ya Access Tech Screen Reader.</string>
+  <string name="welcome_to_android11_text">Tumeongeza ishara mpya ili kuongeza kasi ya Access Tech Screen Reader na kuifanya iwe rahisi kuitumia.\n\nKwenye skrini hii, unaweza kuzifanyia majaribio ishara mpya. Unaweza kukagua maelezo haya katika mipangilio ya Access Tech Screen Reader wakati wowote.</string>
+  <string name="new_gesture_notification_title">Ishara mpya katika Access Tech Screen Reader</string>
+  <string name="new_gesture_notification_content">Gusa ili upate maelezo kuhusu jinsi ya kutumia Access Tech Screen Reader haraka ukitumia ishara mpya.</string>
   <string name="dump_node_tree_description">Mfumo wa data wa ngazi umechapishwa kwenye kumbukumbu.</string>
   <string name="report_gesture_description">Hizi ni ishara zilizotekelezwa hivi majuzi, tafadhali ripoti ishara isiyo sahihi na ishara inayotarajiwa.</string>
-  <string name="update_welcome_sandfly_16.1">Sasisho hili la SandFly linakuwezesha utumie kipengele cha Toa maelezo kuhusu skrini katika lugha zaidi pamoja na maboresho mengine yanayofanya SandFly iwe rahisi kuitumia.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya katika skrini chache zinazofuata.\n\nUnaweza kusoma maelezo haya baadaye katika mipangilio ya SandFly &gt; Vipengele vipya kwenye SandFly.</string>
-  <string name="update_welcome_sandfly_16.1_tts">Sasisho hili la SandFly linakuwezesha utumie kipengele cha Toa maelezo kuhusu skrini katika lugha zaidi pamoja na maboresho mengine yanayofanya SandFly iwe rahisi kuitumia.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya katika skrini chache zinazofuata.\n\nUnaweza kusoma maelezo haya baadaye katika mipangilio ya SandFly kisha Vipengele vipya kwenye SandFly.</string>
+  <string name="update_welcome_sandfly_16.1">Sasisho hili la Access Tech Screen Reader linakuwezesha utumie kipengele cha Toa maelezo kuhusu skrini katika lugha zaidi pamoja na maboresho mengine yanayofanya Access Tech Screen Reader iwe rahisi kuitumia.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya katika skrini chache zinazofuata.\n\nUnaweza kusoma maelezo haya baadaye katika mipangilio ya Access Tech Screen Reader &gt; Vipengele vipya kwenye Access Tech Screen Reader.</string>
+  <string name="update_welcome_sandfly_16.1_tts">Sasisho hili la Access Tech Screen Reader linakuwezesha utumie kipengele cha Toa maelezo kuhusu skrini katika lugha zaidi pamoja na maboresho mengine yanayofanya Access Tech Screen Reader iwe rahisi kuitumia.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya katika skrini chache zinazofuata.\n\nUnaweza kusoma maelezo haya baadaye katika mipangilio ya Access Tech Screen Reader kisha Vipengele vipya kwenye Access Tech Screen Reader.</string>
   <string name="shortcut_for_dictation_title">Njia ya mkato ya kuandika kwa kutamka</string>
   <string name="shortcut_for_dictation_content">Sasa unaweza kugusa mara mbili ukitumia vidole viwili ili uanze au uache kuandika kwa kutamka unapotumia Gboard.
 &lt;br&gt;
 &lt;br&gt;Hakikisha kuwa unatumia toleo jipya kabisa la &lt;a href=\"https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin\"&gt;Gboard kutoka Google Play&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_content_without_google_play">Wakati Gboard iko kwenye skrini, sasa unaweza kugusa mara mbili ukitumia vidole viwili ili uanze kuandika kwa kutamka, kisha uguse mara mbili ukitumia vidole viwili ili uache.</string>
   <string name="announcing_text_formatting_title">Kutangaza muundo wa maandishi</string>
-  <string name="announcing_text_formatting_header">SandFly sasa inaweza kutangaza mabadiliko katika uumbizaji wa maandishi, kama vile herufi nzito, italiki na rangi ya maandishi. Ili kuanza:</string>
-  <string name="announcing_text_formatting_option1">Angazia kipengee chenye muundo, fungua menyu ya SandFly kisha uteue \"Eleza muundo wa maandishi\" au</string>
+  <string name="announcing_text_formatting_header">Access Tech Screen Reader sasa inaweza kutangaza mabadiliko katika uumbizaji wa maandishi, kama vile herufi nzito, italiki na rangi ya maandishi. Ili kuanza:</string>
+  <string name="announcing_text_formatting_option1">Angazia kipengee chenye muundo, fungua menyu ya Access Tech Screen Reader kisha uteue \"Eleza muundo wa maandishi\" au</string>
   <string name="announcing_text_formatting_option2">Weka kidhibiti cha kusoma cha muundo wa maandishi ambacho kitawasha au kuzima kutangaza mabadiliko ya muundo.</string>
   <string name="announcing_text_formatting_middle">Ukiwa tayari kujaribu, huu hapa ni mfano wa maandishi yaliyowekewa muundo:</string>
   <string name="announcing_text_formatting_tail">Iwapo ungependa kubadilisha jinsi muundo wa maandishi unavyotangazwa, unaweza kwenda katika %1$s.</string>
-  <string name="text_formatting_options_settings_path">Mipangilio ya SandFly &gt; Maneno mengi &gt; Chaguo za muundo wa maandishi</string>
-  <string name="text_formatting_options_settings_path_tts">Mipangilio ya SandFly kisha Maneno mengi kisha Chaguo za muundo wa maandishi</string>
+  <string name="text_formatting_options_settings_path">Mipangilio ya Access Tech Screen Reader &gt; Maneno mengi &gt; Chaguo za muundo wa maandishi</string>
+  <string name="text_formatting_options_settings_path_tts">Mipangilio ya Access Tech Screen Reader kisha Maneno mengi kisha Chaguo za muundo wa maandishi</string>
   <string name="announcing_text_formatiing_sample">Maandishi haya yana &lt;b&gt;herufi nzito&lt;/b&gt;, kumetameta kwa ujasiri,
 &lt;br&gt;Wakati haya &lt;u&gt;yamepigwa mstari&lt;/u&gt;, dokezo, bila shaka.&lt;br&gt;
 &lt;br&gt;&lt;span style=\"background-color:#f08080;\"&gt;Mawaridi ni mekundu&lt;/span&gt;, tangu jadi, ni kweli,
@@ -910,30 +910,30 @@
 &lt;br&gt;
 &lt;br&gt;Rangi zinaweza kuonyesha mwonekano angavu,
 &lt;br&gt;Kuanzia&lt;font color=\"#db372d\"&gt;nyekundu inayowaka&lt;/font&gt; hadi utulivu wa &lt;font color=\"#128937\"&gt;kijani kibichi&lt;/font&gt;.</string>
-  <string name="update_welcome_sandfly_16.2">Sasisho hili la SandFly linakuletea \"Ramani mpya ya vitufe iliyoboreshwa\" ya kibodi halisi, usaidizi wa matangazo ya muundo wa maandishi na mipangilio iliyobuniwa upya, pamoja na maboresho mengine ili kurahisisha utumiaji wa SandFly.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya kwenye skrini chache zinazofuata.\n\nUnaweza kukagua maelezo haya baadaye katika mipangilio ya SandFly &gt; Vipengele vipya kwenye SandFly.</string>
-  <string name="update_welcome_sandfly_16.2_tts">Sasisho hili la SandFly linakuletea \"Ramani mpya ya vitufe iliyoboreshwa\" ya kibodi halisi, usaidizi wa matangazo ya muundo wa maandishi na mipangilio iliyobuniwa upya, pamoja na maboresho mengine ili kurahisisha utumiaji wa SandFly.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya kwenye skrini chache zinazofuata.\n\nUnaweza kukagua maelezo haya baadaye katika mipangilio ya SandFly kisha Vipengele vipya kwenye SandFly.</string>
+  <string name="update_welcome_sandfly_16.2">Sasisho hili la Access Tech Screen Reader linakuletea \"Ramani mpya ya vitufe iliyoboreshwa\" ya kibodi halisi, usaidizi wa matangazo ya muundo wa maandishi na mipangilio iliyobuniwa upya, pamoja na maboresho mengine ili kurahisisha utumiaji wa Access Tech Screen Reader.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya kwenye skrini chache zinazofuata.\n\nUnaweza kukagua maelezo haya baadaye katika mipangilio ya Access Tech Screen Reader &gt; Vipengele vipya kwenye Access Tech Screen Reader.</string>
+  <string name="update_welcome_sandfly_16.2_tts">Sasisho hili la Access Tech Screen Reader linakuletea \"Ramani mpya ya vitufe iliyoboreshwa\" ya kibodi halisi, usaidizi wa matangazo ya muundo wa maandishi na mipangilio iliyobuniwa upya, pamoja na maboresho mengine ili kurahisisha utumiaji wa Access Tech Screen Reader.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya kwenye skrini chache zinazofuata.\n\nUnaweza kukagua maelezo haya baadaye katika mipangilio ya Access Tech Screen Reader kisha Vipengele vipya kwenye Access Tech Screen Reader.</string>
   <string name="new_settings_layout_title">Muundo mpya wa mipangilio</string>
   <string name="new_settings_layout_text">Vikundi vya mipangilio vimesasishwa ili kurahisisha kupata vipengele. Unaweza pia kupata aina mpya za mipangilio, kama vile mipangilio ya kibodi.</string>
   <string name="split_tap_everywhere_title">Mguso wa kugawa kila mahali</string>
   <string name="split_tap_everywhere_text">Sasa unaweza kutumia mguso wa kugawa kila mahali ili uwezeshe vipengee, hata nje ya kibodi. Ili ukitumie, pekua skrini ukitumia kidole kimoja, kisha bila kuondoa kidole cha kwanza, gusa skrini ukitumia kidole kingine ili uwezeshe kipengee kinachoangaziwa kwa sasa.</string>
   <string name="keyboard_enhanced_keymap_title">Kibodi: Ramani ya vitufe iliyoboreshwa</string>
-  <string name="keyboard_enhanced_keymap_text">SandFly sasa ina \"Ramani ya vitufe iliyoboreshwa\" ya kibodi halisi, inayoangazia amri na njia za mkato mbalimbali. Uboreshaji huu unajumuisha \"hali ya kuvinjari\" kwa usogezaji bora zaidi wa wavuti, kurahisisha urambazaji na mwingiliano kwa watumiaji wa SandFly wanaotegemea kibodi halisi. Unaweza kubadilisha hadi \"Ramani ya vitufe iliyoboreshwa\" katika <xliff:g id="settings_path">%1$s</xliff:g>.\n\nIkiwa unatumia skrini ya nukta nundu, unaweza pia kutumia mikato mpya ya hali ya kuvinjari ili kupitia maudhui moja kwa moja kutoka kwenye skrini yako ya nukta nundu. Baadhi ya njia za mkato za skrini ya nukta nundu zilibadilishwa ili kushughulikia mabadiliko haya. Unaweza kuona orodha ya mikato yote ya skrini ya nukta nundu katika <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
-  <string name="keyboard_shortcuts_link">Mipangilio ya SandFly &gt; Mikato ya kibodi</string>
-  <string name="keyboard_shortcuts_link_tts">Mipangilio ya SandFly kisha Mikato ya kibodi</string>
+  <string name="keyboard_enhanced_keymap_text">Access Tech Screen Reader sasa ina \"Ramani ya vitufe iliyoboreshwa\" ya kibodi halisi, inayoangazia amri na njia za mkato mbalimbali. Uboreshaji huu unajumuisha \"hali ya kuvinjari\" kwa usogezaji bora zaidi wa wavuti, kurahisisha urambazaji na mwingiliano kwa watumiaji wa Access Tech Screen Reader wanaotegemea kibodi halisi. Unaweza kubadilisha hadi \"Ramani ya vitufe iliyoboreshwa\" katika <xliff:g id="settings_path">%1$s</xliff:g>.\n\nIkiwa unatumia skrini ya nukta nundu, unaweza pia kutumia mikato mpya ya hali ya kuvinjari ili kupitia maudhui moja kwa moja kutoka kwenye skrini yako ya nukta nundu. Baadhi ya njia za mkato za skrini ya nukta nundu zilibadilishwa ili kushughulikia mabadiliko haya. Unaweza kuona orodha ya mikato yote ya skrini ya nukta nundu katika <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
+  <string name="keyboard_shortcuts_link">Mipangilio ya Access Tech Screen Reader &gt; Mikato ya kibodi</string>
+  <string name="keyboard_shortcuts_link_tts">Mipangilio ya Access Tech Screen Reader kisha Mikato ya kibodi</string>
   <string name="braille_display_settings_link">Mipangilio ya skrini ya nukta nundu</string>
   <string name="keyboard_smart_browse_mode_title">Kibodi: Hali mahiri ya kuvinjari</string>
-  <string name="keyboard_smart_browse_mode_text">Hali mahiri ya kuvinjari ya SandFly huzima hali ya kuvinjari kwenye sehemu ya kubadilisha ili ikusaidie kuandika ukitumia kibodi halisi unapovinjari katika wavuti. Kisha huwasha tena unapobadilisha hadi kwenye sehemu isiyoweza kubadilishwa katika wavuti ili uweze kuendelea kuvinjari kwa urahisi. Unaweza kuwasha au kuzima \"Hali mahiri ya kuvinjari\" katika <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_smart_browse_mode_text">Hali mahiri ya kuvinjari ya Access Tech Screen Reader huzima hali ya kuvinjari kwenye sehemu ya kubadilisha ili ikusaidie kuandika ukitumia kibodi halisi unapovinjari katika wavuti. Kisha huwasha tena unapobadilisha hadi kwenye sehemu isiyoweza kubadilishwa katika wavuti ili uweze kuendelea kuvinjari kwa urahisi. Unaweza kuwasha au kuzima \"Hali mahiri ya kuvinjari\" katika <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <string name="keyboard_tutorial_title">Mafunzo ya kibodi</string>
-  <string name="keyboard_tutorial_text">SandFly sasa inajumuisha Mafunzo ya Kibodi yaliyobuniwa ili kukusaidia ujifunze mikato ya kibodi na amri za Ramani ya vitufe iliyoboreshwa unapotumia kibodi halisi. Ili ufikie mafunzo, nenda kwenye: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_tutorial_text">Access Tech Screen Reader sasa inajumuisha Mafunzo ya Kibodi yaliyobuniwa ili kukusaidia ujifunze mikato ya kibodi na amri za Ramani ya vitufe iliyoboreshwa unapotumia kibodi halisi. Ili ufikie mafunzo, nenda kwenye: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <string name="tutorial_entry_point_title">Mafunzo</string>
-  <string name="welcome_to_sandfly_title">Karibu kwenye SandFly</string>
-  <string name="sandfly_is_on">SandFly imewashwa</string>
-  <string name="sandfly_turn_off_description">SandFly husoma maudhui kwenye skrini yako kwa sauti na kubadilisha jinsi uelekezaji hufanya kazi kwenye kifaa chako. Ili uizime, gusa “Zima SandFly” mara mbili.</string>
-  <string name="turn_off_sandfly">Zima SandFly</string>
+  <string name="welcome_to_sandfly_title">Karibu kwenye Access Tech Screen Reader</string>
+  <string name="sandfly_is_on">Access Tech Screen Reader imewashwa</string>
+  <string name="sandfly_turn_off_description">Access Tech Screen Reader husoma maudhui kwenye skrini yako kwa sauti na kubadilisha jinsi uelekezaji hufanya kazi kwenye kifaa chako. Ili uizime, gusa “Zima Access Tech Screen Reader” mara mbili.</string>
+  <string name="turn_off_sandfly">Zima Access Tech Screen Reader</string>
   <string name="tap_again_to_turn_off">Gusa tena ili uzime</string>
-  <string name="sandfly_turn_off_description_pointer_and_touch">SandFly husoma maudhui kwenye skrini yako kwa sauti na kubadilisha jinsi usogezaji hufanya kazi kwenye kifaa chako. Ili uizime, chagua \"Zima SandFly\" au uiguse mara 2.</string>
-  <string name="welcome_to_sandfly_text">Kipengele cha SandFly hutoa maelezo yanayotamkwa ili uweze kutumia kifaa chako bila kuangalia skrini. Kipengele cha SandFly kinaweza kuwasaidia watu walio na matatizo ya kuona skrini. \n\nKama ungependa kuwasha au kuzima kipengele cha SandFly ukitumia vitufe vya sauti, unaweza kuweka njia ya mkato katika mipangilio ya SandFly &gt; Njia ya mkato ya SandFly.\n\nKipengele cha SandFly kikiwashwa, kipengee kinachoangaziwa kwenye skrini hutamkwa kwa sauti.\n\nUkitelezesha kidole kulia utaenda kwenye kipengee kinachofuata na ukitelezesha kidole kushoto utaenda kwenye kipengee kilichotangulia.\n\nTelezesha kidole kulia sasa ili upate kitufe kinachofuata.</string>
-  <string name="welcome_to_sandfly_text_tts">Kipengele cha SandFly hutoa maelezo yanayotamkwa ili uweze kutumia kifaa chako bila kuangalia skrini. Kipengele cha SandFly kinaweza kuwasaidia watu walio na matatizo ya kuona skrini. \n\nKama ungependa kuwasha au kuzima kipengele cha SandFly ukitumia vitufe vya sauti, unaweza kuteua njia ya mkato katika mipangilio ya SandFly kisha Njia ya mkato ya SandFly.\n\nUkiwasha kipengele cha SandFly, maudhui yanayoangaziwa kwenye skrini hutamkwa kwa sauti.\n\nUkitelezesha kidole kulia, utakwenda kwenye kipengee kinachofuata na ukitelezesha kidole kushoto utakwenda kwenye kipengee kilichotangulia.\n\nTelezesha kidole kulia sasa ili upate kitufe kinachofuata.</string>
+  <string name="sandfly_turn_off_description_pointer_and_touch">Access Tech Screen Reader husoma maudhui kwenye skrini yako kwa sauti na kubadilisha jinsi usogezaji hufanya kazi kwenye kifaa chako. Ili uizime, chagua \"Zima Access Tech Screen Reader\" au uiguse mara 2.</string>
+  <string name="welcome_to_sandfly_text">Kipengele cha Access Tech Screen Reader hutoa maelezo yanayotamkwa ili uweze kutumia kifaa chako bila kuangalia skrini. Kipengele cha Access Tech Screen Reader kinaweza kuwasaidia watu walio na matatizo ya kuona skrini. \n\nKama ungependa kuwasha au kuzima kipengele cha Access Tech Screen Reader ukitumia vitufe vya sauti, unaweza kuweka njia ya mkato katika mipangilio ya Access Tech Screen Reader &gt; Njia ya mkato ya Access Tech Screen Reader.\n\nKipengele cha Access Tech Screen Reader kikiwashwa, kipengee kinachoangaziwa kwenye skrini hutamkwa kwa sauti.\n\nUkitelezesha kidole kulia utaenda kwenye kipengee kinachofuata na ukitelezesha kidole kushoto utaenda kwenye kipengee kilichotangulia.\n\nTelezesha kidole kulia sasa ili upate kitufe kinachofuata.</string>
+  <string name="welcome_to_sandfly_text_tts">Kipengele cha Access Tech Screen Reader hutoa maelezo yanayotamkwa ili uweze kutumia kifaa chako bila kuangalia skrini. Kipengele cha Access Tech Screen Reader kinaweza kuwasaidia watu walio na matatizo ya kuona skrini. \n\nKama ungependa kuwasha au kuzima kipengele cha Access Tech Screen Reader ukitumia vitufe vya sauti, unaweza kuteua njia ya mkato katika mipangilio ya Access Tech Screen Reader kisha Njia ya mkato ya Access Tech Screen Reader.\n\nUkiwasha kipengele cha Access Tech Screen Reader, maudhui yanayoangaziwa kwenye skrini hutamkwa kwa sauti.\n\nUkitelezesha kidole kulia, utakwenda kwenye kipengee kinachofuata na ukitelezesha kidole kushoto utakwenda kwenye kipengee kilichotangulia.\n\nTelezesha kidole kulia sasa ili upate kitufe kinachofuata.</string>
   <string name="welcome_to_sandfly_page_idle_announcement">Telezesha kidole kulia sasa ili upate kitufe kinachofuata</string>
   <string name="explore_by_touch_title">Buruta kidole chako ili ugundue</string>
   <string name="explore_by_touch_text">Unaweza pia kuangazia kipengee kwa kuburuta kidole chako kwenye skrini.\n\nJaribu kufanya hivyo sasa kwa kugusa skrini na kuburuta kuelekea kona ya chini kushoto hadi utakapopata kitufe cha \"Inayofuata\".</string>
@@ -942,7 +942,7 @@
   <string name="scrolling_item_text">Jaribu kusogeza kwa kutelezesha juu au chini ukitumia vidole 2</string>
   <string name="scrolling_text_completed">Kazi nzuri! Umesogeza hadi sehemu ya chini ya skrini.\n\nTelezesha kidole kulia ili upate kitufe kinachofuata.</string>
   <string name="system_gestures_title">Weka kidole 1 kwenye ishara za mfumo</string>
-  <string name="system_gestures_text">Hii inamaanisha kuwa unapotumia SandFly, unaweza kwenda kwenye skrini ya kwanza kwa kutelezesha vidole 2 juu kutoka chini badala ya kidole 1.\n\nUkijaribu ishara hizi sasa utafunga mafunzo. Huenda ukahitaji kusubiri hadi utakapokamilisha mafunzo.</string>
+  <string name="system_gestures_text">Hii inamaanisha kuwa unapotumia Access Tech Screen Reader, unaweza kwenda kwenye skrini ya kwanza kwa kutelezesha vidole 2 juu kutoka chini badala ya kidole 1.\n\nUkijaribu ishara hizi sasa utafunga mafunzo. Huenda ukahitaji kusubiri hadi utakapokamilisha mafunzo.</string>
   <string name="system_gestures_home_text">Ili uende kwenye skrini ya kwanza, telezesha vidole 2 juu kutoka sehemu ya chini ya skrini.</string>
   <string name="system_gestures_overview_screen_text">Ili uende kwenye programu zako za hivi majuzi, telezesha vidole 2 juu kutoka sehemu ya chini ya skrini na ushikilie. Kisha uachilie. Hatua hii itakupeleka kwenye skrini ya muhtasari.</string>
   <string name="system_gestures_back_text">Ili urudi nyuma, anzia kwenye ukingo wa kushoto au kulia na utelezeshe vidole 2 kuelekea katikati mwa skrini yako.</string>
@@ -950,18 +950,18 @@
   <string name="system_gestures_open_notifications_text_for_3_button_navigation">Ili ufungue arifa, telezesha vidole 2 chini kutoka sehemu ya juu ya skrini. Kisha unaweza kufunga arifa kwa kutelezesha tena vidole 2 juu.\n\nJaribu sasa.</string>
   <string name="system_gestures_accessibility_shortcut_text">Ili ufungue njia yako ya mkato ya ufikivu, telezesha vidole 3 juu kutoka sehemu ya chini ya skrini.</string>
   <string name="adjusting_volume_title">Kurekebisha kiwango cha sauti</string>
-  <string name="adjusting_volume_head">Kiwango cha sauti ya SandFly kinajulikana kama kiwango cha sauti ya ufikivu. Hurekebishwa kando na sauti ya maudhui.\n\nIli urekebishe kiwango cha sauti ya ufikivu:</string>
+  <string name="adjusting_volume_head">Kiwango cha sauti ya Access Tech Screen Reader kinajulikana kama kiwango cha sauti ya ufikivu. Hurekebishwa kando na sauti ya maudhui.\n\nIli urekebishe kiwango cha sauti ya ufikivu:</string>
   <string name="adjusting_volume_first_instruction">Shikilia kidole 1 kwenye skrini</string>
   <string name="adjusting_volume_second_instruction">Ukiwa umeshikilia, bonyeza kitufe cha kuongeza au kupunguza sauti kilicho pembeni mwa kifaa chako</string>
   <string name="adjusting_volume_tail">Utasikia kiwango kipya cha sauti ya ufikivu baada ya sekunde chache.\n\nJaribu kurekebisha kiwango cha sauti ya ufikivu sasa.</string>
   <string name="menus_title">Kutumia menyu na vidhibiti</string>
-  <string name="menus_sandfly_menu_text">Menyu ya SandFly inajumuisha mipangilio na vidhibiti unavyoweza kuhitaji mara kwa mara.\n\nFungua menyu ya SandFly sasa kwa kugusa skrini kwa vidole vitatu.</string>
-  <string name="menus_sandfly_menu_text_pre_r">Menyu ya SandFly inajumuisha mipangilio na vidhibiti unavyoweza kuhitaji mara kwa mara.\n\nFungua menyu ya SandFly sasa kwa kutelezesha kidole chini kisha kulia.</string>
-  <string name="menus_selector_text">Njia hizi za mkato zinaweza kukusaidia kubadilisha mipangilio kwa haraka, kama vile kubadilisha usogezaji wako kutoka herufi hadi maneno au kubadilisha kasi ya kutamka ya SandFly.\n\nIli ubadilishe vidhibiti vyako vya kusoma kwa haraka, telezesha vidole vitatu kushoto au utelezeshe vidole vitatu kulia.\n\nUnaweza kuweka mapendeleo ya menyu ya SandFly na vidhibiti vyako vya kusoma baadaye katika mipangilio ya SandFly.</string>
-  <string name="menus_selector_text_pre_r">Njia hizi za mkato zinaweza kukusaidia kubadilisha mipangilio kwa haraka, kama vile kubadilisha usogezaji wako kutoka herufi kuwa maneno au kubadilisha kasi ya kutamka ya SandFly.\n\nIli ubadilishe vidhibiti vyako vya kusoma kwa haraka, telezesha kidole chini kisha juu tena.\n\nUnaweza kuweka mapendeleo ya menyu ya SandFly na vidhibiti vyako vya kusoma baadaye katika mipangilio ya SandFly.</string>
+  <string name="menus_sandfly_menu_text">Menyu ya Access Tech Screen Reader inajumuisha mipangilio na vidhibiti unavyoweza kuhitaji mara kwa mara.\n\nFungua menyu ya Access Tech Screen Reader sasa kwa kugusa skrini kwa vidole vitatu.</string>
+  <string name="menus_sandfly_menu_text_pre_r">Menyu ya Access Tech Screen Reader inajumuisha mipangilio na vidhibiti unavyoweza kuhitaji mara kwa mara.\n\nFungua menyu ya Access Tech Screen Reader sasa kwa kutelezesha kidole chini kisha kulia.</string>
+  <string name="menus_selector_text">Njia hizi za mkato zinaweza kukusaidia kubadilisha mipangilio kwa haraka, kama vile kubadilisha usogezaji wako kutoka herufi hadi maneno au kubadilisha kasi ya kutamka ya Access Tech Screen Reader.\n\nIli ubadilishe vidhibiti vyako vya kusoma kwa haraka, telezesha vidole vitatu kushoto au utelezeshe vidole vitatu kulia.\n\nUnaweza kuweka mapendeleo ya menyu ya Access Tech Screen Reader na vidhibiti vyako vya kusoma baadaye katika mipangilio ya Access Tech Screen Reader.</string>
+  <string name="menus_selector_text_pre_r">Njia hizi za mkato zinaweza kukusaidia kubadilisha mipangilio kwa haraka, kama vile kubadilisha usogezaji wako kutoka herufi kuwa maneno au kubadilisha kasi ya kutamka ya Access Tech Screen Reader.\n\nIli ubadilishe vidhibiti vyako vya kusoma kwa haraka, telezesha kidole chini kisha juu tena.\n\nUnaweza kuweka mapendeleo ya menyu ya Access Tech Screen Reader na vidhibiti vyako vya kusoma baadaye katika mipangilio ya Access Tech Screen Reader.</string>
   <string name="all_set_title">Tayari!</string>
-  <string name="all_set_text">Uko tayari kutumia SandFly.\n\nEndelea kujifunza kuhusu mada nyingine sasa, au usome maelezo haya katika mipangilio ya SandFly wakati wowote.</string>
-  <string name="sandfly_tutorial_text">Telezesha kidole kulia ili uchague mada. Ili upate hali bora ya utumiaji, washa kipengele cha SandFly kabla uanze.</string>
+  <string name="all_set_text">Uko tayari kutumia Access Tech Screen Reader.\n\nEndelea kujifunza kuhusu mada nyingine sasa, au usome maelezo haya katika mipangilio ya Access Tech Screen Reader wakati wowote.</string>
+  <string name="sandfly_tutorial_text">Telezesha kidole kulia ili uchague mada. Ili upate hali bora ya utumiaji, washa kipengele cha Access Tech Screen Reader kabla uanze.</string>
   <string name="basic_navigation_link_text">Usogezaji wa msingi</string>
   <string name="basic_navigation_link_subtext">Kubadili kati ya vipengee, kusogeza, kutumia menyu na zaidi</string>
   <string name="text_editing_link_text">Kuhariri maandishi</string>
@@ -971,14 +971,14 @@
   <string name="image_description_link_text">Maelezo kuhusu picha</string>
   <string name="image_description_link_subtext">Jaribu kupata maelezo kuhusu picha</string>
   <string name="voice_commands_link_text">Amri za sauti</string>
-  <string name="voice_commands_link_subtext">Kudhibiti SandFly ukitumia sauti yako</string>
+  <string name="voice_commands_link_subtext">Kudhibiti Access Tech Screen Reader ukitumia sauti yako</string>
   <string name="screen_search_link_text">Tafuta kwenye skrini</string>
   <string name="screen_search_link_subtext">Tafuta vipengee mahususi kwenye skrini</string>
   <string name="additional_tips_link_text">Majukumu ya kila siku</string>
   <string name="additional_tips_link_subtext">Pata maelezo kuhusu jinsi ya kupiga simu, kutuma ujumbe na zaidi</string>
   <string name="practice_gestures_link_text">Jaribu kutumia ishara</string>
   <string name="practice_gestures_link_subtext">Jaribu ishara tofauti ili upate maelezo kuhusu amri zinazotekeleza</string>
-  <string name="choose_tutorial_title">Chagua jinsi ambavyo ungependa kutumia SandFly</string>
+  <string name="choose_tutorial_title">Chagua jinsi ambavyo ungependa kutumia Access Tech Screen Reader</string>
   <string name="touch_tutorial_button">Mafunzo ya kugusa</string>
   <string name="keyboard_tutorial_button">Mafunzo ya kibodi</string>
   <string name="using_text_boxes_title">Kutumia visanduku vya maandishi</string>
@@ -988,23 +988,23 @@
   <string name="typing_text_title">Kuandika maandishi</string>
   <string name="basic_typing_text_text">Ukiwa kwenye kisanduku cha maandishi, kibodi itafunguka kwenye sehemu ya chini ya skrini yako.</string>
   <string name="typing_text_text">Sogeza kidole chako kwenye kibodi. Ukisikia herufi unayotaka kuandika, inua kidole chako.\n\nJaribu kuanza kutumia kisanduku cha maandishi kilicho hapa chini na uandike jina lako.</string>
-  <string name="typing_text_with_braille_keyboard_text">Unaweza pia kuandika ukitumia kibodi ya nukta nundu. Ipate katika mipangilio ya SandFly.</string>
+  <string name="typing_text_with_braille_keyboard_text">Unaweza pia kuandika ukitumia kibodi ya nukta nundu. Ipate katika mipangilio ya Access Tech Screen Reader.</string>
   <string name="other_ways_to_type_title">Njia nyingine za kuandika</string>
-  <string name="other_ways_to_type_text">Kuna njia nyingine za kuandika katika SandFly. Kwa mfano, unaweza kugusa mara mbili ili kuweka herufi.</string>
-  <string name="basic_other_ways_to_type_text">Kuna njia nyingine za kuandika katika SandFly. Kwa mfano, unaweza kugusa mara mbili ili kuweka herufi. Unaweza kubadilisha hili baadaye katika Mipangilio ya SandFly &gt; Kibodi ya skrini &gt; Mbinu ya kuandika.</string>
-  <string name="basic_other_ways_to_type_text_tts">Kuna njia nyingine za kuandika katika SandFly. Kwa mfano, unaweza kugusa mara mbili ili kuweka herufi. Unaweza kubadilisha hili baadaye katika Mipangilio ya SandFly, kisha Kibodi ya skrini, kisha Mbinu ya kuandika.</string>
+  <string name="other_ways_to_type_text">Kuna njia nyingine za kuandika katika Access Tech Screen Reader. Kwa mfano, unaweza kugusa mara mbili ili kuweka herufi.</string>
+  <string name="basic_other_ways_to_type_text">Kuna njia nyingine za kuandika katika Access Tech Screen Reader. Kwa mfano, unaweza kugusa mara mbili ili kuweka herufi. Unaweza kubadilisha hili baadaye katika Mipangilio ya Access Tech Screen Reader &gt; Kibodi ya skrini &gt; Mbinu ya kuandika.</string>
+  <string name="basic_other_ways_to_type_text_tts">Kuna njia nyingine za kuandika katika Access Tech Screen Reader. Kwa mfano, unaweza kugusa mara mbili ili kuweka herufi. Unaweza kubadilisha hili baadaye katika Mipangilio ya Access Tech Screen Reader, kisha Kibodi ya skrini, kisha Mbinu ya kuandika.</string>
   <string name="change_typing_preference_text">Badilisha mapendeleo ya kuandika</string>
   <string name="moving_cursor_title">Kusogeza kiteuzi</string>
   <string name="moving_cursor_text">Wakati umewasha kisanduku cha maandishi, unaweza kusogeza kiteuzi kati ya herufi kwa kutelezesha kidole juu au chini.\n\nJaribu kwenye kisanduku cha maandishi hapo chini.</string>
-  <string name="edit_box_text">Karibu kwenye SandFly</string>
+  <string name="edit_box_text">Karibu kwenye Access Tech Screen Reader</string>
   <string name="selecting_text_title">Kuchagua maandishi</string>
   <string name="selecting_text_text">Katika kisanduku cha maandishi, sogeza kiteuzi mwanzoni mwa maandishi unayotaka kuchagua.\n\nGusa mara mbili na ushikilie ukitumia vidole viwili ili uanzishe hali ya kuchagua. Kisha sogeza kiteuzi mwishoni mwa maandishi. Gusa mara mbili na ushikilie ukitumia vidole viwili tena ili usimamishe hali ya kuchagua.\n\nJaribu kuchagua neno \"Karibu\" katika kisanduku cha maandishi kilicho hapa chini.</string>
-  <string name="selecting_text_text_pre_r">Katika kisanduku cha maandishi, sogeza kiteuzi kwenda mwanzoni mwa maandishi unayotaka kuchagua.\n\nTelezesha kidole chini kisha kulia ili ufungue menyu ya SandFly. Gusa mara mbili kwenye vitendo kisha uanzishe hali ya kuchagua. Sogeza kiteuzi mwishoni mwa maandishi.\n\nFungua menyu ya SandFly tena, kisha uguse mara mbili kwenye vitendo ili usimamishe hali ya kuchagua.\n\nJaribu kuchagua neno \"Karibu\" katika kisanduku cha maandishi kilicho hapa chini.</string>
+  <string name="selecting_text_text_pre_r">Katika kisanduku cha maandishi, sogeza kiteuzi kwenda mwanzoni mwa maandishi unayotaka kuchagua.\n\nTelezesha kidole chini kisha kulia ili ufungue menyu ya Access Tech Screen Reader. Gusa mara mbili kwenye vitendo kisha uanzishe hali ya kuchagua. Sogeza kiteuzi mwishoni mwa maandishi.\n\nFungua menyu ya Access Tech Screen Reader tena, kisha uguse mara mbili kwenye vitendo ili usimamishe hali ya kuchagua.\n\nJaribu kuchagua neno \"Karibu\" katika kisanduku cha maandishi kilicho hapa chini.</string>
   <string name="copy_cut_paste_title">Kunakili, kukata na kubandika</string>
   <string name="copy_text">Baada ya kuchagua maandishi, yanakili kwa kugusa mara mbili ukitumia vidole vitatu.\n\nJaribu kunakili neno katika kisanduku cha maandishi kilicho hapa chini.</string>
   <string name="cut_paste_text">Ili ukate maandishi, gusa mara mbili na ushikilie kwa vidole vitatu.\n\nIli ubandike maandishi, gusa mara tatu kwa vidole vitatu.\n\nJaribu kubandika neno katika kisanduku cha maandishi kilicho hapa chini.</string>
-  <string name="copy_text_pre_r">Baada ya kuchagua maandishi, unaweza kuyanakili katika menyu ya SandFly. Telezesha kidole chini kisha kulia ili ufungue menyu ya SandFly. Gusa mara mbili chaguo za kubadilisha kisha unakili.\n\nJaribu kunakili neno katika kisanduku cha maandishi kilicho hapa chini.</string>
-  <string name="cut_paste_text_pre_r">Ili ukate au ubandike maandishi, fungua menyu ya SandFly kisha uguse mara mbili kwenye chaguo za kubadilisha.\n\nJaribu kubandika neno katika kisanduku cha maandishi kilicho hapa chini.</string>
+  <string name="copy_text_pre_r">Baada ya kuchagua maandishi, unaweza kuyanakili katika menyu ya Access Tech Screen Reader. Telezesha kidole chini kisha kulia ili ufungue menyu ya Access Tech Screen Reader. Gusa mara mbili chaguo za kubadilisha kisha unakili.\n\nJaribu kunakili neno katika kisanduku cha maandishi kilicho hapa chini.</string>
+  <string name="cut_paste_text_pre_r">Ili ukate au ubandike maandishi, fungua menyu ya Access Tech Screen Reader kisha uguse mara mbili kwenye chaguo za kubadilisha.\n\nJaribu kubandika neno katika kisanduku cha maandishi kilicho hapa chini.</string>
   <string name="edit_box_hint_paste_text">Bandika maandishi hapa</string>
   <string name="typo_correction_title">Kuhakiki</string>
   <string name="typo_correction_text">Unaweza kutumia kipengele cha kuhakiki kukagua tahajia au sarufi kwenye kisanduku cha maandishi.\n\nIli kukijaribu, angazia kisanduku cha maandishi hapa chini kilicho na makosa ya tahajia. Kisha, telezesha vidole 3 kulia hadi upate chaguo la \"Hakiki\".</string>
@@ -1047,9 +1047,9 @@
   <string name="container_item_subtext_pre_r">Ili uende kwenye metadata inayofuata, telezesha kidole chini</string>
   <string name="container_item_exit_subtext_pre_r">Ili uondoke kwenye metadata hii, telezesha kidole chini</string>
   <string name="voice_commands_title">Amri za sauti</string>
-  <string name="voice_commands_text">Unaweza kutumia sauti yako kudhibiti SandFly haraka.\n\nKwa mfano, tamka amri ili ubadilishe usogezaji, uruke hadi kichwa kinachofuata, unakili maandishi na zaidi.\n\nIli uijaribu sasa, telezesha kidole kulia kisha juu.</string>
+  <string name="voice_commands_text">Unaweza kutumia sauti yako kudhibiti Access Tech Screen Reader haraka.\n\nKwa mfano, tamka amri ili ubadilishe usogezaji, uruke hadi kichwa kinachofuata, unakili maandishi na zaidi.\n\nIli uijaribu sasa, telezesha kidole kulia kisha juu.</string>
   <string name="using_screen_search_title">Kutumia kipengele cha utafutaji kwenye skrini</string>
-  <string name="using_screen_search_text">Kipengele cha utafutaji kwenye skrini hukuwezesha kutafuta maudhui mahususi kwenye skrini.\n\nIli ukijaribu, fungua menyu ya SandFly kwa kugusa ukitumia vidole 3, kisha utafute “utafutaji kwenye skrini” katika menyu. Andika neno kuu, kama vile “inayofuata”, ili upate vipengee vyenye maandishi hayo kwenye skrini.\n\nJaribu kutafuta “inayofuata” sasa ili upate kitufe cha “inayofuata”.</string>
+  <string name="using_screen_search_text">Kipengele cha utafutaji kwenye skrini hukuwezesha kutafuta maudhui mahususi kwenye skrini.\n\nIli ukijaribu, fungua menyu ya Access Tech Screen Reader kwa kugusa ukitumia vidole 3, kisha utafute “utafutaji kwenye skrini” katika menyu. Andika neno kuu, kama vile “inayofuata”, ili upate vipengee vyenye maandishi hayo kwenye skrini.\n\nJaribu kutafuta “inayofuata” sasa ili upate kitufe cha “inayofuata”.</string>
   <string name="screen_search_navigation_title">Kusogeza kwa kutumia kipengele cha utafutaji kwenye skrini</string>
   <string name="screen_search_navigation_text">Unaweza kusogeza kwa haraka kati ya matokeo tofauti ya utafutaji kutoka kwenye kipengele cha utafutaji kwenye skrini baada ya kuchagua tokeo.\n\nIli ufanye hivi, tumia vidhibiti vya kusoma kwa kutelezesha vidole 3 kushoto au kulia, kisha utafute kipengee kiitwacho utafutaji kwenye skrini.\n\nHebu tujaribu sasa. Ifuatayo ni orodha ya vitufe 3, vyote vikiwa na maandishi “kitendo”. Tafuta “kitendo” ukitumia kipengele cha utafutaji kwenye skrini, kisha usogeze kati ya vitufe hivyo kwenye kipengele hicho.</string>
   <string name="screen_search_action_button_1_text">Kitendo cha 1</string>
@@ -1070,40 +1070,40 @@
   <string name="lookout_text">Lookout hutumia kamera yako kupata maelezo kuhusu vitu, picha na maandishi yanayokuzunguka.  Unaweza kuitumia kusoma alama, kupanga barua pepe na zaidi.</string>
   <string name="lookout_tips">Lookout ina hali kadhaa, kutegemea unachojaribu kutekeleza. Kwa mfano, ili uchanganue ukurasa wenye maandishi, chagua hali ya hati.</string>
   <string name="checking_notifications_title">Kuangalia arifa</string>
-  <string name="checking_notifications_text_head">Kipengele cha SandFly kitatangaza unapopokea arifa mpya.</string>
+  <string name="checking_notifications_text_head">Kipengele cha Access Tech Screen Reader kitatangaza unapopokea arifa mpya.</string>
   <string name="checking_notifications_step_one">Kwanza, telezesha vidole 4 chini ili ufikie arifa.</string>
   <string name="checking_notifications_step_two">Kisha, telezesha kidole kushoto au kulia ili usogeze ndani ya arifa.</string>
   <string name="checking_notifications_text_tail">Unaweza kuangalia programu ambazo arifa zao zimewashwa kwenye Mipangilio &gt; Arifa.</string>
   <string name="checking_notifications_text_tail_tts">Unaweza kuangalia programu ambazo arifa zao zimewashwa kwenye Mipangilio kisha Arifa.</string>
   <string name="checking_notifications_tips">Ili uangalie historia ya arifa zako, telezesha chini kwa vidole 2 kuanzia sehemu ya juu ya skrini yako</string>
   <string name="image_description_playground_title">Jaribu kupata maelezo kuhusu picha</string>
-  <string name="image_description_playground_content_one">Unapoangazia picha, fungua menyu ya SandFly na uchague “Toa maelezo kuhusu picha”.\n\nKuna picha moja hapa chini. Jaribu kupata maelezo yake.</string>
-  <string name="image_description_playground_content_two">Unaweza kubadilisha mipangilio ya maelezo ya picha wakati wowote katika Mipangilio ya SandFly &gt; Maelezo ya picha na skrini.</string>
-  <string name="image_description_playground_content_two_tts">Unaweza kubadilisha mipangilio ya maelezo ya picha wakati wowote katika Mipangilio ya SandFly, kisha Maelezo ya picha na skrini.</string>
-  <string name="image_description_sample_image_content_description">Mfano wa picha; gusa kwa vidole 3 ili ufungue menyu ya SandFly na uchague \"Toa maelezo kuhusu picha\" ili usikilize maelezo.</string>
+  <string name="image_description_playground_content_one">Unapoangazia picha, fungua menyu ya Access Tech Screen Reader na uchague “Toa maelezo kuhusu picha”.\n\nKuna picha moja hapa chini. Jaribu kupata maelezo yake.</string>
+  <string name="image_description_playground_content_two">Unaweza kubadilisha mipangilio ya maelezo ya picha wakati wowote katika Mipangilio ya Access Tech Screen Reader &gt; Maelezo ya picha na skrini.</string>
+  <string name="image_description_playground_content_two_tts">Unaweza kubadilisha mipangilio ya maelezo ya picha wakati wowote katika Mipangilio ya Access Tech Screen Reader, kisha Maelezo ya picha na skrini.</string>
+  <string name="image_description_sample_image_content_description">Mfano wa picha; gusa kwa vidole 3 ili ufungue menyu ya Access Tech Screen Reader na uchague \"Toa maelezo kuhusu picha\" ili usikilize maelezo.</string>
   <string name="practice_gestures_title">Jaribu kutumia ishara</string>
   <string name="practice_keyboard_gestures_title">Mazoezi ya mikato ya kibodi</string>
   <string name="pref_gesture_set_key_title">Kikundi cha ishara</string>
-  <string name="practice_gestures_text">Jaribu ishara yoyote ya SandFly kwenye skrini hii ili usikie kile ishara hiyo inachofanya.\n\nGusa skrini ukitumia vidole viwili. Endelea kufanya mazoezi kwa kugusa mara moja, mbili au mara tatu ukitumia kidole kimoja, viwili, vitatu au vinne.\n\nUnaweza pia kugusa mara mbili na kushikilia ukitumia vidole viwili, vitatu au vinne.</string>
-  <string name="practice_gestures_text_pre_r">Jaribu ishara yoyote ya SandFly kwenye skrini hii ili usikie kile ishara hiyo inachofanya.\n\nJaribu ishara yoyote ambapo hatua ya kutelezesha kidole mara mbili inaunda pembe ya kulia. Kwa mfano, telezesha kidole chini kisha kulia, bila kuinua kidole chako katikati.</string>
-  <string name="practice_keyboard_gestures_text">Bonyeza kitufe cha kibodi halisi au mchanganyiko wa vitufe ili usikie kinachofanyika. Bonyeza Ctrl + W au Escape ili uondoke.\n\nUnaweza pia kufanya mazoezi ya ishara za SandFly hapa.</string>
+  <string name="practice_gestures_text">Jaribu ishara yoyote ya Access Tech Screen Reader kwenye skrini hii ili usikie kile ishara hiyo inachofanya.\n\nGusa skrini ukitumia vidole viwili. Endelea kufanya mazoezi kwa kugusa mara moja, mbili au mara tatu ukitumia kidole kimoja, viwili, vitatu au vinne.\n\nUnaweza pia kugusa mara mbili na kushikilia ukitumia vidole viwili, vitatu au vinne.</string>
+  <string name="practice_gestures_text_pre_r">Jaribu ishara yoyote ya Access Tech Screen Reader kwenye skrini hii ili usikie kile ishara hiyo inachofanya.\n\nJaribu ishara yoyote ambapo hatua ya kutelezesha kidole mara mbili inaunda pembe ya kulia. Kwa mfano, telezesha kidole chini kisha kulia, bila kuinua kidole chako katikati.</string>
+  <string name="practice_keyboard_gestures_text">Bonyeza kitufe cha kibodi halisi au mchanganyiko wa vitufe ili usikie kinachofanyika. Bonyeza Ctrl + W au Escape ili uondoke.\n\nUnaweza pia kufanya mazoezi ya ishara za Access Tech Screen Reader hapa.</string>
   <string name="button_1">Kitufe cha kwanza</string>
   <string name="button_2">Kitufe cha pili</string>
   <string name="button_3">Kitufe cha tatu</string>
   <string name="button_4">Kitufe cha nne</string>
   <string name="activated_view">Umewasha %1$s</string>
-  <string name="sandfly_inactive_title">SandFly imezimwa</string>
-  <string name="sandfly_inactive_warning_message">Mafunzo haya hufanya kazi vizuri zaidi ukiwasha SandFly. Unaweza kufanya mabadiliko haya katika Mipangilio.\n\nUkiendelea bila kuwasha SandFly, huenda baadhi ya mafunzo yasifanye kazi kama inavyokusudiwa.</string>
+  <string name="sandfly_inactive_title">Access Tech Screen Reader imezimwa</string>
+  <string name="sandfly_inactive_warning_message">Mafunzo haya hufanya kazi vizuri zaidi ukiwasha Access Tech Screen Reader. Unaweza kufanya mabadiliko haya katika Mipangilio.\n\nUkiendelea bila kuwasha Access Tech Screen Reader, huenda baadhi ya mafunzo yasifanye kazi kama inavyokusudiwa.</string>
   <string name="do_not_show_again_check_box">Usionyeshe kidirisha hiki tena</string>
   <string name="sandfly_inactive_warning_positive_button">Endelea tu</string>
   <string name="sandfly_inactive_go_to_settings_button">Nenda kwenye Mipangilio</string>
   <string name="sandfly_inactive_stay_in_tutorial_button">Endelea na mafunzo</string>
   <string name="sandfly_inactive_exit_tutorial_button">Funga mafunzo</string>
   <string name="sandfly_inactive_not_now_button">Si sasa</string>
-  <string name="sandfly_inactive_message_practice_gestures">Ili ujifunze kutumia miguso, washa SandFly kwanza</string>
-  <string name="sandfly_inactive_message_image_description">Ili ujaribu kupata maelezo kuhusu picha, washa SandFly kwanza</string>
+  <string name="sandfly_inactive_message_practice_gestures">Ili ujifunze kutumia miguso, washa Access Tech Screen Reader kwanza</string>
+  <string name="sandfly_inactive_message_image_description">Ili ujaribu kupata maelezo kuhusu picha, washa Access Tech Screen Reader kwanza</string>
   <string name="sandfly_inactive_close_tutorial_button">Funga mafunzo</string>
-  <string name="wear_training_welcome_paragraph">Ukiwasha SandFly, kipengee unachoangazia kwenye skrini kitatamkwa kwa sauti.\n\nUkitelezesha kidole kulia, utakwenda kwenye kipengee kinachofuata. Ukitelezesha kidole kushoto, utakwenda kwenye kipengee kilichotangulia.\n\nTelezesha kidole kulia sasa hadi upate kitufe kinachofuata.</string>
+  <string name="wear_training_welcome_paragraph">Ukiwasha Access Tech Screen Reader, kipengee unachoangazia kwenye skrini kitatamkwa kwa sauti.\n\nUkitelezesha kidole kulia, utakwenda kwenye kipengee kinachofuata. Ukitelezesha kidole kushoto, utakwenda kwenye kipengee kilichotangulia.\n\nTelezesha kidole kulia sasa hadi upate kitufe kinachofuata.</string>
   <string name="wear_training_scroll_text" tools:ignore="PluralsCandidate">Telezesha vidole %1$d juu au chini.</string>
   <string name="wear_training_go_back_title">Rudi nyuma</string>
   <string name="wear_training_go_back_text" tools:ignore="PluralsCandidate">Tumia vidole %1$d kutelezesha kulia kutoka kwenye ukingo wa skrini iwapo ungependa kurudi nyuma.</string>
@@ -1113,7 +1113,7 @@
   <string name="wear_training_volume_up_text">Telezesha kidole kulia kisha juu</string>
   <string name="wear_training_volume_down_title">Punguza sauti</string>
   <string name="wear_training_volume_down_text">Telezesha kidole kulia kisha chini</string>
-  <string name="wear_training_open_sandfly_menu_title">Fungua menyu ya SandFly</string>
+  <string name="wear_training_open_sandfly_menu_title">Fungua menyu ya Access Tech Screen Reader</string>
   <string name="wear_training_open_sandfly_menu_text">Ili ufungue mipangilio na vidhibiti unavyoweza kuhitaji mara kwa mara, telezesha chini kisha kulia</string>
   <string name="wear_training_typing_title">Kuandika</string>
   <string name="wear_training_typing_text1">Ili uandike ukitumia kibodi, sogeza kidole chako kwenye kibodi. Ukisikia herufi unayotaka kuandika, inua kidole chako.</string>
@@ -1122,8 +1122,8 @@
   <string name="wear_training_typing_text4">Ili ufunge kibodi na ukatishe kuandika, telezesha vidole 2 kulia kuanzia ukingo wa kushoto wa skrini yako.</string>
   <string name="wear_training_typing_text5">Ijaribu hapa chini.</string>
   <string name="wear_training_typing_practice_button_content_description">Kuandika ukitumia kibodi</string>
-  <string name="wear_training_end_tutorial_title">Uko tayari kuanza kutumia SandFly</string>
-  <string name="wear_new_feature_page_title">Karibu kwenye toleo jipya la SandFly</string>
+  <string name="wear_training_end_tutorial_title">Uko tayari kuanza kutumia Access Tech Screen Reader</string>
+  <string name="wear_new_feature_page_title">Karibu kwenye toleo jipya la Access Tech Screen Reader</string>
   <string name="wear_new_feature_page_content">Utagundua hali fulani za kurekebishwa kwa hitilafu na mabadiliko kwa jinsi hali ya uangaziaji husonga</string>
   <string name="wear_new_feature_page_button_content_description">Kamilisha</string>
   <string name="watch_remote_intent_success_confirmation_text">Imefunguliwa kwenye simu yako</string>
@@ -1208,7 +1208,7 @@
   <string name="confirm_download_all_image_captioning_message">Utasikia maelezo mafupi ukiangazia picha au aikoni kwenye programu zinazotumika</string>
   <string name="confirm_download_checkbox_text">Usionyeshe hii tena</string>
   <string name="confirm_download_positive_button_text">Pakua</string>
-  <string name="confirm_download_negative_button_hint">SandFly bado inaweza kufafanua maandishi yaliyo kwenye picha</string>
+  <string name="confirm_download_negative_button_hint">Access Tech Screen Reader bado inaweza kufafanua maandishi yaliyo kwenye picha</string>
   <string name="downloading_icon_detection_hint">Inapakua maelezo ya kiotomatiki kuhusu aikoni</string>
   <string name="download_icon_detection_successful_hint">Imepakua maelezo ya aikoni</string>
   <string name="download_icon_detection_failed_hint">Imeshindwa kupakua maelezo ya kiotomatiki kuhusu aikoni</string>
@@ -1230,14 +1230,14 @@
   <string name="delete_icon_detection_dialog_title">Ungependa kufuta maelezo ya kiotomatiki kuhusu aikoni?</string>
   <string name="delete_image_description_dialog_title">Ungependa kufuta maelezo ya kiotomatiki kuhusu picha?</string>
   <string name="delete_all_image_captioning_dialog_title">Ungependa kufuta maelezo ya kiotomatiki kuhusu picha na aikoni?</string>
-  <string name="delete_dialog_message">Ili upate tena maelezo baadaye, unaweza kupakua kipengele hiki kwenye mipangilio ya SandFly</string>
-  <string name="delete_all_dialog_message">Hali hii hufuta maelezo ya kiotomatiki kuhusu picha na aikoni.\n\nIli upate tena maelezo baadaye, unaweza kupakua vipengele hivi katika mipangilio ya SandFly.</string>
+  <string name="delete_dialog_message">Ili upate tena maelezo baadaye, unaweza kupakua kipengele hiki kwenye mipangilio ya Access Tech Screen Reader</string>
+  <string name="delete_all_dialog_message">Hali hii hufuta maelezo ya kiotomatiki kuhusu picha na aikoni.\n\nIli upate tena maelezo baadaye, unaweza kupakua vipengele hivi katika mipangilio ya Access Tech Screen Reader.</string>
   <string name="delete_dialog_positive_button_text">Futa</string>
   <string name="delete_dialog_negative_button_text">Ghairi</string>
   <string name="delete_icon_description_hint">Imefuta maelezo ya kiotomatiki kuhusu aikoni</string>
   <string name="delete_image_description_hint">Imefuta maelezo ya kiotomatiki kuhusu picha</string>
   <string name="delete_all_image_captioning_hint">Imefuta maelezo ya kiotomatiki kuhusu picha na aikoni</string>
-  <string name="gemini_enable_dialog_title">Tumia Gemini kwenye SandFly</string>
+  <string name="gemini_enable_dialog_title">Tumia Gemini kwenye Access Tech Screen Reader</string>
   <string name="gemini_disable_dialog_message">Kuelewa yaliyo kwenye skrini ukitumia Gemini</string>
   <string name="disable_gemini_dialog_subtext">Washa kipengele cha kuelewa yaliyo kwenye skrini ukitumia Gemini</string>
   <string name="gemini_error_message">Hitilafu fulani imetokea. Jaribu tena.</string>
@@ -1297,9 +1297,9 @@
   <string name="browse_mode_off_hint">Umezima hali ya kuvinjari</string>
   <string name="browse_mode_double_trigger_modifier">%1$s %1$s</string>
   <string name="title_smart_browse_mode">Hali mahiri ya kuvinjari</string>
-  <string name="summary_smart_browse_mode">Huwasha au kuzima kiotomatiki hali ya kuvinjari kulingana na kipengee unachoangazia. Hali hii husawazisha kipengee unachoangazia na kipengee kinachoangaziwa na SandFly.</string>
+  <string name="summary_smart_browse_mode">Huwasha au kuzima kiotomatiki hali ya kuvinjari kulingana na kipengee unachoangazia. Hali hii husawazisha kipengee unachoangazia na kipengee kinachoangaziwa na Access Tech Screen Reader.</string>
   <string name="typing_echo_change_visual_feedback">Mwangwi wa kibodi halisi: %1$s</string>
-  <string name="sandfly_turn_off_title">Ungependa kuzima SandFly?</string>
+  <string name="sandfly_turn_off_title">Ungependa kuzima Access Tech Screen Reader?</string>
   <string name="sandfly_turn_off_button">Zima</string>
   <string name="sandfly_keep_on_button">Usizime</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
@@ -1313,7 +1313,7 @@
     <string name="summary_selector_switch_tts_engine">Badilisha kati ya injini za matamshi zilizosakinishwa</string>
     <string name="title_selector_voice_profile">Wasifu wa sauti</string>
     <string name="title_pref_voice_profiles">Wasifu wa sauti</string>
-    <string name="voice_profile_default">Chaguomsingi ya SandFly</string>
+    <string name="voice_profile_default">Chaguomsingi ya Access Tech Screen Reader</string>
     <string name="voice_profile_in_use">Inatumika: <xliff:g id="name" example="Reading">%1$s</xliff:g></string>
     <string name="spoken_language_unavailable_with_profile">Lugha inayozungumzwa haipatikani unapotumia wasifu wa sauti</string>
     <string name="speech_engine_unavailable_with_profile">Injini ya usemi haipatikani unapotumia wasifu wa sauti</string>
@@ -1358,10 +1358,10 @@
     </string-array>
     <string name="title_pref_speak_in_phrases">Tuma maandishi marefu sentensi moja kwa wakati</string>
     <string name="summary_pref_speak_in_phrases">Kwa injini za matamshi zinazochelewa kusimama, kama Gryphon, ili kutelezesha kidole kusimamishe maandishi marefu mara moja. Injini nyingi husita kwa muda mrefu zaidi kati ya sentensi zinazotumwa kando, kwa hivyo acha hii ikiwa imezimwa ikiwa injini yako husimama haraka.</string>
-    <string name="battery_optimization_notification_title">Uboreshaji wa betri unaweza kusimamisha SandFly</string>
-    <string name="battery_optimization_notification_text">Kwenye simu hii, kiokoa betri kinaweza kusimamisha SandFly baada ya skrini kuzima, kwa hivyo SandFly hunyamaza hadi iwashwe tena. Gusa ili ufungue uboreshaji wa betri, chagua Programu zote, tafuta SandFly kisha uchague Usiboreshe.</string>
+    <string name="battery_optimization_notification_title">Uboreshaji wa betri unaweza kusimamisha Access Tech Screen Reader</string>
+    <string name="battery_optimization_notification_text">Kwenye simu hii, kiokoa betri kinaweza kusimamisha Access Tech Screen Reader baada ya skrini kuzima, kwa hivyo Access Tech Screen Reader hunyamaza hadi iwashwe tena. Gusa ili ufungue uboreshaji wa betri, chagua Programu zote, tafuta Access Tech Screen Reader kisha uchague Usiboreshe.</string>
     <string name="title_pref_mute_speech_while_recording">Kimya wakati wa kurekodi</string>
-    <string name="summary_pref_mute_speech_while_recording">Wakati programu inarekodi bila vipokea sauti vya kichwani kuunganishwa, SandFly huzungumza tu kujibu ishara, vitufe na uandishi wako, na hukaa kimya kwa mambo kama arifa, ili yasirekodiwe.</string>
+    <string name="summary_pref_mute_speech_while_recording">Wakati programu inarekodi bila vipokea sauti vya kichwani kuunganishwa, Access Tech Screen Reader huzungumza tu kujibu ishara, vitufe na uandishi wako, na hukaa kimya kwa mambo kama arifa, ili yasirekodiwe.</string>
     <string name="title_pref_switch_languages">Badilisha lugha kiotomatiki</string>
     <string name="title_pref_switch_dialects">Badili lahaja kiotomatiki</string>
     <string name="category_collapsed">Sehemu iliyokunjwa</string>
@@ -1372,7 +1372,7 @@
     <string name="template_battery_level_unknown">Kiwango cha betri hakijulikani</string>
     <string name="value_charger_connected">Chaja imeunganishwa</string>
     <string name="title_pref_screen_announcements">Kuwasha na kuzima skrini</string>
-    <string name="summary_pref_screen_announcements">Chagua SandFly itasema nini skrini inapozimwa au kuwashwa, na simu inapofunguliwa</string>
+    <string name="summary_pref_screen_announcements">Chagua Access Tech Screen Reader itasema nini skrini inapozimwa au kuwashwa, na simu inapofunguliwa</string>
     <string name="title_pref_screen_announcements_over_media">Tamka wakati maudhui yanacheza</string>
     <string name="title_screen_announcements_screen_off">Wakati skrini inapozimwa</string>
     <string name="title_screen_announcements_screen_on">Skrini inapowashwa</string>
@@ -1389,24 +1389,24 @@
     <string name="title_pref_navigation">Usogezaji</string>
     <string name="title_pref_category_more">Zaidi</string>
     <string name="title_pref_reserve_vibration_watch_gestures">Tengea Vibration Watch ishara</string>
-    <string name="summary_pref_reserve_vibration_watch_gestures">SandFly huacha kushughulikia kugusa mara moja na mara mbili kwa vidole viwili ili Samsung Vibration Watch iweze kuvitumia. Washa Vibration Watch katika mipangilio ya ufikivu ya saa yako.</string>
+    <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader huacha kushughulikia kugusa mara moja na mara mbili kwa vidole viwili ili Samsung Vibration Watch iweze kuvitumia. Washa Vibration Watch katika mipangilio ya ufikivu ya saa yako.</string>
     <string name="title_pref_speakerphone_away_from_ear">Spika ukiwa mbali na sikio lako</string>
     <string name="summary_pref_speakerphone_away_from_ear">Wakati wa simu, hubadilisha kwenda spika unapoondoa simu sikioni, na kurudi kwenye spika ya sikio unapoiweka sikioni tena.</string>
     <string name="summary_pref_speakerphone_needs_permission">Inahitaji ruhusa ambayo Android haitoi kwa visoma skrini. Ili kuitoa, endesha amri hii kwa adb au Shizuku, kisha urudi kwenye skrini hii: %1$s</string>
     <string name="action_copy_command">Nakili amri</string>
     <string name="command_copied">Amri imenakiliwa</string>
     <string name="title_pref_speech_control">Ruhusu programu zingine zizungumze</string>
-    <string name="summary_pref_speech_control">Programu unazoruhusu zinaweza kutamka maandishi kwa sauti ya SandFly. Kifaa kikiwa kimefungwa, ni programu tu unazoruhusu pia wakati kimefungwa zinazoweza kuzungumza.</string>
+    <string name="summary_pref_speech_control">Programu unazoruhusu zinaweza kutamka maandishi kwa sauti ya Access Tech Screen Reader. Kifaa kikiwa kimefungwa, ni programu tu unazoruhusu pia wakati kimefungwa zinazoweza kuzungumza.</string>
     <string name="title_pref_speech_control_sound">Cheza sauti kabla programu nyingine hazijazungumza</string>
     <string name="speech_control_apps_category">Programu</string>
     <string name="speech_control_no_apps">Bado hakuna programu iliyounganishwa.</string>
-    <string name="speech_control_ask_title">Ungependa kuruhusu <xliff:g id="app" example="Tasker">%1$s</xliff:g> izungumze kupitia SandFly?</string>
+    <string name="speech_control_ask_title">Ungependa kuruhusu <xliff:g id="app" example="Tasker">%1$s</xliff:g> izungumze kupitia Access Tech Screen Reader?</string>
     <string name="speech_control_allow">Ruhusu</string>
     <string name="speech_control_deny">Usiruhusu</string>
-    <string name="permission_speak_label">zungumza kupitia SandFly</string>
-    <string name="permission_speak_description">Huruhusu programu iombe kusema maandishi kwa sauti yako ya SandFly. SandFly hukuuliza kabla programu haijaweza kuzungumza.</string>
-    <string name="permission_braille_display_label">kuomba kuwa skrini ya nukta nundu ya SandFly</string>
-    <string name="permission_braille_display_description">Huruhusu programu iombe kuwa skrini ya nukta nundu ya SandFly. Ukiiruhusu katika SandFly, inaweza kusoma kila kitu kwenye skrini na kudhibiti kifaa chako. SandFly hukuuliza kwanza.</string>
+    <string name="permission_speak_label">zungumza kupitia Access Tech Screen Reader</string>
+    <string name="permission_speak_description">Huruhusu programu iombe kusema maandishi kwa sauti yako ya Access Tech Screen Reader. Access Tech Screen Reader hukuuliza kabla programu haijaweza kuzungumza.</string>
+    <string name="permission_braille_display_label">kuomba kuwa skrini ya nukta nundu ya Access Tech Screen Reader</string>
+    <string name="permission_braille_display_description">Huruhusu programu iombe kuwa skrini ya nukta nundu ya Access Tech Screen Reader. Ukiiruhusu katika Access Tech Screen Reader, inaweza kusoma kila kitu kwenye skrini na kudhibiti kifaa chako. Access Tech Screen Reader hukuuliza kwanza.</string>
     <string name="title_pref_phonetic_letters_mode">Zungumza herufi kwa fonetiki</string>
     <string name="phonetic_letters_mode_off">Zima</string>
     <string name="phonetic_letters_mode_after_letter_delay">Baada ya herufi, kwa kusita, kama “h, hoteli”</string>
@@ -1414,7 +1414,7 @@
     <string name="phonetic_letters_mode_instead_of_letter">Badala ya herufi, kama “hoteli”</string>
     <string name="title_pref_emoji_speech">Emoji</string>
     <string name="emoji_speech_engine">Husomwa na injini ya matamshi</string>
-    <string name="emoji_speech_names">Husomwa na SandFly</string>
+    <string name="emoji_speech_names">Husomwa na Access Tech Screen Reader</string>
     <string name="emoji_speech_none">Hamna</string>
     <string name="summary_selector_menu_emoji">Badilisha jinsi emoji zinavyosomwa</string>
     <string name="emoji_speech_state">Emoji: <xliff:g example="Read by SandFly" id="state">%1$s</xliff:g></string>
@@ -1434,11 +1434,11 @@
     <string name="pref_table_speak_row_column_numbers_summary">Hutamka nambari za safu mlalo na safu wima za visanduku vya jedwali</string>
     <string name="title_pref_speak_notifications">Soma arifa kwa sauti</string>
     <string name="summary_pref_speak_notifications">Husoma arifa mpya kwa sauti zinapofika. Simu zinazoingia husomwa kila wakati.</string>
-    <string name="title_pref_notification_list">Tumia orodha ya arifa za SandFly</string>
+    <string name="title_pref_notification_list">Tumia orodha ya arifa za Access Tech Screen Reader</string>
     <string name="title_pref_notification_parts">Maelezo ya arifa</string>
     <string name="title_pref_play_installer">Onekana kama imesakinishwa kutoka Google Play</string>
-    <string name="summary_pref_play_installer">Huziambia programu nyingine kuwa SandFly ilisakinishwa kutoka Google Play. Baadhi ya programu, kama baadhi ya programu za benki, huzima huduma za ufikivu zilizosakinishwa kutoka chanzo kingine chochote. Inahitaji Shizuku, na hubadilisha tu kile ambacho programu zinaambiwa kuhusu chanzo cha SandFly.</string>
-    <string name="summary_pref_play_installer_pending">Imewashwa, lakini Google Play bado haijarekodiwa kama kisakinishi. SandFly huiweka wakati Shizuku inapatikana.</string>
+    <string name="summary_pref_play_installer">Huziambia programu nyingine kuwa Access Tech Screen Reader ilisakinishwa kutoka Google Play. Baadhi ya programu, kama baadhi ya programu za benki, huzima huduma za ufikivu zilizosakinishwa kutoka chanzo kingine chochote. Inahitaji Shizuku, na hubadilisha tu kile ambacho programu zinaambiwa kuhusu chanzo cha Access Tech Screen Reader.</string>
+    <string name="summary_pref_play_installer_pending">Imewashwa, lakini Google Play bado haijarekodiwa kama kisakinishi. Access Tech Screen Reader huiweka wakati Shizuku inapatikana.</string>
     <string name="notification_part_title">Kichwa</string>
     <string name="notification_part_text">Maandishi</string>
     <string name="notification_part_app">Jina la programu</string>
@@ -1464,7 +1464,7 @@
         <item quantity="one">%d arifa</item>
         <item quantity="other">%d arifa</item>
     </plurals>
-    <string name="title_pref_quick_settings">Tumia mipangilio ya haraka ya SandFly</string>
+    <string name="title_pref_quick_settings">Tumia mipangilio ya haraka ya Access Tech Screen Reader</string>
     <string name="title_pref_quick_settings_items">Paneli ya mipangilio ya haraka</string>
     <string name="quick_settings_title">Mipangilio ya haraka</string>
     <string name="quick_settings_wifi">Wi-Fi</string>
@@ -1550,7 +1550,7 @@
     <string name="edge_gestures_title">Kingo</string>
     <string name="title_pref_vibration_strength">Nguvu ya mtetemo</string>
     <string name="title_pref_audio_output_device">Kifaa cha kutoa sauti</string>
-    <string name="dialog_title_audio_output_device">Chagua mahali pa kucheza sauti ya SandFly</string>
+    <string name="dialog_title_audio_output_device">Chagua mahali pa kucheza sauti ya Access Tech Screen Reader</string>
     <string name="value_audio_output_device_default">Chaguomsingi ya mfumo</string>
     <string name="value_audio_output_device_speaker">Spika ya simu</string>
     <string name="value_audio_output_device_bluetooth_or_wired">Kifaa cha Bluetooth au cha waya kilichounganishwa</string>
@@ -1562,9 +1562,9 @@
     <string name="value_audio_output_device_usb_device">Kifaa cha sauti cha USB</string>
     <string name="summary_pref_speaker_devices_none">Hamna</string>
     <string name="summary_pref_speaker_devices_no_devices">Bado hakuna vifaa vya Bluetooth au vya waya vilivyounganishwa</string>
-    <string name="pref_reduce_window_delay_summary">SandFly husoma skrini mpya haraka wakati uhuishaji umezimwa. Hii huzima uhuishaji kwa simu nzima.</string>
+    <string name="pref_reduce_window_delay_summary">Access Tech Screen Reader husoma skrini mpya haraka wakati uhuishaji umezimwa. Hii huzima uhuishaji kwa simu nzima.</string>
     <string name="dialog_message_detailed_ai_description">Picha zilizochaguliwa hutumwa kwa Gemini API ya Google ili zielezwe. AI kwenye kifaa ikiwa imewashwa, badala yake zinaelezwa kwenye simu hii na hazitumwi.\n\nUkitumia ufunguo wa API usiolipishwa, Google inaweza kuhifadhi inachopokea, kukitumia kuboresha bidhaa zake na kuwaruhusu watu wakikague. AI zalishi bado ni ya majaribio, kwa hivyo itafanya makosa. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> yanatumika.</string>
-    <string name="dialog_message_detailed_ai_promotion">Maelezo ya kina ya picha huundwa na AI zalishi. Picha zilizochaguliwa hutumwa kwa Gemini API ya Google ili zielezwe. AI kwenye kifaa ikiwa imewashwa, badala yake zinaelezwa kwenye simu hii na hazitumwi.\n\nUkitumia ufunguo wa API usiolipishwa, Google inaweza kuhifadhi inachopokea, kukitumia kuboresha bidhaa zake na kuwaruhusu watu wakikague. AI zalishi bado ni ya majaribio, kwa hivyo itafanya makosa. Unaweza kuzima maelezo ya kina ya picha wakati wowote katika Mipangilio ya SandFly.\n\n<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> yanatumika.</string>
+    <string name="dialog_message_detailed_ai_promotion">Maelezo ya kina ya picha huundwa na AI zalishi. Picha zilizochaguliwa hutumwa kwa Gemini API ya Google ili zielezwe. AI kwenye kifaa ikiwa imewashwa, badala yake zinaelezwa kwenye simu hii na hazitumwi.\n\nUkitumia ufunguo wa API usiolipishwa, Google inaweza kuhifadhi inachopokea, kukitumia kuboresha bidhaa zake na kuwaruhusu watu wakikague. AI zalishi bado ni ya majaribio, kwa hivyo itafanya makosa. Unaweza kuzima maelezo ya kina ya picha wakati wowote katika Mipangilio ya Access Tech Screen Reader.\n\n<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> yanatumika.</string>
     <string name="dialog_message_screen_overview_promotion">Picha ya skrini hutumwa kwa Gemini API ya Google ili ielezwe, hali inayochukua sekunde kadhaa. AI kwenye kifaa ikiwa imewashwa, badala yake inaelezwa kwenye simu hii na haitumwi.\n\nUkitumia ufunguo wa API usiolipishwa, Google inaweza kuhifadhi inachopokea, kukitumia kuboresha bidhaa zake na kuwaruhusu watu wakikague. AI zalishi bado ni ya majaribio, kwa hivyo itafanya makosa. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> yanatumika.</string>
     <string name="shortcut_title_open_app">Fungua programu</string>
     <string name="shortcut_open_app">Fungua <xliff:g id="app_name" example="Gmail">%1$s</xliff:g></string>
@@ -1587,7 +1587,7 @@
     <string name="handwriting_download_failed">Utambuzi wa mwandiko haukuweza kupakuliwa. Angalia muunganisho wa intaneti.</string>
     <string name="handwriting_unsupported_language">Utambuzi wa mwandiko haupatikani katika lugha hii</string>
     <string name="title_pref_handwriting_keyboard">Kibodi ya mwandiko</string>
-    <string name="summary_pref_handwriting_keyboard">Washa mwandiko wa SandFly katika mipangilio ya kibodi ya Android</string>
+    <string name="summary_pref_handwriting_keyboard">Washa mwandiko wa Access Tech Screen Reader katika mipangilio ya kibodi ya Android</string>
     <string name="title_pref_handwriting_wait">Subiri baada ya kuandika</string>
     <string name="value_handwriting_wait_200">Sekunde 0.2</string>
     <string name="value_handwriting_wait_300">Sekunde 0.3</string>
@@ -1596,7 +1596,7 @@
     <string name="value_handwriting_wait_600">Sekunde 0.6</string>
     <string name="value_handwriting_wait_800">Sekunde 0.8</string>
     <string name="value_handwriting_wait_1000">Sekunde 1</string>
-    <string name="handwriting_keyboard_name">SandFly mwandiko</string>
+    <string name="handwriting_keyboard_name">Access Tech Screen Reader mwandiko</string>
     <string name="handwriting_space">Nafasi</string>
     <string name="handwriting_new_line">Mstari mpya</string>
     <string name="handwriting_tutorial_intro">Mafunzo ya kibodi ya mwandiko. Andika kwa kidole kimoja mahali popote kwenye skrini. Unachoandika huwekwa kama maandishi unaposimama kwa muda mfupi. Ili kumaliza mafunzo, telezesha vidole vitatu chini.</string>
@@ -1676,7 +1676,7 @@
     <string name="value_rotor_step_45">digrii 45</string>
     <string name="value_rotor_step_60">digrii 60</string>
     <string name="title_pref_low_latency_audio">Sauti yenye muda mfupi wa kusubiri</string>
-    <string name="summary_pref_low_latency_audio">Hucheza sauti na matamshi ya SandFly kupitia njia ya sauti yenye kasi zaidi ya simu, ili uyasikie mapema. Zima ikiwa matamshi au sauti zinakatika au zinasikika vibaya.</string>
+    <string name="summary_pref_low_latency_audio">Hucheza sauti na matamshi ya Access Tech Screen Reader kupitia njia ya sauti yenye kasi zaidi ya simu, ili uyasikie mapema. Zima ikiwa matamshi au sauti zinakatika au zinasikika vibaya.</string>
     <string name="value_focus_delay_150ms_default">Sekunde 0.15 (chaguo-msingi)</string>
     <string name="value_focus_delay_10ms_no_delay">Bila kuchelewa (sekunde 0.01)</string>
     <string name="value_focus_delay_25ms">Sekunde 0.025</string>
@@ -1692,12 +1692,12 @@
     <string name="title_pref_wrap_around">Rudi mwanzo</string>
     <string name="summary_pref_wrap_around">Kutelezesha kidole kupita kipengee cha mwisho huenda kwa cha kwanza, na kupita cha kwanza hadi cha mwisho. Wakati imezimwa, sauti hucheza mwishoni badala yake.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Rekebisha kipengele cha kuchunguza kwa kugusa kilichokwama</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Bila ruhusa ya DUMP, SandFly inaweza tu kusema kwamba uchunguzi wa kugusa unaweza kukwama. Ili kuiruhusu kuirekebisha, endesha: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Bila ruhusa ya DUMP, Access Tech Screen Reader inaweza tu kusema kwamba uchunguzi wa kugusa unaweza kukwama. Ili kuiruhusu kuirekebisha, endesha: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Inarekebisha uchunguzi wa kugusa</string>
     <string name="stuck_touch_exploration_fixed">Ugunduzi kwa kugusa umerekebishwa</string>
     <string name="stuck_touch_exploration_not_fixed">Ugunduzi wa kugusa bado umekwama. Anzisha tena simu ili kuirekebisha.</string>
     <string name="stuck_touch_exploration_restart">Ugunduzi wa kugusa unaweza kukwama. Anzisha tena simu ili kuirekebisha.</string>
-    <string name="stuck_touch_exploration_grant_dump">Kuchunguza kwa kugusa huenda kumekwama. Zima kisha uwashe simu ili kurekebisha, au ipe SandFly ruhusa ya DUMP kupitia ADB ili iweze kurekebisha.</string>
+    <string name="stuck_touch_exploration_grant_dump">Kuchunguza kwa kugusa huenda kumekwama. Zima kisha uwashe simu ili kurekebisha, au ipe Access Tech Screen Reader ruhusa ya DUMP kupitia ADB ili iweze kurekebisha.</string>
     <string name="title_pref_window_names">Majina ya madirisha</string>
     <string name="window_names_always">Daima</string>
     <string name="window_names_until_first_item">Kila wakati, hukatizwa na kipengee cha kwanza</string>
@@ -1746,7 +1746,7 @@
     <string name="template_list_position">Nafasi <xliff:g id="position" example="2">%1$d</xliff:g> ya <xliff:g id="count" example="3">%2$d</xliff:g></string>
     <string name="template_item_details_order_picked_up">Imechukuliwa <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 1 of 3">%2$s</xliff:g></string>
     <string name="template_item_details_order_dropped">Imeachiliwa <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 2 of 3">%2$s</xliff:g></string>
-    <string name="item_details_order_footer">SandFly inasema maelezo ya kipengee kwa mpangilio huu. Ili kuibadilisha, gusa na ushikilie maelezo, kisha yaburute juu au chini. Ukiwasha SandFly, gusa mara mbili na ushikilie, kisha uburute. Unaweza pia kutumia vitendo vya Sogeza juu na Sogeza chini.</string>
+    <string name="item_details_order_footer">Access Tech Screen Reader inasema maelezo ya kipengee kwa mpangilio huu. Ili kuibadilisha, gusa na ushikilie maelezo, kisha yaburute juu au chini. Ukiwasha Access Tech Screen Reader, gusa mara mbili na ushikilie, kisha uburute. Unaweza pia kutumia vitendo vya Sogeza juu na Sogeza chini.</string>
     <string name="title_pref_speak_items_before_scroll">Tamka vipengee kabla havijasogezwa kwenye mwonekano</string>
     <string name="gemini_error_api_key">Gemini haikukubali ufunguo wa API. Angalia ufunguo katika mipangilio ya Huduma za AI.</string>
     <string name="gemini_error_quota">Kikomo cha matumizi ya ufunguo wako wa API wa Gemini kimefikiwa. Jaribu tena baadaye.</string>
@@ -1786,7 +1786,7 @@
     <string name="settings_export_done">Mipangilio imetumwa. Funguo za API hazijajumuishwa</string>
     <string name="settings_export_failed">Mipangilio haikuweza kutumwa</string>
     <string name="settings_import_done">Mipangilio imeingizwa</string>
-    <string name="settings_import_failed">Faili hii si faili ya mipangilio ya SandFly au Backtalk, au haikuweza kusomwa</string>
+    <string name="settings_import_failed">Faili hii si faili ya mipangilio ya Access Tech Screen Reader au Backtalk, au haikuweza kusomwa</string>
     <string name="arrow_key_nav_assign_instruction">Bonyeza kitufe kimoja au vitufe viwili pamoja, ukiwa na au bila vitufe vya kurekebisha. Bonyeza Backspace ili ufute, Ctrl + Backspace ili urejeshe chaguomsingi, Enter ili uhifadhi au Escape ili ughairi.</string>
     <string name="arrow_key_nav_off">Usogezaji kwa vitufe vya vishale umezimwa</string>
     <string name="arrow_key_nav_on">Usogezaji kwa vitufe vya vishale umewashwa</string>
@@ -1812,13 +1812,13 @@
     <string name="sound_mode_needs_access">Ruhusu ufikiaji wa Usinisumbue ili uwashe au uzime Nyamazisha.</string>
     <string name="title_pref_dictation_auto_stop">Simamisha kiotomatiki baada ya kimya</string>
     <string name="dictation_ai_same">Sawa na Huduma za AI</string>
-    <string name="navigation_settings_link">Mipangilio ya SandFly &gt; Usogezaji</string>
-    <string name="navigation_settings_link_tts">Mipangilio ya SandFly kisha Usogezaji</string>
+    <string name="navigation_settings_link">Mipangilio ya Access Tech Screen Reader &gt; Usogezaji</string>
+    <string name="navigation_settings_link_tts">Mipangilio ya Access Tech Screen Reader kisha Usogezaji</string>
     <string name="shortcut_reserved_for_vibration_watch">Imetengewa Vibration Watch katika Ishara</string>
-    <string name="speech_control_ask_text">Inaweza kutamka maandishi kwa sauti yako ya SandFly. Unaweza kubadilisha hali hii katika Mipangilio, Matamshi, Ruhusu programu zingine zizungumze.</string>
-    <string name="sandfly_exit_watermark_text_no_menu_gesture">Umewasha SandFly. Shikilia skrini kwa sekunde 5 ukitumia vidole 2 ili uizime. Ili uache kuonyesha ujumbe huu, zima Mipangilio ya SandFly &gt; Sitisha na uzime &gt; Onyesha maagizo ya kuzima SandFly.</string>
-    <string name="tutorial_link">Mipangilio ya SandFly &gt; Usaidizi na maoni &gt; Mafunzo ya SandFly</string>
-    <string name="tutorial_link_tts">Mipangilio ya SandFly kisha Usaidizi na maoni kisha Mafunzo ya SandFly</string>
+    <string name="speech_control_ask_text">Inaweza kutamka maandishi kwa sauti yako ya Access Tech Screen Reader. Unaweza kubadilisha hali hii katika Mipangilio, Matamshi, Ruhusu programu zingine zizungumze.</string>
+    <string name="sandfly_exit_watermark_text_no_menu_gesture">Umewasha Access Tech Screen Reader. Shikilia skrini kwa sekunde 5 ukitumia vidole 2 ili uizime. Ili uache kuonyesha ujumbe huu, zima Mipangilio ya Access Tech Screen Reader &gt; Sitisha na uzime &gt; Onyesha maagizo ya kuzima Access Tech Screen Reader.</string>
+    <string name="tutorial_link">Mipangilio ya Access Tech Screen Reader &gt; Usaidizi na maoni &gt; Mafunzo ya Access Tech Screen Reader</string>
+    <string name="tutorial_link_tts">Mipangilio ya Access Tech Screen Reader kisha Usaidizi na maoni kisha Mafunzo ya Access Tech Screen Reader</string>
   <string name="shortcut_add_to_clipboard">Ongeza kwenye ubao wa kunakili</string>
   <string name="title_clipboard_history">Historia ya ubao wa kunakili</string>
   <string name="clipboard_history_empty">Hakuna kilichonakiliwa</string>
@@ -1845,10 +1845,10 @@
   <string name="keycombo_delete_keymap_title">Ungependa kufuta <xliff:g id="keymap_name" example="Custom">%1$s</xliff:g>?</string>
   <string name="keycombo_delete_keymap_button">Futa</string>
   <string name="keycombo_assign_dialog_custom_keymap_instruction">Bonyeza vitufe vya njia mpya ya mkato.</string>
-    <string name="title_pref_sandfly_wallpaper">Tumia SandFly kama mandhari</string>
-    <string name="summary_pref_sandfly_wallpaper_set">SandFly ndiyo mandhari</string>
+    <string name="title_pref_sandfly_wallpaper">Tumia Access Tech Screen Reader kama mandhari</string>
+    <string name="summary_pref_sandfly_wallpaper_set">Access Tech Screen Reader ndiyo mandhari</string>
     <string name="title_pref_wallpaper_image">Picha ya mandhari</string>
-    <string name="sandfly_wallpaper_description">Huifanya SandFly iendelee kufanya kazi kwenye simu ambazo kiokoa betri husimamisha programu zinazotumika chinichini.</string>
+    <string name="sandfly_wallpaper_description">Huifanya Access Tech Screen Reader iendelee kufanya kazi kwenye simu ambazo kiokoa betri husimamisha programu zinazotumika chinichini.</string>
     <string name="wallpaper_image_set">Picha ya mandhari imewekwa</string>
     <string name="wallpaper_image_failed">Picha hii haiwezi kutumika</string>
     <string name="title_pref_swipe_hold_time">Muda wa kushikilia baada ya kutelezesha kidole</string>
@@ -1954,10 +1954,10 @@
     <string name="title_pref_announce_full_charge">Tangaza chaji ikijaa</string>
     <string name="battery_fully_charged">Betri imejaa chaji</string>
     <string name="speech_control_locked_app"><xliff:g id="app" example="Tasker">%1$s</xliff:g> kifaa kikiwa kimefungwa</string>
-    <string name="speech_control_ask_locked_title">Ungependa kuruhusu <xliff:g id="app" example="Tasker">%1$s</xliff:g> izungumze kupitia SandFly kifaa kikiwa kimefungwa?</string>
-    <string name="speech_control_ask_locked_text">Inaweza kutamka maandishi kwa sauti yako ya SandFly kifaa kikiwa kimefungwa. Ruhusu inahitaji kifaa kifunguliwe. Unaweza kubadilisha hali hii katika Mipangilio, Matamshi, Ruhusu programu zingine zizungumze.</string>
-    <string name="permission_speak_when_locked_label">zungumza kupitia SandFly kifaa kikiwa kimefungwa</string>
-    <string name="permission_speak_when_locked_description">Huruhusu programu iombe kusema maandishi kwa sauti yako ya SandFly kifaa kikiwa kimefungwa. SandFly hukuuliza kando kabla programu haijaweza kufanya hivyo.</string>
+    <string name="speech_control_ask_locked_title">Ungependa kuruhusu <xliff:g id="app" example="Tasker">%1$s</xliff:g> izungumze kupitia Access Tech Screen Reader kifaa kikiwa kimefungwa?</string>
+    <string name="speech_control_ask_locked_text">Inaweza kutamka maandishi kwa sauti yako ya Access Tech Screen Reader kifaa kikiwa kimefungwa. Ruhusu inahitaji kifaa kifunguliwe. Unaweza kubadilisha hali hii katika Mipangilio, Matamshi, Ruhusu programu zingine zizungumze.</string>
+    <string name="permission_speak_when_locked_label">zungumza kupitia Access Tech Screen Reader kifaa kikiwa kimefungwa</string>
+    <string name="permission_speak_when_locked_description">Huruhusu programu iombe kusema maandishi kwa sauti yako ya Access Tech Screen Reader kifaa kikiwa kimefungwa. Access Tech Screen Reader hukuuliza kando kabla programu haijaweza kufanya hivyo.</string>
     <string name="title_pref_category_back_tap">Kugusa nyuma</string>
     <string name="title_pref_keep_speech_off_casts">Acha matamshi kwenye simu wakati wa kutuma skrini</string>
     <string name="title_pref_app_shortcuts">Njia za mkato za programu</string>
@@ -2021,7 +2021,7 @@
     <string name="pref_speak_grid_positions_title">Tamka maelezo ya gridi na jedwali</string>
     <string name="pref_speak_role_without_pause_title">Tamka aina ya kipengee bila kusimama</string>
     <string name="title_pref_speak_actions_available">Tamka Vitendo vinapatikana</string>
-    <string name="title_pref_overview">Tumia muhtasari wa SandFly</string>
+    <string name="title_pref_overview">Tumia muhtasari wa Access Tech Screen Reader</string>
     <string name="title_pref_overview_newest_last">Programu ya hivi karibuni chini</string>
     <string name="title_pref_overview_columns">Safu wima</string>
     <string name="overview_title">Muhtasari</string>
@@ -2092,7 +2092,7 @@
     <string name="title_pref_phonetic_letters_review">Tamka herufi kifonetiki wakati wa kukagua</string>
     <string name="title_pref_phonetic_letters_typing">Tamka herufi kifonetiki wakati wa kuandika</string>
     <string name="overview_shizuku_not_running">Shizuku haifanyi kazi</string>
-    <string name="overview_shizuku_not_allowed">Shizuku hairuhusu SandFly</string>
+    <string name="overview_shizuku_not_allowed">Shizuku hairuhusu Access Tech Screen Reader</string>
     <string name="stream_volume_needs_access">Ruhusu ufikiaji wa Usinisumbue ili ubadilishe sauti hii.</string>
     <string name="corner_gestures_title">Pembe</string>
     <string name="shortcut_move_to_item_below">Nenda kwenye kipengee cha chini</string>
@@ -2156,7 +2156,7 @@
     <item>@string/text_entity_phone</item>
     <item>@string/text_entity_code</item>
   </string-array>
-    <string name="value_keep_models_until_stopped">Hadi SandFly ikome</string>
+    <string name="value_keep_models_until_stopped">Hadi Access Tech Screen Reader ikome</string>
     <string name="title_pref_model_download_server">Seva ya kupakua miundo</string>
     <string name="title_pref_settings_profiles">Wasifu wa mipangilio</string>
     <string name="title_pref_new_settings_profile">Wasifu mpya wa mipangilio</string>
@@ -2236,8 +2236,8 @@
     <string name="screen_on_low_battery_20" formatted="false">Chini ya 20%</string>
     <string name="screen_on_low_battery_30" formatted="false">Chini ya 30%</string>
     <string name="screen_on_low_battery_50" formatted="false">Chini ya 50%</string>
-    <string name="permission_direct_touch_label">kuchagua mahali ambapo SandFly inaipa programu mguso wa moja kwa moja</string>
-    <string name="permission_direct_touch_description">Huruhusu programu kuwasha au kuzima mguso wa moja kwa moja wa SandFly kwa sehemu za skrini yake ikiwa iko mbele. Unaweza kuzima mguso wa moja kwa moja kwa programu hiyo katika mipangilio ya SandFly.</string>
+    <string name="permission_direct_touch_label">kuchagua mahali ambapo Access Tech Screen Reader inaipa programu mguso wa moja kwa moja</string>
+    <string name="permission_direct_touch_description">Huruhusu programu kuwasha au kuzima mguso wa moja kwa moja wa Access Tech Screen Reader kwa sehemu za skrini yake ikiwa iko mbele. Unaweza kuzima mguso wa moja kwa moja kwa programu hiyo katika mipangilio ya Access Tech Screen Reader.</string>
     <string name="punctuation_none">Hakuna</string>
     <string name="title_pref_punctuation_none_keep_meaning">Tamka ishara zinazobadilisha maana</string>
     <string name="title_pref_version_history">Historia ya matoleo</string>
@@ -2724,7 +2724,7 @@
     <string name="title_pref_wrap_around_reading_controls">Rudi mwanzo katika vidhibiti vya kusoma</string>
     <string name="title_pref_leave_system_bars">Hamia madirisha mengine kutoka upau wa hali na upau wa usogezaji</string>
     <string name="title_pref_volume_change_silent_while_speaking">Badilisha sauti ya matamshi bila tangazo wakati wa kutamka</string>
-    <string name="title_pref_volume_keys_take_all">SandFly hushughulikia kila mbonyezo wa kitufe cha sauti</string>
+    <string name="title_pref_volume_keys_take_all">Access Tech Screen Reader hushughulikia kila mbonyezo wa kitufe cha sauti</string>
     <string name="title_pref_volume_keys_hide_panel">Ficha paneli ya sauti</string>
     <string name="title_pref_volume_keys_screen_off">Mikato ya vitufe vya sauti skrini ikiwa imezimwa</string>
     <string name="title_pref_volume_up_press">Kubonyeza kitufe cha kuongeza sauti</string>
@@ -2795,7 +2795,7 @@
     <string name="touch_hold_unavailable">Haipatikani</string>
     <string name="touch_hold_no_focus">Hakuna kipengee chenye fokasi</string>
     <string name="title_pref_speak_password_characters">Tamka herufi za nenosiri</string>
-    <string name="summary_pref_speak_password_characters">Ukitumia kibodi ya SandFly, hutamka herufi zinazoandikwa, kufutwa na kupitwa na kishale katika sehemu za nenosiri</string>
+    <string name="summary_pref_speak_password_characters">Ukitumia kibodi ya Access Tech Screen Reader, hutamka herufi zinazoandikwa, kufutwa na kupitwa na kishale katika sehemu za nenosiri</string>
     <string name="shortcut_spell_password_field">Taja herufi za sehemu ya nenosiri</string>
     <string name="sandfly_keyboard_password_character"><xliff:g id="position" example="2">%1$d</xliff:g> <xliff:g id="character" example="capital B">%2$s</xliff:g></string>
     <string name="sandfly_keyboard_not_password_field">Si sehemu ya nenosiri</string>
@@ -2830,7 +2830,7 @@
     <string name="shortcut_title_app_tiles">Vigae vya programu</string>
     <string name="shortcut_title_system_tiles">Vigae vya mfumo</string>
     <string name="app_shortcut_needs_shizuku">Njia ya mkato ya programu inahitaji Shizuku iliyoanzishwa kupitia adb au utatuzi usiotumia waya</string>
-    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> inatumia majina ya API ya SandFly yaliyoacha kutumika</string>
+    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> inatumia majina ya API ya Access Tech Screen Reader yaliyoacha kutumika</string>
     <string name="deprecated_api_replace">Badilisha <xliff:g id="deprecated_name" example="fyi.quin.backtalk.action.SPEAK">%1$s</xliff:g> kwa <xliff:g id="name" example="io.github.aaron_gh.sandfly.action.SPEAK">%2$s</xliff:g>.</string>
   <string name="value_focus_delay_500ms">Sekunde 0.5</string>
   <string name="value_focus_delay_750ms">Sekunde 0.75</string>
@@ -2872,7 +2872,7 @@
     <string name="announce_caller_once">Mara moja</string>
     <string name="announce_caller_repeat">Rudia simu ikiwa inalia</string>
     <string name="title_pref_command_feedback_voice">Sauti ya majibu ya amri na kuhariri maandishi</string>
-    <string name="title_pref_command_feedback_over_speech">Soma majibu ya amri juu ya matamshi ya SandFly</string>
+    <string name="title_pref_command_feedback_over_speech">Soma majibu ya amri juu ya matamshi ya Access Tech Screen Reader</string>
     <string name="title_pref_item_types_spoken">Aina za vipengee za kutamka</string>
     <string name="item_type_link">Kiungo</string>
     <string name="item_type_tab">Kichupo</string>
@@ -2974,7 +2974,7 @@
     <string name="title_pref_voice_phrases_not_understood">Hifadhi vifungu visivyoeleweka</string>
     <string name="voice_phrases_not_understood_listed">Kimeongezwa kwenye Vifungu visivyoeleweka.</string>
     <string name="title_pref_popup_voice">Sauti ya ujumbe ibukizi</string>
-    <string name="title_pref_popup_over_speech">Soma ujumbe ibukizi juu ya matamshi ya SandFly</string>
+    <string name="title_pref_popup_over_speech">Soma ujumbe ibukizi juu ya matamshi ya Access Tech Screen Reader</string>
     <string name="title_pref_popup_queue">Panga ujumbe ibukizi kwenye foleni</string>
     <string name="announce_caller_twice">Mara mbili</string>
     <string name="announce_caller_three_times">Mara tatu</string>
@@ -2997,7 +2997,7 @@
     <string name="title_pref_edge_menu_bottom_switch">Tumia ukingo wa chini kama menyu</string>
     <string name="edge_submenu_on_top_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, ukingo wa juu</string>
     <string name="edge_submenu_on_bottom_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, ukingo wa chini</string>
-    <string name="summary_pref_play_installer_not_recorded">Imewashwa, lakini Android haikurekodi Google Play kama kisakinishi SandFly ilipojisakinisha upya kupitia Shizuku.</string>
+    <string name="summary_pref_play_installer_not_recorded">Imewashwa, lakini Android haikurekodi Google Play kama kisakinishi Access Tech Screen Reader ilipojisakinisha upya kupitia Shizuku.</string>
     <string name="title_add_last_spoken_phrase_to_clipboard">Ongeza kauli ya mwisho iliyotamkwa kwenye ubao wa kunakili</string>
     <string name="shortcut_copy_to_start_of_document">Nakili hadi mwanzo wa hati</string>
     <string name="shortcut_copy_to_end_of_document">Nakili hadi mwisho wa hati</string>
@@ -3050,7 +3050,7 @@
   <string name="shortcut_zoom_in">Kuza</string>
   <string name="shortcut_zoom_out">Punguza</string>
   <string name="title_pref_reset_speech_settings">Weka upya mipangilio ya usemi</string>
-  <string name="message_reset_speech_settings" formatted="false">Hii huweka kasi, kiwango cha sauti na sauti ya usemi kuwa 100% na sauti inayotumika kuwa Chaguomsingi ya SandFly.</string>
+  <string name="message_reset_speech_settings" formatted="false">Hii huweka kasi, kiwango cha sauti na sauti ya usemi kuwa 100% na sauti inayotumika kuwa Chaguomsingi ya Access Tech Screen Reader.</string>
   <string name="speech_settings_reset">Mipangilio ya usemi imewekwa upya</string>
   <string name="title_pref_keyboard_echo_voice">Sauti ya mwangwi wa kibodi</string>
   <string name="title_pref_double_tap_after_swipe">Gusa mara mbili baada ya kutelezesha</string>
@@ -3109,11 +3109,11 @@
     <string name="command_perform_gesture_timeout">Hakuna ishara ndani ya sekunde <xliff:g id="seconds" example="10">%1$d</xliff:g></string>
     <string name="script_builder_recording_started">Inarekodi. Bonyeza kipengee, kisha kila kipengee baada yake, kama vile vipengee vya menyu, kisha ufungue arifa ya Kurekodi kitendo.</string>
     <string name="script_builder_recording_unnamed">Mibonyezo kwenye vipengee visivyo na kitambulisho (ID) wala lebo haikurekodiwa.</string>
-    <string name="hide_screen_turned_off_after_stop">Ficha skrini imezimwa. SandFly ilizimwa mara tu baada ya skrini kufichwa.</string>
+    <string name="hide_screen_turned_off_after_stop">Ficha skrini imezimwa. Access Tech Screen Reader ilizimwa mara tu baada ya skrini kufichwa.</string>
     <string name="title_pref_window_names_on_app_change">Majina ya madirisha tu programu inapobadilika</string>
     <string name="directory_rights_message">Pakia tu maudhui ambayo una haki ya kuyasambaza: maudhui uliyotengeneza, au ambayo una ruhusa ya kuyashiriki. Hii inahusu kila kitu kwenye upakiaji, kama vile msimbo na sauti.</string>
     <string name="directory_rights_agree">Kubali na upakie</string>
-    <string name="directory_version_removed">Toleo <xliff:g id="version" example="1.2">%1$s</xliff:g> limeondolewa na SandFly: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
+    <string name="directory_version_removed">Toleo <xliff:g id="version" example="1.2">%1$s</xliff:g> limeondolewa na Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Uingizaji wa nukta nundu</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Mibonyezo ya vitufe vya nukta nundu</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Vitufe vya nukta nundu</string>
@@ -3151,7 +3151,7 @@
     <string name="directory_no_reviews">Hakuna maoni</string>
     <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
     <string name="directory_review_edited">yalihaririwa <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Yameondolewa na SandFly: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
+    <string name="directory_review_removed_reason">Yameondolewa na Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_reason">Sababu: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_yours">Maoni yako</string>
     <string name="directory_review_write">Andika maoni</string>
@@ -3169,7 +3169,7 @@
     <string name="directory_respond">Jibu</string>
     <string name="directory_review_revisions">Matoleo ya maoni</string>
     <string name="directory_response_revisions">Matoleo ya jibu</string>
-    <string name="directory_review_edited_by_sandfly">limehaririwa na SandFly</string>
+    <string name="directory_review_edited_by_sandfly">limehaririwa na Access Tech Screen Reader</string>
     <string name="directory_review_edit">Hariri maoni</string>
     <string name="directory_review_delete">Futa maoni</string>
     <string name="directory_response_edit">Hariri jibu</string>
@@ -3180,19 +3180,19 @@
     <string name="directory_notification_unread">Haijasomwa</string>
     <string name="directory_notification_review_new">Maoni mapya kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_review_edited">Maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> yamehaririwa</string>
-    <string name="directory_notification_review_deleted">SandFly imefuta maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">SandFly imerejesha maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">SandFly imehariri maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">SandFly imefuta toleo la awali la maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_deleted">Access Tech Screen Reader imefuta maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_restored">Access Tech Screen Reader imerejesha maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_support_edited">Access Tech Screen Reader imehariri maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader imefuta toleo la awali la maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_new">Jibu kwa maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_edited">Jibu kwa maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> limehaririwa</string>
-    <string name="directory_notification_response_deleted">SandFly imefuta jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">SandFly imerejesha jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">SandFly imehariri jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">SandFly imefuta toleo la awali la jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_deleted">Access Tech Screen Reader imefuta jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_restored">Access Tech Screen Reader imerejesha jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_support_edited">Access Tech Screen Reader imehariri jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader imefuta toleo la awali la jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_review_error_own">Upakiaji wako mwenyewe hauwezi kutolewa maoni.</string>
     <string name="directory_review_error_owner">Aliyepakia pekee ndiye anayeweza kujibu.</string>
-    <string name="directory_review_error_removed">SandFly imeondoa hiki. Hakiwezi kubadilishwa.</string>
+    <string name="directory_review_error_removed">Access Tech Screen Reader imeondoa hiki. Hakiwezi kubadilishwa.</string>
     <string name="directory_review_error_text">Herufi 2000 kwa upeo.</string>
     <string name="directory_review_error_revisions">Imehaririwa mara nyingi mno.</string>
     <string name="directory_review_error_not_found">Haikupatikana. Huenda imefutwa.</string>
@@ -3226,7 +3226,7 @@
     <string name="item_detail_description">Maelezo</string>
     <string name="shortcut_toggle_explore_by_touch">Washa au zima Chunguza kwa kugusa</string>
     <string name="explore_by_touch_now_on">Chunguza kwa kugusa imewashwa</string>
-    <string name="explore_by_touch_now_off">Chunguza kwa kugusa imezimwa. Ili kuiwasha, tekeleza amri hii kwa kitufe, au zima SandFly kisha uiwashe.</string>
+    <string name="explore_by_touch_now_off">Chunguza kwa kugusa imezimwa. Ili kuiwasha, tekeleza amri hii kwa kitufe, au zima Access Tech Screen Reader kisha uiwashe.</string>
     <string name="live_recognition_torch">Tochi</string>
     <string name="shortcut_list_gestures">Orodhesha ishara</string>
     <string name="shortcut_list_app_gestures">Orodhesha ishara katika programu hii</string>
@@ -3247,11 +3247,11 @@
     <string name="directory_version">Toleo <xliff:g id="version" example="2">%1$s</xliff:g></string>
     <string name="directory_installed_version">Toleo <xliff:g id="version" example="2">%1$s</xliff:g>, limesakinishwa</string>
     <string name="directory_update_available">Toleo <xliff:g id="version" example="3">%1$s</xliff:g> linapatikana, toleo <xliff:g id="installed" example="2">%2$s</xliff:g> limesakinishwa</string>
-    <string name="account_error_banned">Akaunti hii ya SandFly imepigwa marufuku.</string>
-    <string name="account_title">Akaunti ya SandFly</string>
+    <string name="account_error_banned">Akaunti hii ya Access Tech Screen Reader imepigwa marufuku.</string>
+    <string name="account_title">Akaunti ya Access Tech Screen Reader</string>
     <string name="account_not_signed_in">Hujaingia</string>
     <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Ingia katika akaunti ya SandFly</string>
+    <string name="account_sign_in">Ingia katika akaunti ya Access Tech Screen Reader</string>
     <string name="account_sign_in_message">Msimbo hutumwa kwa anwani hii kila unapoingia. Anwani haionyeshwi kwa wengine.</string>
     <string name="account_email">Anwani ya barua pepe</string>
     <string name="account_code">Msimbo</string>
@@ -3266,19 +3266,19 @@
     <string name="account_error_name">Jina lazima liwe na herufi 2 hadi 40.</string>
     <string name="account_error_unavailable">Barua pepe za kuingia haziwezi kutumwa sasa. Jaribu tena baadaye.</string>
     <string name="account_error_token">Umeondolewa. Ingia tena.</string>
-    <string name="sandfly_directory">Saraka ya SandFly</string>
-    <string name="script_from_directory">Kutoka saraka ya SandFly.</string>
-    <string name="directory_upload">Pakia kwenye saraka ya SandFly</string>
+    <string name="sandfly_directory">Saraka ya Access Tech Screen Reader</string>
+    <string name="script_from_directory">Kutoka saraka ya Access Tech Screen Reader.</string>
+    <string name="directory_upload">Pakia kwenye saraka ya Access Tech Screen Reader</string>
     <string name="directory_uploading">Inapakia</string>
     <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> imepakiwa.</string>
-    <string name="directory_uploaded_script">Nakala zilizosakinishwa zinasasishwa kiotomatiki hadi toleo hili tu baada ya SandFly kulitia sahihi.</string>
-    <string name="directory_theme_needs_version">Upakiaji kwenye saraka ya SandFly unahitaji toleo.</string>
+    <string name="directory_uploaded_script">Nakala zilizosakinishwa zinasasishwa kiotomatiki hadi toleo hili tu baada ya Access Tech Screen Reader kulitia sahihi.</string>
+    <string name="directory_theme_needs_version">Upakiaji kwenye saraka ya Access Tech Screen Reader unahitaji toleo.</string>
     <string name="sound_theme_version">Toleo</string>
     <string name="sound_theme_set_version">Weka toleo</string>
     <string name="sound_theme_version_value">Toleo <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Akaunti hii haiwezi kupakia kwenye saraka ya SandFly.</string>
+    <string name="directory_error_banned">Akaunti hii haiwezi kupakia kwenye saraka ya Access Tech Screen Reader.</string>
     <string name="directory_error_taken">Akaunti nyingine ilipakia skripti yenye kitambulisho (ID) hiki au mandhari yenye jina hili.</string>
-    <string name="directory_error_removed">SandFly imeondoa kipengee hiki kwenye saraka.</string>
+    <string name="directory_error_removed">Access Tech Screen Reader imeondoa kipengee hiki kwenye saraka.</string>
     <string name="directory_error_version">Toleo lazima liwe juu kuliko <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
     <string name="directory_error_duplicate">Sawa na <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> kwenye saraka.</string>
     <string name="directory_error_large">Faili ni kubwa mno.</string>
@@ -3294,19 +3294,19 @@
     <string name="directory_install">Sakinisha</string>
     <string name="directory_report">Ripoti</string>
     <string name="directory_report_title">Ripoti <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Hutumwa kwa msanidi programu wa SandFly.</string>
+    <string name="directory_report_message">Hutumwa kwa msanidi programu wa Access Tech Screen Reader.</string>
     <string name="directory_report_reason">Sababu</string>
     <string name="directory_reported">Ripoti imetumwa</string>
     <string name="directory_no_uploads">Hakuna upakiaji</string>
     <string name="directory_kind_script">Skripti</string>
     <string name="directory_kind_theme">Mandhari ya sauti</string>
-    <string name="directory_removed_by_sandfly">Imeondolewa na SandFly</string>
+    <string name="directory_removed_by_sandfly">Imeondolewa na Access Tech Screen Reader</string>
     <plurals name="directory_downloads">
         <item quantity="one">Upakuaji <xliff:g id="count" example="1">%1$d</xliff:g></item>
         <item quantity="other">Upakuaji <xliff:g id="count" example="2">%1$d</xliff:g></item>
     </plurals>
     <string name="directory_delete_title">Ungependa kufuta <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Inaondolewa kwenye saraka ya SandFly. Nakala zilizosakinishwa zinabaki.</string>
+    <string name="directory_delete_message">Inaondolewa kwenye saraka ya Access Tech Screen Reader. Nakala zilizosakinishwa zinabaki.</string>
     <string name="directory_delete">Futa</string>
     <string name="sound_themes_updates_category">Masasisho</string>
     <string name="sound_themes_auto_update">Sasisha mandhari za sauti kiotomatiki</string>
@@ -3317,12 +3317,12 @@
     <string name="sound_themes_up_to_date">Mandhari zote za sauti zimesasishwa</string>
     <string name="title_pref_resume_volume_key">Kubonyeza kitufe cha sauti ili kuendelea</string>
     <string name="value_resume_volume_key_none">Hakuna</string>
-    <string name="message_resume_keyguard_key">Ili kuendelea, gusa arifa ya SandFly imesitishwa, bonyeza <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>, au funga na uamshe simu ili skrini iliyofungwa ionyeshwe.</string>
-    <string name="message_resume_screen_on_key">Ili kuendelea, gusa arifa ya SandFly imesitishwa, bonyeza <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>, au zima skrini kisha uiwashe tena.</string>
-    <string name="message_resume_manual_key">Ili kuendelea, gusa arifa ya SandFly imesitishwa au bonyeza <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
-    <string name="message_resume_keyguard_no_key">Ili kuendelea, gusa arifa ya SandFly imesitishwa, au funga na uamshe simu ili skrini iliyofungwa ionyeshwe.</string>
-    <string name="message_resume_screen_on_no_key">Ili kuendelea, gusa arifa ya SandFly imesitishwa, au zima skrini kisha uiwashe tena.</string>
-    <string name="message_resume_manual_no_key">Ili kuendelea, gusa arifa ya SandFly imesitishwa.</string>
+    <string name="message_resume_keyguard_key">Ili kuendelea, gusa arifa ya Access Tech Screen Reader imesitishwa, bonyeza <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>, au funga na uamshe simu ili skrini iliyofungwa ionyeshwe.</string>
+    <string name="message_resume_screen_on_key">Ili kuendelea, gusa arifa ya Access Tech Screen Reader imesitishwa, bonyeza <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>, au zima skrini kisha uiwashe tena.</string>
+    <string name="message_resume_manual_key">Ili kuendelea, gusa arifa ya Access Tech Screen Reader imesitishwa au bonyeza <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
+    <string name="message_resume_keyguard_no_key">Ili kuendelea, gusa arifa ya Access Tech Screen Reader imesitishwa, au funga na uamshe simu ili skrini iliyofungwa ionyeshwe.</string>
+    <string name="message_resume_screen_on_no_key">Ili kuendelea, gusa arifa ya Access Tech Screen Reader imesitishwa, au zima skrini kisha uiwashe tena.</string>
+    <string name="message_resume_manual_no_key">Ili kuendelea, gusa arifa ya Access Tech Screen Reader imesitishwa.</string>
     <string name="resume_press_volume_down_triple">kitufe cha kupunguza sauti mara 3 haraka</string>
     <string name="resume_press_volume_down_double">kitufe cha kupunguza sauti mara 2 haraka</string>
     <string name="resume_press_volume_down_long">na ushikilie kitufe cha kupunguza sauti</string>

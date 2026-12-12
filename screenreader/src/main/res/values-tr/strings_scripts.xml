@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="title_pref_scripts">Komut dosyaları</string>
-    <string name="summary_pref_scripts">SandFly\'ın uygulamalarda çalışma şeklini değiştir</string>
+    <string name="summary_pref_scripts">Access Tech Screen Reader\'ın uygulamalarda çalışma şeklini değiştir</string>
     <string name="script_import">Komut dosyasını içe aktar</string>
-    <string name="script_install_label">SandFly komut dosyasını yükle</string>
+    <string name="script_install_label">Access Tech Screen Reader komut dosyasını yükle</string>
     <string name="script_import_nothing">Yüklenecek bir komut dosyası yok.</string>
     <string name="script_import_cannot_open">Dosya açılamadı.</string>
     <string name="script_import_repository">Bu bağlantı bir deponun tamamına ait. İstediğiniz komut dosyasını açın, ardından onun bağlantısını paylaşın.</string>
@@ -27,13 +27,13 @@
     <string name="script_author"><xliff:g id="author">%1$s</xliff:g> tarafından</string>
     <string name="script_install_title"><xliff:g id="name">%1$s</xliff:g> yüklensin mi?</string>
     <string name="script_install_can">Şunları yapabilir:</string>
-    <string name="script_signed">SandFly tarafından imzalandı.</string>
-    <string name="script_signature_changed">SandFly imzası eşleşmiyor: imzalandıktan sonra değiştirildi veya SandFly tarafından imzalanmadı.</string>
-    <string name="script_unsigned">SandFly tarafından imzalanmadı.</string>
+    <string name="script_signed">Access Tech Screen Reader tarafından imzalandı.</string>
+    <string name="script_signature_changed">Access Tech Screen Reader imzası eşleşmiyor: imzalandıktan sonra değiştirildi veya Access Tech Screen Reader tarafından imzalanmadı.</string>
+    <string name="script_unsigned">Access Tech Screen Reader tarafından imzalanmadı.</string>
     <string name="script_from_file">Bir dosyadan.</string>
     <string name="script_from_link"><xliff:g id="link">%1$s</xliff:g> bağlantısından.</string>
     <string name="script_from_source"><xliff:g id="source">%1$s</xliff:g> komut dosyası kaynağından.</string>
-    <string name="script_from_sandfly">SandFly ile birlikte gelir.</string>
+    <string name="script_from_sandfly">Access Tech Screen Reader ile birlikte gelir.</string>
     <string name="script_install_no_permissions">Hiçbir izne gerek yok.</string>
     <string name="script_install_button">Yükle</string>
     <string name="script_update_title"><xliff:g id="name">%1$s</xliff:g> <xliff:g id="version">%2$s</xliff:g> olarak güncellensin mi?</string>
@@ -47,15 +47,15 @@
     <string name="script_permission_sensitive"><xliff:g id="permission">%1$s</xliff:g>. Yalnızca güvenilir komut dosyalarına izin verin.</string>
     <string name="script_permission_screen">Ekranı okumak</string>
     <string name="script_permission_actions">Tıklama, kaydırma, yazma ve odağı taşıma</string>
-    <string name="script_permission_speech">SandFly konuşmasını alma ve değiştirme</string>
+    <string name="script_permission_speech">Access Tech Screen Reader konuşmasını alma ve değiştirme</string>
     <string name="script_permission_passwords">Şifre alanlarını okumak</string>
-    <string name="script_permission_input">Hareket, tuş, menü öğesi ve okuma kontrolleri ekleme ve SandFly komutlarını çalıştırma</string>
+    <string name="script_permission_input">Hareket, tuş, menü öğesi ve okuma kontrolleri ekleme ve Access Tech Screen Reader komutlarını çalıştırma</string>
     <string name="script_permission_network">İnterneti kullanmak</string>
     <string name="script_permission_clipboard">Panoyu okuma ve değiştirme</string>
     <string name="script_permission_notifications">Sesli bildirimleri okuma ve değiştirme</string>
     <string name="script_permission_events">Yazma dahil her uygulamadaki tüm etkinliği görme</string>
     <string name="script_permission_dialogs">Herhangi bir uygulamanın üzerinde iletişim kutusu gösterme</string>
-    <string name="script_permission_java">Her uygulamada SandFly\'ın tüm erişimiyle Java kodu çalıştırma</string>
+    <string name="script_permission_java">Her uygulamada Access Tech Screen Reader\'ın tüm erişimiyle Java kodu çalıştırma</string>
     <string name="script_dialog_title"><xliff:g id="script">%1$s</xliff:g>: <xliff:g id="title">%2$s</xliff:g></string>
     <string name="script_enabled">Etkinleştir</string>
     <string name="script_permissions_title">İzinler</string>
@@ -70,7 +70,7 @@
     <string name="script_move_down">Daha sonra çalıştır</string>
     <string name="script_order_summary">Aynı konuşmayı değiştiren komut dosyalarının sırası. Önce uygulama komut dosyaları çalışır.</string>
     <string name="script_log">Günlük</string>
-    <string name="script_log_summary">SandFly başladığından bu yana çıktı ve hatalar</string>
+    <string name="script_log_summary">Access Tech Screen Reader başladığından bu yana çıktı ve hatalar</string>
     <string name="script_clear_storage">Saklanan verileri temizle</string>
     <string name="script_storage_cleared">Saklanan veriler temizlendi</string>
     <string name="script_remove">Kaldır</string>
@@ -82,9 +82,9 @@
     <string name="script_log_copy">Günlüğü kopyala</string>
     <string name="script_log_copied">Günlük kopyalandı</string>
     <string name="script_log_entry"><xliff:g id="time">%1$s</xliff:g>, <xliff:g id="level">%2$s</xliff:g></string>
-    <string name="script_api_too_old">Komut dosyası API\'si <xliff:g id="needed">%1$d</xliff:g> veya üzeri gerekir. Bu SandFly\'da <xliff:g id="current">%2$d</xliff:g> var, bu nedenle bazı bölümler çalışmayabilir.</string>
-    <string name="script_api_untested">Komut dosyası API\'si <xliff:g id="tested">%1$d</xliff:g> sürümüne kadar test edildi. Bu SandFly\'da <xliff:g id="current">%2$d</xliff:g> var, bu nedenle beklendiği gibi çalışmayabilir.</string>
-    <string name="script_state_incompatible">SandFly\'ın bu sürümüyle çalışmayabilir</string>
+    <string name="script_api_too_old">Komut dosyası API\'si <xliff:g id="needed">%1$d</xliff:g> veya üzeri gerekir. Bu Access Tech Screen Reader\'da <xliff:g id="current">%2$d</xliff:g> var, bu nedenle bazı bölümler çalışmayabilir.</string>
+    <string name="script_api_untested">Komut dosyası API\'si <xliff:g id="tested">%1$d</xliff:g> sürümüne kadar test edildi. Bu Access Tech Screen Reader\'da <xliff:g id="current">%2$d</xliff:g> var, bu nedenle beklendiği gibi çalışmayabilir.</string>
+    <string name="script_state_incompatible">Access Tech Screen Reader\'ın bu sürümüyle çalışmayabilir</string>
     <string name="script_api_range">Komut dosyası API\'si <xliff:g id="min">%1$d</xliff:g> ile <xliff:g id="tested">%2$d</xliff:g> arası</string>
     <string name="script_compatibility_title">Uyumluluk</string>
     <string name="script_install_anyway">Yine de yükle</string>
@@ -106,10 +106,10 @@
     <string name="script_keys_sandfly_modifier">SandFly değiştirici tuşu</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, ardından <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Komutlar</string>
-    <string name="script_commands_summary">Çalışan bir komut dosyasının hareketleri ve tuşları SandFly\'ınkilerden önce gelir. SandFly\'ınkini korumak için komut dosyasınınkini kapatın.</string>
+    <string name="script_commands_summary">Çalışan bir komut dosyasının hareketleri ve tuşları Access Tech Screen Reader\'ınkilerden önce gelir. Access Tech Screen Reader\'ınkini korumak için komut dosyasınınkini kapatın.</string>
     <string name="script_binding_gesture">Hareket: <xliff:g id="gesture">%1$s</xliff:g></string>
     <string name="script_binding_keys">Tuşlar: <xliff:g id="keys">%1$s</xliff:g></string>
-    <string name="script_binding_menu">SandFly menüsü</string>
+    <string name="script_binding_menu">Access Tech Screen Reader menüsü</string>
     <string name="script_binding_control">Okuma kontrolleri</string>
     <string name="script_binding_none">Yok</string>
     <string name="script_binding_turn_on">Etkinleştir</string>
@@ -168,7 +168,7 @@
     <string name="item_details_script">Komut dosyası ayrıntıları</string>
     <string name="item_details_app">Uygulama</string>
     <string name="script_permission_system">Geri veya ana ekrana gitme, bildirimleri açma, uygulamaları listeleme ve açma, ayarları ve bağlantıları açma, uygulamalara intent gönderme, ses düzeyini, zil modunu ve Wi-Fi ile el feneri gibi cihaz ayarlarını değiştirme, medyayı kontrol etme, zamanlayıcı ve alarm kurma, arama ve mesaj başlatma</string>
-    <string name="script_from_code">SandFly\'da girildi.</string>
+    <string name="script_from_code">Access Tech Screen Reader\'da girildi.</string>
     <string name="script_code_view">Kodu görüntüle</string>
     <string name="script_code_edit">Kodu düzenle</string>
     <string name="script_code_new">Koddan yeni komut dosyası</string>
@@ -185,6 +185,6 @@
     <string name="script_share">Paylaş</string>
     <string name="script_share_failed">Komut dosyası paylaşılamadı</string>
     <string name="script_permission_files">Paylaşılan depolamadaki dosyaları oku, değiştir ve sil</string>
-    <string name="script_files_access">Bu komut dosyası SandFly için “Tüm dosyalara erişim” gerektiriyor.</string>
+    <string name="script_files_access">Bu komut dosyası Access Tech Screen Reader için “Tüm dosyalara erişim” gerektiriyor.</string>
     <string name="script_files_access_java">Java kodu çalıştıran komut dosyaları da bu erişimi alır: <xliff:g id="scripts" example="Notes, Timer">%1$s</xliff:g></string>
 </resources>

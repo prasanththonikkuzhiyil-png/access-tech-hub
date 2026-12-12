@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Hartat e tasteve</string>
     <string name="item_file_exported">U eksportua</string>
     <string name="item_file_export_failed">Nuk u eksportua dot</string>
-    <string name="item_file_not_read">Ky skedar nuk është skedar artikujsh i SandFly ose nuk u lexua dot</string>
+    <string name="item_file_not_read">Ky skedar nuk është skedar artikujsh i Access Tech Screen Reader ose nuk u lexua dot</string>
     <string name="item_file_settings_file">Ky është një skedar cilësimesh. Importoje me Rezervimi dhe restaurimi &gt; Importo cilësimet</string>
-    <string name="item_file_newer">Ky skedar është nga një version më i ri i SandFly</string>
+    <string name="item_file_newer">Ky skedar është nga një version më i ri i Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Nuk u importua asgjë</string>
     <string name="item_file_imported">U importua: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">U lanë jashtë:</string>

@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Жолдың соңын шолу</string>
     <string name="keycombo_menu_review_click">Шолу курсорында басу</string>
     <string name="keycombo_menu_review_long_click">Шолу курсорында ұзақ басу</string>
-    <string name="keycombo_menu_review_move_to_focus">Шолу курсорын SandFly фокусына жылжыту</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFly фокусын шолу курсорына жылжыту</string>
+    <string name="keycombo_menu_review_move_to_focus">Шолу курсорын Access Tech Screen Reader фокусына жылжыту</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Reader фокусын шолу курсорына жылжыту</string>
     <string name="keycombo_menu_review_cursor_on">Шолу курсорын қосу</string>
     <string name="keycombo_menu_review_cursor_off">Шолу курсорын өшіру</string>
     <string name="keycombo_menu_recognize_screen_text">Экрандағы мәтінді тану</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Топ, %d элемент</item>
         <item quantity="other">Топ, %d элемент</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly пернетақта енгізуін қосу не өшіру</string>
-    <string name="keyboard_input_off">SandFly пернетақта енгізуі өшірулі</string>
-    <string name="keyboard_input_on">SandFly пернетақта енгізуі қосулы</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader пернетақта енгізуін қосу не өшіру</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader пернетақта енгізуі өшірулі</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader пернетақта енгізуі қосулы</string>
 </resources>

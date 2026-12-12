@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">SandFly-lyklaborðsleiðsögn</string>
+    <string name="sandfly_keyboard_tutorial_title">Access Tech Screen Reader-lyklaborðsleiðsögn</string>
     <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="Næsta atriði">%1$s</xliff:g> hefur engan flýtilykil. Tengdu flýtilykil við hana undir „Skipanir“ eða notaðu Sleppa skrefi.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Aðgerðalykill">%1$s</xliff:g> tvisvar</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Kennslustund lokið. Ýttu á <xliff:g id="keys" example="Meta + bilslá">%1$s</xliff:g> til að hefja næstu kennslustund.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">Ýttu á <xliff:g id="keys" example="Meta + ör niður">%1$s</xliff:g> til að fara í næsta orð. Farðu þrjú orð.</string>
     <string name="sandfly_keyboard_tutorial_characters">Skiptu um lesstýringu yfir í <xliff:g id="reading_control" example="Stafir">%2$s</xliff:g>. Ýttu á <xliff:g id="keys" example="Meta + ör niður">%1$s</xliff:g> til að fara um einn staf.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">Ýttu á <xliff:g id="keys" example="Meta + ör niður">%1$s</xliff:g> til að hoppa í næstu fyrirsögn. Hoppaðu í <xliff:g id="heading" example="Helgin">%2$s</xliff:g>.</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly getur lesið frá atriðinu í fókus til enda skjásins. Ctrl stöðvar lesturinn.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Access Tech Screen Reader getur lesið frá atriðinu í fókus til enda skjásins. Ctrl stöðvar lesturinn.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">Ýttu á <xliff:g id="keys" example="Meta + Ctrl + R">%1$s</xliff:g> til að lesa frá atriðinu í fókus.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Listar sýna aðeins hluta atriða sinna í einu. Að fara fram hjá síðasta sýnda atriðinu flettir listanum.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">Ýttu á <xliff:g id="keys" example="Meta + ör til hægri">%1$s</xliff:g> þar til þú kemur að <xliff:g id="item" example="Atriði 15">%2$s</xliff:g>.</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">Ýttu á <xliff:g id="keys" example="Meta + H">%1$s</xliff:g> til að fara á heimaskjáinn.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">Ýttu á <xliff:g id="keys" example="Meta + Tab">%1$s</xliff:g> til að sýna nýleg forrit. Alt + Tab skiptir á milli forrita.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">Ýttu á <xliff:g id="keys" example="Meta + N">%1$s</xliff:g> til að opna tilkynningar.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">Ýttu á <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> til að opna SandFly-valmyndina. Farðu í gegnum skipanir hennar. Esc lokar valmyndinni.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">Ýttu á <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> til að opna Access Tech Screen Reader-valmyndina. Farðu í gegnum skipanir hennar. Esc lokar valmyndinni.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Ýttu á Esc til að loka valmyndinni.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Listi yfir flýtilykla</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly sýnir alla flýtilykla ásamt skipunum þeirra.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Access Tech Screen Reader sýnir alla flýtilykla ásamt skipunum þeirra.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">Ýttu á <xliff:g id="keys" example="Meta + Shift + /">%1$s</xliff:g> til að opna listann. Esc lokar honum.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Ýttu á Esc til að loka listanum.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">Ýttu á <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> til að afrita síðasta texta sem SandFly sagði á klippiborðið.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">Ýttu á <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> til að afrita síðasta texta sem Access Tech Screen Reader sagði á klippiborðið.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">Ýttu á <xliff:g id="keys" example="Meta + Ctrl + /">%1$s</xliff:g> til að leita að texta á skjánum. Í þessari kennslustund segir leiðsögnin í staðinn hvað hann gerir.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Flettihamur</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">Í flettiham hoppa stakir stafir í næsta atriði af tiltekinni gerð, til dæmis H fyrir fyrirsagnir, K fyrir tengla og B fyrir hnappa. Shift með stafnum hoppar til baka. Slökkt er á flettiham á meðan þú skrifar í textareit.</string>

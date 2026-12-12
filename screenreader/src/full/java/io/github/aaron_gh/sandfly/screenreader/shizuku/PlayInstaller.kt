@@ -98,7 +98,8 @@ object PlayInstaller {
 
   /** The adb command that a user without Shizuku can run themselves to do the same thing. */
   fun command(context: Context, play: Boolean): String =
-    if (play) "adb install -r -i $PLAY sandfly.apk" else "adb install -r sandfly.apk"
+    if (play) "adb install -r -i $PLAY AccessTechScreenReader.apk"
+    else "adb install -r AccessTechScreenReader.apk"
 
   /**
    * Reinstalls SandFly through Shizuku so that Android records Google Play as the installer, or

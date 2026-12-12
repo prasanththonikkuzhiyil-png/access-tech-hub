@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">查看行尾</string>
     <string name="keycombo_menu_review_click">在浏览光标处单击</string>
     <string name="keycombo_menu_review_long_click">在浏览光标处长按</string>
-    <string name="keycombo_menu_review_move_to_focus">将浏览光标移至 SandFly 焦点</string>
-    <string name="keycombo_menu_focus_review_cursor">将 SandFly 焦点移至浏览光标</string>
+    <string name="keycombo_menu_review_move_to_focus">将浏览光标移至 Access Tech Screen Reader 焦点</string>
+    <string name="keycombo_menu_focus_review_cursor">将 Access Tech Screen Reader 焦点移至浏览光标</string>
     <string name="keycombo_menu_review_cursor_on">开启浏览光标</string>
     <string name="keycombo_menu_review_cursor_off">关闭浏览光标</string>
     <string name="keycombo_menu_recognize_screen_text">识别屏幕上的文字</string>
@@ -51,7 +51,7 @@
     <plurals name="object_navigation_group">
         <item quantity="other">组，%d 个项目</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">开启或关闭 SandFly 键盘输入</string>
-    <string name="keyboard_input_off">SandFly 键盘输入已关闭</string>
-    <string name="keyboard_input_on">SandFly 键盘输入已开启</string>
+    <string name="keycombo_menu_toggle_keyboard_input">开启或关闭 Access Tech Screen Reader 键盘输入</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader 键盘输入已关闭</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader 键盘输入已开启</string>
 </resources>

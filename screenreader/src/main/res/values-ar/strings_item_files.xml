@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">مخططات المفاتيح</string>
     <string name="item_file_exported">تم التصدير</string>
     <string name="item_file_export_failed">تعذّر التصدير</string>
-    <string name="item_file_not_read">هذا الملف ليس ملف عناصر SandFly أو تعذّرت قراءته</string>
+    <string name="item_file_not_read">هذا الملف ليس ملف عناصر Access Tech Screen Reader أو تعذّرت قراءته</string>
     <string name="item_file_settings_file">هذا ملف إعدادات. استورده من \"الاحتفاظ بنسخة احتياطية والاستعادة\" &gt; \"استيراد الإعدادات\"</string>
-    <string name="item_file_newer">هذا الملف من إصدار أحدث من SandFly</string>
+    <string name="item_file_newer">هذا الملف من إصدار أحدث من Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">لم يتم استيراد شيء</string>
     <string name="item_file_imported">تم استيراد <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">ما تم استبعاده:</string>

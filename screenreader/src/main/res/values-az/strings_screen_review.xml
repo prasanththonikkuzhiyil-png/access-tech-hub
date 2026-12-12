@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Sətrin sonunu nəzərdən keçirin</string>
     <string name="keycombo_menu_review_click">Nəzərdən keçirmə kursorunda klikləyin</string>
     <string name="keycombo_menu_review_long_click">Nəzərdən keçirmə kursorunda davamlı klikləyin</string>
-    <string name="keycombo_menu_review_move_to_focus">Nəzərdən keçirmə kursorunu SandFly fokusuna köçürün</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFly fokusunu nəzərdən keçirmə kursoruna köçürün</string>
+    <string name="keycombo_menu_review_move_to_focus">Nəzərdən keçirmə kursorunu Access Tech Screen Reader fokusuna köçürün</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Reader fokusunu nəzərdən keçirmə kursoruna köçürün</string>
     <string name="keycombo_menu_review_cursor_on">Nəzərdən keçirmə kursorunu aktiv edin</string>
     <string name="keycombo_menu_review_cursor_off">Nəzərdən keçirmə kursorunu deaktiv edin</string>
     <string name="keycombo_menu_recognize_screen_text">Ekrandakı mətni tanıyın</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Qrup, %d element</item>
         <item quantity="other">Qrup, %d element</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly klaviatura daxiletməsini aktiv və ya deaktiv edin</string>
-    <string name="keyboard_input_off">SandFly klaviatura daxiletməsi deaktivdir</string>
-    <string name="keyboard_input_on">SandFly klaviatura daxiletməsi aktivdir</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader klaviatura daxiletməsini aktiv və ya deaktiv edin</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader klaviatura daxiletməsi deaktivdir</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader klaviatura daxiletməsi aktivdir</string>
 </resources>

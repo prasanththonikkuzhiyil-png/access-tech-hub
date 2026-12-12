@@ -62,14 +62,14 @@ import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicBoolean
 
 /**
- * Checks for new stable releases, and optionally development builds, shows a notification when one
- * is available, and installs it.
+ * Checks for a newer release, shows a notification when one is available, and installs it.
  *
  * Automatic checks run when the service starts, and then about once a day while it runs, or once an
- * hour with development builds, which are tried as soon as they are pushed.
+ * hour with the Development builds switch on, which only makes the check more frequent: we publish
+ * no development pre-release to offer.
  *
- * Backtalk Aaron installs SandFly next to itself. The accessibility settings for SandFly then
- * open, so the user can turn it on.
+ * Backtalk Aaron installs our app next to itself. The accessibility settings for it then open, so
+ * the user can turn it on.
  */
 object Updater {
   private const val TAG = "Updater"
@@ -80,14 +80,14 @@ object Updater {
   private val CONFIRM_NOTIFICATION_TIMEOUT_MS = TimeUnit.MINUTES.toMillis(10)
   internal const val PREF_LAST_CHECK_TIME = "update_last_check_time"
   internal const val PREF_LAST_NOTIFIED_BUILD = "update_last_notified_build"
-  private const val APK_FILE_NAME = "sandfly.apk"
+  private const val APK_FILE_NAME = "AccessTechScreenReader.apk"
   private const val PART_SUFFIX = ".part"
   private const val PROGRESS_INTERVAL_MS = 1_000L
   private const val DOWNLOAD_DIRECTORY = "update"
   /** How long to wait for the shell install before falling back; SandFly usually restarts first. */
   private const val INSTALL_TIMEOUT_SECONDS = 150L
-  private val CHECK_INTERVAL_MS = TimeUnit.DAYS.toMillis(1)
-  private val DEV_CHECK_INTERVAL_MS = TimeUnit.HOURS.toMillis(1)
+  private val DAILY_CHECK_INTERVAL_MS = TimeUnit.DAYS.toMillis(1)
+  private val HOURLY_CHECK_INTERVAL_MS = TimeUnit.HOURS.toMillis(1)
   private val POLL_INTERVAL_MS = TimeUnit.MINUTES.toMillis(15)
   // Gives the network time to come up when the service starts at boot.
   private val STARTUP_DELAY_MS = TimeUnit.SECONDS.toMillis(30)
@@ -171,7 +171,7 @@ object Updater {
       R.bool.pref_auto_update_check_default,
     )
 
-  /** Returns true if development builds are offered as well as stable releases. */
+  /** Returns true if the automatic check runs once an hour instead of once a day. */
   @JvmStatic
   fun isDevBuildsEnabled(context: Context): Boolean =
     SharedPreferencesUtils.getBooleanPref(
@@ -189,7 +189,8 @@ object Updater {
     val now = System.currentTimeMillis()
     val lastCheck = prefs.getLong(PREF_LAST_CHECK_TIME, 0)
     // A clock that moved back also makes a check due.
-    val interval = if (isDevBuildsEnabled(context)) DEV_CHECK_INTERVAL_MS else CHECK_INTERVAL_MS
+    val interval =
+      if (isDevBuildsEnabled(context)) HOURLY_CHECK_INTERVAL_MS else DAILY_CHECK_INTERVAL_MS
     if (!ignoreInterval && now >= lastCheck && now - lastCheck < interval) {
       return
     }

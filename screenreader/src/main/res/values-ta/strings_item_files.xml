@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">விசை வரைபடங்கள்</string>
     <string name="item_file_exported">ஏற்றுமதி செய்யப்பட்டது</string>
     <string name="item_file_export_failed">ஏற்றுமதி செய்ய முடியவில்லை</string>
-    <string name="item_file_not_read">இது SandFly உருப்படி கோப்பு அல்ல, அல்லது படிக்க முடியவில்லை</string>
+    <string name="item_file_not_read">இது Access Tech Screen Reader உருப்படி கோப்பு அல்ல, அல்லது படிக்க முடியவில்லை</string>
     <string name="item_file_settings_file">இது அமைப்புகள் கோப்பு. காப்புப் பிரதியும் மீட்டமைத்தலும் &gt; அமைப்புகளை இறக்குமதி செய் மூலம் இறக்குமதி செய்யவும்</string>
-    <string name="item_file_newer">இந்தக் கோப்பு SandFly இன் புதிய பதிப்பிலிருந்து வந்தது</string>
+    <string name="item_file_newer">இந்தக் கோப்பு Access Tech Screen Reader இன் புதிய பதிப்பிலிருந்து வந்தது</string>
     <string name="item_file_nothing_imported">எதுவும் இறக்குமதி செய்யப்படவில்லை</string>
     <string name="item_file_imported">இறக்குமதி செய்யப்பட்டது: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">தவிர்க்கப்பட்டவை:</string>

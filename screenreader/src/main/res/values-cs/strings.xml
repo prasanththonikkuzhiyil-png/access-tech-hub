@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="sandfly_service_description">Když je aplikace SandFly zapnutá, poskytuje hlasovou odezvu, abyste mohli zařízení používat i bez dívání na obrazovku. Tato možnost může být užitečná pro nevidomé nebo slabozraké.\n\nPostup navigace pomocí aplikace SandFly:\n• Mezi položkami se můžete posouvat přejetím prstem doprava nebo doleva\n• Dvojitým klepnutím aktivujete položku\n• Zobrazení posunete přetáhnutím dvou prstů po obrazovce\n\nPostup vypnutí aplikace SandFly:\n• Klepněte na přepínač. Zobrazí se obrys. Dvakrát klepněte na přepínač.\n• Ve zprávě s potvrzením klepněte na OK. Poté dvakrát klepněte na OK.</string>
-  <string name="sandfly_service_html_description">Když je zapnutá funkce SandFly, poskytuje hlasovou odezvu, abyste zařízení mohli používat a nemuseli se přitom dívat na displej. Funkce SandFly je určená i pro lidi, kteří na displej dobře nevidí.&lt;br&gt;&lt;br&gt;&lt;b&gt;Jak používat funkci SandFly&lt;/b&gt;&lt;br&gt;• Přejetím prstem vlevo nebo vpravo lze přecházet mezi položkami.&lt;br&gt;• Dvojitým klepnutím položku aktivujete.&lt;br&gt;• Přetažením dvěma prsty můžete obsah posouvat.&lt;br&gt;&lt;br&gt;&lt;b&gt;Jak vypnout funkci SandFly&lt;/b&gt;&lt;br&gt;1. V Nastavení klepněte na &lt;b&gt;Používat SandFly&lt;/b&gt;. Zobrazí se obrys. Dvakrát na něj klepněte.&lt;br&gt;2. V žádosti o potvrzení klepněte na &lt;b&gt;Zastavit&lt;/b&gt;. Zobrazí se obrys. Dvakrát na něj klepněte.</string>
+  <string name="sandfly_service_description">Když je aplikace Access Tech Screen Reader zapnutá, poskytuje hlasovou odezvu, abyste mohli zařízení používat i bez dívání na obrazovku. Tato možnost může být užitečná pro nevidomé nebo slabozraké.\n\nPostup navigace pomocí aplikace Access Tech Screen Reader:\n• Mezi položkami se můžete posouvat přejetím prstem doprava nebo doleva\n• Dvojitým klepnutím aktivujete položku\n• Zobrazení posunete přetáhnutím dvou prstů po obrazovce\n\nPostup vypnutí aplikace Access Tech Screen Reader:\n• Klepněte na přepínač. Zobrazí se obrys. Dvakrát klepněte na přepínač.\n• Ve zprávě s potvrzením klepněte na OK. Poté dvakrát klepněte na OK.</string>
+  <string name="sandfly_service_html_description">Když je zapnutá funkce Access Tech Screen Reader, poskytuje hlasovou odezvu, abyste zařízení mohli používat a nemuseli se přitom dívat na displej. Funkce Access Tech Screen Reader je určená i pro lidi, kteří na displej dobře nevidí.&lt;br&gt;&lt;br&gt;&lt;b&gt;Jak používat funkci Access Tech Screen Reader&lt;/b&gt;&lt;br&gt;• Přejetím prstem vlevo nebo vpravo lze přecházet mezi položkami.&lt;br&gt;• Dvojitým klepnutím položku aktivujete.&lt;br&gt;• Přetažením dvěma prsty můžete obsah posouvat.&lt;br&gt;&lt;br&gt;&lt;b&gt;Jak vypnout funkci Access Tech Screen Reader&lt;/b&gt;&lt;br&gt;1. V Nastavení klepněte na &lt;b&gt;Používat Access Tech Screen Reader&lt;/b&gt;. Zobrazí se obrys. Dvakrát na něj klepněte.&lt;br&gt;2. V žádosti o potvrzení klepněte na &lt;b&gt;Zastavit&lt;/b&gt;. Zobrazí se obrys. Dvakrát na něj klepněte.</string>
   <string name="sandfly_service_summary">Použití čtečky obrazovky ke čtení názvů věcí</string>
-  <string name="sandfly_preferences_title">Nastavení funkce SandFly</string>
+  <string name="sandfly_preferences_title">Nastavení funkce Access Tech Screen Reader</string>
   <string name="tts_preferences_title">Převod textu na řeč</string>
   <string name="language_options">Jazyky</string>
   <string name="spoken_language">Mluvený jazyk</string>
@@ -13,7 +13,7 @@
   <string name="label_manager_summary_title">Správa vlastních štítků</string>
   <string name="label_manager_package_title">Správa štítků aplikace %1$s</string>
   <string name="manage_label">Spravovat štítek</string>
-  <string name="label_manager_no_packages_message">Nemáte žádné vlastní štítky\n\n<b>Jak vytvořit vlastní štítek</b>\nPřejděte na obrázek bez štítku a přidejte štítek pomocí nabídky SandFly</string>
+  <string name="label_manager_no_packages_message">Nemáte žádné vlastní štítky\n\n<b>Jak vytvořit vlastní štítek</b>\nPřejděte na obrázek bez štítku a přidejte štítek pomocí nabídky Access Tech Screen Reader</string>
   <string name="label_manager_timestamp_text">Naposledy upraveno %1$s</string>
   <string name="search_mode_cancel">Vyhledávání bylo zrušeno.</string>
   <string name="notification_type_status_started">Zahájeno</string>
@@ -69,7 +69,7 @@
   <string name="summary_pref_allow_frequent_content_change_announcement">Zahrnuje aktualizace při stahování, sledování trasy jízdy apod. Pokud tato možnost bude vypnuta, stále budete dostávat méně časté aktualizace.</string>
   <string name="title_pref_explore_by_touch">Prozkoumání dotykem</string>
   <string name="title_pref_category_controls">Ovládací prvky</string>
-  <string name="title_pref_category_reduce_latency_summary">Tato nastavení zrychlují reakce SandFly po dotyku obrazovky</string>
+  <string name="title_pref_category_reduce_latency_summary">Tato nastavení zrychlují reakce Access Tech Screen Reader po dotyku obrazovky</string>
   <string name="reset_latency_settings_title">Resetovat všechna nastavení prodlev</string>
   <string name="title_pref_single_tap">Aktivovat jedním klepnutím</string>
   <string name="summary_pref_single_tap">Označenou položku aktivovat jedním klepnutím. Rychlejší procházení než dvojitým klepnutím.</string>
@@ -86,7 +86,7 @@
   <string name="title_pref_category_manage_focus_indicator">Indikátor výběru</string>
   <string name="title_pref_category_manage_gestures">Gesta</string>
   <string name="title_pref_manage_labels">Vlastní štítky</string>
-  <string name="title_pref_category_context_menu">Nabídka SandFly</string>
+  <string name="title_pref_category_context_menu">Nabídka Access Tech Screen Reader</string>
   <string name="title_pref_category_selector_menu">Ovládání čtení</string>
   <string name="title_pref_category_navigation_menu">Upravit možnosti navigace</string>
   <string name="title_pref_manage_keyboard_shortcuts">Klávesové zkratky</string>
@@ -96,13 +96,13 @@
   <string name="title_pref_show_tos">Smluvní podmínky</string>
   <string name="title_pref_show_privacy_policy">Zásady ochrany soukromí</string>
   <string name="title_pref_category_fingerprint_touch_shortcuts">Gesta otiskem prstu</string>
-  <string name="title_pref_category_tutorial">Výukový program SandFly</string>
+  <string name="title_pref_category_tutorial">Výukový program Access Tech Screen Reader</string>
   <string name="title_pref_category_help_no_tutorial">Nápověda</string>
   <string name="title_pref_advanced_settings">Rozšířená nastavení</string>
-  <string name="title_pref_show_exit_watermark">Zobrazit pokyny k vypnutí funkce SandFly</string>
-  <string name="summary_pref_show_exit_watermark">Při zapnutí SandFly zobrazit, jak jej vypnout</string>
-  <string name="sandfly_exit_watermark_text">Je zapnutá funkce SandFly. Vypnete ji tak, že na pět sekund podržíte na obrazovce dva prsty. Pokud tuhle zprávu chcete skrýt, klepnutím třemi prsty otevřete nabídku SandFly.</string>
-  <string name="sandfly_exit_watermark_hint_text">Zobrazuje se banner se sdělením, že je zapnutá funkce SandFly. Pokud chcete funkci SandFly vypnout, podržte pět sekund na obrazovce dva prsty. Pokud tento banner chcete vypnout, přejděte na nastavení funkce SandFly.</string>
+  <string name="title_pref_show_exit_watermark">Zobrazit pokyny k vypnutí funkce Access Tech Screen Reader</string>
+  <string name="summary_pref_show_exit_watermark">Při zapnutí Access Tech Screen Reader zobrazit, jak jej vypnout</string>
+  <string name="sandfly_exit_watermark_text">Je zapnutá funkce Access Tech Screen Reader. Vypnete ji tak, že na pět sekund podržíte na obrazovce dva prsty. Pokud tuhle zprávu chcete skrýt, klepnutím třemi prsty otevřete nabídku Access Tech Screen Reader.</string>
+  <string name="sandfly_exit_watermark_hint_text">Zobrazuje se banner se sdělením, že je zapnutá funkce Access Tech Screen Reader. Pokud chcete funkci Access Tech Screen Reader vypnout, podržte pět sekund na obrazovce dva prsty. Pokud tento banner chcete vypnout, přejděte na nastavení funkce Access Tech Screen Reader.</string>
   <string name="reset_gesture_settings_title">Resetovat nastavení gest</string>
   <string name="one_finger_gestures_title">1 prst</string>
   <string name="one_finger_back_forth_gestures_title">1 prst tam a zpět</string>
@@ -118,7 +118,7 @@
   <string name="pref_verbosity_preset_change">%1$s míra popisnosti je teď aktivní.</string>
   <string name="pref_gesture_set_entry_0">0</string>
   <string name="pref_gesture_set_entry_1">1</string>
-  <string name="keycombo_keymap_changes_instruction_title">Aktualizace mapy kláves pro SandFly</string>
+  <string name="keycombo_keymap_changes_instruction_title">Aktualizace mapy kláves pro Access Tech Screen Reader</string>
   <string name="keycombo_keymap_changes_activity_content">Pokud chcete nadále používat klávesové zkratky, v Nastavení přepněte z klasické mapy kláves na výchozí.
       &lt;br&gt;&lt;br&gt;&lt;b&gt;Co je na výchozí mapě kláves jinak?&lt;/b&gt;
 &lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Nabízí víc akcí.&lt;/li&gt;
@@ -135,7 +135,7 @@
   <string name="keycombo_menu_announce_active_keymap">%1$s je teď aktivní.</string>
   <string name="keycombo_menu_announce_reset_keymap">Mapování kláves bylo resetováno.</string>
   <string name="keycombo_announce_shortcut_not_supported">Klávesová zkratka není podporována</string>
-  <string name="value_new_keymap">Mapování kláves SandFly</string>
+  <string name="value_new_keymap">Mapování kláves Access Tech Screen Reader</string>
   <string name="keycombo_menu_category_navigation">Akce navigace</string>
   <string name="keycombo_menu_navigate_up">Přejít na předchozí kategorii (podle ovládání čtení)</string>
   <string name="keycombo_menu_navigate_down">Přejít na další kategorii (podle ovládání čtení)</string>
@@ -182,12 +182,12 @@
   <string name="keycombo_menu_other_show_link_list">Zobrazit seznam odkazů</string>
   <string name="keycombo_menu_other_show_control_list">Zobrazit seznam ovládacích prvků</string>
   <string name="keycombo_menu_other_show_table_list">Zobrazit seznam tabulek</string>
-  <string name="keycombo_menu_other_sandfly_context_menu">Zobrazit nabídku SandFly</string>
+  <string name="keycombo_menu_other_sandfly_context_menu">Zobrazit nabídku Access Tech Screen Reader</string>
   <string name="keycombo_menu_other_custom_actions">Zobrazit akce</string>
   <string name="keycombo_menu_other_language_options">Zobrazit nainstalované jazyky</string>
   <string name="keycombo_menu_other_copy_last_spoken_phrase">Zkopírovat poslední vyslovenou frázi</string>
   <string name="keycombo_menu_other_open_tts_settings">Otevřít nastavení převodu textu na řeč</string>
-  <string name="keycombo_menu_other_open_sandfly_settings">Otevření nastavení funkce SandFly</string>
+  <string name="keycombo_menu_other_open_sandfly_settings">Otevření nastavení funkce Access Tech Screen Reader</string>
   <string name="keycombo_menu_other_report_issue">Odeslat zpětnou vazbu</string>
   <string name="keycombo_menu_other_cycle_typing_echo">Vyslovování zadávaného textu</string>
   <string name="keycombo_menu_other_show_keyboard_shortcuts_dialog">Zobrazit seznam klávesových zkratek</string>
@@ -285,7 +285,7 @@
   <string name="pref_node_desc_order_title">Pořadí podrobností položky</string>
   <string name="pref_time_feedback_format_title">Formát času</string>
   <string name="title_pref_latency_reduction">Zkrátit prodlevu</string>
-  <string name="sandfly_latency_reduction_summary">Zrychlit reakce SandFly po dotyku obrazovky</string>
+  <string name="sandfly_latency_reduction_summary">Zrychlit reakce Access Tech Screen Reader po dotyku obrazovky</string>
   <string name="summary_pref_intonation">Smazaná písmena vyslovovat vyšším hlasem</string>
   <string name="title_pref_brailledisplay">Hmatový displej</string>
   <string name="title_pref_brailleime">Braillská klávesnice</string>
@@ -311,14 +311,14 @@
   <string name="title_pref_typing_confirmation">Způsob psaní</string>
   <string name="title_pref_typing_long_tap_duration">Zpoždění dotyku a podržení při psaní</string>
   <string name="title_pref_touch_explore_timeout">Prodleva po označení při psaní</string>
-  <string name="message_pref_touch_explore_latency">Kratší prodleva způsobí, že SandFly začne mluvit dříve po dotyku klávesnice.\n\nZvolte prodlevu</string>
+  <string name="message_pref_touch_explore_latency">Kratší prodleva způsobí, že Access Tech Screen Reader začne mluvit dříve po dotyku klávesnice.\n\nZvolte prodlevu</string>
   <string name="title_pref_touch_focus_timeout">Prodleva po označení</string>
-  <string name="title_pref_sandfly_gesture_detection">Zpracování gest v aplikaci SandFly</string>
-  <string name="toast_pref_sandfly_gesture_detection">Pokud toto nastavení chcete aktivovat, vypněte a pak zapněte SandFly.</string>
+  <string name="title_pref_sandfly_gesture_detection">Zpracování gest v aplikaci Access Tech Screen Reader</string>
+  <string name="toast_pref_sandfly_gesture_detection">Pokud toto nastavení chcete aktivovat, vypněte a pak zapněte Access Tech Screen Reader.</string>
   <string name="title_pref_auto_image_captioning">Automatické popisy</string>
   <string name="title_pref_gemini_settings">Nastavení Gemini</string>
   <string name="title_pref_gemini_enabled">Hlasové příkazy Gemini</string>
-  <string name="title_pref_category_automatic_description_summary">Když v nabídce SandFly vyberete možnost Popsat obrázek, získáte podrobné popisy obrázků od AI.\n\nAutomatické popisy můžete také získat, když vyberete obrázek nebo ikonu. Automatické popisy fungují bez připojení k internetu.</string>
+  <string name="title_pref_category_automatic_description_summary">Když v nabídce Access Tech Screen Reader vyberete možnost Popsat obrázek, získáte podrobné popisy obrázků od AI.\n\nAutomatické popisy můžete také získat, když vyberete obrázek nebo ikonu. Automatické popisy fungují bez připojení k internetu.</string>
   <string name="title_pref_icon_detection">Automatické popisy ikon</string>
   <string name="title_pref_image_description">Automatické popisy obrázků</string>
   <string name="title_pref_text_recognition">Automatické popisy textu v obrázcích</string>
@@ -350,8 +350,8 @@
   <string name="summary_pref_gemini_support_disabled">Gemini není aktivní</string>
   <string name="screen_dimmed">Obrazovka byla skryta</string>
   <string name="screen_brightness_restored">Obrazovka se zobrazuje</string>
-  <string name="screen_dimming_exit_instruction_line1">Služba usnadnění SandFly skryla obrazovku</string>
-  <string name="screen_dimming_exit_instruction_line2">Pokud to chcete změnit, gestem %1$s otevřete nabídku SandFly, vyberte položku %2$s a potom dvakrát klepněte.</string>
+  <string name="screen_dimming_exit_instruction_line1">Služba usnadnění Access Tech Screen Reader skryla obrazovku</string>
+  <string name="screen_dimming_exit_instruction_line2">Pokud to chcete změnit, gestem %1$s otevřete nabídku Access Tech Screen Reader, vyberte položku %2$s a potom dvakrát klepněte.</string>
   <string name="shortcut_title_basic_navigation">Základní navigace</string>
   <string name="shortcut_title_system_actions">Akce systému</string>
   <string name="shortcut_title_reading_control">Čtení</string>
@@ -379,7 +379,7 @@
   <string name="shortcut_notifications">Oznámení</string>
   <string name="shortcut_quick_settings">Rychlé nastavení</string>
   <string name="shortcut_show_custom_actions">Zobrazit vlastní akce</string>
-  <string name="shortcut_sandfly_breakout">Otevřít nabídku SandFly</string>
+  <string name="shortcut_sandfly_breakout">Otevřít nabídku Access Tech Screen Reader</string>
   <string name="shortcut_pause_or_resume_feedback">Pozastavit nebo obnovit řeč</string>
   <string name="shortcut_toggle_voice_feedback">Zapnout nebo vypnout hlasovou odezvu</string>
   <string name="shortcut_read_from_top">Číst shora</string>
@@ -394,10 +394,10 @@
   <string name="shortcut_perform_click_action">Aktivovat</string>
   <string name="shortcut_perform_double_click_action">Dvakrát kliknout</string>
   <string name="shortcut_perform_long_click_action">Podržet</string>
-  <string name="sandfly_menu_title">Nabídka SandFly</string>
+  <string name="sandfly_menu_title">Nabídka Access Tech Screen Reader</string>
   <string name="sandfly_menu_close_button_text">@string/close_string</string>
   <string name="sandfly_menu_more_options_text">Po dokončení nastavení nebo odemknutí zařízení budou k dispozici další možnosti nabídky</string>
-  <string name="sandfly_menu_title_content_description">Nabídka SandFly. Přejetím prstem doprava prozkoumejte možnosti v nabídce SandFly.\n\nDo výuky se vrátíte přejetím dvěma prsty z levého nebo pravého okraje obrazovky.</string>
+  <string name="sandfly_menu_title_content_description">Nabídka Access Tech Screen Reader. Přejetím prstem doprava prozkoumejte možnosti v nabídce Access Tech Screen Reader.\n\nDo výuky se vrátíte přejetím dvěma prsty z levého nebo pravého okraje obrazovky.</string>
   <string name="shortcut_show_language_options">Změnit mluvený jazyk</string>
   <string name="shortcut_select_next_setting">Další ovládací prvek čtení</string>
   <string name="shortcut_select_previous_setting">Předchozí ovládací prvek čtení</string>
@@ -475,7 +475,7 @@
   <string name="title_show_screen_search">Vyhledávání na obrazovce</string>
   <string name="title_show_voice_commands">Hlasové příkazy</string>
   <string name="title_show_keyboard_shortcuts">Klávesové zkratky</string>
-  <string name="sandfly_show_sandfly_settings">Nastavení funkce SandFly</string>
+  <string name="sandfly_show_sandfly_settings">Nastavení funkce Access Tech Screen Reader</string>
   <string name="title_show_braille_display_settings">Nastavení hmatového displeje</string>
   <string name="title_granularity_default">Výchozí navigace</string>
   <string name="title_action_dismiss">Zavřít</string>
@@ -494,15 +494,15 @@
   <string name="summary_granularity">Číst po znacích, slovech, řádcích apod.</string>
   <string name="summary_read_from_top">Začít nahoře a přečíst všechny položky na obrazovce</string>
   <string name="summary_read_from_current">Začít od zaměřené položky a přečíst všechny položky na obrazovce</string>
-  <string name="summary_copy_last_spoken_phrase">Zkopírovat do schránky poslední větu, kterou čtečka SandFly vyslovila, abyste příslušný text někam mohli vložit</string>
-  <string name="summary_spell_last_spoken_phrase">Hláskovat jednotlivá písmena poslední věty, kterou čtečka SandFly vyslovila</string>
-  <string name="summary_repeat_last_spoken_phrase">Zopakovat poslední větu, kterou čtečka SandFly vyslovila</string>
+  <string name="summary_copy_last_spoken_phrase">Zkopírovat do schránky poslední větu, kterou čtečka Access Tech Screen Reader vyslovila, abyste příslušný text někam mohli vložit</string>
+  <string name="summary_spell_last_spoken_phrase">Hláskovat jednotlivá písmena poslední věty, kterou čtečka Access Tech Screen Reader vyslovila</string>
+  <string name="summary_repeat_last_spoken_phrase">Zopakovat poslední větu, kterou čtečka Access Tech Screen Reader vyslovila</string>
   <string name="summary_perform_screen_search">Zadejte výraz, který chcete najít na obrazovce</string>
-  <string name="summary_voice_commands">Ovládejte čtečku SandFly hlasem</string>
+  <string name="summary_voice_commands">Ovládejte čtečku Access Tech Screen Reader hlasem</string>
   <string name="summary_show_hide_screen">Skryje obrazovku, aby ji na veřejných místech neviděli ostatní lidé. Po skrytí obrazovku vrátí do běžného stavu.</string>
   <string name="summary_control_speak_time">Určete, jestli se bude říkat čas nahlas, když zapnete obrazovku</string>
   <string name="summary_show_keyboard_shortcuts_preferences">Otevřít seznam klávesových zkratek</string>
-  <string name="summary_sandfly_preferences">Otevření nastavení funkce SandFly</string>
+  <string name="summary_sandfly_preferences">Otevření nastavení funkce Access Tech Screen Reader</string>
   <string name="summary_braile_display_preferences">Otevřít nastavení hmatového displeje</string>
   <string name="summary_system_actions">Přejít na všechny aplikace a rychlé nastavení</string>
   <string name="summary_tts_settings">Otevřít nastavení převodu textu na řeč</string>
@@ -543,14 +543,14 @@
   <string name="summary_row">Přeskakování mezi řádky v tabulce</string>
   <string name="summary_column">Přeskakování mezi sloupci v tabulce</string>
   <string name="summary_granularity_default">Číst po jednotlivých položkách</string>
-  <string name="summary_speech_rate">Změnit rychlost řeči aplikace SandFly</string>
+  <string name="summary_speech_rate">Změnit rychlost řeči aplikace Access Tech Screen Reader</string>
   <string name="summary_selector_menu_verbosity">Přepnout, jestli se budou číst tlačítka, nápovědy apod.</string>
   <string name="summary_selector_menu_punctuation">Určete, zda se interpunkce a symboly budou nahlas vyslovovat</string>
   <string name="summary_language">Vybrat jazyk z dostupných jazyků převodu textu na řeč</string>
   <string name="summary_sound_feedback">Přehrávat zvukové efekty při navigaci, např. potvrzení akce pípnutím</string>
   <string name="summary_vibration_feedback">Vibrovat u akcí jako výběr položky. Nemá vliv na vibrace pocházející z aplikace nebo systému.</string>
   <string name="summary_hide_screen">Skrýt obrazovku, aby ji neviděli ostatní</string>
-  <string name="summary_audio_ducking">Když mluví čtečka SandFly, snížit hlasitost ostatních zvuků</string>
+  <string name="summary_audio_ducking">Když mluví čtečka Access Tech Screen Reader, snížit hlasitost ostatních zvuků</string>
   <string name="summary_support_scroll_seq">Posunout vpřed nebo zpět</string>
   <string name="summary_support_change_a11y_volume">Zvýšit nebo snížit hlasitost zvuků pro usnadnění přístupu</string>
   <string name="summary_support_change_touch_explore_latency">Prodloužení nebo zkrácení prodlevy po označení při psaní</string>
@@ -559,7 +559,7 @@
   <string name="summary_screen_overview_no_actions">Poslechněte si souhrn obsahu na obrazovce</string>
   <string name="summary_image_caption">Číst text a ikony ve vybraném obrázku</string>
   <string name="summary_typo_suggestions">Zobrazí se, když se kurzor nachází na překlepu</string>
-  <string name="summary_cache_keyboard_keys">Aby se zkrátila prodleva při psaní, načítá SandFly oznámení předem</string>
+  <string name="summary_cache_keyboard_keys">Aby se zkrátila prodleva při psaní, načítá Access Tech Screen Reader oznámení předem</string>
   <string name="summary_cache_keyboard_keys_disabled">K použití této funkce použijte Převod textu na řeč Google</string>
   <string name="title_pref_shortcut_up">Přejetí nahoru</string>
   <string name="title_pref_shortcut_up_xr">Druhá dlaň směrem dovnitř, stáhnout prsty a přejet nahoru</string>
@@ -651,7 +651,7 @@
   <string name="title_pref_system_physical_keyboard">Nastavení fyzické klávesnice Android</string>
   <string name="title_pref_keypad_letter_keys">Písmenné klávesy stisknou tlačítka číselné klávesnice</string>
   <string name="title_pref_enter_sends_messages">Enter odesílá zprávy</string>
-  <string name="sandfly_keyboard_name">Klávesnice SandFly</string>
+  <string name="sandfly_keyboard_name">Klávesnice Access Tech Screen Reader</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Psaní podržením klávesy</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Znak Alt</item>
@@ -665,7 +665,7 @@
   <string name="sandfly_keyboard_chooser_item">%1$s, %2$d z %3$d</string>
   <string name="sandfly_keyboard_no_matches">Žádné shody</string>
   <string name="sandfly_keyboard_chooser_closed">Zavřeno</string>
-  <string name="sandfly_keyboard_needed">Vyžaduje klávesnici SandFly v textovém poli</string>
+  <string name="sandfly_keyboard_needed">Vyžaduje klávesnici Access Tech Screen Reader v textovém poli</string>
   <string name="shortcut_toggle_editing_mode">Zapnout nebo vypnout režim úprav</string>
   <string name="sandfly_keyboard_editing_mode_on">Režim úprav zapnut</string>
   <string name="sandfly_keyboard_editing_mode_off">Režim úprav vypnut</string>
@@ -691,7 +691,7 @@
   <string name="label_dialog_text">Zadejte text, který bude sloužit jako štítek tohoto prvku\nInterní zobrazení názvu: %1$s</string>
   <string name="label_dialog_edit_hint">Text štítku</string>
   <string name="label_import">Importovat vlastní štítky</string>
-  <string name="label_import_dialog_title">Import vlastních štítků do aplikace SandFly</string>
+  <string name="label_import_dialog_title">Import vlastních štítků do aplikace Access Tech Screen Reader</string>
   <string name="label_import_dialog_message">Zvolte, zda v případě konfliktu chcete existující štítky přepsat nebo přeskočit</string>
   <string name="label_import_dialog_skip">Přeskočit</string>
   <string name="label_import_dialog_override">Přepsat</string>
@@ -704,7 +704,7 @@
   <string name="label_choose_app_to_import">Vyberte aplikaci k importování štítků:</string>
   <string name="label_choose_app_to_export">Zvolte aplikaci, do které budou exportovány štítky:</string>
   <string name="dialog_title_dim_screen">Skrýt obrazovku?</string>
-  <string name="dialog_message_dim_screen">Obrazovka se vypne, aby bylo posíleno vaše soukromí. Může se zobrazovat určitý obsah, například tlačítka k opětovnému zapnutí obrazovky nebo nabídky funkcí pro usnadnění přístupu, jako je SandFly.</string>
+  <string name="dialog_message_dim_screen">Obrazovka se vypne, aby bylo posíleno vaše soukromí. Může se zobrazovat určitý obsah, například tlačítka k opětovnému zapnutí obrazovky nebo nabídky funkcí pro usnadnění přístupu, jako je Access Tech Screen Reader.</string>
   <string name="button_disable_all_events">Deaktivovat vše</string>
   <string name="button_enable_all_events">Aktivovat vše</string>
   <string name="dialog_title_disable_exploration">Vypnout Prozkoumání dotykem?</string>
@@ -721,7 +721,7 @@
   <string name="dialog_title_diagnosis_mode">Aktivovat režim diagnózy?</string>
   <string name="dialog_message_diagnosis_mode">Režim diagnózy pomáhá s laděním.  Režim diagnózy za účelem zaznamenání obsahu obrazovky do systémových protokolů přepíše gesto klepnutí čtyřmi prsty.  Na obrazovce se mohou nacházet osobní údaje. \n\n Chcete režim diagnózy aktivovat?</string>
   <string name="title_request_phone_permission">Povolit přístup k telefonu?</string>
-  <string name="message_request_phone_permission">Toto oprávnění funkci SandFly umožňuje snížit množství oznámení během hovorů</string>
+  <string name="message_request_phone_permission">Toto oprávnění funkci Access Tech Screen Reader umožňuje snížit množství oznámení během hovorů</string>
   <string name="continue_button">Pokračovat</string>
   <string name="links">Odkazy</string>
   <string name="start_of_page">Žádná předchozí položka typu %1$s</string>
@@ -777,7 +777,7 @@
   <string name="title_pref_a11y_volume">Hlasitost zvuků pro usnadnění přístupu</string>
   <string name="title_pref_touch_explore_latency">Prodleva po označení při psaní</string>
   <string name="title_pref_touch_focus_latency">Prodleva po označení</string>
-  <string name="message_pref_touch_focus_latency">Kratší prodleva způsobí, že SandFly začne mluvit dříve po dotyku obrazovky</string>
+  <string name="message_pref_touch_focus_latency">Kratší prodleva způsobí, že Access Tech Screen Reader začne mluvit dříve po dotyku obrazovky</string>
   <string name="message_pref_typing_method_prefix">Pro nejkratší prodlevu při psaní zvolte možnost „Podržením prstu vyberte libovolnou klávesu, pak prst zvedněte“</string>
   <string name="message_pref_typing_method_postfix">Kdykoli také můžete psát rozdělenými klepnutími. Provedete to tak, že jedním prstem vyberete libovolnou klávesu a pak jiným prstem klepnete na obrazovku.</string>
   <string name="title_pref_sandfly_speech_rate">Rychlost řeči</string>
@@ -807,13 +807,13 @@
   <string name="msg_matches_found">{matches,plural, =0{Na této obrazovce nejsou žádné shody}=1{# shoda}few{# shody}many{# shody}other{# shod}}</string>
   <string name="msg_no_matches">Na této obrazovce nejsou žádné shody</string>
   <string name="dialog_title_continuous_reading_mode">Jak funguje nepřetržité čtení</string>
-  <string name="dialog_message_continuous_reading_mode">Když vyberete Číst shora nebo Přečíst od zaměřené položky, můžete během čtení textu stále přejít na předchozí nebo další položku. Budete se tak moci snadno vrátit zpět nebo přeskočit dopředu.\n\nHlasitost funkce SandFly můžete změnit pomocí tlačítek pro zvýšení nebo snížení hlasitosti.</string>
+  <string name="dialog_message_continuous_reading_mode">Když vyberete Číst shora nebo Přečíst od zaměřené položky, můžete během čtení textu stále přejít na předchozí nebo další položku. Budete se tak moci snadno vrátit zpět nebo přeskočit dopředu.\n\nHlasitost funkce Access Tech Screen Reader můžete změnit pomocí tlačítek pro zvýšení nebo snížení hlasitosti.</string>
   <string name="always_show_this_message_label">Vždy zobrazovat tuto zprávu</string>
-  <string name="dialog_title_voice_commands">Ovládání aplikace SandFly pomocí hlasových příkazů</string>
-  <string name="dialog_message_voice_commands">Můžete říct třeba:\n\n• Kopírovat\n• Přečíst od zaměřené položky\n• Najít [uloženou položku]\n• Mluvit [rychleji]\n• Nastavení SandFly\n\nSeznam všech hlasových příkazů vyvoláte příkazem „%1$s“.</string>
+  <string name="dialog_title_voice_commands">Ovládání aplikace Access Tech Screen Reader pomocí hlasových příkazů</string>
+  <string name="dialog_message_voice_commands">Můžete říct třeba:\n\n• Kopírovat\n• Přečíst od zaměřené položky\n• Najít [uloženou položku]\n• Mluvit [rychleji]\n• Nastavení Access Tech Screen Reader\n\nSeznam všech hlasových příkazů vyvoláte příkazem „%1$s“.</string>
   <string name="start_voice_command">Hlasové příkazy</string>
-  <string name="dialog_title_pass_through_mode">Přeskočte gesta SandFly a používejte gesta systémová</string>
-  <string name="dialog_message_pass_through_mode">Po zaznění zvukového signálu použijte systémové gesto, které SandFly nepodporuje. Toto gesto se nazývá „pass-through“.</string>
+  <string name="dialog_title_pass_through_mode">Přeskočte gesta Access Tech Screen Reader a používejte gesta systémová</string>
+  <string name="dialog_message_pass_through_mode">Po zaznění zvukového signálu použijte systémové gesto, které Access Tech Screen Reader nepodporuje. Toto gesto se nazývá „pass-through“.</string>
   <string name="hint_pass_through_mode_on_for_keyboard_shortcuts">Další stisknutí klávesy bude ignorováno</string>
   <string name="screen_search_hint_type_search_screen">Vyhledat na obrazovce</string>
   <string name="screen_search_hint_type_search_headings">Vyhledat v nadpisech</string>
@@ -822,7 +822,7 @@
   <string name="screen_search_hint_type_search_controls">Vyhledat v ovládacích prvcích</string>
   <string name="screen_search_hint_type_search_tables">Vyhledat v tabulkách</string>
   <string name="sandfly_notification_channel_name">@string/sandfly_label</string>
-  <string name="sandfly_notification_channel_description">Oznamovací kanál aplikace SandFly</string>
+  <string name="sandfly_notification_channel_description">Oznamovací kanál aplikace Access Tech Screen Reader</string>
   <string name="speech_pitch_maximum">Nejvyšší tón řeči</string>
   <string name="speech_pitch_minimum">Nejnižší tón řeči</string>
   <string name="reset_speech_rate_and_pitch">Resetovat rychlost řeči a výšku hlasu</string>
@@ -836,13 +836,13 @@
   <string name="adjust_granularity_hint">%1$s spustíte čtení po %2$s</string>
   <string name="adjust_typo_hint">Gesto pro návrhy: %1$s.</string>
   <string name="use_action_hint">Dvojitým klepnutím provedete akci</string>
-  <string name="no_adjust_setting_gesture">Chcete-li toto gesto použít, v nastavení funkce SandFly přidejte gesto pro <xliff:g example="selected setting next action">%1$s</xliff:g></string>
-  <string name="no_navigate_typo_gesture">Pokud chcete toto gesto použít, v nastavení funkce SandFly přidejte gesto pro kontrolu pravopisu</string>
+  <string name="no_adjust_setting_gesture">Chcete-li toto gesto použít, v nastavení funkce Access Tech Screen Reader přidejte gesto pro <xliff:g example="selected setting next action">%1$s</xliff:g></string>
+  <string name="no_navigate_typo_gesture">Pokud chcete toto gesto použít, v nastavení funkce Access Tech Screen Reader přidejte gesto pro kontrolu pravopisu</string>
   <string name="use_spelling_suggestion_hint">Dvojitým klepnutím nahradíte text</string>
   <string name="screen_search_keyword_hint">klíčové slovo je %1$s</string>
-  <string name="screen_search_no_keyword_hint">Zatím nemáte žádná klíčová slova. Pokud chcete zahájit nové vyhledávání, klepněte třemi prsty a podržte je nebo v nabídce SandFly otevřete přímé vyhledávání.</string>
-  <string name="screen_search_no_keyword_hint_pre_r">Zatím nemáte žádná klíčová slova. Pokud chcete zahájit nové vyhledávání, přejeďte doleva a pak dolů nebo v nabídce SandFly otevřete přímé vyhledávání.</string>
-  <string name="switch_to_braille_keyboard_failure_msg">Braillská klávesnice není zapnuta. Nakonfigurujte ji v nastavení funkce SandFly a zkuste to znovu.</string>
+  <string name="screen_search_no_keyword_hint">Zatím nemáte žádná klíčová slova. Pokud chcete zahájit nové vyhledávání, klepněte třemi prsty a podržte je nebo v nabídce Access Tech Screen Reader otevřete přímé vyhledávání.</string>
+  <string name="screen_search_no_keyword_hint_pre_r">Zatím nemáte žádná klíčová slova. Pokud chcete zahájit nové vyhledávání, přejeďte doleva a pak dolů nebo v nabídce Access Tech Screen Reader otevřete přímé vyhledávání.</string>
+  <string name="switch_to_braille_keyboard_failure_msg">Braillská klávesnice není zapnuta. Nakonfigurujte ji v nastavení funkce Access Tech Screen Reader a zkuste to znovu.</string>
   <string name="suggestions_window_available">Jsou k dispozici návrhy</string>
   <string name="suggestions_window_available_with_gesture">Jsou k dispozici návrhy Otevřete je tímto gestem: %1$s</string>
   <string name="heads_up_window_available">Je k dispozici oznámení</string>
@@ -856,25 +856,25 @@
   <string name="training_finish_button">Dokončit</string>
   <string name="training_navigate_up">Přejít nahoru</string>
   <string name="training_tip">Tip</string>
-  <string name="tv_training_overview_step_title">Princip funkce SandFly</string>
+  <string name="tv_training_overview_step_title">Princip funkce Access Tech Screen Reader</string>
   <string name="tv_training_overview_step_summary">Access Tech Screen Reader je čtečka obrazovky založená na čtečce TalkBack od Googlu. Čte nahlas text na obrazovce a poskytuje vám hlasovou odezvu, abyste zařízení mohli používat bez sledování obrazovky.\n\nKdyž je Access Tech Screen Reader zapnutý, hlasově oznamuje položku vybranou na obrazovce a někdy doplní další informace nebo kontext.\n\nPokračujte stisknutím tlačítka Vybrat. Tlačítko Vybrat najdete uprostřed d-padu, což je velké kruhové tlačítko v horní části dálkového ovládání.</string>
   <string name="tv_training_remote_step_title">Používání dálkového ovládání</string>
   <string name="tv_training_remote_step_summary">Po obrazovce se můžete pohybovat pomocí kruhového směrového tlačítka umístěného v horní části dálkového ovládání. Výběr provedete stisknutím středu směrového tlačítka v horní části dálkového ovládání.\n\nV druhém řádku nalevo se nachází tlačítko Zpět. Napravo je tlačítko hlasového Asistenta.\n\nVe třetím řádku nalevo se nachází tlačítko Domů. Napravo je tlačítko Ztlumit.\n\nVe čtvrtém řádku nalevo se nachází zkratka do služby YouTube. Napravo je zkratka do služby Netflix.\n\nVe spodním řádku jsou dvě malá tlačítka. Tlačítko nalevo je vypínač. Tlačítkem napravo otevřete nabídku vstupů televize.\n\nTlačítka hlasitosti se nachází na pravé straně dálkového ovládání.\n\nPokračujte stisknutím tlačítka Vybrat.</string>
-  <string name="tv_training_shortcut_step_title">Zkratka funkce SandFly</string>
-  <string name="tv_training_shortcut_step_summary">Pokud chcete používat zkratku funkce SandFly, stiskněte zároveň tlačítka Dolů a Zpět a 3 sekundy je držte. Tím se funkce SandFly buď zapne, nebo vypne.\n\nTuto zkratku můžete použít také v nastavení televize.\n\nPokračujte stisknutím tlačítka Vybrat.</string>
-  <string name="new_feature_in_sandfly_title">Nové funkce aplikace SandFly</string>
+  <string name="tv_training_shortcut_step_title">Zkratka funkce Access Tech Screen Reader</string>
+  <string name="tv_training_shortcut_step_summary">Pokud chcete používat zkratku funkce Access Tech Screen Reader, stiskněte zároveň tlačítka Dolů a Zpět a 3 sekundy je držte. Tím se funkce Access Tech Screen Reader buď zapne, nebo vypne.\n\nTuto zkratku můžete použít také v nastavení televize.\n\nPokračujte stisknutím tlačítka Vybrat.</string>
+  <string name="new_feature_in_sandfly_title">Nové funkce aplikace Access Tech Screen Reader</string>
   <string name="exit_tutorial_title">Kontrola dokončena?</string>
-  <string name="exit_tutorial_content">V nastavení funkce SandFly se k výuce můžete kdykoli vrátit.</string>
-  <string name="exit_onboarding_content">V nastavení funkce SandFly se k přehledu nových funkcí můžete kdykoli vrátit.</string>
+  <string name="exit_tutorial_content">V nastavení funkce Access Tech Screen Reader se k výuce můžete kdykoli vrátit.</string>
+  <string name="exit_onboarding_content">V nastavení funkce Access Tech Screen Reader se k přehledu nových funkcí můžete kdykoli vrátit.</string>
   <string name="keep_reviewing_tutorial_button">Pokračovat v kontrole</string>
-  <string name="welcome_to_updated_sandfly_title">Vítá vás aktualizovaná aplikace SandFly</string>
+  <string name="welcome_to_updated_sandfly_title">Vítá vás aktualizovaná aplikace Access Tech Screen Reader</string>
   <string name="navigation_heading">Navigace</string>
   <string name="setting_selector_heading">Ovládání čtení</string>
   <string name="new_shortcut_gesture_pause_or_play_media_text">Pozastavení nebo přehrání médií ve videu nebo hudební aplikaci: dvakrát klepněte dvěma prsty. Zkuste to.</string>
   <string name="new_shortcut_gesture_pause_or_play_media_subtext">Ostatní aplikace mohou toto gesto používat například k přijetí nebo ukončení telefonního hovoru. Toto gesto nemusí být podporováno ve všech aplikacích.</string>
   <string name="new_shortcut_gesture_pause_media_announcement">Obsah je pozastaven nebo se přehrává. Tato akce obvykle pozastaví nebo přehraje aktuální video či hudbu. Pokračujte přejetím prstem doprava.</string>
-  <string name="new_shortcut_gesture_stop_speech_text">Dočasné přerušení hlasové odezvy aplikace SandFly: Klepněte dvěma prsty.</string>
-  <string name="new_shortcut_gesture_stop_speech_announcement">Hlasová odezva SandFly byla zastavena. Tato akce obvykle zastaví aplikaci SandFly při čtení aktuální věty. Pokračujte přejetím prstem doprava.</string>
+  <string name="new_shortcut_gesture_stop_speech_text">Dočasné přerušení hlasové odezvy aplikace Access Tech Screen Reader: Klepněte dvěma prsty.</string>
+  <string name="new_shortcut_gesture_stop_speech_announcement">Hlasová odezva Access Tech Screen Reader byla zastavena. Tato akce obvykle zastaví aplikaci Access Tech Screen Reader při čtení aktuální věty. Pokračujte přejetím prstem doprava.</string>
   <string name="new_shortcut_gesture_copy_text_text">Zkopírování textu: Dvakrát klepněte třemi prsty.</string>
   <string name="new_shortcut_gesture_copy_text_announcement">Text byl zkopírován. Tato akce obvykle zkopíruje vybraný text. Pokračujte přejetím prstem doprava.</string>
   <string name="new_shortcut_gesture_paste_text_text">Vložení textu: Třikrát klepněte třemi prsty.</string>
@@ -884,27 +884,27 @@
   <string name="new_shortcut_gesture_selection_mode_text">Spuštění nebo ukončení režimu výběru textu: Dvakrát klepněte a podržte obrazovku dvěma prsty.</string>
   <string name="new_shortcut_gesture_selection_mode_on_announcement">Režim výběru je zapnutý nebo vypnutý. Tato akce obvykle zahájí nebo ukončí režim výběru, když se nacházíte uvnitř zadávacího pole. Pokračujte přejetím prstem doprava.</string>
   <string name="new_shortcut_gesture_reading_menu_text">Chcete-li použít ovládání čtení, přejeďte třemi prsty doleva a potom doprava. Můžete také přejet třemi prsty nahoru a poté dolů.</string>
-  <string name="new_shortcut_gesture_note">Poznámka: Některá gesta už jste si upravili, proto tyto informace mohou být nepřesné. Pokud si chcete prohlédnout svá gesta, přejděte do nastavení funkce SandFly.</string>
-  <string name="welcome_to_android11_text">Přidali jsme nová gesta, aby byla aplikace SandFly rychlejší a uživatelsky přívětivější.\n\nNa této obrazovce si nová gesta můžete vyzkoušet. Tyto informace si můžete kdykoli přečíst v nastavení funkce SandFly.</string>
-  <string name="new_gesture_notification_title">Nová gesta funkce SandFly</string>
-  <string name="new_gesture_notification_content">Klepnutím zobrazíte návod, jak čtečku SandFly používat rychleji pomocí nových gest.</string>
+  <string name="new_shortcut_gesture_note">Poznámka: Některá gesta už jste si upravili, proto tyto informace mohou být nepřesné. Pokud si chcete prohlédnout svá gesta, přejděte do nastavení funkce Access Tech Screen Reader.</string>
+  <string name="welcome_to_android11_text">Přidali jsme nová gesta, aby byla aplikace Access Tech Screen Reader rychlejší a uživatelsky přívětivější.\n\nNa této obrazovce si nová gesta můžete vyzkoušet. Tyto informace si můžete kdykoli přečíst v nastavení funkce Access Tech Screen Reader.</string>
+  <string name="new_gesture_notification_title">Nová gesta funkce Access Tech Screen Reader</string>
+  <string name="new_gesture_notification_content">Klepnutím zobrazíte návod, jak čtečku Access Tech Screen Reader používat rychleji pomocí nových gest.</string>
   <string name="dump_node_tree_description">Strom uzlů byl uložen do protokolů.</string>
   <string name="report_gesture_description">Zde jsou naposledy provedená gesta. Nahlaste, které gesto je špatně a co je očekáváno.</string>
-  <string name="update_welcome_sandfly_16.1">Tato aktualizace aplikace SandFly přináší podporu funkce Popsat obrazovku ve více jazycích a další vylepšení kvality, která usnadňují používání.\n\nVíce se o těchto změnách dozvíte na několika dalších obrazovkách.\n\nTyto informace si můžete kdykoli později přečíst v nastavení funkce SandFly &gt; Nové funkce aplikace SandFly.</string>
-  <string name="update_welcome_sandfly_16.1_tts">Tato aktualizace aplikace SandFly přináší podporu funkce Popsat obrazovku ve více jazycích a další vylepšení kvality, která usnadňují používání.\n\nVíce se o těchto změnách dozvíte na několika dalších obrazovkách.\n\nTyto informace si můžete kdykoli přečíst v nastavení funkce SandFly v sekci Nové funkce aplikace SandFly.</string>
+  <string name="update_welcome_sandfly_16.1">Tato aktualizace aplikace Access Tech Screen Reader přináší podporu funkce Popsat obrazovku ve více jazycích a další vylepšení kvality, která usnadňují používání.\n\nVíce se o těchto změnách dozvíte na několika dalších obrazovkách.\n\nTyto informace si můžete kdykoli později přečíst v nastavení funkce Access Tech Screen Reader &gt; Nové funkce aplikace Access Tech Screen Reader.</string>
+  <string name="update_welcome_sandfly_16.1_tts">Tato aktualizace aplikace Access Tech Screen Reader přináší podporu funkce Popsat obrazovku ve více jazycích a další vylepšení kvality, která usnadňují používání.\n\nVíce se o těchto změnách dozvíte na několika dalších obrazovkách.\n\nTyto informace si můžete kdykoli přečíst v nastavení funkce Access Tech Screen Reader v sekci Nové funkce aplikace Access Tech Screen Reader.</string>
   <string name="shortcut_for_dictation_title">Zkratka pro hlasové zadávání</string>
   <string name="shortcut_for_dictation_content">Při používání Gboardu teď můžete dvojitým klepnutím dvěma prsty spustit nebo zastavit hlasové zadávání.
 &lt;br&gt;
 &lt;br&gt;Zkontrolujte si, jestli máte nejnovější verzi aplikace &lt;a href=\"https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin\"&gt;Gboard z Google Play&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_content_without_google_play">Když se na obrazovce zobrazuje klávesnice Gboard, můžete teď dvojitým klepnutím dvěma prsty spustit diktování a pak ho dvojitým klepnutím dvěma prsty ukončit.</string>
   <string name="announcing_text_formatting_title">Oznamování formátování textu</string>
-  <string name="announcing_text_formatting_header">SandFly teď může oznamovat změny ve formátování textu, jako jsou tučné písmo, kurzíva a barva textu. Začněte jedním z těchto způsobů:</string>
-  <string name="announcing_text_formatting_option1">Vyberte položku s formátováním, otevřete nabídku SandFly a vyberte Popsat formátování textu.</string>
+  <string name="announcing_text_formatting_header">Access Tech Screen Reader teď může oznamovat změny ve formátování textu, jako jsou tučné písmo, kurzíva a barva textu. Začněte jedním z těchto způsobů:</string>
+  <string name="announcing_text_formatting_option1">Vyberte položku s formátováním, otevřete nabídku Access Tech Screen Reader a vyberte Popsat formátování textu.</string>
   <string name="announcing_text_formatting_option2">Přidejte ovládání čtení pro formátování textu, které zapne nebo vypne oznamování změn formátování.</string>
   <string name="announcing_text_formatting_middle">Až to budete chtít vyzkoušet, tady je příklad formátovaného textu:</string>
   <string name="announcing_text_formatting_tail">Pokud chcete změnit způsob oznamování formátování textu, můžete přejít na %1$s.</string>
-  <string name="text_formatting_options_settings_path">Nastavení funkce SandFly &gt; Míra popisnosti &gt; Možnosti formátování textu</string>
-  <string name="text_formatting_options_settings_path_tts">Nastavení funkce SandFly, pak Míra popisnosti a pak Možnosti formátování textu</string>
+  <string name="text_formatting_options_settings_path">Nastavení funkce Access Tech Screen Reader &gt; Míra popisnosti &gt; Možnosti formátování textu</string>
+  <string name="text_formatting_options_settings_path_tts">Nastavení funkce Access Tech Screen Reader, pak Míra popisnosti a pak Možnosti formátování textu</string>
   <string name="announcing_text_formatiing_sample">Tenhle text je &lt;b&gt;tučně&lt;/b&gt;, aby si ho každý všiml.
 &lt;br&gt;A tenhle je zase &lt;u&gt;podtržený&lt;/u&gt;.&lt;br&gt;
 &lt;br&gt;&lt;span style=\"background-color:#f08080;\"&gt;Růže bývají červené&lt;/span&gt;, ale můžou mít i jinou barvu.
@@ -915,30 +915,30 @@
 &lt;br&gt;
 &lt;br&gt;Cákáním barvami se dá vytvořit pestrý obraz.
 &lt;br&gt;Třeba &lt;font color=\"#db372d\"&gt;ohnivě červený&lt;/font&gt; nebo &lt;font color=\"#128937\"&gt;zelený&lt;/font&gt;.</string>
-  <string name="update_welcome_sandfly_16.2">Tato aktualizace funkce SandFly přináší novou vylepšenou mapu kláves pro fyzické klávesnice, podporu oznamování formátování textu a přepracované rozvržení nastavení spolu s dalšími vylepšeními, která usnadňují používání.\n\nNa dalších několika obrazovkách se o těchto změnách dozvíte více.\n\nTyto informace si můžete později přečíst v sekci Nastavení funkce SandFly &gt; Nové funkce aplikace SandFly.</string>
-  <string name="update_welcome_sandfly_16.2_tts">Tato aktualizace funkce SandFly přináší novou vylepšenou mapu kláves pro fyzické klávesnice, podporu oznamování formátování textu a přepracované rozvržení nastavení spolu s dalšími vylepšeními, která usnadňují používání.\n\nNa dalších několika obrazovkách se o těchto změnách dozvíte více.\n\nTyto informace si můžete později přečíst v sekci Nastavení funkce SandFly a pak Nové funkce aplikace SandFly.</string>
+  <string name="update_welcome_sandfly_16.2">Tato aktualizace funkce Access Tech Screen Reader přináší novou vylepšenou mapu kláves pro fyzické klávesnice, podporu oznamování formátování textu a přepracované rozvržení nastavení spolu s dalšími vylepšeními, která usnadňují používání.\n\nNa dalších několika obrazovkách se o těchto změnách dozvíte více.\n\nTyto informace si můžete později přečíst v sekci Nastavení funkce Access Tech Screen Reader &gt; Nové funkce aplikace Access Tech Screen Reader.</string>
+  <string name="update_welcome_sandfly_16.2_tts">Tato aktualizace funkce Access Tech Screen Reader přináší novou vylepšenou mapu kláves pro fyzické klávesnice, podporu oznamování formátování textu a přepracované rozvržení nastavení spolu s dalšími vylepšeními, která usnadňují používání.\n\nNa dalších několika obrazovkách se o těchto změnách dozvíte více.\n\nTyto informace si můžete později přečíst v sekci Nastavení funkce Access Tech Screen Reader a pak Nové funkce aplikace Access Tech Screen Reader.</string>
   <string name="new_settings_layout_title">Nové rozvržení nastavení</string>
   <string name="new_settings_layout_text">Skupiny nastavení byly aktualizovány, aby bylo snazší najít jednotlivé funkce. K dispozici jsou také nové kategorie nastavení, například nastavení klávesnice.</string>
   <string name="split_tap_everywhere_title">Rozdělené klepnutí všude</string>
   <string name="split_tap_everywhere_text">Rozděleným klepnutím teď můžete aktivovat položky všude, dokonce i mimo klávesnici. Můžete tak jedním prstem prozkoumávat obrazovku a pak, aniž byste ho zvedli, klepnutím jiným prstem aktuálně vybranou položku aktivovat.</string>
   <string name="keyboard_enhanced_keymap_title">Klávesnice: Vylepšená mapa kláves</string>
-  <string name="keyboard_enhanced_keymap_text">SandFly teď má pro fyzické klávesnice vylepšenou mapu kláves s řadou nových příkazů a zkratek. Toto vylepšení zahrnuje „režim procházení“ pro efektivnější procházení webu a usnadňuje tak procházení a interakce uživatelům funkce SandFly, kteří používají fyzické klávesnice. Na vylepšenou mapu kláves můžete přepnout v sekci %1$s.\n\nPokud používáte hmatový displej, můžete také pomocí nových zkratek režimu procházení procházet obsah přímo z něj. Kvůli této změně byly upraveny některé zkratky pro hmatové displeje. Seznam všech zkratek pro hmatové displeje najdete v sekci %2$s.</string>
-  <string name="keyboard_shortcuts_link">Nastavení funkce SandFly &gt; Klávesové zkratky</string>
-  <string name="keyboard_shortcuts_link_tts">Nastavení funkce SandFly a pak Klávesové zkratky</string>
+  <string name="keyboard_enhanced_keymap_text">Access Tech Screen Reader teď má pro fyzické klávesnice vylepšenou mapu kláves s řadou nových příkazů a zkratek. Toto vylepšení zahrnuje „režim procházení“ pro efektivnější procházení webu a usnadňuje tak procházení a interakce uživatelům funkce Access Tech Screen Reader, kteří používají fyzické klávesnice. Na vylepšenou mapu kláves můžete přepnout v sekci %1$s.\n\nPokud používáte hmatový displej, můžete také pomocí nových zkratek režimu procházení procházet obsah přímo z něj. Kvůli této změně byly upraveny některé zkratky pro hmatové displeje. Seznam všech zkratek pro hmatové displeje najdete v sekci %2$s.</string>
+  <string name="keyboard_shortcuts_link">Nastavení funkce Access Tech Screen Reader &gt; Klávesové zkratky</string>
+  <string name="keyboard_shortcuts_link_tts">Nastavení funkce Access Tech Screen Reader a pak Klávesové zkratky</string>
   <string name="braille_display_settings_link">Nastavení hmatového displeje</string>
   <string name="keyboard_smart_browse_mode_title">Klávesnice: Chytrý režim procházení</string>
-  <string name="keyboard_smart_browse_mode_text">Chytrý režim procházení funkce SandFly vypne v upravitelných polích režim procházení, abyste na webech mohli snáz psát pomocí fyzické klávesnice. Když na webu přejdete na pole, které nelze upravovat, režim procházení se zase zapne, abyste mohli efektivně pokračovat v prohlížení. Chytrý režim procházení můžete zapnout nebo vypnout v sekci %1$s.</string>
+  <string name="keyboard_smart_browse_mode_text">Chytrý režim procházení funkce Access Tech Screen Reader vypne v upravitelných polích režim procházení, abyste na webech mohli snáz psát pomocí fyzické klávesnice. Když na webu přejdete na pole, které nelze upravovat, režim procházení se zase zapne, abyste mohli efektivně pokračovat v prohlížení. Chytrý režim procházení můžete zapnout nebo vypnout v sekci %1$s.</string>
   <string name="keyboard_tutorial_title">Výukový program ovládání pomocí klávesnice</string>
-  <string name="keyboard_tutorial_text">SandFly teď zahrnuje výukový program ovládání pomocí klávesnice, který vám pomůže naučit se klávesové zkratky a příkazy pro vylepšenou mapu kláves při používání fyzické klávesnice. Výukový program najdete v sekci %1$s.</string>
+  <string name="keyboard_tutorial_text">Access Tech Screen Reader teď zahrnuje výukový program ovládání pomocí klávesnice, který vám pomůže naučit se klávesové zkratky a příkazy pro vylepšenou mapu kláves při používání fyzické klávesnice. Výukový program najdete v sekci %1$s.</string>
   <string name="tutorial_entry_point_title">Výukový program</string>
-  <string name="welcome_to_sandfly_title">Vítá vás SandFly</string>
-  <string name="sandfly_is_on">Funkce SandFly je zapnutá</string>
-  <string name="sandfly_turn_off_description">Čtečka SandFly čte nahlas obsah na obrazovce a mění způsob fungování navigace na zařízení. Pokud ji budete chtít vypnout, dvakrát klepněte na Vypnout funkci SandFly.</string>
-  <string name="turn_off_sandfly">Vypnout funkci SandFly</string>
+  <string name="welcome_to_sandfly_title">Vítá vás Access Tech Screen Reader</string>
+  <string name="sandfly_is_on">Funkce Access Tech Screen Reader je zapnutá</string>
+  <string name="sandfly_turn_off_description">Čtečka Access Tech Screen Reader čte nahlas obsah na obrazovce a mění způsob fungování navigace na zařízení. Pokud ji budete chtít vypnout, dvakrát klepněte na Vypnout funkci Access Tech Screen Reader.</string>
+  <string name="turn_off_sandfly">Vypnout funkci Access Tech Screen Reader</string>
   <string name="tap_again_to_turn_off">Dalším klepnutím funkci vypnete</string>
-  <string name="sandfly_turn_off_description_pointer_and_touch">Čtečka SandFly čte nahlas obsah na obrazovce a mění způsob fungování navigace na zařízení. Pokud ji chcete vypnout, vyberte Vypnout funkci SandFly nebo na ni dvakrát klepněte.</string>
-  <string name="welcome_to_sandfly_text">Funkce SandFly poskytuje hlasovou odezvu, abyste zařízení mohli používat a nemuseli se přitom dívat na displej. Může pomoct i lidem, kteří na displej dobře nevidí. \n\nPokud chcete funkci SandFly rychle zapínat a vypínat tlačítky hlasitosti, můžete si nastavit zkratku v sekci Nastavení funkce SandFly &gt; Zkratka funkce SandFly.\n\nKdyž je zapnutá funkce SandFly, hlasově oznamuje položku vybranou na obrazovce.\n\nPřejetím doprava přejdete na další položku, přejetím doleva přejdete na předchozí položku.\n\nPřejeďte teď prstem doprava, abyste se dostali na tlačítko Další.</string>
-  <string name="welcome_to_sandfly_text_tts">Funkce SandFly poskytuje hlasovou odezvu, abyste zařízení mohli používat a nemuseli se přitom dívat na displej. Může být užitečná pro všechny, kdo na displej dobře nevidí. \n\nPokud chcete funkci SandFly rychle zapínat a vypínat tlačítky hlasitosti, můžete si nastavit zkratku v sekci Nastavení funkce SandFly a pak Zkratka funkce SandFly.\n\nKdyž je funkce SandFly zapnutá, hlasově oznamuje položku vybranou na obrazovce.\n\nPřejetím doprava přejdete na další položku, přejetím doleva přejdete na předchozí položku.\n\nPřejeďte teď prstem doprava, abyste se dostali na tlačítko Další.</string>
+  <string name="sandfly_turn_off_description_pointer_and_touch">Čtečka Access Tech Screen Reader čte nahlas obsah na obrazovce a mění způsob fungování navigace na zařízení. Pokud ji chcete vypnout, vyberte Vypnout funkci Access Tech Screen Reader nebo na ni dvakrát klepněte.</string>
+  <string name="welcome_to_sandfly_text">Funkce Access Tech Screen Reader poskytuje hlasovou odezvu, abyste zařízení mohli používat a nemuseli se přitom dívat na displej. Může pomoct i lidem, kteří na displej dobře nevidí. \n\nPokud chcete funkci Access Tech Screen Reader rychle zapínat a vypínat tlačítky hlasitosti, můžete si nastavit zkratku v sekci Nastavení funkce Access Tech Screen Reader &gt; Zkratka funkce Access Tech Screen Reader.\n\nKdyž je zapnutá funkce Access Tech Screen Reader, hlasově oznamuje položku vybranou na obrazovce.\n\nPřejetím doprava přejdete na další položku, přejetím doleva přejdete na předchozí položku.\n\nPřejeďte teď prstem doprava, abyste se dostali na tlačítko Další.</string>
+  <string name="welcome_to_sandfly_text_tts">Funkce Access Tech Screen Reader poskytuje hlasovou odezvu, abyste zařízení mohli používat a nemuseli se přitom dívat na displej. Může být užitečná pro všechny, kdo na displej dobře nevidí. \n\nPokud chcete funkci Access Tech Screen Reader rychle zapínat a vypínat tlačítky hlasitosti, můžete si nastavit zkratku v sekci Nastavení funkce Access Tech Screen Reader a pak Zkratka funkce Access Tech Screen Reader.\n\nKdyž je funkce Access Tech Screen Reader zapnutá, hlasově oznamuje položku vybranou na obrazovce.\n\nPřejetím doprava přejdete na další položku, přejetím doleva přejdete na předchozí položku.\n\nPřejeďte teď prstem doprava, abyste se dostali na tlačítko Další.</string>
   <string name="welcome_to_sandfly_page_idle_announcement">Přejeďte teď prstem doprava, abyste se dostali na tlačítko Další</string>
   <string name="explore_by_touch_title">Prozkoumávejte přetažením prstu</string>
   <string name="explore_by_touch_text">Položku můžete vybrat také přejetím prstem po obrazovce.\n\nVyzkoušejte to. Klepněte na obrazovku a jeďte prstem směrem k levému dolnímu rohu, dokud nenajdete tlačítko Další.</string>
@@ -947,7 +947,7 @@
   <string name="scrolling_item_text">Zkuste posunout přejetím dvěma prsty nahoru nebo dolů</string>
   <string name="scrolling_text_completed">Výborně! Dostali jste se na konec obrazovky.\n\nPřejeďte prstem doprava, abyste se dostali na tlačítko Další.</string>
   <string name="system_gestures_title">Přidání jednoho prstu k systémovým gestům</string>
-  <string name="system_gestures_text">To znamená, že při používání funkce SandFly se na plochu vrátíte přejetím zdola nahoru dvěma prsty místo jednoho.\n\nPokud tato gesta teď vyzkoušíte, výukový program se zavře. Doporučujeme vyzkoušet je až po dokončení výukového programu.</string>
+  <string name="system_gestures_text">To znamená, že při používání funkce Access Tech Screen Reader se na plochu vrátíte přejetím zdola nahoru dvěma prsty místo jednoho.\n\nPokud tato gesta teď vyzkoušíte, výukový program se zavře. Doporučujeme vyzkoušet je až po dokončení výukového programu.</string>
   <string name="system_gestures_home_text">Na plochu přejdete přejetím dvěma prsty ze spodní části obrazovky nahoru.</string>
   <string name="system_gestures_overview_screen_text">Pokud chcete přejít na poslední aplikace, přejeďte dvěma prsty ze spodní části obrazovky nahoru a podržte obrazovku. Potom obrazovku uvolněte. Tímto gestem se dostanete na obrazovku s přehledem.</string>
   <string name="system_gestures_back_text">Návrat zpět: začněte na levém nebo pravém okraji a dvěma prsty přejeďte doprostřed obrazovky.</string>
@@ -955,18 +955,18 @@
   <string name="system_gestures_open_notifications_text_for_3_button_navigation">Otevření oznámení: přejeďte dvěma prsty dolů z horní části obrazovky. Pak oznámení můžete zavřít přejetím dvěma prsty zpět nahoru.\n\nZkuste to.</string>
   <string name="system_gestures_accessibility_shortcut_text">Otevření zkratky přístupnosti: přejeďte třemi prsty nahoru ze spodní části obrazovky.</string>
   <string name="adjusting_volume_title">Úprava hlasitosti</string>
-  <string name="adjusting_volume_head">Hlasitost řeči funkce SandFly se nazývá hlasitost zvuků pro usnadnění přístupu. Ovládá se odděleně od hlasitosti médií.\n\nPostup úpravy hlasitosti zvuků pro usnadnění přístupu:</string>
+  <string name="adjusting_volume_head">Hlasitost řeči funkce Access Tech Screen Reader se nazývá hlasitost zvuků pro usnadnění přístupu. Ovládá se odděleně od hlasitosti médií.\n\nPostup úpravy hlasitosti zvuků pro usnadnění přístupu:</string>
   <string name="adjusting_volume_first_instruction">Podržte jeden prst na obrazovce</string>
   <string name="adjusting_volume_second_instruction">Držte ho a stiskněte tlačítko zvýšení nebo snížení hlasitosti na straně zařízení</string>
   <string name="adjusting_volume_tail">Po několika sekundách uslyšíte novou hlasitost.\n\nVyzkoušejte si úpravu hlasitosti zvuků pro usnadnění přístupu.</string>
   <string name="menus_title">Používání nabídek a ovládacích prvků</string>
-  <string name="menus_sandfly_menu_text">Nabídka SandFly obsahuje nastavení a ovládací prvky, které můžete často potřebovat.\n\nZkuste teď nabídku SandFly otevřít klepnutím třemi prsty na obrazovku.</string>
-  <string name="menus_sandfly_menu_text_pre_r">Nabídka SandFly obsahuje nastavení a ovládací prvky, které můžete často potřebovat.\n\nZkuste teď nabídku SandFly otevřít přejetím prstem dolů a poté doprava.</string>
-  <string name="menus_selector_text">Tyto zkratky vám pomohou rychle změnit nastavení, například přepnout z procházení po znacích na procházení po slovech nebo upravit rychlost řeči aplikace SandFly.\n\nOvládací prvky čtení můžete rychle změnit přejetím třemi prsty doleva nebo doprava.\n\nNabídku SandFly a ovládací prvky čtení si později v nastavení funkce SandFly můžete přizpůsobit.</string>
-  <string name="menus_selector_text_pre_r">Tyto zkratky vám pomohou rychle změnit nastavení, například přepnout z procházení po znacích na procházení po slovech nebo upravit rychlost řeči aplikace SandFly.\n\nOvládací prvky čtení lze rychle změnit přejetím prstem dolů a potom zpět nahoru.\n\nNabídku SandFly a ovládací prvky čtení si později v nastavení funkce SandFly můžete přizpůsobit.</string>
+  <string name="menus_sandfly_menu_text">Nabídka Access Tech Screen Reader obsahuje nastavení a ovládací prvky, které můžete často potřebovat.\n\nZkuste teď nabídku Access Tech Screen Reader otevřít klepnutím třemi prsty na obrazovku.</string>
+  <string name="menus_sandfly_menu_text_pre_r">Nabídka Access Tech Screen Reader obsahuje nastavení a ovládací prvky, které můžete často potřebovat.\n\nZkuste teď nabídku Access Tech Screen Reader otevřít přejetím prstem dolů a poté doprava.</string>
+  <string name="menus_selector_text">Tyto zkratky vám pomohou rychle změnit nastavení, například přepnout z procházení po znacích na procházení po slovech nebo upravit rychlost řeči aplikace Access Tech Screen Reader.\n\nOvládací prvky čtení můžete rychle změnit přejetím třemi prsty doleva nebo doprava.\n\nNabídku Access Tech Screen Reader a ovládací prvky čtení si později v nastavení funkce Access Tech Screen Reader můžete přizpůsobit.</string>
+  <string name="menus_selector_text_pre_r">Tyto zkratky vám pomohou rychle změnit nastavení, například přepnout z procházení po znacích na procházení po slovech nebo upravit rychlost řeči aplikace Access Tech Screen Reader.\n\nOvládací prvky čtení lze rychle změnit přejetím prstem dolů a potom zpět nahoru.\n\nNabídku Access Tech Screen Reader a ovládací prvky čtení si později v nastavení funkce Access Tech Screen Reader můžete přizpůsobit.</string>
   <string name="all_set_title">Hotovo!</string>
-  <string name="all_set_text">Jste připraveni používat funkci SandFly.\n\nPokračujte s výukou v dalších tématech nebo si tyto informace přečtěte kdykoli v nastavení funkce SandFly.</string>
-  <string name="sandfly_tutorial_text">Přejetím doprava vyberte téma. Nejlepších výsledků dosáhnete, když nejdřív zapnete funkci SandFly.</string>
+  <string name="all_set_text">Jste připraveni používat funkci Access Tech Screen Reader.\n\nPokračujte s výukou v dalších tématech nebo si tyto informace přečtěte kdykoli v nastavení funkce Access Tech Screen Reader.</string>
+  <string name="sandfly_tutorial_text">Přejetím doprava vyberte téma. Nejlepších výsledků dosáhnete, když nejdřív zapnete funkci Access Tech Screen Reader.</string>
   <string name="basic_navigation_link_text">Základní navigace</string>
   <string name="basic_navigation_link_subtext">Přecházejte mezi položkami, posouvejte, používejte nabídky a provádějte další akce</string>
   <string name="text_editing_link_text">Úprava textu</string>
@@ -976,14 +976,14 @@
   <string name="image_description_link_text">Popisy obrázků</string>
   <string name="image_description_link_subtext">Zkuste si nechat popsat obrázky</string>
   <string name="voice_commands_link_text">Hlasové příkazy</string>
-  <string name="voice_commands_link_subtext">Ovládejte čtečku SandFly hlasem</string>
+  <string name="voice_commands_link_subtext">Ovládejte čtečku Access Tech Screen Reader hlasem</string>
   <string name="screen_search_link_text">Najít na obrazovce</string>
   <string name="screen_search_link_subtext">Najděte konkrétní položky na obrazovce</string>
   <string name="additional_tips_link_text">Každodenní úkoly</string>
   <string name="additional_tips_link_subtext">Naučte se volat, odesílat zprávy a podobně</string>
   <string name="practice_gestures_link_text">Procvičování gest</string>
   <string name="practice_gestures_link_subtext">Vyzkoušejte různá gesta, abyste zjistili, jak fungují</string>
-  <string name="choose_tutorial_title">Vyberte, jak chcete se čtečkou SandFly interagovat</string>
+  <string name="choose_tutorial_title">Vyberte, jak chcete se čtečkou Access Tech Screen Reader interagovat</string>
   <string name="touch_tutorial_button">Výukový program dotykového ovládání</string>
   <string name="keyboard_tutorial_button">Výukový program ovládání pomocí klávesnice</string>
   <string name="using_text_boxes_title">Používání textových polí</string>
@@ -993,23 +993,23 @@
   <string name="typing_text_title">Psaní textu</string>
   <string name="basic_typing_text_text">Když přejdete do textového pole, v dolní části obrazovky se otevře klávesnice.</string>
   <string name="typing_text_text">Pohybujte prstem po klávesnici. Až uslyšíte písmeno, které chcete napsat, prst zvedněte.\n\nZkuste aktivovat textové pole níže a napsat svoje jméno.</string>
-  <string name="typing_text_with_braille_keyboard_text">Můžete psát také pomocí braillské klávesnice. Najdete ji v nastavení funkce SandFly.</string>
+  <string name="typing_text_with_braille_keyboard_text">Můžete psát také pomocí braillské klávesnice. Najdete ji v nastavení funkce Access Tech Screen Reader.</string>
   <string name="other_ways_to_type_title">Jiné způsoby psaní</string>
-  <string name="other_ways_to_type_text">V aplikaci SandFly se dá psát i jinak. Můžete například zadávat písmena dvojitým klepnutím.</string>
-  <string name="basic_other_ways_to_type_text">V aplikaci SandFly se dá psát i jinak. Můžete například zadávat písmena dvojitým klepnutím. Můžete to později změnit v nastavení funkce SandFly &gt; Softwarová klávesnice &gt; Způsob psaní.</string>
-  <string name="basic_other_ways_to_type_text_tts">V aplikaci SandFly se dá psát i jinak. Můžete například zadávat písmena dvojitým klepnutím. Můžete to později změnit v nastavení funkce SandFly. Přejděte v něm na Softwarová klávesnice a pak na Způsob psaní.</string>
+  <string name="other_ways_to_type_text">V aplikaci Access Tech Screen Reader se dá psát i jinak. Můžete například zadávat písmena dvojitým klepnutím.</string>
+  <string name="basic_other_ways_to_type_text">V aplikaci Access Tech Screen Reader se dá psát i jinak. Můžete například zadávat písmena dvojitým klepnutím. Můžete to později změnit v nastavení funkce Access Tech Screen Reader &gt; Softwarová klávesnice &gt; Způsob psaní.</string>
+  <string name="basic_other_ways_to_type_text_tts">V aplikaci Access Tech Screen Reader se dá psát i jinak. Můžete například zadávat písmena dvojitým klepnutím. Můžete to později změnit v nastavení funkce Access Tech Screen Reader. Přejděte v něm na Softwarová klávesnice a pak na Způsob psaní.</string>
   <string name="change_typing_preference_text">Změnit nastavení psaní</string>
   <string name="moving_cursor_title">Přesunutí kurzoru</string>
   <string name="moving_cursor_text">Když máte aktivované textové pole, můžete přejížděním prstem nahoru a dolů přesouvat kurzor mezi písmeny.\n\nVyzkoušejte si to v textovém poli níže.</string>
-  <string name="edit_box_text">Vítá vás SandFly</string>
+  <string name="edit_box_text">Vítá vás Access Tech Screen Reader</string>
   <string name="selecting_text_title">Výběr textu</string>
   <string name="selecting_text_text">V textovém poli přesuňte kurzor na začátek textu, který chcete vybrat.\n\nSpusťte režim výběru tak, že dvěma prsty dvakrát klepnete na obrazovku a podržíte ji. Potom přesuňte kurzor na konec textu. Znovu dvěma prsty dvakrát klepněte na obrazovku a podržte ji, abyste režim výběru ukončili.\n\nZkuste v textovém poli níže vybrat slovo „Vítá“.</string>
-  <string name="selecting_text_text_pre_r">V textovém poli přesuňte kurzor na začátek textu, který chcete vybrat.\n\nPřejetím prstem dolů a potom doprava otevřete nabídku SandFly. Dvakrát klepněte na akce a pak spusťte režim výběru. Přesuňte kurzor na konec textu.\n\nZnovu otevřete nabídku SandFly a potom dvojitým klepnutím na akce ukončete režim výběru.\n\nZkuste v textovém poli níže vybrat slovo „Vítá“.</string>
+  <string name="selecting_text_text_pre_r">V textovém poli přesuňte kurzor na začátek textu, který chcete vybrat.\n\nPřejetím prstem dolů a potom doprava otevřete nabídku Access Tech Screen Reader. Dvakrát klepněte na akce a pak spusťte režim výběru. Přesuňte kurzor na konec textu.\n\nZnovu otevřete nabídku Access Tech Screen Reader a potom dvojitým klepnutím na akce ukončete režim výběru.\n\nZkuste v textovém poli níže vybrat slovo „Vítá“.</string>
   <string name="copy_cut_paste_title">Kopírování, vyjímání a vkládání</string>
   <string name="copy_text">Až vyberete text, zkopírujte ho dvojitým klepnutím třemi prsty.\n\nZkuste zkopírovat nějaké slovo do textového pole níže.</string>
   <string name="cut_paste_text">Vyjmutí textu: Dvakrát klepněte a podržte obrazovku třemi prsty.\n\nVložení textu: Třikrát klepněte třemi prsty.\n\nZkuste vložit nějaké slovo do textového pole níže.</string>
-  <string name="copy_text_pre_r">Až vyberete text, můžete ho zkopírovat do nabídky SandFly. Přejetím prstem dolů a potom doprava otevřete nabídku SandFly. Dvakrát klepněte na Akce a pak na Kopírovat.\n\nZkuste zkopírovat nějaké slovo do textového pole níže.</string>
-  <string name="cut_paste_text_pre_r">Vyjmutí nebo vložení textu: Otevřete nabídku SandFly a dvakrát klepněte na Akce.\n\nZkuste vložit nějaké slovo do textového pole níže.</string>
+  <string name="copy_text_pre_r">Až vyberete text, můžete ho zkopírovat do nabídky Access Tech Screen Reader. Přejetím prstem dolů a potom doprava otevřete nabídku Access Tech Screen Reader. Dvakrát klepněte na Akce a pak na Kopírovat.\n\nZkuste zkopírovat nějaké slovo do textového pole níže.</string>
+  <string name="cut_paste_text_pre_r">Vyjmutí nebo vložení textu: Otevřete nabídku Access Tech Screen Reader a dvakrát klepněte na Akce.\n\nZkuste vložit nějaké slovo do textového pole níže.</string>
   <string name="edit_box_hint_paste_text">Sem vložte text</string>
   <string name="typo_correction_title">Kontrola pravopisu</string>
   <string name="typo_correction_text">Pomocí kontroly pravopisu můžete kontrolovat pravopis nebo gramatiku v textových polích.\n\nPokud to chcete vyzkoušet, vyberte textové pole níže, které obsahuje pravopisné chyby. Poté přejíždějte třemi prsty doprava, dokud nenajdete možnost Kontrola pravopisu.</string>
@@ -1052,9 +1052,9 @@
   <string name="container_item_subtext_pre_r">Pokud chcete přejít na další kontejner, přejeďte prstem dolů</string>
   <string name="container_item_exit_subtext_pre_r">Pokud tento kontejner chcete opustit, přejeďte prstem dolů</string>
   <string name="voice_commands_title">Hlasové příkazy</string>
-  <string name="voice_commands_text">SandFly můžete rychle ovládat hlasem.\n\nVyslovením příkazu můžete například změnit navigaci, přejít na další nadpis, zkopírovat text a to není zdaleka všechno.\n\nVyzkoušejte si ovládání tak, že přejedete prstem doprava a potom nahoru.</string>
+  <string name="voice_commands_text">Access Tech Screen Reader můžete rychle ovládat hlasem.\n\nVyslovením příkazu můžete například změnit navigaci, přejít na další nadpis, zkopírovat text a to není zdaleka všechno.\n\nVyzkoušejte si ovládání tak, že přejedete prstem doprava a potom nahoru.</string>
   <string name="using_screen_search_title">Použití přímého vyhledávání</string>
-  <string name="using_screen_search_text">Funkce přímého vyhledávání umožňuje vyhledat na obrazovce konkrétní obsah.\n\nPokud to chcete vyzkoušet, klepnutím třemi prsty otevřete nabídku SandFly a v nabídce najděte možnost Přímé vyhledávání. Pokud například chcete na obrazovce najít položky s textem „další“, zadejte toto klíčové slovo.\n\nZkuste teď vyhledáním klíčového slova „další“ najít tlačítko Další.</string>
+  <string name="using_screen_search_text">Funkce přímého vyhledávání umožňuje vyhledat na obrazovce konkrétní obsah.\n\nPokud to chcete vyzkoušet, klepnutím třemi prsty otevřete nabídku Access Tech Screen Reader a v nabídce najděte možnost Přímé vyhledávání. Pokud například chcete na obrazovce najít položky s textem „další“, zadejte toto klíčové slovo.\n\nZkuste teď vyhledáním klíčového slova „další“ najít tlačítko Další.</string>
   <string name="screen_search_navigation_title">Navigace pomocí přímého vyhledávání</string>
   <string name="screen_search_navigation_text">Po výběru výsledku můžete rychle přecházet mezi různými výsledky přímého vyhledávání.\n\nPokud to chcete provést, přejetím třemi prsty doleva nebo doprava použijte ovládání čtení a najděte položku s názvem „přímé vyhledávání“.\n\nTeď to zkusíme. Níže je seznam se třemi tlačítky s textem „akce“. Vyhledejte pomocí přímého vyhledávání text „akce“ a pak mezi tlačítky pomocí přímého vyhledávání přecházejte.</string>
   <string name="screen_search_action_button_1_text">Akce 1</string>
@@ -1075,40 +1075,40 @@
   <string name="lookout_text">Aplikace Lookout umožňuje získat pomocí fotoaparátu podrobnosti o objektech, obrázcích a textu v okolí.  Můžete ji použít ke čtení značek, třídění pošty a mnoha dalším věcem.</string>
   <string name="lookout_tips">Lookout má několik režimů podle toho, co potřebujete udělat. Pokud například chcete naskenovat stránku textu, vyberte režim dokumentů.</string>
   <string name="checking_notifications_title">Kontrola oznámení</string>
-  <string name="checking_notifications_text_head">SandFly vám bude ohlašovat, že máte nové oznámení.</string>
+  <string name="checking_notifications_text_head">Access Tech Screen Reader vám bude ohlašovat, že máte nové oznámení.</string>
   <string name="checking_notifications_step_one">Nejdřív oznámení otevřete přejetím čtyřmi prsty dolů.</string>
   <string name="checking_notifications_step_two">Potom se v oznámení můžete pohybovat přejížděním doleva nebo doprava.</string>
   <string name="checking_notifications_text_tail">Aplikace, u kterých jsou oznámení zapnutá, zobrazíte v Nastavení &gt; Oznámení.</string>
   <string name="checking_notifications_text_tail_tts">Aplikace, u kterých jsou oznámení zapnutá, zobrazíte v Nastavení v sekci Oznámení.</string>
   <string name="checking_notifications_tips">Pokud chcete zkontrolovat historii oznámení, přejeďte dvěma prsty po obrazovce shora dolů</string>
   <string name="image_description_playground_title">Zkuste si nechat popsat obrázky</string>
-  <string name="image_description_playground_content_one">Když je vybrán obrázek, otevřete nabídku SandFly a vyberte Popsat obrázek.\n\nNíže je fotka. Zkuste k ní získat popis.</string>
-  <string name="image_description_playground_content_two">Nastavení popisů obrázků můžete kdykoli změnit v nastavení funkce SandFly &gt; Popisy obrázků a obrazovky.</string>
-  <string name="image_description_playground_content_two_tts">Nastavení popisů obrázků můžete kdykoli změnit v nastavení funkce SandFly a pak Popisy obrázků a obrazovky.</string>
-  <string name="image_description_sample_image_content_description">Ukázkový obrázek. Klepnutím třemi prsty otevřete nabídku SandFly, vyberte Popsat obrázek a poslechněte si popis.</string>
+  <string name="image_description_playground_content_one">Když je vybrán obrázek, otevřete nabídku Access Tech Screen Reader a vyberte Popsat obrázek.\n\nNíže je fotka. Zkuste k ní získat popis.</string>
+  <string name="image_description_playground_content_two">Nastavení popisů obrázků můžete kdykoli změnit v nastavení funkce Access Tech Screen Reader &gt; Popisy obrázků a obrazovky.</string>
+  <string name="image_description_playground_content_two_tts">Nastavení popisů obrázků můžete kdykoli změnit v nastavení funkce Access Tech Screen Reader a pak Popisy obrázků a obrazovky.</string>
+  <string name="image_description_sample_image_content_description">Ukázkový obrázek. Klepnutím třemi prsty otevřete nabídku Access Tech Screen Reader, vyberte Popsat obrázek a poslechněte si popis.</string>
   <string name="practice_gestures_title">Procvičování gest</string>
   <string name="practice_keyboard_gestures_title">Procvičte si klávesové zkratky</string>
   <string name="pref_gesture_set_key_title">Sada gest</string>
-  <string name="practice_gestures_text">Na této obrazovce vyzkoušejte libovolné gesto SandFly, abyste slyšeli, co gesto udělá.\n\nKlepněte na obrazovku dvěma prsty. Procvičujte klepnutí jednou, dvakrát nebo třikrát dvěma, třemi nebo čtyřmi prsty.\n\nTaké můžete na obrazovku dvakrát klepnout a podržet ji dvěma, třemi nebo čtyřmi prsty.</string>
-  <string name="practice_gestures_text_pre_r">Na této obrazovce vyzkoušejte libovolné gesto SandFly, abyste slyšeli, co gesto udělá.\n\nVyzkoušejte libovolné gesto, které se skládá ze dvou přejetí prstem do pravého úhlu. Například přejeďte dolů a potom doprava, aniž byste mezitím zvedli prst.</string>
-  <string name="practice_keyboard_gestures_text">Stiskněte klávesu nebo kombinaci kláves na fyzické klávesnici a poslechněte si, co dělá. Oznamování funkcí ukončíte stisknutím kombinace kláves Ctrl + W nebo klávesy Escape.\n\nZde si také můžete procvičit gesta aplikace SandFly.</string>
+  <string name="practice_gestures_text">Na této obrazovce vyzkoušejte libovolné gesto Access Tech Screen Reader, abyste slyšeli, co gesto udělá.\n\nKlepněte na obrazovku dvěma prsty. Procvičujte klepnutí jednou, dvakrát nebo třikrát dvěma, třemi nebo čtyřmi prsty.\n\nTaké můžete na obrazovku dvakrát klepnout a podržet ji dvěma, třemi nebo čtyřmi prsty.</string>
+  <string name="practice_gestures_text_pre_r">Na této obrazovce vyzkoušejte libovolné gesto Access Tech Screen Reader, abyste slyšeli, co gesto udělá.\n\nVyzkoušejte libovolné gesto, které se skládá ze dvou přejetí prstem do pravého úhlu. Například přejeďte dolů a potom doprava, aniž byste mezitím zvedli prst.</string>
+  <string name="practice_keyboard_gestures_text">Stiskněte klávesu nebo kombinaci kláves na fyzické klávesnici a poslechněte si, co dělá. Oznamování funkcí ukončíte stisknutím kombinace kláves Ctrl + W nebo klávesy Escape.\n\nZde si také můžete procvičit gesta aplikace Access Tech Screen Reader.</string>
   <string name="button_1">Tlačítko 1</string>
   <string name="button_2">Tlačítko 2</string>
   <string name="button_3">Tlačítko 3</string>
   <string name="button_4">Tlačítko 4</string>
   <string name="activated_view">Aktivováno %1$s</string>
-  <string name="sandfly_inactive_title">Funkce SandFly je vypnutá</string>
-  <string name="sandfly_inactive_warning_message">Tento výukový program nejlépe funguje se zapnutou funkcí SandFly. Změnu můžete provést v Nastavení.\n\nPokud budete pokračovat s vypnutou funkcí SandFly, některé části výukového programu nemusejí fungovat správně.</string>
+  <string name="sandfly_inactive_title">Funkce Access Tech Screen Reader je vypnutá</string>
+  <string name="sandfly_inactive_warning_message">Tento výukový program nejlépe funguje se zapnutou funkcí Access Tech Screen Reader. Změnu můžete provést v Nastavení.\n\nPokud budete pokračovat s vypnutou funkcí Access Tech Screen Reader, některé části výukového programu nemusejí fungovat správně.</string>
   <string name="do_not_show_again_check_box">Tohle už nezobrazovat</string>
   <string name="sandfly_inactive_warning_positive_button">Přesto pokračovat</string>
   <string name="sandfly_inactive_go_to_settings_button">Přejít do Nastavení</string>
   <string name="sandfly_inactive_stay_in_tutorial_button">Zůstat ve výukovém programu</string>
   <string name="sandfly_inactive_exit_tutorial_button">Ukončit výukový program</string>
   <string name="sandfly_inactive_not_now_button">Teď ne</string>
-  <string name="sandfly_inactive_message_practice_gestures">Pokud si chcete procvičit gesta, nejdřív zapněte funkci SandFly</string>
-  <string name="sandfly_inactive_message_image_description">Pokud chcete zkusit získat popisy obrázků, nejdříve zapněte funkci SandFly</string>
+  <string name="sandfly_inactive_message_practice_gestures">Pokud si chcete procvičit gesta, nejdřív zapněte funkci Access Tech Screen Reader</string>
+  <string name="sandfly_inactive_message_image_description">Pokud chcete zkusit získat popisy obrázků, nejdříve zapněte funkci Access Tech Screen Reader</string>
   <string name="sandfly_inactive_close_tutorial_button">Zavřít výukový program</string>
-  <string name="wear_training_welcome_paragraph">Když je zapnuta funkce SandFly, hlasově oznamuje položku vybranou na obrazovce.\n\nPřejetím doprava přejdete na další položku. Přejetím doleva přejdete na předchozí položku.\n\nTeď přejíždějte vpravo, dokud nenarazíte na další tlačítko.</string>
+  <string name="wear_training_welcome_paragraph">Když je zapnuta funkce Access Tech Screen Reader, hlasově oznamuje položku vybranou na obrazovce.\n\nPřejetím doprava přejdete na další položku. Přejetím doleva přejdete na předchozí položku.\n\nTeď přejíždějte vpravo, dokud nenarazíte na další tlačítko.</string>
   <string name="wear_training_scroll_text" tools:ignore="PluralsCandidate">Přejeďte %1$d prsty nahoru nebo dolů</string>
   <string name="wear_training_go_back_title">Návrat zpět</string>
   <string name="wear_training_go_back_text" tools:ignore="PluralsCandidate">Když se budete chtít vrátit zpět, přejeďte %1$d prsty doprava od okraje obrazovky.</string>
@@ -1118,7 +1118,7 @@
   <string name="wear_training_volume_up_text">Přejeďte prstem doprava a pak nahoru</string>
   <string name="wear_training_volume_down_title">Snížení hlasitosti</string>
   <string name="wear_training_volume_down_text">Přejeďte prstem doprava a pak dolů</string>
-  <string name="wear_training_open_sandfly_menu_title">Otevření nabídky SandFly</string>
+  <string name="wear_training_open_sandfly_menu_title">Otevření nabídky Access Tech Screen Reader</string>
   <string name="wear_training_open_sandfly_menu_text">Pokud chcete otevřít nastavení a ovládací prvky, které se často používají, přejeďte dolů a doprava</string>
   <string name="wear_training_typing_title">Psaní</string>
   <string name="wear_training_typing_text1">Pokud chcete psát, pohybujte prstem po klávesnici. Až uslyšíte písmeno, které chcete napsat, prst zvedněte.</string>
@@ -1127,8 +1127,8 @@
   <string name="wear_training_typing_text4">Pokud se chcete klávesnici zavřít a přestat psát, přejeďte dvěma prsty z levého okraje obrazovky.</string>
   <string name="wear_training_typing_text5">Vyzkoušejte si to níže.</string>
   <string name="wear_training_typing_practice_button_content_description">Psaní na klávesnici</string>
-  <string name="wear_training_end_tutorial_title">Jste připraveni začít používat SandFly</string>
-  <string name="wear_new_feature_page_title">Vítá vás aktualizovaná aplikace SandFly</string>
+  <string name="wear_training_end_tutorial_title">Jste připraveni začít používat Access Tech Screen Reader</string>
+  <string name="wear_new_feature_page_title">Vítá vás aktualizovaná aplikace Access Tech Screen Reader</string>
   <string name="wear_new_feature_page_content">Opravili jsme některé chyby a změnili způsob pohybu zaměření</string>
   <string name="wear_new_feature_page_button_content_description">Dokončit</string>
   <string name="watch_remote_intent_success_confirmation_text">Otevřeno v telefonu</string>
@@ -1213,7 +1213,7 @@
   <string name="confirm_download_all_image_captioning_message">Když v podporovaných aplikacích vyberete obrázek nebo ikonu, uslyšíte krátký popis</string>
   <string name="confirm_download_checkbox_text">Tuto zprávu příště nezobrazovat</string>
   <string name="confirm_download_positive_button_text">Stáhnout</string>
-  <string name="confirm_download_negative_button_hint">SandFly ještě dokáže popisovat text v obrázcích</string>
+  <string name="confirm_download_negative_button_hint">Access Tech Screen Reader ještě dokáže popisovat text v obrázcích</string>
   <string name="downloading_icon_detection_hint">Stahování automatických popisů ikon</string>
   <string name="download_icon_detection_successful_hint">Popis ikon byl stažen</string>
   <string name="download_icon_detection_failed_hint">Nelze stáhnout automatické popisy ikon</string>
@@ -1235,14 +1235,14 @@
   <string name="delete_icon_detection_dialog_title">Smazat automatické popisy ikon?</string>
   <string name="delete_image_description_dialog_title">Smazat automatické popisy obrázků?</string>
   <string name="delete_all_image_captioning_dialog_title">Smazat automatické popisy obrázků a ikon?</string>
-  <string name="delete_dialog_message">Pokud budete chtít získat popisy později, můžete si tuto funkci stáhnout z nastavení funkce SandFly</string>
-  <string name="delete_all_dialog_message">Tímhle smažete automatické popisy ikon i obrázků.\n\nPokud budete chtít získat popisy později, můžete si tyto funkce stáhnout z nastavení funkce SandFly.</string>
+  <string name="delete_dialog_message">Pokud budete chtít získat popisy později, můžete si tuto funkci stáhnout z nastavení funkce Access Tech Screen Reader</string>
+  <string name="delete_all_dialog_message">Tímhle smažete automatické popisy ikon i obrázků.\n\nPokud budete chtít získat popisy později, můžete si tyto funkce stáhnout z nastavení funkce Access Tech Screen Reader.</string>
   <string name="delete_dialog_positive_button_text">Smazat</string>
   <string name="delete_dialog_negative_button_text">Zrušit</string>
   <string name="delete_icon_description_hint">Automatické popisy ikon byly smazány</string>
   <string name="delete_image_description_hint">Automatické popisy obrázků byly smazány</string>
   <string name="delete_all_image_captioning_hint">Automatické popisy obrázků a ikon byly smazány</string>
-  <string name="gemini_enable_dialog_title">Použití Gemini v aplikaci SandFly</string>
+  <string name="gemini_enable_dialog_title">Použití Gemini v aplikaci Access Tech Screen Reader</string>
   <string name="gemini_disable_dialog_message">Porozumění obrazovce s Gemini</string>
   <string name="disable_gemini_dialog_subtext">Zapnutím aktivujete porozumění obrazovce s Gemini</string>
   <string name="gemini_error_message">Něco se pokazilo. Zkuste to znovu.</string>
@@ -1302,9 +1302,9 @@
   <string name="browse_mode_off_hint">Režim procházení je vypnutý</string>
   <string name="browse_mode_double_trigger_modifier">%1$s %1$s</string>
   <string name="title_smart_browse_mode">Chytrý režim procházení</string>
-  <string name="summary_smart_browse_mode">Automaticky zapíná nebo vypíná režim procházení podle položky, na které se nacházíte. Výběr pro zadávání se tak synchronizuje s výběrem pro SandFly.</string>
+  <string name="summary_smart_browse_mode">Automaticky zapíná nebo vypíná režim procházení podle položky, na které se nacházíte. Výběr pro zadávání se tak synchronizuje s výběrem pro Access Tech Screen Reader.</string>
   <string name="typing_echo_change_visual_feedback">Odezva psaní pro fyzickou klávesnici: %1$s</string>
-  <string name="sandfly_turn_off_title">Vypnout funkci SandFly?</string>
+  <string name="sandfly_turn_off_title">Vypnout funkci Access Tech Screen Reader?</string>
   <string name="sandfly_turn_off_button">Vypnout</string>
   <string name="sandfly_keep_on_button">Ponechat zapnuté</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
@@ -1319,7 +1319,7 @@
     <string name="action_copy_command">Kopírovat příkaz</string>
     <string name="command_copied">Příkaz zkopírován</string>
     <string name="emoji_speech_state">Emoji: <xliff:g example="Read by SandFly" id="state">%1$s</xliff:g></string>
-    <string name="title_pref_notification_list">Používat seznam oznámení SandFly</string>
+    <string name="title_pref_notification_list">Používat seznam oznámení Access Tech Screen Reader</string>
     <string name="title_pref_notification_parts">Podrobnosti oznámení</string>
     <string name="notification_part_title">Název</string>
     <string name="notification_part_text">Text</string>
@@ -1367,12 +1367,12 @@
     <string name="value_type_confirmation_keyboard_without_gestures">Klepnutím na libovolnou klávesu nebo zvednutím prstu z ní ji napište, bez gest na klávesnici</string>
     <string name="value_type_confirmation_keyboard_direct_touch">Klepnutím na libovolnou klávesu nebo zvednutím prstu z ní ji napište, bez prozkoumání dotykem na klávesnici</string>
     <string name="title_pref_fix_stuck_touch_exploration">Opravovat zaseknuté prozkoumání dotykem</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Bez oprávnění DUMP může SandFly pouze oznámit, že se prozkoumání dotykem mohlo zaseknout. Aby ho SandFly mohl opravit, spusťte: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Bez oprávnění DUMP může Access Tech Screen Reader pouze oznámit, že se prozkoumání dotykem mohlo zaseknout. Aby ho Access Tech Screen Reader mohl opravit, spusťte: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Opravuje se prozkoumání dotykem</string>
     <string name="stuck_touch_exploration_fixed">Prozkoumání dotykem opraveno</string>
     <string name="stuck_touch_exploration_not_fixed">Prozkoumání dotykem je stále zaseknuté. Pro opravu restartujte telefon.</string>
     <string name="stuck_touch_exploration_restart">Prozkoumání dotykem se možná zaseklo. Pro opravu restartujte telefon.</string>
-    <string name="stuck_touch_exploration_grant_dump">Prozkoumání dotykem se možná zaseklo. Pro opravu restartujte telefon, nebo udělte SandFly oprávnění DUMP pomocí ADB, aby ho SandFly mohl opravit.</string>
+    <string name="stuck_touch_exploration_grant_dump">Prozkoumání dotykem se možná zaseklo. Pro opravu restartujte telefon, nebo udělte Access Tech Screen Reader oprávnění DUMP pomocí ADB, aby ho Access Tech Screen Reader mohl opravit.</string>
     <string name="title_pref_window_names">Názvy oken</string>
     <string name="window_names_always">Vždy</string>
     <string name="window_names_until_first_item">Vždy, přeruší první položka</string>
@@ -1399,11 +1399,11 @@
         <item>@string/speech_stream_call</item>
     </string-array>
     <string name="title_pref_play_installer">Zobrazovat jako nainstalováno z Google Play</string>
-    <string name="summary_pref_play_installer">Sděluje ostatním aplikacím, že SandFly byl nainstalován z Google Play. Některé aplikace, například některé bankovní aplikace, vypínají služby usnadnění přístupu nainstalované z jiného zdroje. Vyžaduje Shizuku a mění pouze to, co se aplikace dozví o zdroji instalace SandFly.</string>
-    <string name="summary_pref_play_installer_pending">Zapnuto, ale Google Play ještě není zaznamenáno jako instalační program. SandFly nastaví, když je k dispozici Shizuku.</string>
+    <string name="summary_pref_play_installer">Sděluje ostatním aplikacím, že Access Tech Screen Reader byl nainstalován z Google Play. Některé aplikace, například některé bankovní aplikace, vypínají služby usnadnění přístupu nainstalované z jiného zdroje. Vyžaduje Shizuku a mění pouze to, co se aplikace dozví o zdroji instalace Access Tech Screen Reader.</string>
+    <string name="summary_pref_play_installer_pending">Zapnuto, ale Google Play ještě není zaznamenáno jako instalační program. Access Tech Screen Reader nastaví, když je k dispozici Shizuku.</string>
     <string name="notification_list_show_all">Zobrazit vše</string>
     <string name="notification_list_show_less">Zobrazit méně</string>
-    <string name="title_pref_quick_settings">Používat rychlé nastavení SandFly</string>
+    <string name="title_pref_quick_settings">Používat rychlé nastavení Access Tech Screen Reader</string>
     <string name="title_pref_quick_settings_items">Panel rychlého nastavení</string>
     <string name="quick_settings_title">Rychlé nastavení</string>
     <string name="quick_settings_wifi">Wi-Fi</string>
@@ -1512,7 +1512,7 @@
     <string name="handwriting_download_failed">Rozpoznávání rukopisu se nepodařilo stáhnout. Zkontrolujte připojení k internetu.</string>
     <string name="handwriting_unsupported_language">Rozpoznávání rukopisu není v tomto jazyce k dispozici</string>
     <string name="title_pref_handwriting_keyboard">Klávesnice pro psaní rukou</string>
-    <string name="summary_pref_handwriting_keyboard">Zapněte ruční psaní SandFly v nastavení klávesnice Android</string>
+    <string name="summary_pref_handwriting_keyboard">Zapněte ruční psaní Access Tech Screen Reader v nastavení klávesnice Android</string>
     <string name="title_pref_handwriting_wait">Čekání po napsání</string>
     <string name="value_handwriting_wait_200">0,2 sekundy</string>
     <string name="value_handwriting_wait_300">0,3 sekundy</string>
@@ -1521,7 +1521,7 @@
     <string name="value_handwriting_wait_600">0,6 sekundy</string>
     <string name="value_handwriting_wait_800">0,8 sekundy</string>
     <string name="value_handwriting_wait_1000">1 sekunda</string>
-    <string name="handwriting_keyboard_name">SandFly rukopis</string>
+    <string name="handwriting_keyboard_name">Access Tech Screen Reader rukopis</string>
     <string name="handwriting_space">Mezerník</string>
     <string name="handwriting_new_line">Nový řádek</string>
     <string name="handwriting_tutorial_intro">Výukový program klávesnice pro psaní rukou. Pište jedním prstem kdekoli na obrazovce. Napsaný text se zadá, když se na chvíli zastavíte. Výukový program ukončíte přejetím třemi prsty dolů.</string>
@@ -1610,7 +1610,7 @@
     <string name="settings_export_done">Nastavení byla exportována. Klíče API nejsou zahrnuty</string>
     <string name="settings_export_failed">Nastavení se nepodařilo exportovat</string>
     <string name="settings_import_done">Nastavení byla importována</string>
-    <string name="settings_import_failed">Tento soubor není soubor nastavení SandFly nebo Backtalk nebo jej nelze přečíst</string>
+    <string name="settings_import_failed">Tento soubor není soubor nastavení Access Tech Screen Reader nebo Backtalk nebo jej nelze přečíst</string>
     <string name="arrow_key_nav_assign_instruction">Stiskněte klávesu nebo dvě klávesy současně, s modifikátory nebo bez nich. Backspace vymaže, Ctrl + Backspace obnoví výchozí, Enter uloží a Escape zruší.</string>
     <string name="arrow_key_nav_off">Navigace šipkami vypnuta</string>
     <string name="arrow_key_nav_on">Navigace šipkami zapnuta</string>
@@ -1636,13 +1636,13 @@
     <string name="sound_mode_needs_access">Pro zapnutí nebo vypnutí ztlumení povolte přístup k režimu Nerušit.</string>
     <string name="title_pref_dictation_auto_stop">Automatické zastavení po tichu</string>
     <string name="dictation_ai_same">Stejná jako v části „Služby AI“</string>
-    <string name="navigation_settings_link">Nastavení funkce SandFly > Navigace</string>
-    <string name="navigation_settings_link_tts">Nastavení funkce SandFly a pak Navigace</string>
+    <string name="navigation_settings_link">Nastavení funkce Access Tech Screen Reader > Navigace</string>
+    <string name="navigation_settings_link_tts">Nastavení funkce Access Tech Screen Reader a pak Navigace</string>
     <string name="shortcut_reserved_for_vibration_watch">Vyhrazeno pro Vibration Watch v části „Gesta“</string>
-    <string name="speech_control_ask_text">Může vyslovovat text hlasem SandFly. Změnit to můžete v části Nastavení, Řeč, Povolit ostatním aplikacím mluvit.</string>
-    <string name="sandfly_exit_watermark_text_no_menu_gesture">Je zapnutá funkce SandFly. Vypnete ji tak, že na pět sekund podržíte na obrazovce dva prsty. Pokud tuto zprávu chcete skrýt, vypněte Nastavení funkce SandFly &gt; Pozastavení a vypnutí &gt; Zobrazit pokyny k vypnutí funkce SandFly.</string>
-    <string name="tutorial_link">Nastavení funkce SandFly &gt; Nápověda a zpětná vazba &gt; Výukový program SandFly</string>
-    <string name="tutorial_link_tts">Nastavení funkce SandFly, pak Nápověda a zpětná vazba a pak Výukový program SandFly</string>
+    <string name="speech_control_ask_text">Může vyslovovat text hlasem Access Tech Screen Reader. Změnit to můžete v části Nastavení, Řeč, Povolit ostatním aplikacím mluvit.</string>
+    <string name="sandfly_exit_watermark_text_no_menu_gesture">Je zapnutá funkce Access Tech Screen Reader. Vypnete ji tak, že na pět sekund podržíte na obrazovce dva prsty. Pokud tuto zprávu chcete skrýt, vypněte Nastavení funkce Access Tech Screen Reader &gt; Pozastavení a vypnutí &gt; Zobrazit pokyny k vypnutí funkce Access Tech Screen Reader.</string>
+    <string name="tutorial_link">Nastavení funkce Access Tech Screen Reader &gt; Nápověda a zpětná vazba &gt; Výukový program Access Tech Screen Reader</string>
+    <string name="tutorial_link_tts">Nastavení funkce Access Tech Screen Reader, pak Nápověda a zpětná vazba a pak Výukový program Access Tech Screen Reader</string>
   <string name="shortcut_add_to_clipboard">Přidat do schránky</string>
   <string name="title_clipboard_history">Historie schránky</string>
   <string name="clipboard_history_empty">Nic nezkopírováno</string>
@@ -1669,10 +1669,10 @@
   <string name="keycombo_delete_keymap_title">Smazat <xliff:g id="keymap_name" example="Custom">%1$s</xliff:g>?</string>
   <string name="keycombo_delete_keymap_button">Smazat</string>
   <string name="keycombo_assign_dialog_custom_keymap_instruction">Stiskněte klávesy nové zkratky.</string>
-    <string name="title_pref_sandfly_wallpaper">Použít SandFly jako tapetu</string>
-    <string name="summary_pref_sandfly_wallpaper_set">SandFly je nastaven jako tapeta</string>
+    <string name="title_pref_sandfly_wallpaper">Použít Access Tech Screen Reader jako tapetu</string>
+    <string name="summary_pref_sandfly_wallpaper_set">Access Tech Screen Reader je nastaven jako tapeta</string>
     <string name="title_pref_wallpaper_image">Obrázek tapety</string>
-    <string name="sandfly_wallpaper_description">Udržuje SandFly spuštěný v telefonech, jejichž spořiče baterie zastavují aplikace na pozadí.</string>
+    <string name="sandfly_wallpaper_description">Udržuje Access Tech Screen Reader spuštěný v telefonech, jejichž spořiče baterie zastavují aplikace na pozadí.</string>
     <string name="wallpaper_image_set">Obrázek tapety nastaven</string>
     <string name="wallpaper_image_failed">Tento obrázek nelze použít</string>
     <string name="title_pref_swipe_hold_time">Čas podržení po přejetí</string>
@@ -1778,10 +1778,10 @@
     <string name="title_pref_announce_full_charge">Oznamovat úplné nabití</string>
     <string name="battery_fully_charged">Baterie je plně nabitá</string>
     <string name="speech_control_locked_app"><xliff:g id="app" example="Tasker">%1$s</xliff:g>, když je zařízení uzamčeno</string>
-    <string name="speech_control_ask_locked_title">Povolit aplikaci <xliff:g id="app" example="Tasker">%1$s</xliff:g> mluvit prostřednictvím SandFly, když je zařízení uzamčeno?</string>
-    <string name="speech_control_ask_locked_text">Může vyslovovat text hlasem SandFly, když je zařízení uzamčeno. Povolení vyžaduje odemčené zařízení. Změnit to můžete v části Nastavení, Řeč, Povolit ostatním aplikacím mluvit.</string>
-    <string name="permission_speak_when_locked_label">mluvit prostřednictvím SandFly, když je zařízení uzamčeno</string>
-    <string name="permission_speak_when_locked_description">Umožňuje aplikaci požádat o vyslovování textu hlasem SandFly, když je zařízení uzamčeno. SandFly vás předtím požádá o svolení zvlášť.</string>
+    <string name="speech_control_ask_locked_title">Povolit aplikaci <xliff:g id="app" example="Tasker">%1$s</xliff:g> mluvit prostřednictvím Access Tech Screen Reader, když je zařízení uzamčeno?</string>
+    <string name="speech_control_ask_locked_text">Může vyslovovat text hlasem Access Tech Screen Reader, když je zařízení uzamčeno. Povolení vyžaduje odemčené zařízení. Změnit to můžete v části Nastavení, Řeč, Povolit ostatním aplikacím mluvit.</string>
+    <string name="permission_speak_when_locked_label">mluvit prostřednictvím Access Tech Screen Reader, když je zařízení uzamčeno</string>
+    <string name="permission_speak_when_locked_description">Umožňuje aplikaci požádat o vyslovování textu hlasem Access Tech Screen Reader, když je zařízení uzamčeno. Access Tech Screen Reader vás předtím požádá o svolení zvlášť.</string>
     <string name="title_pref_category_back_tap">Klepnutí na zadní stranu</string>
     <string name="title_pref_keep_speech_off_casts">Při odesílání obrazovky ponechat řeč v telefonu</string>
     <string name="title_pref_app_shortcuts">Zkratky aplikací</string>
@@ -1845,7 +1845,7 @@
     <string name="pref_speak_grid_positions_title">Hlásit informace o mřížkách a tabulkách</string>
     <string name="pref_speak_role_without_pause_title">Hlásit typ položky bez pauzy</string>
     <string name="title_pref_speak_actions_available">Hlásit „Akce k dispozici“</string>
-    <string name="title_pref_overview">Používat přehled SandFly</string>
+    <string name="title_pref_overview">Používat přehled Access Tech Screen Reader</string>
     <string name="title_pref_overview_newest_last">Nejnovější aplikace dole</string>
     <string name="title_pref_overview_columns">Sloupce</string>
     <string name="overview_title">Přehled</string>
@@ -1918,7 +1918,7 @@
     <string name="title_pref_phonetic_letters_review">Číst písmena foneticky při procházení</string>
     <string name="title_pref_phonetic_letters_typing">Číst písmena foneticky při psaní</string>
     <string name="overview_shizuku_not_running">Shizuku neběží</string>
-    <string name="overview_shizuku_not_allowed">Shizuku nepovoluje SandFly</string>
+    <string name="overview_shizuku_not_allowed">Shizuku nepovoluje Access Tech Screen Reader</string>
     <string name="stream_volume_needs_access">Pro změnu této hlasitosti povolte přístup k režimu Nerušit.</string>
     <string name="corner_gestures_title">Rohy</string>
     <string name="shortcut_move_to_item_below">Přejít na položku níže</string>
@@ -1982,7 +1982,7 @@
     <item>@string/text_entity_phone</item>
     <item>@string/text_entity_code</item>
   </string-array>
-    <string name="value_keep_models_until_stopped">Do ukončení SandFly</string>
+    <string name="value_keep_models_until_stopped">Do ukončení Access Tech Screen Reader</string>
     <string name="title_pref_model_download_server">Server pro stahování modelů</string>
     <string name="title_pref_settings_profiles">Profily nastavení</string>
     <string name="title_pref_new_settings_profile">Nový profil nastavení</string>
@@ -2064,8 +2064,8 @@
     <string name="screen_on_low_battery_20" formatted="false">Pod 20 %</string>
     <string name="screen_on_low_battery_30" formatted="false">Pod 30 %</string>
     <string name="screen_on_low_battery_50" formatted="false">Pod 50 %</string>
-    <string name="permission_direct_touch_label">vybrat, kde SandFly aplikaci poskytne přímý dotyk</string>
-    <string name="permission_direct_touch_description">Umožní aplikaci zapnout nebo vypnout přímý dotyk SandFly pro části své obrazovky, když je v popředí. Přímý dotyk pro aplikaci můžete vypnout v nastavení SandFly.</string>
+    <string name="permission_direct_touch_label">vybrat, kde Access Tech Screen Reader aplikaci poskytne přímý dotyk</string>
+    <string name="permission_direct_touch_description">Umožní aplikaci zapnout nebo vypnout přímý dotyk Access Tech Screen Reader pro části své obrazovky, když je v popředí. Přímý dotyk pro aplikaci můžete vypnout v nastavení Access Tech Screen Reader.</string>
     <string name="punctuation_none">Žádné</string>
     <string name="title_pref_punctuation_none_keep_meaning">Vyslovovat symboly, které mění význam</string>
     <string name="title_pref_version_history">Historie verzí</string>
@@ -2558,7 +2558,7 @@
     <string name="title_pref_wrap_around_reading_controls">Přecházet přes okraj v ovládání čtení</string>
     <string name="title_pref_leave_system_bars">Přecházet ze stavového a navigačního řádku do jiných oken</string>
     <string name="title_pref_volume_change_silent_while_speaking">Měnit hlasitost řeči během řeči bez oznámení</string>
-    <string name="title_pref_volume_keys_take_all">SandFly zpracovává každé stisknutí tlačítek hlasitosti</string>
+    <string name="title_pref_volume_keys_take_all">Access Tech Screen Reader zpracovává každé stisknutí tlačítek hlasitosti</string>
     <string name="title_pref_volume_keys_hide_panel">Skrýt panel hlasitosti</string>
     <string name="title_pref_volume_keys_screen_off">Zkratky tlačítek hlasitosti při vypnuté obrazovce</string>
     <string name="title_pref_volume_up_press">Stisknutí tlačítka zvýšení hlasitosti</string>
@@ -2633,7 +2633,7 @@
     <string name="touch_hold_unavailable">Není k dispozici</string>
     <string name="touch_hold_no_focus">Žádná položka nemá fokus</string>
     <string name="title_pref_speak_password_characters">Vyslovovat znaky hesla</string>
-    <string name="summary_pref_speak_password_characters">S klávesnicí SandFly vyslovuje v polích hesla napsané, smazané a kurzorem přejeté znaky</string>
+    <string name="summary_pref_speak_password_characters">S klávesnicí Access Tech Screen Reader vyslovuje v polích hesla napsané, smazané a kurzorem přejeté znaky</string>
     <string name="shortcut_spell_password_field">Hláskovat pole hesla</string>
     <string name="sandfly_keyboard_password_character"><xliff:g id="position" example="2">%1$d</xliff:g> <xliff:g id="character" example="capital B">%2$s</xliff:g></string>
     <string name="sandfly_keyboard_not_password_field">Toto není pole hesla</string>
@@ -2708,7 +2708,7 @@
     <string name="announce_caller_once">Jednou</string>
     <string name="announce_caller_repeat">Opakovat během vyzvánění</string>
     <string name="title_pref_command_feedback_voice">Hlas pro odezvu příkazů a úpravy textu</string>
-    <string name="title_pref_command_feedback_over_speech">Číst odezvu příkazů přes řeč SandFly</string>
+    <string name="title_pref_command_feedback_over_speech">Číst odezvu příkazů přes řeč Access Tech Screen Reader</string>
     <string name="title_pref_item_types_spoken">Čtené typy položek</string>
     <string name="item_type_link">Odkaz</string>
     <string name="item_type_tab">Karta</string>
@@ -2812,7 +2812,7 @@
     <string name="title_pref_voice_phrases_not_understood">Ukládat nerozpoznané fráze</string>
     <string name="voice_phrases_not_understood_listed">Přidáno do seznamu Nerozpoznané fráze.</string>
     <string name="title_pref_popup_voice">Hlas pro vyskakovací zprávy</string>
-    <string name="title_pref_popup_over_speech">Číst vyskakovací zprávy přes řeč SandFly</string>
+    <string name="title_pref_popup_over_speech">Číst vyskakovací zprávy přes řeč Access Tech Screen Reader</string>
     <string name="title_pref_popup_queue">Řadit vyskakovací zprávy do fronty</string>
     <string name="announce_caller_twice">Dvakrát</string>
     <string name="announce_caller_three_times">Třikrát</string>
@@ -2835,7 +2835,7 @@
     <string name="title_pref_edge_menu_bottom_switch">Používat dolní okraj jako nabídku</string>
     <string name="edge_submenu_on_top_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, horní okraj</string>
     <string name="edge_submenu_on_bottom_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, dolní okraj</string>
-    <string name="summary_pref_play_installer_not_recorded">Zapnuto, ale Android nezaznamenal Google Play jako instalační program, když se SandFly přeinstaloval přes Shizuku.</string>
+    <string name="summary_pref_play_installer_not_recorded">Zapnuto, ale Android nezaznamenal Google Play jako instalační program, když se Access Tech Screen Reader přeinstaloval přes Shizuku.</string>
     <string name="title_add_last_spoken_phrase_to_clipboard">Přidat poslední vyslovenou frázi do schránky</string>
     <string name="shortcut_copy_to_start_of_document">Kopírovat po začátek dokumentu</string>
     <string name="shortcut_copy_to_end_of_document">Kopírovat po konec dokumentu</string>
@@ -2894,7 +2894,7 @@
   <string name="shortcut_zoom_in">Přiblížit</string>
   <string name="shortcut_zoom_out">Oddálit</string>
   <string name="title_pref_reset_speech_settings">Obnovit nastavení řeči</string>
-  <string name="message_reset_speech_settings" formatted="false">Tím se rychlost, výška a hlasitost řeči nastaví na 100 % a používaný hlas na „Výchozí nastavení SandFly“.</string>
+  <string name="message_reset_speech_settings" formatted="false">Tím se rychlost, výška a hlasitost řeči nastaví na 100 % a používaný hlas na „Výchozí nastavení Access Tech Screen Reader“.</string>
   <string name="speech_settings_reset">Nastavení řeči bylo obnoveno</string>
   <string name="title_pref_keyboard_echo_voice">Hlas pro ozvěnu klávesnice</string>
   <string name="title_pref_double_tap_after_swipe">Dvojité klepnutí po přejetí</string>
@@ -2953,11 +2953,11 @@
     <string name="command_perform_gesture_timeout">Žádné gesto během <xliff:g id="seconds" example="10">%1$d</xliff:g> s</string>
     <string name="script_builder_recording_started">Nahrávání. Stiskněte položku, pak každou další položku, například položky nabídky, a potom otevřete oznámení Nahrávání akce.</string>
     <string name="script_builder_recording_unnamed">Stisknutí položek bez ID nebo štítku nebyla nahrána.</string>
-    <string name="hide_screen_turned_off_after_stop">Skrýt obrazovku je vypnuto. SandFly byl vypnut hned po skrytí obrazovky.</string>
+    <string name="hide_screen_turned_off_after_stop">Skrýt obrazovku je vypnuto. Access Tech Screen Reader byl vypnut hned po skrytí obrazovky.</string>
     <string name="title_pref_window_names_on_app_change">Názvy oken jen při změně aplikace</string>
     <string name="directory_rights_message">Nahrávejte jen obsah, který máte právo šířit: obsah, který jste vytvořili, nebo který smíte sdílet. Platí to pro vše, co nahráváte, například kód a zvuky.</string>
     <string name="directory_rights_agree">Souhlasit a nahrát</string>
-    <string name="directory_version_removed">Verzi <xliff:g id="version" example="1.2">%1$s</xliff:g> odstranil SandFly: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
+    <string name="directory_version_removed">Verzi <xliff:g id="version" example="1.2">%1$s</xliff:g> odstranil Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Braillský vstup</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Stisky braillských kláves</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Braillské klávesy</string>
@@ -2995,7 +2995,7 @@
     <string name="directory_no_reviews">Žádné recenze</string>
     <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
     <string name="directory_review_edited">upraveno <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Odstraněno službou SandFly: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
+    <string name="directory_review_removed_reason">Odstraněno službou Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_reason">Důvod: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_yours">Vaše recenze</string>
     <string name="directory_review_write">Napsat recenzi</string>
@@ -3013,7 +3013,7 @@
     <string name="directory_respond">Odpovědět</string>
     <string name="directory_review_revisions">Verze recenze</string>
     <string name="directory_response_revisions">Verze odpovědi</string>
-    <string name="directory_review_edited_by_sandfly">upraveno službou SandFly</string>
+    <string name="directory_review_edited_by_sandfly">upraveno službou Access Tech Screen Reader</string>
     <string name="directory_review_edit">Upravit recenzi</string>
     <string name="directory_review_delete">Smazat recenzi</string>
     <string name="directory_response_edit">Upravit odpověď</string>
@@ -3024,19 +3024,19 @@
     <string name="directory_notification_unread">Nepřečteno</string>
     <string name="directory_notification_review_new">Nová recenze položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_review_edited">Recenze položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> upravena</string>
-    <string name="directory_notification_review_deleted">SandFly smazal vaši recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">SandFly obnovil vaši recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">SandFly upravil vaši recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">SandFly smazal starší verzi vaší recenze položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_deleted">Access Tech Screen Reader smazal vaši recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_restored">Access Tech Screen Reader obnovil vaši recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_support_edited">Access Tech Screen Reader upravil vaši recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader smazal starší verzi vaší recenze položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_new">Odpověď na vaši recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_edited">Odpověď na vaši recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> upravena</string>
-    <string name="directory_notification_response_deleted">SandFly smazal vaši odpověď na recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">SandFly obnovil vaši odpověď na recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">SandFly upravil vaši odpověď na recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">SandFly smazal starší verzi vaší odpovědi na recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_deleted">Access Tech Screen Reader smazal vaši odpověď na recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_restored">Access Tech Screen Reader obnovil vaši odpověď na recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_support_edited">Access Tech Screen Reader upravil vaši odpověď na recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader smazal starší verzi vaší odpovědi na recenzi položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_review_error_own">Vlastní nahrané položky nelze recenzovat.</string>
     <string name="directory_review_error_owner">Odpovědět může jen ten, kdo položku nahrál.</string>
-    <string name="directory_review_error_removed">SandFly tento obsah odstranil. Nelze ho změnit.</string>
+    <string name="directory_review_error_removed">Access Tech Screen Reader tento obsah odstranil. Nelze ho změnit.</string>
     <string name="directory_review_error_text">Nejvýše 2000 znaků.</string>
     <string name="directory_review_error_revisions">Příliš mnoho úprav.</string>
     <string name="directory_review_error_not_found">Nenalezeno. Možná bylo smazáno.</string>
@@ -3076,7 +3076,7 @@
     <string name="item_detail_description">Popis</string>
     <string name="shortcut_toggle_explore_by_touch">Zapnout nebo vypnout prozkoumání dotykem</string>
     <string name="explore_by_touch_now_on">Prozkoumání dotykem zapnuto</string>
-    <string name="explore_by_touch_now_off">Prozkoumání dotykem vypnuto. Zapnete ho spuštěním tohoto příkazu klávesou nebo vypnutím a zapnutím SandFly.</string>
+    <string name="explore_by_touch_now_off">Prozkoumání dotykem vypnuto. Zapnete ho spuštěním tohoto příkazu klávesou nebo vypnutím a zapnutím Access Tech Screen Reader.</string>
     <string name="live_recognition_torch">Svítilna</string>
     <string name="shortcut_list_gestures">Seznam gest</string>
     <string name="shortcut_list_app_gestures">Seznam gest v této aplikaci</string>
@@ -3097,11 +3097,11 @@
     <string name="directory_version">Verze <xliff:g id="version" example="2">%1$s</xliff:g></string>
     <string name="directory_installed_version">Verze <xliff:g id="version" example="2">%1$s</xliff:g>, nainstalováno</string>
     <string name="directory_update_available">K dispozici verze <xliff:g id="version" example="3">%1$s</xliff:g>, nainstalována verze <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Tento účet SandFly je zablokován.</string>
-    <string name="account_title">Účet SandFly</string>
+    <string name="account_error_banned">Tento účet Access Tech Screen Reader je zablokován.</string>
+    <string name="account_title">Účet Access Tech Screen Reader</string>
     <string name="account_not_signed_in">Nepřihlášeno</string>
     <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Přihlásit se k účtu SandFly</string>
+    <string name="account_sign_in">Přihlásit se k účtu Access Tech Screen Reader</string>
     <string name="account_sign_in_message">Při každém přihlášení se na tuto adresu odešle kód. Adresa se ostatním nezobrazuje.</string>
     <string name="account_email">E-mailová adresa</string>
     <string name="account_code">Kód</string>
@@ -3116,19 +3116,19 @@
     <string name="account_error_name">Jméno musí mít 2 až 40 znaků.</string>
     <string name="account_error_unavailable">Přihlašovací e-maily teď nelze odeslat. Zkuste to později.</string>
     <string name="account_error_token">Odhlášeno. Přihlaste se znovu.</string>
-    <string name="sandfly_directory">Katalog SandFly</string>
-    <string name="script_from_directory">Z katalogu SandFly.</string>
-    <string name="directory_upload">Nahrát do katalogu SandFly</string>
+    <string name="sandfly_directory">Katalog Access Tech Screen Reader</string>
+    <string name="script_from_directory">Z katalogu Access Tech Screen Reader.</string>
+    <string name="directory_upload">Nahrát do katalogu Access Tech Screen Reader</string>
     <string name="directory_uploading">Nahrávání</string>
     <string name="directory_uploaded">Nahráno: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Nainstalované kopie se na tuto verzi aktualizují automaticky až poté, co ji SandFly podepíše.</string>
-    <string name="directory_theme_needs_version">Položky nahrávané do katalogu SandFly musí mít verzi.</string>
+    <string name="directory_uploaded_script">Nainstalované kopie se na tuto verzi aktualizují automaticky až poté, co ji Access Tech Screen Reader podepíše.</string>
+    <string name="directory_theme_needs_version">Položky nahrávané do katalogu Access Tech Screen Reader musí mít verzi.</string>
     <string name="sound_theme_version">Verze</string>
     <string name="sound_theme_set_version">Nastavit verzi</string>
     <string name="sound_theme_version_value">Verze <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Tento účet nemůže nahrávat do katalogu SandFly.</string>
+    <string name="directory_error_banned">Tento účet nemůže nahrávat do katalogu Access Tech Screen Reader.</string>
     <string name="directory_error_taken">Jiný účet nahrál skript s tímto ID nebo motiv s tímto názvem.</string>
-    <string name="directory_error_removed">SandFly tuto položku z katalogu odstranil.</string>
+    <string name="directory_error_removed">Access Tech Screen Reader tuto položku z katalogu odstranil.</string>
     <string name="directory_error_version">Verze musí být vyšší než <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
     <string name="directory_error_duplicate">Stejné jako <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> v katalogu.</string>
     <string name="directory_error_large">Soubor je příliš velký.</string>
@@ -3144,13 +3144,13 @@
     <string name="directory_install">Instalovat</string>
     <string name="directory_report">Nahlásit</string>
     <string name="directory_report_title">Nahlásit <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Odešle se vývojáři SandFly.</string>
+    <string name="directory_report_message">Odešle se vývojáři Access Tech Screen Reader.</string>
     <string name="directory_report_reason">Důvod</string>
     <string name="directory_reported">Hlášení odesláno</string>
     <string name="directory_no_uploads">Žádné nahrané položky</string>
     <string name="directory_kind_script">Skript</string>
     <string name="directory_kind_theme">Zvukový motiv</string>
-    <string name="directory_removed_by_sandfly">Odstraněno službou SandFly</string>
+    <string name="directory_removed_by_sandfly">Odstraněno službou Access Tech Screen Reader</string>
     <plurals name="directory_downloads">
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> stažení</item>
         <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> stažení</item>
@@ -3158,7 +3158,7 @@
         <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> stažení</item>
     </plurals>
     <string name="directory_delete_title">Smazat <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Položka se odstraní z katalogu SandFly. Nainstalované kopie zůstanou.</string>
+    <string name="directory_delete_message">Položka se odstraní z katalogu Access Tech Screen Reader. Nainstalované kopie zůstanou.</string>
     <string name="directory_delete">Smazat</string>
     <string name="sound_themes_updates_category">Aktualizace</string>
     <string name="sound_themes_auto_update">Automaticky aktualizovat zvukové motivy</string>
@@ -3171,12 +3171,12 @@
     <string name="sound_themes_up_to_date">Všechny zvukové motivy jsou aktuální</string>
     <string name="title_pref_resume_volume_key">Stisk tlačítka hlasitosti pro obnovení</string>
     <string name="value_resume_volume_key_none">Žádný</string>
-    <string name="message_resume_keyguard_key">Pro obnovení klepněte na oznámení SandFly je pozastaven, stiskněte <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> nebo telefon zamkněte a probuďte, aby se zobrazila obrazovka uzamčení.</string>
-    <string name="message_resume_screen_on_key">Pro obnovení klepněte na oznámení SandFly je pozastaven, stiskněte <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> nebo obrazovku vypněte a znovu zapněte.</string>
-    <string name="message_resume_manual_key">Pro obnovení klepněte na oznámení SandFly je pozastaven nebo stiskněte <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
-    <string name="message_resume_keyguard_no_key">Pro obnovení klepněte na oznámení SandFly je pozastaven nebo telefon zamkněte a probuďte, aby se zobrazila obrazovka uzamčení.</string>
-    <string name="message_resume_screen_on_no_key">Pro obnovení klepněte na oznámení SandFly je pozastaven nebo obrazovku vypněte a znovu zapněte.</string>
-    <string name="message_resume_manual_no_key">Pro obnovení klepněte na oznámení SandFly je pozastaven.</string>
+    <string name="message_resume_keyguard_key">Pro obnovení klepněte na oznámení Access Tech Screen Reader je pozastaven, stiskněte <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> nebo telefon zamkněte a probuďte, aby se zobrazila obrazovka uzamčení.</string>
+    <string name="message_resume_screen_on_key">Pro obnovení klepněte na oznámení Access Tech Screen Reader je pozastaven, stiskněte <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> nebo obrazovku vypněte a znovu zapněte.</string>
+    <string name="message_resume_manual_key">Pro obnovení klepněte na oznámení Access Tech Screen Reader je pozastaven nebo stiskněte <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
+    <string name="message_resume_keyguard_no_key">Pro obnovení klepněte na oznámení Access Tech Screen Reader je pozastaven nebo telefon zamkněte a probuďte, aby se zobrazila obrazovka uzamčení.</string>
+    <string name="message_resume_screen_on_no_key">Pro obnovení klepněte na oznámení Access Tech Screen Reader je pozastaven nebo obrazovku vypněte a znovu zapněte.</string>
+    <string name="message_resume_manual_no_key">Pro obnovení klepněte na oznámení Access Tech Screen Reader je pozastaven.</string>
     <string name="resume_press_volume_down_triple">třikrát rychle tlačítko snížení hlasitosti</string>
     <string name="resume_press_volume_down_double">dvakrát rychle tlačítko snížení hlasitosti</string>
     <string name="resume_press_volume_down_long">a podržte tlačítko snížení hlasitosti</string>

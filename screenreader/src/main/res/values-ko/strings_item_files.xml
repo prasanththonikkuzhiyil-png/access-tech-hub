@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">키맵</string>
     <string name="item_file_exported">내보냈습니다</string>
     <string name="item_file_export_failed">내보내지 못했습니다</string>
-    <string name="item_file_not_read">SandFly 항목 파일이 아니거나 읽을 수 없는 파일입니다</string>
+    <string name="item_file_not_read">Access Tech Screen Reader 항목 파일이 아니거나 읽을 수 없는 파일입니다</string>
     <string name="item_file_settings_file">설정 파일입니다. 백업 및 복원 &gt; 설정 가져오기에서 가져오세요</string>
-    <string name="item_file_newer">이 파일은 더 최신 버전의 SandFly에서 만든 파일입니다</string>
+    <string name="item_file_newer">이 파일은 더 최신 버전의 Access Tech Screen Reader에서 만든 파일입니다</string>
     <string name="item_file_nothing_imported">가져온 항목 없음</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> 가져옴</string>
     <string name="item_file_left_out">제외됨:</string>

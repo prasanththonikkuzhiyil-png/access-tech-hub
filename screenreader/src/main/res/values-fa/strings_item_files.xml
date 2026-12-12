@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">نقشه‌کلیدها</string>
     <string name="item_file_exported">صادر شد</string>
     <string name="item_file_export_failed">صادر کردن انجام نشد</string>
-    <string name="item_file_not_read">این فایل، فایل موارد SandFly نیست یا خوانده نشد</string>
+    <string name="item_file_not_read">این فایل، فایل موارد Access Tech Screen Reader نیست یا خوانده نشد</string>
     <string name="item_file_settings_file">این فایل تنظیمات است. آن را با پشتیبان‌گیری و بازیابی &gt; وارد کردن تنظیمات وارد کنید</string>
-    <string name="item_file_newer">این فایل از نسخه جدیدتر SandFly است</string>
+    <string name="item_file_newer">این فایل از نسخه جدیدتر Access Tech Screen Reader است</string>
     <string name="item_file_nothing_imported">چیزی وارد نشد</string>
     <string name="item_file_imported">وارد شد: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">حذف‌شده‌ها:</string>

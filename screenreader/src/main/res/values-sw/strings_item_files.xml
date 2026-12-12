@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Ramani za vitufe</string>
     <string name="item_file_exported">Imehamishwa</string>
     <string name="item_file_export_failed">Haikuweza kuhamisha</string>
-    <string name="item_file_not_read">Faili hii si faili ya kipengee ya SandFly, au haikuweza kusomwa</string>
+    <string name="item_file_not_read">Faili hii si faili ya kipengee ya Access Tech Screen Reader, au haikuweza kusomwa</string>
     <string name="item_file_settings_file">Hii ni faili ya mipangilio. Iingize kwa Hifadhi nakala na urejeshe > Ingiza mipangilio</string>
-    <string name="item_file_newer">Faili hii inatoka toleo jipya zaidi la SandFly</string>
+    <string name="item_file_newer">Faili hii inatoka toleo jipya zaidi la Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Hakuna kilichoingizwa</string>
     <string name="item_file_imported">Vimeingizwa: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Vilivyoachwa:</string>

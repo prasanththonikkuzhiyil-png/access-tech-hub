@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Düymə xəritələri</string>
     <string name="item_file_exported">İxrac edildi</string>
     <string name="item_file_export_failed">İxrac etmək mümkün olmadı</string>
-    <string name="item_file_not_read">Bu fayl SandFly element faylı deyil və ya oxunmadı</string>
+    <string name="item_file_not_read">Bu fayl Access Tech Screen Reader element faylı deyil və ya oxunmadı</string>
     <string name="item_file_settings_file">Bu ayarlar faylıdır. Yedəkləmə və bərpa &gt; Parametrləri idxal edin ilə idxal edin</string>
-    <string name="item_file_newer">Bu fayl SandFly-ın daha yeni versiyasındandır</string>
+    <string name="item_file_newer">Bu fayl Access Tech Screen Reader-ın daha yeni versiyasındandır</string>
     <string name="item_file_nothing_imported">Heç nə idxal edilmədi</string>
     <string name="item_file_imported">İdxal edildi: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Kənarda qalanlar:</string>

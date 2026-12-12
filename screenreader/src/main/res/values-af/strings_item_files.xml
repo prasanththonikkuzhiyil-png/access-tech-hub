@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Sleutelkaarte</string>
     <string name="item_file_exported">Uitgevoer</string>
     <string name="item_file_export_failed">Kon nie uitvoer nie</string>
-    <string name="item_file_not_read">Hierdie lêer is nie ’n SandFly-itemlêer nie, of kon nie gelees word nie</string>
+    <string name="item_file_not_read">Hierdie lêer is nie ’n Access Tech Screen Reader-itemlêer nie, of kon nie gelees word nie</string>
     <string name="item_file_settings_file">Dit is ’n instellingslêer. Voer dit in met Rugsteun en teruglaai &gt; Voer instellings in</string>
-    <string name="item_file_newer">Hierdie lêer is van ’n nuwer weergawe van SandFly</string>
+    <string name="item_file_newer">Hierdie lêer is van ’n nuwer weergawe van Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Niks ingevoer nie</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> ingevoer</string>
     <string name="item_file_left_out">Weggelaat:</string>

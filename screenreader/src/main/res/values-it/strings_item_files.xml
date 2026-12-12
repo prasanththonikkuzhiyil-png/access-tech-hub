@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Mappe dei tasti</string>
     <string name="item_file_exported">Esportato</string>
     <string name="item_file_export_failed">Impossibile esportare</string>
-    <string name="item_file_not_read">Questo file non è un file di elementi di SandFly oppure non è stato possibile leggerlo</string>
+    <string name="item_file_not_read">Questo file non è un file di elementi di Access Tech Screen Reader oppure non è stato possibile leggerlo</string>
     <string name="item_file_settings_file">Questo è un file di impostazioni. Importalo con Backup e ripristino &gt; Importa impostazioni</string>
-    <string name="item_file_newer">Questo file proviene da una versione più recente di SandFly</string>
+    <string name="item_file_newer">Questo file proviene da una versione più recente di Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Niente importato</string>
     <string name="item_file_imported">Importato: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Esclusi:</string>

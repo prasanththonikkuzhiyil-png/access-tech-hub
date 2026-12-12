@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">კლავიშთა განლაგებები</string>
     <string name="item_file_exported">ექსპორტირებულია</string>
     <string name="item_file_export_failed">ექსპორტი ვერ მოხერხდა</string>
-    <string name="item_file_not_read">ეს ფაილი არ არის SandFly-ის ერთეულების ფაილი ან ვერ წაიკითხა</string>
+    <string name="item_file_not_read">ეს ფაილი არ არის Access Tech Screen Reader-ის ერთეულების ფაილი ან ვერ წაიკითხა</string>
     <string name="item_file_settings_file">ეს პარამეტრების ფაილია. იმპორტი გააკეთეთ აქ: სარეზერვო ასლი და აღდგენა &gt; პარამეტრების იმპორტი</string>
-    <string name="item_file_newer">ეს ფაილი SandFly-ის უფრო ახალი ვერსიისაა</string>
+    <string name="item_file_newer">ეს ფაილი Access Tech Screen Reader-ის უფრო ახალი ვერსიისაა</string>
     <string name="item_file_nothing_imported">არაფერი არ იმპორტირებულა</string>
     <string name="item_file_imported">იმპორტირებულია: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">გამოტოვებულია:</string>

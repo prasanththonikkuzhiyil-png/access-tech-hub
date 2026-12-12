@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">की म्यापहरू</string>
     <string name="item_file_exported">निर्यात गरियो</string>
     <string name="item_file_export_failed">निर्यात गर्न सकिएन</string>
-    <string name="item_file_not_read">यो फाइल SandFly वस्तु फाइल होइन, वा पढ्न सकिएन</string>
+    <string name="item_file_not_read">यो फाइल Access Tech Screen Reader वस्तु फाइल होइन, वा पढ्न सकिएन</string>
     <string name="item_file_settings_file">यो सेटिङ फाइल हो। यसलाई ब्याकअप र रिस्टोर &gt; सेटिङहरू आयात गर्नुहोस् बाट आयात गर्नुहोस्</string>
-    <string name="item_file_newer">यो फाइल SandFly को नयाँ संस्करणको हो</string>
+    <string name="item_file_newer">यो फाइल Access Tech Screen Reader को नयाँ संस्करणको हो</string>
     <string name="item_file_nothing_imported">केही पनि आयात गरिएन</string>
     <string name="item_file_imported">आयात गरियो: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">छुटेका:</string>

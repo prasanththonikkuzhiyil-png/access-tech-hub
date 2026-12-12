@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Агляд канца радка</string>
     <string name="keycombo_menu_review_click">Націсканне ў пазіцыі курсора агляду</string>
     <string name="keycombo_menu_review_long_click">Доўгае націсканне ў пазіцыі курсора агляду</string>
-    <string name="keycombo_menu_review_move_to_focus">Перамясціць курсор агляду да фокусу SandFly</string>
-    <string name="keycombo_menu_focus_review_cursor">Перамясціць фокус SandFly да курсора агляду</string>
+    <string name="keycombo_menu_review_move_to_focus">Перамясціць курсор агляду да фокусу Access Tech Screen Reader</string>
+    <string name="keycombo_menu_focus_review_cursor">Перамясціць фокус Access Tech Screen Reader да курсора агляду</string>
     <string name="keycombo_menu_review_cursor_on">Уключыць курсор агляду</string>
     <string name="keycombo_menu_review_cursor_off">Выключыць курсор агляду</string>
     <string name="keycombo_menu_recognize_screen_text">Распазнаць тэкст на экране</string>
@@ -54,7 +54,7 @@
         <item quantity="many">Група, %d элементаў</item>
         <item quantity="other">Група, %d элемента</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Уключыць або выключыць клавіятурны ўвод SandFly</string>
-    <string name="keyboard_input_off">Клавіятурны ўвод SandFly выключаны</string>
-    <string name="keyboard_input_on">Клавіятурны ўвод SandFly уключаны</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Уключыць або выключыць клавіятурны ўвод Access Tech Screen Reader</string>
+    <string name="keyboard_input_off">Клавіятурны ўвод Access Tech Screen Reader выключаны</string>
+    <string name="keyboard_input_on">Клавіятурны ўвод Access Tech Screen Reader уключаны</string>
 </resources>

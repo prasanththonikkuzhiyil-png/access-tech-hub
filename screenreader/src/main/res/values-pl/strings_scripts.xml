@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="script_permission_java">Uruchamianie kodu Java z pełnym dostępem SandFly, w każdej aplikacji</string>
+    <string name="script_permission_java">Uruchamianie kodu Java z pełnym dostępem Access Tech Screen Reader, w każdej aplikacji</string>
     <string name="script_sources">Źródła skryptów</string>
     <string name="script_sources_none">Nie dodano źródeł</string>
     <string name="script_source_add">Dodaj źródło</string>
@@ -30,13 +30,13 @@
     <string name="scripts_updates_to_approve">Aktualizacje są wymienione w sekcji „Aktualizacje”</string>
     <string name="scripts_update_check_failed">Niektórych źródeł nie udało się sprawdzić</string>
     <string name="scripts_up_to_date">Wszystkie skrypty są aktualne</string>
-    <string name="script_signed">Podpisany przez SandFly.</string>
-    <string name="script_signature_changed">Podpis SandFly jest nieprawidłowy: skrypt zmieniono po podpisaniu albo nie został podpisany przez SandFly.</string>
-    <string name="script_unsigned">Niepodpisany przez SandFly.</string>
+    <string name="script_signed">Podpisany przez Access Tech Screen Reader.</string>
+    <string name="script_signature_changed">Podpis Access Tech Screen Reader jest nieprawidłowy: skrypt zmieniono po podpisaniu albo nie został podpisany przez Access Tech Screen Reader.</string>
+    <string name="script_unsigned">Niepodpisany przez Access Tech Screen Reader.</string>
     <string name="script_from_file">Z pliku.</string>
     <string name="script_from_link">Z linku <xliff:g id="link">%1$s</xliff:g>.</string>
     <string name="script_from_source">Ze źródła skryptów <xliff:g id="source">%1$s</xliff:g>.</string>
-    <string name="script_from_sandfly">Dołączony do SandFly.</string>
+    <string name="script_from_sandfly">Dołączony do Access Tech Screen Reader.</string>
     <string name="script_keep_running">Działaj przy wygaszonym ekranie</string>
     <string name="script_import_not_script">To nie jest plik .lua ani .zip.</string>
     <string name="script_command_not_running">Skrypt nie działa na tym ekranie</string>
@@ -50,7 +50,7 @@
     <string name="item_details_inside">Elementy wewnątrz</string>
     <string name="item_details_script">Szczegóły dla skryptów</string>
     <string name="item_details_app">Aplikacja</string>
-    <string name="script_from_code">Wpisany w SandFly.</string>
+    <string name="script_from_code">Wpisany w Access Tech Screen Reader.</string>
     <string name="script_code_view">Wyświetl kod</string>
     <string name="script_code_edit">Edytuj kod</string>
     <string name="script_code_new">Nowy skrypt z kodu</string>
@@ -67,6 +67,6 @@
     <string name="script_share">Udostępnij</string>
     <string name="script_share_failed">Nie udało się udostępnić skryptu</string>
     <string name="script_permission_files">Odczytywanie, zmienianie i usuwanie plików w pamięci współdzielonej</string>
-    <string name="script_files_access">Ten skrypt wymaga dla SandFly uprawnienia „Dostęp do wszystkich plików”.</string>
+    <string name="script_files_access">Ten skrypt wymaga dla Access Tech Screen Reader uprawnienia „Dostęp do wszystkich plików”.</string>
     <string name="script_files_access_java">Skrypty uruchamiające kod Java też otrzymują ten dostęp: <xliff:g id="scripts" example="Notes, Timer">%1$s</xliff:g></string>
 </resources>

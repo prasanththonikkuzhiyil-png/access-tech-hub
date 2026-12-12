@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Gennemse slutningen af linjen</string>
     <string name="keycombo_menu_review_click">Klik ved gennemsynsmarkøren</string>
     <string name="keycombo_menu_review_long_click">Langt klik ved gennemsynsmarkøren</string>
-    <string name="keycombo_menu_review_move_to_focus">Flyt gennemsynsmarkøren til SandFly-fokus</string>
-    <string name="keycombo_menu_focus_review_cursor">Flyt SandFly-fokus til gennemsynsmarkøren</string>
+    <string name="keycombo_menu_review_move_to_focus">Flyt gennemsynsmarkøren til Access Tech Screen Reader-fokus</string>
+    <string name="keycombo_menu_focus_review_cursor">Flyt Access Tech Screen Reader-fokus til gennemsynsmarkøren</string>
     <string name="keycombo_menu_review_cursor_on">Slå gennemsynsmarkør til</string>
     <string name="keycombo_menu_review_cursor_off">Slå gennemsynsmarkør fra</string>
     <string name="keycombo_menu_recognize_screen_text">Genkend tekst på skærmen</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Gruppe, %d element</item>
         <item quantity="other">Gruppe, %d elementer</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Slå SandFly-tastaturinput til eller fra</string>
-    <string name="keyboard_input_off">SandFly-tastaturinput fra</string>
-    <string name="keyboard_input_on">SandFly-tastaturinput til</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Slå Access Tech Screen Reader-tastaturinput til eller fra</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader-tastaturinput fra</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader-tastaturinput til</string>
 </resources>

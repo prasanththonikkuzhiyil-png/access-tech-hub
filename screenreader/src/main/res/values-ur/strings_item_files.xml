@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">کلیدی نقشے</string>
     <string name="item_file_exported">برآمد ہو گیا</string>
     <string name="item_file_export_failed">برآمد نہیں ہو سکا</string>
-    <string name="item_file_not_read">یہ فائل SandFly آئٹم فائل نہیں ہے یا پڑھی نہیں جا سکی</string>
+    <string name="item_file_not_read">یہ فائل Access Tech Screen Reader آئٹم فائل نہیں ہے یا پڑھی نہیں جا سکی</string>
     <string name="item_file_settings_file">یہ ترتیبات کی فائل ہے۔ اسے بیک اپ اور بحالی &gt; ترتیبات درآمد کریں سے درآمد کریں</string>
-    <string name="item_file_newer">یہ فائل SandFly کے نئے ورژن کی ہے</string>
+    <string name="item_file_newer">یہ فائل Access Tech Screen Reader کے نئے ورژن کی ہے</string>
     <string name="item_file_nothing_imported">کچھ درآمد نہیں ہوا</string>
     <string name="item_file_imported">درآمد ہوا: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">چھوڑا گیا:</string>

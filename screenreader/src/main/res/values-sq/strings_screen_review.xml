@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Rishiko fundin e rreshtit</string>
     <string name="keycombo_menu_review_click">Kryej klikimin te kursori i rishikimit</string>
     <string name="keycombo_menu_review_long_click">Kryej një klikim të gjatë te kursori i rishikimit</string>
-    <string name="keycombo_menu_review_move_to_focus">Zhvendos kursorin e rishikimit te fokusi i SandFly</string>
-    <string name="keycombo_menu_focus_review_cursor">Zhvendos fokusin e SandFly te kursori i rishikimit</string>
+    <string name="keycombo_menu_review_move_to_focus">Zhvendos kursorin e rishikimit te fokusi i Access Tech Screen Reader</string>
+    <string name="keycombo_menu_focus_review_cursor">Zhvendos fokusin e Access Tech Screen Reader te kursori i rishikimit</string>
     <string name="keycombo_menu_review_cursor_on">Aktivizo kursorin e rishikimit</string>
     <string name="keycombo_menu_review_cursor_off">Çaktivizo kursorin e rishikimit</string>
     <string name="keycombo_menu_recognize_screen_text">Njih tekstin në ekran</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Grup, %d artikull</item>
         <item quantity="other">Grup, %d artikuj</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Aktivizo ose çaktivizo hyrjen e tastierës në SandFly</string>
-    <string name="keyboard_input_off">Hyrja e tastierës në SandFly joaktive</string>
-    <string name="keyboard_input_on">Hyrja e tastierës në SandFly aktive</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Aktivizo ose çaktivizo hyrjen e tastierës në Access Tech Screen Reader</string>
+    <string name="keyboard_input_off">Hyrja e tastierës në Access Tech Screen Reader joaktive</string>
+    <string name="keyboard_input_on">Hyrja e tastierës në Access Tech Screen Reader aktive</string>
 </resources>

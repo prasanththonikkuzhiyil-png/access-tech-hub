@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">ផែនទីគ្រាប់ចុច</string>
     <string name="item_file_exported">បាននាំចេញ</string>
     <string name="item_file_export_failed">មិនអាចនាំចេញបានទេ</string>
-    <string name="item_file_not_read">ឯកសារនេះមិនមែនជាឯកសារធាតុ SandFly ឬមិនអាចអានបាន</string>
+    <string name="item_file_not_read">ឯកសារនេះមិនមែនជាឯកសារធាតុ Access Tech Screen Reader ឬមិនអាចអានបាន</string>
     <string name="item_file_settings_file">នេះជាឯកសារការកំណត់។ នាំចូលវាដោយ បម្រុងទុក និងស្ដារ > នាំចូលការកំណត់</string>
-    <string name="item_file_newer">ឯកសារនេះមកពី SandFly កំណែថ្មីជាង</string>
+    <string name="item_file_newer">ឯកសារនេះមកពី Access Tech Screen Reader កំណែថ្មីជាង</string>
     <string name="item_file_nothing_imported">មិនបាននាំចូលអ្វីទេ</string>
     <string name="item_file_imported">បាននាំចូល <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">មិនបានរួមបញ្ចូល៖</string>

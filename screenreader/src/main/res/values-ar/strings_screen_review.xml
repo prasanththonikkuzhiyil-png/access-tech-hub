@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">مراجعة نهاية السطر</string>
     <string name="keycombo_menu_review_click">النقر عند مؤشر المراجعة</string>
     <string name="keycombo_menu_review_long_click">النقر طويلاً عند مؤشر المراجعة</string>
-    <string name="keycombo_menu_review_move_to_focus">نقل مؤشر المراجعة إلى تركيز SandFly</string>
-    <string name="keycombo_menu_focus_review_cursor">نقل تركيز SandFly إلى مؤشر المراجعة</string>
+    <string name="keycombo_menu_review_move_to_focus">نقل مؤشر المراجعة إلى تركيز Access Tech Screen Reader</string>
+    <string name="keycombo_menu_focus_review_cursor">نقل تركيز Access Tech Screen Reader إلى مؤشر المراجعة</string>
     <string name="keycombo_menu_review_cursor_on">تفعيل مؤشر المراجعة</string>
     <string name="keycombo_menu_review_cursor_off">إيقاف مؤشر المراجعة</string>
     <string name="keycombo_menu_recognize_screen_text">التعرّف على النص على الشاشة</string>
@@ -56,7 +56,7 @@
         <item quantity="many">مجموعة، %d عنصرًا</item>
         <item quantity="other">مجموعة، %d عنصر</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">تفعيل إدخال لوحة المفاتيح في SandFly أو إيقافه</string>
-    <string name="keyboard_input_off">تم إيقاف إدخال لوحة المفاتيح في SandFly</string>
-    <string name="keyboard_input_on">تم تفعيل إدخال لوحة المفاتيح في SandFly</string>
+    <string name="keycombo_menu_toggle_keyboard_input">تفعيل إدخال لوحة المفاتيح في Access Tech Screen Reader أو إيقافه</string>
+    <string name="keyboard_input_off">تم إيقاف إدخال لوحة المفاتيح في Access Tech Screen Reader</string>
+    <string name="keyboard_input_on">تم تفعيل إدخال لوحة المفاتيح في Access Tech Screen Reader</string>
 </resources>

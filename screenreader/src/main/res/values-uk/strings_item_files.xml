@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Прив’язки клавіш</string>
     <string name="item_file_exported">Експортовано</string>
     <string name="item_file_export_failed">Не вдалося експортувати</string>
-    <string name="item_file_not_read">Цей файл не є файлом елементів SandFly або його не вдалося прочитати</string>
+    <string name="item_file_not_read">Цей файл не є файлом елементів Access Tech Screen Reader або його не вдалося прочитати</string>
     <string name="item_file_settings_file">Це файл налаштувань. Імпортуйте його через «Резервне копіювання й відновлення» &gt; «Імпорт налаштувань»</string>
-    <string name="item_file_newer">Цей файл створено в новішій версії SandFly</string>
+    <string name="item_file_newer">Цей файл створено в новішій версії Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Нічого не імпортовано</string>
     <string name="item_file_imported">Імпортовано: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Пропущено:</string>

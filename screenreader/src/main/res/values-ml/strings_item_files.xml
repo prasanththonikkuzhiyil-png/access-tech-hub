@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">കീമാപ്പുകൾ</string>
     <string name="item_file_exported">കയറ്റുമതി ചെയ്തു</string>
     <string name="item_file_export_failed">കയറ്റുമതി ചെയ്യാനായില്ല</string>
-    <string name="item_file_not_read">ഈ ഫയൽ SandFly ഇന ഫയൽ അല്ല, അല്ലെങ്കിൽ വായിക്കാനായില്ല</string>
+    <string name="item_file_not_read">ഈ ഫയൽ Access Tech Screen Reader ഇന ഫയൽ അല്ല, അല്ലെങ്കിൽ വായിക്കാനായില്ല</string>
     <string name="item_file_settings_file">ഇത് ക്രമീകരണ ഫയലാണ്. ബാക്കപ്പും പുനഃസ്ഥാപിക്കലും &gt; ക്രമീകരണങ്ങൾ ഇറക്കുമതി ചെയ്യുക വഴി ഇത് ഇറക്കുമതി ചെയ്യുക</string>
-    <string name="item_file_newer">ഈ ഫയൽ SandFly-യുടെ പുതിയ പതിപ്പിൽ നിന്നുള്ളതാണ്</string>
+    <string name="item_file_newer">ഈ ഫയൽ Access Tech Screen Reader-യുടെ പുതിയ പതിപ്പിൽ നിന്നുള്ളതാണ്</string>
     <string name="item_file_nothing_imported">ഒന്നും ഇറക്കുമതി ചെയ്തില്ല</string>
     <string name="item_file_imported">ഇറക്കുമതി ചെയ്തു: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">ഒഴിവാക്കിയവ:</string>

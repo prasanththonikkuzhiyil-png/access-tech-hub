@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Sor végének áttekintése</string>
     <string name="keycombo_menu_review_click">Kattintás az áttekintő kurzornál</string>
     <string name="keycombo_menu_review_long_click">Hosszú kattintás az áttekintő kurzornál</string>
-    <string name="keycombo_menu_review_move_to_focus">Áttekintő kurzor áthelyezése a SandFly-fókuszra</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFly-fókusz áthelyezése az áttekintő kurzorra</string>
+    <string name="keycombo_menu_review_move_to_focus">Áttekintő kurzor áthelyezése a Access Tech Screen Reader-fókuszra</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Reader-fókusz áthelyezése az áttekintő kurzorra</string>
     <string name="keycombo_menu_review_cursor_on">Áttekintő kurzor bekapcsolása</string>
     <string name="keycombo_menu_review_cursor_off">Áttekintő kurzor kikapcsolása</string>
     <string name="keycombo_menu_recognize_screen_text">Képernyőn lévő szöveg felismerése</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Csoport, %d elem</item>
         <item quantity="other">Csoport, %d elem</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">A SandFly billentyűzetkezelésének be- vagy kikapcsolása</string>
-    <string name="keyboard_input_off">A SandFly billentyűzetkezelése kikapcsolva</string>
-    <string name="keyboard_input_on">A SandFly billentyűzetkezelése bekapcsolva</string>
+    <string name="keycombo_menu_toggle_keyboard_input">A Access Tech Screen Reader billentyűzetkezelésének be- vagy kikapcsolása</string>
+    <string name="keyboard_input_off">A Access Tech Screen Reader billentyűzetkezelése kikapcsolva</string>
+    <string name="keyboard_input_on">A Access Tech Screen Reader billentyűzetkezelése bekapcsolva</string>
 </resources>

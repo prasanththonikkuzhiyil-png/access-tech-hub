@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">कीमॅप</string>
     <string name="item_file_exported">निर्यात केले</string>
     <string name="item_file_export_failed">निर्यात करता आले नाही</string>
-    <string name="item_file_not_read">ही SandFly आयटम फाइल नाही, किंवा वाचता आली नाही</string>
+    <string name="item_file_not_read">ही Access Tech Screen Reader आयटम फाइल नाही, किंवा वाचता आली नाही</string>
     <string name="item_file_settings_file">ही सेटिंग्ज फाइल आहे. ती बॅकअप आणि रिस्टोअर &gt; सेटिंग्ज आयात करा येथून आयात करा</string>
-    <string name="item_file_newer">ही फाइल SandFly च्या नवीन आवृत्तीतील आहे</string>
+    <string name="item_file_newer">ही फाइल Access Tech Screen Reader च्या नवीन आवृत्तीतील आहे</string>
     <string name="item_file_nothing_imported">काहीही आयात केले नाही</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> आयात केले</string>
     <string name="item_file_left_out">वगळले:</string>

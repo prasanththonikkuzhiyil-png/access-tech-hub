@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">ชุดคีย์ลัด</string>
     <string name="item_file_exported">ส่งออกแล้ว</string>
     <string name="item_file_export_failed">ส่งออกไม่ได้</string>
-    <string name="item_file_not_read">ไฟล์นี้ไม่ใช่ไฟล์รายการของ SandFly หรืออ่านไม่ได้</string>
+    <string name="item_file_not_read">ไฟล์นี้ไม่ใช่ไฟล์รายการของ Access Tech Screen Reader หรืออ่านไม่ได้</string>
     <string name="item_file_settings_file">นี่เป็นไฟล์การตั้งค่า นำเข้าด้วย สำรองและกู้คืน &gt; นำเข้าการตั้งค่า</string>
-    <string name="item_file_newer">ไฟล์นี้มาจาก SandFly เวอร์ชันที่ใหม่กว่า</string>
+    <string name="item_file_newer">ไฟล์นี้มาจาก Access Tech Screen Reader เวอร์ชันที่ใหม่กว่า</string>
     <string name="item_file_nothing_imported">ไม่ได้นำเข้าอะไร</string>
     <string name="item_file_imported">นำเข้าแล้ว: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">ข้ามไว้:</string>

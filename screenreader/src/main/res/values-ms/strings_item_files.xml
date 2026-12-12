@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Peta kekunci</string>
     <string name="item_file_exported">Dieksport</string>
     <string name="item_file_export_failed">Tidak dapat mengeksport</string>
-    <string name="item_file_not_read">Fail ini bukan fail item SandFly, atau tidak dapat dibaca</string>
+    <string name="item_file_not_read">Fail ini bukan fail item Access Tech Screen Reader, atau tidak dapat dibaca</string>
     <string name="item_file_settings_file">Ini fail tetapan. Import dengan Sandarkan dan pulihkan > Import tetapan</string>
-    <string name="item_file_newer">Fail ini daripada versi SandFly yang lebih baharu</string>
+    <string name="item_file_newer">Fail ini daripada versi Access Tech Screen Reader yang lebih baharu</string>
     <string name="item_file_nothing_imported">Tiada yang diimport</string>
     <string name="item_file_imported">Diimport: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Ditinggalkan:</string>

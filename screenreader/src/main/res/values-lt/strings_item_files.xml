@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Klavišų schemos</string>
     <string name="item_file_exported">Eksportuota</string>
     <string name="item_file_export_failed">Eksportuoti nepavyko</string>
-    <string name="item_file_not_read">Šis failas nėra SandFly elementų failas arba jo nepavyko perskaityti</string>
+    <string name="item_file_not_read">Šis failas nėra Access Tech Screen Reader elementų failas arba jo nepavyko perskaityti</string>
     <string name="item_file_settings_file">Tai nustatymų failas. Importuokite jį per Atsarginė kopija ir atkūrimas &gt; Importuoti nustatymus</string>
-    <string name="item_file_newer">Šis failas sukurtas naujesnėje SandFly versijoje</string>
+    <string name="item_file_newer">Šis failas sukurtas naujesnėje Access Tech Screen Reader versijoje</string>
     <string name="item_file_nothing_imported">Nieko neimportuota</string>
     <string name="item_file_imported">Importuota: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Praleista:</string>

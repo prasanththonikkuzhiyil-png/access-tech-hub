@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Mapy klawiszy</string>
     <string name="item_file_exported">Wyeksportowano</string>
     <string name="item_file_export_failed">Nie udało się zapisać eksportowanego pliku.</string>
-    <string name="item_file_not_read">To nie jest plik elementów SandFly albo nie można go odczytać</string>
+    <string name="item_file_not_read">To nie jest plik elementów Access Tech Screen Reader albo nie można go odczytać</string>
     <string name="item_file_settings_file">To jest plik z kopią ustawień. Zaimportuj go w sekcji „Kopia zapasowa i przywracanie”, wybierając „Importuj ustawienia”.</string>
-    <string name="item_file_newer">Ten plik używa nowszej wersji formatu, której SandFly nie obsługuje.</string>
+    <string name="item_file_newer">Ten plik używa nowszej wersji formatu, której Access Tech Screen Reader nie obsługuje.</string>
     <string name="item_file_nothing_imported">Nic nie zaimportowano</string>
     <string name="item_file_imported">Zaimportowane elementy: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Pominięto:</string>

@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Qator oxirini tekshirish</string>
     <string name="keycombo_menu_review_click">Tekshirish kursori joyida bosish</string>
     <string name="keycombo_menu_review_long_click">Tekshirish kursori joyida bosib turish</string>
-    <string name="keycombo_menu_review_move_to_focus">Tekshirish kursorini SandFly fokusiga oʻtkazish</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFly fokusini tekshirish kursoriga oʻtkazish</string>
+    <string name="keycombo_menu_review_move_to_focus">Tekshirish kursorini Access Tech Screen Reader fokusiga oʻtkazish</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Reader fokusini tekshirish kursoriga oʻtkazish</string>
     <string name="keycombo_menu_review_cursor_on">Tekshirish kursorini yoqish</string>
     <string name="keycombo_menu_review_cursor_off">Tekshirish kursorini oʻchirish</string>
     <string name="keycombo_menu_recognize_screen_text">Ekrandagi matnni aniqlash</string>
@@ -52,7 +52,7 @@
         <item quantity="one">Guruh, %d ta element</item>
         <item quantity="other">Guruh, %d ta element</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly klaviatura kiritishini yoqish yoki oʻchirish</string>
-    <string name="keyboard_input_off">SandFly klaviatura kiritishi oʻchiq</string>
-    <string name="keyboard_input_on">SandFly klaviatura kiritishi yoniq</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader klaviatura kiritishini yoqish yoki oʻchirish</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader klaviatura kiritishi oʻchiq</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader klaviatura kiritishi yoniq</string>
 </resources>

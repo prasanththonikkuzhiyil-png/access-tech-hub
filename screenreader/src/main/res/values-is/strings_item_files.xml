@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Lyklaskipanir</string>
     <string name="item_file_exported">Flutt út</string>
     <string name="item_file_export_failed">Ekki tókst að flytja út</string>
-    <string name="item_file_not_read">Þessi skrá er ekki SandFly-atriðaskrá eða ekki tókst að lesa hana</string>
+    <string name="item_file_not_read">Þessi skrá er ekki Access Tech Screen Reader-atriðaskrá eða ekki tókst að lesa hana</string>
     <string name="item_file_settings_file">Þetta er stillingaskrá. Fluttu hana inn með Öryggisafrit og endurheimt &gt; Flytja inn stillingar</string>
-    <string name="item_file_newer">Þessi skrá er úr nýrri útgáfu af SandFly</string>
+    <string name="item_file_newer">Þessi skrá er úr nýrri útgáfu af Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Engu var flutt inn</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> flutt inn</string>
     <string name="item_file_left_out">Sleppt:</string>

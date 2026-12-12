@@ -33,7 +33,7 @@ import org.json.JSONObject
 
 /** A stable release or development build that is newer than the running one. */
 data class UpdateInfo(
-  /** The build number, which counts the commits since SandFly began numbering its builds. */
+  /** The build number, which counts the commits since the commit our build numbers count from. */
   val build: Int,
   /** Where to download the APK. */
   val downloadUrl: String,
@@ -42,7 +42,7 @@ data class UpdateInfo(
    * of the commits that are newer than the running build, newest first.
    */
   val changes: List<String>,
-  /** True if the build is SandFly, which installs as a new app. */
+  /** True if this is the move to our app from Backtalk Aaron, which installs as a new app. */
   val move: Boolean = false,
   /** The GitHub API address of the APK, tried when [downloadUrl] fails. */
   val apiDownloadUrl: String? = null,
@@ -51,37 +51,35 @@ data class UpdateInfo(
 )
 
 /**
- * Checks GitHub for a newer stable release, and with [Updater.isDevBuildsEnabled] also for a newer
- * development build.
+ * Checks GitHub for a newer release of Access Tech Screen Reader.
  *
- * Stable releases are the latest release, and development builds the rolling "dev" pre-release.
- * Whichever has the higher build number is offered, so a development build is offered the next
- * stable release. Backtalk Aaron first checks SandFly's latest release, and offers it as a move
- * whenever there is one.
+ * There is one place to look, our latest release. We publish no development pre-release, so
+ * [Updater.isDevBuildsEnabled] only makes the automatic check run once an hour instead of once a
+ * day: it never changes which release is offered. Backtalk Aaron first checks our latest release,
+ * and offers it as a move whenever there is one.
  *
- * CI writes the release notes as a line "build: <build number>". A development build's notes go on
- * with one line per commit as "- <7-character hash> <subject>", newest first, and a stable
- * release's with its written notes: "## " headings and "* " items. A release is newer only when
- * its build number is higher, so a local build of a newer commit is never offered an older build.
+ * CI writes the release notes as a line "build: <build number>". A release's notes go on with its
+ * written notes: "## " headings and "* " items, and a pre-release, which we do not publish yet,
+ * with one line per commit as "- <7-character hash> <subject>", newest first. A release is newer
+ * only when its build number is higher, so a local build of a newer commit is never offered an
+ * older build.
  */
 object UpdateChecker {
   private const val TAG = "UpdateChecker"
-  private const val RELEASES_URL = "https://api.github.com/repos/aaron-gh/SandFly/releases/"
+  private const val RELEASES_URL =
+    "https://api.github.com/repos/prasanththonikkuzhiyil-png/access-tech-hub/releases/"
 
-  /** The latest stable release. */
+  /** Our latest release. */
   private const val STABLE_RELEASE_URL = RELEASES_URL + "latest"
 
-  /** The rolling pre-release of development builds. */
-  private const val DEV_RELEASE_URL = RELEASES_URL + "tags/dev"
-
-  /** SandFly's latest stable release, which Backtalk Aaron moves to. */
+  /** Our latest release, which Backtalk Aaron moves to. */
   private const val MOVE_RELEASE_URL = STABLE_RELEASE_URL
 
   /** The phone build. */
-  @VisibleForTesting const val PHONE_APK_NAME = "sandfly.apk"
+  @VisibleForTesting const val PHONE_APK_NAME = "AccessTechScreenReader.apk"
   /** The watch build, so that a watch never installs the phone app. */
   @VisibleForTesting const val WATCH_APK_NAME = "sandfly-wear.apk"
-  /** SandFly's phone and watch builds, for the move from Backtalk Aaron. */
+  /** Our phone and watch builds, for the move from Backtalk Aaron. */
   @VisibleForTesting const val MOVE_PHONE_APK_NAME = PHONE_APK_NAME
   @VisibleForTesting const val MOVE_WATCH_APK_NAME = WATCH_APK_NAME
   private const val SHORT_HASH_LENGTH = 7
@@ -103,12 +101,14 @@ object UpdateChecker {
         return it
       }
     }
-    val urls = listOfNotNull(STABLE_RELEASE_URL, DEV_RELEASE_URL.takeIf { Updater.isDevBuildsEnabled(context) })
+    // Our latest release is the only place to look: we publish no development pre-release, so
+    // the Development builds switch only shortens the automatic check.
+    val urls = listOf(STABLE_RELEASE_URL)
     var attempt = 0
     while (true) {
       val releases = urls.mapNotNull { fetchRelease(context, it) }
       if (releases.isEmpty()) {
-        throw IOException("GitHub has no SandFly release")
+        throw IOException("GitHub has no release")
       }
       try {
         return newest(releases, BuildConfig.COMMIT_COUNT, BuildConfig.COMMIT_HASH, apkName())
@@ -140,7 +140,7 @@ object UpdateChecker {
     }
 
   /**
-   * Returns SandFly's latest release, whatever its build number, since SandFly is always the way
+   * Returns our latest release, whatever its build number, since our app is always the way
    * forward. Returns null if there is none yet or it cannot be read, so Backtalk Aaron still gets
    * updates of its own.
    */
@@ -151,7 +151,7 @@ object UpdateChecker {
         parseMove(it, BuildConfig.COMMIT_HASH, moveApkName())
       }
     } catch (e: Exception) {
-      LogUtils.w(TAG, "Cannot check for SandFly: %s", e)
+      LogUtils.w(TAG, "Cannot check for the move: %s", e)
       null
     }
 
@@ -178,7 +178,7 @@ object UpdateChecker {
     }
   }
 
-  /** Parses a SandFly release as a move, which is offered whatever its build. */
+  /** Parses a release as a move, which is offered whatever its build. */
   @VisibleForTesting
   fun parseMove(
     json: String,

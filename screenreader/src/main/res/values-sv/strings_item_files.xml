@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Tangentbordslayouter</string>
     <string name="item_file_exported">Exporterad</string>
     <string name="item_file_export_failed">Kunde inte exportera</string>
-    <string name="item_file_not_read">Filen är inte en SandFly-objektfil eller kunde inte läsas</string>
+    <string name="item_file_not_read">Filen är inte en Access Tech Screen Reader-objektfil eller kunde inte läsas</string>
     <string name="item_file_settings_file">Det här är en inställningsfil. Importera den med Säkerhetskopiera och återställ &gt; Importera inställningar</string>
-    <string name="item_file_newer">Filen kommer från en nyare version av SandFly</string>
+    <string name="item_file_newer">Filen kommer från en nyare version av Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Inget importerat</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> importerad</string>
     <string name="item_file_left_out">Utelämnat:</string>

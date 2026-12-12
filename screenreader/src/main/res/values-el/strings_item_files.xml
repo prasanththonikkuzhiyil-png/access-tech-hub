@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Χάρτες πλήκτρων</string>
     <string name="item_file_exported">Εξήχθη</string>
     <string name="item_file_export_failed">Η εξαγωγή δεν ήταν δυνατή</string>
-    <string name="item_file_not_read">Αυτό το αρχείο δεν είναι αρχείο στοιχείων του SandFly ή δεν μπορεί να διαβαστεί</string>
+    <string name="item_file_not_read">Αυτό το αρχείο δεν είναι αρχείο στοιχείων του Access Tech Screen Reader ή δεν μπορεί να διαβαστεί</string>
     <string name="item_file_settings_file">Αυτό είναι αρχείο ρυθμίσεων. Εισαγάγετέ το από Αντίγραφο ασφαλείας και επαναφορά &gt; Εισαγωγή ρυθμίσεων</string>
-    <string name="item_file_newer">Αυτό το αρχείο προέρχεται από νεότερη έκδοση του SandFly</string>
+    <string name="item_file_newer">Αυτό το αρχείο προέρχεται από νεότερη έκδοση του Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Δεν εισήχθη τίποτα</string>
     <string name="item_file_imported">Εισήχθησαν: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Παραλείφθηκαν:</string>

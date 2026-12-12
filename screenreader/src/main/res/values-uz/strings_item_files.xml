@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Tugma xaritalari</string>
     <string name="item_file_exported">Eksport qilindi</string>
     <string name="item_file_export_failed">Eksport qilib boʻlmadi</string>
-    <string name="item_file_not_read">Bu fayl SandFly element fayli emas yoki oʻqib boʻlmadi</string>
+    <string name="item_file_not_read">Bu fayl Access Tech Screen Reader element fayli emas yoki oʻqib boʻlmadi</string>
     <string name="item_file_settings_file">Bu sozlamalar fayli. Uni Zaxira nusxa va tiklash &gt; Sozlamalarni import qilish orqali import qiling</string>
-    <string name="item_file_newer">Bu fayl SandFlyʼning yangiroq versiyasidan</string>
+    <string name="item_file_newer">Bu fayl Access Tech Screen Readerʼning yangiroq versiyasidan</string>
     <string name="item_file_nothing_imported">Hech narsa import qilinmadi</string>
     <string name="item_file_imported">Import qilindi: <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Qoldirilganlar:</string>

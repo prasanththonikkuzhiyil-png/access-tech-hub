@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="sandfly_service_description">Päällä ollessaan SandFly antaa äänipalautetta, joten voit käyttää laitetta näyttöä katsomatta. Tästä on hyötyä esimerkiksi sokeille tai heikkonäköisille käyttäjille.\n\nNavigointi SandFlylla:\n• Siirry kohteesta toiseen pyyhkäisemällä oikealle tai vasemmalle.\n• Aktivoi kohde kaksoisnapauttamalla.\n• Vieritä vetämällä kahta sormea.\n\nSandFlyn poistaminen käytöstä:\n• Napauta valitsinta, niin näet reunuksen. Kaksoisnapauta valitsinta.\n• Valitse vahvistusviestistä OK, ja kaksoisnapauta sitten OK.</string>
-  <string name="sandfly_service_html_description"><![CDATA[Päällä ollessaan SandFly antaa äänipalautetta, joten voit käyttää laitetta näyttöä katsomatta. SandFly on tarkoitettu tilanteisiin, joissa näyttö on vaikea nähdä, tai ihmisille, joilla on vaikeuksia nähdä näyttö.<br><br><b>SandFlyn käyttö</b><br>• Siirry kohteesta toiseen pyyhkäisemällä oikealle tai vasemmalle<br>• Aktivoi kohde kaksoisnapauttamalla<br>• Vieritä vetämällä kahdella sormella<br><b>SandFlyn laittaminen pois päältä</b><br>1. Valitse asetuksissa <b>Käytä SandFlyta</b>. Näet reunuksen. Kaksoisnapauta sitä.<br>2. Valitse vahvistusviestistä <b>Lopeta</b>. Näet reunuksen. Kaksoisnapauta sitä.]]></string>
+  <string name="sandfly_service_description">Päällä ollessaan Access Tech Screen Reader antaa äänipalautetta, joten voit käyttää laitetta näyttöä katsomatta. Tästä on hyötyä esimerkiksi sokeille tai heikkonäköisille käyttäjille.\n\nNavigointi Access Tech Screen Readerlla:\n• Siirry kohteesta toiseen pyyhkäisemällä oikealle tai vasemmalle.\n• Aktivoi kohde kaksoisnapauttamalla.\n• Vieritä vetämällä kahta sormea.\n\nAccess Tech Screen Readern poistaminen käytöstä:\n• Napauta valitsinta, niin näet reunuksen. Kaksoisnapauta valitsinta.\n• Valitse vahvistusviestistä OK, ja kaksoisnapauta sitten OK.</string>
+  <string name="sandfly_service_html_description"><![CDATA[Päällä ollessaan Access Tech Screen Reader antaa äänipalautetta, joten voit käyttää laitetta näyttöä katsomatta. Access Tech Screen Reader on tarkoitettu tilanteisiin, joissa näyttö on vaikea nähdä, tai ihmisille, joilla on vaikeuksia nähdä näyttö.<br><br><b>Access Tech Screen Readern käyttö</b><br>• Siirry kohteesta toiseen pyyhkäisemällä oikealle tai vasemmalle<br>• Aktivoi kohde kaksoisnapauttamalla<br>• Vieritä vetämällä kahdella sormella<br><b>Access Tech Screen Readern laittaminen pois päältä</b><br>1. Valitse asetuksissa <b>Käytä Access Tech Screen Readerta</b>. Näet reunuksen. Kaksoisnapauta sitä.<br>2. Valitse vahvistusviestistä <b>Lopeta</b>. Näet reunuksen. Kaksoisnapauta sitä.]]></string>
   <string name="sandfly_service_summary">Kuuntele kohteita ääneen luettuina näytönlukuohjelman avulla</string>
-  <string name="sandfly_preferences_title">SandFly-asetukset</string>
+  <string name="sandfly_preferences_title">Access Tech Screen Reader-asetukset</string>
   <string name="tts_preferences_title">Tekstistä puheeksi</string>
   <string name="language_options">Kielet</string>
   <string name="spoken_language">Puheen kieli</string>
@@ -13,7 +13,7 @@
   <string name="label_manager_summary_title">Ylläpidä omia tunnisteita</string>
   <string name="label_manager_package_title">Hallinnoi sovelluksen %1$s tunnisteita</string>
   <string name="manage_label">Muuta tunnistetta</string>
-  <string name="label_manager_no_packages_message">Omia tunnisteita ei tällä hetkellä ole\n\n<b>Näin voit luoda oman tunnisteen</b>\nSiirry merkitsemättömään kuvaan ja lisää tunniste SandFly-valikosta</string>
+  <string name="label_manager_no_packages_message">Omia tunnisteita ei tällä hetkellä ole\n\n<b>Näin voit luoda oman tunnisteen</b>\nSiirry merkitsemättömään kuvaan ja lisää tunniste Access Tech Screen Reader-valikosta</string>
   <string name="label_manager_timestamp_text">Viimeksi muokattu %1$s</string>
   <string name="search_mode_cancel">Haku peruutettiin.</string>
   <string name="notification_type_status_started">Alkanut</string>
@@ -68,7 +68,7 @@
   <string name="summary_pref_allow_frequent_content_change_announcement">Sisältää päivitykset esimerkiksi lataamisen ja ajo-ohjeiden seuraamisen aikana. Saat vähemmän päivityksiä, kun ominaisuus on pois päältä.</string>
   <string name="title_pref_explore_by_touch">Kosketuksella tutkiminen</string>
   <string name="title_pref_category_controls">Ohjaimet</string>
-  <string name="title_pref_category_reduce_latency_summary">Nämä asetukset nopeuttavat SandFlyn reagointia, kun kosketat näyttöä</string>
+  <string name="title_pref_category_reduce_latency_summary">Nämä asetukset nopeuttavat Access Tech Screen Readern reagointia, kun kosketat näyttöä</string>
   <string name="reset_latency_settings_title">Nollaa kaikki viiveasetukset</string>
   <string name="title_pref_single_tap">Aktivoi yhdellä napautuksella</string>
   <string name="summary_pref_single_tap">Aktivoi napauttamalla valittua kohtaa kerran. Nopeampi siirtyminen kuin kaksoisnapauttamalla.</string>
@@ -85,7 +85,7 @@
   <string name="title_pref_category_manage_focus_indicator">Valitun kohdan osoitin</string>
   <string name="title_pref_category_manage_gestures">Eleet</string>
   <string name="title_pref_manage_labels">Omat tunnisteet</string>
-  <string name="title_pref_category_context_menu">SandFly-valikko</string>
+  <string name="title_pref_category_context_menu">Access Tech Screen Reader-valikko</string>
   <string name="title_pref_category_selector_menu">Lukuasetukset</string>
   <string name="title_pref_category_navigation_menu">Muokkaa navigointivaihtoehtoja</string>
   <string name="title_pref_manage_keyboard_shortcuts">Pikanäppäimet</string>
@@ -95,13 +95,13 @@
   <string name="title_pref_show_tos">Käyttöehdot</string>
   <string name="title_pref_show_privacy_policy">Tietosuojakäytäntö</string>
   <string name="title_pref_category_fingerprint_touch_shortcuts">Sormenjälkieleet</string>
-  <string name="title_pref_category_tutorial">SandFly-opetusohjelma</string>
+  <string name="title_pref_category_tutorial">Access Tech Screen Reader-opetusohjelma</string>
   <string name="title_pref_category_help_no_tutorial">Ohje</string>
   <string name="title_pref_advanced_settings">Lisäasetukset</string>
-  <string name="title_pref_show_exit_watermark">Näytä ohjeet SandFlyn laittamiseen pois päältä</string>
-  <string name="summary_pref_show_exit_watermark">Kun SandFly laitetaan päälle, näytä, miten sen saa pois päältä</string>
-  <string name="sandfly_exit_watermark_text">SandFly päällä. Laita se pois päältä painamalla näyttöä kahdella sormella viiden sekunnin ajan. Jos et halua enää nähdä viestiä, avaa SandFly-valikko napauttamalla kolmella sormella.</string>
-  <string name="sandfly_exit_watermark_hint_text">Banneri näkyvillä, SandFly on päällä. Laita SandFly pois päältä painamalla näyttöä kahdella sormella viiden sekunnin ajan. Voit poistaa bannerin SandFly-asetuksista.</string>
+  <string name="title_pref_show_exit_watermark">Näytä ohjeet Access Tech Screen Readern laittamiseen pois päältä</string>
+  <string name="summary_pref_show_exit_watermark">Kun Access Tech Screen Reader laitetaan päälle, näytä, miten sen saa pois päältä</string>
+  <string name="sandfly_exit_watermark_text">Access Tech Screen Reader päällä. Laita se pois päältä painamalla näyttöä kahdella sormella viiden sekunnin ajan. Jos et halua enää nähdä viestiä, avaa Access Tech Screen Reader-valikko napauttamalla kolmella sormella.</string>
+  <string name="sandfly_exit_watermark_hint_text">Banneri näkyvillä, Access Tech Screen Reader on päällä. Laita Access Tech Screen Reader pois päältä painamalla näyttöä kahdella sormella viiden sekunnin ajan. Voit poistaa bannerin Access Tech Screen Reader-asetuksista.</string>
   <string name="reset_gesture_settings_title">Nollaa eleasetukset</string>
   <string name="one_finger_gestures_title">1 sormi</string>
   <string name="one_finger_back_forth_gestures_title">1 sormen edestakainen ele</string>
@@ -117,7 +117,7 @@
   <string name="pref_verbosity_preset_change">Puheen määrä %1$s on nyt käytössä.</string>
   <string name="pref_gesture_set_entry_0">0</string>
   <string name="pref_gesture_set_entry_1">1</string>
-  <string name="keycombo_keymap_changes_instruction_title">SandFly-näppäinkartan päivittäminen</string>
+  <string name="keycombo_keymap_changes_instruction_title">Access Tech Screen Reader-näppäinkartan päivittäminen</string>
   <string name="keycombo_keymap_changes_activity_content">Voit jatkaa pikanäppäinten käyttöä siirtymällä asetuksiin ja vaihtamalla klassisen version oletusnäppäinkarttaan.
       &lt;br&gt;&lt;br&gt;&lt;b&gt;Millä tavalla se on erilainen?&lt;/b&gt;
       &lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Siinä on enemmän siirtymis- ja verkkonavigointitoimintoja.&lt;/li&gt;
@@ -134,7 +134,7 @@
   <string name="keycombo_menu_announce_active_keymap">%1$s on nyt käytössä.</string>
   <string name="keycombo_menu_announce_reset_keymap">Näppäinkartta nollattiin.</string>
   <string name="keycombo_announce_shortcut_not_supported">Pikanäppäintä ei tueta.</string>
-  <string name="value_new_keymap">SandFly-näppäinkartta</string>
+  <string name="value_new_keymap">Access Tech Screen Reader-näppäinkartta</string>
   <string name="keycombo_menu_category_navigation">Navigointitoiminnot</string>
   <string name="keycombo_menu_navigate_up">Siirry edelliseen kategoriaan (lukuasetusten perusteella)</string>
   <string name="keycombo_menu_navigate_down">Siirry seuraavaan kategoriaan (lukuasetusten perusteella)</string>
@@ -181,12 +181,12 @@
   <string name="keycombo_menu_other_show_link_list">Näytä linkkilista</string>
   <string name="keycombo_menu_other_show_control_list">Näytä ohjainlista</string>
   <string name="keycombo_menu_other_show_table_list">Näytä taulukkolista</string>
-  <string name="keycombo_menu_other_sandfly_context_menu">Näytä SandFly-valikko</string>
+  <string name="keycombo_menu_other_sandfly_context_menu">Näytä Access Tech Screen Reader-valikko</string>
   <string name="keycombo_menu_other_custom_actions">Näytä toimintoja</string>
   <string name="keycombo_menu_other_language_options">Näytä asennetut kielet</string>
   <string name="keycombo_menu_other_copy_last_spoken_phrase">Kopioi viimeksi sanottu lause</string>
   <string name="keycombo_menu_other_open_tts_settings">Avaa Tekstistä puheeksi ‑asetukset</string>
-  <string name="keycombo_menu_other_open_sandfly_settings">Avaa SandFly-asetukset</string>
+  <string name="keycombo_menu_other_open_sandfly_settings">Avaa Access Tech Screen Reader-asetukset</string>
   <string name="keycombo_menu_other_report_issue">Lähetä palautetta</string>
   <string name="keycombo_menu_other_cycle_typing_echo">Ota kirjoituksen kaiku käyttöön tai poista se käytöstä</string>
   <string name="keycombo_menu_other_show_keyboard_shortcuts_dialog">Näytä pikanäppäinlista</string>
@@ -284,7 +284,7 @@
   <string name="pref_node_desc_order_title">Kohteen tietojen järjestys</string>
   <string name="pref_time_feedback_format_title">Ajan esitystapa</string>
   <string name="title_pref_latency_reduction">Lyhennä viivettä</string>
-  <string name="sandfly_latency_reduction_summary">Nopeuta SandFlyn reagointia, kun kosketat näyttöä</string>
+  <string name="sandfly_latency_reduction_summary">Nopeuta Access Tech Screen Readern reagointia, kun kosketat näyttöä</string>
   <string name="summary_pref_intonation">Sano poistetut kirjaimet korkeammalla äänellä</string>
   <string name="title_pref_brailledisplay">Pistekirjoitusnäyttö</string>
   <string name="title_pref_brailleime">Pistekirjoitusnäppäimistö</string>
@@ -310,14 +310,14 @@
   <string name="title_pref_typing_confirmation">Kirjoitustapa</string>
   <string name="title_pref_typing_long_tap_duration">Pitkään koskettamisen viive kirjoitettaessa</string>
   <string name="title_pref_touch_explore_timeout">Kirjoittamisen valinnan viive</string>
-  <string name="message_pref_touch_explore_latency">Lyhyempi viive saa SandFlyn puhumaan nopeammin näppäimistön koskettamisen jälkeen.\n\nValitse viive</string>
+  <string name="message_pref_touch_explore_latency">Lyhyempi viive saa Access Tech Screen Readern puhumaan nopeammin näppäimistön koskettamisen jälkeen.\n\nValitse viive</string>
   <string name="title_pref_touch_focus_timeout">Valinnan viive</string>
-  <string name="title_pref_sandfly_gesture_detection">Eleiden käsittely SandFlyssa</string>
-  <string name="toast_pref_sandfly_gesture_detection">Aktivoi asetus laittamalla SandFly pois päältä ja takaisin päälle.</string>
+  <string name="title_pref_sandfly_gesture_detection">Eleiden käsittely Access Tech Screen Readerssa</string>
+  <string name="toast_pref_sandfly_gesture_detection">Aktivoi asetus laittamalla Access Tech Screen Reader pois päältä ja takaisin päälle.</string>
   <string name="title_pref_auto_image_captioning">Automaattiset kuvaukset</string>
   <string name="title_pref_gemini_settings">Gemini-asetukset</string>
   <string name="title_pref_gemini_enabled">Gemini-äänikomennot</string>
-  <string name="title_pref_category_automatic_description_summary">Saat yksityiskohtaisia tekoälyn generoimien kuvien kuvauksia, kun valitset SandFly-valikosta \"Kuvaile kuvaa\".\n\nVoit myös saada kuvaukset automaattisesti, kun kohdistat kuvaan tai kuvakkeeseen. Automaattiset kuvaukset toimivat ilman internetyhteyttä.</string>
+  <string name="title_pref_category_automatic_description_summary">Saat yksityiskohtaisia tekoälyn generoimien kuvien kuvauksia, kun valitset Access Tech Screen Reader-valikosta \"Kuvaile kuvaa\".\n\nVoit myös saada kuvaukset automaattisesti, kun kohdistat kuvaan tai kuvakkeeseen. Automaattiset kuvaukset toimivat ilman internetyhteyttä.</string>
   <string name="title_pref_icon_detection">Automaattiset kuvakkeiden kuvaukset</string>
   <string name="title_pref_image_description">Automaattiset kuvien kuvaukset</string>
   <string name="title_pref_text_recognition">Automaattiset kuvien tekstien kuvaukset</string>
@@ -349,8 +349,8 @@
   <string name="summary_pref_gemini_support_disabled">Gemini on poistettu käytöstä</string>
   <string name="screen_dimmed">Näyttö piilotettu</string>
   <string name="screen_brightness_restored">Näyttö näkyvillä</string>
-  <string name="screen_dimming_exit_instruction_line1">SandFlyn esteettömyyspalvelu on piilottanut näytön</string>
-  <string name="screen_dimming_exit_instruction_line2">Jos haluat muuttaa valinnan, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> avataksesi SandFly-valikon, valitse \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\" ja kaksoisnapauta.</string>
+  <string name="screen_dimming_exit_instruction_line1">Access Tech Screen Readern esteettömyyspalvelu on piilottanut näytön</string>
+  <string name="screen_dimming_exit_instruction_line2">Jos haluat muuttaa valinnan, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> avataksesi Access Tech Screen Reader-valikon, valitse \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\" ja kaksoisnapauta.</string>
   <string name="shortcut_title_basic_navigation">Perusnavigointi</string>
   <string name="shortcut_title_system_actions">Järjestelmän toiminnot</string>
   <string name="shortcut_title_reading_control">Lukeminen</string>
@@ -378,7 +378,7 @@
   <string name="shortcut_notifications">Ilmoitukset</string>
   <string name="shortcut_quick_settings">Pika-asetukset</string>
   <string name="shortcut_show_custom_actions">Näytä omat toiminnot</string>
-  <string name="shortcut_sandfly_breakout">Avaa SandFly-valikko</string>
+  <string name="shortcut_sandfly_breakout">Avaa Access Tech Screen Reader-valikko</string>
   <string name="shortcut_pause_or_resume_feedback">Keskeytä puhe tai jatka sitä</string>
   <string name="shortcut_toggle_voice_feedback">Laita puhe päälle tai pois päältä</string>
   <string name="shortcut_read_from_top">Lue alusta alkaen</string>
@@ -393,10 +393,10 @@
   <string name="shortcut_perform_click_action">Aktivoi</string>
   <string name="shortcut_perform_double_click_action">Kaksoisklikkaa</string>
   <string name="shortcut_perform_long_click_action">Kosketa pitkään</string>
-  <string name="sandfly_menu_title">SandFly-valikko</string>
+  <string name="sandfly_menu_title">Access Tech Screen Reader-valikko</string>
   <string name="sandfly_menu_close_button_text">@string/close_string</string>
   <string name="sandfly_menu_more_options_text">Saat lisää vaihtoehtoja, kun laite on otettu käyttöön tai lukitus avattu</string>
-  <string name="sandfly_menu_title_content_description">SandFly-valikko. Tutki SandFly-valikon vaihtoehtoja pyyhkäisemällä oikealle.\n\nJos haluat palata ohjeeseen, pyyhkäise näytön reunasta vasemmalle tai oikealle kahdella sormella.</string>
+  <string name="sandfly_menu_title_content_description">Access Tech Screen Reader-valikko. Tutki Access Tech Screen Reader-valikon vaihtoehtoja pyyhkäisemällä oikealle.\n\nJos haluat palata ohjeeseen, pyyhkäise näytön reunasta vasemmalle tai oikealle kahdella sormella.</string>
   <string name="shortcut_show_language_options">Vaihda puheen kieltä</string>
   <string name="shortcut_select_next_setting">Seuraava lukuasetus</string>
   <string name="shortcut_select_previous_setting">Edellinen lukuasetus</string>
@@ -474,7 +474,7 @@
   <string name="title_show_screen_search">Näyttöhaku</string>
   <string name="title_show_voice_commands">Äänikomennot</string>
   <string name="title_show_keyboard_shortcuts">Pikanäppäimet</string>
-  <string name="sandfly_show_sandfly_settings">SandFly-asetukset</string>
+  <string name="sandfly_show_sandfly_settings">Access Tech Screen Reader-asetukset</string>
   <string name="title_show_braille_display_settings">Pistekirjoitusnäytön asetukset</string>
   <string name="title_granularity_default">Oletusnavigointi</string>
   <string name="title_action_dismiss">Ohita</string>
@@ -493,15 +493,15 @@
   <string name="summary_granularity">Lue merkki, sana, rivi tai muu kerrallaan</string>
   <string name="summary_read_from_top">Lue kaikki näytöllä olevat kohteet ylhäältä alkaen</string>
   <string name="summary_read_from_current">Lue kaikki näytöllä olevat kohteet korostetusta kohteesta alkaen</string>
-  <string name="summary_copy_last_spoken_phrase">Kopioi viimeinen SandFlyn sanoma lause leikepöydälle, jotta voit liittää tekstin</string>
-  <string name="summary_spell_last_spoken_phrase">Lue viimeinen SandFlyn sanoma lause kirjain kerrallaan</string>
-  <string name="summary_repeat_last_spoken_phrase">Kuuntele viimeinen SandFlyn sanoma lause uudelleen</string>
+  <string name="summary_copy_last_spoken_phrase">Kopioi viimeinen Access Tech Screen Readern sanoma lause leikepöydälle, jotta voit liittää tekstin</string>
+  <string name="summary_spell_last_spoken_phrase">Lue viimeinen Access Tech Screen Readern sanoma lause kirjain kerrallaan</string>
+  <string name="summary_repeat_last_spoken_phrase">Kuuntele viimeinen Access Tech Screen Readern sanoma lause uudelleen</string>
   <string name="summary_perform_screen_search">Lisää hakutermi löytääksesi tekstin näytöltä</string>
-  <string name="summary_voice_commands">Ohjaa SandFlyta äänikomennoilla</string>
+  <string name="summary_voice_commands">Ohjaa Access Tech Screen Readerta äänikomennoilla</string>
   <string name="summary_show_hide_screen">Piilota näyttö, jotta muut eivät voi nähdä sitä julkisilla paikoilla. Kun olet piilottanut näytön, palauta se normaalitilaan.</string>
   <string name="summary_control_speak_time">Valitse, sanotaanko aika ääneen, kun laitat näytön päälle</string>
   <string name="summary_show_keyboard_shortcuts_preferences">Avaa pikanäppäinlista</string>
-  <string name="summary_sandfly_preferences">Avaa SandFly-asetukset</string>
+  <string name="summary_sandfly_preferences">Avaa Access Tech Screen Reader-asetukset</string>
   <string name="summary_braile_display_preferences">Avaa pistekirjoitusnäytön asetukset</string>
   <string name="summary_system_actions">Avaa \"Kaikki sovellukset\" ja \"Pika-asetukset\"</string>
   <string name="summary_tts_settings">Avaa Tekstistä puheeksi ‑asetukset</string>
@@ -542,14 +542,14 @@
   <string name="summary_row">Siirry taulukon rivistä toiseen</string>
   <string name="summary_column">Siirry taulukon sarakkeesta toiseen</string>
   <string name="summary_granularity_default">Lue kohteet yksi kerrallaan</string>
-  <string name="summary_speech_rate">Muuta SandFlyn puhenopeutta</string>
+  <string name="summary_speech_rate">Muuta Access Tech Screen Readern puhenopeutta</string>
   <string name="summary_selector_menu_verbosity">Valitse, luetaanko näppäimet, käyttövihjeet ja muita asioita ääneen</string>
   <string name="summary_selector_menu_punctuation">Valitse, sanotaanko välimerkit ja symbolit ääneen</string>
   <string name="summary_language">Valitse puhuttava kieli valittavista Tekstistä puheeksi ‑kielistä</string>
   <string name="summary_sound_feedback">Kuule äänitehosteet käytön aikana (esim. toiminnosta kertova piippaus)</string>
   <string name="summary_vibration_feedback">Tunne värinä merkkinä toiminnoista (esim. kohteen valitsemisesta). Tämä ei vaikuta sovelluksista tai järjestelmästä tulevaan värinään.</string>
   <string name="summary_hide_screen">Piilota näyttö, jotta muut eivät voi nähdä sitä</string>
-  <string name="summary_audio_ducking">Hiljennä muita ääniä, kun SandFly puhuu</string>
+  <string name="summary_audio_ducking">Hiljennä muita ääniä, kun Access Tech Screen Reader puhuu</string>
   <string name="summary_support_scroll_seq">Vieritä eteenpäin tai taaksepäin</string>
   <string name="summary_support_change_a11y_volume">Lisää tai vähennä saavutettavuuden äänenvoimakkuutta</string>
   <string name="summary_support_change_touch_explore_latency">Lisää tai vähennä kirjoittamisen valinnan viivettä</string>
@@ -558,7 +558,7 @@
   <string name="summary_screen_overview_no_actions">Kuuntele yhteenveto näytöllä olevasta sisällöstä</string>
   <string name="summary_image_caption">Lue ääneen teksti ja kuvakkeet valitusta kuvasta</string>
   <string name="summary_typo_suggestions">Näyttää, kun kohdistin on kirjoitusvirheen päällä</string>
-  <string name="summary_cache_keyboard_keys">SandFly esilataa ilmoituksia, jotta viive kirjoittamisen aikana lyhenee</string>
+  <string name="summary_cache_keyboard_keys">Access Tech Screen Reader esilataa ilmoituksia, jotta viive kirjoittamisen aikana lyhenee</string>
   <string name="summary_cache_keyboard_keys_disabled">Käytä Google Tekstistä puheeksi ‑ominaisuutta</string>
   <string name="title_pref_shortcut_up">Pyyhkäise ylös</string>
   <string name="title_pref_shortcut_up_xr">Toissijainen kämmen sisäänpäin, nipistä ja pyyhkäise ylös</string>
@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Androidin fyysisen näppäimistön asetukset</string>
   <string name="title_pref_keypad_letter_keys">Kirjainnäppäimet painavat numeronäppäimistön painikkeita</string>
   <string name="title_pref_enter_sends_messages">Enter lähettää viestit</string>
-  <string name="sandfly_keyboard_name">SandFly-näppäimistö</string>
+  <string name="sandfly_keyboard_name">Access Tech Screen Reader-näppäimistö</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Pohjassa pidetyn näppäimen syöte</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt-merkki</item>
@@ -660,7 +660,7 @@
   <string name="sandfly_keyboard_chooser_item">%1$s, %2$d / %3$d</string>
   <string name="sandfly_keyboard_no_matches">Ei tuloksia</string>
   <string name="sandfly_keyboard_chooser_closed">Suljettu</string>
-  <string name="sandfly_keyboard_needed">Vaatii SandFly-näppäimistön tekstikentässä</string>
+  <string name="sandfly_keyboard_needed">Vaatii Access Tech Screen Reader-näppäimistön tekstikentässä</string>
   <string name="shortcut_toggle_editing_mode">Muokkaustila päälle tai pois</string>
   <string name="sandfly_keyboard_editing_mode_on">Muokkaustila päällä</string>
   <string name="sandfly_keyboard_editing_mode_off">Muokkaustila pois</string>
@@ -686,7 +686,7 @@
   <string name="label_dialog_text">Kirjoita elementin tunnisteena käytettävä teksti\nSisäisen näkymän nimi: %1$s</string>
   <string name="label_dialog_edit_hint">Tunnisteteksti</string>
   <string name="label_import">Tuo omat tunnisteet</string>
-  <string name="label_import_dialog_title">Tuo omat tunnisteet SandFlyhin</string>
+  <string name="label_import_dialog_title">Tuo omat tunnisteet Access Tech Screen Readerhin</string>
   <string name="label_import_dialog_message">Valitse, haluatko ohittaa olemassa olevat tunnisteet vai korvata ne uusilla, jos näissä on ristiriita.</string>
   <string name="label_import_dialog_skip">Ohita</string>
   <string name="label_import_dialog_override">Korvaa</string>
@@ -699,7 +699,7 @@
   <string name="label_choose_app_to_import">Valitse sovellus tunnisteiden tuomista varten:</string>
   <string name="label_choose_app_to_export">Valitse sovellus tunnisteiden viemiseen:</string>
   <string name="dialog_title_dim_screen">Piilotetaanko näyttö?</string>
-  <string name="dialog_message_dim_screen">Tämä laittaa näytön pois päältä yksityisyyden parantamiseksi. Osa sisällöstä saattaa silti näkyä, esimerkiksi näytön uudelleenkäynnistämistä koskevat viestit tai saavutettavuusominaisuuksien (esim. SandFlyn) valikot.</string>
+  <string name="dialog_message_dim_screen">Tämä laittaa näytön pois päältä yksityisyyden parantamiseksi. Osa sisällöstä saattaa silti näkyä, esimerkiksi näytön uudelleenkäynnistämistä koskevat viestit tai saavutettavuusominaisuuksien (esim. Access Tech Screen Readern) valikot.</string>
   <string name="button_disable_all_events">Poista kaikki käytöstä</string>
   <string name="button_enable_all_events">Ota kaikki käyttöön</string>
   <string name="dialog_title_disable_exploration">Poistetaanko kosketuksella tutkiminen käytöstä?</string>
@@ -716,7 +716,7 @@
   <string name="dialog_title_diagnosis_mode">Otetaanko diagnoositila käyttöön?</string>
   <string name="dialog_message_diagnosis_mode">Diagnoositilasta on apua virheenkorjauksessa.  Diagnoositila ohittaa napautuksen neljällä sormella ja tallentaa järjestelmälokeihin kaappauksen näytön sisällöstä.  Näytöllä voi olla henkilökohtaisia tietoja. \n\n Haluatko ottaa diagnoositilan käyttöön?</string>
   <string name="title_request_phone_permission">Sallitaanko pääsy puhelimeen?</string>
-  <string name="message_request_phone_permission">Tämän avulla SandFly voi vähentää ilmoituksia puhelun aikana</string>
+  <string name="message_request_phone_permission">Tämän avulla Access Tech Screen Reader voi vähentää ilmoituksia puhelun aikana</string>
   <string name="continue_button">Jatka</string>
   <string name="links">Linkit</string>
   <string name="start_of_page">Tämä on ensimmäinen %1$s.</string>
@@ -772,7 +772,7 @@
   <string name="title_pref_a11y_volume">Esteettömyyden äänenvoimakkuus</string>
   <string name="title_pref_touch_explore_latency">Kirjoittamisen valinnan viive</string>
   <string name="title_pref_touch_focus_latency">Valinnan viive</string>
-  <string name="message_pref_touch_focus_latency">Lyhyempi viive saa SandFlyn puhumaan nopeammin näytön koskettamisen jälkeen</string>
+  <string name="message_pref_touch_focus_latency">Lyhyempi viive saa Access Tech Screen Readern puhumaan nopeammin näytön koskettamisen jälkeen</string>
   <string name="message_pref_typing_method_prefix">Jos haluat mahdollisimman vähän viivettä kirjoittamiseen, valitse \"Valitse painike painamalla sormella ja nosta sitten sormesi\"</string>
   <string name="message_pref_typing_method_postfix">Voit myös kirjoittaa milloin tahansa käyttämällä jaettua napautusta. Voit tehdä tämän valitsemalla painikkeen painamalla sormella ja napauttamalla näyttöä toisella sormella.</string>
   <string name="title_pref_sandfly_speech_rate">Puhenopeus</string>
@@ -802,13 +802,13 @@
   <string name="msg_matches_found">{matches,plural, =0{Ei vastaavuuksia tässä näkymässä}=1{# vastaavuus}other{# vastaavuutta}}</string>
   <string name="msg_no_matches">Ei tuloksia tällä näytöllä</string>
   <string name="dialog_title_continuous_reading_mode">Miten jatkuva lukeminen toimii</string>
-  <string name="dialog_message_continuous_reading_mode">Kun olet valinnut \"Lue alusta alkaen\" tai \"Lue korostetusta kohteesta\", voit edelleen siirtyä edelliseen tai seuraavaan kohtaan samalla kun tekstiä luetaan. Tämä helpottaa eteen- ja taaksepäin siirtymistä.\n\nVoit säätää SandFlyn äänenvoimakkuutta lukemisen aikana äänenvoimakkuuden lisäys- ja vähennyspainikkeilla.</string>
+  <string name="dialog_message_continuous_reading_mode">Kun olet valinnut \"Lue alusta alkaen\" tai \"Lue korostetusta kohteesta\", voit edelleen siirtyä edelliseen tai seuraavaan kohtaan samalla kun tekstiä luetaan. Tämä helpottaa eteen- ja taaksepäin siirtymistä.\n\nVoit säätää Access Tech Screen Readern äänenvoimakkuutta lukemisen aikana äänenvoimakkuuden lisäys- ja vähennyspainikkeilla.</string>
   <string name="always_show_this_message_label">Näytä tämä viesti aina</string>
-  <string name="dialog_title_voice_commands">Ohjaa SandFlyta äänikomennoilla</string>
-  <string name="dialog_message_voice_commands">Kokeile vaikka näitä:\n\n• Kopioi\n• Lue korostetusta kohteesta alkaen\n• Etsi [tallennus]\n• Puhu [nopeammin]\n• SandFly-asetukset\n\nSano \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\", niin näet kaikki mahdolliset komennot</string>
+  <string name="dialog_title_voice_commands">Ohjaa Access Tech Screen Readerta äänikomennoilla</string>
+  <string name="dialog_message_voice_commands">Kokeile vaikka näitä:\n\n• Kopioi\n• Lue korostetusta kohteesta alkaen\n• Etsi [tallennus]\n• Puhu [nopeammin]\n• Access Tech Screen Reader-asetukset\n\nSano \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\", niin näet kaikki mahdolliset komennot</string>
   <string name="start_voice_command">Äänikomentojen käyttö</string>
-  <string name="dialog_title_pass_through_mode">Ohita SandFly-eleet käyttääksesi järjestelmäeleitä</string>
-  <string name="dialog_message_pass_through_mode">Kun kuulet äänimerkin, voit käyttää järjestelmäelettä, jota SandFly ei tue. Tätä kutsutaan läpivientieleeksi.</string>
+  <string name="dialog_title_pass_through_mode">Ohita Access Tech Screen Reader-eleet käyttääksesi järjestelmäeleitä</string>
+  <string name="dialog_message_pass_through_mode">Kun kuulet äänimerkin, voit käyttää järjestelmäelettä, jota Access Tech Screen Reader ei tue. Tätä kutsutaan läpivientieleeksi.</string>
   <string name="hint_pass_through_mode_on_for_keyboard_shortcuts">Seuraava näppäimen painallus ohitetaan</string>
   <string name="screen_search_hint_type_search_screen">Hakunäyttö</string>
   <string name="screen_search_hint_type_search_headings">Hae otsikoita</string>
@@ -817,7 +817,7 @@
   <string name="screen_search_hint_type_search_controls">Hakuasetukset</string>
   <string name="screen_search_hint_type_search_tables">Hae taulukoita</string>
   <string name="sandfly_notification_channel_name">@string/sandfly_label</string>
-  <string name="sandfly_notification_channel_description">SandFlyn ilmoituskanava</string>
+  <string name="sandfly_notification_channel_description">Access Tech Screen Readern ilmoituskanava</string>
   <string name="speech_pitch_maximum">Korkein puheen äänenkorkeus</string>
   <string name="speech_pitch_minimum">Matalin puheen äänenkorkeus</string>
   <string name="reset_speech_rate_and_pitch">Nollaa puhenopeus ja äänenkorkeus</string>
@@ -831,13 +831,13 @@
   <string name="adjust_granularity_hint">%1$s lukeaksesi %2$stasolla</string>
   <string name="adjust_typo_hint">%1$s, niin näet ehdotuksia</string>
   <string name="use_action_hint">Suorita toiminto kaksoisnapauttamalla</string>
-  <string name="no_adjust_setting_gesture">Jos haluat käyttää tätä, siirry SandFly-asetuksiin ja lisää ele toiminnolle \"<xliff:g example="selected setting next action">%1$s</xliff:g>\"</string>
-  <string name="no_navigate_typo_gesture">Jos haluat käyttää tätä, palaa SandFly-asetuksiin ja lisää ele oikeinkirjoituksen tarkistusta varten</string>
+  <string name="no_adjust_setting_gesture">Jos haluat käyttää tätä, siirry Access Tech Screen Reader-asetuksiin ja lisää ele toiminnolle \"<xliff:g example="selected setting next action">%1$s</xliff:g>\"</string>
+  <string name="no_navigate_typo_gesture">Jos haluat käyttää tätä, palaa Access Tech Screen Reader-asetuksiin ja lisää ele oikeinkirjoituksen tarkistusta varten</string>
   <string name="use_spelling_suggestion_hint">Korvaa teksti kaksoisnapauttamalla</string>
   <string name="screen_search_keyword_hint">avainsana on %1$s</string>
-  <string name="screen_search_no_keyword_hint">Ei vielä avainsanaa. Aloita uusi haku koskettamalla pitkään kolmella sormella tai avaamalla näyttöhaku SandFly-valikosta.</string>
-  <string name="screen_search_no_keyword_hint_pre_r">Ei vielä avainsanaa. Aloita uusi haku pyyhkäisemällä vasemmalle ja sitten alas tai avaamalla näyttöhaku SandFly-valikosta.</string>
-  <string name="switch_to_braille_keyboard_failure_msg">Pistekirjoitusnäppäimistö ei ole päällä. Ota se käyttöön SandFly-asetuksista ja yritä uudelleen.</string>
+  <string name="screen_search_no_keyword_hint">Ei vielä avainsanaa. Aloita uusi haku koskettamalla pitkään kolmella sormella tai avaamalla näyttöhaku Access Tech Screen Reader-valikosta.</string>
+  <string name="screen_search_no_keyword_hint_pre_r">Ei vielä avainsanaa. Aloita uusi haku pyyhkäisemällä vasemmalle ja sitten alas tai avaamalla näyttöhaku Access Tech Screen Reader-valikosta.</string>
+  <string name="switch_to_braille_keyboard_failure_msg">Pistekirjoitusnäppäimistö ei ole päällä. Ota se käyttöön Access Tech Screen Reader-asetuksista ja yritä uudelleen.</string>
   <string name="suggestions_window_available">Ehdotuksia saatavilla</string>
   <string name="suggestions_window_available_with_gesture">Ehdotuksia saatavilla. Jos haluat nähdä ne, %1$s</string>
   <string name="heads_up_window_available">Ilmoitus saatavilla</string>
@@ -851,25 +851,25 @@
   <string name="training_finish_button">Valmis</string>
   <string name="training_navigate_up">Siirry ylös</string>
   <string name="training_tip">Vinkki</string>
-  <string name="tv_training_overview_step_title">Miten SandFly toimii</string>
+  <string name="tv_training_overview_step_title">Miten Access Tech Screen Reader toimii</string>
   <string name="tv_training_overview_step_summary">Access Tech Screen Reader on Googlen TalkBackiin perustuva näytönlukuohjelma. Se lukee näytöllä olevan tekstin ääneen ja antaa äänipalautetta, joten voit käyttää laitetta katsomatta näyttöä.\n\nKun Access Tech Screen Reader on päällä, näytön valittu kohde puhutaan ääneen. Mukana voi olla myös lisätietoa tai kontekstin kuvailua.\n\nJatka painamalla Valitse. Valitse-painike on ohjauslevyn keskiosassa. Levy on suuri pyöreä painike kaukosäätimen yläosassa.</string>
   <string name="tv_training_remote_step_title">Kaukosäätimen käyttö</string>
   <string name="tv_training_remote_step_summary">Siirry näytöllä kaukosäätimen yläosassa olevan pyöreän suuntanäppäimen avulla. Valitse kohde painamalla kaukosäätimen yläosassa olevan suuntanäppäimen keskikohtaa.\n\nTakaisin-painike on toisella rivillä vasemmalla. Oikealla puolella on Assistant-painike.\n\nAloitusnäyttöpainike on kolmannella rivillä vasemmalla. Oikealla puolella on mykistyspainike.\n\nYouTube-pikanäppäin on neljännellä rivillä vasemmalla. Oikealla puolella on Netflix-pikanäppäin.\n\nAlimmalla rivillä on kaksi pientä painiketta. Vasemmalla on virtapainike. Oikeanpuoleisella painikkeella avataan television tuloliitäntävalikko.\n\nÄänenvoimakkuuspainikkeet ovat kaukosäätimen oikealla sivulla.\n\nJatka painamalla Valitse.</string>
-  <string name="tv_training_shortcut_step_title">SandFly-pikanäppäimet</string>
-  <string name="tv_training_shortcut_step_summary">Voit käyttää SandFlyta nopeasti painamalla alas‑ ja takaisin-painikkeita samaan aikaan kolmen sekunnin ajan. Tämä laittaa SandFlyn päälle tai pois päältä.\n\nVoit käyttää pikakomentoa myös television asetuksista.\n\nJatka painamalla Valitse.</string>
-  <string name="new_feature_in_sandfly_title">SandFlyn uudet ominaisuudet</string>
+  <string name="tv_training_shortcut_step_title">Access Tech Screen Reader-pikanäppäimet</string>
+  <string name="tv_training_shortcut_step_summary">Voit käyttää Access Tech Screen Readerta nopeasti painamalla alas‑ ja takaisin-painikkeita samaan aikaan kolmen sekunnin ajan. Tämä laittaa Access Tech Screen Readern päälle tai pois päältä.\n\nVoit käyttää pikakomentoa myös television asetuksista.\n\nJatka painamalla Valitse.</string>
+  <string name="new_feature_in_sandfly_title">Access Tech Screen Readern uudet ominaisuudet</string>
   <string name="exit_tutorial_title">Oletko valmis?</string>
-  <string name="exit_tutorial_content">Voit palata ohjeisiin milloin tahansa SandFly-asetuksissa.</string>
-  <string name="exit_onboarding_content">Voit milloin tahansa palata SandFly-asetuksiin tarkistamaan uudet ominaisuudet.</string>
+  <string name="exit_tutorial_content">Voit palata ohjeisiin milloin tahansa Access Tech Screen Reader-asetuksissa.</string>
+  <string name="exit_onboarding_content">Voit milloin tahansa palata Access Tech Screen Reader-asetuksiin tarkistamaan uudet ominaisuudet.</string>
   <string name="keep_reviewing_tutorial_button">Jatka ohjeiden parissa</string>
-  <string name="welcome_to_updated_sandfly_title">Tervetuloa uuteen SandFlyhin</string>
+  <string name="welcome_to_updated_sandfly_title">Tervetuloa uuteen Access Tech Screen Readerhin</string>
   <string name="navigation_heading">Siirtyminen</string>
   <string name="setting_selector_heading">Lukuasetukset</string>
   <string name="new_shortcut_gesture_pause_or_play_media_text">Voit keskeyttää video- tai musiikkisovelluksen median toiston tai jatkaa sitä kaksoisnapauttamalla kahdella sormella. Kokeile nyt.</string>
   <string name="new_shortcut_gesture_pause_or_play_media_subtext">Muissa sovelluksissa tätä elettä saatetaan käyttää puhelun vastaamiseen tai lopettamiseen. Kaikki sovellukset eivät välttämättä tue tätä elettä.</string>
   <string name="new_shortcut_gesture_pause_media_announcement">Media keskeytetty tai käynnissä. Tämä keskeyttää tai toistaa yleensä nykyisen videon tai musiikin. Pyyhkäise oikealle jatkaaksesi.</string>
-  <string name="new_shortcut_gesture_stop_speech_text">Voit pysäyttää SandFlyn puheen väliaikaisesti napauttamalla kahdella sormella.</string>
-  <string name="new_shortcut_gesture_stop_speech_announcement">SandFlyn puhe on pysäytetty. Tämä pysäyttää yleensä SandFlyn juuri puhuman lauseen. Pyyhkäise oikealle jatkaaksesi.</string>
+  <string name="new_shortcut_gesture_stop_speech_text">Voit pysäyttää Access Tech Screen Readern puheen väliaikaisesti napauttamalla kahdella sormella.</string>
+  <string name="new_shortcut_gesture_stop_speech_announcement">Access Tech Screen Readern puhe on pysäytetty. Tämä pysäyttää yleensä Access Tech Screen Readern juuri puhuman lauseen. Pyyhkäise oikealle jatkaaksesi.</string>
   <string name="new_shortcut_gesture_copy_text_text">Voit kopioida tekstin kaksoisnapauttamalla kolmella sormella.</string>
   <string name="new_shortcut_gesture_copy_text_announcement">Teksti kopioitu. Tämä kopioi yleensä valitun tekstin. Pyyhkäise oikealle jatkaaksesi.</string>
   <string name="new_shortcut_gesture_paste_text_text">Voit liittää tekstiä kolmoisnapauttamalla kolmella sormella.</string>
@@ -879,27 +879,27 @@
   <string name="new_shortcut_gesture_selection_mode_text">Voit aloittaa tai lopettaa tekstin valintatilan kaksoisnapauttamalla kahdella sormella ja pitämällä painettuna.</string>
   <string name="new_shortcut_gesture_selection_mode_on_announcement">Valintatila päällä tai poissa päältä. Tekstin valintatila otetaan yleensä käyttöön tai poistetaan käytöstä, kun olet syötekentässä. Pyyhkäise oikealle jatkaaksesi.</string>
   <string name="new_shortcut_gesture_reading_menu_text">Voit käyttää lukuasetuksia pyyhkäisemällä oikealle tai vasemmalle kolmella sormella. Voit myös pyyhkäistä ylös tai alas kolmella sormella.</string>
-  <string name="new_shortcut_gesture_note">Huom. Olet muokannut joitakin eleitä, joten nämä tiedot eivät välttämättä ole oikein. Voit tarkistaa eleesi SandFly-asetuksista.</string>
-  <string name="welcome_to_android11_text">SandFlyhin on lisätty uusia eleitä, jotta sen käyttö olisi entistä nopeampaa ja helpompaa.\n\nTällä näytöllä voit kokeilla uusia eleitä. Voit lukea nämä tiedot milloin tahansa SandFly-asetuksista.</string>
-  <string name="new_gesture_notification_title">SandFlyn uudet eleet</string>
-  <string name="new_gesture_notification_content">Napauta, niin näet ohjeet SandFlyn nopeampaan käyttöön uusilla eleillä.</string>
+  <string name="new_shortcut_gesture_note">Huom. Olet muokannut joitakin eleitä, joten nämä tiedot eivät välttämättä ole oikein. Voit tarkistaa eleesi Access Tech Screen Reader-asetuksista.</string>
+  <string name="welcome_to_android11_text">Access Tech Screen Readerhin on lisätty uusia eleitä, jotta sen käyttö olisi entistä nopeampaa ja helpompaa.\n\nTällä näytöllä voit kokeilla uusia eleitä. Voit lukea nämä tiedot milloin tahansa Access Tech Screen Reader-asetuksista.</string>
+  <string name="new_gesture_notification_title">Access Tech Screen Readern uudet eleet</string>
+  <string name="new_gesture_notification_content">Napauta, niin näet ohjeet Access Tech Screen Readern nopeampaan käyttöön uusilla eleillä.</string>
   <string name="dump_node_tree_description">Solmupuu on lisätty lokeihin.</string>
   <string name="report_gesture_description">Tässä on viime aikoina tehdyt eleet. Ilmoita, mikä ele on väärä ja mitä odotit sen sijaan.</string>
-  <string name="update_welcome_sandfly_16.1">Tämä SandFly-päivitys tuo tuen Kuvaile näyttöä ‑ominaisuudelle useammilla kielillä sekä muita laadunparannuksia, jotka helpottavat SandFlyn käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin siirtymällä SandFly-asetuksiin &gt; SandFlyn uudet ominaisuudet.</string>
-  <string name="update_welcome_sandfly_16.1_tts">Tämä SandFly-päivitys tuo tukea Kuvaile näyttöä ‑ominaisuudelle useammilla kielillä sekä muita laadunparannuksia, jotka helpottavat SandFlyn käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin siirtymällä SandFly-asetuksiin ja valitsemalla SandFlyn uudet ominaisuudet.</string>
+  <string name="update_welcome_sandfly_16.1">Tämä Access Tech Screen Reader-päivitys tuo tuen Kuvaile näyttöä ‑ominaisuudelle useammilla kielillä sekä muita laadunparannuksia, jotka helpottavat Access Tech Screen Readern käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin siirtymällä Access Tech Screen Reader-asetuksiin &gt; Access Tech Screen Readern uudet ominaisuudet.</string>
+  <string name="update_welcome_sandfly_16.1_tts">Tämä Access Tech Screen Reader-päivitys tuo tukea Kuvaile näyttöä ‑ominaisuudelle useammilla kielillä sekä muita laadunparannuksia, jotka helpottavat Access Tech Screen Readern käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin siirtymällä Access Tech Screen Reader-asetuksiin ja valitsemalla Access Tech Screen Readern uudet ominaisuudet.</string>
   <string name="shortcut_for_dictation_title">Puhekirjoituksen pikanäppäin</string>
   <string name="shortcut_for_dictation_content">Kun käytät Gboardia, voit aloittaa tai lopettaa puhekirjoituksen kaksoisnapauttamalla kahdella sormella.
 &lt;br&gt;
 &lt;br&gt;Varmista, että sinulla on &lt;a href=\"https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin\"&gt;Gboardin uusin versio Google Playsta&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_content_without_google_play">Kun Gboard on näytöllä, voit aloittaa sanelun kaksoisnapauttamalla kahdella sormella ja lopettaa sen kaksoisnapauttamalla kahdella sormella.</string>
   <string name="announcing_text_formatting_title">Ilmoitus tekstin muotoilusta</string>
-  <string name="announcing_text_formatting_header">SandFly voi nyt ilmoittaa muutoksista tekstin muotoiluun, kuten lihavointiin, kursivointiin ja tekstin väriin. Näin pääset alkuun:</string>
-  <string name="announcing_text_formatting_option1">Tarkenna muotoiltuun kohteeseen, avaa SandFly-valikko ja valitse \"Kuvaile tekstin muotoilua\" tai</string>
+  <string name="announcing_text_formatting_header">Access Tech Screen Reader voi nyt ilmoittaa muutoksista tekstin muotoiluun, kuten lihavointiin, kursivointiin ja tekstin väriin. Näin pääset alkuun:</string>
+  <string name="announcing_text_formatting_option1">Tarkenna muotoiltuun kohteeseen, avaa Access Tech Screen Reader-valikko ja valitse \"Kuvaile tekstin muotoilua\" tai</string>
   <string name="announcing_text_formatting_option2">Lisää tekstin muotoilun lukuasetus, jolla voi laittaa muotoilumuutoksista ilmoittamisen päälle tai pois päältä.</string>
   <string name="announcing_text_formatting_middle">Kun olet valmis kokeilemaan, tässä on esimerkki muotoillusta tekstistä:</string>
   <string name="announcing_text_formatting_tail">Jos haluat muuttaa tapaa, jolla muotoillusta tekstistä ilmoitetaan, siirry kohtaan %1$s.</string>
-  <string name="text_formatting_options_settings_path">SandFly-asetukset &gt; Puheen määrä &gt; Tekstin muotoiluasetukset</string>
-  <string name="text_formatting_options_settings_path_tts">SandFly-asetukset &gt; Puheen määrä &gt; Tekstin muotoiluasetukset</string>
+  <string name="text_formatting_options_settings_path">Access Tech Screen Reader-asetukset &gt; Puheen määrä &gt; Tekstin muotoiluasetukset</string>
+  <string name="text_formatting_options_settings_path_tts">Access Tech Screen Reader-asetukset &gt; Puheen määrä &gt; Tekstin muotoiluasetukset</string>
   <string name="announcing_text_formatiing_sample">Tämä teksti on &lt;b&gt;lihavoitu&lt;/b&gt; ja toimii kuin itsevarma huudahdus.
 &lt;br&gt;Tämä taas on &lt;u&gt;alleviivattu&lt;/u&gt;, ikään kuin hienovarainen vihjaus.&lt;br&gt;
 &lt;br&gt;&lt;span style=\"background-color:#f08080;\"&gt;Ruusuissa on punaa&lt;/span&gt;
@@ -910,30 +910,30 @@
 &lt;br&gt;
 &lt;br&gt;Värien takana voi piillä tietty merkitys. Varoittavana hehkuu joskus 
 &lt;br&gt;&lt;font color=\"#db372d\"&gt;punainen&lt;/font&gt;, ammattimaisuutta edustaa usein &lt;font color=\"#128937\"&gt;sininen&lt;/font&gt;.</string>
-  <string name="update_welcome_sandfly_16.2">Tämä SandFly-päivitys tuo fyysisille näppäimistöille uuden \"Parannettu näppäinkartta\" ‑ominaisuuden, tuen tekstin muotoiluilmoituksille ja uudelleensuunnitellun asettelun asetuksissa sekä muita parannuksia, jotka helpottavat SandFlyn käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin valitsemalla SandFly-asetukset &gt; SandFlyn uudet ominaisuudet.</string>
-  <string name="update_welcome_sandfly_16.2_tts">Tämä SandFly-päivitys tuo uuden \"Parannettu näppäinkartta\" ‑asetuksen fyysisille näppäimistöille, tuen tekstin muotoiluilmoituksille ja uudelleensuunnitellun asettelun asetuksissa sekä muita parannuksia, jotka helpottavat SandFlyn käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin valitsemalla SandFly-asetukset ja sitten SandFlyn uudet ominaisuudet.</string>
+  <string name="update_welcome_sandfly_16.2">Tämä Access Tech Screen Reader-päivitys tuo fyysisille näppäimistöille uuden \"Parannettu näppäinkartta\" ‑ominaisuuden, tuen tekstin muotoiluilmoituksille ja uudelleensuunnitellun asettelun asetuksissa sekä muita parannuksia, jotka helpottavat Access Tech Screen Readern käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin valitsemalla Access Tech Screen Reader-asetukset &gt; Access Tech Screen Readern uudet ominaisuudet.</string>
+  <string name="update_welcome_sandfly_16.2_tts">Tämä Access Tech Screen Reader-päivitys tuo uuden \"Parannettu näppäinkartta\" ‑asetuksen fyysisille näppäimistöille, tuen tekstin muotoiluilmoituksille ja uudelleensuunnitellun asettelun asetuksissa sekä muita parannuksia, jotka helpottavat Access Tech Screen Readern käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin valitsemalla Access Tech Screen Reader-asetukset ja sitten Access Tech Screen Readern uudet ominaisuudet.</string>
   <string name="new_settings_layout_title">Uusi asetusten asettelu</string>
   <string name="new_settings_layout_text">Asetusryhmät on päivitetty, jotta ominaisuudet löytyvät helpommin. Saatavilla on myös uusia asetuskategorioita, kuten näppäimistöasetukset.</string>
   <string name="split_tap_everywhere_title">Jaettu napautus kaikkialla</string>
   <string name="split_tap_everywhere_text">Voit nyt aktivoida kohteita jaetulla napautuksella kaikkialla, myös näppäimistön ulkopuolella. Voit käyttää sitä tutkimalla näyttöä yhdellä sormella ja aktivoimalla korostetun kohteen napauttamalla näyttöä toisella sormella nostamatta ensimmäistä sormea.</string>
   <string name="keyboard_enhanced_keymap_title">Näppäimistö: Parannettu näppäinkartta</string>
-  <string name="keyboard_enhanced_keymap_text">SandFlyssa on nyt fyysisille näppäimistöille \"Parannettu näppäinkartta\", jossa on monia uusia komentoja ja pikanäppäimiä. Parannus sisältää \"selaustilan\" tehokkaampaa verkossa siirtymistä varten, mikä sujuvoittaa siirtymistä ja käyttöä SandFlyn käyttäjille, jotka käyttävät fyysisiä näppäimistöjä. Voit vaihtaa \"Parannettu näppäinkartta\" ‑asetukseen kohdassa <xliff:g id="settings_path">%1$s</xliff:g>.\n\nJos käytät pistekirjoitusnäyttöä, voit myös käyttää uusia selaustilan pikanäppäimiä, joiden avulla voit siirtyä sisällössä suoraan pistekirjoitusnäytöltä. Osa pistekirjoitusnäytön pikanäppäimistä on muutettu tämän muutoksen vuoksi. Näet kaikki pistekirjoitusnäytön pikanäppäimet kohdassa <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
-  <string name="keyboard_shortcuts_link">SandFly-asetukset &gt; Pikanäppäimet</string>
-  <string name="keyboard_shortcuts_link_tts">SandFly-asetukset &gt; Pikanäppäimet</string>
+  <string name="keyboard_enhanced_keymap_text">Access Tech Screen Readerssa on nyt fyysisille näppäimistöille \"Parannettu näppäinkartta\", jossa on monia uusia komentoja ja pikanäppäimiä. Parannus sisältää \"selaustilan\" tehokkaampaa verkossa siirtymistä varten, mikä sujuvoittaa siirtymistä ja käyttöä Access Tech Screen Readern käyttäjille, jotka käyttävät fyysisiä näppäimistöjä. Voit vaihtaa \"Parannettu näppäinkartta\" ‑asetukseen kohdassa <xliff:g id="settings_path">%1$s</xliff:g>.\n\nJos käytät pistekirjoitusnäyttöä, voit myös käyttää uusia selaustilan pikanäppäimiä, joiden avulla voit siirtyä sisällössä suoraan pistekirjoitusnäytöltä. Osa pistekirjoitusnäytön pikanäppäimistä on muutettu tämän muutoksen vuoksi. Näet kaikki pistekirjoitusnäytön pikanäppäimet kohdassa <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
+  <string name="keyboard_shortcuts_link">Access Tech Screen Reader-asetukset &gt; Pikanäppäimet</string>
+  <string name="keyboard_shortcuts_link_tts">Access Tech Screen Reader-asetukset &gt; Pikanäppäimet</string>
   <string name="braille_display_settings_link">Pistekirjoitusnäytön asetukset</string>
   <string name="keyboard_smart_browse_mode_title">Näppäimistö: Älykäs selaustila</string>
-  <string name="keyboard_smart_browse_mode_text">SandFlyn älykäs selaustila laittaa selaustilan pois päältä muokkauskentässä, jotta voit kirjoittaa fyysisellä näppäimistöllä selatessasi verkkoa. Se laittaa selaustilan takaisin päälle, kun siirryt verkossa muuhun kuin muokkauskenttään, jotta voit jatkaa selaamista tehokkaasti. Voit laittaa älykkään selaustilan päälle tai pois päältä täällä: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_smart_browse_mode_text">Access Tech Screen Readern älykäs selaustila laittaa selaustilan pois päältä muokkauskentässä, jotta voit kirjoittaa fyysisellä näppäimistöllä selatessasi verkkoa. Se laittaa selaustilan takaisin päälle, kun siirryt verkossa muuhun kuin muokkauskenttään, jotta voit jatkaa selaamista tehokkaasti. Voit laittaa älykkään selaustilan päälle tai pois päältä täällä: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <string name="keyboard_tutorial_title">Näppäimistöohje</string>
-  <string name="keyboard_tutorial_text">SandFlyssa on nyt näppäimistöohje, jonka avulla voit oppia fyysisen näppäimistön parannetun näppäinkartan pikanäppäimet ja komennot. Pääset ohjeeseen siirtymällä kohtaan <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_tutorial_text">Access Tech Screen Readerssa on nyt näppäimistöohje, jonka avulla voit oppia fyysisen näppäimistön parannetun näppäinkartan pikanäppäimet ja komennot. Pääset ohjeeseen siirtymällä kohtaan <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <string name="tutorial_entry_point_title">Ohje</string>
-  <string name="welcome_to_sandfly_title">Tervetuloa käyttämään SandFlyta</string>
-  <string name="sandfly_is_on">SandFly on päällä</string>
-  <string name="sandfly_turn_off_description">SandFly lukee näytölläsi olevan sisällön ääneen ja muuttaa navigoinnin toimintaa laitteellasi. Voit laittaa sen pois päältä napauttamalla “Laita SandFly pois päältä” kaksi kertaa.</string>
-  <string name="turn_off_sandfly">Laita SandFly pois päältä</string>
+  <string name="welcome_to_sandfly_title">Tervetuloa käyttämään Access Tech Screen Readerta</string>
+  <string name="sandfly_is_on">Access Tech Screen Reader on päällä</string>
+  <string name="sandfly_turn_off_description">Access Tech Screen Reader lukee näytölläsi olevan sisällön ääneen ja muuttaa navigoinnin toimintaa laitteellasi. Voit laittaa sen pois päältä napauttamalla “Laita Access Tech Screen Reader pois päältä” kaksi kertaa.</string>
+  <string name="turn_off_sandfly">Laita Access Tech Screen Reader pois päältä</string>
   <string name="tap_again_to_turn_off">Laita se pois päältä napauttamalla uudelleen</string>
-  <string name="sandfly_turn_off_description_pointer_and_touch">SandFly lukee näytölläsi olevan sisällön ääneen ja muuttaa navigoinnin toimintaa laitteellasi. Laita se pois päältä valitsemalla \"Laita SandFly pois päältä\" tai napauttamalla sitä kaksi kertaa.</string>
-  <string name="welcome_to_sandfly_text">SandFly antaa äänipalautetta, joten voit käyttää laitetta näyttöä katsomatta. SandFly voi auttaa, jos näytön näkemisessä on vaikeuksia. \n\nJos haluat laittaa SandFlyn päälle tai pois päältä nopeasti äänenvoimakkuuspainikkeilla, voit ottaa pikanäppäimen käyttöön SandFly-asetuksissa &gt; SandFly-pikanäppäimet.\n\nKun SandFly on päällä, näytöllä korostettu kohde sanotaan ääneen.\n\nPyyhkäisemällä oikealle siirryt seuraavaan kohteeseen ja pyyhkäisemällä vasemmalle siirryt edelliseen.\n\nPyyhkäise oikealle löytääksesi Seuraava-painikkeen.</string>
-  <string name="welcome_to_sandfly_text_tts">SandFly antaa äänipalautetta, joten voit käyttää laitetta näyttöä katsomatta. SandFly voi auttaa, jos näytön näkemisessä on vaikeuksia. \n\nJos haluat laittaa SandFlyn päälle tai pois päältä nopeasti äänenvoimakkuuspainikkeilla, voit ottaa pikanäppäimen käyttöön SandFly-asetuksissa &gt; SandFly-pikanäppäimet.\n\nKun SandFly on päällä, näytöllä korostettu kohde sanotaan ääneen.\n\nPyyhkäisemällä oikealle siirryt seuraavaan kohteeseen ja pyyhkäisemällä vasemmalle siirryt edelliseen.\n\nPyyhkäise oikealle löytääksesi Seuraava-painikkeen.</string>
+  <string name="sandfly_turn_off_description_pointer_and_touch">Access Tech Screen Reader lukee näytölläsi olevan sisällön ääneen ja muuttaa navigoinnin toimintaa laitteellasi. Laita se pois päältä valitsemalla \"Laita Access Tech Screen Reader pois päältä\" tai napauttamalla sitä kaksi kertaa.</string>
+  <string name="welcome_to_sandfly_text">Access Tech Screen Reader antaa äänipalautetta, joten voit käyttää laitetta näyttöä katsomatta. Access Tech Screen Reader voi auttaa, jos näytön näkemisessä on vaikeuksia. \n\nJos haluat laittaa Access Tech Screen Readern päälle tai pois päältä nopeasti äänenvoimakkuuspainikkeilla, voit ottaa pikanäppäimen käyttöön Access Tech Screen Reader-asetuksissa &gt; Access Tech Screen Reader-pikanäppäimet.\n\nKun Access Tech Screen Reader on päällä, näytöllä korostettu kohde sanotaan ääneen.\n\nPyyhkäisemällä oikealle siirryt seuraavaan kohteeseen ja pyyhkäisemällä vasemmalle siirryt edelliseen.\n\nPyyhkäise oikealle löytääksesi Seuraava-painikkeen.</string>
+  <string name="welcome_to_sandfly_text_tts">Access Tech Screen Reader antaa äänipalautetta, joten voit käyttää laitetta näyttöä katsomatta. Access Tech Screen Reader voi auttaa, jos näytön näkemisessä on vaikeuksia. \n\nJos haluat laittaa Access Tech Screen Readern päälle tai pois päältä nopeasti äänenvoimakkuuspainikkeilla, voit ottaa pikanäppäimen käyttöön Access Tech Screen Reader-asetuksissa &gt; Access Tech Screen Reader-pikanäppäimet.\n\nKun Access Tech Screen Reader on päällä, näytöllä korostettu kohde sanotaan ääneen.\n\nPyyhkäisemällä oikealle siirryt seuraavaan kohteeseen ja pyyhkäisemällä vasemmalle siirryt edelliseen.\n\nPyyhkäise oikealle löytääksesi Seuraava-painikkeen.</string>
   <string name="welcome_to_sandfly_page_idle_announcement">Pyyhkäise oikealle löytääksesi Seuraava-painikkeen</string>
   <string name="explore_by_touch_title">Tutustu vetämällä sormellasi</string>
   <string name="explore_by_touch_text">Voit myös korostaa kohteen vetämällä sormeasi näytön poikki.\n\nKokeile nyt koskettamalla näyttöä ja vetämällä kohti vasenta alakulmaa, kunnes löydät Seuraava-painikkeen.</string>
@@ -942,7 +942,7 @@
   <string name="scrolling_item_text">Kokeile vierittää pyyhkäisemällä ylös tai alas kahdella sormella</string>
   <string name="scrolling_text_completed">Hienoa! Vieritit ruudun alaosaan.\n\nPyyhkäise oikealle löytääksesi seuraavan painikkeen.</string>
   <string name="system_gestures_title">Lisää yksi sormi järjestelmäeleisiin</string>
-  <string name="system_gestures_text">Tämä tarkoittaa, että voit siirtyä aloitusnäytölle pyyhkäisemällä alareunasta kahdella sormella yhden sijaan, kun käytät SandFlyta.\n\nOhje suljetaan, jos kokeilet eleitä nyt. Kannattaa odottaa, kunnes olet käynyt ohjeet läpi.</string>
+  <string name="system_gestures_text">Tämä tarkoittaa, että voit siirtyä aloitusnäytölle pyyhkäisemällä alareunasta kahdella sormella yhden sijaan, kun käytät Access Tech Screen Readerta.\n\nOhje suljetaan, jos kokeilet eleitä nyt. Kannattaa odottaa, kunnes olet käynyt ohjeet läpi.</string>
   <string name="system_gestures_home_text">Voit siirtyä aloitusnäytölle pyyhkäisemällä näytön alareunasta kahdella sormella.</string>
   <string name="system_gestures_overview_screen_text">Jos haluat nähdä viimeaikaiset sovelluksesi, pyyhkäise näytön alareunasta ylös kahdella sormella ja pidä sormea paikallaan. Päästä sitten irti. Tämä avaa yleiskatsausnäkymän.</string>
   <string name="system_gestures_back_text">Voit palata edelliseen kohtaan pyyhkäisemällä näytön vasemmasta tai oikeasta reunasta keskelle kahdella sormella.</string>
@@ -950,18 +950,18 @@
   <string name="system_gestures_open_notifications_text_for_3_button_navigation">Voit avata ilmoitukset pyyhkäisemällä näytön yläreunasta alas kahdella sormella. Voit sitten sulkea ilmoitukset pyyhkäisemällä takaisin ylös kahdella sormella.\n\nKokeile nyt.</string>
   <string name="system_gestures_accessibility_shortcut_text">Avaa saavutettavuuspikanäppäin pyyhkäisemällä näytön alareunasta ylös kolmella sormella.</string>
   <string name="adjusting_volume_title">Äänenvoimakkuuden säätäminen</string>
-  <string name="adjusting_volume_head">SandFlyn puheen äänenvoimakkuutta kutsutaan saavutettavuuden äänenvoimakkuudeksi. Sitä säädetään erikseen median äänenvoimakkuudesta.\n\nSäädä saavutettavuuden äänenvoimakkuutta näin:</string>
+  <string name="adjusting_volume_head">Access Tech Screen Readern puheen äänenvoimakkuutta kutsutaan saavutettavuuden äänenvoimakkuudeksi. Sitä säädetään erikseen median äänenvoimakkuudesta.\n\nSäädä saavutettavuuden äänenvoimakkuutta näin:</string>
   <string name="adjusting_volume_first_instruction">Pidä yhtä sormea näytöllä</string>
   <string name="adjusting_volume_second_instruction">Samalla kun pidät sormea näytöllä, paina laitteen sivusta löytyvää äänenvoimakkuuden lisäys- tai vähennyspainiketta</string>
   <string name="adjusting_volume_tail">Kuulet saavutettavuuden uuden äänen voimakkuuden muutaman sekunnin jälkeen.\n\nKokeile nyt säätää saavutettavuuden äänenvoimakkuutta.</string>
   <string name="menus_title">Valikoiden ja säätimien käyttö</string>
-  <string name="menus_sandfly_menu_text">SandFly-valikosta löydät asetukset ja säätimet, joita saatat tarvita usein.\n\nAvaa nyt SandFly-valikko napauttamalla näyttöä kolmella sormella.</string>
-  <string name="menus_sandfly_menu_text_pre_r">SandFly-valikosta löydät asetukset ja säätimet, joita saatat tarvita usein.\n\nAvaa nyt SandFly-valikko pyyhkäisemällä alas ja sitten oikealle.</string>
-  <string name="menus_selector_text">Näillä pikanäppäimillä voit muuttaa asetuksia nopeasti, esimerkiksi vaihtaa navigoinnin merkeistä sanoihin tai muuttaa SandFlyn puhenopeutta.\n\nVoit vaihtaa lukuasetuksia nopeasti pyyhkäisemällä kolmella sormella oikealle tai vasemmalle.\n\nVoit muokata SandFly-valikkoa ja lukuasetuksia myöhemmin SandFly-asetuksista.</string>
-  <string name="menus_selector_text_pre_r">Näillä pikanäppäimillä voit muuttaa asetuksia nopeasti, esimerkiksi vaihtaa navigoinnin merkeistä sanoihin tai muuttaa SandFlyn puhenopeutta.\n\nVoit vaihtaa lukuasetuksia nopeasti pyyhkäisemällä alas ja sitten ylös.\n\nVoit muokata SandFly-valikkoa ja lukuasetuksia myöhemmin SandFly-asetuksista.</string>
+  <string name="menus_sandfly_menu_text">Access Tech Screen Reader-valikosta löydät asetukset ja säätimet, joita saatat tarvita usein.\n\nAvaa nyt Access Tech Screen Reader-valikko napauttamalla näyttöä kolmella sormella.</string>
+  <string name="menus_sandfly_menu_text_pre_r">Access Tech Screen Reader-valikosta löydät asetukset ja säätimet, joita saatat tarvita usein.\n\nAvaa nyt Access Tech Screen Reader-valikko pyyhkäisemällä alas ja sitten oikealle.</string>
+  <string name="menus_selector_text">Näillä pikanäppäimillä voit muuttaa asetuksia nopeasti, esimerkiksi vaihtaa navigoinnin merkeistä sanoihin tai muuttaa Access Tech Screen Readern puhenopeutta.\n\nVoit vaihtaa lukuasetuksia nopeasti pyyhkäisemällä kolmella sormella oikealle tai vasemmalle.\n\nVoit muokata Access Tech Screen Reader-valikkoa ja lukuasetuksia myöhemmin Access Tech Screen Reader-asetuksista.</string>
+  <string name="menus_selector_text_pre_r">Näillä pikanäppäimillä voit muuttaa asetuksia nopeasti, esimerkiksi vaihtaa navigoinnin merkeistä sanoihin tai muuttaa Access Tech Screen Readern puhenopeutta.\n\nVoit vaihtaa lukuasetuksia nopeasti pyyhkäisemällä alas ja sitten ylös.\n\nVoit muokata Access Tech Screen Reader-valikkoa ja lukuasetuksia myöhemmin Access Tech Screen Reader-asetuksista.</string>
   <string name="all_set_title">Valmista tuli</string>
-  <string name="all_set_text">Olet valmis käyttämään SandFlyta.\n\nVoit tutustua muihin aiheisiin nyt tai katsoa nämä tiedot milloin tahansa SandFly-asetuksista.</string>
-  <string name="sandfly_tutorial_text">Valitse aihe pyyhkäisemällä oikealle. Saat parhaan kokemuksen, kun laitat SandFlyn päälle ennen kuin aloitat.</string>
+  <string name="all_set_text">Olet valmis käyttämään Access Tech Screen Readerta.\n\nVoit tutustua muihin aiheisiin nyt tai katsoa nämä tiedot milloin tahansa Access Tech Screen Reader-asetuksista.</string>
+  <string name="sandfly_tutorial_text">Valitse aihe pyyhkäisemällä oikealle. Saat parhaan kokemuksen, kun laitat Access Tech Screen Readern päälle ennen kuin aloitat.</string>
   <string name="basic_navigation_link_text">Perusnavigointi</string>
   <string name="basic_navigation_link_subtext">Siirry kohteesta toiseen, vieritä, käytä valikkoja ym.</string>
   <string name="text_editing_link_text">Tekstin muokkaaminen</string>
@@ -971,14 +971,14 @@
   <string name="image_description_link_text">Kuvien kuvaukset</string>
   <string name="image_description_link_subtext">Kokeile kuvauksia kuvista</string>
   <string name="voice_commands_link_text">Äänikomennot</string>
-  <string name="voice_commands_link_subtext">Ohjaa SandFlyta äänikomennoilla</string>
+  <string name="voice_commands_link_subtext">Ohjaa Access Tech Screen Readerta äänikomennoilla</string>
   <string name="screen_search_link_text">Etsi näytöltä</string>
   <string name="screen_search_link_subtext">Etsi tiettyjä kohteita näytöltä</string>
   <string name="additional_tips_link_text">Jokapäiväiset tehtävät</string>
   <string name="additional_tips_link_subtext">Katso, miten voit esimerkiksi soittaa puheluja ja lähettää viestejä</string>
   <string name="practice_gestures_link_text">Eleiden harjoittelu</string>
   <string name="practice_gestures_link_subtext">Kokeile eri eleitä nähdäksesi, miten ne toimivat</string>
-  <string name="choose_tutorial_title">Valitse, miten haluat käyttää SandFlyta</string>
+  <string name="choose_tutorial_title">Valitse, miten haluat käyttää Access Tech Screen Readerta</string>
   <string name="touch_tutorial_button">Kosketusohje</string>
   <string name="keyboard_tutorial_button">Näppäimistöohje</string>
   <string name="using_text_boxes_title">Tekstikenttien käyttö</string>
@@ -988,23 +988,23 @@
   <string name="typing_text_title">Tekstin kirjoitus</string>
   <string name="basic_typing_text_text">Kun olet tekstikentässä, näytön alareunaan avautuu näppäimistö.</string>
   <string name="typing_text_text">Siirrä sormea näppäimistöllä, kunnes kuulet haluamasi kirjaimen, ja nosta sitten sormesi.\n\nKokeile aktivoida alla oleva tekstikenttä ja kirjoittaa nimesi.</string>
-  <string name="typing_text_with_braille_keyboard_text">Voit kirjoittaa myös pistekirjoitusnäppäimistöllä. Löydät sen SandFly-asetuksista.</string>
+  <string name="typing_text_with_braille_keyboard_text">Voit kirjoittaa myös pistekirjoitusnäppäimistöllä. Löydät sen Access Tech Screen Reader-asetuksista.</string>
   <string name="other_ways_to_type_title">Muita kirjoitustapoja</string>
-  <string name="other_ways_to_type_text">SandFlyssa voi kirjoittaa myös muilla tavoilla. Voit esimerkiksi kirjoittaa kirjaimen kaksoisnapauttamalla.</string>
-  <string name="basic_other_ways_to_type_text">SandFlyssa voi kirjoittaa myös muilla tavoilla. Voit esimerkiksi kirjoittaa kirjaimen kaksoisnapauttamalla. Voit muuttaa tätä myöhemmin valitsemalla SandFly-asetukset &gt; Näyttönäppäimistö &gt; Kirjoitustapa.</string>
-  <string name="basic_other_ways_to_type_text_tts">SandFlyssa voi kirjoittaa myös muilla tavoilla. Voit esimerkiksi kirjoittaa kirjaimen kaksoisnapauttamalla. Voit muuttaa tätä myöhemmin siirtymällä SandFly-asetuksiin, valitsemalla Näyttönäppäimistö ja sitten Kirjoitustapa.</string>
+  <string name="other_ways_to_type_text">Access Tech Screen Readerssa voi kirjoittaa myös muilla tavoilla. Voit esimerkiksi kirjoittaa kirjaimen kaksoisnapauttamalla.</string>
+  <string name="basic_other_ways_to_type_text">Access Tech Screen Readerssa voi kirjoittaa myös muilla tavoilla. Voit esimerkiksi kirjoittaa kirjaimen kaksoisnapauttamalla. Voit muuttaa tätä myöhemmin valitsemalla Access Tech Screen Reader-asetukset &gt; Näyttönäppäimistö &gt; Kirjoitustapa.</string>
+  <string name="basic_other_ways_to_type_text_tts">Access Tech Screen Readerssa voi kirjoittaa myös muilla tavoilla. Voit esimerkiksi kirjoittaa kirjaimen kaksoisnapauttamalla. Voit muuttaa tätä myöhemmin siirtymällä Access Tech Screen Reader-asetuksiin, valitsemalla Näyttönäppäimistö ja sitten Kirjoitustapa.</string>
   <string name="change_typing_preference_text">Vaihda kirjoitusasetusta</string>
   <string name="moving_cursor_title">Osoittimen liikuttaminen</string>
   <string name="moving_cursor_text">Kun olet aktivoinut tekstikentän, voit siirtää osoitinta kirjaimesta toiseen pyyhkäisemällä ylös tai alas.\n\nKokeile tätä alla olevassa tekstikentässä.</string>
-  <string name="edit_box_text">Tervetuloa käyttämään SandFlyta</string>
+  <string name="edit_box_text">Tervetuloa käyttämään Access Tech Screen Readerta</string>
   <string name="selecting_text_title">Tekstin valitseminen</string>
   <string name="selecting_text_text">Voit valita tekstiä tekstikentästä siirtämällä osoittimen haluamasi tekstin alkuun.\n\nAvaa valintatila kaksoisnapauttamalla ja koskettamalla pitkään kahdella sormella. Siirrä osoitin sitten tekstin loppuun. Poistu valintatilasta kaksoisnapauttamalla ja koskettamalla pitkään kahdella sormella.\n\nKokeile valita sana \"Tervetuloa\" alla olevasta tekstikentästä.</string>
-  <string name="selecting_text_text_pre_r">Voit valita tekstiä tekstikentästä siirtämällä osoittimen haluamasi tekstin alkuun.\n\nAvaa SandFly-valikko pyyhkäisemällä alas ja oikealle. Kaksoisnapauta toimintoja ja avaa valintatila. Siirrä osoitin tekstin loppuun.\n\nAvaa SandFly-valikko uudelleen ja poistu sitten valintatilasta kaksoisnapauttamalla toimintoja.\n\nKokeile valita sana \"Tervetuloa\" alla olevasta tekstikentästä.</string>
+  <string name="selecting_text_text_pre_r">Voit valita tekstiä tekstikentästä siirtämällä osoittimen haluamasi tekstin alkuun.\n\nAvaa Access Tech Screen Reader-valikko pyyhkäisemällä alas ja oikealle. Kaksoisnapauta toimintoja ja avaa valintatila. Siirrä osoitin tekstin loppuun.\n\nAvaa Access Tech Screen Reader-valikko uudelleen ja poistu sitten valintatilasta kaksoisnapauttamalla toimintoja.\n\nKokeile valita sana \"Tervetuloa\" alla olevasta tekstikentästä.</string>
   <string name="copy_cut_paste_title">Kopioiminen, leikkaaminen ja liittäminen</string>
   <string name="copy_text">Kun olet valinnut tekstiä, kopioi se kaksoisnapauttamalla kolmella sormella.\n\nKokeile kopioida sana alla olevasta tekstikentästä.</string>
   <string name="cut_paste_text">Voit leikata tekstiä kaksoisnapauttamalla ja koskettamalla pitkään kolmella sormella.\n\nVoit liittää tekstiä kolmoisnapauttamalla kolmella sormella.\n\nKokeile liittää sana alla olevaan tekstikenttään.</string>
-  <string name="copy_text_pre_r">Kun olet valinnut tekstiä, voit kopioida sen SandFly-valikon kautta. Avaa SandFly-valikko pyyhkäisemällä alas ja oikealle. Kaksoisnapauta toimintoja ja kopioi sitten teksti.\n\nKokeile kopioida sana alla olevasta tekstikentästä.</string>
-  <string name="cut_paste_text_pre_r">Voit leikata tai liittää tekstiä avaamalla SandFly-valikon ja kaksoisnapauttamalla toimintoja.\n\nKokeile liittää sana alla olevaan tekstikenttään.</string>
+  <string name="copy_text_pre_r">Kun olet valinnut tekstiä, voit kopioida sen Access Tech Screen Reader-valikon kautta. Avaa Access Tech Screen Reader-valikko pyyhkäisemällä alas ja oikealle. Kaksoisnapauta toimintoja ja kopioi sitten teksti.\n\nKokeile kopioida sana alla olevasta tekstikentästä.</string>
+  <string name="cut_paste_text_pre_r">Voit leikata tai liittää tekstiä avaamalla Access Tech Screen Reader-valikon ja kaksoisnapauttamalla toimintoja.\n\nKokeile liittää sana alla olevaan tekstikenttään.</string>
   <string name="edit_box_hint_paste_text">Liitä teksti tähän</string>
   <string name="typo_correction_title">Oikoluku</string>
   <string name="typo_correction_text">Voit tarkistaa tekstikentän oikeinkirjoituksen tai kieliopin oikoluvun avulla.\n\nKokeile sitä kohdistamalla alla olevaan tekstikenttään, joka sisältää kirjoitusvirheitä. Pyyhkäise sitten oikealle kolmella sormella, kunnes \"oikoluku\" tulee näkyviin.</string>
@@ -1047,9 +1047,9 @@
   <string name="container_item_subtext_pre_r">Siirry seuraavaan säilöön pyyhkäisemällä alas</string>
   <string name="container_item_exit_subtext_pre_r">Voit poistua säilöstä pyyhkäisemällä alas</string>
   <string name="voice_commands_title">Äänikomennot</string>
-  <string name="voice_commands_text">Voit ohjata SandFlyta nopeasti äänikomennoilla.\n\nKomennoilla voit esimerkiksi muuttaa navigointia, siirtyä seuraavaan otsikkoon, kopioida tekstiä ym.\n\nVoit kokeilla tätä nyt pyyhkäisemällä oikealle ja ylös.</string>
+  <string name="voice_commands_text">Voit ohjata Access Tech Screen Readerta nopeasti äänikomennoilla.\n\nKomennoilla voit esimerkiksi muuttaa navigointia, siirtyä seuraavaan otsikkoon, kopioida tekstiä ym.\n\nVoit kokeilla tätä nyt pyyhkäisemällä oikealle ja ylös.</string>
   <string name="using_screen_search_title">Näyttöhaun käyttö</string>
-  <string name="using_screen_search_text">Näyttöhaun avulla voit etsiä tiettyä sisältöä näytöltä.\n\nVoit kokeilla sitä avaamalla SandFly-valikon kolmella sormella ja tekemällä valikosta haun \"Näyttöhaku\". Kirjoita avainsana, esimerkiksi \"seuraava\", löytääksesi kohteita, joissa on kyseinen teksti näytöllä.\n\nKokeile nyt \"seuraava\"-hakua löytääksesi seuraavan painikkeen.</string>
+  <string name="using_screen_search_text">Näyttöhaun avulla voit etsiä tiettyä sisältöä näytöltä.\n\nVoit kokeilla sitä avaamalla Access Tech Screen Reader-valikon kolmella sormella ja tekemällä valikosta haun \"Näyttöhaku\". Kirjoita avainsana, esimerkiksi \"seuraava\", löytääksesi kohteita, joissa on kyseinen teksti näytöllä.\n\nKokeile nyt \"seuraava\"-hakua löytääksesi seuraavan painikkeen.</string>
   <string name="screen_search_navigation_title">Siirry näyttöhaun avulla</string>
   <string name="screen_search_navigation_text">Voit siirtyä nopeasti näyttöhaun hakutuloksesta toiseen, kun olet valinnut tietyn tuloksen.\n\nVoit tehdä tämän käyttämällä lukuasetuksia pyyhkäisemällä vasemmalle tai oikealle kolmella sormella ja etsimällä kohteen nimeltä näyttöhaku.\n\nKokeile nyt. Alla on kolme painiketta, jotka kaikki sisältävät tekstin \"toiminto\". Hae toimintoa näytönhaulla ja siirry painikkeiden välillä näytönhaulla.</string>
   <string name="screen_search_action_button_1_text">Toiminto 1</string>
@@ -1070,40 +1070,40 @@
   <string name="lookout_text">Lookout käyttää kameraa kertoakseen ympärilläsi olevista esineistä, kuvista ja tekstistä.  Voit käyttää sitä esimerkiksi kylttien lukemiseen ja postin lajitteluun.</string>
   <string name="lookout_tips">Lookoutilla on useita tiloja, joita voit vaihtaa tarpeen mukaan. Voit esimerkiksi skannata sivun tekstin tai valita dokumenttitilan.</string>
   <string name="checking_notifications_title">Ilmoitusten tarkistaminen</string>
-  <string name="checking_notifications_text_head">SandFly ilmoittaa, kun saat uuden ilmoituksen.</string>
+  <string name="checking_notifications_text_head">Access Tech Screen Reader ilmoittaa, kun saat uuden ilmoituksen.</string>
   <string name="checking_notifications_step_one">Pääset ilmoitukseen pyyhkäisemällä ensin alas neljällä sormella.</string>
   <string name="checking_notifications_step_two">Siirry sitten ilmoituksessa pyyhkäisemällä vasemmalle tai oikealle.</string>
   <string name="checking_notifications_text_tail">Voit tarkistaa, millä sovelluksilla ilmoitukset on laitettu päälle, valitsemalla Asetukset &gt; Ilmoitukset.</string>
   <string name="checking_notifications_text_tail_tts">Voit tarkistaa, millä sovelluksilla ilmoitukset on laitettu päälle, siirtymällä Asetuksiin ja valitsemalla Ilmoitukset.</string>
   <string name="checking_notifications_tips">Jos haluat tarkistaa ilmoitushistorian, pyyhkäise näytön yläreunasta alas kahdella sormella</string>
   <string name="image_description_playground_title">Kokeile kuvien kuvauksia</string>
-  <string name="image_description_playground_content_one">Kun olet kohdistanut kuvaan, avaa SandFly-valikko ja valitse Kuvaile kuvaa.\n\nAlla on yksi kuva. Kokeile saada sen kuvaus.</string>
-    <string name="image_description_playground_content_two">Voit muuttaa kuvien kuvausten asetuksia milloin tahansa valitsemalla SandFly-asetukset &gt; Kuvien ja näytön kuvaukset.</string>
-    <string name="image_description_playground_content_two_tts">Voit muuttaa kuvien kuvausten asetuksia milloin tahansa valitsemalla SandFly-asetukset ja sitten Kuvien ja näytön kuvaukset.</string>
-  <string name="image_description_sample_image_content_description">Esimerkkikuva: Avaa SandFly-valikko napauttamalla näyttöä kolmella sormella ja valitse \"Kuvaile kuvaa\", niin kuulet kuvauksen.</string>
+  <string name="image_description_playground_content_one">Kun olet kohdistanut kuvaan, avaa Access Tech Screen Reader-valikko ja valitse Kuvaile kuvaa.\n\nAlla on yksi kuva. Kokeile saada sen kuvaus.</string>
+    <string name="image_description_playground_content_two">Voit muuttaa kuvien kuvausten asetuksia milloin tahansa valitsemalla Access Tech Screen Reader-asetukset &gt; Kuvien ja näytön kuvaukset.</string>
+    <string name="image_description_playground_content_two_tts">Voit muuttaa kuvien kuvausten asetuksia milloin tahansa valitsemalla Access Tech Screen Reader-asetukset ja sitten Kuvien ja näytön kuvaukset.</string>
+  <string name="image_description_sample_image_content_description">Esimerkkikuva: Avaa Access Tech Screen Reader-valikko napauttamalla näyttöä kolmella sormella ja valitse \"Kuvaile kuvaa\", niin kuulet kuvauksen.</string>
   <string name="practice_gestures_title">Eleiden harjoittelu</string>
   <string name="practice_keyboard_gestures_title">Harjoittele pikanäppäinten käyttöä</string>
   <string name="pref_gesture_set_key_title">Elejoukko</string>
-  <string name="practice_gestures_text">Kokeile tässä näkymässä mitä tahansa SandFly-elettä kuullaksesi, mitä se tekee.\n\nNapauta näyttöä kahdella sormella. Jatka harjoittelua napauttamalla kerran, kahdesti tai kolmesti kahdella, kolmella tai neljällä sormella.\n\nVoit myös kaksoisnapauttaa ja koskettaa pitkään kahdella, kolmella tai neljällä sormella.</string>
-  <string name="practice_gestures_text_pre_r">Kokeile tässä näkymässä mitä tahansa SandFly-elettä kuullaksesi, mitä se tekee.\n\nKokeile mitä tahansa elettä, jossa kaksi pyyhkäisyä muodostaa suoran kulman. Voit esimerkiksi pyyhkäistä alas ja oikealle nostamatta sormeasi eleiden välissä.</string>
-  <string name="practice_keyboard_gestures_text">Paina fyysistä näppäintä tai näppäinyhdistelmää, niin kuulet, mitä se tekee. Poistu painamalla Ctrl + W tai Esc.\n\nVoit myös harjoitella SandFly-eleitä täällä.</string>
+  <string name="practice_gestures_text">Kokeile tässä näkymässä mitä tahansa Access Tech Screen Reader-elettä kuullaksesi, mitä se tekee.\n\nNapauta näyttöä kahdella sormella. Jatka harjoittelua napauttamalla kerran, kahdesti tai kolmesti kahdella, kolmella tai neljällä sormella.\n\nVoit myös kaksoisnapauttaa ja koskettaa pitkään kahdella, kolmella tai neljällä sormella.</string>
+  <string name="practice_gestures_text_pre_r">Kokeile tässä näkymässä mitä tahansa Access Tech Screen Reader-elettä kuullaksesi, mitä se tekee.\n\nKokeile mitä tahansa elettä, jossa kaksi pyyhkäisyä muodostaa suoran kulman. Voit esimerkiksi pyyhkäistä alas ja oikealle nostamatta sormeasi eleiden välissä.</string>
+  <string name="practice_keyboard_gestures_text">Paina fyysistä näppäintä tai näppäinyhdistelmää, niin kuulet, mitä se tekee. Poistu painamalla Ctrl + W tai Esc.\n\nVoit myös harjoitella Access Tech Screen Reader-eleitä täällä.</string>
   <string name="button_1">Painike 1</string>
   <string name="button_2">Painike 2</string>
   <string name="button_3">Painike 3</string>
   <string name="button_4">Painike 4</string>
   <string name="activated_view">Aktivoitu %1$s</string>
-  <string name="sandfly_inactive_title">SandFly on pois päältä</string>
-  <string name="sandfly_inactive_warning_message">Tämä ohje toimii parhaiten, kun SandFly on päällä. Voit laittaa sen päälle asetuksista.\n\nJos jatkat laittamatta SandFlyta päälle, ohje ei välttämättä toimi oikein.</string>
+  <string name="sandfly_inactive_title">Access Tech Screen Reader on pois päältä</string>
+  <string name="sandfly_inactive_warning_message">Tämä ohje toimii parhaiten, kun Access Tech Screen Reader on päällä. Voit laittaa sen päälle asetuksista.\n\nJos jatkat laittamatta Access Tech Screen Readerta päälle, ohje ei välttämättä toimi oikein.</string>
   <string name="do_not_show_again_check_box">Älä näytä tätä uudelleen</string>
   <string name="sandfly_inactive_warning_positive_button">Jatka silti</string>
   <string name="sandfly_inactive_go_to_settings_button">Avaa Asetukset</string>
   <string name="sandfly_inactive_stay_in_tutorial_button">Jatka ohjeessa</string>
   <string name="sandfly_inactive_exit_tutorial_button">Sulje ohje</string>
   <string name="sandfly_inactive_not_now_button">Ei nyt</string>
-  <string name="sandfly_inactive_message_practice_gestures">Jos haluat harjoitella eleitä, laita SandFly päälle</string>
-  <string name="sandfly_inactive_message_image_description">Laita SandFly päälle, niin voit kokeilla kuvien kuvauksia</string>
+  <string name="sandfly_inactive_message_practice_gestures">Jos haluat harjoitella eleitä, laita Access Tech Screen Reader päälle</string>
+  <string name="sandfly_inactive_message_image_description">Laita Access Tech Screen Reader päälle, niin voit kokeilla kuvien kuvauksia</string>
   <string name="sandfly_inactive_close_tutorial_button">Sulje ohje</string>
-  <string name="wear_training_welcome_paragraph">Kun SandFly on päällä, näytöllä korostettu kohde sanotaan ääneen.\n\nVoit siirtyä seuraavaan kohteeseen pyyhkäisemällä oikealle. Pääset takaisin edelliseen kohteeseen pyyhkäisemällä vasemmalle.\n\nSiirry nyt seuraavaan painikkeeseen pyyhkäisemällä oikealle.</string>
+  <string name="wear_training_welcome_paragraph">Kun Access Tech Screen Reader on päällä, näytöllä korostettu kohde sanotaan ääneen.\n\nVoit siirtyä seuraavaan kohteeseen pyyhkäisemällä oikealle. Pääset takaisin edelliseen kohteeseen pyyhkäisemällä vasemmalle.\n\nSiirry nyt seuraavaan painikkeeseen pyyhkäisemällä oikealle.</string>
   <string name="wear_training_scroll_text" tools:ignore="PluralsCandidate">Pyyhkäise ylös tai alas %1$d sormella.</string>
   <string name="wear_training_go_back_title">Takaisin palaaminen</string>
   <string name="wear_training_go_back_text" tools:ignore="PluralsCandidate">Pyyhkäise %1$d sormella oikealle näytön reunasta, kun haluat palata takaisin</string>
@@ -1113,7 +1113,7 @@
   <string name="wear_training_volume_up_text">Pyyhkäise oikealle ja ylös</string>
   <string name="wear_training_volume_down_title">Äänenvoimakkuuden vähentäminen</string>
   <string name="wear_training_volume_down_text">Pyyhkäise oikealle ja alas</string>
-  <string name="wear_training_open_sandfly_menu_title">Avaa SandFly-valikko</string>
+  <string name="wear_training_open_sandfly_menu_title">Avaa Access Tech Screen Reader-valikko</string>
   <string name="wear_training_open_sandfly_menu_text">Voit avata usein tarvitsemasi asetukset ja ohjaimet pyyhkäisemällä alas ja sitten oikealle</string>
   <string name="wear_training_typing_title">Kirjoittaminen</string>
   <string name="wear_training_typing_text1">Jos haluat kirjoittaa näppäimistöllä, siirrä sormeasi näppäimistöllä. Kun kuulet haluamasi kirjaimen, nosta sormesi.</string>
@@ -1122,8 +1122,8 @@
   <string name="wear_training_typing_text4">Sulje näppäimistö ja peru kirjoittaminen pyyhkäisemällä oikealle näytön vasemmasta reunasta kahdella sormella.</string>
   <string name="wear_training_typing_text5">Kokeile alla.</string>
   <string name="wear_training_typing_practice_button_content_description">Näppäimistöllä kirjoittaminen</string>
-  <string name="wear_training_end_tutorial_title">Voit aloittaa SandFlyn käytön</string>
-  <string name="wear_new_feature_page_title">Tervetuloa uuteen SandFlyhin</string>
+  <string name="wear_training_end_tutorial_title">Voit aloittaa Access Tech Screen Readern käytön</string>
+  <string name="wear_new_feature_page_title">Tervetuloa uuteen Access Tech Screen Readerhin</string>
   <string name="wear_new_feature_page_content">Näet virheenkorjauksia ja muutoksia tarkennuksen siirtymisessä</string>
   <string name="wear_new_feature_page_button_content_description">Valmis</string>
   <string name="watch_remote_intent_success_confirmation_text">Avattiin puhelimellasi</string>
@@ -1208,7 +1208,7 @@
   <string name="confirm_download_all_image_captioning_message">Kuulet lyhyen kuvauksen, kun kohdistat kuvaan tai kuvakkeeseen tuetuissa sovelluksissa</string>
   <string name="confirm_download_checkbox_text">Älä näytä tätä uudelleen</string>
   <string name="confirm_download_positive_button_text">Lataa</string>
-  <string name="confirm_download_negative_button_hint">SandFly voi yhä kuvailla tekstiä kuvissa</string>
+  <string name="confirm_download_negative_button_hint">Access Tech Screen Reader voi yhä kuvailla tekstiä kuvissa</string>
   <string name="downloading_icon_detection_hint">Ladataan automaattisia kuvakkeiden kuvauksia</string>
   <string name="download_icon_detection_successful_hint">Kuvakkeiden kuvaukset ladattu</string>
   <string name="download_icon_detection_failed_hint">Automaattisia kuvakkeiden kuvauksia ei voi ladata</string>
@@ -1230,14 +1230,14 @@
   <string name="delete_icon_detection_dialog_title">Poistetaanko automaattiset kuvakkeiden kuvaukset?</string>
   <string name="delete_image_description_dialog_title">Poistetaanko automaattiset kuvien kuvaukset?</string>
   <string name="delete_all_image_captioning_dialog_title">Poistetaanko automaattiset kuvien ja kuvakkeiden kuvaukset?</string>
-  <string name="delete_dialog_message">Jos haluat kuvauksia taas myöhemmin, voit ladata ominaisuuden SandFly-asetuksista</string>
-  <string name="delete_all_dialog_message">Tämä poistaa sekä kuvakkeiden että kuvien automaattiset kuvaukset.\n\nJos haluat kuvauksia taas myöhemmin, voit ladata nämä ominaisuudet SandFly-asetuksista.</string>
+  <string name="delete_dialog_message">Jos haluat kuvauksia taas myöhemmin, voit ladata ominaisuuden Access Tech Screen Reader-asetuksista</string>
+  <string name="delete_all_dialog_message">Tämä poistaa sekä kuvakkeiden että kuvien automaattiset kuvaukset.\n\nJos haluat kuvauksia taas myöhemmin, voit ladata nämä ominaisuudet Access Tech Screen Reader-asetuksista.</string>
   <string name="delete_dialog_positive_button_text">Poista</string>
   <string name="delete_dialog_negative_button_text">Peru</string>
   <string name="delete_icon_description_hint">Automaattiset kuvakkeiden kuvaukset poistettu</string>
   <string name="delete_image_description_hint">Automaattiset kuvien kuvaukset poistettu</string>
   <string name="delete_all_image_captioning_hint">Automaattiset kuvien ja kuvakkeiden kuvaukset poistettu</string>
-  <string name="gemini_enable_dialog_title">Geminin käyttö SandFlylla</string>
+  <string name="gemini_enable_dialog_title">Geminin käyttö Access Tech Screen Readerlla</string>
   <string name="gemini_disable_dialog_message">Näytön tapahtumien ymmärtäminen Geminin avulla</string>
   <string name="disable_gemini_dialog_subtext">Laita näytön tapahtumien ymmärtäminen Geminin avulla päälle</string>
   <string name="gemini_error_message">Jotain meni pieleen. Yritä uudelleen.</string>
@@ -1297,9 +1297,9 @@
   <string name="browse_mode_off_hint">Selaustila pois päältä</string>
   <string name="browse_mode_double_trigger_modifier">%1$s %1$s</string>
   <string name="title_smart_browse_mode">Älykäs selaustila</string>
-  <string name="summary_smart_browse_mode">Laita selaustila automaattisesti päälle tai pois päältä sen mukaan, mikä kohde on valittuna. Tämä synkronoi syötekohdistuksen SandFly-kohdistuksen kanssa.</string>
+  <string name="summary_smart_browse_mode">Laita selaustila automaattisesti päälle tai pois päältä sen mukaan, mikä kohde on valittuna. Tämä synkronoi syötekohdistuksen Access Tech Screen Reader-kohdistuksen kanssa.</string>
   <string name="typing_echo_change_visual_feedback">Sano fyysisen näppäimistön painetut näppäimet: %1$s</string>
-  <string name="sandfly_turn_off_title">Laitetaanko SandFly pois päältä?</string>
+  <string name="sandfly_turn_off_title">Laitetaanko Access Tech Screen Reader pois päältä?</string>
   <string name="sandfly_turn_off_button">Laita pois päältä</string>
   <string name="sandfly_keep_on_button">Pidä päällä</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
@@ -1311,7 +1311,7 @@
     <string name="summary_selector_switch_tts_engine">Vaihda asennettujen puhemoottorien välillä</string>
     <string name="title_selector_voice_profile">Ääniprofiili</string>
     <string name="title_pref_voice_profiles">Ääniprofiilit</string>
-    <string name="voice_profile_default">SandFlyn oletus</string>
+    <string name="voice_profile_default">Access Tech Screen Readern oletus</string>
     <string name="voice_profile_in_use">Käytössä: <xliff:g id="name" example="Reading">%1$s</xliff:g></string>
     <string name="spoken_language_unavailable_with_profile">Puheen kieli ei ole käytettävissä, kun ääniprofiili on käytössä</string>
     <string name="speech_engine_unavailable_with_profile">Puhemoottori ei ole käytettävissä, kun ääniprofiili on käytössä</string>
@@ -1344,10 +1344,10 @@
     <string name="title_pref_speech_pitch">Puheen äänenkorkeus</string>
     <string name="title_pref_speak_in_phrases">Lähetä pitkä teksti lause kerrallaan</string>
     <string name="summary_pref_speak_in_phrases">Hitaasti pysähtyville puhemoottoreille, kuten Gryphonille, jotta pyyhkäisy pois pysäyttää pitkän tekstin heti. Monet moottorit pitävät pidemmän tauon erikseen lähetettyjen lauseiden välissä, joten pidä tämä pois päältä, jos käyttämäsi moottori pysähtyy nopeasti.</string>
-    <string name="battery_optimization_notification_title">Akun optimointi voi pysäyttää SandFlyn</string>
-    <string name="battery_optimization_notification_text">Tässä puhelimessa virransäästö voi pysäyttää SandFlyn, kun näyttö sammuu, jolloin puhe lakkaa, kunnes SandFly käynnistetään uudelleen. Avaa akun optimointi napauttamalla, valitse Kaikki sovellukset, etsi SandFly ja valitse Älä optimoi.</string>
+    <string name="battery_optimization_notification_title">Akun optimointi voi pysäyttää Access Tech Screen Readern</string>
+    <string name="battery_optimization_notification_text">Tässä puhelimessa virransäästö voi pysäyttää Access Tech Screen Readern, kun näyttö sammuu, jolloin puhe lakkaa, kunnes Access Tech Screen Reader käynnistetään uudelleen. Avaa akun optimointi napauttamalla, valitse Kaikki sovellukset, etsi Access Tech Screen Reader ja valitse Älä optimoi.</string>
     <string name="title_pref_mute_speech_while_recording">Hiljaa tallennuksen aikana</string>
-    <string name="summary_pref_mute_speech_while_recording">Kun sovellus tallentaa ääntä ilman yhdistettyjä kuulokkeita, SandFly puhuu vain vastauksena eleisiisi, näppäimiin ja kirjoittamiseen eikä sano esimerkiksi ilmoituksia, jotta niitä ei tallenneta.</string>
+    <string name="summary_pref_mute_speech_while_recording">Kun sovellus tallentaa ääntä ilman yhdistettyjä kuulokkeita, Access Tech Screen Reader puhuu vain vastauksena eleisiisi, näppäimiin ja kirjoittamiseen eikä sano esimerkiksi ilmoituksia, jotta niitä ei tallenneta.</string>
     <string name="title_pref_switch_languages">Vaihda kieltä automaattisesti</string>
     <string name="title_pref_switch_dialects">Vaihda murretta automaattisesti</string>
     <string name="category_collapsed">Tiivistetty</string>
@@ -1358,7 +1358,7 @@
     <string name="template_battery_level_unknown">Akun varaus tuntematon</string>
     <string name="value_charger_connected">Laturi yhdistetty</string>
     <string name="title_pref_screen_announcements">Näyttö päällä ja pois</string>
-    <string name="summary_pref_screen_announcements">Valitse, mitä SandFly sanoo, kun näyttö sammuu tai menee päälle ja kun puhelimen lukitus avataan</string>
+    <string name="summary_pref_screen_announcements">Valitse, mitä Access Tech Screen Reader sanoo, kun näyttö sammuu tai menee päälle ja kun puhelimen lukitus avataan</string>
     <string name="title_pref_screen_announcements_over_media">Sano ääneen median toiston aikana</string>
     <string name="title_screen_announcements_screen_off">Kun näyttö sammuu</string>
     <string name="title_screen_announcements_screen_on">Kun näyttö menee päälle</string>
@@ -1375,24 +1375,24 @@
     <string name="title_pref_navigation">Navigointi</string>
     <string name="title_pref_category_more">Lisää</string>
     <string name="title_pref_reserve_vibration_watch_gestures">Varaa eleet Vibration Watchille</string>
-    <string name="summary_pref_reserve_vibration_watch_gestures">SandFly ei käsittele kahden sormen napautuksia ja kaksoisnapautuksia, jotta Samsung Vibration Watch voi käyttää niitä. Ota Vibration Watch käyttöön kellon esteettömyysasetuksista.</string>
+    <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader ei käsittele kahden sormen napautuksia ja kaksoisnapautuksia, jotta Samsung Vibration Watch voi käyttää niitä. Ota Vibration Watch käyttöön kellon esteettömyysasetuksista.</string>
     <string name="title_pref_speakerphone_away_from_ear">Kaiutin, kun puhelin ei ole korvalla</string>
     <string name="summary_pref_speakerphone_away_from_ear">Vaihtaa puhelun aikana kaiuttimeen, kun siirrät puhelimen pois korvalta, ja takaisin kuulokkeeseen, kun nostat sen taas korvalle.</string>
     <string name="summary_pref_speakerphone_needs_permission">Vaatii luvan, jota Android ei anna näytönlukuohjelmille. Anna lupa suorittamalla tämä komento adb:llä tai Shizukulla ja palaa sitten tälle näytölle: %1$s</string>
     <string name="action_copy_command">Kopioi komento</string>
     <string name="command_copied">Komento kopioitu</string>
     <string name="title_pref_speech_control">Salli muiden sovellusten puhua</string>
-    <string name="summary_pref_speech_control">Sallimasi sovellukset voivat sanoa tekstiä SandFlyn äänellä. Kun laite on lukittu, vain sovellukset, jotka olet sallinut myös lukittuna, voivat puhua.</string>
+    <string name="summary_pref_speech_control">Sallimasi sovellukset voivat sanoa tekstiä Access Tech Screen Readern äänellä. Kun laite on lukittu, vain sovellukset, jotka olet sallinut myös lukittuna, voivat puhua.</string>
     <string name="title_pref_speech_control_sound">Toista ääni ennen muiden sovellusten puhetta</string>
     <string name="speech_control_apps_category">Sovellukset</string>
     <string name="speech_control_no_apps">Mikään sovellus ei ole vielä muodostanut yhteyttä.</string>
-    <string name="speech_control_ask_title">Sallitaanko sovelluksen <xliff:g id="app" example="Tasker">%1$s</xliff:g> puhua SandFlyn kautta?</string>
+    <string name="speech_control_ask_title">Sallitaanko sovelluksen <xliff:g id="app" example="Tasker">%1$s</xliff:g> puhua Access Tech Screen Readern kautta?</string>
     <string name="speech_control_allow">Salli</string>
     <string name="speech_control_deny">Älä salli</string>
-    <string name="permission_speak_label">puhua SandFlyn kautta</string>
-    <string name="permission_speak_description">Sallii sovelluksen pyytää lupaa sanoa tekstiä SandFlyn äänellä. SandFly kysyy sinulta ennen kuin sovellus voi puhua.</string>
-    <string name="permission_braille_display_label">pyytää lupaa toimia SandFlyn pistekirjoitusnäyttönä</string>
-    <string name="permission_braille_display_description">Sallii sovelluksen pyytää lupaa toimia SandFlyn pistekirjoitusnäyttönä. Jos sallit sen SandFlyssa, se voi lukea kaiken näytöllä olevan ja ohjata laitettasi. SandFly kysyy sinulta ensin.</string>
+    <string name="permission_speak_label">puhua Access Tech Screen Readern kautta</string>
+    <string name="permission_speak_description">Sallii sovelluksen pyytää lupaa sanoa tekstiä Access Tech Screen Readern äänellä. Access Tech Screen Reader kysyy sinulta ennen kuin sovellus voi puhua.</string>
+    <string name="permission_braille_display_label">pyytää lupaa toimia Access Tech Screen Readern pistekirjoitusnäyttönä</string>
+    <string name="permission_braille_display_description">Sallii sovelluksen pyytää lupaa toimia Access Tech Screen Readern pistekirjoitusnäyttönä. Jos sallit sen Access Tech Screen Readerssa, se voi lukea kaiken näytöllä olevan ja ohjata laitettasi. Access Tech Screen Reader kysyy sinulta ensin.</string>
     <string name="title_pref_phonetic_letters_mode">Sano kirjaimet foneettisesti</string>
     <string name="phonetic_letters_mode_off">Pois päältä</string>
     <string name="phonetic_letters_mode_after_letter_delay">Kirjaimen jälkeen viiveellä, esimerkiksi \"h, heikki\"</string>
@@ -1400,7 +1400,7 @@
     <string name="phonetic_letters_mode_instead_of_letter">Kirjaimen sijaan, esimerkiksi \"heikki\"</string>
     <string name="title_pref_emoji_speech">Emojit</string>
     <string name="emoji_speech_engine">Puhemoottori lukee</string>
-    <string name="emoji_speech_names">SandFly lukee</string>
+    <string name="emoji_speech_names">Access Tech Screen Reader lukee</string>
     <string name="emoji_speech_none">Ei mitään</string>
     <string name="summary_selector_menu_emoji">Muuta emojien lukutapaa</string>
     <string name="emoji_speech_state">Emojit: <xliff:g example="Read by SandFly" id="state">%1$s</xliff:g></string>
@@ -1420,7 +1420,7 @@
     <string name="pref_table_speak_row_column_numbers_summary">Sano taulukon solujen rivi- ja sarakenumerot</string>
     <string name="title_pref_speak_notifications">Sano ilmoitukset</string>
     <string name="summary_pref_speak_notifications">Lue uudet ilmoitukset ääneen niiden saapuessa. Saapuvat puhelut luetaan aina.</string>
-    <string name="title_pref_notification_list">Käytä SandFlyn ilmoitusluetteloa</string>
+    <string name="title_pref_notification_list">Käytä Access Tech Screen Readern ilmoitusluetteloa</string>
     <string name="title_pref_notification_parts">Ilmoitusten tiedot</string>
     <string name="notification_part_title">Otsikko</string>
     <string name="notification_part_text">Teksti</string>
@@ -1447,7 +1447,7 @@
     </plurals>
     <string name="edge_gestures_title">Reunat</string>
     <string name="title_pref_audio_output_device">Äänen ulostulolaite</string>
-    <string name="dialog_title_audio_output_device">Valitse, missä SandFlyn ääni toistetaan</string>
+    <string name="dialog_title_audio_output_device">Valitse, missä Access Tech Screen Readern ääni toistetaan</string>
     <string name="value_audio_output_device_default">Järjestelmän oletus</string>
     <string name="value_audio_output_device_speaker">Puhelimen kaiutin</string>
     <string name="value_audio_output_device_bluetooth_or_wired">Yhdistetty Bluetooth- tai johdollinen laite</string>
@@ -1459,9 +1459,9 @@
     <string name="value_audio_output_device_usb_device">USB-äänilaite</string>
     <string name="summary_pref_speaker_devices_none">Ei mitään</string>
     <string name="summary_pref_speaker_devices_no_devices">Bluetooth- tai johdollisia laitteita ei ole vielä yhdistetty</string>
-    <string name="pref_reduce_window_delay_summary">SandFly lukee uudet näytöt nopeammin, kun animaatiot ovat pois päältä. Tämä poistaa animaatiot käytöstä koko puhelimesta.</string>
+    <string name="pref_reduce_window_delay_summary">Access Tech Screen Reader lukee uudet näytöt nopeammin, kun animaatiot ovat pois päältä. Tämä poistaa animaatiot käytöstä koko puhelimesta.</string>
     <string name="dialog_message_detailed_ai_description">Valitut kuvat lähetetään Googlen Gemini API:lle kuvailtaviksi. Kun Laitteen tekoäly on käytössä, ne kuvaillaan sen sijaan tällä puhelimella eikä niitä lähetetä.\n\nIlmaista API-avainta käytettäessä Google voi säilyttää vastaanottamansa tiedot, käyttää niitä tuotteidensa parantamiseen ja antaa ihmisten tarkistaa ne. Generatiivinen tekoäly on kokeellinen, joten se tekee virheitä. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> ovat voimassa.</string>
-    <string name="dialog_message_detailed_ai_promotion">Yksityiskohtaiset kuvien kuvaukset tuottaa generatiivinen tekoäly. Valitut kuvat lähetetään Googlen Gemini API:lle kuvailtaviksi. Kun Laitteen tekoäly on käytössä, ne kuvaillaan sen sijaan tällä puhelimella eikä niitä lähetetä.\n\nIlmaista API-avainta käytettäessä Google voi säilyttää vastaanottamansa tiedot, käyttää niitä tuotteidensa parantamiseen ja antaa ihmisten tarkistaa ne. Generatiivinen tekoäly on kokeellinen, joten se tekee virheitä. Voit poistaa yksityiskohtaiset kuvien kuvaukset käytöstä milloin tahansa SandFly-asetuksissa.\n\n<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> ovat voimassa.</string>
+    <string name="dialog_message_detailed_ai_promotion">Yksityiskohtaiset kuvien kuvaukset tuottaa generatiivinen tekoäly. Valitut kuvat lähetetään Googlen Gemini API:lle kuvailtaviksi. Kun Laitteen tekoäly on käytössä, ne kuvaillaan sen sijaan tällä puhelimella eikä niitä lähetetä.\n\nIlmaista API-avainta käytettäessä Google voi säilyttää vastaanottamansa tiedot, käyttää niitä tuotteidensa parantamiseen ja antaa ihmisten tarkistaa ne. Generatiivinen tekoäly on kokeellinen, joten se tekee virheitä. Voit poistaa yksityiskohtaiset kuvien kuvaukset käytöstä milloin tahansa Access Tech Screen Reader-asetuksissa.\n\n<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> ovat voimassa.</string>
     <string name="dialog_message_screen_overview_promotion">Näytöstä otettu kuvakaappaus lähetetään Googlen Gemini API:lle kuvailtavaksi, mikä kestää useita sekunteja. Kun Laitteen tekoäly on käytössä, se kuvaillaan sen sijaan tällä puhelimella eikä sitä lähetetä.\n\nIlmaista API-avainta käytettäessä Google voi säilyttää vastaanottamansa tiedot, käyttää niitä tuotteidensa parantamiseen ja antaa ihmisten tarkistaa ne. Generatiivinen tekoäly on kokeellinen, joten se tekee virheitä. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> ovat voimassa.</string>
     <string name="shortcut_title_open_app">Avaa sovellus</string>
     <string name="shortcut_open_app">Avaa <xliff:g id="app_name" example="Gmail">%1$s</xliff:g></string>
@@ -1499,7 +1499,7 @@
     <string name="value_rotor_step_45">45 astetta</string>
     <string name="value_rotor_step_60">60 astetta</string>
     <string name="title_pref_low_latency_audio">Pienen viiveen ääni</string>
-    <string name="summary_pref_low_latency_audio">Toista SandFlyn äänet ja puhe puhelimen nopeimman äänireitin kautta, jolloin ne kuuluvat aiemmin. Poista tämä käytöstä, jos puhe tai äänet katkeilevat tai kuulostavat väärältä.</string>
+    <string name="summary_pref_low_latency_audio">Toista Access Tech Screen Readern äänet ja puhe puhelimen nopeimman äänireitin kautta, jolloin ne kuuluvat aiemmin. Poista tämä käytöstä, jos puhe tai äänet katkeilevat tai kuulostavat väärältä.</string>
     <string name="value_focus_delay_150ms_default">0,15 sekuntia (oletus)</string>
     <string name="value_focus_delay_10ms_no_delay">Ei viivettä (0,01 sekuntia)</string>
     <string name="value_focus_delay_25ms">0,025 sekuntia</string>
@@ -1515,12 +1515,12 @@
     <string name="title_pref_wrap_around">Kierrä alkuun</string>
     <string name="summary_pref_wrap_around">Viimeisen kohteen ohi pyyhkäisy siirtää ensimmäiseen ja ensimmäisen ohi viimeiseen. Kun asetus on pois päältä, lopussa toistetaan sen sijaan ääni.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Korjaa jumiutunut kosketuksella tutkiminen</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Ilman DUMP-lupaa SandFly voi vain ilmoittaa, että kosketuksella tutkiminen saattaa olla jumissa. Jotta SandFly voi korjata sen, suorita: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Ilman DUMP-lupaa Access Tech Screen Reader voi vain ilmoittaa, että kosketuksella tutkiminen saattaa olla jumissa. Jotta Access Tech Screen Reader voi korjata sen, suorita: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Korjataan kosketuksella tutkimista</string>
     <string name="stuck_touch_exploration_fixed">Kosketuksella tutkiminen korjattu</string>
     <string name="stuck_touch_exploration_not_fixed">Kosketuksella tutkiminen on yhä jumissa. Korjaa se käynnistämällä puhelin uudelleen.</string>
     <string name="stuck_touch_exploration_restart">Kosketuksella tutkiminen saattaa olla jumissa. Korjaa se käynnistämällä puhelin uudelleen.</string>
-    <string name="stuck_touch_exploration_grant_dump">Kosketuksella tutkiminen saattaa olla jumissa. Korjaa se käynnistämällä puhelin uudelleen tai anna SandFlylle DUMP-lupa ADB:llä, jotta se voi korjata sen.</string>
+    <string name="stuck_touch_exploration_grant_dump">Kosketuksella tutkiminen saattaa olla jumissa. Korjaa se käynnistämällä puhelin uudelleen tai anna Access Tech Screen Readerlle DUMP-lupa ADB:llä, jotta se voi korjata sen.</string>
     <string name="title_pref_window_names">Ikkunoiden nimet</string>
     <string name="window_names_always">Aina</string>
     <string name="window_names_until_first_item">Aina, ensimmäinen kohde keskeyttää</string>
@@ -1557,7 +1557,7 @@
     <string name="template_list_position">Sijainti <xliff:g id="position" example="2">%1$d</xliff:g>/<xliff:g id="count" example="3">%2$d</xliff:g></string>
     <string name="template_item_details_order_picked_up"><xliff:g id="detail" example="Name">%1$s</xliff:g> nostettu. <xliff:g id="position" example="Position 1 of 3">%2$s</xliff:g></string>
     <string name="template_item_details_order_dropped"><xliff:g id="detail" example="Name">%1$s</xliff:g> pudotettu. <xliff:g id="position" example="Position 2 of 3">%2$s</xliff:g></string>
-    <string name="item_details_order_footer">SandFly sanoo kohteen tiedot tässä järjestyksessä. Voit muuttaa järjestystä koskettamalla tietoa pitkään ja vetämällä sitä ylös tai alas. Kun SandFly on päällä, kaksoisnapauta ja pidä painettuna ja vedä sitten. Voit myös käyttää toimintoja Siirrä ylös ja Siirrä alas.</string>
+    <string name="item_details_order_footer">Access Tech Screen Reader sanoo kohteen tiedot tässä järjestyksessä. Voit muuttaa järjestystä koskettamalla tietoa pitkään ja vetämällä sitä ylös tai alas. Kun Access Tech Screen Reader on päällä, kaksoisnapauta ja pidä painettuna ja vedä sitten. Voit myös käyttää toimintoja Siirrä ylös ja Siirrä alas.</string>
     <string name="title_pref_speak_items_before_scroll">Sano kohteet ennen kuin ne vierittyvät näkyviin</string>
     <string name="gemini_error_api_key">Gemini ei hyväksynyt API-avainta. Tarkista avain kohdan Tekoälypalvelut asetuksista.</string>
     <string name="gemini_error_quota">Gemini-API-avaimesi käyttöraja on täynnä. Yritä myöhemmin uudelleen.</string>
@@ -1581,11 +1581,11 @@
         <item>@string/speech_stream_call</item>
     </string-array>
     <string name="title_pref_play_installer">Näy Google Playsta asennettuna</string>
-    <string name="summary_pref_play_installer">Kertoo muille sovelluksille, että SandFly on asennettu Google Playsta. Jotkin sovellukset, kuten jotkin pankkisovellukset, poistavat käytöstä muualta asennetut esteettömyyspalvelut. Vaatii Shizukun ja muuttaa vain sitä, mitä sovelluksille kerrotaan SandFlyn alkuperästä.</string>
-    <string name="summary_pref_play_installer_pending">Päällä, mutta Google Playta ei ole vielä merkitty asentajaksi. SandFly asettaa sen, kun Shizuku on käytettävissä.</string>
+    <string name="summary_pref_play_installer">Kertoo muille sovelluksille, että Access Tech Screen Reader on asennettu Google Playsta. Jotkin sovellukset, kuten jotkin pankkisovellukset, poistavat käytöstä muualta asennetut esteettömyyspalvelut. Vaatii Shizukun ja muuttaa vain sitä, mitä sovelluksille kerrotaan Access Tech Screen Readern alkuperästä.</string>
+    <string name="summary_pref_play_installer_pending">Päällä, mutta Google Playta ei ole vielä merkitty asentajaksi. Access Tech Screen Reader asettaa sen, kun Shizuku on käytettävissä.</string>
     <string name="notification_list_show_all">Näytä kaikki</string>
     <string name="notification_list_show_less">Näytä vähemmän</string>
-    <string name="title_pref_quick_settings">Käytä SandFlyn pika-asetuksia</string>
+    <string name="title_pref_quick_settings">Käytä Access Tech Screen Readern pika-asetuksia</string>
     <string name="title_pref_quick_settings_items">Pika-asetuspaneeli</string>
     <string name="quick_settings_title">Pika-asetukset</string>
     <string name="quick_settings_wifi">Wi-Fi</string>
@@ -1688,7 +1688,7 @@
     <string name="handwriting_download_failed">Käsinkirjoituksen tunnistusta ei voitu ladata. Tarkista Internet-yhteys.</string>
     <string name="handwriting_unsupported_language">Käsinkirjoituksen tunnistus ei ole käytettävissä tällä kielellä</string>
     <string name="title_pref_handwriting_keyboard">Käsinkirjoitusnäppäimistö</string>
-    <string name="summary_pref_handwriting_keyboard">Ota SandFly-käsinkirjoitus käyttöön Androidin näppäimistöasetuksissa</string>
+    <string name="summary_pref_handwriting_keyboard">Ota Access Tech Screen Reader-käsinkirjoitus käyttöön Androidin näppäimistöasetuksissa</string>
     <string name="title_pref_handwriting_wait">Odotus kirjoittamisen jälkeen</string>
     <string name="value_handwriting_wait_200">0,2 sekuntia</string>
     <string name="value_handwriting_wait_300">0,3 sekuntia</string>
@@ -1697,7 +1697,7 @@
     <string name="value_handwriting_wait_600">0,6 sekuntia</string>
     <string name="value_handwriting_wait_800">0,8 sekuntia</string>
     <string name="value_handwriting_wait_1000">1 sekunti</string>
-    <string name="handwriting_keyboard_name">SandFly-käsinkirjoitus</string>
+    <string name="handwriting_keyboard_name">Access Tech Screen Reader-käsinkirjoitus</string>
     <string name="handwriting_space">Välilyönti</string>
     <string name="handwriting_new_line">Rivinvaihto</string>
     <string name="handwriting_tutorial_intro">Käsinkirjoitusnäppäimistön opetusohjelma. Kirjoita yhdellä sormella mihin tahansa näytölle. Kirjoittamasi teksti syötetään, kun pysähdyt hetkeksi. Lopeta opetusohjelma pyyhkäisemällä alas kolmella sormella.</string>
@@ -1786,7 +1786,7 @@
     <string name="settings_export_done">Asetukset viety. API-avaimia ei sisällytetä</string>
     <string name="settings_export_failed">Asetuksia ei voitu viedä</string>
     <string name="settings_import_done">Asetukset tuotu</string>
-    <string name="settings_import_failed">Tämä tiedosto ei ole SandFly- tai Backtalk-asetustiedosto, tai sitä ei voitu lukea</string>
+    <string name="settings_import_failed">Tämä tiedosto ei ole Access Tech Screen Reader- tai Backtalk-asetustiedosto, tai sitä ei voitu lukea</string>
     <string name="sound_mode_needs_access">Salli Älä häiritse -käyttöoikeus, jotta Äänetön-tilan voi ottaa käyttöön tai poistaa käytöstä.</string>
     <string name="keycombo_menu_category_arrow_key_nav">Nuolinäppäinnavigointi</string>
     <string name="arrow_key_nav_toggle">Nuolinäppäinnavigointi päälle tai pois</string>
@@ -1812,13 +1812,13 @@
     </string-array>
     <string name="title_pref_dictation_auto_stop">Automaattinen pysäytys hiljaisuuden jälkeen</string>
     <string name="dictation_ai_same">Sama kuin kohdassa Tekoälypalvelut</string>
-    <string name="navigation_settings_link">SandFly-asetukset &gt; Navigointi</string>
-    <string name="navigation_settings_link_tts">SandFly-asetukset, sitten Navigointi</string>
+    <string name="navigation_settings_link">Access Tech Screen Reader-asetukset &gt; Navigointi</string>
+    <string name="navigation_settings_link_tts">Access Tech Screen Reader-asetukset, sitten Navigointi</string>
     <string name="shortcut_reserved_for_vibration_watch">Varattu Vibration Watchille kohdassa Eleet</string>
-    <string name="speech_control_ask_text">Se voi sanoa tekstiä SandFlyn äänellä. Voit muuttaa tätä kohdassa Asetukset &gt; Puhe &gt; Salli muiden sovellusten puhua.</string>
-    <string name="sandfly_exit_watermark_text_no_menu_gesture">SandFly päällä. Laita se pois päältä painamalla näyttöä kahdella sormella viiden sekunnin ajan. Jos et halua enää nähdä viestiä, laita pois päältä SandFly-asetukset &gt; Keskeytys ja sammutus &gt; Näytä ohjeet SandFlyn laittamiseen pois päältä.</string>
-    <string name="tutorial_link">SandFly-asetukset &gt; Ohjeet ja palaute &gt; SandFly-opetusohjelma</string>
-    <string name="tutorial_link_tts">SandFly-asetukset, sitten Ohjeet ja palaute, sitten SandFly-opetusohjelma</string>
+    <string name="speech_control_ask_text">Se voi sanoa tekstiä Access Tech Screen Readern äänellä. Voit muuttaa tätä kohdassa Asetukset &gt; Puhe &gt; Salli muiden sovellusten puhua.</string>
+    <string name="sandfly_exit_watermark_text_no_menu_gesture">Access Tech Screen Reader päällä. Laita se pois päältä painamalla näyttöä kahdella sormella viiden sekunnin ajan. Jos et halua enää nähdä viestiä, laita pois päältä Access Tech Screen Reader-asetukset &gt; Keskeytys ja sammutus &gt; Näytä ohjeet Access Tech Screen Readern laittamiseen pois päältä.</string>
+    <string name="tutorial_link">Access Tech Screen Reader-asetukset &gt; Ohjeet ja palaute &gt; Access Tech Screen Reader-opetusohjelma</string>
+    <string name="tutorial_link_tts">Access Tech Screen Reader-asetukset, sitten Ohjeet ja palaute, sitten Access Tech Screen Reader-opetusohjelma</string>
   <string name="shortcut_add_to_clipboard">Lisää leikepöydälle</string>
   <string name="title_clipboard_history">Leikepöydän historia</string>
   <string name="clipboard_history_empty">Mitään ei ole kopioitu</string>
@@ -1845,10 +1845,10 @@
   <string name="keycombo_delete_keymap_title">Poistetaanko <xliff:g id="keymap_name" example="Custom">%1$s</xliff:g>?</string>
   <string name="keycombo_delete_keymap_button">Poista</string>
   <string name="keycombo_assign_dialog_custom_keymap_instruction">Paina uuden pikanäppäimen näppäimiä.</string>
-    <string name="title_pref_sandfly_wallpaper">Käytä SandFly-taustakuvaa</string>
-    <string name="summary_pref_sandfly_wallpaper_set">SandFly on taustakuvana</string>
+    <string name="title_pref_sandfly_wallpaper">Käytä Access Tech Screen Reader-taustakuvaa</string>
+    <string name="summary_pref_sandfly_wallpaper_set">Access Tech Screen Reader on taustakuvana</string>
     <string name="title_pref_wallpaper_image">Taustakuvan kuva</string>
-    <string name="sandfly_wallpaper_description">Pitää SandFlyn käynnissä puhelimissa, joiden virransäästö pysäyttää taustalla toimivat sovellukset.</string>
+    <string name="sandfly_wallpaper_description">Pitää Access Tech Screen Readern käynnissä puhelimissa, joiden virransäästö pysäyttää taustalla toimivat sovellukset.</string>
     <string name="wallpaper_image_set">Taustakuvan kuva asetettu</string>
     <string name="wallpaper_image_failed">Tätä kuvaa ei voi käyttää</string>
     <string name="title_pref_swipe_hold_time">Pitoaika pyyhkäisyn jälkeen</string>
@@ -1954,10 +1954,10 @@
     <string name="title_pref_announce_full_charge">Ilmoita täysi lataus</string>
     <string name="battery_fully_charged">Akku täynnä</string>
     <string name="speech_control_locked_app"><xliff:g id="app" example="Tasker">%1$s</xliff:g>, kun laite on lukittu</string>
-    <string name="speech_control_ask_locked_title">Sallitaanko sovelluksen <xliff:g id="app" example="Tasker">%1$s</xliff:g> puhua SandFlyn kautta, kun laite on lukittu?</string>
-    <string name="speech_control_ask_locked_text">Se voi sanoa tekstiä SandFlyn äänellä, kun laite on lukittu. Salliminen edellyttää, että laitteen lukitus on avattu. Voit muuttaa tätä kohdassa Asetukset &gt; Puhe &gt; Salli muiden sovellusten puhua.</string>
-    <string name="permission_speak_when_locked_label">puhua SandFlyn kautta, kun laite on lukittu</string>
-    <string name="permission_speak_when_locked_description">Sallii sovelluksen pyytää lupaa sanoa tekstiä SandFlyn äänellä, kun laite on lukittu. SandFly kysyy sinulta tätä erikseen.</string>
+    <string name="speech_control_ask_locked_title">Sallitaanko sovelluksen <xliff:g id="app" example="Tasker">%1$s</xliff:g> puhua Access Tech Screen Readern kautta, kun laite on lukittu?</string>
+    <string name="speech_control_ask_locked_text">Se voi sanoa tekstiä Access Tech Screen Readern äänellä, kun laite on lukittu. Salliminen edellyttää, että laitteen lukitus on avattu. Voit muuttaa tätä kohdassa Asetukset &gt; Puhe &gt; Salli muiden sovellusten puhua.</string>
+    <string name="permission_speak_when_locked_label">puhua Access Tech Screen Readern kautta, kun laite on lukittu</string>
+    <string name="permission_speak_when_locked_description">Sallii sovelluksen pyytää lupaa sanoa tekstiä Access Tech Screen Readern äänellä, kun laite on lukittu. Access Tech Screen Reader kysyy sinulta tätä erikseen.</string>
     <string name="title_pref_category_back_tap">Takaosan napautus</string>
     <string name="title_pref_keep_speech_off_casts">Pidä puhe puhelimessa striimauksen aikana</string>
     <string name="title_pref_app_shortcuts">Sovellusten pikakuvakkeet</string>
@@ -2021,7 +2021,7 @@
     <string name="pref_speak_grid_positions_title">Puhu ruudukon ja taulukon tiedot</string>
     <string name="pref_speak_role_without_pause_title">Puhu kohteen tyyppi ilman taukoa</string>
     <string name="title_pref_speak_actions_available">Sano ääneen Toiminnot käytettävissä</string>
-    <string name="title_pref_overview">Käytä SandFlyn viimeisimpien sovellusten luetteloa</string>
+    <string name="title_pref_overview">Käytä Access Tech Screen Readern viimeisimpien sovellusten luetteloa</string>
     <string name="title_pref_overview_newest_last">Viimeisin sovellus alimpana</string>
     <string name="title_pref_overview_columns">Sarakkeet</string>
     <string name="overview_title">Viimeisimmät</string>
@@ -2092,7 +2092,7 @@
     <string name="title_pref_phonetic_letters_review">Lue kirjaimet foneettisesti tarkastellessa</string>
     <string name="title_pref_phonetic_letters_typing">Lue kirjaimet foneettisesti kirjoittaessa</string>
     <string name="overview_shizuku_not_running">Shizuku ei ole käynnissä</string>
-    <string name="overview_shizuku_not_allowed">Shizuku ei salli SandFlyta</string>
+    <string name="overview_shizuku_not_allowed">Shizuku ei salli Access Tech Screen Readerta</string>
     <string name="stream_volume_needs_access">Salli Älä häiritse -käyttöoikeus, jotta voit muuttaa tätä äänenvoimakkuutta.</string>
     <string name="corner_gestures_title">Kulmat</string>
     <string name="shortcut_move_to_item_below">Siirry alla olevaan kohteeseen</string>
@@ -2156,7 +2156,7 @@
     <item>@string/text_entity_phone</item>
     <item>@string/text_entity_code</item>
   </string-array>
-    <string name="value_keep_models_until_stopped">Kunnes SandFly pysähtyy</string>
+    <string name="value_keep_models_until_stopped">Kunnes Access Tech Screen Reader pysähtyy</string>
     <string name="title_pref_model_download_server">Mallien latauspalvelin</string>
     <string name="title_pref_settings_profiles">Asetusprofiilit</string>
     <string name="title_pref_new_settings_profile">Uusi asetusprofiili</string>
@@ -2236,8 +2236,8 @@
     <string name="screen_on_low_battery_20" formatted="false">Alle 20 %</string>
     <string name="screen_on_low_battery_30" formatted="false">Alle 30 %</string>
     <string name="screen_on_low_battery_50" formatted="false">Alle 50 %</string>
-    <string name="permission_direct_touch_label">valita, missä SandFly antaa sovellukselle suoran kosketuksen</string>
-    <string name="permission_direct_touch_description">Sallii sovelluksen ottaa SandFlyn suoran kosketuksen käyttöön tai pois käytöstä osissa näyttöään, kun sovellus on etualalla. Voit poistaa suoran kosketuksen käytöstä tälle sovellukselle SandFlyn asetuksissa.</string>
+    <string name="permission_direct_touch_label">valita, missä Access Tech Screen Reader antaa sovellukselle suoran kosketuksen</string>
+    <string name="permission_direct_touch_description">Sallii sovelluksen ottaa Access Tech Screen Readern suoran kosketuksen käyttöön tai pois käytöstä osissa näyttöään, kun sovellus on etualalla. Voit poistaa suoran kosketuksen käytöstä tälle sovellukselle Access Tech Screen Readern asetuksissa.</string>
     <string name="punctuation_none">Ei mitään</string>
     <string name="title_pref_punctuation_none_keep_meaning">Sano merkitystä muuttavat symbolit</string>
     <string name="title_pref_version_history">Versiohistoria</string>
@@ -2724,7 +2724,7 @@
     <string name="title_pref_wrap_around_reading_controls">Kierrä alkuun lukuasetuksissa</string>
     <string name="title_pref_leave_system_bars">Siirry tilapalkista ja navigointipalkista muihin ikkunoihin</string>
     <string name="title_pref_volume_change_silent_while_speaking">Muuta puheen äänenvoimakkuutta ilmoittamatta puheen aikana</string>
-    <string name="title_pref_volume_keys_take_all">SandFly käsittelee jokaisen äänenvoimakkuusnäppäimen painalluksen</string>
+    <string name="title_pref_volume_keys_take_all">Access Tech Screen Reader käsittelee jokaisen äänenvoimakkuusnäppäimen painalluksen</string>
     <string name="title_pref_volume_keys_hide_panel">Piilota äänenvoimakkuuspaneeli</string>
     <string name="title_pref_volume_keys_screen_off">Äänenvoimakkuusnäppäinten komennot näytön ollessa sammutettuna</string>
     <string name="title_pref_volume_up_press">Äänenvoimakkuuden lisäysnäppäimen painallus</string>
@@ -2795,7 +2795,7 @@
     <string name="touch_hold_unavailable">Ei käytettävissä</string>
     <string name="touch_hold_no_focus">Mikään kohde ei ole korostettuna</string>
     <string name="title_pref_speak_password_characters">Sano salasanan merkit</string>
-    <string name="summary_pref_speak_password_characters">SandFly-näppäimistöä käytettäessä sanoo salasanakentissä kirjoitetut, poistetut ja ohitetut merkit</string>
+    <string name="summary_pref_speak_password_characters">Access Tech Screen Reader-näppäimistöä käytettäessä sanoo salasanakentissä kirjoitetut, poistetut ja ohitetut merkit</string>
     <string name="shortcut_spell_password_field">Tavaa salasanakenttä</string>
     <string name="sandfly_keyboard_password_character"><xliff:g id="position" example="2">%1$d</xliff:g> <xliff:g id="character" example="capital B">%2$s</xliff:g></string>
     <string name="sandfly_keyboard_not_password_field">Ei salasanakenttä</string>
@@ -2830,7 +2830,7 @@
     <string name="shortcut_title_app_tiles">Sovellusruudut</string>
     <string name="shortcut_title_system_tiles">Järjestelmäruudut</string>
     <string name="app_shortcut_needs_shizuku">Sovelluksen pikakuvake edellyttää Shizukua, joka on käynnistetty adb:n tai langattoman virheenkorjauksen kautta</string>
-    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> käyttää SandFly-ohjelmointirajapinnan vanhentuneita nimiä</string>
+    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> käyttää Access Tech Screen Reader-ohjelmointirajapinnan vanhentuneita nimiä</string>
     <string name="deprecated_api_replace">Korvaa <xliff:g id="deprecated_name" example="fyi.quin.backtalk.action.SPEAK">%1$s</xliff:g> nimellä <xliff:g id="name" example="io.github.aaron_gh.sandfly.action.SPEAK">%2$s</xliff:g>.</string>
   <string name="value_focus_delay_500ms">0,5 sekuntia</string>
   <string name="value_focus_delay_750ms">0,75 sekuntia</string>
@@ -2872,7 +2872,7 @@
     <string name="announce_caller_once">Kerran</string>
     <string name="announce_caller_repeat">Toista soidessa</string>
     <string name="title_pref_command_feedback_voice">Komentopalautteen ja tekstin muokkaamisen ääni</string>
-    <string name="title_pref_command_feedback_over_speech">Lue komentopalaute SandFlyn puheen päälle</string>
+    <string name="title_pref_command_feedback_over_speech">Lue komentopalaute Access Tech Screen Readern puheen päälle</string>
     <string name="title_pref_item_types_spoken">Puhuttavat kohdetyypit</string>
     <string name="item_type_link">Linkki</string>
     <string name="item_type_tab">Välilehti</string>
@@ -2974,7 +2974,7 @@
     <string name="title_pref_voice_phrases_not_understood">Tallenna ymmärtämättömät fraasit</string>
     <string name="voice_phrases_not_understood_listed">Lisätty kohtaan Ymmärtämättömät fraasit.</string>
     <string name="title_pref_popup_voice">Ponnahdusviestien ääni</string>
-    <string name="title_pref_popup_over_speech">Lue ponnahdusviestit SandFlyn puheen päälle</string>
+    <string name="title_pref_popup_over_speech">Lue ponnahdusviestit Access Tech Screen Readern puheen päälle</string>
     <string name="title_pref_popup_queue">Aseta ponnahdusviestit jonoon</string>
     <string name="announce_caller_twice">Kahdesti</string>
     <string name="announce_caller_three_times">Kolmesti</string>
@@ -2997,7 +2997,7 @@
     <string name="title_pref_edge_menu_bottom_switch">Käytä alareunaa valikkona</string>
     <string name="edge_submenu_on_top_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, yläreuna</string>
     <string name="edge_submenu_on_bottom_edge"><xliff:g id="submenu" example="Media menu">%1$s</xliff:g>, alareuna</string>
-    <string name="summary_pref_play_installer_not_recorded">Päällä, mutta Android ei merkinnyt Google Playta asentajaksi, kun SandFly asensi itsensä uudelleen Shizukun kautta.</string>
+    <string name="summary_pref_play_installer_not_recorded">Päällä, mutta Android ei merkinnyt Google Playta asentajaksi, kun Access Tech Screen Reader asensi itsensä uudelleen Shizukun kautta.</string>
     <string name="title_add_last_spoken_phrase_to_clipboard">Lisää viimeksi sanottu lause leikepöydälle</string>
     <string name="shortcut_copy_to_start_of_document">Kopioi asiakirjan alkuun asti</string>
     <string name="shortcut_copy_to_end_of_document">Kopioi asiakirjan loppuun asti</string>
@@ -3050,7 +3050,7 @@
   <string name="shortcut_zoom_in">Lähennä</string>
   <string name="shortcut_zoom_out">Loitonna</string>
   <string name="title_pref_reset_speech_settings">Nollaa puheasetukset</string>
-  <string name="message_reset_speech_settings" formatted="false">Tämä asettaa puheen nopeuden, korkeuden ja voimakkuuden arvoon 100 % ja käytössä olevan äänen asetukseen SandFlyn oletus.</string>
+  <string name="message_reset_speech_settings" formatted="false">Tämä asettaa puheen nopeuden, korkeuden ja voimakkuuden arvoon 100 % ja käytössä olevan äänen asetukseen Access Tech Screen Readern oletus.</string>
   <string name="speech_settings_reset">Puheasetukset nollattu</string>
   <string name="title_pref_keyboard_echo_voice">Näppäimistön toiston ääni</string>
   <string name="title_pref_double_tap_after_swipe">Kaksoisnapautus pyyhkäisyn jälkeen</string>
@@ -3109,11 +3109,11 @@
     <string name="command_perform_gesture_timeout">Ei elettä <xliff:g id="seconds" example="10">%1$d</xliff:g> sekuntiin</string>
     <string name="script_builder_recording_started">Tallennetaan. Paina kohdetta ja sitten jokaista sen jälkeistä kohdetta, kuten valikon kohtia, ja avaa sitten Toimintoa tallennetaan ‑ilmoitus.</string>
     <string name="script_builder_recording_unnamed">Painalluksia kohteisiin, joilla ei ole tunnusta tai tunnistetta, ei tallennettu.</string>
-    <string name="hide_screen_turned_off_after_stop">Piilota näyttö on pois päältä. SandFly sammutettiin heti näytön piilottamisen jälkeen.</string>
+    <string name="hide_screen_turned_off_after_stop">Piilota näyttö on pois päältä. Access Tech Screen Reader sammutettiin heti näytön piilottamisen jälkeen.</string>
     <string name="title_pref_window_names_on_app_change">Ikkunoiden nimet vain sovelluksen vaihtuessa</string>
     <string name="directory_rights_message">Lähetä vain sisältöä, jota sinulla on oikeus levittää: sisältöä, jonka olet tehnyt tai jonka jakamiseen sinulla on lupa. Tämä koskee kaikkea lähetyksen sisältöä, kuten koodia ja ääniä.</string>
     <string name="directory_rights_agree">Hyväksy ja lähetä</string>
-    <string name="directory_version_removed">SandFly poisti version <xliff:g id="version" example="1.2">%1$s</xliff:g>: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
+    <string name="directory_version_removed">Access Tech Screen Reader poisti version <xliff:g id="version" example="1.2">%1$s</xliff:g>: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Pistekirjoitussyöte</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Pistekirjoitusnäppäinten painallukset</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Pistekirjoitusnäppäimet</string>
@@ -3151,7 +3151,7 @@
     <string name="directory_no_reviews">Ei arvosteluja</string>
     <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
     <string name="directory_review_edited">muokattu <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">SandFly poisti: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
+    <string name="directory_review_removed_reason">Access Tech Screen Reader poisti: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_reason">Syy: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_yours">Oma arvostelusi</string>
     <string name="directory_review_write">Kirjoita arvostelu</string>
@@ -3169,7 +3169,7 @@
     <string name="directory_respond">Vastaa</string>
     <string name="directory_review_revisions">Arvostelun versiot</string>
     <string name="directory_response_revisions">Vastauksen versiot</string>
-    <string name="directory_review_edited_by_sandfly">SandFlyn muokkaama</string>
+    <string name="directory_review_edited_by_sandfly">Access Tech Screen Readern muokkaama</string>
     <string name="directory_review_edit">Muokkaa arvostelua</string>
     <string name="directory_review_delete">Poista arvostelu</string>
     <string name="directory_response_edit">Muokkaa vastausta</string>
@@ -3180,19 +3180,19 @@
     <string name="directory_notification_unread">Lukematon</string>
     <string name="directory_notification_review_new">Uusi arvostelu: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_review_edited">Arvostelua muokattu: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">SandFly poisti arvostelusi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">SandFly palautti arvostelusi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">SandFly muokkasi arvosteluasi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">SandFly poisti arvostelusi aiemman version: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_deleted">Access Tech Screen Reader poisti arvostelusi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_restored">Access Tech Screen Reader palautti arvostelusi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_support_edited">Access Tech Screen Reader muokkasi arvosteluasi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader poisti arvostelusi aiemman version: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_new">Vastaus arvosteluusi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_edited">Vastausta arvosteluusi muokattu: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">SandFly poisti vastauksesi arvosteluun: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">SandFly palautti vastauksesi arvosteluun: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">SandFly muokkasi vastaustasi arvosteluun: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">SandFly poisti arvosteluun antamasi vastauksen aiemman version: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_deleted">Access Tech Screen Reader poisti vastauksesi arvosteluun: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_restored">Access Tech Screen Reader palautti vastauksesi arvosteluun: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_support_edited">Access Tech Screen Reader muokkasi vastaustasi arvosteluun: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader poisti arvosteluun antamasi vastauksen aiemman version: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_review_error_own">Omia lähetyksiä ei voi arvostella.</string>
     <string name="directory_review_error_owner">Vain lähettäjä voi vastata.</string>
-    <string name="directory_review_error_removed">SandFly poisti tämän. Sitä ei voi muuttaa.</string>
+    <string name="directory_review_error_removed">Access Tech Screen Reader poisti tämän. Sitä ei voi muuttaa.</string>
     <string name="directory_review_error_text">Enintään 2000 merkkiä.</string>
     <string name="directory_review_error_revisions">Muokattu liian monta kertaa.</string>
     <string name="directory_review_error_not_found">Ei löytynyt. Se on ehkä poistettu.</string>
@@ -3226,7 +3226,7 @@
     <string name="item_detail_description">Kuvaus</string>
     <string name="shortcut_toggle_explore_by_touch">Laita kosketuksella tutkiminen päälle tai pois</string>
     <string name="explore_by_touch_now_on">Kosketuksella tutkiminen päällä</string>
-    <string name="explore_by_touch_now_off">Kosketuksella tutkiminen pois päältä. Laita se päälle suorittamalla tämä komento näppäimellä tai sammuttamalla SandFly ja käynnistämällä se uudelleen.</string>
+    <string name="explore_by_touch_now_off">Kosketuksella tutkiminen pois päältä. Laita se päälle suorittamalla tämä komento näppäimellä tai sammuttamalla Access Tech Screen Reader ja käynnistämällä se uudelleen.</string>
     <string name="live_recognition_torch">Taskulamppu</string>
     <string name="shortcut_list_gestures">Näytä eleet</string>
     <string name="shortcut_list_app_gestures">Näytä tämän sovelluksen eleet</string>
@@ -3247,11 +3247,11 @@
     <string name="directory_version">Versio <xliff:g id="version" example="2">%1$s</xliff:g></string>
     <string name="directory_installed_version">Versio <xliff:g id="version" example="2">%1$s</xliff:g>, asennettu</string>
     <string name="directory_update_available">Versio <xliff:g id="version" example="3">%1$s</xliff:g> saatavilla, versio <xliff:g id="installed" example="2">%2$s</xliff:g> asennettu</string>
-    <string name="account_error_banned">Tämä SandFly-tili on estetty.</string>
-    <string name="account_title">SandFly-tili</string>
+    <string name="account_error_banned">Tämä Access Tech Screen Reader-tili on estetty.</string>
+    <string name="account_title">Access Tech Screen Reader-tili</string>
     <string name="account_not_signed_in">Ei kirjautunut</string>
     <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Kirjaudu SandFly-tilille</string>
+    <string name="account_sign_in">Kirjaudu Access Tech Screen Reader-tilille</string>
     <string name="account_sign_in_message">Tähän osoitteeseen lähetetään koodi aina, kun kirjaudut sisään. Osoitetta ei näytetä muille.</string>
     <string name="account_email">Sähköpostiosoite</string>
     <string name="account_code">Koodi</string>
@@ -3266,19 +3266,19 @@
     <string name="account_error_name">Nimen pituuden on oltava 2–40 merkkiä.</string>
     <string name="account_error_unavailable">Kirjautumissähköposteja ei voi lähettää nyt. Yritä myöhemmin uudelleen.</string>
     <string name="account_error_token">Kirjauduttu ulos. Kirjaudu uudelleen.</string>
-    <string name="sandfly_directory">SandFly-hakemisto</string>
-    <string name="script_from_directory">SandFly-hakemistosta.</string>
-    <string name="directory_upload">Lähetä SandFly-hakemistoon</string>
+    <string name="sandfly_directory">Access Tech Screen Reader-hakemisto</string>
+    <string name="script_from_directory">Access Tech Screen Reader-hakemistosta.</string>
+    <string name="directory_upload">Lähetä Access Tech Screen Reader-hakemistoon</string>
     <string name="directory_uploading">Lähetetään</string>
     <string name="directory_uploaded">Lähetetty: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Asennetut kopiot päivittyvät tähän versioon automaattisesti vasta, kun SandFly on allekirjoittanut sen.</string>
-    <string name="directory_theme_needs_version">SandFly-hakemistoon lähetettävillä on oltava versio.</string>
+    <string name="directory_uploaded_script">Asennetut kopiot päivittyvät tähän versioon automaattisesti vasta, kun Access Tech Screen Reader on allekirjoittanut sen.</string>
+    <string name="directory_theme_needs_version">Access Tech Screen Reader-hakemistoon lähetettävillä on oltava versio.</string>
     <string name="sound_theme_version">Versio</string>
     <string name="sound_theme_set_version">Aseta versio</string>
     <string name="sound_theme_version_value">Versio <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Tämä tili ei voi lähettää SandFly-hakemistoon.</string>
+    <string name="directory_error_banned">Tämä tili ei voi lähettää Access Tech Screen Reader-hakemistoon.</string>
     <string name="directory_error_taken">Toinen tili on lähettänyt skriptin tällä tunnuksella tai teeman tällä nimellä.</string>
-    <string name="directory_error_removed">SandFly poisti tämän kohteen hakemistosta.</string>
+    <string name="directory_error_removed">Access Tech Screen Reader poisti tämän kohteen hakemistosta.</string>
     <string name="directory_error_version">Version on oltava suurempi kuin <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
     <string name="directory_error_duplicate">Sama kuin hakemistossa oleva <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>.</string>
     <string name="directory_error_large">Tiedosto on liian suuri.</string>
@@ -3294,19 +3294,19 @@
     <string name="directory_install">Asenna</string>
     <string name="directory_report">Ilmoita</string>
     <string name="directory_report_title">Ilmoita: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Lähetetään SandFlyn kehittäjälle.</string>
+    <string name="directory_report_message">Lähetetään Access Tech Screen Readern kehittäjälle.</string>
     <string name="directory_report_reason">Syy</string>
     <string name="directory_reported">Ilmoitus lähetetty</string>
     <string name="directory_no_uploads">Ei lähetyksiä</string>
     <string name="directory_kind_script">Skripti</string>
     <string name="directory_kind_theme">Ääniteema</string>
-    <string name="directory_removed_by_sandfly">SandFly poisti</string>
+    <string name="directory_removed_by_sandfly">Access Tech Screen Reader poisti</string>
     <plurals name="directory_downloads">
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> lataus</item>
         <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> latausta</item>
     </plurals>
     <string name="directory_delete_title">Poistetaanko <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Se poistetaan SandFly-hakemistosta. Asennetut kopiot säilyvät.</string>
+    <string name="directory_delete_message">Se poistetaan Access Tech Screen Reader-hakemistosta. Asennetut kopiot säilyvät.</string>
     <string name="directory_delete">Poista</string>
     <string name="sound_themes_updates_category">Päivitykset</string>
     <string name="sound_themes_auto_update">Päivitä ääniteemat automaattisesti</string>
@@ -3317,12 +3317,12 @@
     <string name="sound_themes_up_to_date">Kaikki ääniteemat ovat ajan tasalla</string>
     <string name="title_pref_resume_volume_key">Jatkamisen äänenvoimakkuusnäppäin</string>
     <string name="value_resume_volume_key_none">Ei mitään</string>
-    <string name="message_resume_keyguard_key">Jatka napauttamalla \"SandFly on keskeytetty\" ‑ilmoitusta, painamalla <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> tai lukitsemalla puhelimen ja herättämällä sen niin, että lukitusnäyttö tulee näkyviin.</string>
-    <string name="message_resume_screen_on_key">Jatka napauttamalla \"SandFly on keskeytetty\" ‑ilmoitusta, painamalla <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> tai sammuttamalla näytön ja laittamalla sen uudelleen päälle.</string>
-    <string name="message_resume_manual_key">Jatka napauttamalla \"SandFly on keskeytetty\" ‑ilmoitusta tai painamalla <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
-    <string name="message_resume_keyguard_no_key">Jatka napauttamalla \"SandFly on keskeytetty\" ‑ilmoitusta tai lukitsemalla puhelimen ja herättämällä sen niin, että lukitusnäyttö tulee näkyviin.</string>
-    <string name="message_resume_screen_on_no_key">Jatka napauttamalla \"SandFly on keskeytetty\" ‑ilmoitusta tai sammuttamalla näytön ja laittamalla sen uudelleen päälle.</string>
-    <string name="message_resume_manual_no_key">Jatka napauttamalla \"SandFly on keskeytetty\" ‑ilmoitusta.</string>
+    <string name="message_resume_keyguard_key">Jatka napauttamalla \"Access Tech Screen Reader on keskeytetty\" ‑ilmoitusta, painamalla <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> tai lukitsemalla puhelimen ja herättämällä sen niin, että lukitusnäyttö tulee näkyviin.</string>
+    <string name="message_resume_screen_on_key">Jatka napauttamalla \"Access Tech Screen Reader on keskeytetty\" ‑ilmoitusta, painamalla <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g> tai sammuttamalla näytön ja laittamalla sen uudelleen päälle.</string>
+    <string name="message_resume_manual_key">Jatka napauttamalla \"Access Tech Screen Reader on keskeytetty\" ‑ilmoitusta tai painamalla <xliff:g id="press" example="volume up 2 times quickly">%1$s</xliff:g>.</string>
+    <string name="message_resume_keyguard_no_key">Jatka napauttamalla \"Access Tech Screen Reader on keskeytetty\" ‑ilmoitusta tai lukitsemalla puhelimen ja herättämällä sen niin, että lukitusnäyttö tulee näkyviin.</string>
+    <string name="message_resume_screen_on_no_key">Jatka napauttamalla \"Access Tech Screen Reader on keskeytetty\" ‑ilmoitusta tai sammuttamalla näytön ja laittamalla sen uudelleen päälle.</string>
+    <string name="message_resume_manual_no_key">Jatka napauttamalla \"Access Tech Screen Reader on keskeytetty\" ‑ilmoitusta.</string>
     <string name="resume_press_volume_down_triple">äänenvoimakkuuden vähennyspainiketta 3 kertaa nopeasti</string>
     <string name="resume_press_volume_down_double">äänenvoimakkuuden vähennyspainiketta 2 kertaa nopeasti</string>
     <string name="resume_press_volume_down_long">äänenvoimakkuuden vähennyspainiketta pitkään</string>

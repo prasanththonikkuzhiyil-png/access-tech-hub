@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">कीमैप</string>
     <string name="item_file_exported">एक्सपोर्ट हो गया</string>
     <string name="item_file_export_failed">एक्सपोर्ट नहीं हो सका</string>
-    <string name="item_file_not_read">यह SandFly आइटम फ़ाइल नहीं है, या पढ़ी नहीं जा सकी</string>
+    <string name="item_file_not_read">यह Access Tech Screen Reader आइटम फ़ाइल नहीं है, या पढ़ी नहीं जा सकी</string>
     <string name="item_file_settings_file">यह सेटिंग फ़ाइल है. इसे बैक अप और रीस्टोर करें &gt; सेटिंग इंपोर्ट करें से इंपोर्ट करें</string>
-    <string name="item_file_newer">यह फ़ाइल SandFly के नए वर्शन की है</string>
+    <string name="item_file_newer">यह फ़ाइल Access Tech Screen Reader के नए वर्शन की है</string>
     <string name="item_file_nothing_imported">कुछ इंपोर्ट नहीं हुआ</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> इंपोर्ट हुए</string>
     <string name="item_file_left_out">छोड़े गए:</string>

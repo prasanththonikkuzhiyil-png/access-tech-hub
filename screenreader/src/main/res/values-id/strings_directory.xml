@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_directory">Direktori SandFly</string>
-    <string name="script_from_directory">Dari direktori SandFly.</string>
-    <string name="directory_upload">Unggah ke direktori SandFly</string>
+    <string name="sandfly_directory">Direktori Access Tech Screen Reader</string>
+    <string name="script_from_directory">Dari direktori Access Tech Screen Reader.</string>
+    <string name="directory_upload">Unggah ke direktori Access Tech Screen Reader</string>
     <string name="directory_uploading">Mengunggah</string>
     <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> diunggah.</string>
-    <string name="directory_uploaded_script">Salinan yang terinstal diperbarui ke versi ini secara otomatis hanya setelah ditandatangani SandFly.</string>
-    <string name="directory_theme_needs_version">Unggahan ke direktori SandFly memerlukan versi.</string>
+    <string name="directory_uploaded_script">Salinan yang terinstal diperbarui ke versi ini secara otomatis hanya setelah ditandatangani Access Tech Screen Reader.</string>
+    <string name="directory_theme_needs_version">Unggahan ke direktori Access Tech Screen Reader memerlukan versi.</string>
     <string name="sound_theme_version">Versi</string>
     <string name="sound_theme_set_version">Tetapkan versi</string>
     <string name="sound_theme_version_value">Versi <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Akun ini tidak dapat mengunggah ke direktori SandFly.</string>
+    <string name="directory_error_banned">Akun ini tidak dapat mengunggah ke direktori Access Tech Screen Reader.</string>
     <string name="directory_error_taken">Akun lain sudah mengunggah skrip dengan ID ini atau tema dengan nama ini.</string>
-    <string name="directory_error_removed">SandFly menghapus item ini dari direktori.</string>
+    <string name="directory_error_removed">Access Tech Screen Reader menghapus item ini dari direktori.</string>
     <string name="directory_error_version">Versi harus lebih tinggi dari <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
     <string name="directory_error_duplicate">Sama dengan <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> di direktori.</string>
     <string name="directory_error_large">File terlalu besar.</string>
@@ -28,19 +28,19 @@
     <string name="directory_install">Instal</string>
     <string name="directory_report">Laporkan</string>
     <string name="directory_report_title">Laporkan <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Dikirim ke developer SandFly.</string>
+    <string name="directory_report_message">Dikirim ke developer Access Tech Screen Reader.</string>
     <string name="directory_report_reason">Alasan</string>
     <string name="directory_reported">Laporan terkirim</string>
     <string name="directory_no_uploads">Tidak ada unggahan</string>
     <string name="directory_kind_script">Skrip</string>
     <string name="directory_kind_theme">Tema suara</string>
-    <string name="directory_removed_by_sandfly">Dihapus oleh SandFly</string>
+    <string name="directory_removed_by_sandfly">Dihapus oleh Access Tech Screen Reader</string>
     <plurals name="directory_downloads">
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> unduhan</item>
         <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> unduhan</item>
     </plurals>
     <string name="directory_delete_title">Hapus <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Item ini dihapus dari direktori SandFly. Salinan yang terinstal tetap ada.</string>
+    <string name="directory_delete_message">Item ini dihapus dari direktori Access Tech Screen Reader. Salinan yang terinstal tetap ada.</string>
     <string name="directory_delete">Hapus</string>
     <string name="sound_themes_updates_category">Pembaruan</string>
     <string name="sound_themes_auto_update">Perbarui tema suara secara otomatis</string>
@@ -70,7 +70,7 @@
     <string name="directory_no_reviews">Belum ada ulasan</string>
     <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
     <string name="directory_review_edited">diedit <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Dihapus oleh SandFly: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
+    <string name="directory_review_removed_reason">Dihapus oleh Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_reason">Alasan: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <string name="directory_review_yours">Ulasan Anda</string>
     <string name="directory_review_write">Tulis ulasan</string>
@@ -88,7 +88,7 @@
     <string name="directory_respond">Tanggapi</string>
     <string name="directory_review_revisions">Riwayat revisi ulasan</string>
     <string name="directory_response_revisions">Riwayat revisi tanggapan</string>
-    <string name="directory_review_edited_by_sandfly">diedit oleh SandFly</string>
+    <string name="directory_review_edited_by_sandfly">diedit oleh Access Tech Screen Reader</string>
     <string name="directory_review_edit">Edit ulasan</string>
     <string name="directory_review_delete">Hapus ulasan</string>
     <string name="directory_response_edit">Edit tanggapan</string>
@@ -99,19 +99,19 @@
     <string name="directory_notification_unread">Belum dibaca</string>
     <string name="directory_notification_review_new">Ulasan baru untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_review_edited">Ulasan untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> diedit</string>
-    <string name="directory_notification_review_deleted">SandFly menghapus ulasan Anda untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">SandFly memulihkan ulasan Anda untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">SandFly mengedit ulasan Anda untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">SandFly menghapus versi sebelumnya dari ulasan Anda untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_deleted">Access Tech Screen Reader menghapus ulasan Anda untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_restored">Access Tech Screen Reader memulihkan ulasan Anda untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_support_edited">Access Tech Screen Reader mengedit ulasan Anda untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader menghapus versi sebelumnya dari ulasan Anda untuk <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_new">Tanggapan untuk ulasan Anda tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_notification_response_edited">Tanggapan untuk ulasan Anda tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> diedit</string>
-    <string name="directory_notification_response_deleted">SandFly menghapus tanggapan Anda untuk ulasan tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">SandFly memulihkan tanggapan Anda untuk ulasan tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">SandFly mengedit tanggapan Anda untuk ulasan tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">SandFly menghapus versi sebelumnya dari tanggapan Anda untuk ulasan tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_deleted">Access Tech Screen Reader menghapus tanggapan Anda untuk ulasan tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_restored">Access Tech Screen Reader memulihkan tanggapan Anda untuk ulasan tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_support_edited">Access Tech Screen Reader mengedit tanggapan Anda untuk ulasan tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader menghapus versi sebelumnya dari tanggapan Anda untuk ulasan tentang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <string name="directory_review_error_own">Unggahan Anda sendiri tidak dapat diulas.</string>
     <string name="directory_review_error_owner">Hanya pengunggah yang dapat menanggapi.</string>
-    <string name="directory_review_error_removed">SandFly sudah menghapus ini. Ini tidak dapat diubah.</string>
+    <string name="directory_review_error_removed">Access Tech Screen Reader sudah menghapus ini. Ini tidak dapat diubah.</string>
     <string name="directory_review_error_text">Paling banyak 2000 karakter.</string>
     <string name="directory_review_error_revisions">Sudah terlalu sering diedit.</string>
     <string name="directory_review_error_not_found">Tidak ditemukan. Mungkin sudah dihapus.</string>

@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Peržiūrėti eilutės pabaigą</string>
     <string name="keycombo_menu_review_click">Spustelėti ties peržiūros žymekliu</string>
     <string name="keycombo_menu_review_long_click">Atlikti ilgą paspaudimą ties peržiūros žymekliu</string>
-    <string name="keycombo_menu_review_move_to_focus">Perkelti peržiūros žymeklį į SandFly fokusą</string>
-    <string name="keycombo_menu_focus_review_cursor">Perkelti SandFly fokusą į peržiūros žymeklį</string>
+    <string name="keycombo_menu_review_move_to_focus">Perkelti peržiūros žymeklį į Access Tech Screen Reader fokusą</string>
+    <string name="keycombo_menu_focus_review_cursor">Perkelti Access Tech Screen Reader fokusą į peržiūros žymeklį</string>
     <string name="keycombo_menu_review_cursor_on">Įjungti peržiūros žymeklį</string>
     <string name="keycombo_menu_review_cursor_off">Išjungti peržiūros žymeklį</string>
     <string name="keycombo_menu_recognize_screen_text">Atpažinti tekstą ekrane</string>
@@ -54,7 +54,7 @@
         <item quantity="many">Grupė, %d elemento</item>
         <item quantity="other">Grupė, %d elementų</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Įjungti arba išjungti SandFly klaviatūros valdymą</string>
-    <string name="keyboard_input_off">SandFly klaviatūros valdymas išjungtas</string>
-    <string name="keyboard_input_on">SandFly klaviatūros valdymas įjungtas</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Įjungti arba išjungti Access Tech Screen Reader klaviatūros valdymą</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader klaviatūros valdymas išjungtas</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader klaviatūros valdymas įjungtas</string>
 </resources>

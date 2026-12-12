@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Jeux de raccourcis clavier</string>
     <string name="item_file_exported">Exporté</string>
     <string name="item_file_export_failed">Exportation impossible</string>
-    <string name="item_file_not_read">Ce fichier n\'est pas un fichier d\'éléments SandFly ou n\'a pas pu être lu</string>
+    <string name="item_file_not_read">Ce fichier n\'est pas un fichier d\'éléments Access Tech Screen Reader ou n\'a pas pu être lu</string>
     <string name="item_file_settings_file">Ce fichier contient des paramètres. Importez-le avec Sauvegarde et restauration &gt; Importer les paramètres</string>
-    <string name="item_file_newer">Ce fichier provient d\'une version plus récente de SandFly</string>
+    <string name="item_file_newer">Ce fichier provient d\'une version plus récente de Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Rien n\'a été importé</string>
     <string name="item_file_imported">Importé : <xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g></string>
     <string name="item_file_left_out">Ignoré :</string>

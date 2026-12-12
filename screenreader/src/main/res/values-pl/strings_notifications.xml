@@ -37,7 +37,7 @@
     <string name="notification_private_format_message">Tekst odczytywany zamiast treści prywatnego powiadomienia. Zmienne: {app}, {category} i {time}.</string>
     <string name="notification_category_voice">Głos</string>
     <string name="notification_voice_title">Głos</string>
-    <string name="notification_voice_sandfly">Głos SandFly</string>
+    <string name="notification_voice_sandfly">Głos Access Tech Screen Reader</string>
     <string name="notification_detect_language_title">Wykryj język</string>
     <string name="notification_detect_language_summary">Odczytuj każde powiadomienie w języku, w którym je napisano. Wymaga włączenia opcji „Automatycznie przełączaj język” w ustawieniach mowy.</string>
     <string name="notification_sound_before_title">Dźwięk przed powiadomieniami</string>
@@ -117,7 +117,7 @@
     <string name="notification_summary_newest_first_title">Najpierw najnowsze</string>
     <string name="notification_summary_name_title">Twoje imię</string>
     <string name="notification_summary_gap_title">Przerwa między powiadomieniami</string>
-    <string name="notification_summary_needs_sandfly">Włącz SandFly, aby czytać powiadomienia</string>
+    <string name="notification_summary_needs_sandfly">Włącz Access Tech Screen Reader, aby czytać powiadomienia</string>
     <string name="notification_summary_no_access">Brak dostępu do powiadomień</string>
     <string name="notification_summary_morning">Dzień dobry.</string>
     <string name="notification_summary_afternoon">Dzień dobry.</string>
@@ -199,7 +199,7 @@
     <string name="notification_outcome_busy">Nie odczytano: trwało odczytywanie innego powiadomienia</string>
     <string name="notification_outcome_call">Ogłoszone jako połączenie</string>
     <string name="notification_outcome_waiting">Oczekuje na odczytanie</string>
-    <string name="notification_outcome_sandfly_voice">Odczytano głosem SandFly: nie udało się użyć profilu głosowego</string>
+    <string name="notification_outcome_sandfly_voice">Odczytano głosem Access Tech Screen Reader: nie udało się użyć profilu głosowego</string>
     <string name="notification_outcome_silenced">Nie odczytano: mowa wyciszona</string>
     <string name="notification_outcome_cancelled">Nie odczytano: anulowano przed rozpoczęciem odczytu</string>
     <string name="notification_outcome_too_many">Nie odczytano: zbyt wiele powiadomień w kolejce</string>
@@ -251,7 +251,7 @@
     <string name="notification_time_end">Do</string>
     <string name="notification_time_days">Dni</string>
     <string name="notification_time_range"><xliff:g id="start" example="22:00">%1$s</xliff:g> do <xliff:g id="end" example="07:00">%2$s</xliff:g></string>
-    <string name="notification_permission_needed">SandFly potrzebuje tego uprawnienia, aby sprawdzić warunek</string>
+    <string name="notification_permission_needed">Access Tech Screen Reader potrzebuje tego uprawnienia, aby sprawdzić warunek</string>
     <string name="notification_cond_bluetooth">Połączone urządzenie: <xliff:g id="device" example="Pixel Buds">%1$s</xliff:g></string>
     <string name="notification_cond_bluetooth_not">Brak połączenia z urządzeniem: <xliff:g id="device" example="Pixel Buds">%1$s</xliff:g></string>
     <string name="notification_cond_bluetooth_any">Podłączone jest urządzenie audio Bluetooth</string>
@@ -296,13 +296,13 @@
     <string name="notification_action_always_read">czytaj nawet w ciche godziny i inne pory, gdy powiadomienia nie są czytane</string>
     <string name="notification_action_voice">odczytuj głosem z profilu głosowego</string>
     <string name="notification_action_voice_value">odczytuj głosem z profilu <xliff:g id="profile" example="DECtalk">%1$s</xliff:g></string>
-    <string name="notification_action_voice_sandfly">czytaj głosem SandFly</string>
+    <string name="notification_action_voice_sandfly">czytaj głosem Access Tech Screen Reader</string>
     <string name="notification_voice_removed">Usunięty profil głosowy</string>
     <string name="notification_action_format_value">użyj szablonu odczytu <xliff:g id="format" example="{app}: {title}">%1$s</xliff:g></string>
     <string name="notification_action_max_words_value">czytaj do <xliff:g id="words" example="10 words">%1$s</xliff:g></string>
     <string name="notification_off">Wyłączony</string>
     <string name="notification_on">Włączony</string>
-    <string name="notification_never_again">Do ponownego uruchomienia SandFly</string>
+    <string name="notification_never_again">Do ponownego uruchomienia Access Tech Screen Reader</string>
     <string name="notification_percent"><xliff:g id="percent" example="100">%1$d</xliff:g>%%</string>
     <string name="notification_speech_tile_label">Czytanie powiadomień na głos</string>
     <string name="notification_speech_now_on">Włączono czytanie powiadomień na głos</string>
@@ -313,8 +313,8 @@
     <string name="shortcut_read_last_notification">Odczytaj ponownie ostatnie powiadomienie</string>
     <string name="shortcut_stop_notification">Zatrzymaj czytanie powiadomienia</string>
     <string name="notification_test_posting">Powiadomienie testowe pojawi się za 5 sekund</string>
-    <string name="notification_test_not_allowed">Najpierw pozwól SandFly wyświetlać powiadomienia</string>
-    <string name="notification_test_content_title">Test SandFly</string>
+    <string name="notification_test_not_allowed">Najpierw pozwól Access Tech Screen Reader wyświetlać powiadomienia</string>
+    <string name="notification_test_content_title">Test Access Tech Screen Reader</string>
     <string name="notification_test_content_text">To jest powiadomienie testowe odczytywane zgodnie z ustawieniami powiadomień. 123456</string>
     <string name="notification_automation_on">Włącz czytanie powiadomień na głos</string>
     <string name="notification_automation_off">Wyłącz czytanie powiadomień na głos</string>
@@ -416,7 +416,7 @@
       <item quantity="many"><xliff:g id="percent" example="76">%d</xliff:g> procent</item>
       <item quantity="other"><xliff:g id="percent" example="76">%d</xliff:g> procentu</item>
     </plurals>
-    <string name="notification_over_other_voice_title">Odczytuj powiadomienia innym głosem równocześnie z mową SandFly</string>
+    <string name="notification_over_other_voice_title">Odczytuj powiadomienia innym głosem równocześnie z mową Access Tech Screen Reader</string>
     <string-array name="notification_stream_entries">
         <item>@string/notification_stream_speech</item>
         <item>@string/speech_stream_accessibility</item>

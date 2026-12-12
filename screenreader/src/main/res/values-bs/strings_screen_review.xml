@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">Pregledaj kraj reda</string>
     <string name="keycombo_menu_review_click">Klikni na preglednom kursoru</string>
     <string name="keycombo_menu_review_long_click">Dugi klik na preglednom kursoru</string>
-    <string name="keycombo_menu_review_move_to_focus">Pomjeri pregledni kursor na fokus SandFlya</string>
-    <string name="keycombo_menu_focus_review_cursor">Pomjeri fokus SandFlya na pregledni kursor</string>
+    <string name="keycombo_menu_review_move_to_focus">Pomjeri pregledni kursor na fokus Access Tech Screen Readera</string>
+    <string name="keycombo_menu_focus_review_cursor">Pomjeri fokus Access Tech Screen Readera na pregledni kursor</string>
     <string name="keycombo_menu_review_cursor_on">Uključi pregledni kursor</string>
     <string name="keycombo_menu_review_cursor_off">Isključi pregledni kursor</string>
     <string name="keycombo_menu_recognize_screen_text">Prepoznaj tekst na ekranu</string>
@@ -53,7 +53,7 @@
         <item quantity="few">Grupa, %d stavke</item>
         <item quantity="other">Grupa, %d stavki</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">Uključivanje/isključivanje unosa s tastature u SandFlyu</string>
-    <string name="keyboard_input_off">Unos s tastature u SandFlyu je isključen</string>
-    <string name="keyboard_input_on">Unos s tastature u SandFlyu je uključen</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Uključivanje/isključivanje unosa s tastature u Access Tech Screen Readeru</string>
+    <string name="keyboard_input_off">Unos s tastature u Access Tech Screen Readeru je isključen</string>
+    <string name="keyboard_input_on">Unos s tastature u Access Tech Screen Readeru je uključen</string>
 </resources>

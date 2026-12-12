@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">SandFlyi klaviatuuriõpetus</string>
+    <string name="sandfly_keyboard_tutorial_title">Access Tech Screen Readeri klaviatuuriõpetus</string>
     <string name="sandfly_keyboard_tutorial_no_key">Toimingul <xliff:g id="command" example="Järgmine üksus">%1$s</xliff:g> pole klaviatuuri otseteed. Määrake see jaotises Käsud või kasutage valikut Jäta samm vahele.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Toiming">%1$s</xliff:g> kaks korda</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Õppetund on lõpetatud. Järgmise õppetunni alustamiseks vajutage <xliff:g id="keys" example="Meta + Tühik">%1$s</xliff:g>.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">Järgmisele sõnale liikumiseks vajutage <xliff:g id="keys" example="Meta + Allanool">%1$s</xliff:g>. Liikuge kolm sõna.</string>
     <string name="sandfly_keyboard_tutorial_characters">Muutke lugemise juhtelemendiks <xliff:g id="reading_control" example="Tähemärgid">%2$s</xliff:g>. Ühe tähemärgi võrra liikumiseks vajutage <xliff:g id="keys" example="Meta + Allanool">%1$s</xliff:g>.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">Järgmisele pealkirjale hüppamiseks vajutage <xliff:g id="keys" example="Meta + Allanool">%1$s</xliff:g>. Hüpake pealkirjale <xliff:g id="heading" example="Nädalavahetus">%2$s</xliff:g>.</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly saab lugeda fookuses olevast üksusest ekraani lõpuni. Ctrl peatab lugemise.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Access Tech Screen Reader saab lugeda fookuses olevast üksusest ekraani lõpuni. Ctrl peatab lugemise.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">Fookuses olevast üksusest lugemiseks vajutage <xliff:g id="keys" example="Meta + Ctrl + R">%1$s</xliff:g>.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Loendid näitavad korraga ainult osa oma üksustest. Viimasest kuvatud üksusest edasi liikumine kerib loendit.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">Vajutage <xliff:g id="keys" example="Meta + Paremnool">%1$s</xliff:g>, kuni jõuate üksuseni <xliff:g id="item" example="Üksus 15">%2$s</xliff:g>.</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">Avakuvale minemiseks vajutage <xliff:g id="keys" example="Meta + H">%1$s</xliff:g>.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">Hiljutiste rakenduste kuvamiseks vajutage <xliff:g id="keys" example="Meta + Tab">%1$s</xliff:g>. Alt + Tab vahetab rakendusi.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">Märguannete avamiseks vajutage <xliff:g id="keys" example="Meta + N">%1$s</xliff:g>.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">SandFlyi menüü avamiseks vajutage <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g>. Liikuge läbi selle käskude. Esc sulgeb menüü.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">Access Tech Screen Readeri menüü avamiseks vajutage <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g>. Liikuge läbi selle käskude. Esc sulgeb menüü.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Menüü sulgemiseks vajutage Esc.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Klaviatuuri otseteede loend</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly loetleb kõik klaviatuuri otseteed koos nende käskudega.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Access Tech Screen Reader loetleb kõik klaviatuuri otseteed koos nende käskudega.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">Loendi avamiseks vajutage <xliff:g id="keys" example="Meta + Tõstuklahv + /">%1$s</xliff:g>. Esc sulgeb selle.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Loendi sulgemiseks vajutage Esc.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">SandFly viimati öeldud teksti lõikelauale kopeerimiseks vajutage <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g>.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">Access Tech Screen Reader viimati öeldud teksti lõikelauale kopeerimiseks vajutage <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g>.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">Ekraanilt teksti otsimiseks vajutage <xliff:g id="keys" example="Meta + Ctrl + /">%1$s</xliff:g>. Selles õppetunnis ütleb õpetus selle asemel, mida käsk teeb.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Sirvimisrežiim</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">Sirvimisrežiimis hüppavad üksikud tähed teatud tüüpi järgmisele üksusele, näiteks H pealkirjadele, K linkidele ja B nuppudele. Tõstuklahv koos tähega hüppab tagasi. Sirvimisrežiim lülitub välja, kui kirjutate tekstiväljale.</string>

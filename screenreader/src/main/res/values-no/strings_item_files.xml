@@ -6,9 +6,9 @@
     <string name="item_file_keymaps">Tastaturoppsett</string>
     <string name="item_file_exported">Eksportert</string>
     <string name="item_file_export_failed">Kunne ikke eksportere</string>
-    <string name="item_file_not_read">Filen er ikke en SandFly-elementfil, eller kunne ikke leses</string>
+    <string name="item_file_not_read">Filen er ikke en Access Tech Screen Reader-elementfil, eller kunne ikke leses</string>
     <string name="item_file_settings_file">Dette er en innstillingsfil. Importer den med Sikkerhetskopiering og gjenoppretting &gt; Importer innstillinger</string>
-    <string name="item_file_newer">Filen er fra en nyere versjon av SandFly</string>
+    <string name="item_file_newer">Filen er fra en nyere versjon av Access Tech Screen Reader</string>
     <string name="item_file_nothing_imported">Ingenting importert</string>
     <string name="item_file_imported"><xliff:g id="items" example="2 macros, 1 gesture profile">%1$s</xliff:g> importert</string>
     <string name="item_file_left_out">Utelatt:</string>

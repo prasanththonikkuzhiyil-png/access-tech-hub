@@ -21,8 +21,8 @@
     <string name="keycombo_menu_review_line_end">শাৰীৰ শেষ পৰ্যালোচনা কৰক</string>
     <string name="keycombo_menu_review_click">পৰ্যালোচনা কাৰ্ছৰত ক্লিক কৰক</string>
     <string name="keycombo_menu_review_long_click">পৰ্যালোচনা কাৰ্ছৰত দীঘলীয়াকৈ ক্লিক কৰক</string>
-    <string name="keycombo_menu_review_move_to_focus">পৰ্যালোচনা কাৰ্ছৰ SandFlyৰ ফ’কাছলৈ নিয়ক</string>
-    <string name="keycombo_menu_focus_review_cursor">SandFlyৰ ফ’কাছ পৰ্যালোচনা কাৰ্ছৰলৈ নিয়ক</string>
+    <string name="keycombo_menu_review_move_to_focus">পৰ্যালোচনা কাৰ্ছৰ Access Tech Screen Readerৰ ফ’কাছলৈ নিয়ক</string>
+    <string name="keycombo_menu_focus_review_cursor">Access Tech Screen Readerৰ ফ’কাছ পৰ্যালোচনা কাৰ্ছৰলৈ নিয়ক</string>
     <string name="keycombo_menu_review_cursor_on">পৰ্যালোচনা কাৰ্ছৰ অন কৰক</string>
     <string name="keycombo_menu_review_cursor_off">পৰ্যালোচনা কাৰ্ছৰ অফ কৰক</string>
     <string name="keycombo_menu_recognize_screen_text">স্ক্ৰীনত থকা পাঠ চিনাক্ত কৰক</string>
@@ -52,7 +52,7 @@
         <item quantity="one">গোট, %d টা বস্তু</item>
         <item quantity="other">গোট, %d টা বস্তু</item>
     </plurals>
-    <string name="keycombo_menu_toggle_keyboard_input">SandFly কীব’ৰ্ড ইনপুট অন অথবা অফ কৰক</string>
-    <string name="keyboard_input_off">SandFly কীব’ৰ্ড ইনপুট অফ আছে</string>
-    <string name="keyboard_input_on">SandFly কীব’ৰ্ড ইনপুট অন আছে</string>
+    <string name="keycombo_menu_toggle_keyboard_input">Access Tech Screen Reader কীব’ৰ্ড ইনপুট অন অথবা অফ কৰক</string>
+    <string name="keyboard_input_off">Access Tech Screen Reader কীব’ৰ্ড ইনপুট অফ আছে</string>
+    <string name="keyboard_input_on">Access Tech Screen Reader কীব’ৰ্ড ইনপুট অন আছে</string>
 </resources>
