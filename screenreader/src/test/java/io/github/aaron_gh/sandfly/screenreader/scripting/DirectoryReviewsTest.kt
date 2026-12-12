@@ -101,7 +101,7 @@ class DirectoryReviewsTest {
     assertEquals("r1", response.reviewId)
     assertEquals(1_800_000_200L, response.editedAt)
     assertTrue(response.removed)
-    assertEquals("Removed by SandFly: Rude", DirectoryReviews.removed(context, response))
+    assertEquals("Removed by Access Tech Screen Reader: Rude", DirectoryReviews.removed(context, response))
     assertNull(DirectoryReviews.post(JSONObject().put("kind", "review")))
   }
 

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- The SandFly directory, where SandFly users upload scripts, sound themes, macros, gesture profiles, keymaps and the gestures of apps. Title of its screens and entries on those screens. [CHAR LIMIT=NONE] -->
-    <string name="sandfly_directory">SandFly directory</string>
+    <string name="sandfly_directory">Access Tech Screen Reader directory</string>
     <!-- Where a script to install comes from, in the question before installing. [CHAR LIMIT=NONE] -->
-    <string name="script_from_directory">From the SandFly directory.</string>
+    <string name="script_from_directory">From the Access Tech Screen Reader directory.</string>
     <!-- Action on a script, sound theme, macro, gesture profile, keymap or app that uploads it to the SandFly directory. [CHAR LIMIT=NONE] -->
-    <string name="directory_upload">Upload to the SandFly directory</string>
+    <string name="directory_upload">Upload to the Access Tech Screen Reader directory</string>
     <!-- Question before every upload to the SandFly directory, with the buttons "Agree and upload" and "Cancel". [CHAR LIMIT=NONE] -->
     <string name="directory_rights_message">Only upload content that you have the right to distribute: content that you made, or that you have permission to share. This applies to everything in the upload, such as code and sounds.</string>
     <!-- Button that agrees to the rights message and uploads. [CHAR LIMIT=NONE] -->
@@ -15,9 +15,9 @@
     <!-- Shown after an upload, with its name and version. [CHAR LIMIT=NONE] -->
     <string name="directory_uploaded">Uploaded <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
     <!-- Added after uploading a script. [CHAR LIMIT=NONE] -->
-    <string name="directory_uploaded_script">Installed copies update to this version automatically only after SandFly signs it.</string>
+    <string name="directory_uploaded_script">Installed copies update to this version automatically only after Access Tech Screen Reader signs it.</string>
     <!-- Message before uploading a sound theme whose theme.json has no version. [CHAR LIMIT=NONE] -->
-    <string name="directory_theme_needs_version">Uploads to the SandFly directory need a version.</string>
+    <string name="directory_theme_needs_version">Uploads to the Access Tech Screen Reader directory need a version.</string>
     <!-- Label of the field for a sound theme's version, such as 1.2. [CHAR LIMIT=NONE] -->
     <string name="sound_theme_version">Version</string>
     <!-- Action on an installed sound theme that sets its version. [CHAR LIMIT=NONE] -->
@@ -25,11 +25,11 @@
     <!-- Line in a sound theme's description. [CHAR LIMIT=NONE] -->
     <string name="sound_theme_version_value">Version <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
     <!-- The account was banned from uploading to the SandFly directory. [CHAR LIMIT=NONE] -->
-    <string name="directory_error_banned">This account can\'t upload to the SandFly directory.</string>
+    <string name="directory_error_banned">This account can\'t upload to the Access Tech Screen Reader directory.</string>
     <!-- Another account owns the script ID or theme name. [CHAR LIMIT=NONE] -->
     <string name="directory_error_taken">Another account uploaded a script with this ID or a theme with this name.</string>
     <!-- SandFly's developer removed the item from the directory. [CHAR LIMIT=NONE] -->
-    <string name="directory_error_removed">SandFly removed this item from the directory.</string>
+    <string name="directory_error_removed">Access Tech Screen Reader removed this item from the directory.</string>
     <!-- The uploaded version is not newer than the one in the directory. [CHAR LIMIT=NONE] -->
     <string name="directory_error_version">The version must be higher than <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
     <!-- The upload is the same as an item already in the directory, with its name. [CHAR LIMIT=NONE] -->
@@ -61,7 +61,7 @@
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_report_title">Report <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_report_message">Sent to SandFly\'s developer.</string>
+    <string name="directory_report_message">Sent to Access Tech Screen Reader\'s developer.</string>
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_report_reason">Reason</string>
     <!-- [CHAR LIMIT=NONE] -->
@@ -73,10 +73,10 @@
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_kind_theme">Sound theme</string>
     <!-- An upload SandFly's developer removed from the directory. [CHAR LIMIT=NONE] -->
-    <string name="directory_removed_by_sandfly">Removed by SandFly</string>
+    <string name="directory_removed_by_sandfly">Removed by Access Tech Screen Reader</string>
     <!-- How many times an upload was downloaded. [CHAR LIMIT=NONE] -->
     <!-- Line in the uploader's own list: SandFly's developer removed one version of the item, and why. [CHAR LIMIT=NONE] -->
-    <string name="directory_version_removed">Version <xliff:g id="version" example="1.2">%1$s</xliff:g> removed by SandFly: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
+    <string name="directory_version_removed">Version <xliff:g id="version" example="1.2">%1$s</xliff:g> removed by Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <plurals name="directory_downloads">
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> download</item>
         <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> downloads</item>
@@ -84,7 +84,7 @@
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_delete_title">Delete <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_delete_message">It is removed from the SandFly directory. Installed copies stay.</string>
+    <string name="directory_delete_message">It is removed from the Access Tech Screen Reader directory. Installed copies stay.</string>
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_delete">Delete</string>
     <!-- Category in Sound themes with the update settings and the updates that wait. [CHAR LIMIT=NONE] -->
@@ -141,7 +141,7 @@
     <!-- When a review or response was last edited. [CHAR LIMIT=NONE] -->
     <string name="directory_review_edited">edited <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
     <!-- A review or response SandFly deleted, with the reason. [CHAR LIMIT=NONE] -->
-    <string name="directory_review_removed_reason">Removed by SandFly: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
+    <string name="directory_review_removed_reason">Removed by Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <!-- SandFly's reason for a change to a review or response, in a notification. [CHAR LIMIT=NONE] -->
     <string name="directory_review_reason">Reason: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
     <!-- The account's own review of a directory item. [CHAR LIMIT=NONE] -->
@@ -177,7 +177,7 @@
     <!-- Heading of the earlier and current versions of a response. [CHAR LIMIT=NONE] -->
     <string name="directory_response_revisions">Response revisions</string>
     <!-- A revision of a review or response that SandFly wrote. [CHAR LIMIT=NONE] -->
-    <string name="directory_review_edited_by_sandfly">edited by SandFly</string>
+    <string name="directory_review_edited_by_sandfly">edited by Access Tech Screen Reader</string>
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_review_edit">Edit review</string>
     <!-- [CHAR LIMIT=NONE] -->
@@ -199,31 +199,31 @@
     <!-- Notification: a review of the account's upload was edited. [CHAR LIMIT=NONE] -->
     <string name="directory_notification_review_edited">Review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> edited</string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_notification_review_deleted">SandFly deleted your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_deleted">Access Tech Screen Reader deleted your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_notification_review_restored">SandFly restored your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_restored">Access Tech Screen Reader restored your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_notification_review_support_edited">SandFly edited your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_support_edited">Access Tech Screen Reader edited your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_notification_review_revision_deleted">SandFly deleted an earlier version of your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader deleted an earlier version of your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- Notification: the uploader responded to the account's review. [CHAR LIMIT=NONE] -->
     <string name="directory_notification_response_new">Response to your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_notification_response_edited">Response to your review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> edited</string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_notification_response_deleted">SandFly deleted your response to a review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_deleted">Access Tech Screen Reader deleted your response to a review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_notification_response_restored">SandFly restored your response to a review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_restored">Access Tech Screen Reader restored your response to a review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_notification_response_support_edited">SandFly edited your response to a review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_support_edited">Access Tech Screen Reader edited your response to a review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="directory_notification_response_revision_deleted">SandFly deleted an earlier version of your response to a review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
+    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader deleted an earlier version of your response to a review of <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_review_error_own">Your own uploads can\'t be reviewed.</string>
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_review_error_owner">Only the uploader can respond.</string>
     <!-- A review or response SandFly deleted can\'t be edited or written again. [CHAR LIMIT=NONE] -->
-    <string name="directory_review_error_removed">SandFly removed this. It can\'t be changed.</string>
+    <string name="directory_review_error_removed">Access Tech Screen Reader removed this. It can\'t be changed.</string>
     <!-- [CHAR LIMIT=NONE] -->
     <string name="directory_review_error_text">At most 2000 characters.</string>
     <!-- [CHAR LIMIT=NONE] -->

@@ -5,11 +5,11 @@
     <!-- Switch on a script's page that keeps the script loaded, with its timers, while the screen is off. Shown only for scripts that allow it. [CHAR LIMIT=60] -->
     <string name="script_keep_running">Keep running with the screen off</string>
     <!-- Summary of the Scripts settings entry. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_scripts">Change how SandFly works in apps</string>
+    <string name="summary_pref_scripts">Change how Access Tech Screen Reader works in apps</string>
     <!-- Action that imports a script file. [CHAR LIMIT=40] -->
     <string name="script_import">Import script</string>
     <!-- Name of the action in other apps' share and open menus that installs a script in SandFly. [CHAR LIMIT=40] -->
-    <string name="script_install_label">Install SandFly script</string>
+    <string name="script_install_label">Install Access Tech Screen Reader script</string>
     <!-- Shown when something was shared to SandFly to install as a script, but it held no file. [CHAR LIMIT=NONE] -->
     <string name="script_import_nothing">There\'s no script file to install.</string>
     <!-- Shown when a file or link that isn't a .lua or .zip file was shared to SandFly to install as a script. [CHAR LIMIT=NONE] -->
@@ -60,11 +60,11 @@
     <!-- In the install dialog, before the list of what the script may do. [CHAR LIMIT=NONE] -->
     <string name="script_install_can">It can:</string>
     <!-- In the install dialog, for a script signed with SandFly's script signing key. Followed by where it came from. [CHAR LIMIT=NONE] -->
-    <string name="script_signed">Signed by SandFly.</string>
+    <string name="script_signed">Signed by Access Tech Screen Reader.</string>
     <!-- In the install dialog, for a script whose SandFly signature doesn't match its files. Followed by where it came from. [CHAR LIMIT=NONE] -->
-    <string name="script_signature_changed">The SandFly signature doesn\'t match: changed after signing, or not signed by SandFly.</string>
+    <string name="script_signature_changed">The Access Tech Screen Reader signature doesn\'t match: changed after signing, or not signed by Access Tech Screen Reader.</string>
     <!-- In the install dialog, for a script with no SandFly signature. Followed by where it came from. [CHAR LIMIT=NONE] -->
-    <string name="script_unsigned">Not signed by SandFly.</string>
+    <string name="script_unsigned">Not signed by Access Tech Screen Reader.</string>
     <!-- In the install dialog, for a script opened from a file. [CHAR LIMIT=NONE] -->
     <string name="script_from_file">From a file.</string>
     <!-- In the install dialog, for a script downloaded from a shared link. [CHAR LIMIT=NONE] -->
@@ -72,7 +72,7 @@
     <!-- In the install dialog, for a script from a script source, named owner/repository. [CHAR LIMIT=NONE] -->
     <string name="script_from_source">From the script source <xliff:g id="source">%1$s</xliff:g>.</string>
     <!-- In the install dialog, for a script whose code was entered in SandFly, with New script from code or Edit code. [CHAR LIMIT=NONE] -->
-    <string name="script_from_code">Entered in SandFly.</string>
+    <string name="script_from_code">Entered in Access Tech Screen Reader.</string>
     <!-- Action on a script's page that shows the script's code, its main.lua file with the manifest, as read-only text. Also the title of that screen. [CHAR LIMIT=40] -->
     <string name="script_code_view">View code</string>
     <!-- Action on a script's page that opens the script's code, its main.lua file with the manifest, in a text editor that changes the installed script. Also the title of that screen. [CHAR LIMIT=40] -->
@@ -98,7 +98,7 @@
     <!-- Button that returns to Edit code or New script from code without closing it. [CHAR LIMIT=20] -->
     <string name="script_code_keep_editing">Keep editing</string>
     <!-- In the install dialog, for the example script that comes with SandFly. [CHAR LIMIT=NONE] -->
-    <string name="script_from_sandfly">Included with SandFly.</string>
+    <string name="script_from_sandfly">Included with Access Tech Screen Reader.</string>
     <!-- In the install dialog, for a script that asks for no permissions. [CHAR LIMIT=NONE] -->
     <string name="script_install_no_permissions">No permissions needed.</string>
     <!-- Button that installs a script. [CHAR LIMIT=20] -->
@@ -127,11 +127,11 @@
     <!-- What the actions permission lets a script do. [CHAR LIMIT=NONE] -->
     <string name="script_permission_actions">Click, scroll, type and move focus</string>
     <!-- What the speech permission lets a script do. [CHAR LIMIT=NONE] -->
-    <string name="script_permission_speech">Hear and change SandFly\'s speech</string>
+    <string name="script_permission_speech">Hear and change Access Tech Screen Reader\'s speech</string>
     <!-- What the passwords permission lets a script do. [CHAR LIMIT=NONE] -->
     <string name="script_permission_passwords">Read password fields</string>
     <!-- What the input permission lets a script do. [CHAR LIMIT=NONE] -->
-    <string name="script_permission_input">Add gestures, keys, menu items and reading controls, and run SandFly\'s commands</string>
+    <string name="script_permission_input">Add gestures, keys, menu items and reading controls, and run Access Tech Screen Reader\'s commands</string>
     <!-- What the network permission lets a script do. [CHAR LIMIT=NONE] -->
     <string name="script_permission_network">Use the internet</string>
     <!-- What the clipboard permission lets a script do. [CHAR LIMIT=NONE] -->
@@ -147,11 +147,11 @@
     <!-- What the files permission lets a script do. Shared storage has folders such as Documents and Download. [CHAR LIMIT=NONE] -->
     <string name="script_permission_files">Read, change and delete files in shared storage</string>
     <!-- Message of a dialog titled with the name of a script, with an Open settings button. "All files access" is the name of a permission in Android's settings. [CHAR LIMIT=NONE] -->
-    <string name="script_files_access">This script needs All files access for SandFly.</string>
+    <string name="script_files_access">This script needs All files access for Access Tech Screen Reader.</string>
     <!-- Added to the message above. Lists the other scripts that get All files access too. [CHAR LIMIT=NONE] -->
     <string name="script_files_access_java">Scripts that run Java code also get this access: <xliff:g id="scripts" example="Notes, Timer">%1$s</xliff:g></string>
     <!-- What the java permission lets a script do: call any Java code in SandFly, which no other permission limits. [CHAR LIMIT=NONE] -->
-    <string name="script_permission_java">Run Java code with all of SandFly\'s access, in every app</string>
+    <string name="script_permission_java">Run Java code with all of Access Tech Screen Reader\'s access, in every app</string>
     <!-- Title of a dialog a script shows, so that it is clear the dialog is the script's and not the app's or the system's. [CHAR LIMIT=NONE] -->
     <string name="script_dialog_title"><xliff:g id="script">%1$s</xliff:g>: <xliff:g id="title">%2$s</xliff:g></string>
 
@@ -182,7 +182,7 @@
     <!-- Opens a script's log. [CHAR LIMIT=40] -->
     <string name="script_log">Log</string>
     <!-- Summary of the log entry. [CHAR LIMIT=NONE] -->
-    <string name="script_log_summary">Output and errors since SandFly started</string>
+    <string name="script_log_summary">Output and errors since Access Tech Screen Reader started</string>
     <!-- On a script's page: sends the script's .lua or .zip file through the Android share sheet. [CHAR LIMIT=40] -->
     <string name="script_share">Share</string>
     <!-- Shown when the script's file could not be saved or sent. [CHAR LIMIT=NONE] -->
@@ -213,11 +213,11 @@
     <string name="script_log_entry"><xliff:g id="time">%1$s</xliff:g>, <xliff:g id="level">%2$s</xliff:g></string>
 
     <!-- Warning for a script that needs a newer SandFly. [CHAR LIMIT=NONE] -->
-    <string name="script_api_too_old">Needs script API <xliff:g id="needed">%1$d</xliff:g> or later. This SandFly has <xliff:g id="current">%2$d</xliff:g>, so parts may not work.</string>
+    <string name="script_api_too_old">Needs script API <xliff:g id="needed">%1$d</xliff:g> or later. This Access Tech Screen Reader has <xliff:g id="current">%2$d</xliff:g>, so parts may not work.</string>
     <!-- Warning for a script that was not tested with this SandFly. [CHAR LIMIT=NONE] -->
-    <string name="script_api_untested">Tested up to script API <xliff:g id="tested">%1$d</xliff:g>. This SandFly has <xliff:g id="current">%2$d</xliff:g>, so it may not work as expected.</string>
+    <string name="script_api_untested">Tested up to script API <xliff:g id="tested">%1$d</xliff:g>. This Access Tech Screen Reader has <xliff:g id="current">%2$d</xliff:g>, so it may not work as expected.</string>
     <!-- In the list of scripts, for a script that may not work with this SandFly. [CHAR LIMIT=NONE] -->
-    <string name="script_state_incompatible">May not work with this SandFly</string>
+    <string name="script_state_incompatible">May not work with this Access Tech Screen Reader</string>
     <!-- The script API versions a script was tested with. [CHAR LIMIT=NONE] -->
     <string name="script_api_range">Script API <xliff:g id="min">%1$d</xliff:g> to <xliff:g id="tested">%2$d</xliff:g></string>
     <!-- Heading of the warning on a script's page that it may not work. [CHAR LIMIT=40] -->
@@ -280,19 +280,19 @@
     <string name="item_details_app">App</string>
 
     <!-- In a script's keyboard shortcut, the key SandFly's shortcuts are pressed with. [CHAR LIMIT=40] -->
-    <string name="script_keys_sandfly_modifier">SandFly modifier</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader modifier</string>
     <!-- Keys pressed one after the other, such as "SandFly modifier+T, then S". [CHAR LIMIT=NONE] -->
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, then <xliff:g id="second">%2$s</xliff:g></string>
     <!-- Heading of the gestures, keys, menu items and reading controls a script adds. [CHAR LIMIT=40] -->
     <string name="script_commands_category">Commands</string>
     <!-- Explains the switches under Commands on a script's page. [CHAR LIMIT=NONE] -->
-    <string name="script_commands_summary">Gestures and keys of a running script come before SandFly\'s. Turn one off to keep SandFly\'s.</string>
+    <string name="script_commands_summary">Gestures and keys of a running script come before Access Tech Screen Reader\'s. Turn one off to keep Access Tech Screen Reader\'s.</string>
     <!-- A gesture that runs a script's command. [CHAR LIMIT=NONE] -->
     <string name="script_binding_gesture">Gesture: <xliff:g id="gesture">%1$s</xliff:g></string>
     <!-- Keys that run a script's command. [CHAR LIMIT=NONE] -->
     <string name="script_binding_keys">Keys: <xliff:g id="keys">%1$s</xliff:g></string>
     <!-- A script's command is an item in the SandFly menu. [CHAR LIMIT=NONE] -->
-    <string name="script_binding_menu">SandFly menu</string>
+    <string name="script_binding_menu">Access Tech Screen Reader menu</string>
     <!-- A script's command is a reading control. [CHAR LIMIT=NONE] -->
     <string name="script_binding_control">Reading controls</string>
     <!-- Summary of a command that has no way to run it. [CHAR LIMIT=NONE] -->
@@ -308,7 +308,7 @@
     <!-- Action that assigns the next gesture or keys the user performs to a command. [CHAR LIMIT=40] -->
     <string name="script_binding_perform">Perform gesture or keys</string>
     <!-- Summary of the action that assigns the next gesture or keys. [CHAR LIMIT=NONE] -->
-    <string name="script_binding_perform_summary">Assign the next gesture, or keys pressed with the SandFly modifier</string>
+    <string name="script_binding_perform_summary">Assign the next gesture, or keys pressed with the Access Tech Screen Reader modifier</string>
     <!-- Message while waiting for the gesture or keys to assign. [CHAR LIMIT=NONE] -->
     <string name="script_binding_perform_message">Make the gesture or press the keys.</string>
     <!-- Title of the dialog that asks to assign a gesture or keys to a command. [CHAR LIMIT=NONE] -->

@@ -323,7 +323,7 @@
     <!-- The text a speech change says. [CHAR LIMIT=40] -->
     <string name="script_builder_speech_text">Text</string>
     <!-- Message of the dialog for a speech change's text. Keep {text}. [CHAR LIMIT=NONE] -->
-    <string name="script_builder_speech_text_help">{text} is what SandFly would say.</string>
+    <string name="script_builder_speech_text_help">{text} is what Access Tech Screen Reader would say.</string>
     <!-- Kind of trigger: one of the script's apps leaves the front. [CHAR LIMIT=60] -->
     <string name="script_builder_when_app_leave">When the app closes</string>
     <!-- Kind of trigger: the text of an edit field changes. [CHAR LIMIT=60] -->
@@ -363,7 +363,7 @@
     <!-- Heading of the gesture, keys and menu a command has when the script is installed elsewhere. [CHAR LIMIT=60] -->
     <string name="script_builder_command_defaults">Defaults when shared</string>
     <!-- The command is in the SandFly menu. [CHAR LIMIT=60] -->
-    <string name="script_builder_command_menu">In the SandFly menu</string>
+    <string name="script_builder_command_menu">In the Access Tech Screen Reader menu</string>
     <!-- The command is a reading control; swiping up or down runs it with {direction}. [CHAR LIMIT=60] -->
     <string name="script_builder_command_control">As a reading control</string>
     <!-- The command's default gesture. [CHAR LIMIT=40] -->
@@ -431,7 +431,7 @@
     <!-- Action on a rule that adds a speech change for the rule's item, to edit what SandFly says for it. [CHAR LIMIT=40] -->
     <string name="script_builder_change_speech">Change speech</string>
     <!-- Summary of Change speech. [CHAR LIMIT=NONE] -->
-    <string name="script_builder_change_speech_summary">Remove, replace or reorder what SandFly says for the item</string>
+    <string name="script_builder_change_speech_summary">Remove, replace or reorder what Access Tech Screen Reader says for the item</string>
     <!-- Heading of the edits of a speech change, applied in order. [CHAR LIMIT=40] -->
     <string name="script_builder_edits">Edits</string>
     <!-- Action that adds an edit to a speech change. [CHAR LIMIT=40] -->
@@ -532,11 +532,11 @@
     <!-- Script builder: an empty part is taken from the nearest item above in the same list, such as a message's sender. -->
     <string name="script_builder_read_above">If empty, use the item above</string>
     <!-- Scripts screen: describe a script and have SandFly Pro's agent write it. -->
-    <string name="script_ai_build">Build a script with SandFly Pro</string>
+    <string name="script_ai_build">Build a script with Access Tech Screen Reader Pro</string>
     <!-- Script builder: have SandFly Pro's agent change this script. -->
-    <string name="script_ai_change">Change with SandFly Pro</string>
+    <string name="script_ai_change">Change with Access Tech Screen Reader Pro</string>
     <!-- Script builder: heading over a script SandFly Pro wrote that the person hasn't accepted. -->
-    <string name="script_ai_review">Written by SandFly Pro</string>
+    <string name="script_ai_review">Written by Access Tech Screen Reader Pro</string>
     <!-- Script builder: permissions a script SandFly Pro wrote gets only when accepted. %1$s: their names, such as network, java. -->
     <string name="script_ai_held">Not allowed until accepted: %1$s</string>
     <!-- Script builder: keeps the script SandFly Pro wrote. -->

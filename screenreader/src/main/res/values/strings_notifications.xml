@@ -86,11 +86,11 @@
     <!-- Setting: the speech engine and voice that read notifications, as one of the voice profiles, or SandFly's own voice. -->
     <string name="notification_voice_title">Voice</string>
     <!-- Choice of the notification voice: the voice SandFly speaks with. -->
-    <string name="notification_voice_sandfly">SandFly\'s voice</string>
+    <string name="notification_voice_sandfly">Access Tech Screen Reader\'s voice</string>
     <!-- Choice of the voice the time is said with: the voice set for notifications. -->
     <string name="notification_clock_voice_notifications">Notification voice</string>
     <!-- Switch: a notification read with another voice profile than the one SandFly speaks with is read at once, while SandFly speaks. When off, it is read after SandFly's speech. -->
-    <string name="notification_over_other_voice_title">Read over SandFly\'s speech in a different voice</string>
+    <string name="notification_over_other_voice_title">Read over Access Tech Screen Reader\'s speech in a different voice</string>
     <!-- Setting: which volume notification speech plays at: the one SandFly's speech plays at, or the accessibility, media, notification, ring, alarm or call volume. [CHAR LIMIT=60] -->
     <string name="notification_stream_title">Volume control for notification speech</string>
     <!-- Choice of Volume control for notification speech: the volume SandFly's speech plays at, set in Audio output > Volume control for speech. [CHAR LIMIT=40] -->
@@ -260,7 +260,7 @@
     <!-- Setting: the pause between two notifications of the summary. -->
     <string name="notification_summary_gap_title">Pause between notifications</string>
     <!-- Toast when the summary is asked for while SandFly is off. -->
-    <string name="notification_summary_needs_sandfly">Turn on SandFly to read notifications</string>
+    <string name="notification_summary_needs_sandfly">Turn on Access Tech Screen Reader to read notifications</string>
     <!-- Spoken when the summary is asked for without notification access. -->
     <string name="notification_summary_no_access">Notification access is off</string>
     <!-- Greeting of the summary in the morning. -->
@@ -426,7 +426,7 @@
     <!-- Outcome in the notification history: a notification to be read whose speech hasn't started yet. -->
     <string name="notification_outcome_waiting">Waiting to be read</string>
     <!-- Outcome in the notification history: read in SandFly's own voice because the engine of the voice profile chosen for it failed. -->
-    <string name="notification_outcome_sandfly_voice">Read in SandFly\'s voice: voice profile failed</string>
+    <string name="notification_outcome_sandfly_voice">Read in Access Tech Screen Reader\'s voice: voice profile failed</string>
     <!-- Outcome in the notification history: not read because speech was silenced, such as during a call, or SandFly was paused. -->
     <string name="notification_outcome_silenced">Not read: speech silenced</string>
     <!-- Outcome in the notification history: stopped before its speech started. -->
@@ -530,7 +530,7 @@
     <!-- A time range. -->
     <string name="notification_time_range"><xliff:g id="start" example="22:00">%1$s</xliff:g> to <xliff:g id="end" example="07:00">%2$s</xliff:g></string>
     <!-- Toast when the user refuses a permission a rule condition needs. -->
-    <string name="notification_permission_needed">SandFly needs that permission for this condition</string>
+    <string name="notification_permission_needed">Access Tech Screen Reader needs that permission for this condition</string>
     <!-- A rule condition, as said in the rule. -->
     <string name="notification_cond_bluetooth"><xliff:g id="device" example="Pixel Buds">%1$s</xliff:g> is connected</string>
     <!-- A rule condition turned around, as said in the rule. -->
@@ -620,7 +620,7 @@
     <!-- Rule action: the notification is read with the voice profile named. -->
     <string name="notification_action_voice_value">read with <xliff:g id="profile" example="DECtalk">%1$s</xliff:g></string>
     <!-- Rule action: the notification is read with SandFly's own voice, not a voice profile. -->
-    <string name="notification_action_voice_sandfly">read with SandFly\'s voice</string>
+    <string name="notification_action_voice_sandfly">read with Access Tech Screen Reader\'s voice</string>
     <!-- Said in place of the name of a voice profile that was deleted, in a rule or an app's voice. -->
     <string name="notification_voice_removed">Removed voice profile</string>
     <!-- A rule action with its speech format. -->
@@ -632,7 +632,7 @@
     <!-- A rule that is turned on. -->
     <string name="notification_on">On</string>
     <!-- A choice of how long a repeated notification is skipped: as long as SandFly runs. -->
-    <string name="notification_never_again">Until SandFly restarts</string>
+    <string name="notification_never_again">Until Access Tech Screen Reader restarts</string>
     <!-- A percentage. -->
     <string name="notification_percent"><xliff:g id="percent" example="100">%1$d</xliff:g>%%</string>
     <!-- Label of the quick settings tile that turns notification speech on and off. -->
@@ -662,9 +662,9 @@
     <!-- Toast after the user asks for a test notification. -->
     <string name="notification_test_posting">A test notification follows in 5 seconds</string>
     <!-- Toast when SandFly may not post notifications. -->
-    <string name="notification_test_not_allowed">Allow SandFly to show notifications first</string>
+    <string name="notification_test_not_allowed">Allow Access Tech Screen Reader to show notifications first</string>
     <!-- Title of the test notification. -->
-    <string name="notification_test_content_title">SandFly test</string>
+    <string name="notification_test_content_title">Access Tech Screen Reader test</string>
     <!-- Text of the test notification. -->
     <string name="notification_test_content_text">This is a test notification, read with your notification settings. 123456</string>
     <!-- Automation action that turns notification speech on. -->

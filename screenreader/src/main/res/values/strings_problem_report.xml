@@ -23,7 +23,7 @@
     <!-- Title of the switch that adds the Android version and device model to a problem report. [CHAR LIMIT=40] -->
     <string name="title_pref_problem_report_device">Include device information</string>
     <!-- Title of the switch that adds SandFly's recent log to a problem report. [CHAR LIMIT=40] -->
-    <string name="title_pref_problem_report_log">Include SandFly log</string>
+    <string name="title_pref_problem_report_log">Include Access Tech Screen Reader log</string>
     <!-- Summary of the log switch. The log can contain spoken text. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_problem_report_log">May contain text from the screen</string>
     <!-- Title of the action that sends the problem report to the SandFly developers. [CHAR LIMIT=40] -->

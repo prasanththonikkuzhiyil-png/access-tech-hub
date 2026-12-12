@@ -23,7 +23,7 @@
     <!-- Group of commands that play or pause media, change tracks and change volume. [CHAR LIMIT=40] -->
     <string name="commands_category_media">Media and volume</string>
     <!-- Group of commands that control the screen reader itself: pause it, hide the screen, open its tutorial. [CHAR LIMIT=40] -->
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Access Tech Screen Reader</string>
     <!-- Heading above the gestures assigned to a command. [CHAR LIMIT=40] -->
     <string name="command_gestures">Gestures</string>
     <!-- Heading above the keyboard shortcut of a command. [CHAR LIMIT=40] -->
@@ -67,13 +67,13 @@
     <!-- Item on a command's screen: leaves SandFly settings and runs the command in the app shown before. [CHAR LIMIT=40] -->
     <string name="command_run">Run command</string>
     <!-- Item on a command's screen: adds the command to the end of the SandFly menu. [CHAR LIMIT=40] -->
-    <string name="command_add_to_sandfly_menu">Add to SandFly menu</string>
+    <string name="command_add_to_sandfly_menu">Add to Access Tech Screen Reader menu</string>
     <!-- Item on a command's screen, shown while the command is in the SandFly menu: takes it out. [CHAR LIMIT=40] -->
-    <string name="command_remove_from_sandfly_menu">Remove from SandFly menu</string>
+    <string name="command_remove_from_sandfly_menu">Remove from Access Tech Screen Reader menu</string>
     <!-- Spoken after a command is added to the SandFly menu. %1$s is the command. [CHAR LIMIT=NONE] -->
-    <string name="command_added_to_sandfly_menu"><xliff:g id="command" example="Describe image">%1$s</xliff:g> added to SandFly menu</string>
+    <string name="command_added_to_sandfly_menu"><xliff:g id="command" example="Describe image">%1$s</xliff:g> added to Access Tech Screen Reader menu</string>
     <!-- Spoken after a command is taken out of the SandFly menu. %1$s is the command. [CHAR LIMIT=NONE] -->
-    <string name="command_removed_from_sandfly_menu"><xliff:g id="command" example="Describe image">%1$s</xliff:g> removed from SandFly menu</string>
+    <string name="command_removed_from_sandfly_menu"><xliff:g id="command" example="Describe image">%1$s</xliff:g> removed from Access Tech Screen Reader menu</string>
     <!-- Hint of the search field at the top of the Commands screen, which lists the commands whose names have the words typed. [CHAR LIMIT=40] -->
     <string name="commands_search_hint">Search commands</string>
     <!-- Spoken after the commands found by the search field of the Commands screen are listed. [CHAR LIMIT=NONE] -->
@@ -102,7 +102,7 @@
     <!-- Heading above the groups of reading controls that aren't in the reading controls; tapping one adds it. [CHAR LIMIT=60] -->
     <string name="item_list_not_in_reading_controls">Not in reading controls</string>
     <!-- Heading above the groups of SandFly menu items that aren't in the menu; tapping one adds it. [CHAR LIMIT=60] -->
-    <string name="item_list_not_in_sandfly_menu">Not in SandFly menu</string>
+    <string name="item_list_not_in_sandfly_menu">Not in Access Tech Screen Reader menu</string>
     <!-- Group of Speech settings: engine, voice profile, rate, pitch and volume. [CHAR LIMIT=40] -->
     <string name="speech_category_voice">Voice</string>
     <!-- Group of Speech settings for switching languages and dialects. [CHAR LIMIT=40] -->
@@ -196,7 +196,7 @@
     <!-- Button that puts the SandFly menu back to its default items and order. [CHAR LIMIT=40] -->
     <string name="menu_reset">Reset to default</string>
     <!-- Question before putting the SandFly menu back to its defaults. [CHAR LIMIT=NONE] -->
-    <string name="menu_reset_confirm">Reset the SandFly menu to its default items and order?</string>
+    <string name="menu_reset_confirm">Reset the Access Tech Screen Reader menu to its default items and order?</string>
     <!-- Link to the gestures and keyboard shortcut that open a custom menu. [CHAR LIMIT=60] -->
     <string name="menu_assign">Gestures and keyboard shortcut</string>
 </resources>

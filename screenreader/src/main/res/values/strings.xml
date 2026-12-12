@@ -14,7 +14,7 @@
     <!-- Title of the setting that chooses the image SandFly's wallpaper shows. [CHAR_LIMIT=40] -->
     <string name="title_pref_wallpaper_image">Wallpaper image</string>
     <!-- Description of SandFly's live wallpaper in Android's wallpaper picker. [CHAR_LIMIT=NONE] -->
-    <string name="sandfly_wallpaper_description">Keeps SandFly running on phones whose battery savers stop background apps.</string>
+    <string name="sandfly_wallpaper_description">Keeps Access Tech Screen Reader running on phones whose battery savers stop background apps.</string>
     <!-- Toast after the wallpaper image was set. [CHAR_LIMIT=40] -->
     <string name="wallpaper_image_set">Wallpaper image set</string>
     <!-- Toast when the chosen file can't be used as the wallpaper image. [CHAR_LIMIT=60] -->
@@ -25,7 +25,7 @@
       Description: This is presented to the user on the accessibility settings view. [CHAR LIMIT=NONE]
     -->
     <string name="sandfly_service_description">
-      When SandFly is on, it provides spoken feedback so that you can use your device without looking at the screen. This can be helpful for people who are blind or have low vision.\n\nTo navigate using SandFly:\n•  Swipe right or left to move between items\n•  Double-tap to activate an item\n•  Drag two fingers to scroll\n\nTo turn off SandFly:\n•  Tap the switch. You’ll see an outline. Double-tap the switch.\n•  On the confirmation message, tap OK. Then double-tap OK.
+      When Access Tech Screen Reader is on, it provides spoken feedback so that you can use your device without looking at the screen. This can be helpful for people who are blind or have low vision.\n\nTo navigate using Access Tech Screen Reader:\n•  Swipe right or left to move between items\n•  Double-tap to activate an item\n•  Drag two fingers to scroll\n\nTo turn off Access Tech Screen Reader:\n•  Tap the switch. You’ll see an outline. Double-tap the switch.\n•  On the confirmation message, tap OK. Then double-tap OK.
     </string>
 
     <!-- TODO: Try to remove nbsp following li. -->
@@ -34,7 +34,7 @@
       Description: This is presented in html to the user on the accessibility settings view. [CHAR_LIMIT=NONE]
     -->
     <string name="sandfly_service_html_description">
-      <![CDATA[When SandFly is on, it provides spoken feedback so that you can use your device without looking at the screen. SandFly is intended for situations or people who have difficulty seeing the screen.<br><br><b>How to use SandFly</b><br>• Swipe right or left to move between items<br>• Double-tap to activate an item<br>• Drag 2 fingers to scroll<br><b>How to turn off SandFly</b><br>1. In Settings, tap <b>Use SandFly</b>. There will be an outline. Double-tap it.<br>2. On the confirmation message, tap <b>Stop</b>. There will be an outline. Double-tap it.]]>
+      <![CDATA[When Access Tech Screen Reader is on, it provides spoken feedback so that you can use your device without looking at the screen. Access Tech Screen Reader is intended for situations or people who have difficulty seeing the screen.<br><br><b>How to use Access Tech Screen Reader</b><br>• Swipe right or left to move between items<br>• Double-tap to activate an item<br>• Drag 2 fingers to scroll<br><b>How to turn off Access Tech Screen Reader</b><br>1. In Settings, tap <b>Use Access Tech Screen Reader</b>. There will be an outline. Double-tap it.<br>2. On the confirmation message, tap <b>Stop</b>. There will be an outline. Double-tap it.]]>
     </string>
 
     <!--
@@ -548,11 +548,11 @@
     <!-- Title of the notification shown once on phones whose battery saver can stop SandFly, when battery optimization is on for it. [CHAR LIMIT=NONE] -->
     <string name="battery_optimization_notification_title">Battery optimization can stop Access Tech Screen Reader</string>
     <!-- Text of the notification shown once on phones whose battery saver can stop SandFly. Tapping it opens the system list of battery optimization. [CHAR LIMIT=NONE] -->
-    <string name="battery_optimization_notification_text">On this phone, the battery saver can stop SandFly after the screen turns off, so it falls silent until it is restarted. Tap to open battery optimization, choose All apps, find SandFly and choose Don\'t optimize.</string>
+    <string name="battery_optimization_notification_text">On this phone, the battery saver can stop Access Tech Screen Reader after the screen turns off, so it falls silent until it is restarted. Tap to open battery optimization, choose All apps, find Access Tech Screen Reader and choose Don\'t optimize.</string>
     <!-- Title of the setting that keeps speech the user did not ask for, such as notifications, quiet while another app records with the microphone. [CHAR LIMIT=NONE] -->
     <string name="title_pref_mute_speech_while_recording">Quiet while recording</string>
     <!-- Summary of the setting that keeps speech the user did not ask for quiet while another app records with the microphone. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_mute_speech_while_recording">While an app records without headphones connected, SandFly only speaks in answer to your gestures, keys and typing, and stays quiet for things such as notifications, so that they are not recorded.</string>
+    <string name="summary_pref_mute_speech_while_recording">While an app records without headphones connected, Access Tech Screen Reader only speaks in answer to your gestures, keys and typing, and stays quiet for things such as notifications, so that they are not recorded.</string>
     <!--
       Source: Title for the "switch languages" toggle.
       Description: When on, text that an app marks as another language is spoken in that language. [CHAR LIMIT=NONE]
@@ -622,7 +622,7 @@
     <string name="manage_label">Manage label</string>
 
     <!-- A message on the label manager package summary screen when there are no packages with labels. [CHAR_LIMIT=NONE] [BACKUP_MESSAGE_ID: 305927220428084385]-->
-    <string name="label_manager_no_packages_message">There are currently no custom labels\n\n<b>How to create a custom label</b>\nNavigate to an unlabeled image and add a label from the SandFly menu</string>
+    <string name="label_manager_no_packages_message">There are currently no custom labels\n\n<b>How to create a custom label</b>\nNavigate to an unlabeled image and add a label from the Access Tech Screen Reader menu</string>
     <!-- A label for the timestamp of when a custom label was stored or last modified. -->
     <string name="label_manager_timestamp_text">Last modified <xliff:g id="timestamp" example="1/1/11 11:11 AM">%1$s</xliff:g></string>
     <!-- Spoken when the search is canceled. -->
@@ -700,7 +700,7 @@
     <!-- Title of a button, in Speech, that puts the speech rate, pitch, volume and voice back to their defaults, and of its confirmation. -->
     <string name="title_pref_reset_speech_settings">Reset speech settings</string>
     <!-- Confirmation of Reset speech settings. "SandFly default" as in voice_profile_default. -->
-    <string name="message_reset_speech_settings" formatted="false">This sets the speech rate, pitch and volume to 100% and the voice in use to SandFly default.</string>
+    <string name="message_reset_speech_settings" formatted="false">This sets the speech rate, pitch and volume to 100% and the voice in use to Access Tech Screen Reader default.</string>
     <!-- Spoken after Reset speech settings. -->
     <string name="speech_settings_reset">Speech settings reset</string>
     <!-- Title of the screen, in Speech, with the speech engine, rate, pitch and volume used after the device starts, until the user unlocks it for the first time. -->
@@ -710,13 +710,13 @@
     <!-- Title of a setting, in Speech, that chooses the voice profile that the result of a command (such as battery level and status) and of a text edit (paste, cut, copy) is said with. -->
     <string name="title_pref_command_feedback_voice">Voice for command feedback and text editing</string>
     <!-- Title of a switch, in Speech, that is available while a voice profile is chosen for command feedback. On: the feedback is said over the speech of SandFly. Off: it waits for it. -->
-    <string name="title_pref_command_feedback_over_speech">Read command feedback over SandFly\'s speech</string>
+    <string name="title_pref_command_feedback_over_speech">Read command feedback over Access Tech Screen Reader\'s speech</string>
     <!-- Title of a setting, in Speech, that chooses the voice profile that popups (toasts), the short messages that Android and apps show over the screen, are said with. -->
     <string name="title_pref_popup_voice">Voice for popups</string>
     <!-- Title of a setting, in Speech, that chooses the voice profile that keyboard echo (typed and deleted characters and words) is said with. -->
     <string name="title_pref_keyboard_echo_voice">Voice for keyboard echo</string>
     <!-- Title of a switch, in Speech, available while a voice profile is chosen for popups. On: popups are said over the speech of SandFly. Off: they wait for it. -->
-    <string name="title_pref_popup_over_speech">Read popups over SandFly\'s speech</string>
+    <string name="title_pref_popup_over_speech">Read popups over Access Tech Screen Reader\'s speech</string>
     <!-- Title of a switch, in Speech. On: a popup waits for the one before it to be said. Off: it replaces the one before it. -->
     <string name="title_pref_popup_queue">Queue popups</string>
     <!-- Title of a switch, in Speech. On: the result of a command, such as the battery level or the date, waits for the one before it to be said. Off: it interrupts the one before it. -->
@@ -780,7 +780,7 @@
     <!-- Settings for what SandFly says when the screen turns off or on and when the phone is unlocked. [CHAR LIMIT=NONE] -->
     <string name="title_pref_screen_announcements">Screen on and off</string>
     <!-- [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_screen_announcements">Choose what SandFly says when the screen turns off or on, and when the phone is unlocked</string>
+    <string name="summary_pref_screen_announcements">Choose what Access Tech Screen Reader says when the screen turns off or on, and when the phone is unlocked</string>
     <!-- Switch in Screen on and off: speaks the screen-off and unlock announcements while media plays, which otherwise silences them. [CHAR LIMIT=NONE] -->
     <string name="title_pref_screen_announcements_over_media">Speak during media playback</string>
     <!-- Heading for the settings used when the screen turns off. [CHAR LIMIT=NONE] -->
@@ -856,7 +856,7 @@
     <!-- Title of a switch in Gestures settings on Wear OS watches. Reserves two-finger single and double taps for Samsung's Vibration Watch feature, which tells the time through vibrations. [CHAR LIMIT=NONE] -->
     <string name="title_pref_reserve_vibration_watch_gestures">Reserve gestures for Vibration Watch</string>
     <!-- Summary of the Vibration Watch gesture switch. SandFly stops handling the two gestures; the user must separately enable Samsung's Vibration Watch feature in the watch's accessibility settings. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_reserve_vibration_watch_gestures">Stops SandFly handling two-finger single and double taps so Samsung Vibration Watch can use them. Enable Vibration Watch in your watch’s accessibility settings.</string>
+    <string name="summary_pref_reserve_vibration_watch_gestures">Stops Access Tech Screen Reader handling two-finger single and double taps so Samsung Vibration Watch can use them. Enable Vibration Watch in your watch’s accessibility settings.</string>
     <!-- Explanation shown instead of a gesture's assigned action when the Vibration Watch switch in Gestures settings makes its two-finger single or double tap unavailable to SandFly. [CHAR LIMIT=NONE] -->
     <string name="shortcut_reserved_for_vibration_watch">Reserved for Vibration Watch under Gestures</string>
     <!-- Title of the setting that moves calls to the speaker when the phone is away from the ear. [CHAR LIMIT=NONE] -->
@@ -876,7 +876,7 @@
     <!-- Title of the setting that lets other apps speak through SandFly. [CHAR LIMIT=NONE] -->
     <string name="title_pref_speech_control">Let other apps speak</string>
     <!-- Summary of that setting. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_speech_control">Apps that you allow can say text in your SandFly voice. While the device is locked, only apps that you also allow while locked can speak.</string>
+    <string name="summary_pref_speech_control">Apps that you allow can say text in your Access Tech Screen Reader voice. While the device is locked, only apps that you also allow while locked can speak.</string>
     <!-- Title of the setting that plays a sound before each thing another app says through SandFly. [CHAR LIMIT=NONE] -->
     <string name="title_pref_speech_control_sound">Play a sound before other apps speak</string>
     <!-- Heading of the list of apps that connected to SandFly's speech service, each with a switch that allows it to speak through SandFly. [CHAR LIMIT=NONE] -->
@@ -884,9 +884,9 @@
     <!-- Shown in the list of apps on the Let other apps speak screen before any app has connected to SandFly's speech service. [CHAR LIMIT=NONE] -->
     <string name="speech_control_no_apps">No app has connected yet.</string>
     <!-- Title of the notification that asks whether an app may speak through SandFly. The app's name is filled in. [CHAR LIMIT=NONE] -->
-    <string name="speech_control_ask_title">Allow <xliff:g id="app" example="Tasker">%1$s</xliff:g> to speak through SandFly?</string>
+    <string name="speech_control_ask_title">Allow <xliff:g id="app" example="Tasker">%1$s</xliff:g> to speak through Access Tech Screen Reader?</string>
     <!-- Text of that notification. [CHAR LIMIT=NONE] -->
-    <string name="speech_control_ask_text">It can say text in your SandFly voice. You can change this under Settings, Speech, Let other apps speak.</string>
+    <string name="speech_control_ask_text">It can say text in your Access Tech Screen Reader voice. You can change this under Settings, Speech, Let other apps speak.</string>
     <!-- Button in that notification that lets the app speak. [CHAR LIMIT=30] -->
     <string name="speech_control_allow">Allow</string>
     <!-- Button in that notification that stops the app from speaking. [CHAR LIMIT=30] -->
@@ -894,33 +894,33 @@
     <!-- In the list of apps that connected to SandFly's speech service, the switch that lets an app also speak while the device is locked. The app's name is filled in. [CHAR LIMIT=NONE] -->
     <string name="speech_control_locked_app"><xliff:g id="app" example="Tasker">%1$s</xliff:g> while the device is locked</string>
     <!-- Title of the notification that asks whether an app may speak through SandFly while the device is locked. The app's name is filled in. [CHAR LIMIT=NONE] -->
-    <string name="speech_control_ask_locked_title">Allow <xliff:g id="app" example="Tasker">%1$s</xliff:g> to speak through SandFly while the device is locked?</string>
+    <string name="speech_control_ask_locked_title">Allow <xliff:g id="app" example="Tasker">%1$s</xliff:g> to speak through Access Tech Screen Reader while the device is locked?</string>
     <!-- Text of that notification. [CHAR LIMIT=NONE] -->
-    <string name="speech_control_ask_locked_text">It can say text in your SandFly voice while the device is locked. Allow needs the device unlocked. You can change this under Settings, Speech, Let other apps speak.</string>
+    <string name="speech_control_ask_locked_text">It can say text in your Access Tech Screen Reader voice while the device is locked. Allow needs the device unlocked. You can change this under Settings, Speech, Let other apps speak.</string>
     <!-- Name of the permission that apps ask for to speak through SandFly while the device is locked, shown in the app's permission list. [CHAR LIMIT=NONE] -->
-    <string name="permission_speak_when_locked_label">speak through SandFly while the device is locked</string>
+    <string name="permission_speak_when_locked_label">speak through Access Tech Screen Reader while the device is locked</string>
     <!-- Description of that permission. [CHAR LIMIT=NONE] -->
-    <string name="permission_speak_when_locked_description">Lets the app ask to say text in your SandFly voice while the device is locked. SandFly asks you separately before it can.</string>
+    <string name="permission_speak_when_locked_description">Lets the app ask to say text in your Access Tech Screen Reader voice while the device is locked. Access Tech Screen Reader asks you separately before it can.</string>
     <!-- Name of the permission that apps ask for to speak through SandFly, shown in the app's permission list. [CHAR LIMIT=NONE] -->
-    <string name="permission_speak_label">speak through SandFly</string>
+    <string name="permission_speak_label">speak through Access Tech Screen Reader</string>
     <!-- Description of that permission. [CHAR LIMIT=NONE] -->
-    <string name="permission_speak_description">Lets the app ask to say text in your SandFly voice. SandFly asks you before the app can speak.</string>
+    <string name="permission_speak_description">Lets the app ask to say text in your Access Tech Screen Reader voice. Access Tech Screen Reader asks you before the app can speak.</string>
     <!-- Name of the permission that apps ask for to choose where they get direct touch in SandFly, shown in the app's permission list. [CHAR LIMIT=NONE] -->
-    <string name="permission_direct_touch_label">choose where SandFly gives the app direct touch</string>
+    <string name="permission_direct_touch_label">choose where Access Tech Screen Reader gives the app direct touch</string>
     <!-- Description of that permission. [CHAR LIMIT=NONE] -->
-    <string name="permission_direct_touch_description">Lets the app turn SandFly direct touch on or off for parts of its screen while it is in front. You can turn direct touch off for the app in SandFly settings.</string>
+    <string name="permission_direct_touch_description">Lets the app turn Access Tech Screen Reader direct touch on or off for parts of its screen while it is in front. You can turn direct touch off for the app in Access Tech Screen Reader settings.</string>
     <!-- Name of the permission that lets an app take keys of physical keyboards and other key input from SandFly, shown in the app's permission list. [CHAR LIMIT=NONE] -->
-    <string name="permission_keyboard_input_label">take keys from SandFly</string>
+    <string name="permission_keyboard_input_label">take keys from Access Tech Screen Reader</string>
     <!-- Description of that permission. [CHAR LIMIT=NONE] -->
-    <string name="permission_keyboard_input_description">Lets the app take keys from SandFly, also while it isn\'t in front. You can turn this off for the app in SandFly settings.</string>
+    <string name="permission_keyboard_input_description">Lets the app take keys from Access Tech Screen Reader, also while it isn\'t in front. You can turn this off for the app in Access Tech Screen Reader settings.</string>
     <!-- Name of the permission that lets an app use the braille display SandFly is connected to, shown in the app's permission list. [CHAR LIMIT=NONE] -->
-    <string name="permission_braille_display_access_label">use your braille display through SandFly</string>
+    <string name="permission_braille_display_access_label">use your braille display through Access Tech Screen Reader</string>
     <!-- Description of that permission. [CHAR LIMIT=NONE] -->
-    <string name="permission_braille_display_access_description">Lets the app ask to use the braille display that SandFly is connected to. SandFly asks you before the app can use it.</string>
+    <string name="permission_braille_display_access_description">Lets the app ask to use the braille display that Access Tech Screen Reader is connected to. Access Tech Screen Reader asks you before the app can use it.</string>
     <!-- Name of the permission that an app needs to ask to be a braille display for SandFly, shown in the app's permission list. [CHAR LIMIT=NONE] -->
-    <string name="permission_braille_display_label">ask to be a braille display for SandFly</string>
+    <string name="permission_braille_display_label">ask to be a braille display for Access Tech Screen Reader</string>
     <!-- Description of that permission. [CHAR LIMIT=NONE] -->
-    <string name="permission_braille_display_description">Lets the app ask to be a braille display for SandFly. If you allow it in SandFly, it can read everything on the screen and control your device. SandFly asks you first.</string>
+    <string name="permission_braille_display_description">Lets the app ask to be a braille display for Access Tech Screen Reader. If you allow it in Access Tech Screen Reader, it can read everything on the screen and control your device. Access Tech Screen Reader asks you first.</string>
 
     <!--
       Source: Preference for speaking phonetic letter for letters.
@@ -980,7 +980,7 @@
     <!--
       Source: Emoji preference choice: SandFly sends the speech engine each emoji's name. [CHAR LIMIT=45]
     -->
-    <string name="emoji_speech_names">Read by SandFly</string>
+    <string name="emoji_speech_names">Read by Access Tech Screen Reader</string>
     <!--
       Source: Emoji preference choice: emoji are left out of speech. [CHAR LIMIT=45]
     -->
@@ -992,7 +992,7 @@
     <!--
       Source: Spoken when the Emoji reading control or menu changes how emoji are read, like "Emoji: Read by SandFly". [CHAR LIMIT=NONE]
     -->
-    <string name="emoji_speech_state">Emoji: <xliff:g example="Read by SandFly" id="state">%1$s</xliff:g></string>
+    <string name="emoji_speech_state">Emoji: <xliff:g example="Read by Access Tech Screen Reader" id="state">%1$s</xliff:g></string>
     <!--
       Source: Preference for saying how many times an emoji repeats, like "3 grinning face", instead of naming it each time. [CHAR LIMIT=45]
     -->
@@ -1208,7 +1208,7 @@
     <!-- Category for gestures, menus or other controls. [CHAR LIMIT=40] -->
     <string name="title_pref_category_controls">Controls</string>
     <!-- Category summary for reduce latency. [CHAR LIMIT=NONE] -->
-    <string name="title_pref_category_reduce_latency_summary">These settings make SandFly respond faster after you touch the screen</string>
+    <string name="title_pref_category_reduce_latency_summary">These settings make Access Tech Screen Reader respond faster after you touch the screen</string>
     <!-- Label for the reset latency settings. [CHAR LIMIT=NONE]-->
     <string name="reset_latency_settings_title">Reset all delay settings</string>
     <!-- Preference for single-tap activation. When enabled, the user can place accessibility focus on an item and activate it using a single tap, rather than the default double-tap. [CHAR LIMIT=NONE]-->
@@ -1287,14 +1287,14 @@
       Source: Preference for showing mis-trigger prevention watermark on screen.
       Description: The user can check or not check this. [CHAR LIMIT=120]
     -->
-    <string name="title_pref_show_exit_watermark">Show instructions for turning off SandFly</string>
+    <string name="title_pref_show_exit_watermark">Show instructions for turning off Access Tech Screen Reader</string>
     <!--
       Source: Summary subtext for showing mis-trigger prevention watermark on screen.
       Description: Explains whether to show the banner. [CHAR LIMIT=NONE]
     -->
-    <string name="summary_pref_show_exit_watermark">When SandFly turns on, show how to turn it off</string>
+    <string name="summary_pref_show_exit_watermark">When Access Tech Screen Reader turns on, show how to turn it off</string>
     <!-- Title of the switch that makes the Notifications action open SandFly's own list of notifications instead of the system's notification shade. [CHAR_LIMIT=NONE] -->
-    <string name="title_pref_notification_list">Use SandFly\'s notification list</string>
+    <string name="title_pref_notification_list">Use Access Tech Screen Reader\'s notification list</string>
     <!-- Title of the switch that makes SandFly's notification list show every notification on its own, newest first, as "App, time, title, text", instead of in groups in the system's order. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_notification_list_by_time" tools:ignore="MissingTranslation">List notifications newest first, without groups</string>
     <!-- Title of the switch that leaves media players' notifications out of SandFly's notification list. [CHAR_LIMIT=NONE] -->
@@ -1306,11 +1306,11 @@
     <!-- Title of the switch that makes Android record Google Play as having installed SandFly. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_play_installer">Appear installed from Google Play</string>
     <!-- Summary of that switch. [CHAR_LIMIT=NONE] -->
-    <string name="summary_pref_play_installer">Tell other apps that Google Play installed SandFly. Some apps, such as some banking apps, turn off accessibility services that were installed from anywhere else. Needs Shizuku, and changes only what apps are told about where SandFly came from.</string>
+    <string name="summary_pref_play_installer">Tell other apps that Google Play installed Access Tech Screen Reader. Some apps, such as some banking apps, turn off accessibility services that were installed from anywhere else. Needs Shizuku, and changes only what apps are told about where Access Tech Screen Reader came from.</string>
     <!-- Summary of that switch when it is on but Android doesn't record Google Play yet, because Shizuku isn't available. [CHAR_LIMIT=NONE] -->
-    <string name="summary_pref_play_installer_pending">On, but Google Play isn\'t recorded as the installer yet. SandFly sets it when Shizuku is available.</string>
+    <string name="summary_pref_play_installer_pending">On, but Google Play isn\'t recorded as the installer yet. Access Tech Screen Reader sets it when Shizuku is available.</string>
     <!-- Summary of that switch when it is on, SandFly reinstalled itself through Shizuku to record Google Play, and Android still records another installer. [CHAR_LIMIT=NONE] -->
-    <string name="summary_pref_play_installer_not_recorded">On, but Android didn\'t record Google Play as the installer when SandFly reinstalled itself through Shizuku.</string>
+    <string name="summary_pref_play_installer_not_recorded">On, but Android didn\'t record Google Play as the installer when Access Tech Screen Reader reinstalled itself through Shizuku.</string>
     <!-- A part of a notification that SandFly's notification list can speak: its title. [CHAR_LIMIT=NONE] -->
     <string name="notification_part_title">Title</string>
     <!-- A part of a notification that SandFly's notification list can speak: its text. [CHAR_LIMIT=NONE] -->
@@ -1359,11 +1359,11 @@
         <item quantity="other">%d notifications</item>
     </plurals>
     <!-- Title of the switch that makes the Quick settings action open SandFly's own quick settings panel instead of the system's quick settings. [CHAR_LIMIT=NONE] -->
-    <string name="title_pref_quick_settings">Use SandFly\'s quick settings</string>
+    <string name="title_pref_quick_settings">Use Access Tech Screen Reader\'s quick settings</string>
     <!-- Title of the screen that chooses the controls and app tiles in SandFly's quick settings panel, and their order. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_quick_settings_items">Quick settings panel</string>
     <!-- Title of the switch that makes the Overview action and Alt+Tab use SandFly's own overview instead of the system's. [CHAR_LIMIT=NONE] -->
-    <string name="title_pref_overview">Use SandFly\'s overview</string>
+    <string name="title_pref_overview">Use Access Tech Screen Reader\'s overview</string>
     <!-- Title of the switch that lists the most recent app last in SandFly's overview, which opens scrolled to the end of the list. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_overview_newest_last">Most recent app at the bottom</string>
     <!-- Title of the setting for the number of columns of apps in SandFly's overview: 1 is a list, more is a grid. [CHAR_LIMIT=NONE] -->
@@ -1385,7 +1385,7 @@
     <!-- Spoken when the system's recent apps screen opens in place of SandFly's overview, the system power menu in place of Restart phone or Power off phone, or a quick settings tile command can't run, because Shizuku isn't running. [CHAR_LIMIT=NONE] -->
     <string name="overview_shizuku_not_running">Shizuku not running</string>
     <!-- Spoken when the system's recent apps screen opens in place of SandFly's overview, the system power menu in place of Restart phone or Power off phone, or a quick settings tile command can't run, because Shizuku doesn't allow SandFly. [CHAR_LIMIT=NONE] -->
-    <string name="overview_shizuku_not_allowed">Shizuku doesn\'t allow SandFly</string>
+    <string name="overview_shizuku_not_allowed">Shizuku doesn\'t allow Access Tech Screen Reader</string>
     <!-- Spoken when a feature that needs root can't run because su doesn't give SandFly root, with Use root instead of Shizuku on, such as when the system power menu opens in place of Restart phone or Power off phone. [CHAR_LIMIT=NONE] -->
     <string name="no_root_access">No root access</string>
     <!-- Spoken when SandFly's overview couldn't switch to or close an app. [CHAR_LIMIT=NONE] -->
@@ -1647,7 +1647,7 @@
 
     <!-- Keyboard key map changes items. -->
     <!-- TalkBack keyboard shortcut keymap changes. The title for Activity and Notification to notify user there is another keymap support more shortcut actions worth to try. [CHAR LIMIT=60] -->
-    <string name="keycombo_keymap_changes_instruction_title">Update your SandFly keymap</string>
+    <string name="keycombo_keymap_changes_instruction_title">Update your Access Tech Screen Reader keymap</string>
     <!-- TalkBack keyboard shortcut keymap changes. The content for Activity and Notification to notify user there is another keymap support more shortcut actions worth to try. [CHAR LIMIT=200] -->
     <string name="keycombo_keymap_changes_activity_content"><![CDATA[To keep using keyboard shortcuts, go to Settings and switch from the classic keymap to the default keymap.
       <br><br><b>What\'s different about the default keymap?</b>
@@ -1672,9 +1672,9 @@
     <!-- View system keyboard shortcuts [CHAR LIMIT=60] -->
     <string name="keycombo_menu_view_system_keyboard_shortcuts">View system keyboard shortcuts</string>
     <!-- Setting that chooses the SandFly key, the key keyboard shortcuts are pressed with. [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_choose_trigger_modifier">Choose SandFly key</string>
+    <string name="keycombo_menu_choose_trigger_modifier">Choose Access Tech Screen Reader key</string>
     <!-- Announce that modifier key is changed -->
-    <string name="keycombo_menu_announce_new_trigger_modifier">SandFly key has been changed to <xliff:g id="new_trigger_modifier" example="Insert">%1$s</xliff:g>.</string>
+    <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader key has been changed to <xliff:g id="new_trigger_modifier" example="Insert">%1$s</xliff:g>.</string>
     <!-- Announce active keymap -->
     <string name="keycombo_menu_announce_active_keymap"><xliff:g id="keymap_name" example="Default keymap">%1$s</xliff:g> is now active.</string>
     <!-- Announce reset the keymap -->
@@ -1865,7 +1865,7 @@
     <!-- Keyboard key combination assignment for opening the TTS settings. [CHAR LIMIT=60] -->
     <string name="keycombo_menu_other_open_tts_settings">Open text-to-speech settings</string>
     <!-- Keyboard key combination assignment for opening TalkBack settings. [CHAR LIMIT=60] -->
-    <string name="keycombo_menu_other_open_sandfly_settings">Open SandFly settings</string>
+    <string name="keycombo_menu_other_open_sandfly_settings">Open Access Tech Screen Reader settings</string>
     <string name="keycombo_menu_other_open_keyboard_shortcuts">Open keyboard shortcuts settings</string>
     <!-- Keyboard key combination assignment for opening the Tutorial page. [CHAR LIMIT=60] -->
     <string name="keycombo_menu_other_show_tutorial" translatable="false">@string/shortcut_show_tutorial</string>
@@ -1908,7 +1908,7 @@
     <!-- Value of Start editing text fields: only activating a text field, such as with Enter, starts editing it. [CHAR LIMIT=40] -->
     <string name="text_field_editing_on_activation">On activation</string>
     <!-- Setting of a keymap: where shortcuts pressed without the SandFly key work. [CHAR LIMIT=40] -->
-    <string name="title_pref_keys_without_sandfly_key">Keys without the SandFly key</string>
+    <string name="title_pref_keys_without_sandfly_key">Keys without the Access Tech Screen Reader key</string>
     <!-- Value of Keys without the SandFly key: such shortcuts work anywhere except in a text field being edited. [CHAR LIMIT=40] -->
     <string name="keys_without_sandfly_key_outside_editing">Outside text fields being edited</string>
     <!-- Value of Keys without the SandFly key: the arrow keys, Tab and Enter work as in NVDA, JAWS and Orca. [CHAR LIMIT=40] -->
@@ -2289,7 +2289,7 @@
       Source: Summary subtext for the "Reduce latency" setting.
       Description: go to a sub-page which contains settings for TalkBack latency. [CHAR LIMIT=NONE]
     -->
-    <string name="sandfly_latency_reduction_summary">Make SandFly respond faster after you touch the screen</string>
+    <string name="sandfly_latency_reduction_summary">Make Access Tech Screen Reader respond faster after you touch the screen</string>
     <!--
       Source: Summary subtext for the "Use pitch changes" setting.
       Description: Explains that feedback from the keyboard, e.g. when a user deletes an "A" and the phone speaks "A deleted", will be spoken in a higer pitched voice. [CHAR LIMIT=NONE]
@@ -2371,7 +2371,7 @@
       Source: Dialog title when choosing the audio output device.
       Description: Dialog title for selecting audio output target. [CHAR LIMIT=45]
     -->
-    <string name="dialog_title_audio_output_device">Choose where to play SandFly sound</string>
+    <string name="dialog_title_audio_output_device">Choose where to play Access Tech Screen Reader sound</string>
     <!--
       Source: Entry in the audio output device list for using system default.
       Description: Follows Android system default audio routing. [CHAR LIMIT=30]
@@ -2447,7 +2447,7 @@
     -->
     <string name="pref_reduce_window_delay_title">Turn off animations</string>
     <!-- Summary of the setting that turns off animations so that SandFly reads new screens faster. [CHAR LIMIT=NONE] -->
-    <string name="pref_reduce_window_delay_summary">SandFly reads new screens faster when animations are off. This turns off animations for the whole phone.</string>
+    <string name="pref_reduce_window_delay_summary">Access Tech Screen Reader reads new screens faster when animations are off. This turns off animations for the whole phone.</string>
 
     <!--
       Source: Preference title.
@@ -2517,7 +2517,7 @@
       Source: Message for the preference that allows user to type focus latency.
       Description: The user can check or not check this. In another seekbar preference, the user can adjust the slider to change latency value. [CHAR LIMIT=NONE]
      -->
-    <string name="message_pref_touch_explore_latency">A shorter delay makes SandFly speak sooner after you touch the keyboard.\n\nChoose a delay</string>
+    <string name="message_pref_touch_explore_latency">A shorter delay makes Access Tech Screen Reader speak sooner after you touch the keyboard.\n\nChoose a delay</string>
     <!--
       Source: Preference title.
       Description: This preference that shows current touch focus time out to exploration. [CHAR_LIMIT=35]
@@ -2527,12 +2527,12 @@
       Source: Preference title.
       Description: This preference turns on TalkBack gesture detection. [CHAR_LIMIT=96]
       -->
-    <string name="title_pref_sandfly_gesture_detection">Handle gestures in SandFly</string>
+    <string name="title_pref_sandfly_gesture_detection">Handle gestures in Access Tech Screen Reader</string>
     <!--
       Source: Toast.
       Description: Hint text when turning on TalkBack gesture detection. [CHAR LIMIT=80]
        -->
-    <string name="toast_pref_sandfly_gesture_detection">Turn SandFly off then on again to activate the setting.</string>
+    <string name="toast_pref_sandfly_gesture_detection">Turn Access Tech Screen Reader off then on again to activate the setting.</string>
 
     <!--
       Source: Preference title.
@@ -2556,7 +2556,7 @@
   Source: Preference title.
   Description: This preference to download icon detection module and enable/disable the feature. [CHAR_LIMIT=NONE]
 -->
-  <string name="title_pref_category_automatic_description_summary">Get detailed AI image descriptions when you select \“Describe image\” from the SandFly menu.\n\nYou can also get automatic descriptions when you focus on an image or icon. Automatic descriptions work without an internet connection.
+  <string name="title_pref_category_automatic_description_summary">Get detailed AI image descriptions when you select \“Describe image\” from the Access Tech Screen Reader menu.\n\nYou can also get automatic descriptions when you focus on an image or icon. Automatic descriptions work without an internet connection.
 </string>
 
   <!--
@@ -2695,7 +2695,7 @@
   -->
   <string name="title_pref_disable_auto_icon_detection">Don\'t describe icons</string>
   <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-  <string name="dialog_message_detailed_ai_promotion">Detailed image descriptions are powered by generative AI. Selected images are sent to Google\'s Gemini API to be described. With On-device AI turned on, they\'re described on this phone instead and aren\'t sent.\n\nWith a free API key, Google may keep what it receives, use it to improve its products, and have people review it. Generative AI is experimental, so it will make mistakes. You can turn off detailed image descriptions anytime in SandFly settings.\n\nThe <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> apply.</string>
+  <string name="dialog_message_detailed_ai_promotion">Detailed image descriptions are powered by generative AI. Selected images are sent to Google\'s Gemini API to be described. With On-device AI turned on, they\'re described on this phone instead and aren\'t sent.\n\nWith a free API key, Google may keep what it receives, use it to improve its products, and have people review it. Generative AI is experimental, so it will make mistakes. You can turn off detailed image descriptions anytime in Access Tech Screen Reader settings.\n\nThe <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> apply.</string>
 
   <!-- Message for dialog shown when a user wants to enable screen description. [CHAR LIMIT=NONE]  -->
   <string name="dialog_message_screen_overview_promotion">A screenshot of the screen is sent to Google\'s Gemini API to be described, which takes several seconds. With On-device AI turned on, it\'s described on this phone instead and isn\'t sent.\n\nWith a free API key, Google may keep what it receives, use it to improve its products, and have people review it. Generative AI is experimental, so it will make mistakes. The <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> apply.</string>
@@ -2736,7 +2736,7 @@
     -->
     <string name="screen_brightness_restored">Showing screen</string>
     <!-- Spoken when SandFly starts and finds that it was turned off within seconds of hiding the screen, which some phones do, so it turned the Hide screen setting off instead of hiding the screen again. [CHAR LIMIT=NONE] -->
-    <string name="hide_screen_turned_off_after_stop">Hide screen is off. SandFly was turned off right after the screen was hidden.</string>
+    <string name="hide_screen_turned_off_after_stop">Hide screen is off. Access Tech Screen Reader was turned off right after the screen was hidden.</string>
 
     <!--
       Text that is temporary displayed on the screen when user chose screen dimming option. [CHAR_LIMIT=NONE]
@@ -2745,7 +2745,7 @@
     <!--
       Text that is temporary displayed on the screen for showing the screen from hidden mode. [CHAR_LIMIT=NONE]
     -->
-    <string name="screen_dimming_exit_instruction_line2">To change this, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> to open the SandFly menu, select \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\", then double-tap.</string>
+    <string name="screen_dimming_exit_instruction_line2">To change this, <xliff:g id="gesture" example="tap with 3 fingers">%1$s</xliff:g> to open the Access Tech Screen Reader menu, select \"<xliff:g id="menu item" example="show screen">%2$s</xliff:g>\", then double-tap.</string>
 
     <!-- Category for shortcuts related to basic navigation. [CHAR_LIMIT=40] -->
     <string name="shortcut_title_basic_navigation">Basic Navigation</string>
@@ -2970,7 +2970,7 @@
     <!-- Title of the setting that opens Android's keyboard settings, to turn on SandFly's handwriting keyboard. [CHAR LIMIT=NONE] -->
     <string name="title_pref_handwriting_keyboard">Handwriting keyboard</string>
     <!-- Summary of the handwriting keyboard setting. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_handwriting_keyboard">Turn on SandFly handwriting in Android\'s keyboard settings</string>
+    <string name="summary_pref_handwriting_keyboard">Turn on Access Tech Screen Reader handwriting in Android\'s keyboard settings</string>
     <!-- Title of the setting for how long handwriting waits after a stroke for the next one before it reads what was written. [CHAR LIMIT=NONE] -->
     <string name="title_pref_handwriting_wait">Wait after writing</string>
     <!-- A time handwriting waits after a stroke. [CHAR LIMIT=NONE] -->
@@ -3637,15 +3637,15 @@
     <!-- Summary for the menu item that lets the user change the read from cursor position. [CHAR_LIMIT=NONE] -->
     <string name="summary_read_from_current">Starting from the focused item, read all items on the screen</string>
     <!-- Summary for the menu item that lets the user copies the last spoken phrase. [CHAR_LIMIT=NONE] -->
-    <string name="summary_copy_last_spoken_phrase">Copy the last phrase SandFly said to the clipboard so you can paste the text</string>
+    <string name="summary_copy_last_spoken_phrase">Copy the last phrase Access Tech Screen Reader said to the clipboard so you can paste the text</string>
     <!-- Summary for the menu item that lets the user spells the last spoken phrase. [CHAR_LIMIT=NONE] -->
-    <string name="summary_spell_last_spoken_phrase">Spell each letter of the last phrase that SandFly said</string>
+    <string name="summary_spell_last_spoken_phrase">Spell each letter of the last phrase that Access Tech Screen Reader said</string>
     <!-- Summary for the menu item that lets the user repeats the last spoken phrase. [CHAR_LIMIT=NONE] -->
-    <string name="summary_repeat_last_spoken_phrase">Hear the last phrase that SandFly said again</string>
+    <string name="summary_repeat_last_spoken_phrase">Hear the last phrase that Access Tech Screen Reader said again</string>
     <!-- Summary for user to performs screen search keyword. [CHAR_LIMIT=NONE] -->
     <string name="summary_perform_screen_search">Enter a search term to find that text on the screen</string>
     <!-- Summary for user to control TalkBack by voice. [CHAR_LIMIT=NONE] -->
-    <string name="summary_voice_commands">Control SandFly with your voice</string>
+    <string name="summary_voice_commands">Control Access Tech Screen Reader with your voice</string>
     <!-- Summary for the context menu containing show or hide screen. [CHAR_LIMIT=NONE] -->
     <string name="summary_show_hide_screen">Hide the display so your screen is not visible to others in public places. After hiding your screen, return it to a normal state.</string>
     <!-- Summary for user to control speaking time while waking up the device. [CHAR_LIMIT=NONE] -->
@@ -3735,7 +3735,7 @@
     <!-- Summary for the navigation options menu containing default granularity. [CHAR_LIMIT=NONE] -->
     <string name="summary_granularity_default">Read one item at a time</string>
     <!-- Summary for the quick menu containing speech rate. [CHAR_LIMIT=70] -->
-    <string name="summary_speech_rate">Change how quickly SandFly speaks</string>
+    <string name="summary_speech_rate">Change how quickly Access Tech Screen Reader speaks</string>
     <!-- Summary for the quick menu containing verbosity. [CHAR_LIMIT=70] -->
     <string name="summary_selector_menu_verbosity">Change whether keys, usage hints, and more are read aloud</string>
     <!-- Summary for the quick menu containing punctuation. [CHAR_LIMIT=70] -->
@@ -3749,7 +3749,7 @@
     <!-- Summary for the quick menu containing hide screen. [CHAR_LIMIT=70] -->
     <string name="summary_hide_screen">Hide the display so your screen isn\'t visible to others</string>
     <!-- Summary for the quick menu containing audio ducking. [CHAR_LIMIT=70] -->
-    <string name="summary_audio_ducking">Lower volume of other audio playing when SandFly speaks</string>
+    <string name="summary_audio_ducking">Lower volume of other audio playing when Access Tech Screen Reader speaks</string>
     <!-- Summary for the quick menu containing scrolling. [CHAR_LIMIT=NONE] -->
     <string name="summary_support_scroll_seq">Scroll forward or backward</string>
     <!-- Summary for the quick menu containing Accessibility volume change. [CHAR_LIMIT=70] -->
@@ -3771,7 +3771,7 @@
     <!-- Summary for the menu item to provide spelling suggestion for the misspelled word. [CHAR_LIMIT=70] -->
     <string name="summary_typo_suggestions">Shows when the cursor is on a typo</string>
 
-    <string name="summary_cache_keyboard_keys">SandFly pre-loads announcements to reduce delay when you type</string>
+    <string name="summary_cache_keyboard_keys">Access Tech Screen Reader pre-loads announcements to reduce delay when you type</string>
     <string name="summary_cache_keyboard_keys_disabled">Use Google Text-to-Speech to use this feature</string>
 
 
@@ -4969,7 +4969,7 @@
     <!-- Reduce delays: switch that plays sounds and speech through the fastest audio path. [CHAR LIMIT=50] -->
     <string name="title_pref_low_latency_audio">Low-latency audio</string>
     <!-- Reduce delays: summary of the low-latency audio switch. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_low_latency_audio">Play SandFly\'s sounds and speech through the phone\'s fastest audio path, so you hear them sooner. Turn it off if speech or sounds break up or sound wrong.</string>
+    <string name="summary_pref_low_latency_audio">Play Access Tech Screen Reader\'s sounds and speech through the phone\'s fastest audio path, so you hear them sooner. Turn it off if speech or sounds break up or sound wrong.</string>
 
     <!-- Label for touch explore time out. [CHAR LIMIT=NONE]-->
     <string name="value_touch_explore_time_out_150ms">0.15 seconds</string>
@@ -5035,7 +5035,7 @@
     <!-- Title of the setting that notices when touch exploration stops responding because of an Android bug, and fixes it. [CHAR LIMIT=NONE]-->
     <string name="title_pref_fix_stuck_touch_exploration">Fix stuck touch exploration</string>
     <!-- Summary of the fix stuck touch exploration setting while SandFly doesn't have the DUMP permission. Leave "DUMP" and the command untranslated. [CHAR LIMIT=NONE]-->
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Without the DUMP permission, SandFly can only say that touch exploration may be stuck. To let it fix it, run: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Without the DUMP permission, Access Tech Screen Reader can only say that touch exploration may be stuck. To let it fix it, run: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <!-- Spoken before SandFly briefly turns explore by touch off to fix stuck touch exploration. [CHAR LIMIT=NONE]-->
     <string name="stuck_touch_exploration_fixing">Fixing touch exploration</string>
     <!-- Spoken when SandFly has fixed stuck touch exploration. [CHAR LIMIT=NONE]-->
@@ -5045,7 +5045,7 @@
     <!-- Spoken when touch exploration seems to have stopped and SandFly can't fix it on this phone. [CHAR LIMIT=NONE]-->
     <string name="stuck_touch_exploration_restart">Touch exploration may be stuck. Restart the phone to fix it.</string>
     <!-- Spoken when touch exploration seems to have stopped and SandFly needs the DUMP permission, granted with ADB, to fix it. Leave "DUMP" and "ADB" untranslated. [CHAR LIMIT=NONE]-->
-    <string name="stuck_touch_exploration_grant_dump">Touch exploration may be stuck. Restart the phone to fix it, or grant SandFly the DUMP permission with ADB so that it can fix it.</string>
+    <string name="stuck_touch_exploration_grant_dump">Touch exploration may be stuck. Restart the phone to fix it, or grant Access Tech Screen Reader the DUMP permission with ADB so that it can fix it.</string>
     <!-- Title of the setting for whether and how window names, such as an app's or a dialog's name, are spoken when a window opens or focus moves into one. [CHAR LIMIT=NONE] -->
     <string name="title_pref_window_names">Window names</string>
     <!-- Window names choice: speak a window's name when the window opens and when focus moves into it from another window, before the first item in the window. [CHAR LIMIT=NONE] -->
@@ -5281,7 +5281,7 @@
     <!-- Shown after Delete dictionary. -->
     <string name="sandfly_keyboard_dictionary_deleted">Dictionary deleted</string>
     <!-- Summary of Speak password characters. -->
-    <string name="summary_pref_speak_password_characters">With the SandFly keyboard, speaks the characters typed, deleted and passed over in password fields</string>
+    <string name="summary_pref_speak_password_characters">With the Access Tech Screen Reader keyboard, speaks the characters typed, deleted and passed over in password fields</string>
     <!-- Double-press characters: button that adds a key with the characters its double press types. -->
     <string name="double_press_add">Add a key</string>
     <!-- Double-press characters: a key and the characters its double press types, such as "g: ğ". -->
@@ -5323,7 +5323,7 @@
     <!-- Spoken when emoji search or the symbol chooser closes without typing. -->
     <string name="sandfly_keyboard_chooser_closed">Closed</string>
     <!-- Spoken when Search emoji or Choose a symbol runs without the SandFly keyboard in a text field. -->
-    <string name="sandfly_keyboard_needed">Needs the SandFly keyboard in a text field</string>
+    <string name="sandfly_keyboard_needed">Needs the Access Tech Screen Reader keyboard in a text field</string>
     <!-- Command: with the SandFly keyboard, in a text field, single keys move the cursor and select, copy, cut and paste instead of typing, until it is turned off. -->
     <string name="shortcut_toggle_editing_mode">Turn editing mode on or off</string>
     <!-- Command: with the SandFly keyboard, spells the whole text of the password field being edited, one character at a time with its position. -->
@@ -5450,7 +5450,7 @@
     <!-- Order of item details settings: spoken when the user lets go of a dragged detail. The position is template_list_position. [CHAR LIMIT=NONE] -->
     <string name="template_item_details_order_dropped">Dropped <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 2 of 3">%2$s</xliff:g></string>
     <!-- Order of item details settings: text below the list that explains how to reorder it. [CHAR LIMIT=NONE] -->
-    <string name="item_details_order_footer">SandFly says an item\'s details in this order. To change it, touch and hold a detail, then drag it up or down. With SandFly on, double-tap and hold, then drag. You can also use the Move up and Move down actions.</string>
+    <string name="item_details_order_footer">Access Tech Screen Reader says an item\'s details in this order. To change it, touch and hold a detail, then drag it up or down. With Access Tech Screen Reader on, double-tap and hold, then drag. You can also use the Move up and Move down actions.</string>
 
     <!-- Label for preference specifying that TalkBack should announce time in the format used by the paired device. [CHAR LIMIT=120] -->
     <string name="pref_time_feedback_format_entries_default">Use device time format</string>
@@ -5481,7 +5481,7 @@
     <string name="label_dialog_edit_hint">Label text</string>
     <!-- Text that appears in the label management menu item, that allow user to import custom labels to TalkBack -->
     <string name="label_import">Import custom labels</string>
-    <string name="label_import_dialog_title">Import custom labels to SandFly</string>
+    <string name="label_import_dialog_title">Import custom labels to Access Tech Screen Reader</string>
     <string name="label_import_dialog_message">Choose whether you want to override or skip existing labels in the case of conflict</string>
     <string name="label_import_dialog_skip">Skip</string>
     <string name="label_import_dialog_override">Override</string>
@@ -5501,7 +5501,7 @@
     <!-- Title for the alert shown when a user attempts to set option that turns the phone screen dark to provide provide privacy. [CHAR_LIMIT=50] -->
     <string name="dialog_title_dim_screen">Hide screen?</string>
     <!-- Message for the alert shown when a user attempts to set option that turns the phone screen dark to provide provide privacy. [CHAR_LIMIT=NONE] -->
-    <string name="dialog_message_dim_screen">This turns off the display to improve privacy. Some content may still be shown, like messages for turning the display back on, or menus for accessibility features like SandFly.</string>
+    <string name="dialog_message_dim_screen">This turns off the display to improve privacy. Some content may still be shown, like messages for turning the display back on, or menus for accessibility features like Access Tech Screen Reader.</string>
 
 
 
@@ -5521,7 +5521,7 @@
     <!-- Spoken when the Turn explore by touch on or off command turns touch exploration on. [CHAR LIMIT=NONE] -->
     <string name="explore_by_touch_now_on">Explore by touch on</string>
     <!-- Spoken when the Turn explore by touch on or off command turns touch exploration off. Touch gestures don't work then, so the command must run from a key, or SandFly must be turned off and on. [CHAR LIMIT=NONE] -->
-    <string name="explore_by_touch_now_off">Explore by touch off. To turn it on, run this command with a key, or turn SandFly off and on.</string>
+    <string name="explore_by_touch_now_off">Explore by touch off. To turn it on, run this command with a key, or turn Access Tech Screen Reader off and on.</string>
     <!-- Command that keeps the screen from turning off after the screen timeout, or ends that. [CHAR LIMIT=NONE] -->
     <string name="shortcut_toggle_keep_screen_on">Keep screen on or allow screen timeout</string>
     <!-- Spoken when the Keep screen on or allow screen timeout command starts keeping the screen on. [CHAR LIMIT=NONE] -->
@@ -5562,7 +5562,7 @@
   <!-- Title for requesting phone permission in TalkBack. [CHAR LIMIT=NONE] -->
     <string name="title_request_phone_permission">Allow phone access?</string>
     <!-- Message for requesting phone permission in TalkBack. It tells the reason for the users. [CHAR LIMIT=NONE] -->
-    <string name="message_request_phone_permission">This helps SandFly reduce announcements when you\'re on a call</string>
+    <string name="message_request_phone_permission">This helps Access Tech Screen Reader reduce announcements when you\'re on a call</string>
     <!-- Label for continue button. [CHAR_LIMIT=30] -->
     <string name="continue_button">Continue</string>
 
@@ -5733,7 +5733,7 @@
     Source: Message for the preference that allows user to focus latency.
     Description: The user can check or not check this. In another seekbar preference, the user can adjust the slider to change latency value. [CHAR LIMIT=NONE]
    -->
-  <string name="message_pref_touch_focus_latency">A shorter delay makes SandFly speak sooner after you touch the screen</string>
+  <string name="message_pref_touch_focus_latency">A shorter delay makes Access Tech Screen Reader speak sooner after you touch the screen</string>
   <!--
     Source: Message for the preference that allows user to focus latency.
     Description: The user can check or not check this. In another seekbar preference, the user can adjust the slider to change latency value. [CHAR LIMIT=NONE]
@@ -5897,21 +5897,21 @@
   <!-- Title for continuous reading mode tutorial read from top/next -->
   <string name="dialog_title_continuous_reading_mode">How continuous reading works</string>
   <!-- Message for continuous reading mode tutorial, lists available gestures. -->
-  <string name="dialog_message_continuous_reading_mode">After selecting \"Read from top\" or \"Read from focused item\", you can still navigate to the previous or next item while the text is being read. This lets you go back or skip ahead with ease.\n\nTo adjust the volume while SandFly speaks, press the volume up or volume down key.</string>
+  <string name="dialog_message_continuous_reading_mode">After selecting \"Read from top\" or \"Read from focused item\", you can still navigate to the previous or next item while the text is being read. This lets you go back or skip ahead with ease.\n\nTo adjust the volume while Access Tech Screen Reader speaks, press the volume up or volume down key.</string>
   <!-- Checkbox text for always displaying the dialog -->
   <string name="always_show_this_message_label">Always show this message</string>
 
   <!-- Title for voice commands, first-time use dialog [CHAR_LIMIT=80] -->
-  <string name="dialog_title_voice_commands">Use voice commands to control SandFly</string>
+  <string name="dialog_title_voice_commands">Use voice commands to control Access Tech Screen Reader</string>
   <!-- Message for voice commands, first-time use dialog [CHAR_LIMIT=NONE] -->
-  <string name="dialog_message_voice_commands">Here are some things you can say:\n\n• Copy\n• Read from focused item\n• Find [save]\n• Speak [faster]\n• SandFly settings\n\nSay \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" for a list of all voice commands</string>
+  <string name="dialog_message_voice_commands">Here are some things you can say:\n\n• Copy\n• Read from focused item\n• Find [save]\n• Speak [faster]\n• Access Tech Screen Reader settings\n\nSay \"<xliff:g example="help" id="voice_help_cmd">%1$s</xliff:g>\" for a list of all voice commands</string>
   <!-- Label for use voice commands, first-time use dialog [CHAR_LIMIT=40] -->
   <string name="start_voice_command">Use voice commands</string>
 
   <!-- Title for pass through mode, first-time use dialog. [CHAR_LIMIT=NONE] -->
-  <string name="dialog_title_pass_through_mode">Skip SandFly gestures to use system gestures</string>
+  <string name="dialog_title_pass_through_mode">Skip Access Tech Screen Reader gestures to use system gestures</string>
   <!-- Message for pass-through mode tutorial. [CHAR_LIMIT=NONE] [BACKUP_MESSAGE_ID: 2757739143933456348]-->
-  <string name="dialog_message_pass_through_mode">When you hear a chime, you can use a system gesture that isn\'t supported by SandFly. This is known as a pass-through gesture.</string>
+  <string name="dialog_message_pass_through_mode">When you hear a chime, you can use a system gesture that isn\'t supported by Access Tech Screen Reader. This is known as a pass-through gesture.</string>
 
  <!-- Used to hint user that pass through mode is on for keyboard shortcuts. [CHAR_LIMIT=NONE] -->
  <string name="hint_pass_through_mode_on_for_keyboard_shortcuts">Ignoring next key press</string>
@@ -5932,7 +5932,7 @@
   <!-- Notification channel name of TalkBack. [CHAR_LIMIT=40] -->
   <string name="sandfly_notification_channel_name">@string/sandfly_label</string>
   <!-- Notification channel description of TalkBack. [CHAR_LIMIT=42] -->
-  <string name="sandfly_notification_channel_description">The Notification Channel of SandFly</string>
+  <string name="sandfly_notification_channel_description">The Notification Channel of Access Tech Screen Reader</string>
 
 
   <!-- Announces speech pitch increases. This is spoken to the user. [CHAR_LIMIT=100] -->
@@ -5967,20 +5967,20 @@
   <!-- Usage hint for how to use the selected action. This is spoken to the user. [CHAR_LIMIT=150] -->
   <string name="use_action_hint">Double-tap to perform the action</string>
   <!-- Usage hint for how to assign gesture for the quick menu. This is spoken to the user. [CHAR_LIMIT=280] -->
-  <string name="no_adjust_setting_gesture">To use this, go to SandFly settings and add a gesture for \'<xliff:g example="selected setting next action">%1$s</xliff:g>\'</string>
+  <string name="no_adjust_setting_gesture">To use this, go to Access Tech Screen Reader settings and add a gesture for \'<xliff:g example="selected setting next action">%1$s</xliff:g>\'</string>
   <!-- Usage hint for how to assign gesture for the navigate typo. This is spoken to the user. [CHAR_LIMIT=280] -->
-  <string name="no_navigate_typo_gesture">To use this, go to SandFly settings and add a gesture for spell check</string>
+  <string name="no_navigate_typo_gesture">To use this, go to Access Tech Screen Reader settings and add a gesture for spell check</string>
   <!-- Usage hint for how to use the selected spelling suggestions. This is spoken to the user. [CHAR_LIMIT=NONE] -->
   <string name="use_spelling_suggestion_hint">Double-tap to replace text</string>
   <!-- Usage hint for screen-search keyword. [CHAR_LIMIT=NONE] -->
   <string name="screen_search_keyword_hint">keyword is <xliff:g example="keyword">%1$s</xliff:g></string>
   <!-- Usage hint for no screen-search keyword. [CHAR_LIMIT=NONE] -->
-  <string name="screen_search_no_keyword_hint">No keyword yet. To start a new search, tap and hold with 3 fingers or open screen search from the SandFly menu.</string>
+  <string name="screen_search_no_keyword_hint">No keyword yet. To start a new search, tap and hold with 3 fingers or open screen search from the Access Tech Screen Reader menu.</string>
   <!-- Usage hint for no screen-search keyword. [CHAR_LIMIT=NONE] -->
-  <string name="screen_search_no_keyword_hint_pre_r">No keyword yet. To start a new search, swipe left then down or open screen search from the SandFly menu.</string>
+  <string name="screen_search_no_keyword_hint_pre_r">No keyword yet. To start a new search, swipe left then down or open screen search from the Access Tech Screen Reader menu.</string>
 
   <!-- Announced when can't switching to braille keyboard . [CHAR_LIMIT=150] -->
-  <string name="switch_to_braille_keyboard_failure_msg">Braille keyboard isn\'t turned on. Go to SandFly settings, set up Braille keyboard, and try again.</string>
+  <string name="switch_to_braille_keyboard_failure_msg">Braille keyboard isn\'t turned on. Go to Access Tech Screen Reader settings, set up Braille keyboard, and try again.</string>
   <!-- Announced when the popup window is shown. [CHAR_LIMIT=50]-->
   <string name="suggestions_window_available">Suggestions available</string>
   <!-- Announced when the popup window is shown. The user can performs a quick gesture to navigate to the suggestions window. [CHAR_LIMIT=150]-->
@@ -6011,12 +6011,12 @@
   <string name="training_tip">Tip</string>
 
   <!-- For training on TV -->
-  <string name="tv_training_overview_step_title">How SandFly works</string>
+  <string name="tv_training_overview_step_title">How Access Tech Screen Reader works</string>
   <string name="tv_training_overview_step_summary">SandFly is a screen reader based on Google\'s TalkBack. It reads aloud the text on the screen and gives you spoken feedback, so that you can use your device without looking at the screen.\n\nWith SandFly on, a selected item on the screen is spoken aloud, sometimes with additional information or context added.\n\nPress Select to continue. The Select button is located at the center of the directional pad, which is the large, circular button at the top of your remote.</string>
   <string name="tv_training_remote_step_title">Using your remote</string>
   <string name="tv_training_remote_step_summary">Move around the screen using the circle-shaped directional button at the top of your remote. To select, press the center of the directional button at the top of your remote.\n\nIn the second row on the left, you have the back button. On the right you have the voice Assistant button.\n\nIn the third row on the left, you have the home button. On the right is the mute button.\n\nIn the fourth row on the left, you have the YouTube shortcut. On the right is the Netflix shortcut.\n\nIn the bottom row there are two small buttons. The left button is the power button. The right will open your TV’s input menu.\n\nThe volume buttons are located at the right side of the remote.\n\nPress Select to continue.</string>
   <string name="tv_training_shortcut_step_title">Access Tech Screen Reader shortcut</string>
-  <string name="tv_training_shortcut_step_summary">To access the SandFly shortcut, press the down and back buttons at the same time and hold them down for 3 seconds. This will either turn on or turn off SandFly.\n\nYou can also access this shortcut within your TV settings.\n\nPress Select to continue.</string>
+  <string name="tv_training_shortcut_step_summary">To access the Access Tech Screen Reader shortcut, press the down and back buttons at the same time and hold them down for 3 seconds. This will either turn on or turn off Access Tech Screen Reader.\n\nYou can also access this shortcut within your TV settings.\n\nPress Select to continue.</string>
 
   <!-- For on-boarding. -->
   <!-- A item in settings page to introduce TalkBack new features. [CHAR_LIMIT=NONE]-->
@@ -6024,9 +6024,9 @@
   <!-- The title of a dialog that is shown when exiting the tutorial. [CHAR_LIMIT=45]-->
   <string name="exit_tutorial_title">Finished reviewing?</string>
   <!-- The content of the exit tutorial page dialog. [CHAR_LIMIT=NONE]-->
-  <string name="exit_tutorial_content">You can come back to the tutorial anytime in SandFly settings.</string>
+  <string name="exit_tutorial_content">You can come back to the tutorial anytime in Access Tech Screen Reader settings.</string>
   <!-- The content of the exit the onboarding page dialog. [CHAR_LIMIT=NONE]-->
-  <string name="exit_onboarding_content">You can come back to review new features anytime in SandFly settings.</string>
+  <string name="exit_onboarding_content">You can come back to review new features anytime in Access Tech Screen Reader settings.</string>
   <!-- The text of the button that is for keep reviewing the tutorial. [CHAR_LIMIT=50]-->
   <string name="keep_reviewing_tutorial_button">Keep reviewing</string>
   <!-- For welcome to the update TalkBack page in on-boarding. -->
@@ -6048,12 +6048,12 @@
   -->
   <string name="new_shortcut_gesture_pause_media_announcement">Media paused or playing. Usually, this will pause or play the current video or music. Swipe right to continue.</string>
   <!-- The text to introduce how to stop TalkBack speech. [CHAR_LIMIT=NONE]-->
-  <string name="new_shortcut_gesture_stop_speech_text">To stop SandFly from talking temporarily, tap with 2 fingers.</string>
+  <string name="new_shortcut_gesture_stop_speech_text">To stop Access Tech Screen Reader from talking temporarily, tap with 2 fingers.</string>
   <!--
   Source: Announces when TalkBack speech stopped.
   Description: This is spoken to the user. In RTL language, "right" and "left" should be translated reverse. [CHAR_LIMIT=NONE]
   -->
-  <string name="new_shortcut_gesture_stop_speech_announcement">SandFly speech stopped. Usually, this will stop the current phrase that SandFly is saying. Swipe right to continue.</string>
+  <string name="new_shortcut_gesture_stop_speech_announcement">Access Tech Screen Reader speech stopped. Usually, this will stop the current phrase that Access Tech Screen Reader is saying. Swipe right to continue.</string>
   <!-- The text to introduce how to copy text. This is spoken to the user. [CHAR_LIMIT=NONE]-->
   <string name="new_shortcut_gesture_copy_text_text">To copy text, double-tap with 3 fingers.</string>
   <!--
@@ -6085,22 +6085,22 @@
   <!-- The text to introduce how to use reading controls. [CHAR_LIMIT=NONE]-->
   <string name="new_shortcut_gesture_reading_menu_text">To use the reading controls, swipe left or right with 3 fingers. You can also swipe up or down with 3 fingers.</string>
   <!-- A text to notify that gestures might not be correct because some gestures are customized. [CHAR_LIMIT=NONE]-->
-  <string name="new_shortcut_gesture_note">Note: You have customized some of your gestures, so this information may not be accurate. To review your gestures, go to SandFly settings.</string>
+  <string name="new_shortcut_gesture_note">Note: You have customized some of your gestures, so this information may not be accurate. To review your gestures, go to Access Tech Screen Reader settings.</string>
   <!-- The text about what's new in TalkBack on Android 11. [CHAR_LIMIT=NONE]-->
-  <string name="welcome_to_android11_text">New gestures have been added to make SandFly faster and easier to use.\n\nOn this screen, you can try the new gestures. You can review this information in SandFly settings at any time.</string>
+  <string name="welcome_to_android11_text">New gestures have been added to make Access Tech Screen Reader faster and easier to use.\n\nOn this screen, you can try the new gestures. You can review this information in Access Tech Screen Reader settings at any time.</string>
   <!-- The title of notification that to notify TalkBack supports new gestures. [CHAR_LIMIT=NONE]-->
-  <string name="new_gesture_notification_title">New gestures in SandFly</string>
+  <string name="new_gesture_notification_title">New gestures in Access Tech Screen Reader</string>
   <!-- The content text of notification that to notify TalkBack supports new gestures. [CHAR_LIMIT=NONE]-->
-  <string name="new_gesture_notification_content">Tap to learn how to use SandFly faster with new gestures.</string>
+  <string name="new_gesture_notification_content">Tap to learn how to use Access Tech Screen Reader faster with new gestures.</string>
   <!-- Announces when user dump the node tree log. This is spoken to the user. [CHAR_LIMIT=NONE]-->
   <string name="dump_node_tree_description">Node tree has been printed to logs.</string>
   <!-- The hint description provided to users to report gesture issues. [CHAR_LIMIT=NONE]-->
   <string name="report_gesture_description">Here are gestures performed recently, please report which gesture is wrong and what is expected.</string>
 
   <!-- The text about what's new in TalkBack 16.1. [CHAR_LIMIT=NONE]-->
-  <string name="update_welcome_sandfly_16.1">This SandFly update introduces support for Describe screen in more languages and other quality improvements that make SandFly easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in SandFly settings > New features in SandFly.</string>
+  <string name="update_welcome_sandfly_16.1">This Access Tech Screen Reader update introduces support for Describe screen in more languages and other quality improvements that make Access Tech Screen Reader easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Access Tech Screen Reader settings > New features in Access Tech Screen Reader.</string>
   <!-- The speech of the text about what's new in TalkBack 16.1. [CHAR_LIMIT=NONE]-->
-  <string name="update_welcome_sandfly_16.1_tts">This SandFly update introduces support for Describe screen in more languages and other quality improvements that make SandFly easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in SandFly settings then New features in SandFly.</string>
+  <string name="update_welcome_sandfly_16.1_tts">This Access Tech Screen Reader update introduces support for Describe screen in more languages and other quality improvements that make Access Tech Screen Reader easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Access Tech Screen Reader settings then New features in Access Tech Screen Reader.</string>
   <!-- The title of the Shortcut for dictation page. [CHAR_LIMIT=NONE]-->
   <string name="shortcut_for_dictation_title">Shortcut for voice typing</string>
   <!-- The content of the Shortcut for dictation page. [CHAR_LIMIT=NONE]-->
@@ -6112,9 +6112,9 @@
   <!-- The title of the Announcing text formatting page. [CHAR_LIMIT=NONE]-->
   <string name="announcing_text_formatting_title">Announcing text formatting</string>
   <!-- The header content of the Announcing text formatting page. [CHAR_LIMIT=NONE]-->
-  <string name="announcing_text_formatting_header">SandFly can now announce changes in text formatting, like bold, italics, and text color. To get started:</string>
+  <string name="announcing_text_formatting_header">Access Tech Screen Reader can now announce changes in text formatting, like bold, italics, and text color. To get started:</string>
   <!-- The first instruction of the Announcing text formatting page. [CHAR_LIMIT=NONE]-->
-  <string name="announcing_text_formatting_option1">Focus on the item with formatting, open the SandFly menu, and select \"Describe text formatting\", or</string>
+  <string name="announcing_text_formatting_option1">Focus on the item with formatting, open the Access Tech Screen Reader menu, and select \"Describe text formatting\", or</string>
   <!-- The second instruction of the Announcing text formatting page. [CHAR_LIMIT=NONE]-->
   <string name="announcing_text_formatting_option2">Add a reading control for text formatting that will turn on or off the announcement of formatting changes.</string>
   <!-- The middle content of the Announcing text formatting page. [CHAR_LIMIT=NONE]-->
@@ -6137,9 +6137,9 @@
 <br>Colors can splash, a vibrant display,
 <br>From <font color="#db372d">fiery red</font> to <font color="#128937">verdant green\'s</font> gentle sway.]]></string>
   <!-- The text about what's new in TalkBack 16.2. [CHAR_LIMIT=NONE]-->
-  <string name="update_welcome_sandfly_16.2">This SandFly update introduces a new \"Enhanced keymap\" for physical keyboards, support for text formatting announcements, and a redesigned settings layout, along with other improvements to make SandFly easier to use.\n\nYou will learn more about these changes in the next few screens.\n\nYou can review this information later in SandFly settings > New features in SandFly.</string>
+  <string name="update_welcome_sandfly_16.2">This Access Tech Screen Reader update introduces a new \"Enhanced keymap\" for physical keyboards, support for text formatting announcements, and a redesigned settings layout, along with other improvements to make Access Tech Screen Reader easier to use.\n\nYou will learn more about these changes in the next few screens.\n\nYou can review this information later in Access Tech Screen Reader settings > New features in Access Tech Screen Reader.</string>
   <!-- The sppech about what's new in TalkBack 16.2. [CHAR_LIMIT=NONE]-->
-  <string name="update_welcome_sandfly_16.2_tts">This SandFly update introduces a new \"Enhanced keymap\" for physical keyboards, support for text formatting announcements, and a redesigned settings layout, along with other improvements to make SandFly easier to use.\n\nYou will learn more about these changes in the next few screens.\n\nYou can review this information later in SandFly settings then New features in SandFly.</string>
+  <string name="update_welcome_sandfly_16.2_tts">This Access Tech Screen Reader update introduces a new \"Enhanced keymap\" for physical keyboards, support for text formatting announcements, and a redesigned settings layout, along with other improvements to make Access Tech Screen Reader easier to use.\n\nYou will learn more about these changes in the next few screens.\n\nYou can review this information later in Access Tech Screen Reader settings then New features in Access Tech Screen Reader.</string>
   <!-- The title about new settings layout page. [CHAR_LIMIT=NONE]-->
   <string name="new_settings_layout_title">New settings layout</string>
   <!-- The text about new settings layout page. [CHAR_LIMIT=NONE]-->
@@ -6151,7 +6151,7 @@
   <!-- The title about enhanced keymap for keyboard page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_enhanced_keymap_title">Keyboard: Enhanced keymap</string>
   <!-- The text about enhanced keymap for keyboard page. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_enhanced_keymap_text">SandFly now has an \"Enhanced keymap\" for physical keyboards, featuring a variety of new commands and shortcuts. This enhancement includes a \"browse mode\" for more efficient web navigation, streamlining navigation and interaction for SandFly users who rely on physical keyboards. You can switch to the \"Enhanced keymap\" in <xliff:g id="settings_path">%1$s</xliff:g>.\n\nIf you use a Braille display, you can also use new browse mode shortcuts to traverse through content directly from your Braille display. Some Braille display shortcuts were changed to accommodate this change. You can see a list of all Braille display shortcuts in <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
+  <string name="keyboard_enhanced_keymap_text">Access Tech Screen Reader now has an \"Enhanced keymap\" for physical keyboards, featuring a variety of new commands and shortcuts. This enhancement includes a \"browse mode\" for more efficient web navigation, streamlining navigation and interaction for Access Tech Screen Reader users who rely on physical keyboards. You can switch to the \"Enhanced keymap\" in <xliff:g id="settings_path">%1$s</xliff:g>.\n\nIf you use a Braille display, you can also use new browse mode shortcuts to traverse through content directly from your Braille display. Some Braille display shortcuts were changed to accommodate this change. You can see a list of all Braille display shortcuts in <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
   <!-- The path of keyboard shortcuts in TalkBack Settings. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_shortcuts_link">Access Tech Screen Reader settings > Keyboard shortcuts</string>
   <!-- The speech of the path of keyboard shortcuts in TalkBack Settings. [CHAR_LIMIT=NONE]-->
@@ -6161,7 +6161,7 @@
   <!-- The title about smart browse mode for keyboard page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_smart_browse_mode_title">Keyboard: Smart browse mode</string>
   <!-- The text about smart browse mode for keyboard page. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_smart_browse_mode_text">SandFly smart browse mode turns off browse mode on an edit field to help you type with a physical keyboard when you browse the web. It then turns it back on when you jump to a non-edit field on the web so that you can continue browsing efficiently. You can turn \"Smart browse mode\" on or off in <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_smart_browse_mode_text">Access Tech Screen Reader smart browse mode turns off browse mode on an edit field to help you type with a physical keyboard when you browse the web. It then turns it back on when you jump to a non-edit field on the web so that you can continue browsing efficiently. You can turn \"Smart browse mode\" on or off in <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <!-- The path of the Navigation settings, which hold Smart browse mode. [CHAR_LIMIT=NONE]-->
   <string name="navigation_settings_link">Access Tech Screen Reader settings > Navigation</string>
   <!-- Spoken form of the path of the Navigation settings. [CHAR_LIMIT=NONE]-->
@@ -6169,7 +6169,7 @@
   <!-- The title about keyboard tutorial page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_title">Keyboard tutorial</string>
   <!-- The text about keyboard tutorial page. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_tutorial_text">SandFly now includes a Keyboard Tutorial designed to help you learn the keyboard shortcuts and commands for the Enhanced keymap when using a physical keyboard. To access the tutorial, navigate to: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
+  <string name="keyboard_tutorial_text">Access Tech Screen Reader now includes a Keyboard Tutorial designed to help you learn the keyboard shortcuts and commands for the Enhanced keymap when using a physical keyboard. To access the tutorial, navigate to: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <!-- The path of TalkBack tutorial in TalkBack Settings. [CHAR_LIMIT=NONE]-->
   <string name="tutorial_link">Access Tech Screen Reader settings > Help &amp; feedback > Access Tech Screen Reader tutorial</string>
   <!-- The speech of the path of TalkBack tutorial in TalkBack Settings. [CHAR_LIMIT=NONE]-->
@@ -6219,7 +6219,7 @@
   <!-- The title of system gestures page. [CHAR_LIMIT=NONE]-->
   <string name="system_gestures_title">Add 1 finger to system gestures</string>
   <!-- The text to introduce some useful gestures in TalkBack. [CHAR_LIMIT=NONE]-->
-  <string name="system_gestures_text">This means when using SandFly, you can go to the home screen by swiping up from the bottom with 2 fingers instead of 1.\n\nTrying these gestures now will close the tutorial. You may want to wait until you have completed the tutorial.</string>
+  <string name="system_gestures_text">This means when using Access Tech Screen Reader, you can go to the home screen by swiping up from the bottom with 2 fingers instead of 1.\n\nTrying these gestures now will close the tutorial. You may want to wait until you have completed the tutorial.</string>
   <!-- The text to explain how to go Home via gesture. [CHAR_LIMIT=NONE]-->
   <string name="system_gestures_home_text">To go to your home screen, swipe up from the bottom of your screen with 2 fingers.</string>
   <!-- The text to explain how to go to the recent apps via gesture. [CHAR_LIMIT=NONE]-->
@@ -6236,7 +6236,7 @@
   <!-- The title of adjusting volume page. [CHAR_LIMIT=NONE]-->
   <string name="adjusting_volume_title">Adjust the volume</string>
   <!-- The head text introduce TalkBack how to adjust volume. [CHAR_LIMIT=NONE]-->
-  <string name="adjusting_volume_head">The volume for SandFly speech is called the accessibility volume. It\'s adjusted separately from the media volume.\n\nTo adjust the accessibility volume:</string>
+  <string name="adjusting_volume_head">The volume for Access Tech Screen Reader speech is called the accessibility volume. It\'s adjusted separately from the media volume.\n\nTo adjust the accessibility volume:</string>
   <!-- The first instruction text introduce TalkBack how to adjust volume append after the head text. [CHAR_LIMIT=NONE]-->
   <string name="adjusting_volume_first_instruction">Hold 1 finger on the screen</string>
   <!-- The second instruction text introduce TalkBack how to adjust volume append after the first instruction. [CHAR_LIMIT=NONE]-->
@@ -6248,17 +6248,17 @@
   <!-- The title of menus page. [CHAR_LIMIT=NONE]-->
   <string name="menus_title">Use menus and controls</string>
   <!-- The text to introduce TalkBack menu and how to open it via multi-fingers gestures. [CHAR_LIMIT=NONE]-->
-  <string name="menus_sandfly_menu_text">The SandFly menu includes settings and controls that you may need often.\n\nOpen the SandFly menu now by tapping the screen with 3 fingers.</string>
+  <string name="menus_sandfly_menu_text">The Access Tech Screen Reader menu includes settings and controls that you may need often.\n\nOpen the Access Tech Screen Reader menu now by tapping the screen with 3 fingers.</string>
   <!-- The text to introduce TalkBack menu and how to open it via single finger gestures. [CHAR_LIMIT=NONE]-->
-  <string name="menus_sandfly_menu_text_pre_r">The SandFly menu includes settings and controls that you may need often.\n\nOpen the SandFly menu now by swiping down then right.</string>
+  <string name="menus_sandfly_menu_text_pre_r">The Access Tech Screen Reader menu includes settings and controls that you may need often.\n\nOpen the Access Tech Screen Reader menu now by swiping down then right.</string>
   <!-- The text to introduce how to adjust reading settings quickly via multi-fingers gestures. [CHAR_LIMIT=NONE]-->
-  <string name="menus_selector_text">These shortcuts can help you quickly change settings, like switching your navigation from characters to words or changing SandFly\'s speech rate.\n\nTo quickly change your reading controls, swipe left with 3 fingers or swipe right with 3 fingers.\n\nYou can customize the SandFly menu and your reading controls later in SandFly settings.</string>
+  <string name="menus_selector_text">These shortcuts can help you quickly change settings, like switching your navigation from characters to words or changing Access Tech Screen Reader\'s speech rate.\n\nTo quickly change your reading controls, swipe left with 3 fingers or swipe right with 3 fingers.\n\nYou can customize the Access Tech Screen Reader menu and your reading controls later in Access Tech Screen Reader settings.</string>
   <!-- The text to introduce how to adjust reading settings quickly via single finger gestures. [CHAR_LIMIT=NONE]-->
-  <string name="menus_selector_text_pre_r">These shortcuts can help you quickly change settings, like switching your navigation from characters to words or changing SandFly\'s speech rate.\n\nTo quickly change your reading controls, swipe down and then back up.\n\nYou can customize the SandFly menu and your reading controls later in SandFly settings.</string>
+  <string name="menus_selector_text_pre_r">These shortcuts can help you quickly change settings, like switching your navigation from characters to words or changing Access Tech Screen Reader\'s speech rate.\n\nTo quickly change your reading controls, swipe down and then back up.\n\nYou can customize the Access Tech Screen Reader menu and your reading controls later in Access Tech Screen Reader settings.</string>
   <!-- The title of all set page. [CHAR_LIMIT=NONE]-->
   <string name="all_set_title">All set!</string>
   <!-- The text to notify user tutorial is finished. [CHAR_LIMIT=NONE]-->
-  <string name="all_set_text">You are ready to use SandFly.\n\nKeep learning about other topics now, or review this info anytime in SandFly settings.</string>
+  <string name="all_set_text">You are ready to use Access Tech Screen Reader.\n\nKeep learning about other topics now, or review this info anytime in Access Tech Screen Reader settings.</string>
   <!-- For tutorial index page. -->
   <!-- The title of talkback tutorial. [CHAR_LIMIT=NONE] -->
   <string name="training_tutorial_title" translatable="false">@string/title_pref_category_tutorial</string>
@@ -6266,7 +6266,7 @@
   Source: The description on the tutorial index page.
   Description: In RTL language, "right" and "left" should be translated reverse. [CHAR_LIMIT=NONE]
   -->
-  <string name="sandfly_tutorial_text">Swipe right to select a topic. For the best experience, turn on SandFly before getting started.</string>
+  <string name="sandfly_tutorial_text">Swipe right to select a topic. For the best experience, turn on Access Tech Screen Reader before getting started.</string>
   <!-- The text of basic navigation on the index page. [CHAR_LIMIT=NONE]-->
   <string name="basic_navigation_link_text">Basic navigation</string>
   <!-- The subtext of basic navigation on the index page. [CHAR_LIMIT=NONE]-->
@@ -6288,7 +6288,7 @@
   <!-- The text of voice commands on the index page. [CHAR_LIMIT=NONE]-->
   <string name="voice_commands_link_text">Voice commands</string>
   <!-- The subtext of voice commands on the index page. [CHAR_LIMIT=NONE]-->
-  <string name="voice_commands_link_subtext">Control SandFly with your voice</string>
+  <string name="voice_commands_link_subtext">Control Access Tech Screen Reader with your voice</string>
   <!-- The text of "Find on screen" on the index page. [CHAR_LIMIT=NONE]-->
   <string name="screen_search_link_text">Find on screen</string>
   <!-- The subtext of "Find on screen" search on the index page. [CHAR_LIMIT=NONE]-->
@@ -6303,7 +6303,7 @@
   <string name="practice_gestures_link_subtext">Try different gestures to learn what they do</string>
 
   <!-- The title of the keyboard tutorial choose tutorial page. [CHAR_LIMIT=NONE]-->
-  <string name="choose_tutorial_title">Choose how you would like to interact with SandFly</string>
+  <string name="choose_tutorial_title">Choose how you would like to interact with Access Tech Screen Reader</string>
   <!-- The button of the touch tutorial. [CHAR_LIMIT=NONE]-->
   <string name="touch_tutorial_button">Touch tutorial</string>
   <!-- The button of the keyboard tutorial. [CHAR_LIMIT=NONE]-->
@@ -6326,15 +6326,15 @@
   <!-- The description about how to type text. [CHAR_LIMIT=NONE]-->
   <string name="typing_text_text">Move your finger across the keyboard. When you hear the letter you want to type, lift your finger.\n\nTry activating the text box below and type your name.</string>
   <!-- The description about how to type with braille keyboard. [CHAR_LIMIT=NONE]-->
-  <string name="typing_text_with_braille_keyboard_text">You can also type with the braille keyboard. Find it in SandFly settings.</string>
+  <string name="typing_text_with_braille_keyboard_text">You can also type with the braille keyboard. Find it in Access Tech Screen Reader settings.</string>
   <!-- The sub title of other ways to type in typing text page. [CHAR_LIMIT=NONE]-->
   <string name="other_ways_to_type_title">Other ways to type</string>
   <!-- The description of other ways to type in typing text page. [CHAR_LIMIT=NONE]-->
-  <string name="other_ways_to_type_text">There are other ways to type in SandFly. For example, you can use double tap to enter a letter.</string>
+  <string name="other_ways_to_type_text">There are other ways to type in Access Tech Screen Reader. For example, you can use double tap to enter a letter.</string>
   <!-- The description of other ways to type in typing text page. [CHAR_LIMIT=NONE]-->
-  <string name="basic_other_ways_to_type_text">There are other ways to type in SandFly. For example, you can use double tap to enter a letter. You can change this later in SandFly settings > On-screen keyboard > Typing method.</string>
+  <string name="basic_other_ways_to_type_text">There are other ways to type in Access Tech Screen Reader. For example, you can use double tap to enter a letter. You can change this later in Access Tech Screen Reader settings > On-screen keyboard > Typing method.</string>
   <!-- Source: The text of introducing TalkBack for TTS span. [CHAR_LIMIT=NONE] [BACKUP_MESSAGE_ID: 380750154623317254]-->
-  <string name="basic_other_ways_to_type_text_tts">There are other ways to type in SandFly. For example, you can use double tap to enter a letter. You can change this later in SandFly settings then On-screen keyboard then Typing method.</string>
+  <string name="basic_other_ways_to_type_text_tts">There are other ways to type in Access Tech Screen Reader. For example, you can use double tap to enter a letter. You can change this later in Access Tech Screen Reader settings then On-screen keyboard then Typing method.</string>
   <!-- The text of change typing preference button in typing text page. [CHAR_LIMIT=NONE]-->
   <string name="change_typing_preference_text">Change typing preference</string>
   <!-- The title of moving cursor page. [CHAR_LIMIT=NONE]-->
@@ -6342,13 +6342,13 @@
   <!-- The description about how to move cursor. [CHAR_LIMIT=NONE]-->
   <string name="moving_cursor_text">When you have activated a text box, you can move the cursor between letters by swiping up or down.\n\nTry it in the text box below.</string>
   <!-- The text in edit box to try some editing actions, like copy and paste. [CHAR_LIMIT=NONE]-->
-  <string name="edit_box_text">Welcome to SandFly</string>
+  <string name="edit_box_text">Welcome to Access Tech Screen Reader</string>
   <!-- The title of selecting text from edit box. [CHAR_LIMIT=NONE]-->
   <string name="selecting_text_title">Selecting text</string>
   <!-- The description about how to select the text via gesture. [CHAR_LIMIT=NONE]-->
   <string name="selecting_text_text">In a text box, move the cursor to the beginning of the text you want to select.\n\nDouble-tap and hold with 2 fingers to start selection mode. Then move the cursor to the end of the text. Double-tap and hold with 2 fingers again to end selection mode.\n\nTry to select the word \"Welcome\" in the text box below.</string>
   <!-- The description about how to select the text via gesture. [CHAR_LIMIT=NONE]-->
-  <string name="selecting_text_text_pre_r">In a text box, move the cursor to the beginning of the text you want to select.\n\nSwipe down and then right to open the SandFly menu. Double-tap actions and then start selection mode. Move the cursor to the end of the text.\n\nOpen the SandFly menu again, then double-tap actions to end selection mode.\n\nTry to select the word \"Welcome\" in the text box below.</string>
+  <string name="selecting_text_text_pre_r">In a text box, move the cursor to the beginning of the text you want to select.\n\nSwipe down and then right to open the Access Tech Screen Reader menu. Double-tap actions and then start selection mode. Move the cursor to the end of the text.\n\nOpen the Access Tech Screen Reader menu again, then double-tap actions to end selection mode.\n\nTry to select the word \"Welcome\" in the text box below.</string>
   <!-- The title of coping, cutting and pasting text. [CHAR_LIMIT=NONE]-->
   <string name="copy_cut_paste_title">Copy, cut, and paste</string>
   <!-- The description about how to copy text. [CHAR_LIMIT=NONE]-->
@@ -6356,9 +6356,9 @@
   <!-- The description about how to cut or paste text. [CHAR_LIMIT=NONE]-->
   <string name="cut_paste_text">To cut text, double-tap and hold with 3 fingers.\n\nTo paste text, triple-tap with 3 fingers.\n\nTry to paste a word in the text box below.</string>
   <!-- The description about how to copy text. [CHAR_LIMIT=NONE]-->
-  <string name="copy_text_pre_r">After selecting text, you can copy it in the SandFly menu. Swipe down and then right to open the SandFly menu. Double-tap actions and then copy.\n\nTry to copy a word in the text box below.</string>
+  <string name="copy_text_pre_r">After selecting text, you can copy it in the Access Tech Screen Reader menu. Swipe down and then right to open the Access Tech Screen Reader menu. Double-tap actions and then copy.\n\nTry to copy a word in the text box below.</string>
   <!-- The description about how to cut or paste text. [CHAR_LIMIT=NONE]-->
-  <string name="cut_paste_text_pre_r">To cut or paste text, open the SandFly menu and double-tap actions.\n\nTry to paste a word in the text box below.</string>
+  <string name="cut_paste_text_pre_r">To cut or paste text, open the Access Tech Screen Reader menu and double-tap actions.\n\nTry to paste a word in the text box below.</string>
   <!-- The text in edit box to give a hint to the user. [CHAR_LIMIT=140]-->
   <string name="edit_box_hint_paste_text">Paste text here</string>
   <!-- The title of typo correction tutorial text. [CHAR_LIMIT=NONE]-->
@@ -6372,7 +6372,7 @@
   <!-- The content of typo correction tutorial text for supported locale but none English for pre R. [CHAR_LIMIT=NONE]-->
   <string name="typo_correction_text_supported_but_not_english_pre_r">You can use proofreading to check the spelling or grammar within a text box.\n\nTo try it, focus on the text box below and type a misspelled word. After focusing, swipe down and then up until you find \"Proofread\".</string>
   <!-- The content of typo correction edit box typos example. [CHAR_LIMIT=NONE]-->
-  <string name="typo_correction_typo_example" translatable="false">Wellcome too SandFly.</string>
+  <string name="typo_correction_typo_example" translatable="false">Wellcome too Access Tech Screen Reader.</string>
   <!-- The content of typo correction edit box hint. [CHAR_LIMIT=NONE]-->
   <string name="typo_correction_editbox_hint">Type here</string>
 
@@ -6476,13 +6476,13 @@
   <!-- The title of voice commands page. [CHAR_LIMIT=NONE] -->
   <string name="voice_commands_title">Voice commands</string>
   <!-- The description about how to use voice command. [CHAR_LIMIT=NONE]-->
-  <string name="voice_commands_text">You can use your voice to control SandFly quickly.\n\nFor example, say a command to change navigation, jump to the next heading, copy text, and more.\n\nTo try it now, swipe right and then up.</string>
+  <string name="voice_commands_text">You can use your voice to control Access Tech Screen Reader quickly.\n\nFor example, say a command to change navigation, jump to the next heading, copy text, and more.\n\nTo try it now, swipe right and then up.</string>
 
   <!-- For screen search pages in tutorial. -->
   <!-- The title of using screen search page. [CHAR_LIMIT=NONE] -->
   <string name="using_screen_search_title">Using screen search</string>
   <!-- The description about how to use screen search. [CHAR_LIMIT=NONE]-->
-  <string name="using_screen_search_text">The screen search feature allows you to look for specific content on the screen.\n\nTo try it, open the SandFly menu by tapping with 3 fingers, and find “screen search” in the menu. Type in a keyword, like “next”, to find items with that text on the screen.\n\nTry searching for “next” now to find the next button.</string>
+  <string name="using_screen_search_text">The screen search feature allows you to look for specific content on the screen.\n\nTo try it, open the Access Tech Screen Reader menu by tapping with 3 fingers, and find “screen search” in the menu. Type in a keyword, like “next”, to find items with that text on the screen.\n\nTry searching for “next” now to find the next button.</string>
   <!-- The title of navigate by screen search page. [CHAR_LIMIT=NONE] -->
   <string name="screen_search_navigation_title">Navigate by screen search</string>
   <!-- The description about how to use screen search navigation. [CHAR_LIMIT=NONE]-->
@@ -6526,7 +6526,7 @@
   <!-- The title of the "Checking notifications" page. [CHAR_LIMIT=NONE] -->
   <string name="checking_notifications_title">Checking notifications</string>
   <!-- The head description of the "Checking notifications" page. [CHAR_LIMIT=NONE] -->
-  <string name="checking_notifications_text_head">SandFly will announce when you get a new notification.</string>
+  <string name="checking_notifications_text_head">Access Tech Screen Reader will announce when you get a new notification.</string>
   <!-- The first bullet point description of the "Checking notifications" page. [CHAR_LIMIT=NONE] -->
   <string name="checking_notifications_step_one">First, swipe down with 4 fingers to access the notification.</string>
   <!-- The Second bullet point description of the "Checking notifications" page. [CHAR_LIMIT=NONE] -->
@@ -6542,13 +6542,13 @@
   <!-- General image description tutorial playground page title. [CHAR_LIMIT=NONE] -->
   <string name="image_description_playground_title">Try getting image descriptions</string>
   <!-- General image description tutorial playground page content one. [CHAR_LIMIT=NONE] -->
-  <string name="image_description_playground_content_one">When you’re focused on an image, open the SandFly menu and select “Describe image”.\n\nThere’s one photo below. Try getting a description for it.</string>
+  <string name="image_description_playground_content_one">When you’re focused on an image, open the Access Tech Screen Reader menu and select “Describe image”.\n\nThere’s one photo below. Try getting a description for it.</string>
   <!-- General image description tutorial playground page content two. [CHAR_LIMIT=NONE] -->
-  <string name="image_description_playground_content_two">You can change image description settings anytime in SandFly settings > Image and screen descriptions.</string>
+  <string name="image_description_playground_content_two">You can change image description settings anytime in Access Tech Screen Reader settings > Image and screen descriptions.</string>
   <!-- General image description tutorial playground page content two for TTS. [CHAR_LIMIT=NONE] -->
-  <string name="image_description_playground_content_two_tts">You can change image description settings anytime in SandFly settings then Image and screen descriptions.</string>
+  <string name="image_description_playground_content_two_tts">You can change image description settings anytime in Access Tech Screen Reader settings then Image and screen descriptions.</string>
   <!-- Image description tutorial playground image content description. [CHAR_LIMIT=NONE] -->
-  <string name="image_description_sample_image_content_description">Sample image; tap with 3 fingers to open the SandFly menu and select \"Describe image\" to hear a description.</string>
+  <string name="image_description_sample_image_content_description">Sample image; tap with 3 fingers to open the Access Tech Screen Reader menu and select \"Describe image\" to hear a description.</string>
 
   <!-- For practice gestures pages in tutorial. -->
   <!-- The title of practicing gesture page. [CHAR_LIMIT=NONE]-->
@@ -6558,11 +6558,11 @@
   <!-- The title of practicing gesture page. [CHAR_LIMIT=NONE]-->
   <string name="pref_gesture_set_key_title">Gesture set</string>
   <!-- The description about how to try gestures. [CHAR_LIMIT=NONE]-->
-  <string name="practice_gestures_text">Try any SandFly gesture on this screen to hear what that gesture does.\n\nTap the screen with 2 fingers. Keep practicing by tapping once, twice, or three times with 2, 3, or 4 fingers.\n\nYou can also double-tap and hold with 2, 3, or 4 fingers.</string>
+  <string name="practice_gestures_text">Try any Access Tech Screen Reader gesture on this screen to hear what that gesture does.\n\nTap the screen with 2 fingers. Keep practicing by tapping once, twice, or three times with 2, 3, or 4 fingers.\n\nYou can also double-tap and hold with 2, 3, or 4 fingers.</string>
   <!-- The description about how to try gestures. [CHAR_LIMIT=NONE]-->
-  <string name="practice_gestures_text_pre_r">Try any SandFly gesture on this screen to hear what that gesture does.\n\nTry any gesture where two swipes form a right angle. For example, swipe down and then right, without lifting your finger in between.</string>
+  <string name="practice_gestures_text_pre_r">Try any Access Tech Screen Reader gesture on this screen to hear what that gesture does.\n\nTry any gesture where two swipes form a right angle. For example, swipe down and then right, without lifting your finger in between.</string>
   <!-- The description about how to try keyboard shortcuts and gestures. [CHAR_LIMIT=NONE]-->
-  <string name="practice_keyboard_gestures_text">Press a physical keyboard key or key combination to hear what it does. Press Ctrl + W, or Escape to exit.\n\nYou can also practice SandFly gestures here.</string>
+  <string name="practice_keyboard_gestures_text">Press a physical keyboard key or key combination to hear what it does. Press Ctrl + W, or Escape to exit.\n\nYou can also practice Access Tech Screen Reader gestures here.</string>
   <!-- The text of the first button which lets users try jumping between controls in tutorial. [CHAR_LIMIT=NONE]-->
   <string name="button_1">Button 1</string>
   <!-- The text of the second button which lets users try jumping between controls in tutorial. [CHAR_LIMIT=NONE]-->
@@ -6576,7 +6576,7 @@
   <!-- Alert dialog title when the user starts the TalkBack tutorial but TalkBack is inactive. [CHAR_LIMIT=60] -->
   <string name="sandfly_inactive_title">Access Tech Screen Reader is off</string>
   <!-- Alert dialog warning message when the user starts the TalkBack tutorial but TalkBack is inactive. [CHAR_LIMIT=NONE] -->
-  <string name="sandfly_inactive_warning_message">This tutorial works best with SandFly on. You can make this change in Settings.\n\nIf you continue with SandFly off, some of the tutorial may not work as intended.</string>
+  <string name="sandfly_inactive_warning_message">This tutorial works best with Access Tech Screen Reader on. You can make this change in Settings.\n\nIf you continue with Access Tech Screen Reader off, some of the tutorial may not work as intended.</string>
   <!-- The checkbox text of the dialog to reject showing the dialog again. [CHAR_LIMIT=60]-->
   <string name="do_not_show_again_check_box">Do not show this again</string>
   <!-- The button when the user starts the TalkBack tutorial but TalkBack is inactive, tap it can keep reviewing talkback tutorial. [CHAR_LIMIT=30] -->
@@ -6590,15 +6590,15 @@
   <!-- The button when the user starts the TalkBack tutorial but TalkBack is inactive, tap it cancel the dialog. [CHAR_LIMIT=30] -->
   <string name="sandfly_inactive_not_now_button">Not now</string>
   <!-- Alert dialog message when the user starts the TalkBack practice gestures tutorial but TalkBack is inactive, user has to turn on talkback in advance. [CHAR_LIMIT=NONE] -->
-  <string name="sandfly_inactive_message_practice_gestures">To practice gestures, first turn on SandFly</string>
+  <string name="sandfly_inactive_message_practice_gestures">To practice gestures, first turn on Access Tech Screen Reader</string>
   <!-- Alert dialog message when the user starts the TalkBack image description tutorial but TalkBack is inactive, user has to turn on talkback in advance. [CHAR_LIMIT=NONE] -->
-  <string name="sandfly_inactive_message_image_description">To try getting image descriptions, first turn on SandFly</string>
+  <string name="sandfly_inactive_message_image_description">To try getting image descriptions, first turn on Access Tech Screen Reader</string>
 
   <!-- The button when the user starts the TalkBack tutorial but TalkBack is inactive, tap it to close tutorial. [CHAR_LIMIT=30] -->
   <string name="sandfly_inactive_close_tutorial_button">Close tutorial</string>
 
   <!-- Welcome page items for Wear. [CHAR_LIMIT=NONE] -->
-  <string name="wear_training_welcome_paragraph">When SandFly is on, the focused item on the screen is spoken out loud.\n\nSwiping right moves to the next item. Swiping left moves to the previous item.\n\nSwipe right now until you find the next button.</string>
+  <string name="wear_training_welcome_paragraph">When Access Tech Screen Reader is on, the focused item on the screen is spoken out loud.\n\nSwiping right moves to the next item. Swiping left moves to the previous item.\n\nSwipe right now until you find the next button.</string>
 
   <!-- Training page for wear-->
   <!-- The content of Scroll page for Wear. [CHAR_LIMIT=NONE] -->
@@ -6638,10 +6638,10 @@
   <!-- The content description of the button to practice typing for Wear. [CHAR_LIMIT=60] -->
   <string name="wear_training_typing_practice_button_content_description">Typing with keyboard</string>
   <!-- The title of End of tutorial page for Wear. [CHAR_LIMIT=180] -->
-  <string name="wear_training_end_tutorial_title">You\'re ready to start using SandFly</string>
+  <string name="wear_training_end_tutorial_title">You\'re ready to start using Access Tech Screen Reader</string>
 
   <!-- The title for the What's new page. [CHAR_LIMIT=150] -->
-  <string name="wear_new_feature_page_title">Welcome to the updated SandFly</string>
+  <string name="wear_new_feature_page_title">Welcome to the updated Access Tech Screen Reader</string>
   <!-- The content for the What's new page. [CHAR_LIMIT=NONE] -->
   <string name="wear_new_feature_page_content">You\'ll notice some bug fixes and changes to how the focus moves</string>
   <!-- The content description for the action button in the What's new page. [CHAR_LIMIT=NONE] -->
@@ -6865,7 +6865,7 @@
   <!-- The button text of the dialog to confirm downloading of a module. [CHAR_LIMIT=NONE]-->
   <string name="confirm_download_positive_button_text">Download</string>
   <!-- The hint of rejecting the download of the module. [CHAR_LIMIT=NONE]-->
-  <string name="confirm_download_negative_button_hint">SandFly can still describe text in images</string>
+  <string name="confirm_download_negative_button_hint">Access Tech Screen Reader can still describe text in images</string>
   <!-- The hint to notify the icon-detection is downloading. [CHAR_LIMIT=NONE]-->
   <string name="downloading_icon_detection_hint">Downloading automatic icon descriptions</string>
   <!-- The hint to notify the icon-detection has been downloaded successfully. [CHAR_LIMIT=NONE]-->
@@ -6909,9 +6909,9 @@
   <!-- The title of the dialog to confirm the deletion of all image-captioning modules. [CHAR_LIMIT=NONE]-->
   <string name="delete_all_image_captioning_dialog_title">Delete automatic image &amp; icon descriptions?</string>
   <!-- The message of the dialog to confirm the deletion of a module. [CHAR_LIMIT=NONE]-->
-  <string name="delete_dialog_message">To get descriptions again later, you can download this feature from SandFly settings</string>
+  <string name="delete_dialog_message">To get descriptions again later, you can download this feature from Access Tech Screen Reader settings</string>
   <!-- The message of the dialog to confirm the deletion of all modules. [CHAR_LIMIT=NONE]-->
-  <string name="delete_all_dialog_message">This deletes automatic descriptions for both icons and images.\n\nTo get descriptions again later, you can download these features from SandFly settings.</string>
+  <string name="delete_all_dialog_message">This deletes automatic descriptions for both icons and images.\n\nTo get descriptions again later, you can download these features from Access Tech Screen Reader settings.</string>
   <!-- The button text of the dialog to accept a module deletion. [CHAR_LIMIT=NONE]-->
   <string name="delete_dialog_positive_button_text">Delete</string>
   <!-- The button text of the dialog to reject a module deletion. [CHAR_LIMIT=NONE]-->
@@ -6923,7 +6923,7 @@
   <!-- The hint of the image-description module has been deleted. [CHAR_LIMIT=NONE]-->
   <string name="delete_all_image_captioning_hint">Automatic image &amp; icon descriptions deleted</string>
   <!-- The title of the dialog to disable/enable of the Gemini support. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_enable_dialog_title">Use Gemini in SandFly</string>
+  <string name="gemini_enable_dialog_title">Use Gemini in Access Tech Screen Reader</string>
   <!-- The message of the dialog to disable/enable of the Gemini support. [CHAR_LIMIT=NONE]-->
   <string name="gemini_disable_dialog_message">Screen understanding with Gemini</string>
   <!-- The subtext of the dialog to disable Gemini feature. [CHAR_LIMIT=NONE]-->
@@ -7144,7 +7144,7 @@
   <!-- Choice for how long models stay loaded. [CHAR_LIMIT=NONE] -->
   <string name="value_keep_models_30">30 minutes</string>
   <!-- Choice: recognition models stay in memory until SandFly stops. [CHAR_LIMIT=NONE] -->
-  <string name="value_keep_models_until_stopped">Until SandFly stops</string>
+  <string name="value_keep_models_until_stopped">Until Access Tech Screen Reader stops</string>
   <!-- List: the server that Whisper and on-device AI model files are downloaded from. [CHAR_LIMIT=NONE] -->
   <string name="title_pref_model_download_server">Model download server</string>
   <!-- Choices of Auto stop after silence. [CHAR_LIMIT=30] -->
@@ -7220,7 +7220,7 @@
   <!-- Switch on the Navigation screen, under Apps: when on, the quote of the message a Telegram message replies to is read with that message instead of being an item of its own. [CHAR_LIMIT=NONE] -->
   <string name="title_pref_telegram_reply_quotes">Read Telegram reply quotes with the message</string>
   <!-- Smart Browse Mode toggle's summary in the settings. [CHAR_LIMIT=NONE] -->
-  <string name="summary_smart_browse_mode">Automatically turns browse mode on or off based on the item you\'re on. This syncs input focus with SandFly focus.</string>
+  <string name="summary_smart_browse_mode">Automatically turns browse mode on or off based on the item you\'re on. This syncs input focus with Access Tech Screen Reader focus.</string>
 
   <!-- Visual feedback for a new typing echo setting. Only displayed after the keyboard shortcut is pressed. [CHAR_LIMIT=100] -->
   <string name="typing_echo_change_visual_feedback">Physical keyboard echo: <xliff:g example="Characters" id="echoValue">%1$s</xliff:g></string>
@@ -7253,7 +7253,7 @@
     <!-- Message after SandFly's settings were replaced with those in a file. [CHAR_LIMIT=NONE] -->
     <string name="settings_import_done">Settings imported</string>
     <!-- Message when a file could not be read as SandFly settings. [CHAR_LIMIT=NONE] -->
-    <string name="settings_import_failed">This file is not a SandFly or Backtalk settings file, or could not be read</string>
+    <string name="settings_import_failed">This file is not an Access Tech Screen Reader or Backtalk settings file, or could not be read</string>
     <!-- Title of the settings screen that lists settings profiles: named sets of settings that replace SandFly's settings while a profile is used. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_settings_profiles">Settings profiles</string>
     <!-- Button on the Settings profiles screen that adds a profile that sets no settings yet, and title of the dialog that asks for its name. [CHAR_LIMIT=NONE] -->
@@ -7419,7 +7419,7 @@
   <!-- Spoken when an app starts taking every key from SandFly, so that keys go to the app instead of running SandFly commands. %1$s is the app name. [CHAR LIMIT=NONE] -->
   <string name="keyboard_input_to_app">Keyboard input to <xliff:g id="app" example="Portputer">%1$s</xliff:g></string>
     <!-- Title of the notification shown when a debuggable app, usually a developer's own build, uses a deprecated name of a SandFly API. The app's name is filled in. [CHAR LIMIT=NONE] -->
-    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> uses deprecated SandFly API names</string>
+    <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> uses deprecated Access Tech Screen Reader API names</string>
     <!-- One line of that notification for each deprecated name the app used: the deprecated name, then the name to use instead. [CHAR LIMIT=NONE] -->
     <string name="deprecated_api_replace">Replace <xliff:g id="deprecated_name" example="fyi.quin.backtalk.action.SPEAK">%1$s</xliff:g> with <xliff:g id="name" example="io.github.aaron_gh.sandfly.action.SPEAK">%2$s</xliff:g>.</string>
   <!-- Image and screen descriptions settings: title of the screen that lists the languages, such as Russian, Arabic, Hebrew, Greek and Thai, whose text recognition models can be downloaded and deleted there. [CHAR LIMIT=NONE] -->
