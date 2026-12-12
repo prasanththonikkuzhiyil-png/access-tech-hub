@@ -851,7 +851,7 @@
   <string name="training_navigate_up">上へ移動</string>
   <string name="training_tip">ヒント</string>
   <string name="tv_training_overview_step_title">SandFly の仕組み</string>
-  <string name="tv_training_overview_step_summary">SandFly は、Google の TalkBack をベースにしたスクリーン リーダーです。画面上のテキストを読み上げて音声フィードバックを提供するため、画面を見ずにデバイスを使用できます。\n\nSandFly をオンにすると、画面上で選択した項目が読み上げられ、場合によっては追加情報やコンテキストが追加されます。\n\n選択を押して続行します。選択ボタンは、リモコンの上部にある大きな円形のボタンである方向パッドの中央にあります。</string>
+  <string name="tv_training_overview_step_summary">Access Tech Screen Reader は、Google の TalkBack をベースにしたスクリーン リーダーです。画面上のテキストを読み上げて音声フィードバックを提供するため、画面を見ずにデバイスを使用できます。\n\nAccess Tech Screen Reader をオンにすると、画面上で選択した項目が読み上げられ、場合によっては追加情報やコンテキストが追加されます。\n\n選択を押して続行します。選択ボタンは、リモコンの上部にある大きな円形のボタンである方向パッドの中央にあります。</string>
   <string name="tv_training_remote_step_title">リモコンの使用</string>
   <string name="tv_training_remote_step_summary">リモコンの上部にある円形の十字キーを使って画面上を移動します。選択するには、リモコンの上部にある十字キーの中心を押します。\n\n上から 2 列目の左側は戻るボタン、右側は音声アシスタント ボタンです。\n\n3 列目の左側はホームボタン、右側はミュートボタンです。\n\n4 列目の左側は YouTube のショートカット、右側は Netflix のショートカットです。\n\n一番下に小さいボタンが 2 つあります。左側は電源ボタンです。右側のボタンを押すと、テレビの入力メニューが表示されます。\n\n音量ボタンはリモコンの右側面にあります。\n\n続行するには選択ボタンを押してください。</string>
   <string name="tv_training_shortcut_step_title">SandFly のショートカット</string>

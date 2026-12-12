@@ -851,7 +851,7 @@
   <string name="training_navigate_up">转到上一层级</string>
   <string name="training_tip">提示</string>
   <string name="tv_training_overview_step_title">SandFly 的运作方式</string>
-  <string name="tv_training_overview_step_summary">SandFly 是一款基于 Google TalkBack 的屏幕阅读器，可朗读屏幕上的文字并提供语音反馈，让您无需查看屏幕也能使用设备。\n\n开启 SandFly 后，选中的屏幕项目会被朗读，有时还会提供其他信息或上下文。\n\n按选择键继续。选择键位于方向键中央，方向键是遥控器顶部的圆形大按钮。</string>
+  <string name="tv_training_overview_step_summary">Access Tech Screen Reader 是一款基于 Google TalkBack 的屏幕阅读器，可朗读屏幕上的文字并提供语音反馈，让您无需查看屏幕也能使用设备。\n\n开启 Access Tech Screen Reader 后，选中的屏幕项目会被朗读，有时还会提供其他信息或上下文。\n\n按选择键继续。选择键位于方向键中央，方向键是遥控器顶部的圆形大按钮。</string>
   <string name="tv_training_remote_step_title">使用您的遥控器</string>
   <string name="tv_training_remote_step_summary">您可以使用遥控器顶部的圆形方向按钮，在屏幕上到处移动。如要选择项目，请按遥控器顶部方向按钮的中心。\n\n在左边的第二排中，您会找到返回按钮。在右边，您会找到语音助理按钮。\n\n在左边的第三排中，您会找到主屏幕按钮。右边是静音按钮。\n\n在左边的第四排中，您会找到 YouTube 快捷键。右边是 Netflix 快捷键。\n\n在最后一排中，有两个小按钮。左边是电源按钮。按右边按钮会打开电视的输入源菜单。\n\n音量按钮位于遥控器的右侧。\n\n按“选择”按钮即可继续。</string>
   <string name="tv_training_shortcut_step_title">SandFly 快捷方式</string>

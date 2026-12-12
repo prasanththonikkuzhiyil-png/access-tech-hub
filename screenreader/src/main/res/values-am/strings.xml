@@ -852,7 +852,7 @@
   <string name="training_navigate_up">ወደ ላይ አስስ</string>
   <string name="training_tip">ጠቃሚ ምክር</string>
   <string name="tv_training_overview_step_title">SandFly እንዴት እንደሚሠራ</string>
-  <string name="tv_training_overview_step_summary">SandFly በGoogle TalkBack ላይ የተመሠረተ የማያ ገጽ አንባቢ ነው። ማያ ገፁን ሳይመለከቱ መሣሪያዎን መጠቀም እንዲችሉ የማያ ገፁ ላይ ያለውን ጽሁፍ ጮክ ብሎ ያነብባል እና ለእርስዎ የቃል ግብረመልስ ይሰጥዎታል።\n\nSandFly ሲበራ በማያ ገፁ ላይ የተመረጠ ንጥል አንዳንድ ጊዜ ተጨማሪ መረጃ ወይም ዓውድ ታክሎበት ጮክ ተብሎ ይነገራል።\n\nለመቀጠል ምረጥን ይጫኑ። የምረጥ አዝራሩ የሚገኘው በአቅጣጫዊ ሰሌዳው መሃል ላይ ነው፣ ይህም በርቀት መቆጣጠሪያዎ አናት ላይ ያለው ትልቁ ክብ አዝራር ነው።</string>
+  <string name="tv_training_overview_step_summary">Access Tech Screen Reader በGoogle TalkBack ላይ የተመሠረተ የማያ ገጽ አንባቢ ነው። ማያ ገፁን ሳይመለከቱ መሣሪያዎን መጠቀም እንዲችሉ የማያ ገፁ ላይ ያለውን ጽሁፍ ጮክ ብሎ ያነብባል እና ለእርስዎ የቃል ግብረመልስ ይሰጥዎታል።\n\nAccess Tech Screen Reader ሲበራ በማያ ገፁ ላይ የተመረጠ ንጥል አንዳንድ ጊዜ ተጨማሪ መረጃ ወይም ዓውድ ታክሎበት ጮክ ተብሎ ይነገራል።\n\nለመቀጠል ምረጥን ይጫኑ። የምረጥ አዝራሩ የሚገኘው በአቅጣጫዊ ሰሌዳው መሃል ላይ ነው፣ ይህም በርቀት መቆጣጠሪያዎ አናት ላይ ያለው ትልቁ ክብ አዝራር ነው።</string>
   <string name="tv_training_remote_step_title">የርቀት መቆጣጠሪያዎን መጠቀም</string>
   <string name="tv_training_remote_step_summary">በርቀት መቆጣጠሪያዎ አናት ላይ የሚገኘውን ባለክብ ቅርጽ የአቅጣጫ አዝራርን በመጠቀም በማያ ገጹ ዙሪያ ይንቀሳቀሱ። ለመምረጥ በርቀት መቆጣጠሪያዎ አናት ላይ የሚገኘውን የአቅጣጫ አዝራሩን መሃል ይጫኑ።\n\nበስተግራ በኩል ሁለተኛው ረድፍ ውስጥ የተመለስ አዝራሩን ያገኛሉ። በስተቀኝ በኩል የድምፅ ረዳት አዝራሩን ያገኛሉ።\n\nበስተግራ በኩል ሦስተኛው ረድፍ ውስጥ የመነሻ አዝራሩን ያገኛሉ። በስተቀኝ በኩል ያለው የድምፀ-ከል አዝራር ነው።\n\nበስተግራ በኩል አራተኛው ረድፍ ውስጥ የYouTube አቋራጭን ያገኛሉ። በስተቀኝ በኩል ያለው የNetflix አቋራጭ ነው።\n\nበታችኛው ረድፍ ውስጥ ሁለት ትናንሽ አዝራሮች አሉ። የግራ አዝራሩ የማብሪያ/ማጥፊያ ቁልፍ ነው። የቀኙ የቲቪዎን የግብዓት ምናሌ ይከፍታል።\n\nየድምፅ አዝራሮቹ የሚገኙት በርቀት መቆጣጠሪያው በስተቀኝ በኩል ነው።\n\nለመቀጠል ምረጥን ይጫኑ።</string>
   <string name="tv_training_shortcut_step_title">የSandFly አቋራጭ</string>

@@ -852,7 +852,7 @@
   <string name="training_navigate_up">위로 이동</string>
   <string name="training_tip">도움말</string>
   <string name="tv_training_overview_step_title">SandFly 작동 방식</string>
-  <string name="tv_training_overview_step_summary">SandFly는 Google의 TalkBack를 기반으로 한 스크린 리더입니다. 화면의 텍스트를 소리내어 읽어주고 음성 피드백을 제공하므로 화면을 보지 않고도 기기를 사용할 수 있습니다.\n\nSandFly를 켜면 화면에서 선택한 항목이 소리내어 말해지고 때로는 추가 정보나 상황이 추가됩니다.\n\n계속하려면 선택을 누르세요. 선택 버튼은 리모컨 상단에 있는 큰 원형 버튼인 방향 패드 중앙에 있습니다.</string>
+  <string name="tv_training_overview_step_summary">Access Tech Screen Reader는 Google의 TalkBack를 기반으로 한 스크린 리더입니다. 화면의 텍스트를 소리내어 읽어주고 음성 피드백을 제공하므로 화면을 보지 않고도 기기를 사용할 수 있습니다.\n\nAccess Tech Screen Reader를 켜면 화면에서 선택한 항목이 소리내어 말해지고 때로는 추가 정보나 상황이 추가됩니다.\n\n계속하려면 선택을 누르세요. 선택 버튼은 리모컨 상단에 있는 큰 원형 버튼인 방향 패드 중앙에 있습니다.</string>
   <string name="tv_training_remote_step_title">리모컨 사용하기</string>
   <string name="tv_training_remote_step_summary">리모컨 상단에 원형으로 된 방향 버튼을 사용하여 화면에서 이동할 수 있습니다. 선택하려면 리모컨 상단에 있는 방향 버튼의 중앙을 누릅니다.\n\n왼쪽 두 번째 줄에 뒤로 버튼이 있습니다. 오른쪽에 음성 어시스턴트 버튼이 있습니다.\n\n왼쪽 세 번째 줄에 홈 버튼이 있습니다. 오른쪽에 음소거 버튼이 있습니다.\n\n왼쪽 네 번째 줄에 YouTube 바로가기가 있습니다. 오른쪽에 Netflix 바로가기가 있습니다.\n\n맨 아래 줄에는 두 개의 작은 버튼이 있습니다. 왼쪽은 전원 버튼입니다. 오른쪽은 TV의 입력 메뉴입니다.\n\n볼륨 버튼은 리모컨 오른쪽 옆면에 있습니다.\n\n계속하려면 선택을 누르세요.</string>
   <string name="tv_training_shortcut_step_title">SandFly 바로가기</string>
