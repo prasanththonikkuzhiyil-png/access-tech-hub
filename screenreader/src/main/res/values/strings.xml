@@ -4,6 +4,9 @@
 
     <!--The human-readable name of this service. Do not translate. -->
     <string name="sandfly_title" translatable="false">SandFly</string>
+    <!-- The name on the phone. SandFly's own name stays in sandfly_title, which the accessibility
+         service and the notifications use. -->
+    <string name="app_label" translatable="false">Access Tech Screen Reader</string>
     <!-- Title of the setting that opens Android's screen for setting SandFly as the live wallpaper, which keeps SandFly running on phones whose battery savers stop background apps. [CHAR_LIMIT=60] -->
     <string name="title_pref_sandfly_wallpaper">Use SandFly as the wallpaper</string>
     <!-- Shown under the setting while SandFly is the wallpaper. [CHAR_LIMIT=60] -->

@@ -26,7 +26,7 @@
        settings, which leaves the keys out, moves settings to another phone. -->
   <application
      android:name="io.github.aaron_gh.sandfly.screenreader.SandFlyApplication"
-     android:label="@string/sandfly_title"
+     android:label="@string/app_label"
      android:icon="@drawable/icon"
      android:roundIcon="@drawable/icon"
      android:allowBackup="false"
