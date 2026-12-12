@@ -4,7 +4,7 @@
 apply plugin: 'org.jetbrains.kotlin.plugin.compose'
 
 ext {
-    sandflyApplicationId = "io.github.aaron_gh.sandfly"
+    sandflyApplicationId = "com.accesstechhub.screenreader"
 }
 
 // ccache, when installed, for the CMake and ndk-build native libraries. Gradle's build cache does
