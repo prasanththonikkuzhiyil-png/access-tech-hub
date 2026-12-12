@@ -1,4 +1,4 @@
-# SandFly item files
+# Access Tech Screen Reader item files
 
 An item file holds SandFly items: macros, gesture profiles, keymaps, gestures and keyboard shortcuts in apps, settings profiles, dictionary entries, custom braille characters and custom voice commands. Item files can be exported, shared, edited, written by hand or written by an AI chat, and imported on any phone with SandFly.
 
