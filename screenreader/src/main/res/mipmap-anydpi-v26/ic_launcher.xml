@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Access Tech Hub badge, inset into the adaptive icon's safe zone so that the launcher's
+     circle and squircle masks do not cut through its ring. The artwork is unchanged: the ring,
+     the arrow and the words are as they were drawn. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+  <background android:drawable="@color/sandfly_icon_background" />
+  <foreground android:drawable="@drawable/sandfly_icon_foreground" />
+</adaptive-icon>
