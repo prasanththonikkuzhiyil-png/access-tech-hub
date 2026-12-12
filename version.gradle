@@ -1,11 +1,11 @@
 ext { talkbackVersionName = "TfPu_release_16_2" }
 
-// Access Tech Screen Reader's version. A stable release is built with -Psandfly.release=true and
-// tagged v<version>; other builds are <version>-dev. Raise it after each stable release, keeping
-// the minor number to one digit: 1.1 to 1.9, then 2.0.
+// Access Tech Screen Reader's version. Every build reports it exactly, with no suffix: the build
+// number is the version code, and the Updates screen and the release notes show it separately.
+// Raise it after each stable release, keeping the minor number to one digit: 1.1 to 1.9, then 2.0.
 ext {
     sandflyVersion = "1.1"
-    sandflyVersionName = sandflyVersion + (providers.gradleProperty("sandfly.release").getOrElse("false") == "true" ? "" : "-dev")
+    sandflyVersionName = sandflyVersion
 }
 
 // Git details for the in-app updater. Builds outside a git checkout fall back to build 1 and no hash.

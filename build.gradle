@@ -112,7 +112,6 @@ android {
         }
         wear {
             dimension = "target"
-            versionNameSuffix = "-wear"
         }
         // Published on GitHub: it updates itself and uses Shizuku itself.
         full {
