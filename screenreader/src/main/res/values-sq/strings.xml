@@ -1304,7 +1304,7 @@
   <string name="sandfly_keep_on_button">Mbaje aktiv</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">Mbyll</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">Motori i tekstit në të folur</string>
     <string name="title_pref_system_tts_settings">Cilësimet e sistemit të tekstit në të folur</string>
     <string name="title_selector_vertical_navigation">Navigacion vertikal</string>

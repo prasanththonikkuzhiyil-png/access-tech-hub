@@ -1309,7 +1309,7 @@
   <string name="sandfly_keep_on_button">Nie wyłączaj</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">Zamknij</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_selector_vertical_navigation">Nawigacja pionowa</string>
     <string name="summary_selector_vertical_navigation">Przechodź do elementu poniżej lub powyżej, pomijając pozostałe elementy w tym samym wierszu</string>
     <string name="title_selector_switch_tts_engine">Syntezator mowy</string>

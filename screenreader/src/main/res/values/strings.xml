@@ -3,14 +3,14 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
 
     <!--The human-readable name of this service. Do not translate. -->
-    <string name="sandfly_title" translatable="false">SandFly</string>
-    <!-- The name on the phone. SandFly's own name stays in sandfly_title, which the accessibility
-         service and the notifications use. -->
+    <string name="sandfly_title" translatable="false">Access Tech Screen Reader</string>
+    <!-- The launcher label. sandfly_title carries the same name for the accessibility service and
+         the notifications. -->
     <string name="app_label" translatable="false">Access Tech Screen Reader</string>
     <!-- Title of the setting that opens Android's screen for setting SandFly as the live wallpaper, which keeps SandFly running on phones whose battery savers stop background apps. [CHAR_LIMIT=60] -->
-    <string name="title_pref_sandfly_wallpaper">Use SandFly as the wallpaper</string>
+    <string name="title_pref_sandfly_wallpaper">Use Access Tech Screen Reader as the wallpaper</string>
     <!-- Shown under the setting while SandFly is the wallpaper. [CHAR_LIMIT=60] -->
-    <string name="summary_pref_sandfly_wallpaper_set">SandFly is the wallpaper</string>
+    <string name="summary_pref_sandfly_wallpaper_set">Access Tech Screen Reader is the wallpaper</string>
     <!-- Title of the setting that chooses the image SandFly's wallpaper shows. [CHAR_LIMIT=40] -->
     <string name="title_pref_wallpaper_image">Wallpaper image</string>
     <!-- Description of SandFly's live wallpaper in Android's wallpaper picker. [CHAR_LIMIT=NONE] -->
@@ -47,7 +47,7 @@
       Source: Title for the activity that manages TalkBack settings.
       Description: This is presented to the user when managing TalkBack settings. [CHAR_LIMIT=NONE]
     -->
-    <string name="sandfly_preferences_title">SandFly settings</string>
+    <string name="sandfly_preferences_title">Access Tech Screen Reader settings</string>
 
     <!--
       Source: Title for the activity that manages Text to speech settings.
@@ -224,7 +224,7 @@
     -->
     <string name="title_pref_voice_profiles">Voice profiles</string>
     <!-- Name of the voice profile that uses the text-to-speech settings. It can't be removed. [CHAR LIMIT=NONE] -->
-    <string name="voice_profile_default">SandFly default</string>
+    <string name="voice_profile_default">Access Tech Screen Reader default</string>
     <!--
       Summary under Voice profiles in the text-to-speech settings, naming the voice profile in use.
       Shown only while one is, as the other text-to-speech settings then don't change how it sounds.
@@ -546,7 +546,7 @@
     -->
     <string name="summary_pref_speak_in_phrases">For speech engines that are slow to stop, such as Gryphon, so swiping away stops long text at once. Many engines pause longer between sentences sent separately, so leave this off if yours stops quickly.</string>
     <!-- Title of the notification shown once on phones whose battery saver can stop SandFly, when battery optimization is on for it. [CHAR LIMIT=NONE] -->
-    <string name="battery_optimization_notification_title">Battery optimization can stop SandFly</string>
+    <string name="battery_optimization_notification_title">Battery optimization can stop Access Tech Screen Reader</string>
     <!-- Text of the notification shown once on phones whose battery saver can stop SandFly. Tapping it opens the system list of battery optimization. [CHAR LIMIT=NONE] -->
     <string name="battery_optimization_notification_text">On this phone, the battery saver can stop SandFly after the screen turns off, so it falls silent until it is restarted. Tap to open battery optimization, choose All apps, find SandFly and choose Don\'t optimize.</string>
     <!-- Title of the setting that keeps speech the user did not ask for, such as notifications, quiet while another app records with the microphone. [CHAR LIMIT=NONE] -->
@@ -1251,7 +1251,7 @@
     <!-- Label for the button to launch an activity for managing TalkBack's custom view labels. [CHAR LIMIT=70] -->
     <string name="title_pref_manage_labels">Custom labels</string>
     <!-- Label for the button to launch an activity for managing TalkBack's custom menus. [CHAR LIMIT=100] -->
-    <string name="title_pref_category_context_menu">SandFly menu</string>
+    <string name="title_pref_category_context_menu">Access Tech Screen Reader menu</string>
     <!-- Label for the button to launch an activity for managing TalkBack's custom menus. [CHAR LIMIT=100] -->
     <string name="title_pref_category_selector_menu">Reading controls</string>
     <!-- Label for the button to launch an activity for managing TalkBack's navigation options menus. [CHAR LIMIT=100] -->
@@ -1278,7 +1278,7 @@
     <!-- Category for assigning a command to shaking the device, detected with the accelerometer. [CHAR LIMIT=40] -->
     <string name="title_pref_category_shake">Shake</string>
     <!-- Category for tutorial, the tutorial page contains help and feedback. [CHAR LIMIT=60] -->
-    <string name="title_pref_category_tutorial">SandFly tutorial</string>
+    <string name="title_pref_category_tutorial">Access Tech Screen Reader tutorial</string>
     <!-- Category for helping page or feedback. [CHAR LIMIT=60] -->
     <string name="title_pref_category_help_no_tutorial">Help</string>
     <!-- Category for advanced settings. [CHAR LIMIT=60] -->
@@ -1566,11 +1566,11 @@
     <!-- Spoken after an item is removed from SandFly's quick settings panel. %1$s is its name. [CHAR_LIMIT=NONE] -->
     <string name="quick_settings_removed">%1$s removed</string>
     <!-- The text of TalkBack mis-trigger-prevention watermark. [CHAR_LIMIT=NONE]-->
-    <string name="sandfly_exit_watermark_text">SandFly on. Hold 2 fingers on screen for 5 seconds to turn off. To stop showing this message, tap with 3 fingers to open the SandFly menu.</string>
+    <string name="sandfly_exit_watermark_text">Access Tech Screen Reader on. Hold 2 fingers on screen for 5 seconds to turn off. To stop showing this message, tap with 3 fingers to open the Access Tech Screen Reader menu.</string>
     <!-- The hint text of TalkBack mis-trigger-prevention watermark. [CHAR_LIMIT=NONE]-->
-    <string name="sandfly_exit_watermark_hint_text">Showing banner indicating SandFly is on. To turn off SandFly, hold 2 fingers on the screen for 5 seconds. To remove this banner, go to SandFly Settings.</string>
+    <string name="sandfly_exit_watermark_hint_text">Showing banner indicating Access Tech Screen Reader is on. To turn off Access Tech Screen Reader, hold 2 fingers on the screen for 5 seconds. To remove this banner, go to Access Tech Screen Reader Settings.</string>
     <!-- The text of the SandFly-on banner when no 3-finger tap opens the SandFly menu. [CHAR_LIMIT=NONE]-->
-    <string name="sandfly_exit_watermark_text_no_menu_gesture">SandFly on. Hold 2 fingers on screen for 5 seconds to turn off. To stop showing this message, turn off SandFly settings &gt; Pause and turn off &gt; Show instructions for turning off SandFly.</string>
+    <string name="sandfly_exit_watermark_text_no_menu_gesture">Access Tech Screen Reader on. Hold 2 fingers on screen for 5 seconds to turn off. To stop showing this message, turn off Access Tech Screen Reader settings &gt; Pause and turn off &gt; Show instructions for turning off Access Tech Screen Reader.</string>
 
     <!-- Label for the reset gesture settings. [CHAR_LIMIT=66] -->
     <string name="reset_gesture_settings_title">Reset gesture settings</string>
@@ -1684,7 +1684,7 @@
     <!-- Announce that pressed keyboard shortcut is not supported on the current focused item. -->
     <string name="keycombo_announce_shortcut_not_supported">Shortcut not supported</string>
     <!-- Name of SandFly's own keymap. [CHAR LIMIT=40] -->
-    <string name="value_new_keymap">SandFly keymap</string>
+    <string name="value_new_keymap">Access Tech Screen Reader keymap</string>
     <!-- Name of the keymap with VoiceOver's keyboard commands. VoiceOver is Apple's screen reader; don't translate it. [CHAR LIMIT=40] -->
     <string name="value_voiceover_keymap">VoiceOver keymap</string>
     <!-- Name of the keymap with NVDA's keyboard commands. NVDA is a screen reader for Windows; don't translate it. [CHAR LIMIT=40] -->
@@ -1853,7 +1853,7 @@
     <string name="keycombo_menu_other_show_table_list">Show tables list</string>
     <!-- Keyboard key combination assignment for Show TalkBack Menu action
     TalkBack menu actions are related to whole application [CHAR LIMIT=130] [BACKUP_MESSAGE_ID: 8053375494161376217] -->
-    <string name="keycombo_menu_other_sandfly_context_menu">Show SandFly menu</string>
+    <string name="keycombo_menu_other_sandfly_context_menu">Show Access Tech Screen Reader menu</string>
     <!-- Keyboard key combination assignment for opening the list of custom actions [CHAR LIMIT=60] -->
     <string name="keycombo_menu_other_custom_actions">Show actions</string>
     <!-- Keyboard key combination assignment for opening the list of TTS languages installed by the user. [CHAR LIMIT=60] -->
@@ -1940,7 +1940,7 @@
     <!-- Spoken when keyboard practice turns off and keys work again. [CHAR LIMIT=NONE] -->
     <string name="key_practice_off">Keyboard practice off</string>
     <!-- Spoken in keyboard practice after the name of a key that is the SandFly key, such as "Right Shift, SandFly key". SandFly is the app name. [CHAR LIMIT=NONE] -->
-    <string name="key_practice_sandfly_key">SandFly key</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader key</string>
     <!-- Title of the item in Keyboard shortcuts settings that turns keyboard practice on. [CHAR LIMIT=40] -->
     <string name="key_practice_title">Keyboard practice</string>
     <!-- Summary of the item in Keyboard shortcuts settings that turns keyboard practice on. [CHAR LIMIT=NONE] -->
@@ -2741,7 +2741,7 @@
     <!--
       Text that is temporary displayed on the screen when user chose screen dimming option. [CHAR_LIMIT=NONE]
     -->
-    <string name="screen_dimming_exit_instruction_line1">SandFly accessibility service has hidden the screen</string>
+    <string name="screen_dimming_exit_instruction_line1">Access Tech Screen Reader accessibility service has hidden the screen</string>
     <!--
       Text that is temporary displayed on the screen for showing the screen from hidden mode. [CHAR_LIMIT=NONE]
     -->
@@ -2988,7 +2988,7 @@
     <!-- A time handwriting waits after a stroke. [CHAR LIMIT=NONE] -->
     <string name="value_handwriting_wait_1000">1 second</string>
     <!-- Name of SandFly's keyboard that types what is written on the screen. [CHAR LIMIT=NONE] -->
-    <string name="handwriting_keyboard_name">SandFly handwriting</string>
+    <string name="handwriting_keyboard_name">Access Tech Screen Reader handwriting</string>
     <!-- Spoken when the handwriting keyboard types a space. [CHAR LIMIT=NONE] -->
     <string name="handwriting_space">Space</string>
     <!-- Spoken when the handwriting keyboard starts a new line. [CHAR LIMIT=NONE] -->
@@ -3176,7 +3176,7 @@
     <!-- Label for the shortcut that opens the custom action menu. [CHAR_LIMIT=40] -->
     <string name="shortcut_show_custom_actions">Show custom actions</string>
     <!-- Label for the shortcut that opens the TalkBack context breakout menu [CHAR_LIMIT=100] -->
-    <string name="shortcut_sandfly_breakout">Open SandFly menu</string>
+    <string name="shortcut_sandfly_breakout">Open Access Tech Screen Reader menu</string>
     <!-- Label for the shortcut that pauses all feedback from TalkBack. [CHAR_LIMIT=69] -->
     <string name="shortcut_pause_or_resume_feedback">Pause or resume speech</string>
     <!-- Label for the shortcut that toggle voice feedback from TalkBack. [CHAR_LIMIT=72] -->
@@ -3256,13 +3256,13 @@
     <!-- Title of the setting on a button command's screen that holds the button labels the command looks for, one per line. [CHAR_LIMIT=40] -->
     <string name="title_button_command_words">Button labels</string>
     <!-- Title for dialog with general TalkBack actions and focused node actions [CHAR_LIMIT=40] -->
-    <string name="sandfly_menu_title">SandFly menu</string>
+    <string name="sandfly_menu_title">Access Tech Screen Reader menu</string>
     <!-- Text of TalkBack menu Close button. [CHAR_LIMIT=40] -->
     <string name="sandfly_menu_close_button_text">@string/close_string</string>
     <!-- Text of TalkBack menu more options. [CHAR_LIMIT=NONE] -->
     <string name="sandfly_menu_more_options_text">More menu options are available after you finish setup or unlock your device</string>
   <!-- Title content description for dialog with general TalkBack actions and focused node actions [CHAR_LIMIT=200] -->
-  <string name="sandfly_menu_title_content_description">SandFly menu. Swipe right to explore options in the SandFly menu.\n\nTo go back to the tutorial, use 2 fingers to swipe left or right from the edge of your screen.</string>
+  <string name="sandfly_menu_title_content_description">Access Tech Screen Reader menu. Swipe right to explore options in the Access Tech Screen Reader menu.\n\nTo go back to the tutorial, use 2 fingers to swipe left or right from the edge of your screen.</string>
   <!-- Label for the shortcut that opens the language option menu. [CHAR_LIMIT=40] -->
   <string name="shortcut_show_language_options">Change spoken language</string>
   <!--Label for the shortcut that selects the next setting [CHAR_LIMIT=100]-->
@@ -3586,7 +3586,7 @@
     <!-- Label for the context menu containing keyboard shortcuts. [CHAR_LIMIT=100] -->
     <string name="title_show_keyboard_shortcuts">Keyboard shortcuts</string>
     <!-- Label for the context menu containing TalkBack settings. [CHAR_LIMIT=70] -->
-    <string name="sandfly_show_sandfly_settings">SandFly settings</string>
+    <string name="sandfly_show_sandfly_settings">Access Tech Screen Reader settings</string>
     <!-- Label for the context menu containing braille display settings. [CHAR_LIMIT=70] -->
     <string name="title_show_braille_display_settings">Braille display settings</string>
 
@@ -3653,7 +3653,7 @@
     <!-- Summary for the menu item that open TalkBack keyboard shortcuts dialog. [CHAR_LIMIT=NONE] -->
     <string name="summary_show_keyboard_shortcuts_preferences">Open list of keyboard shortcuts</string>
     <!-- Summary for the activity that manages TalkBack settings. [CHAR_LIMIT=NONE] -->
-    <string name="summary_sandfly_preferences">Open SandFly settings</string>
+    <string name="summary_sandfly_preferences">Open Access Tech Screen Reader settings</string>
   <!-- Summary for the activity that manages braille display settings. [CHAR_LIMIT=NONE] -->
   <string name="summary_braile_display_preferences">Open braille display settings</string>
     <!-- Summary for the menu item that opens the dialog with system actions available on device from R. [CHAR_LIMIT=NONE] -->
@@ -5121,7 +5121,7 @@
     <!-- Title of the switch that makes the volume keys change the speech volume while SandFly is speaking, instead of the media or ring volume. [CHAR LIMIT=NONE] -->
     <string name="title_pref_volume_keys_speech_volume_while_speaking">Volume keys change speech volume while speaking</string>
     <!-- Title of the switch that keeps every press of the hardware volume keys from Android while the screen is on: presses with an assigned SandFly command run it, and other presses do nothing instead of changing the volume. Calls, pressing both volume keys and touching the screen are excepted. [CHAR LIMIT=NONE] -->
-    <string name="title_pref_volume_keys_take_all">SandFly handles every volume key press</string>
+    <string name="title_pref_volume_keys_take_all">Access Tech Screen Reader handles every volume key press</string>
     <!-- Title of the switch that makes the hardware volume keys change the volume without showing Android's volume panel (the on-screen volume slider). [CHAR LIMIT=NONE] -->
     <string name="title_pref_volume_keys_hide_panel">Hide volume panel</string>
     <!-- Title of the switch that runs the double, triple and long press commands of the hardware volume keys during phone and app calls, where they otherwise run no command. Single presses keep changing the call volume. [CHAR LIMIT=NONE] -->
@@ -5182,7 +5182,7 @@
     <!-- Typing > Physical keyboard: Enter presses Send in a messaging app's message field; Shift + Enter types a new line. -->
     <string name="title_pref_enter_sends_messages">Enter sends messages</string>
     <!-- Name of SandFly's input method for physical keyboards, in Android's keyboard list, and the Typing setting that opens that list. -->
-    <string name="sandfly_keyboard_name">SandFly keyboard</string>
+    <string name="sandfly_keyboard_name">Access Tech Screen Reader keyboard</string>
     <!-- Typing > Physical keyboard: what a printing key held down types with the SandFly keyboard. -->
     <string name="title_pref_sandfly_keyboard_held_keys">Held keys type</string>
     <!-- Choices of Held keys type: the key's Alt character (or its capital when it has none), its capital letter, or the key repeated. -->
@@ -6015,12 +6015,12 @@
   <string name="tv_training_overview_step_summary">SandFly is a screen reader based on Google\'s TalkBack. It reads aloud the text on the screen and gives you spoken feedback, so that you can use your device without looking at the screen.\n\nWith SandFly on, a selected item on the screen is spoken aloud, sometimes with additional information or context added.\n\nPress Select to continue. The Select button is located at the center of the directional pad, which is the large, circular button at the top of your remote.</string>
   <string name="tv_training_remote_step_title">Using your remote</string>
   <string name="tv_training_remote_step_summary">Move around the screen using the circle-shaped directional button at the top of your remote. To select, press the center of the directional button at the top of your remote.\n\nIn the second row on the left, you have the back button. On the right you have the voice Assistant button.\n\nIn the third row on the left, you have the home button. On the right is the mute button.\n\nIn the fourth row on the left, you have the YouTube shortcut. On the right is the Netflix shortcut.\n\nIn the bottom row there are two small buttons. The left button is the power button. The right will open your TV’s input menu.\n\nThe volume buttons are located at the right side of the remote.\n\nPress Select to continue.</string>
-  <string name="tv_training_shortcut_step_title">SandFly shortcut</string>
+  <string name="tv_training_shortcut_step_title">Access Tech Screen Reader shortcut</string>
   <string name="tv_training_shortcut_step_summary">To access the SandFly shortcut, press the down and back buttons at the same time and hold them down for 3 seconds. This will either turn on or turn off SandFly.\n\nYou can also access this shortcut within your TV settings.\n\nPress Select to continue.</string>
 
   <!-- For on-boarding. -->
   <!-- A item in settings page to introduce TalkBack new features. [CHAR_LIMIT=NONE]-->
-  <string name="new_feature_in_sandfly_title">New features in SandFly</string>
+  <string name="new_feature_in_sandfly_title">New features in Access Tech Screen Reader</string>
   <!-- The title of a dialog that is shown when exiting the tutorial. [CHAR_LIMIT=45]-->
   <string name="exit_tutorial_title">Finished reviewing?</string>
   <!-- The content of the exit tutorial page dialog. [CHAR_LIMIT=NONE]-->
@@ -6031,7 +6031,7 @@
   <string name="keep_reviewing_tutorial_button">Keep reviewing</string>
   <!-- For welcome to the update TalkBack page in on-boarding. -->
   <!-- The page title of welcome to updated TalkBack. [CHAR_LIMIT=NONE]-->
-  <string name="welcome_to_updated_sandfly_title">Welcome to the updated SandFly</string>
+  <string name="welcome_to_updated_sandfly_title">Welcome to the updated Access Tech Screen Reader</string>
   <!-- For navigation and setting selector page in on-boarding. -->
   <!-- Navigation subtitle. The translation should be the same as "navigation" in jump_between_headings_text and jump_between_headings_text_pre_r.[CHAR_LIMIT=NONE]-->
   <string name="navigation_heading">Navigation</string>
@@ -6122,9 +6122,9 @@
   <!-- The tail content of the Announcing text formatting page. [CHAR_LIMIT=NONE]-->
   <string name="announcing_text_formatting_tail">If you want to change how formatted text is announced, you can go to <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <!-- The path of the text formatting options in TalkBack Settings.  [CHAR_LIMIT=NONE]-->
-  <string name="text_formatting_options_settings_path">SandFly settings > Verbosity > Text formatting options</string>
+  <string name="text_formatting_options_settings_path">Access Tech Screen Reader settings > Verbosity > Text formatting options</string>
   <!-- The speech of the path of the text formatting options in TalkBack Settings.  [CHAR_LIMIT=NONE]-->
-  <string name="text_formatting_options_settings_path_tts">SandFly settings then Verbosity then Text formatting options</string>
+  <string name="text_formatting_options_settings_path_tts">Access Tech Screen Reader settings then Verbosity then Text formatting options</string>
   <!-- An example to test announcing text formatting feature. [CHAR_LIMIT=NONE]-->
   <string name="announcing_text_formatiing_sample"><![CDATA[This text is in <b>bold</b>, a confident shout,
 <br>While this is <u>underlined</u>, a whisper, no doubt.<br>
@@ -6153,9 +6153,9 @@
   <!-- The text about enhanced keymap for keyboard page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_enhanced_keymap_text">SandFly now has an \"Enhanced keymap\" for physical keyboards, featuring a variety of new commands and shortcuts. This enhancement includes a \"browse mode\" for more efficient web navigation, streamlining navigation and interaction for SandFly users who rely on physical keyboards. You can switch to the \"Enhanced keymap\" in <xliff:g id="settings_path">%1$s</xliff:g>.\n\nIf you use a Braille display, you can also use new browse mode shortcuts to traverse through content directly from your Braille display. Some Braille display shortcuts were changed to accommodate this change. You can see a list of all Braille display shortcuts in <xliff:g id="braille_display_settings_path">%2$s</xliff:g>.</string>
   <!-- The path of keyboard shortcuts in TalkBack Settings. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_shortcuts_link">SandFly settings > Keyboard shortcuts</string>
+  <string name="keyboard_shortcuts_link">Access Tech Screen Reader settings > Keyboard shortcuts</string>
   <!-- The speech of the path of keyboard shortcuts in TalkBack Settings. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_shortcuts_link_tts">SandFly settings then Keyboard shortcuts</string>
+  <string name="keyboard_shortcuts_link_tts">Access Tech Screen Reader settings then Keyboard shortcuts</string>
   <!-- The text of braille display settings. [CHAR_LIMIT=NONE]-->
   <string name="braille_display_settings_link">Braille display settings</string>
   <!-- The title about smart browse mode for keyboard page. [CHAR_LIMIT=NONE]-->
@@ -6163,42 +6163,42 @@
   <!-- The text about smart browse mode for keyboard page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_smart_browse_mode_text">SandFly smart browse mode turns off browse mode on an edit field to help you type with a physical keyboard when you browse the web. It then turns it back on when you jump to a non-edit field on the web so that you can continue browsing efficiently. You can turn \"Smart browse mode\" on or off in <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <!-- The path of the Navigation settings, which hold Smart browse mode. [CHAR_LIMIT=NONE]-->
-  <string name="navigation_settings_link">SandFly settings > Navigation</string>
+  <string name="navigation_settings_link">Access Tech Screen Reader settings > Navigation</string>
   <!-- Spoken form of the path of the Navigation settings. [CHAR_LIMIT=NONE]-->
-  <string name="navigation_settings_link_tts">SandFly settings then Navigation</string>
+  <string name="navigation_settings_link_tts">Access Tech Screen Reader settings then Navigation</string>
   <!-- The title about keyboard tutorial page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_title">Keyboard tutorial</string>
   <!-- The text about keyboard tutorial page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_text">SandFly now includes a Keyboard Tutorial designed to help you learn the keyboard shortcuts and commands for the Enhanced keymap when using a physical keyboard. To access the tutorial, navigate to: <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <!-- The path of TalkBack tutorial in TalkBack Settings. [CHAR_LIMIT=NONE]-->
-  <string name="tutorial_link">SandFly settings > Help &amp; feedback > SandFly tutorial</string>
+  <string name="tutorial_link">Access Tech Screen Reader settings > Help &amp; feedback > Access Tech Screen Reader tutorial</string>
   <!-- The speech of the path of TalkBack tutorial in TalkBack Settings. [CHAR_LIMIT=NONE]-->
-  <string name="tutorial_link_tts">SandFly settings then Help &amp; feedback then SandFly tutorial</string>
+  <string name="tutorial_link_tts">Access Tech Screen Reader settings then Help &amp; feedback then Access Tech Screen Reader tutorial</string>
 
   <!-- For tutorial. -->
   <!-- An item in settings page to explain how to use TalkBack. [CHAR_LIMIT=25]-->
   <string name="tutorial_entry_point_title">Tutorial</string>
   <!-- For welcome page in tutorial. -->
   <!-- The title of welcoming to use TalkBack. [CHAR_LIMIT=NONE]-->
-  <string name="welcome_to_sandfly_title">Welcome to SandFly</string>
+  <string name="welcome_to_sandfly_title">Welcome to Access Tech Screen Reader</string>
   <!-- The title of TalkBack is on. [CHAR_LIMIT=NONE]-->
-  <string name="sandfly_is_on">SandFly is on</string>
+  <string name="sandfly_is_on">Access Tech Screen Reader is on</string>
   <!-- The description of TalkBack is on. [CHAR_LIMIT=NONE]-->
-  <string name="sandfly_turn_off_description">SandFly reads content on your screen aloud and changes how navigation works on your device. To turn it off, tap “Turn off SandFly” 2 times.</string>
+  <string name="sandfly_turn_off_description">Access Tech Screen Reader reads content on your screen aloud and changes how navigation works on your device. To turn it off, tap “Turn off Access Tech Screen Reader” 2 times.</string>
   <!-- The text of TalkBack exit button. [CHAR_LIMIT=NONE]-->
-  <string name="turn_off_sandfly">Turn off SandFly</string>
+  <string name="turn_off_sandfly">Turn off Access Tech Screen Reader</string>
   <!-- The text of TalkBack exit button that taps again to turn off TalkBack. [CHAR_LIMIT=NONE]-->
   <string name="tap_again_to_turn_off">Tap again to turn off</string>
   <!-- The description of TalkBack is on with both touch screen and pointer. [CHAR_LIMIT=NONE]-->
-  <string name="sandfly_turn_off_description_pointer_and_touch">SandFly reads content on your screen aloud and changes how navigation works on your device. To turn it off, select \"Turn off SandFly\" or tap it 2 times.</string>
+  <string name="sandfly_turn_off_description_pointer_and_touch">Access Tech Screen Reader reads content on your screen aloud and changes how navigation works on your device. To turn it off, select \"Turn off Access Tech Screen Reader\" or tap it 2 times.</string>
 
   <!--
   Source: The text of introducing TalkBack.
   Description: In RTL language, "right" and "left" should be translated reverse. [CHAR_LIMIT=NONE]
   -->
-  <string name="welcome_to_sandfly_text">SandFly provides spoken feedback so that you can use your device without looking at the screen. SandFly can be helpful for people who have difficulty seeing the screen. \n\nIf you want to quickly turn SandFly on or off using your volume keys, you can set up a shortcut in SandFly settings > SandFly shortcut.\n\nWhen SandFly is on, the focused item on the screen is spoken out loud.\n\nSwiping right will move to the next item, and swiping left will move to the previous item.\n\nSwipe right now to find the next button.</string>
+  <string name="welcome_to_sandfly_text">Access Tech Screen Reader provides spoken feedback so that you can use your device without looking at the screen. Access Tech Screen Reader can be helpful for people who have difficulty seeing the screen. \n\nIf you want to quickly turn Access Tech Screen Reader on or off using your volume keys, you can set up a shortcut in Access Tech Screen Reader settings > Access Tech Screen Reader shortcut.\n\nWhen Access Tech Screen Reader is on, the focused item on the screen is spoken out loud.\n\nSwiping right will move to the next item, and swiping left will move to the previous item.\n\nSwipe right now to find the next button.</string>
   <!-- Source: The text of introducing TalkBack for TTS span. [CHAR_LIMIT=NONE] [BACKUP_MESSAGE_ID: 943803475813273517]-->
-  <string name="welcome_to_sandfly_text_tts">SandFly provides spoken feedback so that you can use your device without looking at the screen. SandFly can be helpful for people who have difficulty seeing the screen. \n\nIf you want to quickly turn SandFly on or off using your volume keys, you can set up a shortcut in SandFly settings then SandFly shortcut.\n\nWhen SandFly is on, the focused item on the screen is spoken out loud.\n\nSwiping right will move to the next item, and swiping left will move to the previous item.\n\nSwipe right now to find the next button.</string>
+  <string name="welcome_to_sandfly_text_tts">Access Tech Screen Reader provides spoken feedback so that you can use your device without looking at the screen. Access Tech Screen Reader can be helpful for people who have difficulty seeing the screen. \n\nIf you want to quickly turn Access Tech Screen Reader on or off using your volume keys, you can set up a shortcut in Access Tech Screen Reader settings then Access Tech Screen Reader shortcut.\n\nWhen Access Tech Screen Reader is on, the focused item on the screen is spoken out loud.\n\nSwiping right will move to the next item, and swiping left will move to the previous item.\n\nSwipe right now to find the next button.</string>
   <!-- The idle announcement talkback tutorial welcome page. [CHAR_LIMIT=NONE] -->
   <string name="welcome_to_sandfly_page_idle_announcement">Swipe right now to find the next button</string>
   <!-- For touch explore page in tutorial. -->
@@ -6574,7 +6574,7 @@
   <!-- The text is shown on the Toast when the view, like button or link, is clicked. The toast is to notify users that they activate a button or a link. [CHAR_LIMIT=NONE]-->
   <string name="activated_view">Activated <xliff:g example="button">%1$s</xliff:g></string>
   <!-- Alert dialog title when the user starts the TalkBack tutorial but TalkBack is inactive. [CHAR_LIMIT=60] -->
-  <string name="sandfly_inactive_title">SandFly is off</string>
+  <string name="sandfly_inactive_title">Access Tech Screen Reader is off</string>
   <!-- Alert dialog warning message when the user starts the TalkBack tutorial but TalkBack is inactive. [CHAR_LIMIT=NONE] -->
   <string name="sandfly_inactive_warning_message">This tutorial works best with SandFly on. You can make this change in Settings.\n\nIf you continue with SandFly off, some of the tutorial may not work as intended.</string>
   <!-- The checkbox text of the dialog to reject showing the dialog again. [CHAR_LIMIT=60]-->
@@ -6620,7 +6620,7 @@
   <!-- The content of Volume down page for Wear. [CHAR_LIMIT=150] -->
   <string name="wear_training_volume_down_text">Swipe right and then down</string>
     <!-- The title of End of tutorial page for Wear. [CHAR_LIMIT=90] -->
-  <string name="wear_training_open_sandfly_menu_title">Open SandFly menu</string>
+  <string name="wear_training_open_sandfly_menu_title">Open Access Tech Screen Reader menu</string>
   <!-- The content of End of tutorial page for Wear. [CHAR_LIMIT=150] -->
   <string name="wear_training_open_sandfly_menu_text">To open settings and controls you may need often, swipe down and then right</string>
   <!-- The title of teaching how to use IME when TalkBack is on for Wear. [CHAR_LIMIT=90] -->
@@ -7228,7 +7228,7 @@
 
   <!-- Speech bubble dialog strings. -->
   <!-- The title of the dialog to turn off TalkBack. [CHAR_LIMIT=NONE]-->
-  <string name="sandfly_turn_off_title">Turn off SandFly?</string>
+  <string name="sandfly_turn_off_title">Turn off Access Tech Screen Reader?</string>
   <!-- The button text of the dialog to turn off TalkBack. [CHAR_LIMIT=NONE]-->
   <string name="sandfly_turn_off_button">Turn off</string>
   <!-- The button text of the dialog to keep TalkBack on. [CHAR_LIMIT=NONE]-->
@@ -7239,7 +7239,7 @@
   <!-- Label for close. [CHAR_LIMIT=NONE] -->
   <string name="close_string">Close</string>
   <!-- TalkBack label. [CHAR_LIMIT=NONE]-->
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
 
 
     <!-- Settings entry that saves all of SandFly's settings to a file. [CHAR_LIMIT=NONE] -->

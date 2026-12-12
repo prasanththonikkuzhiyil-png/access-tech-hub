@@ -1301,7 +1301,7 @@
   <string name="sandfly_keep_on_button">ON のままにする</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">閉じる</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">テキスト読み上げエンジン</string>
     <string name="title_pref_system_tts_settings">システムのテキスト読み上げ設定</string>
     <string name="title_selector_vertical_navigation">垂直ナビゲーション</string>

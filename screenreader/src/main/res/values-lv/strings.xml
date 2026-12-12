@@ -1305,7 +1305,7 @@
   <string name="sandfly_keep_on_button">Atstāt ieslēgtu</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">Aizvērt</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">Teksta pārvēršanas runā programma</string>
     <string name="title_pref_system_tts_settings">Sistēmas teksta pārvēršanas runā iestatījumi</string>
     <string name="title_selector_vertical_navigation">Vertikālā navigācija</string>

@@ -1304,7 +1304,7 @@
   <string name="sandfly_keep_on_button">Aan laten</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">Sluiten</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">Tekst-naar-spraak-engine</string>
     <string name="title_pref_system_tts_settings">Tekst-naar-spraak-instellingen van systeem</string>
     <string name="title_selector_vertical_navigation">Verticale navigatie</string>

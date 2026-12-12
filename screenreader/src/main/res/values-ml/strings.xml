@@ -1304,7 +1304,7 @@
   <string name="sandfly_keep_on_button">ഓണാക്കി നിർത്തുക</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">അടയ്ക്കുക</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">ടെക്സ്റ്റ്-ടു-സ്പീച്ച് എഞ്ചിൻ</string>
     <string name="title_pref_system_tts_settings">സിസ്റ്റം ടെക്സ്റ്റ്-ടു-സ്പീച്ച് ക്രമീകരണങ്ങൾ</string>
     <string name="title_selector_vertical_navigation">ലംബ നാവിഗേഷൻ</string>

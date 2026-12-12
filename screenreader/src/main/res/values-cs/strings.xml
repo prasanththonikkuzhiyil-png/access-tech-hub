@@ -1309,7 +1309,7 @@
   <string name="sandfly_keep_on_button">Ponechat zapnuté</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">Zavřít</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="speech_engine_unavailable_with_profile">Při používání hlasového profilu není hlasový modul k dispozici</string>
     <string name="category_collapsed">Sbaleno</string>
     <string name="category_expanded">Rozbaleno</string>

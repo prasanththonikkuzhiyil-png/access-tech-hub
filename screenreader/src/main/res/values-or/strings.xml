@@ -1303,7 +1303,7 @@
   <string name="sandfly_keep_on_button">ଚାଲୁ ରଖନ୍ତୁ</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">ବନ୍ଦ କରନ୍ତୁ</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">ପାଠ୍ୟ-ଟୁ-ସ୍ପିଚ୍ ଇଞ୍ଜିନ୍</string>
     <string name="title_pref_system_tts_settings">ସିଷ୍ଟମ୍ ଟେକ୍ସଟ୍-ଟୁ-ସ୍ପିଚ୍ ସେଟିଙ୍ଗ୍</string>
     <string name="title_selector_vertical_navigation">ଭୂଲମ୍ବ ନାଭିଗେସନ୍</string>

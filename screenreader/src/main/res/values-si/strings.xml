@@ -1304,7 +1304,7 @@
   <string name="sandfly_keep_on_button">ක්‍රියාත්මක කර තබන්න</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">වසන්න</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">පෙළ සිට කථන එන්ජිම</string>
     <string name="title_pref_system_tts_settings">පද්ධති පෙළ සිට කථන සිටුවම්</string>
     <string name="title_selector_vertical_navigation">සිරස් සංචාලනය</string>

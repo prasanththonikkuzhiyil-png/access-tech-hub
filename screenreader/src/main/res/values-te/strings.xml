@@ -1295,7 +1295,7 @@
   <string name="sandfly_keep_on_button">ఆన్‌లోనే ఉంచండి</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">మూసివేయండి</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">టెక్స్ట్-టు-స్పీచ్ ఇంజిన్</string>
     <string name="title_pref_system_tts_settings">సిస్టమ్ టెక్స్ట్-టు-స్పీచ్ సెట్టింగ్‌లు</string>
     <string name="title_selector_vertical_navigation">నిలువు నావిగేషన్</string>

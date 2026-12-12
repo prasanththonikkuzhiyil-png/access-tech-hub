@@ -1304,7 +1304,7 @@
   <string name="sandfly_keep_on_button">Ostavi uključeno</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">Zatvori</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">Alat za pretvaranje teksta u govor</string>
     <string name="title_pref_system_tts_settings">Postavke sustava za pretvaranje teksta u govor</string>
     <string name="title_selector_vertical_navigation">Vertikalna navigacija</string>

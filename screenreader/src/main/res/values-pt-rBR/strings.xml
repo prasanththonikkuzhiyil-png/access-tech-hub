@@ -1352,7 +1352,7 @@
   <string name="sandfly_keep_on_button">Deixar ativado</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">Fechar</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">Mecanismo de conversão de texto em fala</string>
     <string name="title_pref_system_tts_settings">Configurações de conversão de texto em fala do sistema</string>
     <string name="title_selector_vertical_navigation">Navegação vertical</string>

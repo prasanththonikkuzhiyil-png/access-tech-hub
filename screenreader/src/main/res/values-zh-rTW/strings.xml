@@ -1304,7 +1304,7 @@
   <string name="sandfly_keep_on_button">保持開啟</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">關閉</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">文字轉語音引擎</string>
     <string name="title_pref_system_tts_settings">系統文字轉語音設定</string>
     <string name="title_selector_vertical_navigation">垂直導航</string>

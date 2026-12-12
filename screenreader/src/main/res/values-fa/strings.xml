@@ -1306,7 +1306,7 @@
   <string name="sandfly_keep_on_button">روشن ماندن</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">بستن</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
   <string name="title_pref_tts_engine">موتور نوشتار به گفتار</string>
   <string name="title_pref_system_tts_settings">تنظیمات نوشتار به گفتار سیستم</string>
   <string name="title_selector_switch_tts_engine">موتور گفتار</string>
@@ -3181,7 +3181,7 @@
   <string name="gesture_trainer_finding_touch_cancelled">‏Android لمس را پیش از برداشته شدن لغو کرد، همان‌طور که برای لمسی که کف دست تشخیص دهد انجام می‌دهد.</string>
   <string name="gesture_trainer_advice_one_finger_tap_time">انگشت در یک ضربه بیش از حد پایین می‌ماند. مقدار بیشتر <ns0:g id="setting">%1$s</ns0:g> امکان ضربه‌های طولانی‌تر را می‌دهد.</string>
   <string name="gesture_trainer_tip_touch_cancelled">‏Android لمس‌هایی با سطح تماس بزرگ یا ناهموار را لغو می‌کند. با سطح تماس کوچک‌تر لمس کنید.</string>
-  <string name="sandfly_title">SandFly</string>
+  <string name="sandfly_title">Access Tech Screen Reader</string>
   <string name="title_place_markers">نشانگرهای مکان</string>
   <string name="summary_selector_place_markers">رفتن به نشانگر بعدی یا قبلی در صفحه</string>
   <string name="shortcut_go_to_place_marker">رفتن به نشانگر %1$d</string>

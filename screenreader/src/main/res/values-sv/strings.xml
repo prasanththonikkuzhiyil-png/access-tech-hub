@@ -1304,7 +1304,7 @@
   <string name="sandfly_keep_on_button">Håll funktionen aktiverad</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">Stäng</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">Text-till-tal-motor</string>
     <string name="title_pref_system_tts_settings">Systemets text-till-tal-inställningar</string>
     <string name="title_selector_vertical_navigation">Vertikal navigering</string>

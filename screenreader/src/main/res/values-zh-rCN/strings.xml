@@ -1302,7 +1302,7 @@
   <string name="sandfly_keep_on_button">保持开启状态</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">关闭</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
 
 
     <!--The human-readable name of this service. Do not translate. -->

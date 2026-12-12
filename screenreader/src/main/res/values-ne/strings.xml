@@ -1305,7 +1305,7 @@
   <string name="sandfly_keep_on_button">अन राखिरहनुहोस्</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">बन्द गर्नुहोस्</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">पाठ-देखि-वाक् इन्जिन</string>
     <string name="title_pref_system_tts_settings">प्रणाली पाठ-देखि-वाक् सेटिङहरू</string>
     <string name="title_selector_vertical_navigation">ठाडो नेभिगेसन</string>

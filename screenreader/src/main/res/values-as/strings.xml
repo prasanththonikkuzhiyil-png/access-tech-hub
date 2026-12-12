@@ -1301,7 +1301,7 @@
   <string name="sandfly_keep_on_button">অন ৰাখক</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">বন্ধ কৰক</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">পাঠৰ পৰা কথনৰ ইঞ্জিন</string>
     <string name="title_pref_system_tts_settings">ছিষ্টেমৰ পাঠৰ পৰা কথনৰ ছেটিং</string>
     <string name="title_selector_switch_tts_engine">কথনৰ ইঞ্জিন</string>

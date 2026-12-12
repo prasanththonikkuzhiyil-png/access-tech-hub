@@ -1304,7 +1304,7 @@
   <string name="sandfly_keep_on_button">चालू रखें</string>
   <string name="sandfly_speech_bubble_label">@string/sandfly_label</string>
   <string name="close_string">बंद करें</string>
-  <string name="sandfly_label">SandFly</string>
+  <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="title_pref_tts_engine">लिखे गए शब्दों को सुनने की सुविधा का इंजन</string>
     <string name="title_pref_system_tts_settings">सिस्टम में लिखे गए शब्दों को सुनने की सेटिंग</string>
     <string name="title_selector_switch_tts_engine">स्पीच इंजन</string>
