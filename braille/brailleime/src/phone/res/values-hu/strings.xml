@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly Braille-billentyűzet</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader Braille-billentyűzet</string>
   <string name="braille_ime_bd_mode_name">Braille-kijelzős beviteli mód</string>
   <string name="switch_to_tabletop_announcement">Vízszintes mód. Fordítsa eszközét úgy, hogy a töltőport balra nézzen.</string>
   <string name="calibration_tip_announcement">A pontok helyzetének módosításához tartsa lenyomva %d ujját.</string>

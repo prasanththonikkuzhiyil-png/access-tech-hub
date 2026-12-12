@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">Braille keyboard ng SandFly</string>
+  <string name="braille_ime_service_name">Braille keyboard ng Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">Input ng braille display</string>
   <string name="switch_to_tabletop_announcement">Tabletop mode. Ilagay ang iyong device nang nasa kaliwa ang charging port.</string>
   <string name="calibration_tip_announcement">Para i-update ang posisyon ng dot, pumindot nang matagal gamit ang %d (na) daliri.</string>

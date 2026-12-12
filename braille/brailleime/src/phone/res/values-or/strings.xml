@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly ବ୍ରେଲି କୀବୋର୍ଡ</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader ବ୍ରେଲି କୀବୋର୍ଡ</string>
   <string name="braille_ime_bd_mode_name">ବ୍ରେଲି ଡିସପ୍ଲେ ଇନପୁଟ</string>
   <string name="switch_to_tabletop_announcement">ଟେବୁଲଟପ ମୋଡ। ଆପଣଙ୍କ ଡିଭାଇସକୁ ଚାର୍ଜିଂ ପୋର୍ଟର ବାମ ପଟେ ରଖନ୍ତୁ।</string>
   <string name="calibration_tip_announcement">ଡଟର ଅବସ୍ଥିତି ଅପଡେଟ କରିବାକୁ, %dଟି ଆଙ୍ଗୁଠିରେ ଦବାଇ ଧରନ୍ତୁ।</string>

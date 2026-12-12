@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly-ի բրայլյան ստեղնաշար</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader-ի բրայլյան ստեղնաշար</string>
   <string name="braille_ime_bd_mode_name">Ներածում բրայլյան էկրանի միջոցով</string>
   <string name="switch_to_tabletop_announcement">Սեղանի ռեժիմ։ Դրեք ձեր սարքը լիցքավորման միացքով դեպի ձախ։</string>
   <string name="calibration_tip_announcement">Կետերի դիրքը թարմացնելու համար %d մատը սեղմած պահեք էկրանին։</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">Клавіятура Брайля SandFly</string>
+  <string name="braille_ime_service_name">Клавіятура Брайля Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">Увод праз брайлеўскі дысплэй</string>
   <string name="switch_to_tabletop_announcement">Настольны рэжым. Пакладзіце прыладу так, каб зарадны порт быў злева.</string>
   <string name="calibration_tip_announcement">Каб абнавіць пазіцыю кропкі, дакраніцеся да экрана %d пальцамі і затрымайце іх.</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly ব্রেইল কীবোর্ড</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader ব্রেইল কীবোর্ড</string>
   <string name="braille_ime_bd_mode_name">ব্রেইল ডিসপ্লে ইনপুট</string>
   <string name="switch_to_tabletop_announcement">\'টেবিলটপ\' মোড। আপনার ডিভাইস এমনভাবে রাখুন যাতে চার্জিং পোর্ট বাঁদিকে থাকে।</string>
   <string name="calibration_tip_announcement">ডটের অবস্থান আপডেট করতে, %dটি আঙুল দিয়ে প্রেস করে ধরে থাকুন।</string>

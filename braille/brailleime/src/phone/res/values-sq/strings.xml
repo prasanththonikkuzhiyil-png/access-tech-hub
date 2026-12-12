@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">Tastiera breil e SandFly</string>
+  <string name="braille_ime_service_name">Tastiera breil e Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">Hyrja e ekranit breil</string>
   <string name="switch_to_tabletop_announcement">Modaliteti \"Në tavolinë\". Vendose pajisjen me portën e karikimit në të majtë.</string>
   <string name="calibration_tip_announcement">Për të përditësuar pozicionin e pikës, mbaj shtypur %d gishta.</string>

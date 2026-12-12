@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">Braillská klávesnice SandFly</string>
+  <string name="braille_ime_service_name">Braillská klávesnice Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">Vstup hmatového displeje</string>
   <string name="switch_to_tabletop_announcement">Režim s obrazovkou k sobě. Položte zařízení tak, aby byl nabíjecí port nalevo.</string>
   <string name="calibration_tip_announcement">Pozici bodů změníte podržením %d prstů na obrazovce.</string>

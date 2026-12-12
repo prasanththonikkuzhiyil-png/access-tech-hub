@@ -156,7 +156,7 @@ class KeyPracticeTest {
     // The SandFly key alone moves to the next item.
     assertTrue(down(KeyEvent.KEYCODE_SHIFT_RIGHT, rightShift))
     assertEquals(
-      "Right Shift, SandFly key, " +
+      "Right Shift, Access Tech Screen Reader key, " +
         command(SandFlyPhysicalKeyboardShortcut.NAVIGATE_NEXT_DEFAULT),
       spoken.last(),
     )
@@ -275,7 +275,7 @@ class KeyPracticeTest {
     practiceOn()
     val meta = KeyEvent.META_META_ON or KeyEvent.META_META_LEFT_ON
     down(KeyEvent.KEYCODE_META_LEFT, meta)
-    assertEquals("Meta, SandFly key", spoken.last())
+    assertEquals("Meta, Access Tech Screen Reader key", spoken.last())
     assertTrue(down(sequence.prefixKeyCode, meta))
     assertEquals("Meta + " + name(sequence.prefixKeyCode), spoken.last())
     up(sequence.prefixKeyCode, meta)

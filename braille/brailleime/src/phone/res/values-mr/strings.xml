@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly ब्रेल कीबोर्ड</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader ब्रेल कीबोर्ड</string>
   <string name="braille_ime_bd_mode_name">ब्रेल डिस्प्ले इनपुट</string>
   <string name="switch_to_tabletop_announcement">टेबलटॉप मोड. तुमचे डिव्हाइस चार्जिंग पोर्टसह डावीकडे ठेवा.</string>
   <string name="calibration_tip_announcement">बिंदूचे स्थान अपडेट करण्यासाठी, %d बोटांनी धरा.</string>

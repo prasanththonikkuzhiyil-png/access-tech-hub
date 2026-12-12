@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly-punktskrifttastatur</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader-punktskrifttastatur</string>
   <string name="braille_ime_bd_mode_name">Inndata på leselist</string>
   <string name="switch_to_tabletop_announcement">«Skjerm vendt opp»-modus. Plasser enheten med ladeporten til venstre.</string>
   <string name="calibration_tip_announcement">For å oppdatere punktposisjonen, hold %d fingre nede.</string>

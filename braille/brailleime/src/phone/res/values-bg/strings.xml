@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">Брайлова клавиатура за SandFly</string>
+  <string name="braille_ime_service_name">Брайлова клавиатура за Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">Въвеждане на текст чрез екран за брайлово писмо</string>
   <string name="switch_to_tabletop_announcement">Настолен режим. Насочете наляво порта за зареждане на устройството.</string>
   <string name="calibration_tip_announcement">За да актуализирате позициите на точките, задръжте %d пръста върху екрана.</string>

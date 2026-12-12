@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly Braila tastatūra</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader Braila tastatūra</string>
   <string name="braille_ime_bd_mode_name">Ievade ar Braila displeju</string>
   <string name="switch_to_tabletop_announcement">Galda režīms. Novietojiet ierīci tā, lai uzlādes pieslēgvieta būtu vērsta pa kreisi.</string>
   <string name="calibration_tip_announcement">Lai mainītu punktu pozīciju, piespiediet %d pirkstus un turiet.</string>

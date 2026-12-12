@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly မျက်မမြင်စာရေးစနစ် လက်ကွက်</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader မျက်မမြင်စာရေးစနစ် လက်ကွက်</string>
   <string name="braille_ime_bd_mode_name">မျက်မမြင်စာဖတ်ကိရိယာ ထည့်သွင်းစနစ်</string>
   <string name="switch_to_tabletop_announcement">စားပွဲတင်မုဒ်။ အားသွင်းပို့တ်ကို ဘယ်ဘက်တွင်ထား၍ သင့်စက်ကိုတင်ပါ။</string>
   <string name="calibration_tip_announcement">ဒေါ့(တ်)တည်နေရာကို အပ်ဒိတ်လုပ်ရန် လက်ချောင်း %d ချောင်းနှင့် ဖိထားပါ။</string>

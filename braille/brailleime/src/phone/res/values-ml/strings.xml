@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly ബ്രെയ്‌ലി കീബോർഡ്</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader ബ്രെയ്‌ലി കീബോർഡ്</string>
   <string name="braille_ime_bd_mode_name">ബ്രെയ്‌ലി ഡിസ്‌പ്ലേ ഇൻപുട്ട്</string>
   <string name="switch_to_tabletop_announcement">ടേബിൾടോപ്പ് മോഡ്. ചാർജിംഗ് പോർട്ട് നിങ്ങളുടെ ഇടത് വശത്ത് വരുന്ന വിധത്തിൽ ഉപകരണം സ്ഥാപിക്കുക.</string>
   <string name="calibration_tip_announcement">ഡോട്ട് സ്ഥാനം അപ്‌ഡേറ്റ് ചെയ്യാൻ %d വിരലുകൾ ഉപയോഗിച്ച് അമർത്തിപ്പിടിക്കുക.</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly 點字鍵盤</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader 點字鍵盤</string>
   <string name="braille_ime_bd_mode_name">點字顯示器輸入</string>
   <string name="switch_to_tabletop_announcement">桌面模式。將裝置放喺枱面嘅時候，請將充電埠向左放。</string>
   <string name="calibration_tip_announcement">用 %d 隻手指㩒住螢幕就可以更新圓點位置。</string>

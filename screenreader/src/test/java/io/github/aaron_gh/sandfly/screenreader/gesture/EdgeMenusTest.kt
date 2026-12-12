@@ -259,7 +259,7 @@ class EdgeMenusTest {
       EdgeMenus.itemName(context, VoiceProfileNames.commandOf(spanish)),
     )
     assertEquals(
-      "SandFly default, voice profile",
+      "Access Tech Screen Reader default, voice profile",
       EdgeMenus.itemName(context, VoiceProfileNames.commandOf("")),
     )
     assertEquals(

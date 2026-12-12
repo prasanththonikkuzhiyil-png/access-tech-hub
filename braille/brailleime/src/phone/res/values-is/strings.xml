@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly-blindraleturslyklaborð</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader-blindraleturslyklaborð</string>
   <string name="braille_ime_bd_mode_name">Inntak blindraletursskjás</string>
   <string name="switch_to_tabletop_announcement">Skjá snúið upp. Komdu tækinu fyrir með hleðslutengið vinstra megin.</string>
   <string name="calibration_tip_announcement">Haltu %d fingrum niðri til að uppfæra staðsetningu punkta.</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">‏لوحة مفاتيح برايل SandFly</string>
+  <string name="braille_ime_service_name">‏لوحة مفاتيح برايل Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">إدخال النصوص على جهاز عرض بلغة برايل</string>
   <string name="switch_to_tabletop_announcement">وضع \"الشاشة المسطحة\": ضَع الجهاز بشكل مسطح واحرِص على أن يكون منفذ الشحن إلى جهة اليسار.</string>
   <string name="tabletop_port_left_announcement">وضع سطح الطاولة، منفذ الشحن على اليسار</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly බ්‍රේල් යතුරු පුවරුව</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader බ්‍රේල් යතුරු පුවරුව</string>
   <string name="braille_ime_bd_mode_name">බ්‍රේල් සංදර්ශක ආදානය</string>
   <string name="switch_to_tabletop_announcement">ටේබල්ටොප් ප්‍රකාරය. ඔබේ උපාංගය ආරෝපණ කවුළුව වමට සිටින ලෙස තබන්න.</string>
   <string name="calibration_tip_announcement">තිත් පිහිටීම යාවත්කාලීන කිරීමට, ඇඟිලි %dක් පහළට තද කරන්න.</string>

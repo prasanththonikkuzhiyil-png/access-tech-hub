@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly ਬਰੇਲ ਲਿਪੀ ਕੀ-ਬੋਰਡ</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader ਬਰੇਲ ਲਿਪੀ ਕੀ-ਬੋਰਡ</string>
   <string name="braille_ime_bd_mode_name">ਬਰੇਲ ਡਿਸਪਲੇ ਇਨਪੁੱਟ</string>
   <string name="switch_to_tabletop_announcement">ਟੇਬਲਟਾਪ ਮੋਡ। ਆਪਣੇ ਡੀਵਾਈਸ ਨੂੰ ਚਾਰਜਿੰਗ ਪੋਰਟ ਦੇ ਖੱਬੇ ਪਾਸੇ ਵੱਲ ਰੱਖੋ।</string>
   <string name="calibration_tip_announcement">ਬਿੰਦੂ ਦੀ ਸਥਿਤੀ ਨੂੰ ਅੱਪਡੇਟ ਕਰਨ ਲਈ, %d ਉਂਗਲਾਂ ਨੂੰ ਸਕ੍ਰੀਨ \'ਤੇ ਰੱਖੋ।</string>

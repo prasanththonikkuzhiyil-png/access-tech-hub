@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly ব্ৰেইল কীব’ৰ্ড</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader ব্ৰেইল কীব’ৰ্ড</string>
   <string name="braille_ime_bd_mode_name">ব্ৰেইল ডিছপ্লে’ৰ ইনপুট</string>
   <string name="switch_to_tabletop_announcement">টেবুলটপ ম’ড। চাৰ্জিং প’ৰ্টটো বাওঁফালে থকাকৈ আপোনাৰ ডিভাইচটো ৰাখক।</string>
   <string name="calibration_tip_announcement">বিন্দুৰ স্থান আপডে’ট কৰিবলৈ %d টা আঙুলিৰে বিন্দুকেইটা টিপি ধৰক।</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly ბრაილის კლავიატურა</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader ბრაილის კლავიატურა</string>
   <string name="braille_ime_bd_mode_name">ბრაილის ეკრანის შეყვანა</string>
   <string name="switch_to_tabletop_announcement">მაგიდაზე დადების რეჟიმი. დადეთ თქვენი მოწყობილობა დასატენი პორტით მარცხნივ.</string>
   <string name="calibration_tip_announcement">წერტილის მდებარეობის გასაახლებლად, დააჭირეთ %d თითით.</string>

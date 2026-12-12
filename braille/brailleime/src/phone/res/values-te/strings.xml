@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly బ్రెయిలీ కీబోర్డ్</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader బ్రెయిలీ కీబోర్డ్</string>
   <string name="braille_ime_bd_mode_name">బ్రెయిలీ డిస్‌ప్లే ఇన్‌పుట్</string>
   <string name="switch_to_tabletop_announcement">టేబుల్‌టాప్ సెట్టింగ్ మోడ్. మీ పరికరాన్ని ఛార్జింగ్ పోర్ట్‌తో ఎడమవైపు ఉంచండి.</string>
   <string name="calibration_tip_announcement">డాట్ లొకేషన్‌ను అప్‌డేట్ చేయడానికి %d వేళ్లను కిందకి ఉంచండి.</string>

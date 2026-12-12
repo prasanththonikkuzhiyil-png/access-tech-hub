@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">Tastatură Braille SandFly</string>
+  <string name="braille_ime_service_name">Tastatură Braille Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">Introducerea textului pe afișajul Braille</string>
   <string name="switch_to_tabletop_announcement">Modul Pe masă. Așază dispozitivul cu portul de încărcare spre stânga.</string>
   <string name="calibration_tip_announcement">Ca să actualizezi poziția punctelor, apasă cu %d degete.</string>

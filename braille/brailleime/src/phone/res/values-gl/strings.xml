@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">Teclado braille de SandFly</string>
+  <string name="braille_ime_service_name">Teclado braille de Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">Entrada de liña braille</string>
   <string name="switch_to_tabletop_announcement">Modo de mesa. Coloca o dispositivo co porto de carga cara á esquerda.</string>
   <string name="calibration_tip_announcement">Para actualizar a posición dos puntos, mantén %d dedos sobre a pantalla.</string>

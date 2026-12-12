@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly ಬ್ರೈಲ್‌ ಕೀಬೋರ್ಡ್</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader ಬ್ರೈಲ್‌ ಕೀಬೋರ್ಡ್</string>
   <string name="braille_ime_bd_mode_name">ಬ್ರೈಲ್ ಡಿಸ್‌ಪ್ಲೇ ಇನ್‌ಪುಟ್</string>
   <string name="switch_to_tabletop_announcement">ಟೇಬಲ್‌ಟಾಪ್ ಮೋಡ್. ಎಡಭಾಗದಲ್ಲಿರುವ ಚಾರ್ಜಿಂಗ್ ಪೋರ್ಟ್‌ನ ಜೊತೆಗೆ ನಿಮ್ಮ ಸಾಧನವನ್ನು ಇರಿಸಿ.</string>
   <string name="calibration_tip_announcement">ಡಾಟ್ ಸ್ಥಾನವನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಲು, %d ಬೆರಳುಗಳನ್ನು ಒತ್ತಿ ಹಿಡಿದುಕೊಳ್ಳಿ.</string>

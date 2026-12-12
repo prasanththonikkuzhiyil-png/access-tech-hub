@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly 盲文键盘</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader 盲文键盘</string>
   <string name="braille_ime_bd_mode_name">盲文显示屏输入</string>
   <string name="switch_to_tabletop_announcement">桌上模式。请将设备放在桌面上，保持充电接口朝左。</string>
   <string name="calibration_tip_announcement">如需更新圆点位置，请用 %d 根手指长按屏幕。</string>

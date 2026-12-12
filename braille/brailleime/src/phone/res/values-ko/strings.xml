@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly 점자 키보드</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader 점자 키보드</string>
   <string name="braille_ime_bd_mode_name">점자 디스플레이 입력</string>
   <string name="switch_to_tabletop_announcement">탁자 모드입니다. 충전 포트가 왼쪽으로 오도록 기기를 놓습니다.</string>
   <string name="calibration_tip_announcement">점 위치를 업데이트하려면 손가락 %d개를 사용해 길게 누릅니다.</string>

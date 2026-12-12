@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">SandFly બ્રેઇલ કીબોર્ડ</string>
+  <string name="braille_ime_service_name">Access Tech Screen Reader બ્રેઇલ કીબોર્ડ</string>
   <string name="braille_ime_bd_mode_name">બ્રેઇલ ડિસ્પ્લે પર ટેક્સ્ટનું ઇનપુટ</string>
   <string name="switch_to_tabletop_announcement">ટેબલટોપ મોડ. તમારા ડિવાઇસને એવી રીતે રાખો કે ચાર્જિંગ પોર્ટ ડાબી બાજુએ રહે.</string>
   <string name="calibration_tip_announcement">ડોટની સ્થિતિ અપડેટ કરવા માટે, %d આંગળીથી દબાવી રાખો.</string>

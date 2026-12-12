@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">Πληκτρολόγιο μπράιγ SandFly</string>
+  <string name="braille_ime_service_name">Πληκτρολόγιο μπράιγ Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">Εισαγωγή συσκευής μπράιγ</string>
   <string name="switch_to_tabletop_announcement">Επιτραπέζια λειτουργία. Τοποθετήστε τη συσκευή σας με τη θύρα φόρτισης στα αριστερά.</string>
   <string name="calibration_tip_announcement">Για να ενημερώσετε τη θέση των κουκκίδων, πατήστε παρατεταμένα με %d δάχτυλα.</string>

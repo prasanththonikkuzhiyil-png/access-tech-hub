@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">Klawiatura brajlowska SandFly</string>
+  <string name="braille_ime_service_name">Klawiatura brajlowska Access Tech Screen Reader</string>
   <string name="braille_ime_bd_mode_name">Dane wejściowe monitora brajlowskiego</string>
   <string name="switch_to_tabletop_announcement">Tryb Na stole. Połóż urządzenie tak, aby gniazdo ładowania było po lewej stronie.</string>
   <string name="calibration_tip_announcement">Aby zmienić pozycję punktu, przytrzymaj ekran %d palcami.</string>

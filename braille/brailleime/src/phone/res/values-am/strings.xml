@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-  <string name="braille_ime_service_name">የSandFly ብሬይል ቁልፍ ሰሌዳ</string>
+  <string name="braille_ime_service_name">የAccess Tech Screen Reader ብሬይል ቁልፍ ሰሌዳ</string>
   <string name="braille_ime_bd_mode_name">የብሬይል ማሳያ ግብዓት</string>
   <string name="switch_to_tabletop_announcement">የጠረጴዛ ላይ ሁነታ። መሣሪያዎን ከኃይል መሙያ ወደቡ በስተግራ ያስቀምጡ።</string>
   <string name="calibration_tip_announcement">የነጥብ አቀማመጥን ለማዘመን %d ጣቶችን ተጭነው ይያዙ።</string>
