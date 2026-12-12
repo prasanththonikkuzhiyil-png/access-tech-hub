@@ -131,7 +131,7 @@ class DirectoryReviewsTest {
     assertEquals("4 stars, Alex\nWorks.", DirectoryReviews.notificationText(context, list[0]))
     assertEquals("Response to your review of Clock", DirectoryReviews.notificationTitle(context, list[1]))
     assertEquals("Alex\nWorks.", DirectoryReviews.notificationText(context, list[1]))
-    assertEquals("SandFly deleted your review of Clock", DirectoryReviews.notificationTitle(context, list[2]))
+    assertEquals("Access Tech Screen Reader deleted your review of Clock", DirectoryReviews.notificationTitle(context, list[2]))
     assertEquals("Reason: Personal details", DirectoryReviews.notificationText(context, list[2]))
   }
 
