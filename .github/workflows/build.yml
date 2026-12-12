@@ -11,9 +11,9 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
-env:
-  # SHA-256 of SandFly's signing certificate. Published builds must be signed with it.
-  SANDFLY_CERT_SHA256: bd5fd3c56cabfb69fdbc851aae7ba1e955c9e971caab1a8115c61243d46f576a
+# The certificate the published APKs are checked against is not written here: the "Install the
+# signing key" step reads it from the keystore it installs, so the check compares the APKs with the
+# key that was actually used rather than with one particular certificate.
 
 jobs:
   # Each APK, the unit tests and lint run in parallel jobs of their own.
@@ -98,17 +98,27 @@ jobs:
           key: robolectric-${{ hashFiles('gradle/libs.versions.toml') }}
           restore-keys: robolectric-
 
-      # Signs builds with SandFly's key, so that installed builds update in place. Pull requests
-      # from forks do not get the secrets, so they are signed with a new debug key.
-      - name: Install SandFly's signing key
+      # Signs builds with the keystore in the SANDFLY_KEYSTORE_BASE64 secret, whose alias must be
+      # sandfly and whose password must be SANDFLY_KEY_PASSWORD, so that installed builds update in
+      # place. Pull requests from forks and manual runs without the secret do not fail: they are
+      # signed with a new debug key, which is fine for testing but cannot update an installed build.
+      - name: Install the signing key
         if: matrix.apks
         env:
           KEYSTORE: ${{ secrets.SANDFLY_KEYSTORE_BASE64 }}
+          KEY_PASSWORD: ${{ secrets.SANDFLY_KEY_PASSWORD }}
         run: |
           if [ -n "$KEYSTORE" ]; then
             printf '%s' "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/sandfly.jks"
             echo "SANDFLY_KEYSTORE=$RUNNER_TEMP/sandfly.jks" >> "$GITHUB_ENV"
-            echo "Installed SandFly's signing key."
+            cert=$(keytool -list -v -keystore "$RUNNER_TEMP/sandfly.jks" -alias sandfly \
+              -storepass "$KEY_PASSWORD" | sed -n 's/.*SHA256: //p' | tr -d ':' | tr 'A-F' 'a-f')
+            if [ -z "$cert" ]; then
+              echo "The keystore has no sandfly alias, so the build can't be signed." >&2
+              exit 1
+            fi
+            echo "SANDFLY_CERT_SHA256=$cert" >> "$GITHUB_ENV"
+            echo "Installed the signing key, certificate SHA-256 $cert."
           elif [ "$GITHUB_EVENT_NAME" = push ]; then
             echo "The SANDFLY_KEYSTORE_BASE64 secret is missing, so the build can't be published." >&2
             exit 1
@@ -155,7 +165,7 @@ jobs:
             }
             if ! grep -q "certificate SHA-256 digest: $SANDFLY_CERT_SHA256" <<< "$certs"; then
               echo "$certs" >&2
-              echo "$apk is not signed with SandFly's key." >&2
+              echo "$apk is not signed with the installed signing key." >&2
               exit 1
             fi
           done
