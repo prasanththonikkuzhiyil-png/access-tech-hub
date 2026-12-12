@@ -39,7 +39,7 @@ object ItemFileReference {
     val text = StringBuilder()
     text.append(context.assets.open(ASSET).use { it.readBytes().decodeToString() }.trimEnd())
     text.append("\n\n# This phone\n\n")
-    text.append("SandFly ").append(BuildConfig.SANDFLY_VERSION).append(". The lists below are of this phone.\n")
+    text.append("Access Tech Screen Reader ").append(BuildConfig.SANDFLY_VERSION).append(". The lists below are of this phone.\n")
 
     text.append("\n## Gestures\n\n| Key | Gesture |\n| --- | --- |\n")
     for ((key, name) in ItemFiles.gestures(context)) {

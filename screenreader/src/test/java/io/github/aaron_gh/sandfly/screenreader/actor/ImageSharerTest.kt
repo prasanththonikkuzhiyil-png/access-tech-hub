@@ -74,7 +74,17 @@ class ImageSharerTest {
     folder.newFolder("SandFly-20000101-000000-000.png")
     val old = ImageSharer.oldFiles(folder.root.listFiles()).map { it.name }
     assertEquals(2, old.size)
-    assertTrue(old.all { it.startsWith("SandFly-2026") && it.endsWith(".png") })
+    assertTrue(old.all { it.startsWith("AccessTechScreenReader-2026") && it.endsWith(".png") })
+  }
+
+  @Test
+  fun oldFiles_prunesFilesSavedBeforeTheRename() {
+    for (i in 0 until 5) {
+      folder.newFile("SandFly-20260101-00000$i-000.png")
+    }
+    val old = ImageSharer.oldFiles(folder.root.listFiles()).map { it.name }
+    assertEquals(2, old.size)
+    assertTrue(old.all { it.startsWith("SandFly-2026") })
   }
 
   @Test

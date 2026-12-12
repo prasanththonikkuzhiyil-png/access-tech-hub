@@ -68,7 +68,9 @@ object ImageSharer {
   /** The files kept, so that an app that still reads an earlier one can finish. */
   @VisibleForTesting const val KEPT_FILES = 3
 
-  private const val FILE_PREFIX = "SandFly-"
+  private const val FILE_PREFIX = "AccessTechScreenReader-"
+  /** Files saved before the app was renamed. Still pruned, so they do not pile up in the cache. */
+  private const val LEGACY_FILE_PREFIX = "SandFly-"
   private const val FILE_SUFFIX = ".png"
   private const val AUTHORITY = BuildConfig.APPLICATION_ID + ".providers.FileProvider"
 
@@ -357,7 +359,11 @@ object ImageSharer {
   fun oldFiles(files: Array<File>?): List<File> =
     files
       .orEmpty()
-      .filter { it.isFile && it.name.startsWith(FILE_PREFIX) && it.name.endsWith(FILE_SUFFIX) }
+      .filter {
+        it.isFile &&
+          it.name.endsWith(FILE_SUFFIX) &&
+          (it.name.startsWith(FILE_PREFIX) || it.name.startsWith(LEGACY_FILE_PREFIX))
+      }
       .sortedByDescending { it.name }
       .drop(KEPT_FILES)
 }
