@@ -33,7 +33,7 @@ class ImageSharerTest {
   fun fileName_namesTheTimeToTheMillisecond() {
     // 2026-11-23 14:05:09.042 UTC.
     assertEquals(
-      "SandFly-20261123-140509-042.png",
+      "AccessTechScreenReader-20261123-140509-042.png",
       ImageSharer.fileName(1795442709042L, utc),
     )
   }

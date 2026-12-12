@@ -110,7 +110,7 @@ class UpdateCheckerTest {
     assertTrue(move!!.move)
     assertEquals(5, move.build)
     assertEquals("https://example.com/${UpdateChecker.MOVE_PHONE_APK_NAME}", move.downloadUrl)
-    assertEquals(listOf("SandFly"), move.changes)
+    assertEquals(listOf("Two"), move.changes)
   }
 
   @Test(expected = JSONException::class)

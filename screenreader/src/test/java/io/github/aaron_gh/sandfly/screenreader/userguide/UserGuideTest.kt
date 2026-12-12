@@ -72,7 +72,7 @@ class UserGuideTest {
     val diag =
       "locale=${context.resources.configuration.locales[0]} assets=${context.assets.list("user-guide")?.toList()} head=${html.take(250)}"
     assertTrue(diag, html.contains("<html lang=\"id\""))
-    assertTrue(diag, html.contains("<title>Panduan Pengguna SandFly</title>"))
+    assertTrue(diag, html.contains("<title>Panduan Pengguna Access Tech Screen Reader</title>"))
     assertTrue(diag, html.contains("<h2 id=\"getting-started\">1 "))
     assertTrue(diag, html.contains("<h2 id=\"appendix-gestures\">Lampiran A:"))
     assertTrue(diag, html.contains("<h3 id=\"appendix-gestures-sandfly\">A.1 "))
@@ -90,7 +90,7 @@ class UserGuideTest {
     val diag =
       "locale=${context.resources.configuration.locales[0]} assets=${context.assets.list("user-guide")?.toList()} head=${html.take(250)}"
     assertTrue(diag, html.contains("<html lang=\"nl\""))
-    assertTrue(diag, html.contains("<title>SandFly-gebruikershandleiding</title>"))
+    assertTrue(diag, html.contains("<title>Access Tech Screen Reader-gebruikershandleiding</title>"))
     assertTrue(diag, html.contains("<h2 id=\"getting-started\">1 "))
     assertTrue(diag, html.contains("<h2 id=\"appendix-gestures\">Bijlage A:"))
     assertTrue(diag, html.contains("<h3 id=\"appendix-gestures-sandfly\">A.1 "))
@@ -105,7 +105,7 @@ class UserGuideTest {
     FormFactorUtils.initialize(context)
     val html = UserGuide.build(context, KeyComboManager.create(context))
     assertTrue(html.contains("<html lang=\"pl\""))
-    assertTrue(html.contains("<title>Podręcznik użytkownika SandFly</title>"))
+    assertTrue(html.contains("<title>Podręcznik użytkownika Access Tech Screen Reader</title>"))
     assertTrue(html.contains("<h2 id=\"getting-started\">1 Pierwsze kroki</h2>"))
     assertTrue(html.contains("<h3 id=\"appendix-gestures-sandfly\">A.1 "))
     assertTrue(html.contains("<h3 id=\"appendix-keyboard-shortcuts-sandfly\">B.1 "))
