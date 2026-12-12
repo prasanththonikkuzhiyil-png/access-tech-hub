@@ -1,6 +1,6 @@
 # Access Tech Screen Reader item files
 
-An item file holds SandFly items: macros, gesture profiles, keymaps, gestures and keyboard shortcuts in apps, settings profiles, dictionary entries, custom braille characters and custom voice commands. Item files can be exported, shared, edited, written by hand or written by an AI chat, and imported on any phone with SandFly.
+An item file holds Access Tech Screen Reader items: macros, gesture profiles, keymaps, gestures and keyboard shortcuts in apps, settings profiles, dictionary entries, custom braille characters and custom voice commands. Item files can be exported, shared, edited, written by hand or written by an AI chat, and imported on any phone with Access Tech Screen Reader.
 
 An item file is not a settings file. Back up and restore > Export settings writes every setting; an item file holds only the items in it.
 
@@ -25,13 +25,13 @@ Each screen of items has Export to file and Import from file. Export to file on 
 
 Import from file on any of these screens imports everything in the file. An imported item replaces the item of the same kind with the same name, ignoring case; other items stay. Dictionary entries replace entries with the same text to find in the same app. Custom braille characters replace those with the same text in the same braille table. Custom voice commands replace those with the same phrase.
 
-After an import, SandFly lists what it left out: unknown commands, gestures, keys and settings, entries without a name, and regular expressions it refuses.
+After an import, Access Tech Screen Reader lists what it left out: unknown commands, gestures, keys and settings, entries without a name, and regular expressions it refuses.
 
 Back up and restore > Export file format reference writes this document followed by the gestures, commands and settings of the phone, with the value each setting has now. Give that file to an AI chat together with a description of the items to write.
 
 ## The file
 
-An item file is a JSON object. `format` is `"sandfly-items"` and `version` is `1`. Each kind of item is a list under its own name. A file can hold any of the lists, in any order. A file uploaded to the SandFly directory can also have a `description` text, which the directory shows; importing ignores it.
+An item file is a JSON object. `format` is `"sandfly-items"` and `version` is `1`. Each kind of item is a list under its own name. A file can hold any of the lists, in any order. A file uploaded to the Access Tech Screen Reader directory can also have a `description` text, which the directory shows; importing ignores it.
 
 ```json
 {
