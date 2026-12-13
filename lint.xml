@@ -50,5 +50,16 @@
         <!-- Problem reports go by email now, so these two are new and untranslated. -->
         <ignore regexp="problem_report_mail_opened" />
         <ignore regexp="problem_report_no_mail_app" />
+        <!-- The licences screen is new, so its strings are untranslated. -->
+        <ignore regexp="title_pref_licences" />
+        <ignore regexp="title_licence_apache" />
+        <ignore regexp="summary_licence_apache" />
+        <ignore regexp="title_licence_attribution" />
+        <ignore regexp="summary_licence_attribution" />
+        <ignore regexp="title_licence_luajava" />
+        <ignore regexp="title_licence_word_lists" />
+        <ignore regexp="title_licence_emoji_names" />
+        <ignore regexp="title_licence_libkuraji" />
+        <ignore regexp="licence_unavailable" />
     </issue>
 </lint>

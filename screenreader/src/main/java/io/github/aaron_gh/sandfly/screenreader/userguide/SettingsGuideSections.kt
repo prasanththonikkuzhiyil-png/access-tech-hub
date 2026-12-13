@@ -223,6 +223,7 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.preference.base.UpdatesFragment" to "updates",
       "$SANDFLY.preference.base.ShizukuRootFragment" to "updates-shizuku",
       // Help and feedback.
+      "$SANDFLY.preference.base.LicencesFragment" to "help-licences",
       "$SANDFLY.preference.base.HelpFragment" to "help",
       "$SANDFLY.preference.base.TutorialAndHelpFragment" to "help-tutorial",
       "$SANDFLY.report.ProblemReportFragment" to "help-feedback-send",

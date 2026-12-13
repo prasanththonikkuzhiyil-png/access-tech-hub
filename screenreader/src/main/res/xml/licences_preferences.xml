@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="licence_apache"
+      android:persistent="false"
+      android:summary="@string/summary_licence_apache"
+      android:title="@string/title_licence_apache" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="licence_attribution"
+      android:persistent="false"
+      android:summary="@string/summary_licence_attribution"
+      android:title="@string/title_licence_attribution" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="licence_luajava"
+      android:persistent="false"
+      android:title="@string/title_licence_luajava" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="licence_word_lists"
+      android:persistent="false"
+      android:title="@string/title_licence_word_lists" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="licence_emoji_names"
+      android:persistent="false"
+      android:title="@string/title_licence_emoji_names" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="licence_libkuraji"
+      android:persistent="false"
+      android:title="@string/title_licence_libkuraji" />
+</PreferenceScreen>

@@ -1,0 +1,20 @@
+Access Tech Screen Reader is a modified version of SandFly.
+
+SandFly
+Copyright 2026 SandFly contributors
+https://github.com/aaron-gh/SandFly
+Licensed under the Apache License, Version 2.0.
+
+Backtalk
+Copyright 2026 Backtalk contributors
+https://github.com/trypsynth/backtalk
+Licensed under the Apache License, Version 2.0. SandFly is a fork of Backtalk.
+
+TalkBack
+Copyright Google LLC
+https://github.com/google/talkback
+Licensed under the Apache License, Version 2.0. Backtalk is a fork of TalkBack.
+
+Access Tech Screen Reader is not affiliated with Google, with Backtalk or with
+SandFly. Its changes are listed in NOTICE in its repository, at
+https://github.com/prasanththonikkuzhiyil-png/access-tech-hub

@@ -10,6 +10,7 @@
 - **Send feedback**: problem reports and suggestions to the Access Tech Screen Reader developer, which your email app sends. See [](#help-feedback).
 - **Version history**: the release notes of every Access Tech Screen Reader release. See [](#help-version-history).
 - **Privacy policy**: the Access Tech Screen Reader privacy policy. See [](#help-version-history).
+- **Licences and credits**: the licence of Access Tech Screen Reader, the projects it was built from, and the libraries it ships with. See [](#help-licences).
 
 The settings for developers and for finding problems are in **Developer settings**. See [](#help-developer).
 
@@ -76,6 +77,16 @@ The **Report AI response** command opens a new report with the last text that an
 ### Version history and privacy policy {#help-version-history}
 
 **Version history** opens the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) in the browser. It has the release notes of each release. **Privacy policy** opens the [Access Tech Screen Reader privacy policy](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md). On a watch without a browser, Access Tech Screen Reader shows the address instead.
+
+### Licences and credits {#help-licences}
+
+**Help & feedback** > **Licences and credits** has:
+
+- **Apache License 2.0**: the licence of Access Tech Screen Reader and of the projects it was built from.
+- **Attribution**: SandFly, Backtalk and TalkBack, with the copyright of each and the address of each project.
+- **LuaJava**, **Word lists**, **Emoji names** and **libkuraji**: the licences of the libraries that ship with Access Tech Screen Reader.
+
+Choose one to read its text. Each opens in a dialog that Access Tech Screen Reader reads from the top, and the text can be selected and copied. The texts are in the app, so they are read without a connection. The same files are in the app's repository, and the Apache License 2.0 is in the LICENSE file of each release.
 
 ### Developer settings {#help-developer}
 
