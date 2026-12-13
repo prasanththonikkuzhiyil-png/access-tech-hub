@@ -1,4 +1,4 @@
-# Modified for Access Tech Screen Reader: see NOTICE.
+// Modified for Access Tech Screen Reader: see NOTICE.
 // For building the open-source release of TalkBack.
 
 plugins {

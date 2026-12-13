@@ -1,4 +1,4 @@
-# Modified for Access Tech Screen Reader: see NOTICE.
+// Modified for Access Tech Screen Reader: see NOTICE.
 ext { talkbackVersionName = "TfPu_release_16_2" }
 
 // Access Tech Screen Reader's version. Every build reports it exactly, with no suffix: the build
