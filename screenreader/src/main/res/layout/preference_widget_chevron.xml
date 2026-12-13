@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The arrow that says a row opens a screen of its own. The screen reader skips it: the row
+     itself says that it opens something, and the arrow would be one more thing to pass. -->
+<ImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:contentDescription="@null"
+    android:focusable="false"
+    android:importantForAccessibility="no"
+    android:paddingStart="8dp"
+    android:paddingEnd="0dp"
+    android:src="@drawable/quantum_ic_chevron_right_vd_theme_24" />

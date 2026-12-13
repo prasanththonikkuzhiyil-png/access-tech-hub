@@ -28,6 +28,9 @@
   <style name="SandFlySettings" parent="Theme.MaterialComponents.Light.Bridge">
     <item name="colorAccent">@color/colorAccent</item>
     <item name="alertDialogTheme">@style/SettingsAlertDialog</item>
+    <!-- The height of a settings row, which is the height a finger can hit. A row with a long
+         title or a summary is taller than this, and is never shorter. -->
+    <item name="android:listPreferredItemHeightSmall">48dp</item>
   </style>
 
   <!-- Settings dialogs shrink above the keyboard, so their buttons stay on screen with a long text

@@ -19,7 +19,9 @@ package io.github.aaron_gh.sandfly.screenreader.userguide
 import android.app.Activity
 import android.content.Context
 import android.content.Intent
+import android.graphics.drawable.Drawable
 import android.os.Bundle
+import androidx.appcompat.content.res.AppCompatResources
 import androidx.fragment.app.Fragment
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.commands.AppGesturesFragment
@@ -250,4 +252,8 @@ object SettingsGuideSections : SettingsHelp.Provider {
   }
 
   override fun title(context: Context): CharSequence = context.getString(R.string.title_pref_help)
+
+  /** The question mark of the Help action. */
+  override fun helpIcon(context: Context): Drawable? =
+    AppCompatResources.getDrawable(context, R.drawable.ic_help_center_24dp)
 }

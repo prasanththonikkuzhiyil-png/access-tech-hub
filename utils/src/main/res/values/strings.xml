@@ -236,4 +236,6 @@
     <!-- Label for color purple.[CHAR_LIMIT=40] -->
     <string name="color_purple">purple</string>
 
+  <!-- The Help action of a settings screen, read with the name of the screen. [CHAR LIMIT=60] -->
+  <string name="help_for_screen">Help for %1$s</string>
 </resources>

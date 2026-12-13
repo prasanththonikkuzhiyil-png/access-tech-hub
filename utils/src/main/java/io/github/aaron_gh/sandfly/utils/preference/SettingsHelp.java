@@ -18,6 +18,7 @@ package io.github.aaron_gh.sandfly.utils.preference;
 import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
+import android.graphics.drawable.Drawable;
 import androidx.fragment.app.Fragment;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
@@ -37,6 +38,9 @@ public final class SettingsHelp {
 
     /** Returns the title of the action. */
     CharSequence title(Context context);
+
+    /** Returns the icon of the action, a question mark, or null for the title alone. */
+    @Nullable Drawable helpIcon(Context context);
   }
 
   private static volatile @Nullable Provider provider;

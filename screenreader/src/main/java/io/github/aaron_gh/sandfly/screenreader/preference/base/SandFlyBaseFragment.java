@@ -24,10 +24,13 @@ import androidx.annotation.NonNull;
 import androidx.annotation.StringRes;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentFactory;
+import androidx.preference.DropDownPreference;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
+import androidx.preference.SeekBarPreference;
+import androidx.preference.TwoStatePreference;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.preference.SandFlyPreferenceFilter;
@@ -183,7 +186,42 @@ public abstract class SandFlyBaseFragment extends BasePreferencesFragment
   @Override
   public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {
     super.onViewCreated(view, savedInstanceState);
+    showChevronsOnRowsThatOpenScreens(getPreferenceScreen());
     SettingsSearch.showFound(this);
+  }
+
+  /**
+   * Gives every row that opens a screen of its own the arrow that says so, and leaves the rows with
+   * a control of their own alone. The arrow is not read out: the row already says it opens.
+   */
+  private static void showChevronsOnRowsThatOpenScreens(@Nullable PreferenceGroup group) {
+    if (group == null) {
+      return;
+    }
+    for (int i = 0; i < group.getPreferenceCount(); i++) {
+      Preference preference = group.getPreference(i);
+      if (opensAScreen(preference) && !hasItsOwnControl(preference)) {
+        preference.setWidgetLayoutResource(R.layout.preference_widget_chevron);
+      }
+      if (preference instanceof PreferenceGroup) {
+        showChevronsOnRowsThatOpenScreens((PreferenceGroup) preference);
+      }
+    }
+  }
+
+  /** Whether the row opens a screen of its own: a settings screen, a folder or an activity. */
+  private static boolean opensAScreen(Preference preference) {
+    if (preference.getFragment() != null || preference.getIntent() != null) {
+      return true;
+    }
+    return preference instanceof PreferenceScreen && preference.getPreferenceCount() > 0;
+  }
+
+  /** Whether the row shows a control of its own, such as a switch, in place of an arrow. */
+  private static boolean hasItsOwnControl(Preference preference) {
+    return preference instanceof TwoStatePreference
+        || preference instanceof SeekBarPreference
+        || preference instanceof DropDownPreference;
   }
 
   @Override

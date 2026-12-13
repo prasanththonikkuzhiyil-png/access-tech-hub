@@ -16,10 +16,13 @@
 package io.github.aaron_gh.sandfly.utils.preference;
 
 import android.app.ActionBar;
+import android.content.Context;
+import android.graphics.drawable.ColorDrawable;
 import android.os.Bundle;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.annotation.NonNull;
+import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
@@ -28,6 +31,7 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceGroup;
 import io.github.aaron_gh.sandfly.utils.PreferenceSettingsUtils;
+import io.github.aaron_gh.sandfly.utils.R;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
 /** Fragment that holds the preference user interface controls. */
@@ -89,6 +93,17 @@ public abstract class BasePreferencesFragment extends PreferenceFragmentCompat {
     super.onViewCreated(view, savedInstanceState);
     allowTitlesToWrap(getPreferenceScreen());
     keepLastRowAboveNavigationBar();
+    showDividerBetweenRows();
+  }
+
+  /** Draws a thin line between the rows, the same on every screen and on every device. */
+  private void showDividerBetweenRows() {
+    Context context = getContext();
+    if (context == null) {
+      return;
+    }
+    setDivider(new ColorDrawable(ContextCompat.getColor(context, R.color.google_grey300)));
+    setDividerHeight(Math.max(1, Math.round(context.getResources().getDisplayMetrics().density)));
   }
 
   /**

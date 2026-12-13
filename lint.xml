@@ -75,5 +75,7 @@
         <ignore regexp="title_pref_category_ai_descriptions_and_translation" />
         <ignore regexp="title_pref_category_automation_and_profiles" />
         <ignore regexp="title_pref_category_system_backup_and_updates" />
+        <!-- The Help action's name is new, so it is untranslated. -->
+        <ignore regexp="help_for_screen" />
     </issue>
 </lint>
