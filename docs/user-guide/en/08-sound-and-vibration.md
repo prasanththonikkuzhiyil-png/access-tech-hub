@@ -222,7 +222,7 @@ A theme file is a ZIP file with a `theme.json` file and the sound files, in the 
 - `theme.json` can set the name, author, description, license and website of the theme, its control sound settings, sounds set to no sound, and vibrations. A vibration can have up to three forms, for the three vibration types.
 - License and readme files, such as `LICENSE.txt` or `README.md`, are kept with the theme. Other files are left out.
 
-For the complete file format, with every sound and vibration name, see [Sound themes](https://github.com/aaron-gh/SandFly/blob/master/themes.md).
+For the complete file format, with every sound and vibration name, see [Sound themes](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/themes.md).
 
 ### Control sounds and vibrations {#sound-control-sounds}
 

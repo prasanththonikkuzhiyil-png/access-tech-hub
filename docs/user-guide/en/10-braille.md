@@ -382,7 +382,7 @@ Access Tech Screen Reader lends the display to an app only after you allow it. T
 
 Access Tech Screen Reader takes the display back when the app gives it back or stops, and while the device is locked.
 
-For developers, the API is described in [Using the braille display from another app](https://github.com/aaron-gh/SandFly/blob/master/docs/braille-display-access-api.md).
+For developers, the API is described in [Using the braille display from another app](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/braille-display-access-api.md).
 
 ### Braille dictionary and symbol dictionary {#braille-dictionaries}
 
