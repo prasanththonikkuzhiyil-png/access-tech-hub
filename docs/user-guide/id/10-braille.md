@@ -1,8 +1,8 @@
 ## Braille {#braille}
 
-SandFly menyediakan tiga fitur braille. Keyboard braille di layar untuk mengetik dalam braille enam titik atau delapan titik. Perintah braille untuk menjalankan perintah SandFly dengan mengetik sel braille di layar. Dukungan penampil braille refreshable yang terhubung melalui Bluetooth atau USB, atau yang disediakan aplikasi lain.
+Access Tech Screen Reader menyediakan tiga fitur braille. Keyboard braille di layar untuk mengetik dalam braille enam titik atau delapan titik. Perintah braille untuk menjalankan perintah Access Tech Screen Reader dengan mengetik sel braille di layar. Dukungan penampil braille refreshable yang terhubung melalui Bluetooth atau USB, atau yang disediakan aplikasi lain.
 
-Untuk membuka setelan braille, buka **Braille** di setelan SandFly. Layar ini berisi:
+Untuk membuka setelan braille, buka **Braille** di setelan Access Tech Screen Reader. Layar ini berisi:
 
 - **Penampil braille**: lihat [](#braille-displays).
 - **Keyboard braille**: lihat [](#braille-keyboard). Jika perangkat tidak dapat melacak lima jari atau lebih secara bersamaan, item ini tidak tersedia, dengan ringkasan "Perangkat Anda tidak mendukung keyboard braille".
@@ -13,13 +13,13 @@ Gema keyboard untuk keyboard braille dan penampil braille diatur di **Mengetik**
 
 ### Keyboard braille {#braille-keyboard}
 
-Keyboard braille adalah metode input bernama **Keyboard braille SandFly**. Keyboard ini memenuhi layar dengan enam atau delapan titik. Anda mengetik sel braille dengan menyentuh titik-titiknya secara bersamaan. Untuk menambahkan spasi, menghapus, memindahkan kursor, dan lainnya, Anda menggeser.
+Keyboard braille adalah metode input bernama **Keyboard braille Access Tech Screen Reader**. Keyboard ini memenuhi layar dengan enam atau delapan titik. Anda mengetik sel braille dengan menyentuh titik-titiknya secara bersamaan. Untuk menambahkan spasi, menghapus, memindahkan kursor, dan lainnya, Anda menggeser.
 
 #### Menyiapkan keyboard braille {#braille-keyboard-set-up}
 
 1. Buka **Braille** > **Keyboard braille** > **Siapkan keyboard braille**.
-2. Di Android 13 dan yang lebih baru, pilih **Aktifkan**. Di versi sebelumnya, pilih **Setelan**, lalu aktifkan **Keyboard braille SandFly** di setelan keyboard Android.
-3. Buka kolom teks. Di keyboard, pilih tombol untuk mengganti keyboard, biasanya di pojok kanan bawah, lalu pilih **Keyboard braille SandFly**.
+2. Di Android 13 dan yang lebih baru, pilih **Aktifkan**. Di versi sebelumnya, pilih **Setelan**, lalu aktifkan **Keyboard braille Access Tech Screen Reader** di setelan keyboard Android.
+3. Buka kolom teks. Di keyboard, pilih tombol untuk mengganti keyboard, biasanya di pojok kanan bawah, lalu pilih **Keyboard braille Access Tech Screen Reader**.
 
 Setelah keyboard diaktifkan, item pertama berubah menjadi **Cara menggunakan keyboard braille**. Item ini menjelaskan langkah 3.
 
@@ -31,7 +31,7 @@ Saat keyboard pertama kali dibuka, sebuah tutorial akan dimulai. Untuk membuka k
 
 Anda dapat mengetik dengan lima cara, yang diatur di **Braille** > **Keyboard braille** > **Tata letak**:
 
-- **Sesuaikan dengan cara Anda memegang perangkat**: SandFly menggunakan mode layar jauh saat Anda memegang perangkat dengan layar menghadap menjauh dari Anda, dan mode di atas meja saat perangkat diletakkan rata. Ini adalah default di ponsel.
+- **Sesuaikan dengan cara Anda memegang perangkat**: Access Tech Screen Reader menggunakan mode layar jauh saat Anda memegang perangkat dengan layar menghadap menjauh dari Anda, dan mode di atas meja saat perangkat diletakkan rata. Ini adalah default di ponsel.
 - **Mode layar membelakangi**: pegang perangkat dengan layar menghadap menjauh dari Anda, lalu ketik dengan jari kedua tangan di tepi belakang.
 - **Mode di atas meja**: letakkan perangkat rata di atas meja di depan Anda. Ini adalah default di tablet.
 - **Mode reglet dan stilus**: pegang perangkat tegak dengan layar menghadap Anda, atau letakkan rata. Titik-titik berada dalam dua kolom di layar: 4, 5, dan 6 di kiri serta 1, 2, dan 3 di kanan, dari atas ke bawah, seperti sel ditulis dengan reglet dan stilus. Dengan braille delapan titik, titik 8 berada di bawah titik 6 dan titik 7 di bawah titik 3.
@@ -39,15 +39,15 @@ Anda dapat mengetik dengan lima cara, yang diatur di **Braille** > **Keyboard br
 
 Dalam kedua mode reglet dan stilus, titik tetap di tempat yang digambar pada layar sebagaimana ditampilkan: titik tidak berputar mengikuti perangkat, kalibrasi dan pelacakan titik tidak memindahkannya, dan geseran mengikuti arah yang terlihat di layar. Sel dibangun satu titik demi satu titik, dan keyboard menggunakan gerakan satu tangan; lihat [](#braille-keyboard-type).
 
-SandFly menjaga titik tetap berada di bawah jari Anda bagaimanapun Anda memegang perangkat, baik putar otomatis aktif maupun nonaktif. Lihat [](#braille-keyboard-orientation).
+Access Tech Screen Reader menjaga titik tetap berada di bawah jari Anda bagaimanapun Anda memegang perangkat, baik putar otomatis aktif maupun nonaktif. Lihat [](#braille-keyboard-orientation).
 
 #### Mengetik braille {#braille-keyboard-type}
 
-Sentuh titik-titik dari sebuah sel secara bersamaan, lalu angkat jari Anda. SandFly mengetikkan karakter tersebut dan membacakannya, sesuai setelan di **Mengetik** > **Gema keyboard** > **Keyboard braille**.
+Sentuh titik-titik dari sebuah sel secara bersamaan, lalu angkat jari Anda. Access Tech Screen Reader mengetikkan karakter tersebut dan membacakannya, sesuai setelan di **Mengetik** > **Gema keyboard** > **Keyboard braille**.
 
 Saat **Braille** > **Keyboard braille** > **Sertakan semua titik yang ditekan** aktif, setiap titik yang Anda sentuh menjadi bagian dari sel, meskipun Anda mengangkatnya sebelum menyentuh titik lainnya. Setelan ini aktif secara default.
 
-Saat **Braille** > **Keyboard braille** > **Bentuk sel satu titik demi satu titik** aktif, sentuhan menambahkan titiknya ke sel alih-alih mengetiknya, dan SandFly mengucapkan titik-titiknya, seperti "titik 1 4". Menyentuh titik lagi akan menghapusnya. Geser ke kanan, gerakan spasi default, untuk mengetik sel; tanpa titik, gerakan ini mengetik spasi. Geser ke kiri, gerakan hapus default, untuk mengosongkan sel; SandFly mengucapkan "Tidak ada titik". Gerakan lain mengetik sel terlebih dahulu sebelum menjalankan tindakannya. Setelan ini nonaktif secara default. Dengan mode reglet dan stilus, sel selalu dibangun dengan cara ini.
+Saat **Braille** > **Keyboard braille** > **Bentuk sel satu titik demi satu titik** aktif, sentuhan menambahkan titiknya ke sel alih-alih mengetiknya, dan Access Tech Screen Reader mengucapkan titik-titiknya, seperti "titik 1 4". Menyentuh titik lagi akan menghapusnya. Geser ke kanan, gerakan spasi default, untuk mengetik sel; tanpa titik, gerakan ini mengetik spasi. Geser ke kiri, gerakan hapus default, untuk mengosongkan sel; Access Tech Screen Reader mengucapkan "Tidak ada titik". Gerakan lain mengetik sel terlebih dahulu sebelum menjalankan tindakannya. Setelan ini nonaktif secara default. Dengan mode reglet dan stilus, sel selalu dibangun dengan cara ini.
 
 Dengan mode reglet dan stilus, atau **Bentuk sel satu titik demi satu titik** aktif, keyboard menggunakan **Braille** > **Keyboard braille** > **Gerakan satu tangan** sebagai pengganti gerakan lainnya, karena hanya satu tangan yang berada di layar. Gerakan ini dimulai dari geseran default satu, dua, dan tiga jari. Geseran empat jari ke atas, bawah, kanan, dan kiri beralih ke tabel braille berikutnya, beralih ke mode braille berikutnya, memulai atau menghentikan dikte, dan menelusuri emoji. Tindakan lain dari gerakan dengan titik yang ditahan, seperti berpindah per kata atau baris, memilih, memotong, menyalin, dan menempel, tidak ditetapkan: tetapkan di layar **Gerakan satu tangan**, yang menerima geseran hingga empat jari.
 
@@ -82,7 +82,7 @@ Geser ke atas dengan tiga jari membuka **Opsi keyboard braille**: **Beralih ke b
 
 Di kolom yang tidak punya tindakan sendiri atau yang tindakannya mengirim, seperti kolom pesan di Telegram, WhatsApp, dan Messages, Kirim teks menekan tombol kirim di sebelah kolom. Jika **Biarkan keyboard tetap terbuka setelah mengirim** aktif, keyboard braille tetap terbuka untuk pesan berikutnya. Di kolom lain, atau jika tidak ada tombol kirim, Kirim teks menjalankan tindakan kolom, seperti telusuri atau berikutnya, atau menekan Enter, lalu menyembunyikan keyboard braille agar fokus dapat berpindah.
 
-Jika Anda menggeser ke kontrol lain sebelum keyboard braille terbuka, SandFly mengembalikan fokus ke kolom teks sebelum menjalankan setiap perintah. Dengan begitu, gerakan kursor dan pengeditan tetap berlaku di kolom teks.
+Jika Anda menggeser ke kontrol lain sebelum keyboard braille terbuka, Access Tech Screen Reader mengembalikan fokus ke kolom teks sebelum menjalankan setiap perintah. Dengan begitu, gerakan kursor dan pengeditan tetap berlaku di kolom teks.
 
 #### Mengubah gerakan keyboard braille {#braille-keyboard-gestures}
 
@@ -92,11 +92,11 @@ Jika Anda menggeser ke kontrol lain sebelum keyboard braille terbuka, SandFly me
 4. Untuk **Ubah gerakan**, keyboard braille akan terbuka. Lakukan gerakan baru, lalu lakukan lagi untuk mengonfirmasi. Untuk membatalkan, geser ke bawah dengan dua jari.
 5. Sebuah dialog juga menawarkan gerakan yang dicerminkan untuk tindakan tersebut. Pilih **Gunakan gerakan yang dicerminkan** atau **Lewati**.
 
-Jika gerakan itu sudah menjalankan tindakan lain, SandFly mengumumkan tindakan tersebut. Lakukan gerakan itu lagi untuk menggantinya. **Reset semua gerakan** mengembalikan semua tindakan ke gerakan defaultnya.
+Jika gerakan itu sudah menjalankan tindakan lain, Access Tech Screen Reader mengumumkan tindakan tersebut. Lakukan gerakan itu lagi untuk menggantinya. **Reset semua gerakan** mengembalikan semua tindakan ke gerakan defaultnya.
 
 #### Memperbarui posisi titik {#braille-keyboard-dot-positions}
 
-SandFly menempatkan titik di tempat jari Anda mendarat saat Anda memperbarui posisi titik. Posisi disimpan untuk setiap tata letak.
+Access Tech Screen Reader menempatkan titik di tempat jari Anda mendarat saat Anda memperbarui posisi titik. Posisi disimpan untuk setiap tata letak.
 
 - Tahan enam jari di layar (delapan jari untuk braille delapan titik) selama 2 detik.
 - Atau pilih **Perbarui posisi titik** di **Opsi keyboard braille**, lalu ikuti langkah untuk masing-masing tangan.
@@ -110,33 +110,33 @@ Saat **Braille** > **Keyboard braille** > **Perbarui posisi titik saat mengetik*
 
 #### Titik yang mengikuti cara Anda memegang perangkat {#braille-keyboard-orientation}
 
-Selama layar menyala, SandFly terus mencatat posisi terakhir Anda saat mengangkat perangkat, seperti cara kerja putar otomatis.
+Selama layar menyala, Access Tech Screen Reader terus mencatat posisi terakhir Anda saat mengangkat perangkat, seperti cara kerja putar otomatis.
 
 - Dalam mode layar jauh, titik mengikuti cara Anda memegang perangkat.
 - Dalam mode di atas meja, saat Anda meletakkan perangkat rata, titik tetap mengikuti arah perangkat saat terakhir diangkat, bahkan jika itu terjadi sebelum keyboard dibuka. Jika Anda memutar perangkat di atas meja, titik ikut berputar.
-- Di ponsel, titik berputar saat port pengisian daya berpindah ke sisi lain Anda. Setelah seperempat putaran di antaranya, SandFly mengumumkan "Port pengisian daya mengarah ke Anda" atau "Port pengisian daya menjauh dari Anda".
+- Di ponsel, titik berputar saat port pengisian daya berpindah ke sisi lain Anda. Setelah seperempat putaran di antaranya, Access Tech Screen Reader mengumumkan "Port pengisian daya mengarah ke Anda" atau "Port pengisian daya menjauh dari Anda".
 - Di tablet atau ponsel lipat yang dibuka, titik berputar per seperempat putaran, termasuk posisi terbalik.
 
-SandFly mengumumkan posisi port pengisian daya saat mode berubah dan setelah setiap putaran, seperti "Mode di atas meja, port pengisian daya di kiri".
+Access Tech Screen Reader mengumumkan posisi port pengisian daya saat mode berubah dan setelah setiap putaran, seperti "Mode di atas meja, port pengisian daya di kiri".
 
-Untuk mempertahankan arah titik seperti sekarang, tahan titik 4, 5, dan 6 lalu geser ke atas. SandFly mengumumkan "Orientasi dikunci". Lakukan hal yang sama lagi untuk membuka kunci. Ada kunci terpisah untuk setiap ukuran layar dan mode, sehingga Anda dapat mengunci ponsel lipat dengan satu arah saat dilipat dan arah lain saat dibuka.
+Untuk mempertahankan arah titik seperti sekarang, tahan titik 4, 5, dan 6 lalu geser ke atas. Access Tech Screen Reader mengumumkan "Orientasi dikunci". Lakukan hal yang sama lagi untuk membuka kunci. Ada kunci terpisah untuk setiap ukuran layar dan mode, sehingga Anda dapat mengunci ponsel lipat dengan satu arah saat dilipat dan arah lain saat dibuka.
 
-Saat Anda meletakkan ponsel rata setelah memegangnya, SandFly menganggap ponsel tadi menghadap Anda, kecuali Anda mengetik di atasnya dalam mode layar jauh. Tablet atau ponsel lipat terbuka yang dipegang potret dianggap menghadap Anda, sedangkan yang dipegang menyamping dianggap menghadap menjauh, seperti saat mengetik dalam mode layar jauh. Jika Anda memegang atau menyandarkan tablet menghadap Anda, nonaktifkan **Braille** > **Keyboard braille** > **Layar tablet yang diangkat membelakangi Anda**. Setelah itu, tablet yang diangkat dalam posisi apa pun menggunakan tata letak di atas meja yang menghadap Anda, dengan ibu jari di tepi bawah. Setelan ini aktif secara default, dan juga tersedia sebagai kontrol pembacaan di grup **Tampilan** pada **Kontrol pembacaan**.
+Saat Anda meletakkan ponsel rata setelah memegangnya, Access Tech Screen Reader menganggap ponsel tadi menghadap Anda, kecuali Anda mengetik di atasnya dalam mode layar jauh. Tablet atau ponsel lipat terbuka yang dipegang potret dianggap menghadap Anda, sedangkan yang dipegang menyamping dianggap menghadap menjauh, seperti saat mengetik dalam mode layar jauh. Jika Anda memegang atau menyandarkan tablet menghadap Anda, nonaktifkan **Braille** > **Keyboard braille** > **Layar tablet yang diangkat membelakangi Anda**. Setelah itu, tablet yang diangkat dalam posisi apa pun menggunakan tata letak di atas meja yang menghadap Anda, dengan ibu jari di tepi bawah. Setelan ini aktif secara default, dan juga tersedia sebagai kontrol pembacaan di grup **Tampilan** pada **Kontrol pembacaan**.
 
 Batasan:
 
-- Ponsel yang dibuka dalam posisi rata dan belum diangkat sejak layar menyala akan mengikuti rotasi layar. Jika putar otomatis nonaktif, SandFly menganggap port pengisian daya berada di kiri. Untuk memperbaikinya, putar ponsel di atas meja atau kunci orientasi.
+- Ponsel yang dibuka dalam posisi rata dan belum diangkat sejak layar menyala akan mengikuti rotasi layar. Jika putar otomatis nonaktif, Access Tech Screen Reader menganggap port pengisian daya berada di kiri. Untuk memperbaikinya, putar ponsel di atas meja atau kunci orientasi.
 - Ponsel yang diangkat dalam posisi layar jauh lalu diletakkan rata tanpa mengetik dianggap menghadap Anda. Untuk memperbaikinya, kunci orientasi.
 - Putaran di atas meja memerlukan sensor vektor rotasi game. Perangkat tanpa sensor ini tetap mengikuti cara perangkat diangkat.
-- Karena SandFly mencatat cara perangkat dipegang, akselerometer tetap aktif selama layar menyala.
+- Karena Access Tech Screen Reader mencatat cara perangkat dipegang, akselerometer tetap aktif selama layar menyala.
 
 #### Bahasa braille {#braille-keyboard-languages}
 
-- **Bahasa**: tabel braille yang dapat digunakan keyboard dan penampil braille. Pilih **Tambahkan bahasa** untuk menambahkan tabel baru. Braille Jepang memerlukan kamus sekitar 15 MB, yang diunduh SandFly saat Anda menambahkan bahasa tersebut. **Rumania** adalah braille 6 titik tidak singkat: titik 46 huruf kapital, titik 56 kata kapital, titik 3456 tanda angka, titik 2356 tanda kurung, dan tanda UEB untuk operator. **Braille Komputer 8 titik Bahasa Rumania** menggunakan satu sel 8 titik per karakter. **Indonesia** mengikuti standar braille Indonesia, dengan Tusing sebagai braille singkat: titik 6 huruf kapital, titik 3456 tanda angka, titik 2 pemisah ribuan, dan titik 46 koma desimal. **Tambahkan bahasa** > **Braille Unicode**, di akhir daftar, berisi **Braille Unicode** dan **Braille Unicode 8 titik**, yang mengetikkan setiap sel sebagai karakter braille Unicode-nya, seperti ⠞ untuk titik 2, 3, 4, dan 5. Spasi diketik sebagai sel braille kosong U+2800, yang diucapkan SandFly sebagai "sel braille kosong". Tabel ini hanya untuk mengetik dan tidak tersedia sebagai pilihan **Bahasa pembacaan pilihan** pada penampil braille.
+- **Bahasa**: tabel braille yang dapat digunakan keyboard dan penampil braille. Pilih **Tambahkan bahasa** untuk menambahkan tabel baru. Braille Jepang memerlukan kamus sekitar 15 MB, yang diunduh Access Tech Screen Reader saat Anda menambahkan bahasa tersebut. **Rumania** adalah braille 6 titik tidak singkat: titik 46 huruf kapital, titik 56 kata kapital, titik 3456 tanda angka, titik 2356 tanda kurung, dan tanda UEB untuk operator. **Braille Komputer 8 titik Bahasa Rumania** menggunakan satu sel 8 titik per karakter. **Indonesia** mengikuti standar braille Indonesia, dengan Tusing sebagai braille singkat: titik 6 huruf kapital, titik 3456 tanda angka, titik 2 pemisah ribuan, dan titik 46 koma desimal. **Tambahkan bahasa** > **Braille Unicode**, di akhir daftar, berisi **Braille Unicode** dan **Braille Unicode 8 titik**, yang mengetikkan setiap sel sebagai karakter braille Unicode-nya, seperti ⠞ untuk titik 2, 3, 4, dan 5. Spasi diketik sebagai sel braille kosong U+2800, yang diucapkan Access Tech Screen Reader sebagai "sel braille kosong". Tabel ini hanya untuk mengetik dan tidak tersedia sebagai pilihan **Bahasa pembacaan pilihan** pada penampil braille.
 - **Bahasa pengetikan pilihan**: tabel yang digunakan keyboard saat pertama dibuka.
 - **Tingkat braille pilihan**: **Braille singkat** atau **Braille tidak singkat**. Defaultnya adalah tidak singkat.
 
-Untuk beralih ke bahasa berikutnya saat mengetik, tahan titik 4, 5, dan 6 lalu geser ke bawah. SandFly mengaktifkan atau menonaktifkan braille singkat seperti saat terakhir Anda menggunakan bahasa itu, lalu mengumumkan bahasa dan tingkatnya. Jika Anda memiliki profil suara dalam bahasa tersebut, ucapan beralih ke profil pertama untuk bahasa itu. Jika tidak ada, ucapan kembali ke **Default SandFly**. Braille Unicode tetap menggunakan suara yang sedang dipakai. Lihat [](#speech).
+Untuk beralih ke bahasa berikutnya saat mengetik, tahan titik 4, 5, dan 6 lalu geser ke bawah. Access Tech Screen Reader mengaktifkan atau menonaktifkan braille singkat seperti saat terakhir Anda menggunakan bahasa itu, lalu mengumumkan bahasa dan tingkatnya. Jika Anda memiliki profil suara dalam bahasa tersebut, ucapan beralih ke profil pertama untuk bahasa itu. Jika tidak ada, ucapan kembali ke **Default Access Tech Screen Reader**. Braille Unicode tetap menggunakan suara yang sedang dipakai. Lihat [](#speech).
 
 #### Karakter braille kustom {#braille-keyboard-custom-characters}
 
@@ -152,7 +152,7 @@ Memasukkan karakter yang sama lagi untuk tabel yang sama akan menggantikan entri
 #### Menelusuri emoji {#braille-keyboard-emoji}
 
 1. Tahan titik 4, 5, dan 6 lalu geser ke kanan.
-2. Ketik kata-kata dari nama emoji dalam braille tidak singkat sesuai bahasa keyboard. SandFly membacakan setiap karakter, lalu emoji pertama yang namanya memuat semua kata tersebut, beserta jumlah kecocokannya. Karakter yang membuat tidak ada emoji yang cocok akan dibuang.
+2. Ketik kata-kata dari nama emoji dalam braille tidak singkat sesuai bahasa keyboard. Access Tech Screen Reader membacakan setiap karakter, lalu emoji pertama yang namanya memuat semua kata tersebut, beserta jumlah kecocokannya. Karakter yang membuat tidak ada emoji yang cocok akan dibuang.
 3. Geser ke bawah atau ke atas untuk emoji berikutnya atau sebelumnya. Geser ke kanan untuk spasi antarkata, dan ke kiri untuk menghapus.
 4. Geser ke kanan dengan dua jari untuk menyisipkan emoji. Pencarian tetap terbuka agar Anda dapat mencari emoji lain.
 
@@ -162,7 +162,7 @@ Gerakan lainnya akan menutup pencarian. Nama yang digunakan adalah nama Unicode 
 
 1. Tahan titik 4 lalu geser ke kanan. Bunyi lonceng diputar, dan perekaman dimulai.
 2. Bicaralah.
-3. Tahan titik 4 lalu geser ke kanan lagi. Bunyi lonceng kedua diputar, dan SandFly mengetik teksnya di posisi kursor, setelah braille yang sudah diketik.
+3. Tahan titik 4 lalu geser ke kanan lagi. Bunyi lonceng kedua diputar, dan Access Tech Screen Reader mengetik teksnya di posisi kursor, setelah braille yang sudah diketik.
 
 Keyboard braille tetap terbuka. Dikte memakai setelan di **Mengetik** > **Dikte**; lihat [](#typing-dictate). Untuk mengubah gerakannya, buka **Braille** > **Keyboard braille** > **Gerakan** > **Kontrol dasar** > **Dikte**.
 
@@ -176,11 +176,11 @@ Beberapa aplikasi menampilkan saran untuk teks yang Anda ketik, seperti kontak y
 | Tahan titik 5 dan 6, geser ke atas | Saran isi otomatis sebelumnya |
 | Tahan titik 5 dan 6, geser ke kanan | Pilih saran isi otomatis |
 
-Gerakan berikutnya dan sebelumnya membacakan sarannya. Di saran pertama atau terakhir, SandFly membacakannya lagi. **Pilih saran isi otomatis** mengetikkan braille yang sudah diketik ke kolom, mengetuk saran yang Anda tuju, atau saran pertama, lalu membacakannya. Jika tidak ada saran, SandFly mengucapkan "Tidak ada saran isi otomatis". Menahan titik 2 dan 3 bekerja dengan cara yang sama.
+Gerakan berikutnya dan sebelumnya membacakan sarannya. Di saran pertama atau terakhir, Access Tech Screen Reader membacakannya lagi. **Pilih saran isi otomatis** mengetikkan braille yang sudah diketik ke kolom, mengetuk saran yang Anda tuju, atau saran pertama, lalu membacakannya. Jika tidak ada saran, Access Tech Screen Reader mengucapkan "Tidak ada saran isi otomatis". Menahan titik 2 dan 3 bekerja dengan cara yang sama.
 
-Saat jumlah saran berubah selama Anda mengetik, SandFly mengucapkannya, seperti "3 saran isi otomatis". Untuk menonaktifkannya, nonaktifkan **Braille** > **Keyboard braille** > **Umumkan saran isi otomatis**. Aktif secara default.
+Saat jumlah saran berubah selama Anda mengetik, Access Tech Screen Reader mengucapkannya, seperti "3 saran isi otomatis". Untuk menonaktifkannya, nonaktifkan **Braille** > **Keyboard braille** > **Umumkan saran isi otomatis**. Aktif secara default.
 
-SandFly menganggap sebagai saran sebuah jendela pop-up di atas aplikasi, seperti daftar pilihan, atau jika tidak ada, daftar pertama setelah kolom teks di jendelanya. Hanya saran yang ada di layar yang dapat dijangkau; jumlah yang diucapkan dapat mencakup saran yang ada lebih ke bawah di daftar. Untuk mengubah gerakannya, buka **Braille** > **Keyboard braille** > **Gerakan** > **Kontrol dasar**.
+Access Tech Screen Reader menganggap sebagai saran sebuah jendela pop-up di atas aplikasi, seperti daftar pilihan, atau jika tidak ada, daftar pertama setelah kolom teks di jendelanya. Hanya saran yang ada di layar yang dapat dijangkau; jumlah yang diucapkan dapat mencakup saran yang ada lebih ke bawah di daftar. Untuk mengubah gerakannya, buka **Braille** > **Keyboard braille** > **Gerakan** > **Kontrol dasar**.
 
 #### Setelan keyboard braille lainnya {#braille-keyboard-settings}
 
@@ -188,19 +188,19 @@ Di **Braille** > **Keyboard braille**:
 
 - **Tukar titik kiri dan kanan**: titik 1, 2, dan 3 bertukar posisi dengan titik 4, 5, dan 6. Nonaktif secara default.
 - **Tukar titik atas dan bawah**: titik 1 bertukar posisi dengan titik 3, dan titik 4 dengan titik 6. Nonaktif secara default. Anda dapat mengaktifkan kedua penukaran ini sekaligus.
-- **Suara pengetikan**: memutar suara untuk setiap karakter, serta suara tersendiri untuk spasi, hapus, dan baris baru, dengan volume suara SandFly. Tema suara dapat menggantikannya. Nonaktif secara default. Lihat [](#sound).
+- **Suara pengetikan**: memutar suara untuk setiap karakter, serta suara tersendiri untuk spasi, hapus, dan baris baru, dengan volume suara Access Tech Screen Reader. Tema suara dapat menggantikannya. Nonaktif secara default. Lihat [](#sound).
 - **Ucapkan "Mengirim teks"**: mengumumkan "Mengirim teks" saat Anda mengirim teks dengan geser ke atas menggunakan dua jari. Aktif secara default.
 - **Biarkan keyboard tetap terbuka setelah mengirim**: keyboard braille tetap terbuka setelah Kirim teks menekan tombol kirim di sebelah kolom. Jika nonaktif, keyboard disembunyikan setiap kali Kirim teks dijalankan. Nonaktif secara default.
-- **Kembali ke keyboard sebelumnya**: saat Anda menyembunyikan keyboard braille dengan **Sembunyikan keyboard**, atau meninggalkan kolom teksnya, SandFly kembali ke keyboard yang Anda pakai sebelumnya. **Beralih ke keyboard berikutnya** juga kembali ke keyboard itu. Kirim teks, mematikan layar, dan memutar layar tidak mengganti keyboard. Buka lagi keyboard braille dengan **Ganti ke keyboard braille**. Setelan ini tidak berlaku saat penampil braille tersambung. Nonaktif secara default.
+- **Kembali ke keyboard sebelumnya**: saat Anda menyembunyikan keyboard braille dengan **Sembunyikan keyboard**, atau meninggalkan kolom teksnya, Access Tech Screen Reader kembali ke keyboard yang Anda pakai sebelumnya. **Beralih ke keyboard berikutnya** juga kembali ke keyboard itu. Kirim teks, mematikan layar, dan memutar layar tidak mengganti keyboard. Buka lagi keyboard braille dengan **Ganti ke keyboard braille**. Setelan ini tidak berlaku saat penampil braille tersambung. Nonaktif secara default.
 - **Awali kalimat dengan huruf kapital**: mengetikkan huruf pertama kalimat sebagai huruf kapital, di awal kolom, setelah baris baru, dan setelah titik, tanda tanya, atau tanda seru yang diikuti spasi. Setelan ini tidak mengubah kolom sandi, alamat email, alamat web, atau angka. Nonaktif secara default.
 
-Keyboard braille menggunakan efek getaran yang sama dengan bagian SandFly lainnya. Saat Anda mengirim teks, perangkat bergetar seperti saat menutup atau mengganti keyboard. Saat Anda menghapus di kolom kosong, perangkat bergetar lembut lalu memudar.
+Keyboard braille menggunakan efek getaran yang sama dengan bagian Access Tech Screen Reader lainnya. Saat Anda mengirim teks, perangkat bergetar seperti saat menutup atau mengganti keyboard. Saat Anda menghapus di kolom kosong, perangkat bergetar lembut lalu memudar.
 
 Saat keyboard braille ditampilkan, gerakan hanya menjalankan perintah yang tidak membuka jendela, seperti navigasi dan kontrol pembacaan. Dengan begitu, tidak ada jendela yang menutupi keyboard. Perintah braille tetap dapat terbuka di atas keyboard. Lihat [](#braille-commands).
 
 ### Perintah braille {#braille-commands}
 
-Perintah braille memungkinkan Anda menjalankan perintah SandFly dengan mengetik sel braille di layar, seperti pada keyboard braille. Dari perintah braille Anda juga dapat mencari aplikasi berdasarkan nama, menemukan teks di layar, dan beralih ke keyboard braille. Perintah braille memerlukan Android 11 atau yang lebih baru, dan tidak tersedia di jam tangan.
+Perintah braille memungkinkan Anda menjalankan perintah Access Tech Screen Reader dengan mengetik sel braille di layar, seperti pada keyboard braille. Dari perintah braille Anda juga dapat mencari aplikasi berdasarkan nama, menemukan teks di layar, dan beralih ke keyboard braille. Perintah braille memerlukan Android 11 atau yang lebih baru, dan tidak tersedia di jam tangan.
 
 #### Menggunakan perintah braille {#braille-commands-use}
 
@@ -209,9 +209,9 @@ Untuk menampilkan perintah braille, lakukan salah satu langkah berikut:
 - Jalankan perintah **Perintah braille**, di grup **Braille** pada **Perintah**. Perintah ini tidak memiliki gerakan secara default. Lihat [](#commands).
 - Pada keyboard braille, tahan titik 4, 5, dan 6 lalu geser ke kiri.
 
-Bunyi lonceng diputar, lalu SandFly mengumumkan "Perintah braille" beserta nama profil perintah braille yang sedang digunakan. Titik-titik menutupi layar, ditata seperti di keyboard braille. Ketik satu sel untuk menjalankan perintahnya. Untuk sel tanpa perintah, SandFly mengumumkan "Tidak ada perintah untuk" diikuti titik-titiknya.
+Bunyi lonceng diputar, lalu Access Tech Screen Reader mengumumkan "Perintah braille" beserta nama profil perintah braille yang sedang digunakan. Titik-titik menutupi layar, ditata seperti di keyboard braille. Ketik satu sel untuk menjalankan perintahnya. Untuk sel tanpa perintah, Access Tech Screen Reader mengumumkan "Tidak ada perintah untuk" diikuti titik-titiknya.
 
-Perintah braille tetap terbuka setelah setiap perintah, hingga Anda menggeser ke bawah dengan dua jari atau layar mati. Perintah yang membuka menu atau dialog SandFly akan menutup perintah braille. Perintah braille tidak tampil di atas layar kunci.
+Perintah braille tetap terbuka setelah setiap perintah, hingga Anda menggeser ke bawah dengan dua jari atau layar mati. Perintah yang membuka menu atau dialog Access Tech Screen Reader akan menutup perintah braille. Perintah braille tidak tampil di atas layar kunci.
 
 Tahan titik 4, 5, dan 6 lalu geser ke kiri untuk beralih ke mode berikutnya. Urutannya dari perintah braille ke pencarian aplikasi, lalu ke keyboard braille jika kolom teks sedang diedit. Jika tidak ada kolom teks yang diedit, Anda kembali ke perintah braille. Saat Anda membuka kolom teks dari perintah braille, keyboard braille akan terbuka, dan perintah braille tampil lagi saat keyboard braille ditutup.
 
@@ -235,11 +235,11 @@ Sel defaultnya adalah:
 | Titik 1 2 3 4 5 | **Setelan Cepat** |
 | Titik 2 3 4 5 | **Fokus pada item pertama di layar** |
 | Titik 1 5 | **Fokus pada item terakhir di layar** |
-| Titik 1 3 4 | **Buka menu SandFly** |
+| Titik 1 3 4 | **Buka menu Access Tech Screen Reader** |
 
 #### Mencari aplikasi {#braille-commands-apps}
 
-Di pencarian aplikasi, ketik nama aplikasi dalam braille tidak singkat sesuai bahasa keyboard braille. SandFly mengumumkan aplikasi pertama yang namanya, atau salah satu kata dalam namanya, diawali huruf tersebut, seperti "Kalender, 1 dari 3". Sel yang tidak cocok dengan aplikasi mana pun akan dibuang, dan SandFly mengumumkan "Tidak ada aplikasi".
+Di pencarian aplikasi, ketik nama aplikasi dalam braille tidak singkat sesuai bahasa keyboard braille. Access Tech Screen Reader mengumumkan aplikasi pertama yang namanya, atau salah satu kata dalam namanya, diawali huruf tersebut, seperti "Kalender, 1 dari 3". Sel yang tidak cocok dengan aplikasi mana pun akan dibuang, dan Access Tech Screen Reader mengumumkan "Tidak ada aplikasi".
 
 - Geser ke bawah atau ke atas untuk aplikasi berikutnya atau sebelumnya.
 - Geser ke kiri untuk menghapus sel terakhir, dan geser ke kiri dengan dua jari untuk mengosongkan.
@@ -253,17 +253,17 @@ Pencarian aplikasi menutup setelah 15 detik tanpa sentuhan. Untuk membuka pencar
 
 **Temukan teks**, **Temukan teks berikutnya**, dan **Temukan teks sebelumnya** berada di grup **Braille** pada **Perintah**, dan memiliki sel braille secara default.
 
-1. Jalankan **Temukan teks**. SandFly mengumumkan "Ketik teks yang dicari".
+1. Jalankan **Temukan teks**. Access Tech Screen Reader mengumumkan "Ketik teks yang dicari".
 2. Ketik teks dalam braille tidak singkat. Geser ke kanan untuk spasi, geser ke kiri untuk menghapus, dan geser ke kiri dengan dua jari untuk mengosongkan. Tahan titik 4, 5, dan 6 lalu geser ke bawah untuk beralih ke bahasa keyboard braille berikutnya, yang mengosongkan teks yang sudah diketik.
 3. Geser ke atas atau ke kanan dengan dua jari. Fokus berpindah ke item berikutnya yang memuat teks tersebut.
 
-Saat mencapai bagian bawah layar, **Temukan teks** melanjutkan pencarian dari atas, dan SandFly mengumumkan "Kembali ke awal". **Temukan teks berikutnya** dan **Temukan teks sebelumnya** mencari teks yang sama lagi setelah atau sebelum item yang difokuskan, tanpa kembali ke awal. Jika belum ada teks yang ditemukan, keduanya memulai seperti **Temukan teks**. Geser ke bawah dengan dua jari untuk keluar tanpa mencari. SandFly menyimpan teks tersebut hingga perintah braille ditutup.
+Saat mencapai bagian bawah layar, **Temukan teks** melanjutkan pencarian dari atas, dan Access Tech Screen Reader mengumumkan "Kembali ke awal". **Temukan teks berikutnya** dan **Temukan teks sebelumnya** mencari teks yang sama lagi setelah atau sebelum item yang difokuskan, tanpa kembali ke awal. Jika belum ada teks yang ditemukan, keduanya memulai seperti **Temukan teks**. Geser ke bawah dengan dua jari untuk keluar tanpa mencari. Access Tech Screen Reader menyimpan teks tersebut hingga perintah braille ditutup.
 
 #### Mengubah sel {#braille-commands-cells}
 
 Buka **Braille** > **Perintah braille**. Layar menampilkan setiap sel beserta perintahnya, seperti "Titik 1 2 5: Layar utama".
 
-- Untuk menambahkan sel, pilih **Tambahkan perintah braille**, pilih grup dan perintahnya, lalu ketik selnya. SandFly menampilkan titik-titik tempat Anda mengetik sel itu.
+- Untuk menambahkan sel, pilih **Tambahkan perintah braille**, pilih grup dan perintahnya, lalu ketik selnya. Access Tech Screen Reader menampilkan titik-titik tempat Anda mengetik sel itu.
 - Untuk mengubah sel, pilih selnya, lalu pilih **Pilih perintah**, **Ubah sel braille**, atau **Hapus**.
 - Jika sel sudah menjalankan perintah lain, dialog menawarkan untuk memakai sel itu bagi perintah baru. Pilih **Ganti**.
 - **Reset ke default**, yang muncul setelah Anda mengubah sel, mengembalikan semua sel ke nilai defaultnya.
@@ -282,18 +282,18 @@ Perintah **Pilih profil perintah braille**, **Profil perintah braille berikutnya
 
 ### Penampil braille {#braille-displays}
 
-SandFly menampilkan teks di penampil braille refreshable dan menerima perintah serta ketikan dari tombol-tombolnya. SandFly mendukung penampil braille yang terhubung melalui Bluetooth atau USB, serta penampil braille yang disediakan oleh aplikasi lain.
+Access Tech Screen Reader menampilkan teks di penampil braille refreshable dan menerima perintah serta ketikan dari tombol-tombolnya. Access Tech Screen Reader mendukung penampil braille yang terhubung melalui Bluetooth atau USB, serta penampil braille yang disediakan oleh aplikasi lain.
 
 #### Menghubungkan penampil braille {#braille-displays-connect}
 
 1. Buka **Braille** > **Penampil braille**.
-2. Aktifkan **Gunakan penampil braille**. Jika SandFly memerlukan izin, seperti Perangkat di sekitar, atau Bluetooth nonaktif, spanduk di bagian atas menunjukkan langkah yang perlu dilakukan.
+2. Aktifkan **Gunakan penampil braille**. Jika Access Tech Screen Reader memerlukan izin, seperti Perangkat di sekitar, atau Bluetooth nonaktif, spanduk di bagian atas menunjukkan langkah yang perlu dilakukan.
 3. Aktifkan Bluetooth pada penampil braille, atau hubungkan dengan kabel USB.
 4. Di bawah **Perangkat**, pilih penampil braille, lalu pilih **Hubungkan**. Jika penampil braille tidak tercantum, pilih **Cari perangkat baru**.
 
 Penampil braille di daftar berstatus **Aktif** saat terhubung, **Disimpan, tersedia** atau **Tersedia** saat siap dihubungkan, atau **Disimpan** saat berada di luar jangkauan. Pilih penampil braille tersimpan untuk **Putuskan** atau **Lupakan**. Saat **Hubungkan otomatis** aktif, penampil braille tersimpan terhubung sendiri saat berada di dekat perangkat. Setelan ini aktif secara default.
 
-Di Android 15 dan yang lebih baru, SandFly juga terhubung ke penampil braille yang menggunakan standar braille HID melalui Bluetooth. Daftar menampilkan setiap perangkat Bluetooth yang menyediakan HID, sehingga perangkat HID lain, seperti keyboard, dapat ikut muncul. Saat menghubungkan, SandFly memeriksa apakah perangkat tersebut memang penampil braille.
+Di Android 15 dan yang lebih baru, Access Tech Screen Reader juga terhubung ke penampil braille yang menggunakan standar braille HID melalui Bluetooth. Daftar menampilkan setiap perangkat Bluetooth yang menyediakan HID, sehingga perangkat HID lain, seperti keyboard, dapat ikut muncul. Saat menghubungkan, Access Tech Screen Reader memeriksa apakah perangkat tersebut memang penampil braille.
 
 Penampil braille EuroBraille didukung, termasuk b.note, b.note 2, b.book, dan b.book 2, beserta keypad dan tombol navigasinya.
 
@@ -329,7 +329,7 @@ Perintah **Buka setelan penampil braille**, di grup **Braille** pada **Perintah*
 
 Jika tombol tersebut sudah menjalankan perintah lain, dialog menawarkan untuk memindahkannya ke perintah baru. Setelah dipindahkan, perintah lain itu tidak lagi memiliki tombol. **Reset** mengembalikan tombol default suatu perintah, dan **Reset semua tombol** melakukannya untuk semua perintah.
 
-**Perintah SandFly** mencantumkan perintah yang dijalankan gerakan, seperti **Buka menu SandFly**, **Notifikasi**, atau **Baca dari atas**, menurut grup, sehingga Anda dapat menetapkan tombol penampil braille untuk masing-masing perintah. Perintah tanpa tombol pada penampil braille yang terhubung tercantum dengan "Tidak ada tombol".
+**Perintah Access Tech Screen Reader** mencantumkan perintah yang dijalankan gerakan, seperti **Buka menu Access Tech Screen Reader**, **Notifikasi**, atau **Baca dari atas**, menurut grup, sehingga Anda dapat menetapkan tombol penampil braille untuk masing-masing perintah. Perintah tanpa tombol pada penampil braille yang terhubung tercantum dengan "Tidak ada tombol".
 
 Tombol geser (panning) dan tombol routing tidak dapat diubah, kecuali arah kiri dan kanan joystick kanan pada penampil braille EuroBraille. Tombol tanpa Spasi tetap mengetikkan titiknya di dalam kolom teks. Enter dan titik 8 saja membuat baris baru di kolom yang memiliki beberapa baris, seperti kolom pesan; di kolom lain, seperti kolom penelusuran, keduanya menekan Enter.
 
@@ -337,21 +337,21 @@ Pada penampil braille EuroBraille, Spasi dengan titik 2, 3, 5, atau 6, serta Bac
 
 #### Penampil dari aplikasi lain {#braille-displays-other-apps}
 
-Sebuah aplikasi dapat menyediakan penampil braille yang tidak dapat dihubungkan SandFly secara langsung, seperti tombol dan sel bawaan pada pencatat braille (braille notetaker). SandFly menggunakannya seperti penampil braille yang terhubung. Penampil braille yang hanya memiliki tombol tanpa sel juga dapat digunakan.
+Sebuah aplikasi dapat menyediakan penampil braille yang tidak dapat dihubungkan Access Tech Screen Reader secara langsung, seperti tombol dan sel bawaan pada pencatat braille (braille notetaker). Access Tech Screen Reader menggunakannya seperti penampil braille yang terhubung. Penampil braille yang hanya memiliki tombol tanpa sel juga dapat digunakan.
 
-SandFly hanya menggunakan penampil dari aplikasi setelah Anda mengizinkannya. Saat SandFly menemukan aplikasi semacam itu, muncul dialog "Izinkan" (aplikasi) "menjadi penampil braille untuk SandFly?", disertai peringatan bahwa aplikasi tersebut akan dapat membaca semua yang ditampilkan dalam braille dan mengontrol perangkat. Pilih **Izinkan** atau **Jangan izinkan**. **Braille** > **Penampil braille** > **Penampil dari aplikasi lain** mencantumkan aplikasi-aplikasi ini. Di sana Anda dapat mengizinkan atau berhenti mengizinkan setiap aplikasi. Saat SandFly menggunakan salah satunya, sebuah notifikasi menunjukkan aplikasi yang sedang dipakai.
+Access Tech Screen Reader hanya menggunakan penampil dari aplikasi setelah Anda mengizinkannya. Saat Access Tech Screen Reader menemukan aplikasi semacam itu, muncul dialog "Izinkan" (aplikasi) "menjadi penampil braille untuk Access Tech Screen Reader?", disertai peringatan bahwa aplikasi tersebut akan dapat membaca semua yang ditampilkan dalam braille dan mengontrol perangkat. Pilih **Izinkan** atau **Jangan izinkan**. **Braille** > **Penampil braille** > **Penampil dari aplikasi lain** mencantumkan aplikasi-aplikasi ini. Di sana Anda dapat mengizinkan atau berhenti mengizinkan setiap aplikasi. Saat Access Tech Screen Reader menggunakan salah satunya, sebuah notifikasi menunjukkan aplikasi yang sedang dipakai.
 
-Penampil braille yang terhubung melalui Bluetooth atau USB selalu diutamakan. SandFly menggunakan penampil dari aplikasi hanya saat tidak ada penampil braille lain yang terhubung.
+Penampil braille yang terhubung melalui Bluetooth atau USB selalu diutamakan. Access Tech Screen Reader menggunakan penampil dari aplikasi hanya saat tidak ada penampil braille lain yang terhubung.
 
 Untuk pengembang, API-nya dijelaskan di [](#api-braille-display).
 
 #### Aplikasi yang memakai penampil braille {#braille-display-for-apps}
 
-Sebuah aplikasi dapat memakai penampil braille yang terhubung dengan BRLTTY miliknya sendiri, seperti LinDeck, yang memberikan penampil ke pembaca layar desktop Linux-nya. Selama aplikasi itu memegang penampil, SandFly tidak memakainya, dan aplikasi menerima tombol penampil seperti BRLTTY di komputer, dengan pengaturan tombol dari pembaca layarnya sendiri.
+Sebuah aplikasi dapat memakai penampil braille yang terhubung dengan BRLTTY miliknya sendiri, seperti LinDeck, yang memberikan penampil ke pembaca layar desktop Linux-nya. Selama aplikasi itu memegang penampil, Access Tech Screen Reader tidak memakainya, dan aplikasi menerima tombol penampil seperti BRLTTY di komputer, dengan pengaturan tombol dari pembaca layarnya sendiri.
 
-SandFly meminjamkan penampil ke sebuah aplikasi hanya setelah Anda mengizinkannya. Saat sebuah aplikasi pertama kali meminta, SandFly menampilkan notifikasi "Izinkan" (aplikasi) "memakai penampil braille Anda?". Notifikasi ini membuka peringatan bahwa aplikasi akan menerima setiap tombol yang ditekan di penampil, termasuk apa yang Anda ketik. Pilih **Izinkan** atau **Jangan izinkan**. **Braille** > **Penampil braille** > **Aplikasi yang memakai penampil braille** mencantumkan aplikasi ini, untuk mengizinkan atau berhenti mengizinkan masing-masing.
+Access Tech Screen Reader meminjamkan penampil ke sebuah aplikasi hanya setelah Anda mengizinkannya. Saat sebuah aplikasi pertama kali meminta, Access Tech Screen Reader menampilkan notifikasi "Izinkan" (aplikasi) "memakai penampil braille Anda?". Notifikasi ini membuka peringatan bahwa aplikasi akan menerima setiap tombol yang ditekan di penampil, termasuk apa yang Anda ketik. Pilih **Izinkan** atau **Jangan izinkan**. **Braille** > **Penampil braille** > **Aplikasi yang memakai penampil braille** mencantumkan aplikasi ini, untuk mengizinkan atau berhenti mengizinkan masing-masing.
 
-SandFly mengambil kembali penampil saat aplikasi mengembalikannya atau berhenti, dan selama perangkat terkunci.
+Access Tech Screen Reader mengambil kembali penampil saat aplikasi mengembalikannya atau berhenti, dan selama perangkat terkunci.
 
 Untuk developer, API-nya dijelaskan di [Using the braille display from another app](https://github.com/aaron-gh/SandFly/blob/master/docs/braille-display-access-api.md).
 

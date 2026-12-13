@@ -1,10 +1,10 @@
-# Przejmowanie klawiszy od SandFly
+# Przejmowanie klawiszy od Access Tech Screen Reader
 
-Aplikacja może przejmować klawisze od SandFly: wszystkie albo tylko niektóre, gdy jest na pierwszym planie albo także wtedy, gdy na pierwszym planie jest inna aplikacja. SandFly zostawia przejęte klawisze Androidowi i nic z nimi nie robi, więc żadne polecenie SandFly się nie uruchamia i mowa nie milknie. Zasady można ustawić w manifeście dla danej aktywności i stanu, a także zmienić podczas działania.
+Aplikacja może przejmować klawisze od Access Tech Screen Reader: wszystkie albo tylko niektóre, gdy jest na pierwszym planie albo także wtedy, gdy na pierwszym planie jest inna aplikacja. Access Tech Screen Reader zostawia przejęte klawisze Androidowi i nic z nimi nie robi, więc żadne polecenie Access Tech Screen Reader się nie uruchamia i mowa nie milknie. Zasady można ustawić w manifeście dla danej aktywności i stanu, a także zmienić podczas działania.
 
 ## Dokąd trafiają klawisze {#where-the-keys-go}
 
-Android przekazuje każdy klawisz wszystkim usługom ułatwień dostępu, które filtrują klawisze, a jeśli żadna go nie obsłuży, oknu z fokusem wprowadzania. Przejęcie klawisza od SandFly oznacza, że SandFly go nie obsługuje. Wtedy:
+Android przekazuje każdy klawisz wszystkim usługom ułatwień dostępu, które filtrują klawisze, a jeśli żadna go nie obsłuży, oknu z fokusem wprowadzania. Przejęcie klawisza od Access Tech Screen Reader oznacza, że Access Tech Screen Reader go nie obsługuje. Wtedy:
 
 - Gdy aplikacja jest na pierwszym planie, klawisz trafia do jej okna z fokusem, chyba że obsłuży go inna usługa ułatwień dostępu.
 - Gdy aplikacja nie jest na pierwszym planie, klawisz trafia do aplikacji na pierwszym planie, chyba że obsłuży go usługa ułatwień dostępu. Aby odbierać klawisze w tle, aplikacja potrzebuje własnej usługi ułatwień dostępu, która prosi o filtrowanie klawiszy (`flagRequestFilterKeyEvents` i `canRequestFilterKeyEvents`) i obsługuje je w `onKeyEvent`.
@@ -12,10 +12,10 @@ Android przekazuje każdy klawisz wszystkim usługom ułatwień dostępu, które
 ## Ustawienia użytkownika {#what-the-user-controls}
 
 - Każda aplikacja, która deklaruje przejmowanie klawiszy albo ma poniższe uprawnienie, może przejmować klawisze, dopóki użytkownik jej nie odznaczy w **Skróty klawiszowe** > **Keyboard input to apps**. Deklaracje i żądania aplikacji nie obowiązują wtedy.
-- Skrót polecenia **Włącz lub wyłącz obsługę klawiatury przez SandFly** zostaje przy SandFly. Naciśnięty, gdy aplikacja przejmuje wszystkie klawisze, sprawia, że aplikacja nie przejmuje żadnego klawisza, dopóki nie wyśle nowego żądania, nie ustawi ponownie stanu albo znów nie znajdzie się na pierwszym planie. Naciśnięty ponownie, oddaje jej klawisze.
+- Skrót polecenia **Włącz lub wyłącz obsługę klawiatury przez Access Tech Screen Reader** zostaje przy Access Tech Screen Reader. Naciśnięty, gdy aplikacja przejmuje wszystkie klawisze, sprawia, że aplikacja nie przejmuje żadnego klawisza, dopóki nie wyśle nowego żądania, nie ustawi ponownie stanu albo znów nie znajdzie się na pierwszym planie. Naciśnięty ponownie, oddaje jej klawisze.
 - Gdy urządzenie jest zablokowane, klawisze przejmuje tylko aplikacja na pierwszym planie.
-- Gdy aplikacja zaczyna przejmować wszystkie klawisze, SandFly mówi „Keyboard input to” i nazwę aplikacji, a gdy przestaje, mówi „SandFly keyboard input on”. Przejęcie tylko niektórych klawiszy nie jest odczytywane.
-- Klawisze głośności zostają przy SandFly, chyba że aplikacja je wymieni. Odblokowanie dotyku przez przytrzymanie obu klawiszy głośności działa zawsze.
+- Gdy aplikacja zaczyna przejmować wszystkie klawisze, Access Tech Screen Reader mówi „Keyboard input to” i nazwę aplikacji, a gdy przestaje, mówi „Access Tech Screen Reader keyboard input on”. Przejęcie tylko niektórych klawiszy nie jest odczytywane.
+- Klawisze głośności zostają przy Access Tech Screen Reader, chyba że aplikacja je wymieni. Odblokowanie dotyku przez przytrzymanie obu klawiszy głośności działa zawsze.
 
 ## Wybór klawiszy {#which-keys-apply}
 
@@ -57,16 +57,16 @@ W pliku `res/xml/keyboard_input.xml` każdy element `<keys>` wewnątrz `<keyboar
 
 | Atrybut | Znaczenie |
 | --- | --- |
-| `codes` | Klawisze rozdzielone spacjami lub przecinkami: nazwy w zapisie `KeyEvent`, z `KEYCODE_` lub bez, np. `F1` albo `KEYCODE_F1`, albo liczby. Bez `codes` wszystkie klawisze oprócz klawiszy głośności. Nazwa nieznana SandFly pomija regułę. |
+| `codes` | Klawisze rozdzielone spacjami lub przecinkami: nazwy w zapisie `KeyEvent`, z `KEYCODE_` lub bez, np. `F1` albo `KEYCODE_F1`, albo liczby. Bez `codes` wszystkie klawisze oprócz klawiszy głośności. Nazwa nieznana Access Tech Screen Reader pomija regułę. |
 | `activity` | Aktywność na pierwszym planie w zapisie z manifestu: `.RemoteActivity`, `RemoteActivity` lub `com.example.remote.RemoteActivity`. `*` pasuje do każdej aktywności. |
 | `state` | Stan ostatnio ustawiony przez aplikację metodą `setState`. Reguła ze stanem nie pasuje, dopóki aplikacja go nie ustawi. |
 | `background` | `true`: reguła obowiązuje także wtedy, gdy aplikacja nie jest na pierwszym planie. Reguła z `activity` obowiązuje tylko na pierwszym planie. |
 
-Reguła bez `activity` lub `state` obowiązuje w każdej aktywności lub każdym stanie. Pasujące reguły się sumują. SandFly czyta do 64 reguł, w każdej do 256 klawiszy, i pomija nieznane elementy.
+Reguła bez `activity` lub `state` obowiązuje w każdej aktywności lub każdym stanie. Pasujące reguły się sumują. Access Tech Screen Reader czyta do 64 reguł, w każdej do 256 klawiszy, i pomija nieznane elementy.
 
 Pusty element `<keyboard-input />` nie przejmuje klawiszy, dopóki aplikacja o nie nie poprosi.
 
-SandFly rozpoznaje aktywność na pierwszym planie w chwili jej otwarcia. Jeśli SandFly uruchomi się, gdy aktywność aplikacji jest już otwarta, reguły z nazwą aktywności zaczną obowiązywać od następnej otwartej aktywności. Po aktualizacji aplikacji SandFly ponownie czyta deklarację.
+Access Tech Screen Reader rozpoznaje aktywność na pierwszym planie w chwili jej otwarcia. Jeśli Access Tech Screen Reader uruchomi się, gdy aktywność aplikacji jest już otwarta, reguły z nazwą aktywności zaczną obowiązywać od następnej otwartej aktywności. Po aktualizacji aplikacji Access Tech Screen Reader ponownie czyta deklarację.
 
 ## Żądania w trakcie działania {#asking-while-your-app-runs}
 
@@ -76,7 +76,7 @@ Zadeklaruj uprawnienie w manifeście:
 <uses-permission android:name="io.github.aaron_gh.sandfly.permission.KEYBOARD_INPUT" />
 ```
 
-Na Androidzie 11 i nowszym dodaj też widoczność SandFly:
+Na Androidzie 11 i nowszym dodaj też widoczność Access Tech Screen Reader:
 
 ```xml
 <queries>
@@ -92,7 +92,7 @@ val intent =
 context.bindService(intent, connection, Context.BIND_AUTO_CREATE)
 ```
 
-Każde wywołanie przekazuje binder klienta: dowolny `Binder`, który aplikacja tworzy raz i przechowuje przez cały czas działania procesu. Gdy proces się zakończy, SandFly usuwa żądanie i stan aplikacji.
+Każde wywołanie przekazuje binder klienta: dowolny `Binder`, który aplikacja tworzy raz i przechowuje przez cały czas działania procesu. Gdy proces się zakończy, Access Tech Screen Reader usuwa żądanie i stan aplikacji.
 
 ```kotlin
 val client = Binder()
@@ -131,6 +131,6 @@ Każde żądanie zastępuje poprzednie. Wywołania są jednokierunkowe i wracaj�
 
 Klawisz trafia tam, gdzie trafiło jego naciśnięcie: gdy aplikacja zaczyna lub przestaje przejmować klawisz, który jest przytrzymany, jego powtórzenia i zwolnienie trafiają tam, gdzie naciśnięcie.
 
-Jeśli SandFly uruchomi się ponownie, połączenie zgłosi `onServiceDisconnected`, a po powrocie SandFly `onServiceConnected`. W `onServiceConnected` wyślij ponownie żądanie i stan.
+Jeśli Access Tech Screen Reader uruchomi się ponownie, połączenie zgłosi `onServiceDisconnected`, a po powrocie Access Tech Screen Reader `onServiceConnected`. W `onServiceConnected` wyślij ponownie żądanie i stan.
 
-SandFly 0.8.0 i starsze nie mają usługi przejmowania klawiszy: `bindService` zwraca false.
+Access Tech Screen Reader 0.8.0 i starsze nie mają usługi przejmowania klawiszy: `bindService` zwraca false.

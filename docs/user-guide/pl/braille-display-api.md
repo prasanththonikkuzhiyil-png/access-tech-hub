@@ -1,20 +1,20 @@
 # Monitor brajlowski udostępniany przez inną aplikację
 
-Aplikacja może udostępnić monitor, którego SandFly nie obsługuje bezpośrednio. Mogą to być wbudowane komórki i klawisze notatnika brajlowskiego albo urządzenie obsługiwane przez aplikację producenta. Klawisze służą do poruszania się i pisania, a w komórkach pojawia się treść przygotowana przez SandFly, tak samo jak przy połączeniu Bluetooth lub USB.
+Aplikacja może udostępnić monitor, którego Access Tech Screen Reader nie obsługuje bezpośrednio. Mogą to być wbudowane komórki i klawisze notatnika brajlowskiego albo urządzenie obsługiwane przez aplikację producenta. Klawisze służą do poruszania się i pisania, a w komórkach pojawia się treść przygotowana przez Access Tech Screen Reader, tak samo jak przy połączeniu Bluetooth lub USB.
 
 ## Zgoda użytkownika {#what-the-user-controls}
 
-Monitor może odczytać wszystko, co SandFly pokazuje w brajlu, a jego klawisze mogą sterować urządzeniem. SandFly korzysta z aplikacji dopiero po wyświetleniu tej informacji i udzieleniu zgody.
+Monitor może odczytać wszystko, co Access Tech Screen Reader pokazuje w brajlu, a jego klawisze mogą sterować urządzeniem. Access Tech Screen Reader korzysta z aplikacji dopiero po wyświetleniu tej informacji i udzieleniu zgody.
 
-- Jeśli SandFly znajdzie aplikację, która może działać jako monitor, a użytkownik jeszcze nie zdecydował o dostępie, pojawi się powiadomienie. Otwiera ono ostrzeżenie opisujące zakres dostępu.
+- Jeśli Access Tech Screen Reader znajdzie aplikację, która może działać jako monitor, a użytkownik jeszcze nie zdecydował o dostępie, pojawi się powiadomienie. Otwiera ono ostrzeżenie opisujące zakres dostępu.
 - Aplikacja może też od razu otworzyć ostrzeżenie. Zobacz [Manifest aplikacji](#your-apps-manifest).
 - W ustawieniach **Brajl** > **Monitor brajlowski** > **Monitory brajlowskie z innych aplikacji** znajduje się lista wszystkich aplikacji, które mogą działać jako monitor. Użytkownik może tam nadać lub cofnąć zgodę dla każdej z nich. Przy udzielaniu zgody również pojawi się ostrzeżenie.
 
-Gdy monitor aplikacji działa, SandFly wyświetla powiadomienie z jej nazwą. Po udzieleniu zgody SandFly nie ogranicza treści ani częstotliwości danych, które wysyła monitor.
+Gdy monitor aplikacji działa, Access Tech Screen Reader wyświetla powiadomienie z jej nazwą. Po udzieleniu zgody Access Tech Screen Reader nie ogranicza treści ani częstotliwości danych, które wysyła monitor.
 
 ## Manifest aplikacji {#your-apps-manifest}
 
-Zadeklaruj uprawnienie, które umożliwia zgłoszenie aplikacji jako monitora. Udostępnij też usługę, z którą może się połączyć wyłącznie SandFly.
+Zadeklaruj uprawnienie, które umożliwia zgłoszenie aplikacji jako monitora. Udostępnij też usługę, z którą może się połączyć wyłącznie Access Tech Screen Reader.
 
 ```xml
 <uses-permission android:name="io.github.aaron_gh.sandfly.permission.BRAILLE_DISPLAY" />
@@ -39,7 +39,7 @@ Od Androida 11 dodaj widoczność pakietu:
 </queries>
 ```
 
-Po uzyskaniu zgody SandFly łączy się z usługą. Utrzymuje połączenie przez cały czas działania, więc aplikacja działa razem z SandFly. Po zatrzymaniu usługi SandFly łączy się ponownie. Szuka monitorów przy starcie, po instalacji lub aktualizacji aplikacji oraz po nadaniu lub cofnięciu zgody.
+Po uzyskaniu zgody Access Tech Screen Reader łączy się z usługą. Utrzymuje połączenie przez cały czas działania, więc aplikacja działa razem z Access Tech Screen Reader. Po zatrzymaniu usługi Access Tech Screen Reader łączy się ponownie. Szuka monitorów przy starcie, po instalacji lub aktualizacji aplikacji oraz po nadaniu lub cofnięciu zgody.
 
 Żeby od razu otworzyć ekran zgody, użyj:
 
@@ -60,7 +60,7 @@ context.sendBroadcast(
 
 ## Interfejs {#the-interface}
 
-Skopiuj pliki `IBrailleDisplay.aidl` i `IBrailleDisplayHost.aidl` z katalogu `braille/brailledisplay/src/phone/aidl/io/github/aaron_gh/sandfly/braille/`. Zachowaj pakiet `io.github.aaron_gh.sandfly.braille`. Usługa zwraca `IBrailleDisplay`. SandFly przekazuje jej `IBrailleDisplayHost` do wywołań w drugą stronę:
+Skopiuj pliki `IBrailleDisplay.aidl` i `IBrailleDisplayHost.aidl` z katalogu `braille/brailledisplay/src/phone/aidl/io/github/aaron_gh/sandfly/braille/`. Zachowaj pakiet `io.github.aaron_gh.sandfly.braille`. Usługa zwraca `IBrailleDisplay`. Access Tech Screen Reader przekazuje jej `IBrailleDisplayHost` do wywołań w drugą stronę:
 
 ```kotlin
 class DisplayService : Service() {
@@ -94,7 +94,7 @@ class DisplayService : Service() {
 
 ## Pierwszeństwo monitorów {#one-display-at-a-time}
 
-SandFly używa jednego monitora naraz. Monitor Bluetooth lub USB ma pierwszeństwo. Gdy jest podłączony, monitory udostępniane przez aplikacje czekają. Jeśli jeden z nich był używany wcześniej, po rozłączeniu monitora Bluetooth lub USB SandFly do niego wróci. Gdy kilka aplikacji z udzieloną zgodą uruchomi swoje monitory, SandFly użyje pierwszego. Pozostałe czekają, aż pierwszy zakończy pracę.
+Access Tech Screen Reader używa jednego monitora naraz. Monitor Bluetooth lub USB ma pierwszeństwo. Gdy jest podłączony, monitory udostępniane przez aplikacje czekają. Jeśli jeden z nich był używany wcześniej, po rozłączeniu monitora Bluetooth lub USB Access Tech Screen Reader do niego wróci. Gdy kilka aplikacji z udzieloną zgodą uruchomi swoje monitory, Access Tech Screen Reader użyje pierwszego. Pozostałe czekają, aż pierwszy zakończy pracę.
 
 ## Przestarzałe nazwy {#deprecated-names}
 
@@ -109,14 +109,14 @@ Te nazwy, pochodzące z Backtalk, są przestarzałe:
 | `fyi.quin.backtalk.extra.PACKAGE` | `io.github.aaron_gh.sandfly.extra.PACKAGE` |
 | `fyi.quin.backtalk.action.BRAILLE_DISPLAYS_CHANGED` | `io.github.aaron_gh.sandfly.action.BRAILLE_DISPLAYS_CHANGED` |
 
-Z usługą zadeklarowaną z przestarzałą akcją SandFly łączy się przez przestarzałe interfejsy, więc zmień akcję i oba interfejsy jednocześnie. Usługa z obiema akcjami jest łączona przez nowe interfejsy. W przypadku `BRAILLE_DISPLAYS_CHANGED` ostrzeżenie podaje nazwę aplikacji tylko w Androidzie 14 i nowszym, gdy komunikat rozgłoszeniowy udostępnia tożsamość nadawcy.
+Z usługą zadeklarowaną z przestarzałą akcją Access Tech Screen Reader łączy się przez przestarzałe interfejsy, więc zmień akcję i oba interfejsy jednocześnie. Usługa z obiema akcjami jest łączona przez nowe interfejsy. W przypadku `BRAILLE_DISPLAYS_CHANGED` ostrzeżenie podaje nazwę aplikacji tylko w Androidzie 14 i nowszym, gdy komunikat rozgłoszeniowy udostępnia tożsamość nadawcy.
 
-SandFly 0.8.0 i nowsze nadal przyjmują te nazwy od aplikacji, które z nich korzystają. Gdy aplikacja użyje jednej z nich po raz pierwszy od uruchomienia SandFly, SandFly zapisuje w logu ostrzeżenie z tagiem `SandFlyApi`. Aby wyświetlić ostrzeżenia:
+Access Tech Screen Reader 0.8.0 i nowsze nadal przyjmują te nazwy od aplikacji, które z nich korzystają. Gdy aplikacja użyje jednej z nich po raz pierwszy od uruchomienia Access Tech Screen Reader, Access Tech Screen Reader zapisuje w logu ostrzeżenie z tagiem `Access Tech Screen ReaderApi`. Aby wyświetlić ostrzeżenia:
 
 ```sh
-adb logcat -s SandFlyApi
+adb logcat -s Access Tech Screen ReaderApi
 ```
 
-Gdy aplikacja jest kompilacją z możliwością debugowania, SandFly wyświetla też powiadomienie z listą użytych przez nią przestarzałych nazw.
+Gdy aplikacja jest kompilacją z możliwością debugowania, Access Tech Screen Reader wyświetla też powiadomienie z listą użytych przez nią przestarzałych nazw.
 
-Przestarzałe nazwy zostaną usunięte w jednej z kolejnych wersji. SandFly 0.7.0 i starsze przyjmują tylko przestarzałe nazwy. Aby obsługiwać także te wersje, zadeklaruj obie akcje, a w `onBind` zwróć interfejs pasujący do akcji intencji.
+Przestarzałe nazwy zostaną usunięte w jednej z kolejnych wersji. Access Tech Screen Reader 0.7.0 i starsze przyjmują tylko przestarzałe nazwy. Aby obsługiwać także te wersje, zadeklaruj obie akcje, a w `onBind` zwróć interfejs pasujący do akcji intencji.

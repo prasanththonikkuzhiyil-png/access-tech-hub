@@ -1,22 +1,22 @@
 ## Menjelajahi dan membaca layar {#reading}
 
-SandFly membacakan item yang sedang menerima fokus SandFly. Anda memindahkan fokus dengan menyentuh layar, menggeser, atau menggunakan keyboard atau penampil braille, lalu SandFly membacakan setiap item yang dituju. Bab ini menjelaskan cara berpindah di layar, membaca teks per bagian, membaca terus-menerus, dan menggulir, serta mencantumkan setelan pada layar **Navigasi**.
+Access Tech Screen Reader membacakan item yang sedang menerima fokus Access Tech Screen Reader. Anda memindahkan fokus dengan menyentuh layar, menggeser, atau menggunakan keyboard atau penampil braille, lalu Access Tech Screen Reader membacakan setiap item yang dituju. Bab ini menjelaskan cara berpindah di layar, membaca teks per bagian, membaca terus-menerus, dan menggulir, serta mencantumkan setelan pada layar **Navigasi**.
 
-Gerakan dalam bab ini berasal dari tata letak gerakan default, yaitu **Gerakan SandFly**. Jika **Gerakan** > **Tata letak gerakan** diatur ke **Gerakan VoiceOver**, beberapa gerakan akan berbeda. Untuk melihat semua gerakan default, lihat [](#appendix-gestures). Untuk mengubah gerakan, lihat [](#gestures).
+Gerakan dalam bab ini berasal dari tata letak gerakan default, yaitu **Gerakan Access Tech Screen Reader**. Jika **Gerakan** > **Tata letak gerakan** diatur ke **Gerakan VoiceOver**, beberapa gerakan akan berbeda. Untuk melihat semua gerakan default, lihat [](#appendix-gestures). Untuk mengubah gerakan, lihat [](#gestures).
 
-### Fokus SandFly {#reading-focus}
+### Fokus Access Tech Screen Reader {#reading-focus}
 
-Fokus SandFly adalah item yang dibacakan dan ditindaklanjuti oleh SandFly. Sebuah kotak persegi panjang di layar menunjukkan posisinya. Untuk mengubah tampilannya, lihat [](#display).
+Fokus Access Tech Screen Reader adalah item yang dibacakan dan ditindaklanjuti oleh Access Tech Screen Reader. Sebuah kotak persegi panjang di layar menunjukkan posisinya. Untuk mengubah tampilannya, lihat [](#display).
 
-Fokus SandFly terpisah dari fokus masukan, yaitu item yang menerima ketikan dari keyboard. Kolom teks, dan sebagian konten web, dapat memiliki fokus masukan sementara fokus SandFly berada di tempat lain.
+Fokus Access Tech Screen Reader terpisah dari fokus masukan, yaitu item yang menerima ketikan dari keyboard. Kolom teks, dan sebagian konten web, dapat memiliki fokus masukan sementara fokus Access Tech Screen Reader berada di tempat lain.
 
-Sebuah item dapat berupa tombol, baris teks, baris daftar, gambar, atau apa pun yang ditampilkan aplikasi. Aplikasi menentukan bagaimana layarnya dibagi menjadi item. Saat sebuah item berisi teks lain di dalamnya, SandFly membacakan semuanya sebagai satu item, kecuali jika **Navigasi** > **Fokuskan teks di dalam item secara terpisah** disetel ke pilihan selain **Nonaktif**. Lihat [](#reading-navigation-settings).
+Sebuah item dapat berupa tombol, baris teks, baris daftar, gambar, atau apa pun yang ditampilkan aplikasi. Aplikasi menentukan bagaimana layarnya dibagi menjadi item. Saat sebuah item berisi teks lain di dalamnya, Access Tech Screen Reader membacakan semuanya sebagai satu item, kecuali jika **Navigasi** > **Fokuskan teks di dalam item secara terpisah** disetel ke pilihan selain **Nonaktif**. Lihat [](#reading-navigation-settings).
 
 ### Jelajahi dengan sentuhan {#reading-explore}
 
-Sentuh layar dan gerakkan jari Anda. SandFly memfokuskan dan membacakan item di bawah jari Anda. Saat jari Anda bergerak di atas bagian layar yang kosong, SandFly memutar suara.
+Sentuh layar dan gerakkan jari Anda. Access Tech Screen Reader memfokuskan dan membacakan item di bawah jari Anda. Saat jari Anda bergerak di atas bagian layar yang kosong, Access Tech Screen Reader memutar suara.
 
-SandFly menunggu sebentar setelah Anda menyentuh layar, untuk membedakan gerakan dari sentuhan, sebelum memfokuskan item di bawah jari Anda. Untuk mengubah waktu tunggu ini, buka **Sentuhan** > **Penundaan fokus**. Nilai default-nya adalah 0,1 detik. Setelan sentuhan dijelaskan di [](#touch).
+Access Tech Screen Reader menunggu sebentar setelah Anda menyentuh layar, untuk membedakan gerakan dari sentuhan, sebelum memfokuskan item di bawah jari Anda. Untuk mengubah waktu tunggu ini, buka **Sentuhan** > **Penundaan fokus**. Nilai default-nya adalah 0,1 detik. Setelan sentuhan dijelaskan di [](#touch).
 
 - Menyentuh area di antara ikon-ikon layar utama tidak membacakan halaman, seperti "Layar utama 1 dari 2". Menggeser tetap dapat mencapainya.
 - Jendela picture-in-picture, seperti video yang diputar di atas layar utama, diperlakukan sebagai satu item yang dinamai sesuai aplikasinya diikuti "picture in picture". Kontrol di dalam jendela tersebut menjadi tindakan pada item itu. Sentuhan tetap dapat mencapai setiap kontrol.
@@ -26,7 +26,7 @@ SandFly menunggu sebentar setelah Anda menyentuh layar, untuk membedakan gerakan
 - Untuk pindah ke item berikutnya, geser ke kanan.
 - Untuk pindah ke item sebelumnya, geser ke kiri.
 
-Item dibacakan sesuai urutan yang diberikan aplikasi, biasanya dari kiri atas ke kanan bawah. Saat item berikutnya berada di luar layar dalam sebuah daftar, SandFly menggulir daftar tersebut. Lihat [](#reading-scroll).
+Item dibacakan sesuai urutan yang diberikan aplikasi, biasanya dari kiri atas ke kanan bawah. Saat item berikutnya berada di luar layar dalam sebuah daftar, Access Tech Screen Reader menggulir daftar tersebut. Lihat [](#reading-scroll).
 
 Geseran tidak berpindah ke bilah status atau bilah navigasi. Anda mencapainya dengan sentuhan atau dengan kontrol pembacaan **Jendela**. Geseran dari aplikasi juga tidak berpindah ke keyboard di layar. Lihat [](#typing).
 
@@ -53,7 +53,7 @@ Dengan **Navigasi** > **Lanjutkan dari ujung lain** aktif (setelan default), ges
 ### Mengaktifkan item {#reading-activate}
 
 - Untuk mengaktifkan item yang difokuskan, ketuk dua kali di mana saja di layar. Ini adalah perintah **Aktifkan**.
-- Untuk menyentuh lama item yang difokuskan, sama seperti sentuh lama tanpa SandFly, ketuk dua kali lalu tahan. Ini adalah perintah **Sentuh lama**.
+- Untuk menyentuh lama item yang difokuskan, sama seperti sentuh lama tanpa Access Tech Screen Reader, ketuk dua kali lalu tahan. Ini adalah perintah **Sentuh lama**.
 
 Saat kontrol pembacaan **Tindakan** dipilih, ketukan dua kali menjalankan tindakan yang dipilih di dalamnya. Lihat [](#reading-controls).
 
@@ -75,9 +75,9 @@ Kontrol pembacaan menentukan apa yang terjadi saat Anda menggeser ke atas atau k
 - Untuk berpindah menurut kontrol pembacaan yang dipilih, geser ke bawah untuk maju dan geser ke atas untuk mundur. Keduanya adalah perintah **Turunkan atau majukan kontrol pembacaan** dan **Naikkan atau mundurkan kontrol pembacaan**.
 - Pada kontrol pembacaan yang mengubah nilai, seperti **Sesuaikan penggeser**, **Sesuaikan nilai**, dan **Kecepatan bicara**, arah geseran menentukan perubahannya, apa pun perintah yang dijalankan geseran tersebut: geseran ke atas atau ke kanan menaikkan nilai, sedangkan geseran ke bawah atau ke kiri menurunkannya. Ini berlaku untuk geseran lurus dengan satu hingga empat jari. Dengan bahasa yang ditulis dari kanan ke kiri, geseran ke kiri menaikkan nilai dan geseran ke kanan menurunkannya. Dengan gerakan lain, pintasan keyboard, dan perintah penampil braille, **Naikkan atau mundurkan kontrol pembacaan** menaikkan nilai dan **Turunkan atau majukan kontrol pembacaan** menurunkannya.
 
-SandFly membacakan nama setiap kontrol pembacaan saat Anda memilihnya. Menggeser ke kanan dan ke kiri tetap berpindah antar-item apa pun kontrol pembacaan yang dipilih, kecuali saat menggunakan **Baris dan kolom** di dalam tabel.
+Access Tech Screen Reader membacakan nama setiap kontrol pembacaan saat Anda memilihnya. Menggeser ke kanan dan ke kiri tetap berpindah antar-item apa pun kontrol pembacaan yang dipilih, kecuali saat menggunakan **Baris dan kolom** di dalam tabel.
 
-Kontrol pembacaan yang hanya cocok untuk item tertentu, seperti **Tindakan** pada item yang memiliki tindakan atau **Baris dan kolom** di dalam tabel, hanya muncul di daftar pada tempat yang sesuai. **Kontrol pembacaan** > **Ubah kontrol pembacaan secara otomatis**, yang aktif secara default, otomatis memilih kontrol pembacaan tersebut saat fokus berpindah ke item yang menggunakannya, seperti **Tindakan**, **Sesuaikan penggeser**, **Sesuaikan nilai**, atau **Periksa tata bahasa**. Saat fokus meninggalkan item itu, SandFly kembali memilih kontrol pembacaan sebelumnya. Nonaktifkan agar kontrol pembacaan yang Anda pilih tetap dipertahankan. Di dalam tabel, **Baris dan kolom** dipilih secara otomatis seperti ini hanya jika **Navigasi** > **Beralih ke navigasi tabel dalam tabel** aktif.
+Kontrol pembacaan yang hanya cocok untuk item tertentu, seperti **Tindakan** pada item yang memiliki tindakan atau **Baris dan kolom** di dalam tabel, hanya muncul di daftar pada tempat yang sesuai. **Kontrol pembacaan** > **Ubah kontrol pembacaan secara otomatis**, yang aktif secara default, otomatis memilih kontrol pembacaan tersebut saat fokus berpindah ke item yang menggunakannya, seperti **Tindakan**, **Sesuaikan penggeser**, **Sesuaikan nilai**, atau **Periksa tata bahasa**. Saat fokus meninggalkan item itu, Access Tech Screen Reader kembali memilih kontrol pembacaan sebelumnya. Nonaktifkan agar kontrol pembacaan yang Anda pilih tetap dipertahankan. Di dalam tabel, **Baris dan kolom** dipilih secara otomatis seperti ini hanya jika **Navigasi** > **Beralih ke navigasi tabel dalam tabel** aktif.
 
 Layar **Kontrol pembacaan** mengatur kontrol pembacaan mana saja yang ada dalam daftar dan urutannya. Layar ini juga memuat daftar kontrol pembacaan, kontrol pembacaan kustom, dan huruf untuk **Tulis huruf kontrol pembacaan**, yaitu perintah untuk memilih kontrol pembacaan melalui huruf yang Anda tulis di layar, misalnya H untuk **Judul**. Semua ini dijelaskan di [](#commands).
 
@@ -95,7 +95,7 @@ Kontrol pembacaan berikut berpindah menyusuri teks pada item yang difokuskan, la
 
 Di kolom teks yang sedang diedit, kontrol pembacaan ini menggerakkan kursor, dan geseran tetap berada di dalam kolom. Untuk mengedit teks, lihat [](#typing).
 
-SandFly juga dapat berpindah menyusuri teks yang digambar sendiri oleh aplikasi dan tidak dapat dijelajahi pembaca layar lain, seperti pesan di Telegram. Dalam teks tersebut, baris berakhir di jeda baris.
+Access Tech Screen Reader juga dapat berpindah menyusuri teks yang digambar sendiri oleh aplikasi dan tidak dapat dijelajahi pembaca layar lain, seperti pesan di Telegram. Dalam teks tersebut, baris berakhir di jeda baris.
 
 #### Berpindah berdasarkan jenis item {#reading-kinds}
 
@@ -108,7 +108,7 @@ Kontrol pembacaan berikut berpindah ke item berikutnya atau sebelumnya dari satu
 - **Navigasi vertikal**: item di bawah atau di atas. Lihat [](#reading-vertical).
 - **Penanda tempat**: item yang Anda tandai di layar. Lihat [](#reading-place-markers). Tidak ada di daftar secara default.
 - **Penelusuran layar**: hasil dari penelusuran layar terakhir. Lihat [](#reading-search).
-- **Gulir**: menggulir daftar maju saat Anda menggeser ke bawah dan mundur saat Anda menggeser ke atas. Jika daftar tidak merespons pengguliran, SandFly mengirim geseran ke daftar tersebut. Tidak ada dalam daftar secara default.
+- **Gulir**: menggulir daftar maju saat Anda menggeser ke bawah dan mundur saat Anda menggeser ke atas. Jika daftar tidak merespons pengguliran, Access Tech Screen Reader mengirim geseran ke daftar tersebut. Tidak ada dalam daftar secara default.
 
 Kontrol pembacaan di bawah **Navigasi elemen** dan **Tingkat judul** pada layar **Kontrol pembacaan**, seperti **Penunjuk**, **Tombol**, **Kolom teks**, **Daftar**, dan **Tabel**, berpindah berdasarkan elemen halaman web, dan juga berfungsi di aplikasi. Lihat [](#web).
 
@@ -122,30 +122,30 @@ Anda dapat menetapkan gerakan atau pintasan keyboard untuk berpindah ke karakter
 
 **Sesuaikan penggeser** menggeser penggeser satu langkah setiap kali, dengan geseran, pintasan keyboard, perintah penampil braille, atau tombol volume jika **Tombol volume menyesuaikan penggeser** aktif. Layar **Navigasi** memiliki setelan berikut di bawah **Penggeser**:
 
-- **Langkah penggeser**: **Sesuai setelan aplikasi** (default; penggeser Android standar bergeser 5% dari rentangnya), **1%**, atau **Langkah terkecil dari rentang**: 1 pada penggeser bilangan bulat, 1% pada penggeser lainnya. **1%** dan **Langkah terkecil dari rentang** berlaku untuk penggeser yang nilainya dapat disetel SandFly; penggeser lainnya memakai langkah dari aplikasi.
-- **Lewati langkah yang tidak mengubah nilai**: setelah langkah yang membuat nilai yang diucapkan tetap sama, SandFly terus melangkah ke arah yang sama sampai nilainya berubah, penggeser mencapai ujung rentangnya, atau sudah 200 langkah. Sentuhan atau perpindahan fokus menghentikannya. Nonaktif secara default.
+- **Langkah penggeser**: **Sesuai setelan aplikasi** (default; penggeser Android standar bergeser 5% dari rentangnya), **1%**, atau **Langkah terkecil dari rentang**: 1 pada penggeser bilangan bulat, 1% pada penggeser lainnya. **1%** dan **Langkah terkecil dari rentang** berlaku untuk penggeser yang nilainya dapat disetel Access Tech Screen Reader; penggeser lainnya memakai langkah dari aplikasi.
+- **Lewati langkah yang tidak mengubah nilai**: setelah langkah yang membuat nilai yang diucapkan tetap sama, Access Tech Screen Reader terus melangkah ke arah yang sama sampai nilainya berubah, penggeser mencapai ujung rentangnya, atau sudah 200 langkah. Sentuhan atau perpindahan fokus menghentikannya. Nonaktif secara default.
 
-**Masukkan nilai**, di tindakan penggeser yang nilainya dapat disetel SandFly, membuka kolom untuk nilai di antara nilai terendah dan tertinggi yang ditampilkan. Pada penggeser dari 0 sampai 1 yang diucapkan sebagai persentase, kolom ini menerima persentasenya, seperti 30 atau 12,5.
+**Masukkan nilai**, di tindakan penggeser yang nilainya dapat disetel Access Tech Screen Reader, membuka kolom untuk nilai di antara nilai terendah dan tertinggi yang ditampilkan. Pada penggeser dari 0 sampai 1 yang diucapkan sebagai persentase, kolom ini menerima persentasenya, seperti 30 atau 12,5.
 
 ### Membaca terus-menerus {#reading-continuous}
 
-SandFly dapat membacakan setiap item satu per satu dan menggulir daftar sambil membaca:
+Access Tech Screen Reader dapat membacakan setiap item satu per satu dan menggulir daftar sambil membaca:
 
 - **Baca dari atas**: membaca mulai dari item pertama di layar.
-- **Baca dari item yang difokuskan**: membaca mulai dari item yang difokuskan. Perintah ini ada di menu SandFly secara default.
+- **Baca dari item yang difokuskan**: membaca mulai dari item yang difokuskan. Perintah ini ada di menu Access Tech Screen Reader secara default.
 - **Baca dari item yang difokuskan menurut kontrol pembacaan**: membaca mulai dari item yang difokuskan, lalu hanya membacakan item yang sesuai dengan kontrol pembacaan yang dipilih, misalnya setiap judul atau setiap tautan. Kontrol pembacaan yang tidak berpindah antar-item sejenis akan membacakan semua item.
 
-Perintah-perintah ini berada di kategori perintah **Membaca** dan tidak memiliki gerakan secara default. Anda dapat menjalankannya dari menu SandFly yang dibuka dengan ketukan tiga jari, atau menetapkannya ke gerakan maupun pintasan keyboard. Lihat [](#commands).
+Perintah-perintah ini berada di kategori perintah **Membaca** dan tidak memiliki gerakan secara default. Anda dapat menjalankannya dari menu Access Tech Screen Reader yang dibuka dengan ketukan tiga jari, atau menetapkannya ke gerakan maupun pintasan keyboard. Lihat [](#commands).
 
-Saat SandFly membaca terus-menerus:
+Saat Access Tech Screen Reader membaca terus-menerus:
 
 - Geser ke kanan atau ke kiri untuk melompat ke item berikutnya atau kembali ke item sebelumnya. Pembacaan berlanjut dari sana.
 - Tekan tombol volume untuk mengubah volume ucapan.
 - Untuk menghentikan pembacaan, sentuh layar atau gunakan gerakan lain.
 
-Saat pertama kali Anda memulai pembacaan terus-menerus, SandFly menampilkan **Cara kerja pembacaan berkelanjutan**. Untuk menampilkannya setiap kali, pilih **Selalu tampilkan pesan ini**.
+Saat pertama kali Anda memulai pembacaan terus-menerus, Access Tech Screen Reader menampilkan **Cara kerja pembacaan berkelanjutan**. Untuk menampilkannya setiap kali, pilih **Selalu tampilkan pesan ini**.
 
-SandFly menjaga layar tetap menyala saat membaca.
+Access Tech Screen Reader menjaga layar tetap menyala saat membaca.
 
 ### Menggulir {#reading-scroll}
 
@@ -153,9 +153,9 @@ Saat item berikutnya berada di luar layar, geseran ke kanan dan ke kiri mengguli
 
 - Untuk menggulir maju, geser ke kanan lalu ke kiri. Ini adalah **Gulir maju**.
 - Untuk menggulir mundur, geser ke kiri lalu ke kanan. Ini adalah **Gulir mundur**. Di bagian atas daftar, **Gulir mundur** menarik daftar ke bawah. Di sebagian besar aplikasi, tarikan ini menyegarkan daftar. Tarikan memerlukan Android 13 atau yang lebih baru.
-- Untuk menggulir aplikasi secara langsung, seret dua jari di layar, seperti saat Anda menyeret satu jari tanpa SandFly.
+- Untuk menggulir aplikasi secara langsung, seret dua jari di layar, seperti saat Anda menyeret satu jari tanpa Access Tech Screen Reader.
 
-Di tata letak gerakan default, geseran dua jari diteruskan ke aplikasi, lalu aplikasi menggulir isinya. Jika **Gerakan** > **SandFly menangani geser dua jari** aktif, seperti pada tata letak gerakan VoiceOver, geseran dua jari menjalankan perintah sebagai gantinya: secara default **Gulir ke atas**, **Gulir ke bawah**, **Gulir ke kiri**, dan **Gulir ke kanan**, yang menggerakkan konten searah geseran. Jika tidak ada item di layar yang dapat digulir ke samping, **Gulir ke kiri** dan **Gulir ke kanan** mengirim geseran satu jari ke pager di sekitar item yang difokuskan, seperti tab folder di Solid Explorer. Keempat perintah ini memerlukan Android 11 atau yang lebih baru, dan tidak tersedia di jam tangan.
+Di tata letak gerakan default, geseran dua jari diteruskan ke aplikasi, lalu aplikasi menggulir isinya. Jika **Gerakan** > **Access Tech Screen Reader menangani geser dua jari** aktif, seperti pada tata letak gerakan VoiceOver, geseran dua jari menjalankan perintah sebagai gantinya: secara default **Gulir ke atas**, **Gulir ke bawah**, **Gulir ke kiri**, dan **Gulir ke kanan**, yang menggerakkan konten searah geseran. Jika tidak ada item di layar yang dapat digulir ke samping, **Gulir ke kiri** dan **Gulir ke kanan** mengirim geseran satu jari ke pager di sekitar item yang difokuskan, seperti tab folder di Solid Explorer. Keempat perintah ini memerlukan Android 11 atau yang lebih baru, dan tidak tersedia di jam tangan.
 
 Di tampilan PDF yang tidak menyediakan tindakan gulir, seperti penampil PDF Google Drive dan aplikasi lain yang memakai pustaka penampil PDF Android, **Gulir maju**, **Gulir mundur**, **Gulir ke atas**, **Gulir ke bawah**, **Gulir ke kiri**, dan **Gulir ke kanan** mengirim geseran satu jari di atas tampilan PDF: ke atas untuk **Gulir maju** dan **Gulir ke atas**, ke bawah untuk **Gulir mundur** dan **Gulir ke bawah**, serta ke kiri atau ke kanan untuk **Gulir ke kiri** dan **Gulir ke kanan**. Geseran melintasi sebagian besar tampilan, sehingga dokumen bergeser hampir satu layar. Memerlukan Android 13 atau yang lebih baru.
 
@@ -166,19 +166,19 @@ Perintah berikut, di kategori **Gulir**, tidak memiliki gerakan secara default:
 - **Gulir ke paling atas** dan **Gulir ke paling bawah** menggulir daftar yang difokuskan ke awal atau akhirnya, halaman demi halaman, lalu memfokuskan item pertama atau terakhirnya. Sentuhan, gerakan, atau penekanan tombol akan menghentikannya. Tidak tersedia di jam tangan.
 - **Segarkan** menggulir daftar ke bagian atas lalu menariknya ke bawah. Memerlukan Android 13 atau yang lebih baru.
 
-Saat Anda menggulir dengan dua jari, SandFly memutar suara gulir dan getaran ringan untuk setiap item yang terlewati. Nada suara gulir semakin tinggi dari bagian atas daftar ke bagian bawah. Saat SandFly sendiri menggulir untuk mencapai item berikutnya, tidak ada suara. Untuk setelan suara dan getaran, lihat [](#sound).
+Saat Anda menggulir dengan dua jari, Access Tech Screen Reader memutar suara gulir dan getaran ringan untuk setiap item yang terlewati. Nada suara gulir semakin tinggi dari bagian atas daftar ke bagian bawah. Saat Access Tech Screen Reader sendiri menggulir untuk mencapai item berikutnya, tidak ada suara. Untuk setelan suara dan getaran, lihat [](#sound).
 
 #### Menggulir saat menggeser {#reading-scroll-swipes}
 
 Setelan berikut pada layar **Navigasi** mengubah cara geseran menggulir daftar:
 
-- **Gulir lebih awal ke item berikutnya**: Saat item yang difokuskan adalah item terakhir dari daftar di layar, SandFly menggulir daftar maju selagi membacakan item tersebut, sampai item berikutnya tampak di layar. Dengan begitu, geseran berikutnya tidak perlu menunggu pengguliran. Fokus tetap berada di item tersebut, dan pengguliran ini tidak bersuara. Setelah Anda berpindah mundur, SandFly menggulir mundur. SandFly tidak menggulir lebih awal di kolom teks, konten web, atau selama pembacaan terus-menerus, dan berhenti saat Anda menyentuh layar, menekan tombol, atau jendela berubah. Aktif secara default.
-- **Ucapkan item berikutnya saat menggulir**: Saat geseran harus menggulir daftar untuk mencapai item berikutnya, SandFly memfokuskan dan membacakan item tersebut segera setelah muncul di layar, selagi daftar masih bergerak. Nonaktifkan untuk menunggu hingga daftar melambat. Aktif secara default.
-- **Ucapkan item sebelum digulir hingga terlihat**: Saat geseran pindah ke item yang hanya terlihat sebagian di layar, SandFly langsung membacakannya, termasuk bagian yang masih berada di luar tepi daftar, alih-alih menunggu daftar digulir. Nonaktif secara default, karena beberapa aplikasi meletakkan teks tersembunyi di luar item alih-alih benar-benar menyembunyikannya, dan teks itu akan ikut dibacakan.
+- **Gulir lebih awal ke item berikutnya**: Saat item yang difokuskan adalah item terakhir dari daftar di layar, Access Tech Screen Reader menggulir daftar maju selagi membacakan item tersebut, sampai item berikutnya tampak di layar. Dengan begitu, geseran berikutnya tidak perlu menunggu pengguliran. Fokus tetap berada di item tersebut, dan pengguliran ini tidak bersuara. Setelah Anda berpindah mundur, Access Tech Screen Reader menggulir mundur. Access Tech Screen Reader tidak menggulir lebih awal di kolom teks, konten web, atau selama pembacaan terus-menerus, dan berhenti saat Anda menyentuh layar, menekan tombol, atau jendela berubah. Aktif secara default.
+- **Ucapkan item berikutnya saat menggulir**: Saat geseran harus menggulir daftar untuk mencapai item berikutnya, Access Tech Screen Reader memfokuskan dan membacakan item tersebut segera setelah muncul di layar, selagi daftar masih bergerak. Nonaktifkan untuk menunggu hingga daftar melambat. Aktif secara default.
+- **Ucapkan item sebelum digulir hingga terlihat**: Saat geseran pindah ke item yang hanya terlihat sebagian di layar, Access Tech Screen Reader langsung membacakannya, termasuk bagian yang masih berada di luar tepi daftar, alih-alih menunggu daftar digulir. Nonaktif secara default, karena beberapa aplikasi meletakkan teks tersembunyi di luar item alih-alih benar-benar menyembunyikannya, dan teks itu akan ikut dibacakan.
 
 ### Daftar dan tabel {#reading-lists-tables}
 
-Saat fokus masuk atau keluar dari daftar, SandFly membacakan informasi daftar, seperti posisi item. **Panjang respons** > **Ucapkan informasi daftar**, **Ucapkan informasi kisi dan tabel**, dan **Selalu ucapkan jumlah item daftar** mengatur apa yang dibacakan. Lihat [](#verbosity).
+Saat fokus masuk atau keluar dari daftar, Access Tech Screen Reader membacakan informasi daftar, seperti posisi item. **Panjang respons** > **Ucapkan informasi daftar**, **Ucapkan informasi kisi dan tabel**, dan **Selalu ucapkan jumlah item daftar** mengatur apa yang dibacakan. Lihat [](#verbosity).
 
 Kontrol pembacaan **Item daftar** serta gerakan dan pintasan keyboard item daftar berpindah ke item berikutnya atau sebelumnya dalam daftar yang difokuskan. Semuanya melewati tombol dan bagian lain di dalam setiap item, seperti tombol Bagikan pada sebuah postingan, dan menggulir daftar saat item berikutnya berada di luar layar. Setelah item terakhir, fokus berlanjut ke daftar berikutnya. Di luar daftar, semuanya berpindah ke item daftar berikutnya di layar.
 
@@ -189,32 +189,32 @@ Di dalam tabel, kontrol pembacaan **Baris dan kolom** berpindah per sel:
 - Geser ke bawah atau ke atas untuk pindah ke baris berikutnya atau sebelumnya.
 - Geser ke kanan atau ke kiri untuk pindah ke kolom berikutnya atau sebelumnya.
 
-Saat **Baris dan kolom** dipilih, geser ke kanan dan geser ke kiri selalu berpindah per kolom, apa pun perintah yang ditetapkan oleh profil gerakan, gerakan di aplikasi, atau skrip pada kedua gerakan tersebut. Saat fokus keluar dari tabel, SandFly kembali memilih kontrol pembacaan sebelumnya.
+Saat **Baris dan kolom** dipilih, geser ke kanan dan geser ke kiri selalu berpindah per kolom, apa pun perintah yang ditetapkan oleh profil gerakan, gerakan di aplikasi, atau skrip pada kedua gerakan tersebut. Saat fokus keluar dari tabel, Access Tech Screen Reader kembali memilih kontrol pembacaan sebelumnya.
 
 Kontrol pembacaan **Baris** dan **Kolom** hanya berpindah per baris atau hanya per kolom dengan geseran ke bawah dan ke atas. Keduanya tidak ada dalam daftar secara default. **Baris berikutnya**, **Baris sebelumnya**, **Kolom berikutnya**, dan **Kolom sebelumnya** juga merupakan perintah di kategori **Tabel** yang dapat Anda tetapkan ke gerakan.
 
 **Navigasi** > **Beralih ke navigasi tabel dalam tabel**, yang nonaktif secara default, memilih **Baris dan kolom** saat fokus memasuki tabel.
 
-Kontrol pembacaan tabel hanya muncul dalam daftar saat berada di dalam tabel. Di Google Sheets, SandFly memperlakukan kisi sel sebagai tabel, sehingga kontrol pembacaan dan perintah tabel berpindah antar-sel, dan tindakan pada sebuah sel mencakup **Edit sel** dan **Sisipkan rumus**.
+Kontrol pembacaan tabel hanya muncul dalam daftar saat berada di dalam tabel. Di Google Sheets, Access Tech Screen Reader memperlakukan kisi sel sebagai tabel, sehingga kontrol pembacaan dan perintah tabel berpindah antar-sel, dan tindakan pada sebuah sel mencakup **Edit sel** dan **Sisipkan rumus**.
 
-Apakah SandFly membacakan nomor baris dan kolom serta header kolom bersama setiap sel diatur oleh **Panjang respons** > **Ucapkan nomor baris dan kolom** dan **Baca header kolom**. Lihat [](#verbosity). Perintah keyboard yang membacakan header baris dan kolom dijelaskan di [](#keyboards).
+Apakah Access Tech Screen Reader membacakan nomor baris dan kolom serta header kolom bersama setiap sel diatur oleh **Panjang respons** > **Ucapkan nomor baris dan kolom** dan **Baca header kolom**. Lihat [](#verbosity). Perintah keyboard yang membacakan header baris dan kolom dijelaskan di [](#keyboards).
 
 #### Membaca item baru di daftar {#reading-new-list-items}
 
-SandFly dapat membacakan item yang ditambahkan aplikasi ke sebuah daftar selagi Anda melakukan hal lain, seperti pesan, hadiah, dan orang yang bergabung di chat siaran langsung TikTok.
+Access Tech Screen Reader dapat membacakan item yang ditambahkan aplikasi ke sebuah daftar selagi Anda melakukan hal lain, seperti pesan, hadiah, dan orang yang bergabung di chat siaran langsung TikTok.
 
 1. Pindahkan fokus ke sebuah item di daftar itu.
-2. Buka Menu SandFly lalu pilih **Baca item baru dalam daftar ini**.
+2. Buka Menu Access Tech Screen Reader lalu pilih **Baca item baru dalam daftar ini**.
 
-SandFly lalu membacakan setiap item yang ditambahkan ke daftar itu setiap kali aplikasinya menampilkan daftar tersebut, juga setelah aplikasi atau ponsel dimulai ulang. Untuk berhenti, pilih **Berhenti membaca item baru dalam daftar ini** di Menu SandFly pada sebuah item di daftar itu.
+Access Tech Screen Reader lalu membacakan setiap item yang ditambahkan ke daftar itu setiap kali aplikasinya menampilkan daftar tersebut, juga setelah aplikasi atau ponsel dimulai ulang. Untuk berhenti, pilih **Berhenti membaca item baru dalam daftar ini** di Menu Access Tech Screen Reader pada sebuah item di daftar itu.
 
-Item ini ada di Menu SandFly hanya jika item yang difokuskan berada di dalam daftar atau merupakan daftar. Untuk mengeluarkannya dari menu, hapus item ini di **Menu SandFly**. Lihat [](#commands-edit-menu).
+Item ini ada di Menu Access Tech Screen Reader hanya jika item yang difokuskan berada di dalam daftar atau merupakan daftar. Untuk mengeluarkannya dari menu, hapus item ini di **Menu Access Tech Screen Reader**. Lihat [](#commands-edit-menu).
 
 Perintah **Baca item baru dalam daftar ini**, di kategori **Membaca**, melakukan hal yang sama untuk daftar item yang difokuskan: mengaktifkan pembacaan item baru daftar itu, atau menonaktifkannya jika item barunya sudah dibacakan. Di luar daftar, perintah ini mengucapkan **Tidak berada di daftar**. Secara default, perintah ini tidak memiliki gerakan atau pintasan keyboard.
 
-- Item baru dibacakan setelah ucapan yang sedang berlangsung, satu per satu dan paling banyak dua item setiap detik. Jika item yang datang lebih banyak daripada yang dapat dibacakan SandFly, item terlama yang menunggu dilewati, sehingga paling banyak lima item yang menunggu.
+- Item baru dibacakan setelah ucapan yang sedang berlangsung, satu per satu dan paling banyak dua item setiap detik. Jika item yang datang lebih banyak daripada yang dapat dibacakan Access Tech Screen Reader, item terlama yang menunggu dilewati, sehingga paling banyak lima item yang menunggu.
 - Memindahkan fokus atau ucapan lain yang Anda picu akan menghentikan item yang sedang dibacakan; item baru berikutnya dibacakan setelahnya.
-- SandFly membandingkan baris di layar dengan baris sebelumnya. Daftar yang menambahkan item di akhir maupun di atas sama-sama berfungsi. Item yang teksnya berubah, seperti penghitung hadiah, tidak dibacakan lagi.
+- Access Tech Screen Reader membandingkan baris di layar dengan baris sebelumnya. Daftar yang menambahkan item di akhir maupun di atas sama-sama berfungsi. Item yang teksnya berubah, seperti penghitung hadiah, tidak dibacakan lagi.
 - Baris yang muncul karena Anda menggulir daftar tidak dibacakan.
 
 **Panjang respons** > **Baca item baru dalam daftar** mencantumkan daftar yang item barunya dibacakan, dengan nama aplikasi setiap daftar. Ketuk dua kali sebuah daftar lalu pilih **Hapus**, atau gunakan **Hapus** di **Tindakan**-nya, untuk berhenti membacakan item barunya. **Hapus semua daftar**, di bagian akhir, menghapus semua daftar.
@@ -228,7 +228,7 @@ Perintah **Baca item baru dalam daftar ini**, di kategori **Membaca**, melakukan
 
 #### Navigasi vertikal {#reading-vertical}
 
-Kontrol pembacaan **Navigasi vertikal** berpindah ke item di bawah saat Anda menggeser ke bawah dan ke item di atas saat Anda menggeser ke atas. Kontrol ini melewati item lain pada baris yang sama, seperti tombol di samping judul video atau nama file, dan tetap berada pada kolom item yang difokuskan: dari sebuah tombol pada papan tombol angka, fokus pindah ke tombol tepat di bawah atau di atasnya. Di dalam daftar, fokus tetap berada di dalam daftar. Jika tidak ada baris di bawah atau di atas di layar, SandFly menggulir daftar satu halaman. Di ujung daftar, atau di luar daftar, fokus pindah ke item di bawah atau di atas di layar, dan memutar suara ujung jika tidak ada lagi.
+Kontrol pembacaan **Navigasi vertikal** berpindah ke item di bawah saat Anda menggeser ke bawah dan ke item di atas saat Anda menggeser ke atas. Kontrol ini melewati item lain pada baris yang sama, seperti tombol di samping judul video atau nama file, dan tetap berada pada kolom item yang difokuskan: dari sebuah tombol pada papan tombol angka, fokus pindah ke tombol tepat di bawah atau di atasnya. Di dalam daftar, fokus tetap berada di dalam daftar. Jika tidak ada baris di bawah atau di atas di layar, Access Tech Screen Reader menggulir daftar satu halaman. Di ujung daftar, atau di luar daftar, fokus pindah ke item di bawah atau di atas di layar, dan memutar suara ujung jika tidak ada lagi.
 
 Perintah **Pindah ke item di bawah** dan **Pindah ke item di atas** melakukan perpindahan yang sama dari gerakan atau pintasan keyboard, tanpa kontrol pembacaan. **Pindah ke item di sebelah kiri** dan **Pindah ke item di sebelah kanan** pindah ke item terdekat di layar ke arah tersebut. Tidak satu pun memiliki gerakan secara default.
 
@@ -248,13 +248,13 @@ Perintahnya ada di kategori **Penanda tempat**. Secara default, tidak ada yang m
 
 Kontrol pembacaan **Penanda tempat** berpindah ke penanda berikutnya saat Anda menggeser ke bawah dan ke penanda sebelumnya saat menggeser ke atas, sesuai urutan di layar, dan memutar suara akhir jika tidak ada penanda lain. Aktifkan kontrol ini di **Kontrol pembacaan**.
 
-Penanda tetap tersimpan saat aplikasi atau ponsel dimulai ulang. SandFly menemukan kembali item sebuah penanda dari posisinya di layar dan teksnya, sehingga penanda tetap ditemukan setelah layar berputar atau ponsel dibuka lipatannya, dan setelah halaman web dimuat ulang, selama item itu dan item di sekitarnya masih sama. Jika item berada di dalam daftar dan tidak ada di layar, SandFly menggulir daftar ke item itu. Daftar yang dapat melompat ke sebuah baris akan melompat ke baris tempat item itu berada. Jika tidak, SandFly menggulir satu halaman setiap kali, sambil memutar suara pelan untuk setiap halaman, paling jauh 10 halaman dari posisi awal daftar: ke arah baris item jika daftar memberi nomor pada barisnya, dan ke atas lalu ke bawah jika tidak. SandFly tidak menggulir per halaman menuju baris yang lebih dari 10 halaman jauhnya, dan sama sekali tidak menggulir untuk baris yang melewati akhir daftar. Sentuh layar atau tekan tombol untuk berhenti. Jika item tidak ada, SandFly mengucapkan bahwa penanda tidak ditemukan, mengembalikan daftar ke posisi semula, dan membiarkan penanda serta fokus seperti sebelumnya. Fokus hanya berpindah ke item yang cocok dengan satu node: pesan dengan teks yang sama di chat lain tidak dianggap sebagai pesan yang ditandai, dan jika dua item sama-sama cocok, tidak ada yang difokuskan.
+Penanda tetap tersimpan saat aplikasi atau ponsel dimulai ulang. Access Tech Screen Reader menemukan kembali item sebuah penanda dari posisinya di layar dan teksnya, sehingga penanda tetap ditemukan setelah layar berputar atau ponsel dibuka lipatannya, dan setelah halaman web dimuat ulang, selama item itu dan item di sekitarnya masih sama. Jika item berada di dalam daftar dan tidak ada di layar, Access Tech Screen Reader menggulir daftar ke item itu. Daftar yang dapat melompat ke sebuah baris akan melompat ke baris tempat item itu berada. Jika tidak, Access Tech Screen Reader menggulir satu halaman setiap kali, sambil memutar suara pelan untuk setiap halaman, paling jauh 10 halaman dari posisi awal daftar: ke arah baris item jika daftar memberi nomor pada barisnya, dan ke atas lalu ke bawah jika tidak. Access Tech Screen Reader tidak menggulir per halaman menuju baris yang lebih dari 10 halaman jauhnya, dan sama sekali tidak menggulir untuk baris yang melewati akhir daftar. Sentuh layar atau tekan tombol untuk berhenti. Jika item tidak ada, Access Tech Screen Reader mengucapkan bahwa penanda tidak ditemukan, mengembalikan daftar ke posisi semula, dan membiarkan penanda serta fokus seperti sebelumnya. Fokus hanya berpindah ke item yang cocok dengan satu node: pesan dengan teks yang sama di chat lain tidak dianggap sebagai pesan yang ditandai, dan jika dua item sama-sama cocok, tidak ada yang difokuskan.
 
-Penanda menyimpan teks item yang ditandainya, tetapi tidak menyimpan apa yang diketik di kolom teks atau apa pun dari kolom sandi. Penanda tidak disertakan dalam cadangan setelan atau profil setelan, dan tidak dapat digunakan saat ponsel terkunci. Tepat setelah SandFly dimulai, layar sebuah aplikasi baru dikenali setelah aplikasi berganti jendela, dan di browser, sebuah halaman baru dikenali saat bilah alamat menampilkan alamatnya. Sampai saat itu, SandFly mengucapkan **Layar tidak dikenali** saat Anda memasang atau menghapus penanda.
+Penanda menyimpan teks item yang ditandainya, tetapi tidak menyimpan apa yang diketik di kolom teks atau apa pun dari kolom sandi. Penanda tidak disertakan dalam cadangan setelan atau profil setelan, dan tidak dapat digunakan saat ponsel terkunci. Tepat setelah Access Tech Screen Reader dimulai, layar sebuah aplikasi baru dikenali setelah aplikasi berganti jendela, dan di browser, sebuah halaman baru dikenali saat bilah alamat menampilkan alamatnya. Sampai saat itu, Access Tech Screen Reader mengucapkan **Layar tidak dikenali** saat Anda memasang atau menghapus penanda.
 
 #### Mengelola penanda tempat {#reading-place-markers-manage}
 
-**Penanda tempat**, di setelan SandFly, mencantumkan layar yang memiliki penanda. Perintah **Kelola penanda tempat**, di kategori **Penanda tempat**, membuka daftar yang sama dengan layar tempat perintah dijalankan di urutan pertama, dengan nama **Layar ini**. Layar lainnya menyusul, dimulai dari yang paling baru digunakan. Setiap layar menampilkan nama aplikasinya, nama layarnya, dan jumlah penandanya. Nama layar adalah judul jendelanya, atau judul halaman di browser, saat penanda terakhir kali dipasang di layar itu. Jika tidak ada judul, namanya adalah nama layar aplikasi, seperti **Conversation**, atau **Halaman** di browser.
+**Penanda tempat**, di setelan Access Tech Screen Reader, mencantumkan layar yang memiliki penanda. Perintah **Kelola penanda tempat**, di kategori **Penanda tempat**, membuka daftar yang sama dengan layar tempat perintah dijalankan di urutan pertama, dengan nama **Layar ini**. Layar lainnya menyusul, dimulai dari yang paling baru digunakan. Setiap layar menampilkan nama aplikasinya, nama layarnya, dan jumlah penandanya. Nama layar adalah judul jendelanya, atau judul halaman di browser, saat penanda terakhir kali dipasang di layar itu. Jika tidak ada judul, namanya adalah nama layar aplikasi, seperti **Conversation**, atau **Halaman** di browser.
 
 - Ketuk dua kali sebuah layar untuk mencantumkan penandanya, dengan nomor dan teks setiap penanda. Penanda pada item tanpa teks menampilkan perannya, seperti **Tombol**.
 - Ketuk dua kali sebuah penanda lalu pilih **Hapus penanda** untuk menghapusnya. **Hapus penanda** juga ada di **Tindakan** setiap penanda.
@@ -269,27 +269,27 @@ Daftar ini tidak dapat dibuka saat ponsel terkunci.
 
 - Melompat lagi dari penanda ke penanda lain tetap menyimpan posisi untuk kembali, sehingga **Kembali dari penanda** membawa Anda kembali ke tempat Anda memulai.
 - Kembali membuat item yang Anda tinggalkan menjadi posisi untuk kembali, sehingga menjalankan perintah itu lagi membawa Anda kembali ke penanda.
-- Hanya ada satu posisi untuk kembali, di layar tempat lompatan terakhir. Di layar lain, SandFly mengucapkan **Tidak ada posisi untuk kembali di layar ini**.
-- SandFly menemukan posisi untuk kembali seperti menemukan penanda, dengan menggulir daftar ke posisi itu. Jika posisi itu tidak ada, SandFly mengucapkan **Posisi untuk kembali tidak ditemukan** dan membiarkan fokus di tempatnya.
+- Hanya ada satu posisi untuk kembali, di layar tempat lompatan terakhir. Di layar lain, Access Tech Screen Reader mengucapkan **Tidak ada posisi untuk kembali di layar ini**.
+- Access Tech Screen Reader menemukan posisi untuk kembali seperti menemukan penanda, dengan menggulir daftar ke posisi itu. Jika posisi itu tidak ada, Access Tech Screen Reader mengucapkan **Posisi untuk kembali tidak ditemukan** dan membiarkan fokus di tempatnya.
 
-Posisi untuk kembali tidak disimpan, dan dilupakan saat SandFly dimatikan.
+Posisi untuk kembali tidak disimpan, dan dilupakan saat Access Tech Screen Reader dimatikan.
 
 ### Fokus saat layar berubah {#reading-screen-changes}
 
-Saat jendela baru terbuka, atau saat Anda kembali ke layar sebelumnya, SandFly memindahkan fokus ke dalamnya: ke item tempat Anda berada sebelumnya, ke kolom teks dengan kursor, atau ke item pertama. Ini juga berlaku untuk menu dan dialog SandFly.
+Saat jendela baru terbuka, atau saat Anda kembali ke layar sebelumnya, Access Tech Screen Reader memindahkan fokus ke dalamnya: ke item tempat Anda berada sebelumnya, ke kolom teks dengan kursor, atau ke item pertama. Ini juga berlaku untuk menu dan dialog Access Tech Screen Reader.
 
 Setelah Anda mengaktifkan item dalam daftar, seperti folder di pengelola file atau halaman di Setelan, lalu kembali, fokus kembali ke item tersebut jika daftar menampilkannya lagi dalam waktu dua detik. Ini juga berfungsi di aplikasi yang mengubah isi daftar tanpa membuka jendela baru.
 
-Untuk membiarkan fokus tetap di tempatnya, nonaktifkan **Navigasi** > **Pindahkan fokus ke jendela baru**. SandFly kemudian hanya membacakan nama jendela, dan geseran berikutnya pindah ke item pertama. Fokus hanya mengikuti fokus masukan saat Anda memindahkan fokus masukan dengan tombol, seperti tombol panah atau Tab. Di TV, fokus selalu berpindah ke jendela baru.
+Untuk membiarkan fokus tetap di tempatnya, nonaktifkan **Navigasi** > **Pindahkan fokus ke jendela baru**. Access Tech Screen Reader kemudian hanya membacakan nama jendela, dan geseran berikutnya pindah ke item pertama. Fokus hanya mengikuti fokus masukan saat Anda memindahkan fokus masukan dengan tombol, seperti tombol panah atau Tab. Di TV, fokus selalu berpindah ke jendela baru.
 
-Saat item yang difokuskan menghilang, seperti iklan yang menciut atau baris daftar yang dihapus, SandFly memfokuskan item yang kini berada di posisinya. Pembacaan berlanjut dari sana.
+Saat item yang difokuskan menghilang, seperti iklan yang menciut atau baris daftar yang dihapus, Access Tech Screen Reader memfokuskan item yang kini berada di posisinya. Pembacaan berlanjut dari sana.
 
 ### Menelusuri layar {#reading-search}
 
 Penelusuran layar mencari item di layar berdasarkan teksnya.
 
-1. Geser ke kiri lalu ke bawah. Ini adalah perintah **Penelusuran layar**, di kategori **SandFly**.
-2. Ketik kata di kolom penelusuran. SandFly mencantumkan item yang cocok dan membacakan jumlah kecocokan.
+1. Geser ke kiri lalu ke bawah. Ini adalah perintah **Penelusuran layar**, di kategori **Access Tech Screen Reader**.
+2. Ketik kata di kolom penelusuran. Access Tech Screen Reader mencantumkan item yang cocok dan membacakan jumlah kecocokan.
 3. Ketuk dua kali hasil untuk memindahkan fokus ke item tersebut.
 
 Jendela penelusuran juga memiliki **Layar berikutnya** dan **Layar sebelumnya**, yang menggulir layar di belakangnya untuk menelusuri lebih banyak isi daftar, **Hapus masukan**, dan **Tutup penelusuran**.
@@ -302,18 +302,18 @@ Kontrol pembacaan **Alamat dan nomor** mencantumkan alamat web, alamat email, no
 
 1. Di layar **Kontrol pembacaan**, tambahkan **Alamat dan nomor**. Setelan ini nonaktif secara default.
 2. Fokuskan item, lalu pilih **Alamat dan nomor**.
-3. Geser ke atas atau ke bawah hingga SandFly membacakan alamat atau nomor yang Anda inginkan.
+3. Geser ke atas atau ke bawah hingga Access Tech Screen Reader membacakan alamat atau nomor yang Anda inginkan.
 4. Ketuk dua kali. Alamat web akan terbuka, alamat email membuka email baru, nomor telepon terbuka di aplikasi telepon (**Telepon** diikuti nomornya), dan kode akan disalin (**Salin** diikuti kodenya).
 
-**Alamat dan nomor** juga merupakan item di menu SandFly dan perintah di kategori **Aktivasi**. **Kontrol pembacaan** > **Alamat dan nomor yang disertakan** mengaktifkan atau menonaktifkan setiap jenis: **Alamat web**, **Alamat email**, **Nomor telepon**, dan **Kode**.
+**Alamat dan nomor** juga merupakan item di menu Access Tech Screen Reader dan perintah di kategori **Aktivasi**. **Kontrol pembacaan** > **Alamat dan nomor yang disertakan** mengaktifkan atau menonaktifkan setiap jenis: **Alamat web**, **Alamat email**, **Nomor telepon**, dan **Kode**.
 
-Nomor telepon ditemukan oleh pengklasifikasi teks Android, yang juga mendeteksi tanggal, waktu, alamat jalan, dan nomor penerbangan. Digit dalam semua itu, serta digit yang menempel pada kata, nama pengguna, waktu, atau jumlah, tidak dicantumkan sebagai kode. Angka lain sepanjang 4 hingga 8 digit, seperti tahun dalam judul berita, dicantumkan sebagai kode. Teks dipindai saat Anda menggeser kontrol pembacaan atau membuka menu SandFly, yang dapat memakan waktu hingga satu detik. Di Android 8, dan saat pengklasifikasi teks tidak merespons dalam satu detik, hanya alamat web dan email yang dicantumkan.
+Nomor telepon ditemukan oleh pengklasifikasi teks Android, yang juga mendeteksi tanggal, waktu, alamat jalan, dan nomor penerbangan. Digit dalam semua itu, serta digit yang menempel pada kata, nama pengguna, waktu, atau jumlah, tidak dicantumkan sebagai kode. Angka lain sepanjang 4 hingga 8 digit, seperti tahun dalam judul berita, dicantumkan sebagai kode. Teks dipindai saat Anda menggeser kontrol pembacaan atau membuka menu Access Tech Screen Reader, yang dapat memakan waktu hingga satu detik. Di Android 8, dan saat pengklasifikasi teks tidak merespons dalam satu detik, hanya alamat web dan email yang dicantumkan.
 
 ### Menyalin teks dari layar {#reading-copy-text}
 
 **Salin teks dari layar**, perintah di kategori **Pengeditan teks** tanpa gerakan secara default, membuka jendela yang menampilkan teks di layar sebagai daftar kotak centang.
 
-Jendela ini mencantumkan teks di layar. Jika layar memiliki daftar atau halaman yang dapat digulir, jendela ini memiliki **Gulir ke atas** di atas daftar dan **Gulir ke bawah** di bawahnya. Keduanya menggulir daftar di layar satu halaman melewati teks yang sudah dicantumkan, lalu menambahkan teks halaman itu. SandFly mengucapkan jumlah bagian yang ditambahkan, seperti "5 item ditambahkan". Bagian yang dicentang tetap dicentang. Saat daftar berada di awal atau akhirnya, SandFly mengucapkan "Tidak ada teks lagi". Saat jendela ditutup, daftar digulir kembali ke posisi semula.
+Jendela ini mencantumkan teks di layar. Jika layar memiliki daftar atau halaman yang dapat digulir, jendela ini memiliki **Gulir ke atas** di atas daftar dan **Gulir ke bawah** di bawahnya. Keduanya menggulir daftar di layar satu halaman melewati teks yang sudah dicantumkan, lalu menambahkan teks halaman itu. Access Tech Screen Reader mengucapkan jumlah bagian yang ditambahkan, seperti "5 item ditambahkan". Bagian yang dicentang tetap dicentang. Saat daftar berada di awal atau akhirnya, Access Tech Screen Reader mengucapkan "Tidak ada teks lagi". Saat jendela ditutup, daftar digulir kembali ke posisi semula.
 
 1. Jalankan **Salin teks dari layar**.
 2. Di bawah **Granularitas**, pilih cara teks dibagi: **Alamat dan nomor**, **Karakter**, **Kata**, atau **Paragraf**. **Kata** dipilih terlebih dahulu.
@@ -322,11 +322,11 @@ Jendela ini mencantumkan teks di layar. Jika layar memiliki daftar atau halaman 
 
 **Alamat dan nomor** mencantumkan setiap alamat web, alamat email, nomor telepon, dan kode di layar persis seperti tertulis, sehingga Anda dapat menyalin nomor telepon alih-alih meneleponnya. Opsi ini hanya muncul jika layar memilikinya, dan mencantumkan semua jenis, apa pun setelan **Alamat dan nomor yang disertakan**. Pencariannya dapat membuat jendela terbuka hingga satu detik lebih lama.
 
-Jendela ini menampung paling banyak 1.000 bagian. Jika teks lebih panjang, SandFly membacakan "Daftar dipotong pada" diikuti jumlah bagiannya. Untuk cara lain menyalin teks, lihat [](#typing).
+Jendela ini menampung paling banyak 1.000 bagian. Jika teks lebih panjang, Access Tech Screen Reader membacakan "Daftar dipotong pada" diikuti jumlah bagiannya. Untuk cara lain menyalin teks, lihat [](#typing).
 
 ### Setelan navigasi {#reading-navigation-settings}
 
-Layar **Navigasi** di setelan SandFly memiliki setelan berikut:
+Layar **Navigasi** di setelan Access Tech Screen Reader memiliki setelan berikut:
 
 - **Lanjutkan dari ujung lain**: Menggeser melewati item terakhir pindah ke item pertama, dan melewati item pertama pindah ke item terakhir. Aktif secara default. Lihat [](#reading-wrap).
 - **Berhenti di item terakhir sebelum kembali ke awal**: Geseran pertama melewati ujung berhenti di sana. Geseran berikutnya baru kembali ke awal atau akhir. Aktif secara default.
@@ -348,5 +348,5 @@ Layar **Navigasi** di setelan SandFly memiliki setelan berikut:
 
 Di Telegram dan aplikasi turunannya, seperti Nekogram:
 
-- Dengan **Navigasi** > **Bacakan kutipan balasan Telegram bersama pesannya** aktif (setelan default), SandFly membacakan kutipan pesan yang dibalas bersama pesan balasannya, setelah waktu, sebagai "membalas" diikuti pengirim dan teksnya. Kutipan tidak mendapat fokus tersendiri. Untuk melihat pesan yang dikutip, gunakan **Buka pesan yang dikutip** di tindakan pesan. Nonaktifkan setelan ini agar kutipan menjadi item tersendiri. Saat setelan ini nonaktif, **Buka pesan yang dikutip** tidak tersedia.
+- Dengan **Navigasi** > **Bacakan kutipan balasan Telegram bersama pesannya** aktif (setelan default), Access Tech Screen Reader membacakan kutipan pesan yang dibalas bersama pesan balasannya, setelah waktu, sebagai "membalas" diikuti pengirim dan teksnya. Kutipan tidak mendapat fokus tersendiri. Untuk melihat pesan yang dikutip, gunakan **Buka pesan yang dikutip** di tindakan pesan. Nonaktifkan setelan ini agar kutipan menjadi item tersendiri. Saat setelan ini nonaktif, **Buka pesan yang dikutip** tidak tersedia.
 - Tombol Bagikan di samping setiap pesan dalam saluran tidak difokuskan saat Anda menggeser atau menyentuh layar. Tombol ini berada di tindakan pesan, dengan nama yang diberikan Telegram, seperti **Bagikan**.

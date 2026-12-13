@@ -1,16 +1,16 @@
 ## Skrip dan label khusus {#scripts}
 
-Skrip mengubah cara kerja SandFly di satu aplikasi atau di semua aplikasi, atau menambahkan perintah ke SandFly. Skrip dapat mengganti label atau menyembunyikan item, mengubah ucapan SandFly, menambahkan tindakan, gerakan, dan pintasan keyboard, serta menjalankan langkah-langkah saat sesuatu terjadi di layar. Anda dapat menginstal skrip buatan orang lain, atau membuatnya sendiri di pembuat skrip tanpa menulis kode.
+Skrip mengubah cara kerja Access Tech Screen Reader di satu aplikasi atau di semua aplikasi, atau menambahkan perintah ke Access Tech Screen Reader. Skrip dapat mengganti label atau menyembunyikan item, mengubah ucapan Access Tech Screen Reader, menambahkan tindakan, gerakan, dan pintasan keyboard, serta menjalankan langkah-langkah saat sesuatu terjadi di layar. Anda dapat menginstal skrip buatan orang lain, atau membuatnya sendiri di pembuat skrip tanpa menulis kode.
 
 Label khusus adalah nama yang Anda berikan pada item yang belum memiliki nama atau memiliki nama yang salah, seperti tombol tanpa label.
 
-Skrip hanya berjalan di ponsel dan tablet. Di jam tangan dan TV, SandFly mengucapkan "Skrip tidak tersedia di perangkat ini".
+Skrip hanya berjalan di ponsel dan tablet. Di jam tangan dan TV, Access Tech Screen Reader mengucapkan "Skrip tidak tersedia di perangkat ini".
 
 Untuk menulis skrip dalam bahasa Lua, lihat [](#api-scripting).
 
 ### Skrip {#scripts-overview}
 
-**Skrip** di setelan SandFly menampilkan daftar skrip terinstal dalam dua kelompok:
+**Skrip** di setelan Access Tech Screen Reader menampilkan daftar skrip terinstal dalam dua kelompok:
 
 - **Skrip aplikasi**: skrip yang berjalan di aplikasi yang ditentukannya.
 - **Plugin global**: skrip yang berjalan di semua aplikasi.
@@ -28,7 +28,7 @@ Layar **Skrip** juga memiliki:
 - **Perbarui skrip secara otomatis** dan **Periksa pembaruan**. Lihat [](#scripts-updates).
 - **Tambahkan contoh skrip**: menginstal skrip yang mengucapkan nama setiap aplikasi yang Anda buka, sebagai skrip awal untuk dipelajari. Opsi ini ditampilkan hingga Anda menginstalnya.
 
-Skrip tidak mengubah layar milik SandFly, seperti setelan SandFly. Skrip berhenti saat layar mati, kecuali skrip yang Anda izinkan untuk tetap berjalan. Skrip juga berhenti saat SandFly dijeda.
+Skrip tidak mengubah layar milik Access Tech Screen Reader, seperti setelan Access Tech Screen Reader. Skrip berhenti saat layar mati, kecuali skrip yang Anda izinkan untuk tetap berjalan. Skrip juga berhenti saat Access Tech Screen Reader dijeda.
 
 ### Menginstal skrip {#scripts-install}
 
@@ -40,11 +40,11 @@ Untuk menginstal file skrip:
 2. Pilih file `.lua` atau `.zip`.
 3. Tinjau dialog instalasi, lalu pilih **Instal**. Lihat [](#scripts-install-dialog).
 
-Anda juga dapat membuka atau membagikan file skrip, atau tautan `https` ke file skrip, dengan **Instal skrip SandFly**, misalnya dari aplikasi perpesanan, pengelola file, atau daftar unduhan browser. Untuk tautan yang dikirim aplikasi lain, SandFly menampilkan alamatnya dan baru mengunduh skrip setelah Anda memilih **Unduh**. Tautan ke seluruh repositori tidak dapat digunakan: buka skrip yang diinginkan di repositori, lalu bagikan tautannya.
+Anda juga dapat membuka atau membagikan file skrip, atau tautan `https` ke file skrip, dengan **Instal skrip Access Tech Screen Reader**, misalnya dari aplikasi perpesanan, pengelola file, atau daftar unduhan browser. Untuk tautan yang dikirim aplikasi lain, Access Tech Screen Reader menampilkan alamatnya dan baru mengunduh skrip setelah Anda memilih **Unduh**. Tautan ke seluruh repositori tidak dapat digunakan: buka skrip yang diinginkan di repositori, lalu bagikan tautannya.
 
 #### Menemukan skrip di sumber skrip {#scripts-sources}
 
-Sumber skrip adalah repositori skrip publik di GitHub, GitLab, Codeberg, Gitea, atau Bitbucket. **Skrip** > **Sumber skrip** menampilkan daftar sumber tersebut. Repositori skrip SandFly sudah tersedia dalam daftar secara default.
+Sumber skrip adalah repositori skrip publik di GitHub, GitLab, Codeberg, Gitea, atau Bitbucket. **Skrip** > **Sumber skrip** menampilkan daftar sumber tersebut. Repositori skrip Access Tech Screen Reader sudah tersedia dalam daftar secara default.
 
 Untuk menambahkan sumber:
 
@@ -54,61 +54,61 @@ Untuk menambahkan sumber:
 
 Pilih sebuah sumber untuk melihat daftar skripnya. Pilih skrip untuk mengunduhnya dan membuka dialog instalasi. Jika daftar gagal dimuat, pilih **Coba lagi**. **Hapus sumber** menghapus sumber dari daftar. Skrip yang sudah diinstal dari sumber tersebut tetap terinstal.
 
-#### Direktori SandFly {#scripts-directory}
+#### Direktori Access Tech Screen Reader {#scripts-directory}
 
-Direktori SandFly menyimpan skrip, tema suara, dan item SandFly seperti makro yang diunggah pengguna SandFly; untuk item, lihat [](#profiles-item-directory). **Skrip** > **Direktori SandFly** mencantumkan skripnya menurut nama, dengan versinya, apakah SandFly menandatanganinya, siapa yang mengunggahnya, penilaiannya, dan deskripsinya. **Telusuri** mencari skrip menurut nama, penulis, pengunggah, atau deskripsi; **Tampilkan lainnya** memuat 50 skrip berikutnya.
+Direktori Access Tech Screen Reader menyimpan skrip, tema suara, dan item Access Tech Screen Reader seperti makro yang diunggah pengguna Access Tech Screen Reader; untuk item, lihat [](#profiles-item-directory). **Skrip** > **Direktori Access Tech Screen Reader** mencantumkan skripnya menurut nama, dengan versinya, apakah Access Tech Screen Reader menandatanganinya, siapa yang mengunggahnya, penilaiannya, dan deskripsinya. **Telusuri** mencari skrip menurut nama, penulis, pengunggah, atau deskripsi; **Tampilkan lainnya** memuat 50 skrip berikutnya.
 
 Pilih sebuah skrip, lalu:
 
 - **Instal**: mengunduh skrip dan membuka dialog instal.
 - **Ulasan**: mencantumkan ulasannya; lihat [](#scripts-directory-reviews).
-- **Laporkan**: mengirim alasan ke developer SandFly, seperti malware atau konten yang tidak pantas ada di direktori.
+- **Laporkan**: mengirim alasan ke developer Access Tech Screen Reader, seperti malware atau konten yang tidak pantas ada di direktori.
 
-Untuk mengunggah skrip, buka halamannya di **Skrip** lalu pilih **Unggah ke direktori SandFly**. Unggahan memerlukan akun SandFly; jika belum ada akun yang masuk, SandFly meminta Anda masuk lebih dulu. Lihat [](#sandfly-account).
+Untuk mengunggah skrip, buka halamannya di **Skrip** lalu pilih **Unggah ke direktori Access Tech Screen Reader**. Unggahan memerlukan akun Access Tech Screen Reader; jika belum ada akun yang masuk, Access Tech Screen Reader meminta Anda masuk lebih dulu. Lihat [](#sandfly-account).
 
 Skrip dikenali dari `id` di manifesnya. Akun pertama yang mengunggah sebuah `id` menjadi pemiliknya; hanya akun itu yang dapat mengunggah versi yang lebih baru. Setiap unggahan memerlukan `version` yang lebih tinggi dari versi-versi sebelumnya. Unggahan yang sama dengan skrip yang sudah ada di direktori ditolak, walaupun dengan `id` atau nama yang berbeda.
 
-Di bawah **Unggahan**, **Akun SandFly** digunakan untuk masuk, mengubah nama yang ditampilkan pada unggahan, atau keluar. **Unggahan Anda** mencantumkan apa yang Anda unggah, beserta jumlah unduhan dan penilaiannya; pilih salah satunya, lalu **Ulasan** untuk membaca ulasannya, atau **Hapus** untuk menghapusnya dari direktori. Salinan yang terinstal tetap terinstal. **Notifikasi ulasan** mencantumkan notifikasi untuk akun yang sedang masuk; lihat [](#scripts-directory-reviews).
+Di bawah **Unggahan**, **Akun Access Tech Screen Reader** digunakan untuk masuk, mengubah nama yang ditampilkan pada unggahan, atau keluar. **Unggahan Anda** mencantumkan apa yang Anda unggah, beserta jumlah unduhan dan penilaiannya; pilih salah satunya, lalu **Ulasan** untuk membaca ulasannya, atau **Hapus** untuk menghapusnya dari direktori. Salinan yang terinstal tetap terinstal. **Notifikasi ulasan** mencantumkan notifikasi untuk akun yang sedang masuk; lihat [](#scripts-directory-reviews).
 
-Developer SandFly dapat menandatangani skrip di direktori, menghapus unggahan, dan memblokir akun agar tidak dapat mengunggah. Akun yang diblokir tetap dapat dipakai untuk Settings sync. Versi baru sebuah skrip belum ditandatangani sampai developer SandFly menandatanganinya. Lihat [](#scripts-updates).
+Developer Access Tech Screen Reader dapat menandatangani skrip di direktori, menghapus unggahan, dan memblokir akun agar tidak dapat mengunggah. Akun yang diblokir tetap dapat dipakai untuk Settings sync. Versi baru sebuah skrip belum ditandatangani sampai developer Access Tech Screen Reader menandatanganinya. Lihat [](#scripts-updates).
 
-#### Ulasan di direktori SandFly {#scripts-directory-reviews}
+#### Ulasan di direktori Access Tech Screen Reader {#scripts-directory-reviews}
 
-Setiap skrip, tema suara, dan item di direktori SandFly dapat dinilai dari 1 sampai 5 bintang dan diulas. Daftar menampilkan penilaian rata-rata dan jumlah ulasan setiap unggahan. **Ulasan** mencantumkan ulasan sebuah unggahan, dimulai dari yang terbaru, masing-masing dengan penilaian, penulis, tanggal, versi yang diulas, dan tanggapan pengunggah.
+Setiap skrip, tema suara, dan item di direktori Access Tech Screen Reader dapat dinilai dari 1 sampai 5 bintang dan diulas. Daftar menampilkan penilaian rata-rata dan jumlah ulasan setiap unggahan. **Ulasan** mencantumkan ulasan sebuah unggahan, dimulai dari yang terbaru, masing-masing dengan penilaian, penulis, tanggal, versi yang diulas, dan tanggapan pengunggah.
 
-- **Tulis ulasan**: pilih **Penilaian** dan masukkan **Teks ulasan**, yang boleh kosong. Ulasan memerlukan akun SandFly; satu ulasan untuk setiap akun dan unggahan. Unggahan Anda sendiri tidak dapat diulas. Setelah ditulis, **Ulasan Anda** dicantumkan paling atas.
+- **Tulis ulasan**: pilih **Penilaian** dan masukkan **Teks ulasan**, yang boleh kosong. Ulasan memerlukan akun Access Tech Screen Reader; satu ulasan untuk setiap akun dan unggahan. Unggahan Anda sendiri tidak dapat diulas. Setelah ditulis, **Ulasan Anda** dicantumkan paling atas.
 - Pilih sebuah ulasan untuk membukanya. Pilih ulasan itu lagi untuk **Edit ulasan** dan **Hapus ulasan** (ulasan Anda sendiri), **Tanggapi** (pengunggah item), atau **Laporkan**. Di bawah **Tanggapan**, pengunggah mengedit atau menghapus tanggapannya, dan orang lain melaporkannya.
-- Setiap pengeditan disimpan. **Riwayat revisi ulasan** dan **Riwayat revisi tanggapan** mencantumkan setiap versi ulasan atau tanggapan, dengan tanggal dan penilaiannya; versi yang ditulis developer SandFly bertanda **diedit oleh SandFly**.
+- Setiap pengeditan disimpan. **Riwayat revisi ulasan** dan **Riwayat revisi tanggapan** mencantumkan setiap versi ulasan atau tanggapan, dengan tanggal dan penilaiannya; versi yang ditulis developer Access Tech Screen Reader bertanda **diedit oleh Access Tech Screen Reader**.
 - Menghapus ulasan atau tanggapan Anda juga menghapus versi sebelumnya. Tanggapan pada ulasan yang dihapus ikut terhapus.
 
-Developer SandFly dapat mengedit dan menghapus ulasan dan tanggapan, serta menghapus versi sebelumnya. Ulasan atau tanggapan yang dihapus SandFly ditampilkan kepada penulisnya sebagai **Dihapus oleh SandFly** beserta alasannya, dan tidak dapat diedit atau ditulis lagi.
+Developer Access Tech Screen Reader dapat mengedit dan menghapus ulasan dan tanggapan, serta menghapus versi sebelumnya. Ulasan atau tanggapan yang dihapus Access Tech Screen Reader ditampilkan kepada penulisnya sebagai **Dihapus oleh Access Tech Screen Reader** beserta alasannya, dan tidak dapat diedit atau ditulis lagi.
 
 **Notifikasi ulasan**, di bawah **Unggahan**, mencantumkan:
 
 - ulasan baru dan yang diedit untuk unggahan Anda;
 - tanggapan baru dan yang diedit untuk ulasan Anda;
-- perubahan yang dibuat developer SandFly pada ulasan dan tanggapan Anda, beserta alasannya.
+- perubahan yang dibuat developer Access Tech Screen Reader pada ulasan dan tanggapan Anda, beserta alasannya.
 
-Pilih sebuah notifikasi untuk membuka ulasannya. Selama SandFly aktif dan ada akun yang masuk, SandFly memeriksa notifikasi baru setiap jam dan menampilkan masing-masing sebagai notifikasi Android di saluran **Direktori SandFly**; lebih dari 5 sekaligus ditampilkan sebagai satu notifikasi. Notifikasi dari sebelum akun masuk di ponsel ini tetap dicantumkan, tetapi tidak ditampilkan. Membuka **Notifikasi ulasan** menandainya sudah dibaca.
+Pilih sebuah notifikasi untuk membuka ulasannya. Selama Access Tech Screen Reader aktif dan ada akun yang masuk, Access Tech Screen Reader memeriksa notifikasi baru setiap jam dan menampilkan masing-masing sebagai notifikasi Android di saluran **Direktori Access Tech Screen Reader**; lebih dari 5 sekaligus ditampilkan sebagai satu notifikasi. Notifikasi dari sebelum akun masuk di ponsel ini tetap dicantumkan, tetapi tidak ditampilkan. Membuka **Notifikasi ulasan** menandainya sudah dibaca.
 
 #### Meninjau skrip sebelum menginstal {#scripts-install-dialog}
 
-Sebelum SandFly menginstal skrip, dialog instalasi menampilkan:
+Sebelum Access Tech Screen Reader menginstal skrip, dialog instalasi menampilkan:
 
-- Asal skrip: dari file, tautan, sumber skrip, atau **Disertakan dengan SandFly.**
-- Apakah SandFly menandatangani skrip tersebut. SandFly menandatangani skrip di repositorinya sendiri. Skrip yang ditandatangani menampilkan **Ditandatangani oleh SandFly.** dari mana pun asalnya. Skrip lain menampilkan **Tidak ditandatangani oleh SandFly.** Skrip bertanda tangan yang diubah setelah ditandatangani menampilkan peringatan bahwa tanda tangannya tidak cocok. Nama penulis di dalam skrip adalah apa pun yang ditulis pembuatnya. Hanya tanda tangan yang membuktikan bahwa skrip berasal dari SandFly.
-- **Skrip ini dapat:** izin yang dibutuhkan skrip. Izin bertanda "Izinkan hanya untuk skrip tepercaya" memberi skrip akses ke data sensitif atau ke seluruh SandFly. Lihat [](#scripts-permissions).
-- **Skrip ini menambahkan:** perintah yang ditambahkan skrip, beserta gerakan, tombol, item Menu SandFly, dan kontrol pembacaannya.
+- Asal skrip: dari file, tautan, sumber skrip, atau **Disertakan dengan Access Tech Screen Reader.**
+- Apakah Access Tech Screen Reader menandatangani skrip tersebut. Access Tech Screen Reader menandatangani skrip di repositorinya sendiri. Skrip yang ditandatangani menampilkan **Ditandatangani oleh Access Tech Screen Reader.** dari mana pun asalnya. Skrip lain menampilkan **Tidak ditandatangani oleh Access Tech Screen Reader.** Skrip bertanda tangan yang diubah setelah ditandatangani menampilkan peringatan bahwa tanda tangannya tidak cocok. Nama penulis di dalam skrip adalah apa pun yang ditulis pembuatnya. Hanya tanda tangan yang membuktikan bahwa skrip berasal dari Access Tech Screen Reader.
+- **Skrip ini dapat:** izin yang dibutuhkan skrip. Izin bertanda "Izinkan hanya untuk skrip tepercaya" memberi skrip akses ke data sensitif atau ke seluruh Access Tech Screen Reader. Lihat [](#scripts-permissions).
+- **Skrip ini menambahkan:** perintah yang ditambahkan skrip, beserta gerakan, tombol, item Menu Access Tech Screen Reader, dan kontrol pembacaannya.
 
-Jika skrip dibuat untuk versi SandFly yang berbeda, dialog memberi tahu bahwa sebagian fitur mungkin tidak berfungsi, dan tombolnya menjadi **Tetap instal**.
+Jika skrip dibuat untuk versi Access Tech Screen Reader yang berbeda, dialog memberi tahu bahwa sebagian fitur mungkin tidak berfungsi, dan tombolnya menjadi **Tetap instal**.
 
 Mengimpor skrip yang sudah terinstal akan memperbaruinya, sambil mempertahankan data dan setelannya. Dialog menampilkan versi yang digantikan, mencantumkan izin baru, dan memberi peringatan jika versi baru memiliki penulis yang berbeda.
 
 ### Memperbarui skrip {#scripts-updates}
 
-Sekali sehari, SandFly memeriksa apakah sumber setiap skrip yang terinstal memiliki versi yang lebih baru. Untuk memeriksa sekarang, buka **Skrip** > **Periksa pembaruan**.
+Sekali sehari, Access Tech Screen Reader memeriksa apakah sumber setiap skrip yang terinstal memiliki versi yang lebih baru. Untuk memeriksa sekarang, buka **Skrip** > **Periksa pembaruan**.
 
-Saat **Perbarui skrip secara otomatis** aktif, SandFly menginstal versi lebih baru tanpa bertanya jika penulisnya sama, tidak memerlukan izin baru, dibuat untuk versi SandFly ini, dan berasal dari sumber skrip tersebut. Versi lebih baru dari repositori SandFly hanya diinstal otomatis jika ditandatangani oleh SandFly. **Perbarui skrip secara otomatis** aktif secara default.
+Saat **Perbarui skrip secara otomatis** aktif, Access Tech Screen Reader menginstal versi lebih baru tanpa bertanya jika penulisnya sama, tidak memerlukan izin baru, dibuat untuk versi Access Tech Screen Reader ini, dan berasal dari sumber skrip tersebut. Versi lebih baru dari repositori Access Tech Screen Reader hanya diinstal otomatis jika ditandatangani oleh Access Tech Screen Reader. **Perbarui skrip secara otomatis** aktif secara default.
 
 Versi lebih baru lainnya dicantumkan di bawah **Pembaruan** pada layar **Skrip**. Pilih salah satunya untuk membuka dialog instalasi.
 
@@ -123,13 +123,13 @@ Buka **Skrip** lalu pilih skripnya. Halamannya berisi:
 - **Edit kode**: mengubah kode skrip. Tidak ditampilkan untuk skrip yang dibuat di pembuat skrip. Lihat [](#scripts-code).
 - **Edit di pembuat skrip**, untuk skrip yang dibuat di pembuat skrip, atau **Salin ke pembuat skrip** untuk skrip lain. Lihat [](#scripts-builder-manage).
 - **Ubah dengan SandFly Pro**: ditampilkan untuk skrip yang dibuat di pembuat skrip, dengan SandFly Pro. Lihat [](#scripts-builder-pro).
-- **Kompatibilitas**: ditampilkan jika skrip dibuat untuk versi SandFly yang berbeda.
+- **Kompatibilitas**: ditampilkan jika skrip dibuat untuk versi Access Tech Screen Reader yang berbeda.
 - **Buka halaman beranda**: membuka halaman web skrip setelah Anda mengonfirmasi alamatnya.
 - **Setelan**: setelan milik skrip, jika ada.
 - **Izin**: tombol beralih untuk setiap izin yang dibutuhkan skrip. Lihat [](#scripts-permissions).
 - **Perintah**: perintah milik skrip beserta gerakan dan tombolnya. Lihat [](#scripts-commands).
 - **Jalankan lebih awal** dan **Jalankan lebih akhir**: urutan skrip yang mengubah ucapan yang sama. Skrip aplikasi selalu dijalankan lebih dulu.
-- **Log**: output dan error skrip sejak SandFly mulai berjalan. Lihat [](#scripts-log).
+- **Log**: output dan error skrip sejak Access Tech Screen Reader mulai berjalan. Lihat [](#scripts-log).
 - **Hapus data tersimpan**: menghapus data yang disimpan oleh skrip, setelah Anda mengonfirmasi.
 - **Hapus**: menghapus skrip beserta kode, data, dan setelannya setelah Anda mengonfirmasi.
 
@@ -139,7 +139,7 @@ Buka **Skrip** lalu pilih skripnya. Halamannya berisi:
 
 **Edit kode**, di halaman skrip yang tidak dibuat di pembuat skrip, membuka file yang sama di kolom teks. **Simpan** memeriksa kode seperti **Impor skrip** memeriksa file skrip, lalu mengganti kode skrip yang terinstal. Skrip tetap mempertahankan tombol beralih, izin, gerakan, tombol, setelan, dan data tersimpannya, lalu berjalan lagi dengan kode baru. `id` di manifes harus tetap sama. Jika kode meminta izin yang sebelumnya tidak diminta skrip, dialog instalasi mencantumkannya terlebih dahulu. Lihat [](#scripts-install-dialog). File lain dari skrip yang berasal dari file `.zip` tetap seperti semula.
 
-**Skrip baru dari kode**, di layar **Skrip**, membuka kolom teks kosong. Masukkan seluruh file `main.lua`, dengan `local manifest = { ... }` sebelum kodenya, lalu pilih **Simpan**. SandFly memeriksa kode seperti saat memeriksa file skrip dan menampilkan dialog instalasi. Manifes dengan `id` skrip yang sudah terinstal akan memperbarui skrip tersebut.
+**Skrip baru dari kode**, di layar **Skrip**, membuka kolom teks kosong. Masukkan seluruh file `main.lua`, dengan `local manifest = { ... }` sebelum kodenya, lalu pilih **Simpan**. Access Tech Screen Reader memeriksa kode seperti saat memeriksa file skrip dan menampilkan dialog instalasi. Manifes dengan `id` skrip yang sudah terinstal akan memperbarui skrip tersebut.
 
 Jika kode tidak dapat diinstal, **Skrip tidak disimpan** menampilkan alasannya, dan kode tetap terbuka untuk diubah. Jika Anda kembali saat ada perubahan yang belum disimpan, **Buang perubahan?** terbuka: pilih **Buang** atau **Lanjut mengedit**.
 
@@ -155,48 +155,48 @@ Izin yang ada meliputi:
 
 - **Membaca layar**
 - **Mengklik, menggulir, mengetik, dan memindahkan fokus**
-- **Menerima dan mengubah ucapan SandFly**
+- **Menerima dan mengubah ucapan Access Tech Screen Reader**
 - **Membaca kolom sandi**
-- **Menambahkan gerakan, tombol, item menu, dan kontrol pembacaan, serta menjalankan perintah SandFly**
+- **Menambahkan gerakan, tombol, item menu, dan kontrol pembacaan, serta menjalankan perintah Access Tech Screen Reader**
 - **Menggunakan internet**
 - **Membaca dan mengubah papan klip**
 - **Kembali atau ke layar utama, membuka notifikasi, menampilkan daftar aplikasi, membuka aplikasi, setelan, dan tautan, mengirim intent ke aplikasi, mengubah volume, mode pendering, dan setelan perangkat seperti Wi-Fi dan senter, mengontrol media, menyetel pengatur waktu dan alarm, serta memulai panggilan dan pesan**
 - **Membaca dan mengubah notifikasi yang diucapkan**
 - **Melihat semua aktivitas di setiap aplikasi, termasuk pengetikan**
 - **Menampilkan dialog di atas aplikasi apa pun**: skrip juga dapat membuka jendelanya sendiri, dengan nama skrip di aplikasi terbaru.
-- **Membaca, mengubah, dan menghapus file di penyimpanan bersama**: saat pertama kali Anda memakai bagian skrip yang memerlukannya, SandFly menawarkan untuk membuka setelan Android, tempat Anda mengaktifkan Akses semua file untuk SandFly. Skrip yang menjalankan kode Java juga mendapat akses ini, dan SandFly mencantumkannya. Folder aplikasi tidak termasuk. Memerlukan Android 11 atau yang lebih baru; tidak tersedia di build Google Play.
-- **Menjalankan kode Java dengan semua akses SandFly, di setiap aplikasi**: tidak ada izin lain yang membatasi skrip yang memiliki izin ini.
+- **Membaca, mengubah, dan menghapus file di penyimpanan bersama**: saat pertama kali Anda memakai bagian skrip yang memerlukannya, Access Tech Screen Reader menawarkan untuk membuka setelan Android, tempat Anda mengaktifkan Akses semua file untuk Access Tech Screen Reader. Skrip yang menjalankan kode Java juga mendapat akses ini, dan Access Tech Screen Reader mencantumkannya. Folder aplikasi tidak termasuk. Memerlukan Android 11 atau yang lebih baru; tidak tersedia di build Google Play.
+- **Menjalankan kode Java dengan semua akses Access Tech Screen Reader, di setiap aplikasi**: tidak ada izin lain yang membatasi skrip yang memiliki izin ini.
 
 Izinkan akses internet, papan klip, sandi, tindakan sistem, notifikasi, semua aktivitas, dialog, penyimpanan bersama, dan kode Java hanya untuk skrip dari orang yang Anda percaya.
 
 #### Perintah skrip {#scripts-commands}
 
-Skrip dapat menambahkan perintah yang bisa Anda jalankan dengan gerakan, pintasan keyboard, Menu SandFly, atau kontrol pembacaan. Perintah dari skrip terinstal juga terdapat dalam kelompok **Skrip** di **Perintah**, tempat Anda dapat menetapkannya seperti perintah lainnya. Daftar perintah, seperti daftar untuk sebuah gerakan, **Gerakan di aplikasi**, pintasan keyboard, menu, makro, dan perintah suara, menampilkan skrip di bawah **Skrip**, masing-masing dengan perintahnya sendiri. Di tempat lain, seperti pada perintah yang dijalankan sebuah gerakan dan di hasil penelusuran, perintah skrip dinamai "Nama skrip: perintah". Lihat [](#commands).
+Skrip dapat menambahkan perintah yang bisa Anda jalankan dengan gerakan, pintasan keyboard, Menu Access Tech Screen Reader, atau kontrol pembacaan. Perintah dari skrip terinstal juga terdapat dalam kelompok **Skrip** di **Perintah**, tempat Anda dapat menetapkannya seperti perintah lainnya. Daftar perintah, seperti daftar untuk sebuah gerakan, **Gerakan di aplikasi**, pintasan keyboard, menu, makro, dan perintah suara, menampilkan skrip di bawah **Skrip**, masing-masing dengan perintahnya sendiri. Di tempat lain, seperti pada perintah yang dijalankan sebuah gerakan dan di hasil penelusuran, perintah skrip dinamai "Nama skrip: perintah". Lihat [](#commands).
 
 Untuk mengubah gerakan dan tombol dari perintah skrip:
 
 1. Buka **Skrip**, pilih skripnya, lalu pilih perintah di bawah **Perintah**.
 2. Pilih salah satu opsi berikut:
-   - Gerakan atau tombol dalam daftar: **Nonaktifkan** mempertahankan perintah SandFly pada gerakan atau tombol tersebut. **Hapus** menghapusnya dari perintah.
-   - **Lakukan gerakan atau tekan tombol**: menetapkan gerakan berikutnya yang Anda lakukan, atau tombol yang Anda tekan bersama tombol pengubah SandFly.
+   - Gerakan atau tombol dalam daftar: **Nonaktifkan** mempertahankan perintah Access Tech Screen Reader pada gerakan atau tombol tersebut. **Hapus** menghapusnya dari perintah.
+   - **Lakukan gerakan atau tekan tombol**: menetapkan gerakan berikutnya yang Anda lakukan, atau tombol yang Anda tekan bersama tombol pengubah Access Tech Screen Reader.
    - **Pilih gerakan**: menampilkan daftar gerakan.
    - **Ketik tombol**: masukkan tombol seperti `sf+shift+n`, `sf+t`, `s`, atau `shift+n`.
    - **Pulihkan default**: mengembalikan gerakan dan tombol default skrip. Ditampilkan setelah Anda mengubahnya.
 
-Saat skrip berjalan, gerakan dan tombolnya didahulukan dari milik SandFly. Beberapa skrip hanya dimuat untuk menjalankan perintah. Perintah skrip seperti itu hanya ada di **Perintah**. Jika Anda menjalankan perintah dari skrip yang tidak sedang berjalan di layar saat ini, SandFly mengucapkan "Skrip tidak berjalan di layar ini".
+Saat skrip berjalan, gerakan dan tombolnya didahulukan dari milik Access Tech Screen Reader. Beberapa skrip hanya dimuat untuk menjalankan perintah. Perintah skrip seperti itu hanya ada di **Perintah**. Jika Anda menjalankan perintah dari skrip yang tidak sedang berjalan di layar saat ini, Access Tech Screen Reader mengucapkan "Skrip tidak berjalan di layar ini".
 
 #### Log dan error skrip {#scripts-log}
 
-**Log**, di halaman skrip, mencantumkan output dan error skrip sejak SandFly mulai berjalan, lengkap dengan waktu setiap entri. **Salin log** menyalinnya, misalnya untuk dikirim ke penulis skrip. **Hapus log** mengosongkannya.
+**Log**, di halaman skrip, mencantumkan output dan error skrip sejak Access Tech Screen Reader mulai berjalan, lengkap dengan waktu setiap entri. **Salin log** menyalinnya, misalnya untuk dikirim ke penulis skrip. **Hapus log** mengosongkannya.
 
-Skrip yang mengalami error berulang akan dinonaktifkan secara otomatis, dan SandFly mengucapkan "<nama> dinonaktifkan setelah error berulang. Lihat log-nya di Skrip."
+Skrip yang mengalami error berulang akan dinonaktifkan secara otomatis, dan Access Tech Screen Reader mengucapkan "<nama> dinonaktifkan setelah error berulang. Lihat log-nya di Skrip."
 
 ### Menonaktifkan skrip {#scripts-turn-off}
 
 - Untuk menonaktifkan satu skrip, matikan **Aktifkan** di halamannya.
 - Untuk menonaktifkan semua skrip, aktifkan **Skrip** > **Nonaktifkan semua skrip**. Setiap skrip mempertahankan tombol beralihnya masing-masing untuk saat Anda mengaktifkan kembali skrip.
 
-Perintah **Aktifkan atau nonaktifkan semua skrip**, di kelompok perintah **SandFly**, berfungsi sama dengan **Nonaktifkan semua skrip**, dan mengucapkan "Skrip nonaktif" atau "Skrip aktif". Gunakan perintah ini jika ada skrip yang membuat Anda tidak bisa menggunakan aplikasi. Lihat [](#commands).
+Perintah **Aktifkan atau nonaktifkan semua skrip**, di kelompok perintah **Access Tech Screen Reader**, berfungsi sama dengan **Nonaktifkan semua skrip**, dan mengucapkan "Skrip nonaktif" atau "Skrip aktif". Gunakan perintah ini jika ada skrip yang membuat Anda tidak bisa menggunakan aplikasi. Lihat [](#commands).
 
 ### Membuat skrip {#scripts-builder}
 
@@ -211,9 +211,9 @@ Pembuat skrip akan terbuka. Setiap perubahan langsung disimpan dan berlaku. Bagi
 - **Aplikasi**: aplikasi tempat skrip berjalan. Jika kosong, skrip berjalan di **Semua aplikasi**. **Tambahkan aplikasi** menambahkan aplikasi. Setiap aplikasi dapat dibatasi dengan **Hanya di aktivitas** atau **Hanya di jendela**.
 - **Aturan**: mengubah item. Lihat [](#scripts-builder-rules).
 - **Kontrol pembacaan**: kontrol pembacaan yang berpindah antar-item sejenis. **Tambahkan kontrol pembacaan** menambahkannya beserta item tujuannya.
-- **Perintah**: langkah-langkah yang dijalankan melalui gerakan, tombol, Menu SandFly, atau kontrol pembacaan. Lihat [](#scripts-builder-commands).
+- **Perintah**: langkah-langkah yang dijalankan melalui gerakan, tombol, Menu Access Tech Screen Reader, atau kontrol pembacaan. Lihat [](#scripts-builder-commands).
 - **Pemicu**: langkah-langkah yang berjalan otomatis. Lihat [](#scripts-builder-triggers).
-- **Perubahan ucapan**: mengubah ucapan SandFly. Lihat [](#scripts-builder-speech).
+- **Perubahan ucapan**: mengubah ucapan Access Tech Screen Reader. Lihat [](#scripts-builder-speech).
 - **Setelan**, **Tentang**, dan **Kode**. Lihat [](#scripts-builder-settings).
 - **Skrip**: **Ekspor skrip** dan **Gandakan skrip**. Lihat [](#scripts-builder-manage).
 
@@ -229,27 +229,27 @@ Aturan menentukan suatu item dan mengubahnya. Pilih **Tambahkan aturan** untuk m
 
 - **Label**, **Ucapkan sebagai gantinya**, **Petunjuk penggunaan**, **Status**, **Peran**, dan **Judul**.
 - **Sembunyikan**: **Sembunyikan item**, atau **Sembunyikan item dan item di dalamnya**.
-- **Bisukan perubahan**: menghentikan SandFly membacakan perubahan pada item tersebut, atau termasuk item di dalamnya juga.
+- **Bisukan perubahan**: menghentikan Access Tech Screen Reader membacakan perubahan pada item tersebut, atau termasuk item di dalamnya juga.
 - **Baca sebagai satu item**: membacakan item beserta item di dalamnya sebagai satu kesatuan.
 - **Urutan pembacaan**: **Baca sebelum item** atau **Baca setelah item**.
 - **Ketuk dua kali mengaktifkan** item lain, **Angkat untuk mengaktifkan**, **Sentuh lama setelah (ms)**, dan **Ketuk di layar untuk mengaktifkan**.
-- **Ubah ucapan**: menghapus, mengganti, atau mengubah urutan ucapan SandFly untuk item tersebut. Lihat [](#scripts-builder-speech).
-- **Atur yang dibaca**: memilih bagian yang dibacakan SandFly untuk item, sesuai urutan. **Tambahkan bagian** menambahkan teks item, teksnya sendiri, atau item di dalamnya.
+- **Ubah ucapan**: menghapus, mengganti, atau mengubah urutan ucapan Access Tech Screen Reader untuk item tersebut. Lihat [](#scripts-builder-speech).
+- **Atur yang dibaca**: memilih bagian yang dibacakan Access Tech Screen Reader untuk item, sesuai urutan. **Tambahkan bagian** menambahkan teks item, teksnya sendiri, atau item di dalamnya.
 
 **Tindakan** menambahkan entri ke menu Tindakan milik item. **Tambahkan tindakan** memilih **Fungsi**: **Ketuk item**, **Sentuh lama item**, **Pindahkan fokus ke item**, **Gulir maju item**, **Gulir mundur item**, **Ucapkan teks**, atau **Ucapkan teks item**, serta apakah tampil sebelum atau sesudah tindakan aplikasi. **Tombol di dalam sebagai tindakan** menjadikan tombol di dalam item sebagai tindakannya, dengan opsi **Tombol yang dikecualikan**.
 
 Untuk merekam tindakan:
 
 1. Di bawah **Tindakan**, pilih **Rekam tindakan**. Aplikasi tujuan skrip akan terbuka.
-2. Tekan atau sentuh lama item yang disebutkan aturan, lalu setiap item setelahnya, seperti entri menu yang terbuka, dengan SandFly atau dengan sentuhan.
+2. Tekan atau sentuh lama item yang disebutkan aturan, lalu setiap item setelahnya, seperti entri menu yang terbuka, dengan Access Tech Screen Reader atau dengan sentuhan.
 3. Buka notifikasi **Merekam tindakan**.
 4. Pilih **Simpan**, atau **Rekam lagi**.
 
-Penekanan sebelum penekanan pada item aturan tidak direkam, begitu juga penekanan di SandFly, System UI, dan aplikasi layar utama. Penekanan di aplikasi lain, seperti lembar berbagi, ikut direkam. Penekanan pada item tanpa ID atau label tidak direkam, karena tindakan tidak dapat menemukan item itu lagi; langkah yang direkam lalu diakhiri dengan catatan.
+Penekanan sebelum penekanan pada item aturan tidak direkam, begitu juga penekanan di Access Tech Screen Reader, System UI, dan aplikasi layar utama. Penekanan di aplikasi lain, seperti lembar berbagi, ikut direkam. Penekanan pada item tanpa ID atau label tidak direkam, karena tindakan tidak dapat menemukan item itu lagi; langkah yang direkam lalu diakhiri dengan catatan.
 
 Saat sebuah tindakan berjalan, setiap langkah menunggu itemnya hingga 2 detik. Langkah yang menekan item di dalam item aturan mencari di seluruh layar setelah item aturan hilang, seperti setelah langkah yang membuka layar lain. Jika sebuah langkah tidak menemukan item, tindakan berhenti dan memutar suara, Kembali menutup apa yang dibuka langkah-langkah sebelumnya, dan log skrip menyebutkan langkah tersebut.
 
-Jika aturan merujuk pada item yang baru Anda periksa, kelompok **Item yang diperiksa** menyediakan **Baca sebagai satu item, dengan tombolnya sebagai tindakan** dan **Pilih yang dibaca**, yang mencantumkan bagian-bagian yang dibacakan SandFly untuk item tersebut: bagian yang tidak dicentang akan dihapus dari setiap item serupa. **Aturan untuk** menentukan apakah aturan berlaku bagi **Setiap baris seperti baris tempatnya berada** atau **Setiap item seperti item yang diperiksa**.
+Jika aturan merujuk pada item yang baru Anda periksa, kelompok **Item yang diperiksa** menyediakan **Baca sebagai satu item, dengan tombolnya sebagai tindakan** dan **Pilih yang dibaca**, yang mencantumkan bagian-bagian yang dibacakan Access Tech Screen Reader untuk item tersebut: bagian yang tidak dicentang akan dihapus dari setiap item serupa. **Aturan untuk** menentukan apakah aturan berlaku bagi **Setiap baris seperti baris tempatnya berada** atau **Setiap item seperti item yang diperiksa**.
 
 **Gandakan aturan** menyalin aturan di skrip yang sama, **Salin aturan ke skrip** menyalinnya ke skrip buatan lain, dan **Hapus aturan** menghapusnya.
 
@@ -259,7 +259,7 @@ Jika aturan merujuk pada item yang baru Anda periksa, kelompok **Item yang diper
 
 - **Langkah**: langkah-langkah yang dijalankan perintah, dibuat di editor yang sama dengan langkah makro. Lihat [](#macros).
 - **Gerakan dan pintasan keyboard**: menetapkan perintah di ponsel ini. Lihat [](#scripts-commands).
-- **Default saat dibagikan**: gerakan, tombol, **Di menu SandFly**, dan **Sebagai kontrol pembacaan** yang dimiliki perintah saat skrip diinstal di perangkat lain. **Lakukan gerakan**, di bagian atas daftar **Gerakan**, memilih gerakan yang Anda lakukan; lihat [](#gestures-perform).
+- **Default saat dibagikan**: gerakan, tombol, **Di menu Access Tech Screen Reader**, dan **Sebagai kontrol pembacaan** yang dimiliki perintah saat skrip diinstal di perangkat lain. **Lakukan gerakan**, di bagian atas daftar **Gerakan**, memilih gerakan yang Anda lakukan; lihat [](#gestures-perform).
 - **Ganti nama** dan **Hapus**.
 
 #### Pemicu {#scripts-builder-triggers}
@@ -280,15 +280,15 @@ Pemicu tidak berjalan selama makro berjalan, seperti perintah yang langkah perta
 
 #### Perubahan ucapan {#scripts-builder-speech}
 
-**Tambahkan perubahan ucapan** mengubah apa yang diucapkan SandFly. **Ucapan yang diubah** memilih **Ucapan untuk item**, **Notifikasi** (secara opsional dari satu **Aplikasi**), **Pengumuman**, atau **Semua ucapan**, dengan **Berisi teks (kosong: apa pun)**.
+**Tambahkan perubahan ucapan** mengubah apa yang diucapkan Access Tech Screen Reader. **Ucapan yang diubah** memilih **Ucapan untuk item**, **Notifikasi** (secara opsional dari satu **Aplikasi**), **Pengumuman**, atau **Semua ucapan**, dengan **Berisi teks (kosong: apa pun)**.
 
-**Edit** menerapkan perubahan berikut secara berurutan: **Hapus teks**, **Ganti teks**, **Hapus bagian yang berulang**, **Hapus bagian yang berisi teks**, **Pertahankan bagian pertama**, **Ucapkan sebagai gantinya**, **Ucapkan di awal**, **Ucapkan di akhir**, dan **Jangan ucapkan apa pun**. Bagian adalah potongan teks di antara tanda koma. Di **Ucapkan sebagai gantinya**, **Ucapkan di awal**, dan **Ucapkan di akhir**, `{text}` mewakili apa yang seharusnya diucapkan SandFly. **Pratinjau pada item yang diperiksa** menampilkan hasilnya untuk item yang terakhir Anda periksa.
+**Edit** menerapkan perubahan berikut secara berurutan: **Hapus teks**, **Ganti teks**, **Hapus bagian yang berulang**, **Hapus bagian yang berisi teks**, **Pertahankan bagian pertama**, **Ucapkan sebagai gantinya**, **Ucapkan di awal**, **Ucapkan di akhir**, dan **Jangan ucapkan apa pun**. Bagian adalah potongan teks di antara tanda koma. Di **Ucapkan sebagai gantinya**, **Ucapkan di awal**, dan **Ucapkan di akhir**, `{text}` mewakili apa yang seharusnya diucapkan Access Tech Screen Reader. **Pratinjau pada item yang diperiksa** menampilkan hasilnya untuk item yang terakhir Anda periksa.
 
 #### Setelan, Tentang, dan Kode {#scripts-builder-settings}
 
 - **Setelan** > **Tambahkan setelan**: menambahkan **Beralih**, **Daftar**, **Teks**, **Angka**, atau **Tombol** ke halaman skrip. Langkah-langkah dapat membaca nilai setelan, dan tombol menjalankan pemicu.
 - **Tentang**: **Deskripsi**, **Versi**, **Halaman beranda**, **Muat hanya untuk menjalankan perintah**, dan **Tetap berjalan saat layar mati**.
-- **Kode**: **Kode Lua** yang ditambahkan di akhir skrip, serta **Izin tambahan** yang dibutuhkan kode tersebut. SandFly memeriksa error pada kode Lua sebelum menyimpannya.
+- **Kode**: **Kode Lua** yang ditambahkan di akhir skrip, serta **Izin tambahan** yang dibutuhkan kode tersebut. Access Tech Screen Reader memeriksa error pada kode Lua sebelum menyimpannya.
 
 #### Mengekspor, menduplikat, dan menyalin skrip {#scripts-builder-manage}
 
@@ -305,19 +305,19 @@ Skrip kemudian terbuka di pembuat skrip di bawah **Ditulis oleh SandFly Pro**, b
 
 ### Memeriksa item {#scripts-inspect}
 
-Perintah berikut menampilkan detail yang digunakan skrip dan makro untuk mengenali item. Perintah ini ada di kelompok perintah **Setelan developer**. Secara default, perintah ini belum ditetapkan, dan dapat ditambahkan ke Menu SandFly. Lihat [](#commands).
+Perintah berikut menampilkan detail yang digunakan skrip dan makro untuk mengenali item. Perintah ini ada di kelompok perintah **Setelan developer**. Secara default, perintah ini belum ditetapkan, dan dapat ditambahkan ke Menu Access Tech Screen Reader. Lihat [](#commands).
 
 - **Periksa item yang difokuskan**: membuka jendela **Detail item** untuk item yang sedang difokuskan, berisi **Teks**, **Jenis item**, **Item di dalamnya**, **Detail skrip**, dan **Aplikasi**. Ketuk dua kali sebuah baris untuk menyalin nilainya. **Salin semua** menyalin semua detail. **Tambahkan aturan untuk item ini** menambahkan aturan untuk item tersebut ke skrip buatan yang ada atau ke skrip baru untuk aplikasinya, lalu membukanya.
 - **Salin detail item**: menyalin detail yang sama sebagai teks, lalu mengucapkan "Detail item disalin".
 - **Salin hierarki layar**: menyalin semua item di layar sebagai teks, satu baris untuk setiap item, lalu menyebutkan jumlah item yang disalin.
 
-SandFly mengucapkan "Tidak ada item yang difokuskan" jika tidak ada item yang dapat diperiksa.
+Access Tech Screen Reader mengucapkan "Tidak ada item yang difokuskan" jika tidak ada item yang dapat diperiksa.
 
 ### Label khusus {#scripts-labels}
 
-Label khusus menggantikan nama suatu item, seperti tombol tanpa label di sebuah aplikasi. SandFly membacakan label tersebut setiap kali membacakan itemnya. Anda dapat memberi label pada item yang memiliki ID sumber daya di dalam aplikasi, dan pada kontrol tanpa label yang tidak memiliki ID tersebut.
+Label khusus menggantikan nama suatu item, seperti tombol tanpa label di sebuah aplikasi. Access Tech Screen Reader membacakan label tersebut setiap kali membacakan itemnya. Anda dapat memberi label pada item yang memiliki ID sumber daya di dalam aplikasi, dan pada kontrol tanpa label yang tidak memiliki ID tersebut.
 
-Label untuk kontrol tanpa ID sumber daya disimpan berdasarkan posisi kontrol: jalur dari item terdekat di atasnya yang memiliki ID sumber daya, atau dari bagian atas jendela, dengan jenis setiap item di sepanjang jalur dan urutannya di antara item sejenis. Dialog **Tambahkan label** menampilkan posisi ini. SandFly hanya membacakan label seperti ini selama kontrol tidak memiliki teksnya sendiri. Label tidak lagi dibacakan jika aplikasi mengubah item di antara kontrol dan item tersebut, dan dibacakan untuk kontrol lain jika aplikasi menambahkan atau menghapus item sejenis sebelum kontrol itu, atau menampilkan kontrol lain di posisi yang sama. Kontrol di halaman web tidak dapat diberi label dengan cara ini.
+Label untuk kontrol tanpa ID sumber daya disimpan berdasarkan posisi kontrol: jalur dari item terdekat di atasnya yang memiliki ID sumber daya, atau dari bagian atas jendela, dengan jenis setiap item di sepanjang jalur dan urutannya di antara item sejenis. Dialog **Tambahkan label** menampilkan posisi ini. Access Tech Screen Reader hanya membacakan label seperti ini selama kontrol tidak memiliki teksnya sendiri. Label tidak lagi dibacakan jika aplikasi mengubah item di antara kontrol dan item tersebut, dan dibacakan untuk kontrol lain jika aplikasi menambahkan atau menghapus item sejenis sebelum kontrol itu, atau menampilkan kontrol lain di posisi yang sama. Kontrol di halaman web tidak dapat diberi label dengan cara ini.
 
 #### Menambahkan atau mengedit label {#scripts-labels-add}
 
@@ -325,18 +325,18 @@ Label untuk kontrol tanpa ID sumber daya disimpan berdasarkan posisi kontrol: ja
 2. Jalankan perintah **Tambahkan atau edit label**, di kelompok perintah **Aktivasi**. Lihat [](#commands).
 3. Di dialog **Tambahkan label** atau **Ubah label**, masukkan label, lalu pilih **Oke**.
 
-Untuk menghapus label, jalankan **Tambahkan atau edit label** pada item tersebut, lalu pilih **Hapus label**. SandFly mengucapkan "Tidak dapat memberi label" jika item tidak dapat diberi label.
+Untuk menghapus label, jalankan **Tambahkan atau edit label** pada item tersebut, lalu pilih **Hapus label**. Access Tech Screen Reader mengucapkan "Tidak dapat memberi label" jika item tidak dapat diberi label.
 
-Untuk memberi label item dari Menu SandFly, aktifkan **Tambahkan atau edit label** di **Menu SandFly**. Opsi ini nonaktif secara default. Menu SandFly kemudian menampilkan **Label** untuk item yang dapat diberi label. Saat fokus berada di item tanpa label, SandFly memberi tahu bahwa label tersedia.
+Untuk memberi label item dari Menu Access Tech Screen Reader, aktifkan **Tambahkan atau edit label** di **Menu Access Tech Screen Reader**. Opsi ini nonaktif secara default. Menu Access Tech Screen Reader kemudian menampilkan **Label** untuk item yang dapat diberi label. Saat fokus berada di item tanpa label, Access Tech Screen Reader memberi tahu bahwa label tersedia.
 
 #### Mengelola label khusus {#scripts-labels-manage}
 
-**Label khusus**, di setelan SandFly, mencantumkan aplikasi yang memiliki label khusus. Pilih aplikasi untuk melihat daftar labelnya beserta waktu terakhir diubah. Pilih label untuk mengedit atau menghapusnya.
+**Label khusus**, di setelan Access Tech Screen Reader, mencantumkan aplikasi yang memiliki label khusus. Pilih aplikasi untuk melihat daftar labelnya beserta waktu terakhir diubah. Pilih label untuk mengedit atau menghapusnya.
 
 #### Mengekspor dan mengimpor label khusus {#scripts-labels-export}
 
 **Cadangkan dan pulihkan** > **Ekspor setelan** menyertakan label khusus. Lihat [](#profiles-export). Untuk membagikan label saja, ekspor ke sebuah file.
 
-- **Ekspor label khusus**: menyimpan semua label khusus ke sebuah file dan membuka lembar berbagi Android, tempat Anda memilih tujuan pengiriman atau penyimpanannya. SandFly mengucapkan "Tidak ada yang diekspor. Anda belum menambahkan label apa pun" jika belum ada label.
-- **Impor label khusus**: membaca file label. Di dialog **Impor label khusus ke SandFly**, pilih **Ganti** untuk mengganti label Anda dengan label dari file jika keduanya memberi label pada item yang sama, atau **Lewati** untuk mempertahankan label Anda.
+- **Ekspor label khusus**: menyimpan semua label khusus ke sebuah file dan membuka lembar berbagi Android, tempat Anda memilih tujuan pengiriman atau penyimpanannya. Access Tech Screen Reader mengucapkan "Tidak ada yang diekspor. Anda belum menambahkan label apa pun" jika belum ada label.
+- **Impor label khusus**: membaca file label. Di dialog **Impor label khusus ke Access Tech Screen Reader**, pilih **Ganti** untuk mengganti label Anda dengan label dari file jika keduanya memberi label pada item yang sama, atau **Lewati** untuk mempertahankan label Anda.
 - **Kembalikan label yang diimpor**: menghapus label yang baru diimpor dan mengembalikan label yang tergantikan oleh impor tersebut. Ditampilkan setelah proses impor.

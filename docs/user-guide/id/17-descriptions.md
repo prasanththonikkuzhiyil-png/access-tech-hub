@@ -1,6 +1,6 @@
 ## Deskripsi gambar dan layar {#descriptions}
 
-SandFly dapat mendeskripsikan gambar yang difokuskan, seluruh layar, dan apa yang terlihat oleh kamera belakang. SandFly juga dapat menjawab pertanyaan tentang semua itu. Deskripsi berasal dari salah satu sumber berikut:
+Access Tech Screen Reader dapat mendeskripsikan gambar yang difokuskan, seluruh layar, dan apa yang terlihat oleh kamera belakang. Access Tech Screen Reader juga dapat menjawab pertanyaan tentang semua itu. Deskripsi berasal dari salah satu sumber berikut:
 
 - Layanan AI, seperti Gemini, Claude, atau OpenAI, dengan kunci API Anda sendiri. Lihat [](#descriptions-ai-services).
 - SandFly Pro, tanpa kunci API. Lihat [](#pro).
@@ -16,9 +16,9 @@ Setelan untuk deskripsi berada di dua layar. **Deskripsi gambar dan layar** meng
 2. Buka **Deskripsi gambar dan layar** lalu aktifkan **Deskripsi gambar mendetail**.
 3. Baca dialog tentang data yang dikirim dan tujuannya, lalu pilih **Aktifkan**.
 
-Jika Anda menjalankan **Deskripsikan gambar** saat **Deskripsi gambar mendetail** nonaktif, SandFly menampilkan dialog **Dapatkan deskripsi gambar mendetail?**. **Aktifkan** mengaktifkan setelan tersebut lalu mendeskripsikan gambar. **Lain kali** membiarkan setelan tetap nonaktif, dan SandFly hanya membacakan teks dalam gambar.
+Jika Anda menjalankan **Deskripsikan gambar** saat **Deskripsi gambar mendetail** nonaktif, Access Tech Screen Reader menampilkan dialog **Dapatkan deskripsi gambar mendetail?**. **Aktifkan** mengaktifkan setelan tersebut lalu mendeskripsikan gambar. **Lain kali** membiarkan setelan tetap nonaktif, dan Access Tech Screen Reader hanya membacakan teks dalam gambar.
 
-Saat pertama kali Anda menjalankan **Deskripsikan layar**, SandFly menampilkan dialog **Deskripsi layar** yang menjelaskan bahwa screenshot akan dikirim. Pilih **Aktifkan** untuk mendeskripsikan layar.
+Saat pertama kali Anda menjalankan **Deskripsikan layar**, Access Tech Screen Reader menampilkan dialog **Deskripsi layar** yang menjelaskan bahwa screenshot akan dikirim. Pilih **Aktifkan** untuk mendeskripsikan layar.
 
 ### Setelan deskripsi gambar dan layar {#descriptions-settings}
 
@@ -26,13 +26,13 @@ Saat pertama kali Anda menjalankan **Deskripsikan layar**, SandFly menampilkan d
 
 - **Deskripsi gambar mendetail** (nonaktif secara default): **Deskripsikan gambar** mengirim gambar yang difokuskan ke layanan AI untuk deskripsi, atau ke model di perangkat, untuk mendapatkan deskripsi lengkap.
 - **Layanan AI untuk deskripsi**: layanan AI dan model yang mendeskripsikan gambar dan layar, menjawab pertanyaan tentang keduanya, dan mendeskripsikan tampilan kamera di Pengenalan langsung. Lihat [](#descriptions-service-per-use).
-- **Deskripsi otomatis untuk teks dalam gambar**: SandFly membacakan teks dalam gambar saat fokus berpindah ke gambar tersebut. Pilih **Semua gambar**, **Hanya gambar tidak berlabel** (default), atau **Jangan deskripsikan gambar**. Teks dikenali di ponsel.
+- **Deskripsi otomatis untuk teks dalam gambar**: Access Tech Screen Reader membacakan teks dalam gambar saat fokus berpindah ke gambar tersebut. Pilih **Semua gambar**, **Hanya gambar tidak berlabel** (default), atau **Jangan deskripsikan gambar**. Teks dikenali di ponsel.
 - **Pengenalan teks Sirilik**: mengunduh dan menghapus model pengenalan teks untuk bahasa yang ditulis dalam aksara Sirilik, seperti Rusia, Ukraina, dan Serbia. Lihat [](#descriptions-text-models). Tidak tersedia di jam tangan.
 - **Pengenalan langsung**: membuka layar Pengenalan langsung. Lihat [](#descriptions-live-recognition). Hanya tersedia di perangkat dengan kamera.
 
 ### Pengenalan teks Sirilik {#descriptions-text-models}
 
-Pengenalan teks membaca teks Sirilik dengan model untuk bahasa tersebut, yang perlu Anda unduh terlebih dahulu. SandFly menggunakan model bahasa ucapan, atau model bahasa ponsel pertama, yang ditulis dalam aksara Sirilik. Tanpa model, hanya huruf Latin yang dibaca, dan SandFly mengucapkan satu kali bahwa model belum diunduh.
+Pengenalan teks membaca teks Sirilik dengan model untuk bahasa tersebut, yang perlu Anda unduh terlebih dahulu. Access Tech Screen Reader menggunakan model bahasa ucapan, atau model bahasa ponsel pertama, yang ditulis dalam aksara Sirilik. Tanpa model, hanya huruf Latin yang dibaca, dan Access Tech Screen Reader mengucapkan satu kali bahwa model belum diunduh.
 
 1. Buka **Deskripsi gambar dan layar** > **Pengenalan teks Sirilik**.
 2. Pilih bahasanya. Model bahasa tersebut, berukuran beberapa megabyte, diunduh bersama model huruf Latin pada kali pertama, sehingga teks dalam kedua aksara dapat dibaca. Jika menggunakan data seluler, dialog konfirmasi terbuka terlebih dahulu.
@@ -44,17 +44,17 @@ Model berasal dari proyek Tesseract OCR dan dibaca oleh Tesseract di ponsel. Pen
 ### Mendeskripsikan gambar {#descriptions-describe-image}
 
 1. Pindahkan fokus ke gambar.
-2. Jalankan **Deskripsikan gambar**. Perintah ini ada di Menu SandFly, dan Anda dapat menetapkannya ke gerakan atau tombol. Lihat [](#descriptions-commands).
+2. Jalankan **Deskripsikan gambar**. Perintah ini ada di Menu Access Tech Screen Reader, dan Anda dapat menetapkannya ke gerakan atau tombol. Lihat [](#descriptions-commands).
 
-SandFly membuka jendela **Deskripsi gambar** yang berisi deskripsi dan teks yang ditemukan dalam gambar. Di jendela tersebut Anda dapat menyalin deskripsi, memberi peringkat, dan mengajukan pertanyaan tentang gambar. Lihat [](#descriptions-questions).
+Access Tech Screen Reader membuka jendela **Deskripsi gambar** yang berisi deskripsi dan teks yang ditemukan dalam gambar. Di jendela tersebut Anda dapat menyalin deskripsi, memberi peringkat, dan mengajukan pertanyaan tentang gambar. Lihat [](#descriptions-questions).
 
-Jika deskripsi mendetail tidak dapat dibuat, SandFly membacakan teks dalam gambar dan menyebutkan alasannya, misalnya "Tidak bisa mendapatkan deskripsi gambar yang lebih mendetail" beserta alasannya, atau "Hubungkan ke internet untuk mendapatkan deskripsi gambar yang lebih mendetail."
+Jika deskripsi mendetail tidak dapat dibuat, Access Tech Screen Reader membacakan teks dalam gambar dan menyebutkan alasannya, misalnya "Tidak bisa mendapatkan deskripsi gambar yang lebih mendetail" beserta alasannya, atau "Hubungkan ke internet untuk mendapatkan deskripsi gambar yang lebih mendetail."
 
 Agar deskripsi dibacakan lantang tanpa membuka jendela, jalankan **Ucapkan deskripsi gambar** sebagai gantinya.
 
 ### Mendeskripsikan layar {#descriptions-describe-screen}
 
-Jalankan **Deskripsikan layar**. SandFly mengambil screenshot, mengirimkannya bersama item di layar, lalu membuka jendela **Deskripsi layar** berisi deskripsi layar. Anda dapat mengajukan pertanyaan tentang layar di jendela tersebut. Lihat [](#descriptions-questions).
+Jalankan **Deskripsikan layar**. Access Tech Screen Reader mengambil screenshot, mengirimkannya bersama item di layar, lalu membuka jendela **Deskripsi layar** berisi deskripsi layar. Anda dapat mengajukan pertanyaan tentang layar di jendela tersebut. Lihat [](#descriptions-questions).
 
 Agar deskripsi dibacakan lantang tanpa membuka jendela, jalankan **Ucapkan deskripsi layar** sebagai gantinya.
 
@@ -74,14 +74,14 @@ Setiap jawaban tetap berada di jendela tersebut, sehingga Anda dapat mengajukan 
 Untuk bertanya tanpa membuka deskripsi terlebih dahulu, jalankan **Tanyakan tentang gambar** atau **Tanyakan tentang layar**:
 
 1. Untuk **Tanyakan tentang gambar**, pindahkan fokus ke gambar.
-2. Jalankan perintah tersebut. SandFly mengambil screenshot gambar atau layar lalu mulai merekam.
+2. Jalankan perintah tersebut. Access Tech Screen Reader mengambil screenshot gambar atau layar lalu mulai merekam.
 3. Ucapkan pertanyaan Anda. Rekaman berhenti setelah jeda bicara, atau saat Anda menjalankan perintah itu lagi.
 
-SandFly mengirim pertanyaan dan membacakan jawabannya. Jika rekaman tidak dapat dimulai, kolom teks terbuka sebagai gantinya. Ketik pertanyaan lalu pilih **Tanya**. Selama Anda belum menyetujui pengiriman screenshot ke layanan AI, kedua perintah ini menjalankan **Deskripsikan gambar** atau **Deskripsikan layar**. Perintah itu menampilkan dialog persetujuannya.
+Access Tech Screen Reader mengirim pertanyaan dan membacakan jawabannya. Jika rekaman tidak dapat dimulai, kolom teks terbuka sebagai gantinya. Ketik pertanyaan lalu pilih **Tanya**. Selama Anda belum menyetujui pengiriman screenshot ke layanan AI, kedua perintah ini menjalankan **Deskripsikan gambar** atau **Deskripsikan layar**. Perintah itu menampilkan dialog persetujuannya.
 
 ### Perintah untuk deskripsi {#descriptions-commands}
 
-Perintah berikut berada dalam kategori **Deskripsi gambar dan layar** di **Perintah**, tempat Anda dapat menetapkannya ke gerakan dan tombol serta menambahkannya ke Menu SandFly. Lihat [](#commands).
+Perintah berikut berada dalam kategori **Deskripsi gambar dan layar** di **Perintah**, tempat Anda dapat menetapkannya ke gerakan dan tombol serta menambahkannya ke Menu Access Tech Screen Reader. Lihat [](#commands).
 
 - **Ambil foto dan deskripsikan**: mengambil foto dengan kamera belakang dan mendeskripsikannya. Lihat [](#descriptions-take-picture).
 - **Deskripsikan gambar**, **Ucapkan deskripsi gambar**, dan **Tanyakan tentang gambar**: mendeskripsikan gambar yang difokuskan dalam jendela, mendeskripsikannya secara lisan, atau menjawab pertanyaan lisan tentangnya.
@@ -109,31 +109,31 @@ Selama fokus belum berpindah, ketuk dua kali menjalankan tindakan yang terakhir 
 
 **Ambil foto dan deskripsikan** membuka layar yang mengambil satu foto dengan kamera belakang. Foto itu lalu dideskripsikan seperti pada **Deskripsikan gambar**, lengkap dengan jendela yang sama untuk mengajukan pertanyaan. Fitur ini hanya tersedia di perangkat yang memiliki kamera.
 
-1. Jalankan **Ambil foto dan deskripsikan**. SandFly mengucapkan "Tahan ponsel agar tetap stabil" lalu mengambil foto.
+1. Jalankan **Ambil foto dan deskripsikan**. Access Tech Screen Reader mengucapkan "Tahan ponsel agar tetap stabil" lalu mengambil foto.
 2. Baca deskripsi, dan ajukan pertanyaan tentang foto tersebut jika diperlukan.
 3. Untuk mengambil foto lagi, pilih **Ambil foto lain**.
 
-SandFly meminta izin kamera pada penggunaan pertama.
+Access Tech Screen Reader meminta izin kamera pada penggunaan pertama.
 
 #### Panduan posisi kamera {#descriptions-take-picture-framing}
 
-Jika **Panduan posisi kamera** aktif, di **Deskripsi gambar dan layar** > **Ambil foto dan deskripsikan**, SandFly mencari teks di tampilan kamera sebelum mengambil foto dan memberi tahu cara menggerakkan ponsel:
+Jika **Panduan posisi kamera** aktif, di **Deskripsi gambar dan layar** > **Ambil foto dan deskripsikan**, Access Tech Screen Reader mencari teks di tampilan kamera sebelum mengambil foto dan memberi tahu cara menggerakkan ponsel:
 
-1. Jalankan **Ambil foto dan deskripsikan**. SandFly mengucapkan "Arahkan kamera ke teks".
+1. Jalankan **Ambil foto dan deskripsikan**. Access Tech Screen Reader mengucapkan "Arahkan kamera ke teks".
 2. Ikuti petunjuknya: "Geser ke kiri", "Geser ke kanan", "Geser ke atas", "Geser ke bawah", "Dekatkan", "Jauhkan", atau "Tahan posisi". Atas dan bawah mengarah ke bagian atas dan bawah layar. Petunjuk diucapkan saat berubah, paling sering setiap 1,5 detik.
-3. Saat teks sudah berada dalam bingkai dan ponsel diam selama sekitar satu detik, SandFly memutar bunyi dan mengambil foto.
+3. Saat teks sudah berada dalam bingkai dan ponsel diam selama sekitar satu detik, Access Tech Screen Reader memutar bunyi dan mengambil foto.
 
-**Ambil foto** mengambil foto kapan saja. Jika tidak ada teks yang ditemukan dalam 5 detik, SandFly mengucapkan "Tidak ada teks yang ditemukan" sekali; setelah itu foto hanya diambil dengan **Ambil foto**, atau setelah teks ditemukan dan berada dalam bingkai.
+**Ambil foto** mengambil foto kapan saja. Jika tidak ada teks yang ditemukan dalam 5 detik, Access Tech Screen Reader mengucapkan "Tidak ada teks yang ditemukan" sekali; setelah itu foto hanya diambil dengan **Ambil foto**, atau setelah teks ditemukan dan berada dalam bingkai.
 
-Kotak centang **Panduan posisi kamera**, di bawah tombol di layar Ambil foto dan deskripsikan, mengaktifkan atau menonaktifkan setelan ini. Jika diubah sebelum foto diambil, kamera dimulai lagi dengan atau tanpa panduan, dan SandFly mengucapkan "Arahkan kamera ke teks" atau "Tahan ponsel agar tetap stabil".
+Kotak centang **Panduan posisi kamera**, di bawah tombol di layar Ambil foto dan deskripsikan, mengaktifkan atau menonaktifkan setelan ini. Jika diubah sebelum foto diambil, kamera dimulai lagi dengan atau tanpa panduan, dan Access Tech Screen Reader mengucapkan "Arahkan kamera ke teks" atau "Tahan ponsel agar tetap stabil".
 
-Panduan ini memakai teks yang ditemukan pengenalan teks di ponsel, beberapa bingkai setiap detik; tidak ada yang dikirim sebelum foto dideskripsikan. Panduan ini tidak dapat melihat tepi halaman, atau teks yang seluruhnya berada di luar tampilan. Jika pengenalan teks tidak tersedia, SandFly mengucapkan "Tahan ponsel agar tetap stabil" dan mengambil foto seperti tanpa panduan.
+Panduan ini memakai teks yang ditemukan pengenalan teks di ponsel, beberapa bingkai setiap detik; tidak ada yang dikirim sebelum foto dideskripsikan. Panduan ini tidak dapat melihat tepi halaman, atau teks yang seluruhnya berada di luar tampilan. Jika pengenalan teks tidak tersedia, Access Tech Screen Reader mengucapkan "Tahan ponsel agar tetap stabil" dan mengambil foto seperti tanpa panduan.
 
-**Nyalakan senter saat gelap** bekerja jika **Panduan posisi kamera** aktif: saat sensor cahaya membaca kurang dari 10 lux, SandFly menyalakan senter. Senter mati saat foto diambil atau layar ditinggalkan.
+**Nyalakan senter saat gelap** bekerja jika **Panduan posisi kamera** aktif: saat sensor cahaya membaca kurang dari 10 lux, Access Tech Screen Reader menyalakan senter. Senter mati saat foto diambil atau layar ditinggalkan.
 
 ### Layanan AI {#descriptions-ai-services}
 
-**Layanan AI**, di setelan utama SandFly, menentukan layanan yang mendeskripsikan gambar dan layar serta menjawab pertanyaan tentang keduanya. Layanan yang sama digunakan oleh Pengenalan langsung, terjemahan dengan opsi **Layanan AI**, dan fitur lain yang menggunakan AI. Deskripsi dan terjemahan masing-masing dapat memakai layanan lain; lihat [](#descriptions-service-per-use).
+**Layanan AI**, di setelan utama Access Tech Screen Reader, menentukan layanan yang mendeskripsikan gambar dan layar serta menjawab pertanyaan tentang keduanya. Layanan yang sama digunakan oleh Pengenalan langsung, terjemahan dengan opsi **Layanan AI**, dan fitur lain yang menggunakan AI. Deskripsi dan terjemahan masing-masing dapat memakai layanan lain; lihat [](#descriptions-service-per-use).
 
 Layar ini memiliki item berikut:
 
@@ -148,11 +148,11 @@ Layar ini memiliki item berikut:
 1. Buka **Layanan AI** lalu buka setelan layanan tertentu, misalnya **Setelan Claude**.
 2. Untuk **Layanan lainnya**, pilih **Alamat** lalu masukkan alamat layanan yang memiliki API obrolan kompatibel OpenAI dan menerima input gambar. Alamat harus diawali dengan `https://`.
 3. Pilih item kunci API, seperti **Kunci API Claude**. Jika layanan menyediakannya, pilih **Dapatkan kunci** untuk membuka situs web layanan tersebut dan membuat kunci. Tempel kunci lalu pilih **Simpan**.
-4. Pilih item model, seperti **Model Claude**. SandFly mengambil daftar model untuk kunci Anda. Pilih salah satu model, atau pilih **Masukkan nama model** lalu ketik namanya. Jika daftar tidak dapat diambil, SandFly menjelaskan alasannya dan membuka kolom untuk nama model.
+4. Pilih item model, seperti **Model Claude**. Access Tech Screen Reader mengambil daftar model untuk kunci Anda. Pilih salah satu model, atau pilih **Masukkan nama model** lalu ketik namanya. Jika daftar tidak dapat diambil, Access Tech Screen Reader menjelaskan alasannya dan membuka kolom untuk nama model.
 
 Daftar ini hanya menampilkan model yang menjawab permintaan chat dan, jika layanan menyebutkan model mana yang menerima gambar, model yang menerima gambar. Model untuk ucapan, transkripsi, pembuatan gambar, embedding, dan moderasi tidak dicantumkan. Model yang sedang digunakan selalu dicantumkan. Untuk memakai model yang tidak tercantum, pilih **Masukkan nama model**.
 
-Suatu layanan dianggap sudah diatur setelah memiliki alamat, kunci API, dan model. Jika belum ada layanan lain yang digunakan, SandFly langsung memakai layanan tersebut begitu selesai diatur. Untuk menghapus kunci, kosongkan kolom lalu pilih **Simpan**. Jika layanan yang sedang digunakan kehilangan kunci atau modelnya, SandFly beralih ke layanan berikutnya yang sudah diatur. Jika tidak ada, SandFly beralih ke **Tidak ada**.
+Suatu layanan dianggap sudah diatur setelah memiliki alamat, kunci API, dan model. Jika belum ada layanan lain yang digunakan, Access Tech Screen Reader langsung memakai layanan tersebut begitu selesai diatur. Untuk menghapus kunci, kosongkan kolom lalu pilih **Simpan**. Jika layanan yang sedang digunakan kehilangan kunci atau modelnya, Access Tech Screen Reader beralih ke layanan berikutnya yang sudah diatur. Jika tidak ada, Access Tech Screen Reader beralih ke **Tidak ada**.
 
 Kunci API hanya tersimpan di ponsel. Setelan yang diekspor tidak menyertakannya. Lihat [](#profiles).
 
@@ -161,9 +161,9 @@ Kunci API hanya tersimpan di ponsel. Setelan yang diekspor tidak menyertakannya.
 1. Buka **Layanan AI** > **Layanan AI**.
 2. Pilih layanan, atau pilih **Tidak ada** untuk menonaktifkan deskripsi AI.
 
-Jika belum ada layanan yang diatur, SandFly mengucapkan "Tidak ada layanan AI yang disiapkan. Atur satu dalam setelannya di bawah."
+Jika belum ada layanan yang diatur, Access Tech Screen Reader mengucapkan "Tidak ada layanan AI yang disiapkan. Atur satu dalam setelannya di bawah."
 
-Kontrol pembacaan **Layanan AI**, yang nonaktif secara default, mengubah setelan yang sama. Geser ke atas atau ke bawah untuk beralih di antara layanan yang sudah disiapkan. SandFly mengucapkan nama layanannya. **Tidak ada** dan SandFly Pro tanpa lisensi tidak termasuk dalam pilihan ini. Jika layanan yang disiapkan kurang dari dua, SandFly mengucapkan "Hanya satu layanan AI yang disiapkan" atau "Tidak ada layanan AI yang disiapkan", dan setelannya tidak berubah. Tambahkan kontrol ini di **Kontrol pembacaan**. Lihat [](#commands). Perintah **Layanan AI: nilai berikutnya** dan **Layanan AI: nilai sebelumnya**, di **Nilai setelan**, melakukan hal yang sama tanpa memilih kontrol pembacaan.
+Kontrol pembacaan **Layanan AI**, yang nonaktif secara default, mengubah setelan yang sama. Geser ke atas atau ke bawah untuk beralih di antara layanan yang sudah disiapkan. Access Tech Screen Reader mengucapkan nama layanannya. **Tidak ada** dan SandFly Pro tanpa lisensi tidak termasuk dalam pilihan ini. Jika layanan yang disiapkan kurang dari dua, Access Tech Screen Reader mengucapkan "Hanya satu layanan AI yang disiapkan" atau "Tidak ada layanan AI yang disiapkan", dan setelannya tidak berubah. Tambahkan kontrol ini di **Kontrol pembacaan**. Lihat [](#commands). Perintah **Layanan AI: nilai berikutnya** dan **Layanan AI: nilai sebelumnya**, di **Nilai setelan**, melakukan hal yang sama tanpa memilih kontrol pembacaan.
 
 #### Layanan AI untuk deskripsi dan terjemahan {#descriptions-service-per-use}
 
@@ -180,13 +180,13 @@ Jika layanan yang dipilih tidak lagi disiapkan, setelan ini menampilkan "belum d
 **Setelan Gemini** memiliki dua item:
 
 - **Kunci API Gemini**: kunci dari Google AI Studio. **Dapatkan kunci** membuka halaman untuk membuatnya.
-- **Model Gemini**: **Otomatis** (default) menggunakan Gemini Flash, lalu Gemini Flash-Lite saat Flash sibuk. Anda dapat memilih model lain dari daftar yang diberikan Google untuk kunci Anda. SandFly akan beralih ke Flash-Lite saat model tersebut sibuk atau terlalu lama menjawab. Daftar ini hanya menampilkan model Gemini yang dapat mendeskripsikan gambar, serta model yang sedang digunakan.
+- **Model Gemini**: **Otomatis** (default) menggunakan Gemini Flash, lalu Gemini Flash-Lite saat Flash sibuk. Anda dapat memilih model lain dari daftar yang diberikan Google untuk kunci Anda. Access Tech Screen Reader akan beralih ke Flash-Lite saat model tersebut sibuk atau terlalu lama menjawab. Daftar ini hanya menampilkan model Gemini yang dapat mendeskripsikan gambar, serta model yang sedang digunakan.
 
 Pada paket gratis Gemini API, Google dapat menyimpan data yang diterima dan menggunakannya untuk meningkatkan produknya.
 
 #### Data yang dikirim {#descriptions-privacy}
 
-Gambar, screenshot, dan pertanyaan yang Anda kirim akan diteruskan ke layanan yang sedang digunakan. Sebelum gambar pertama dikirim ke suatu layanan, SandFly menampilkan dialog berisi alamat layanan tersebut, seperti api.anthropic.com. Persyaratan dan kebijakan privasi layanan itu sendiri yang berlaku. Saat **Gunakan AI di perangkat** aktif, tidak ada data yang dikirim.
+Gambar, screenshot, dan pertanyaan yang Anda kirim akan diteruskan ke layanan yang sedang digunakan. Sebelum gambar pertama dikirim ke suatu layanan, Access Tech Screen Reader menampilkan dialog berisi alamat layanan tersebut, seperti api.anthropic.com. Persyaratan dan kebijakan privasi layanan itu sendiri yang berlaku. Saat **Gunakan AI di perangkat** aktif, tidak ada data yang dikirim.
 
 ### AI di perangkat {#descriptions-on-device}
 
@@ -198,14 +198,14 @@ Saat **Gunakan AI di perangkat** aktif, **Deskripsikan gambar**, **Deskripsikan 
 
 1. Buka **Layanan AI** > **AI di perangkat**.
 2. Pilih **Model**, lalu pilih salah satu model. Daftar menampilkan ukuran setiap model, memori yang dibutuhkan, dan catatan singkat. Daftar juga menandai model yang **diunduh** atau **eksperimental**. Daftar ini hanya menampilkan model yang muat di memori ponsel dan model yang sudah diunduh.
-3. Pilih **Unduh model**, yang menampilkan ukuran unduhan. Jika Anda memakai data seluler, SandFly bertanya terlebih dahulu.
+3. Pilih **Unduh model**, yang menampilkan ukuran unduhan. Jika Anda memakai data seluler, Access Tech Screen Reader bertanya terlebih dahulu.
 4. Setelah unduhan selesai, aktifkan **Gunakan AI di perangkat**.
 
 **Gemma 4 E2B** adalah model yang disarankan, dan menjadi default di ponsel yang memorinya mencukupi. Di ponsel lain, default-nya adalah model terbesar yang muat. Model eksperimental mungkin tidak bekerja dengan baik.
 
-Selama model diunduh, item tersebut menampilkan progres dan sisa waktu. SandFly mengumumkan setiap kali unduhan mencapai seperempat bagian, lalu mengucapkan "Model diunduh" di akhir. Sebuah notifikasi juga menampilkan progresnya. Ketuk item untuk menghentikan unduhan. Saat Anda memulainya lagi, unduhan dilanjutkan dari titik terakhir. SandFly memeriksa file yang diunduh dan menghapusnya jika tidak cocok dengan modelnya.
+Selama model diunduh, item tersebut menampilkan progres dan sisa waktu. Access Tech Screen Reader mengumumkan setiap kali unduhan mencapai seperempat bagian, lalu mengucapkan "Model diunduh" di akhir. Sebuah notifikasi juga menampilkan progresnya. Ketuk item untuk menghentikan unduhan. Saat Anda memulainya lagi, unduhan dilanjutkan dari titik terakhir. Access Tech Screen Reader memeriksa file yang diunduh dan menghapusnya jika tidak cocok dengan modelnya.
 
-Untuk menggunakan file yang Anda unduh sendiri, pilih **Gunakan file model dari penyimpanan** lalu pilih file `.litertlm` Gemma 4. SandFly mengucapkan "Model diinstal" atau memberi tahu bahwa file tersebut bukan model yang didukung.
+Untuk menggunakan file yang Anda unduh sendiri, pilih **Gunakan file model dari penyimpanan** lalu pilih file `.litertlm` Gemma 4. Access Tech Screen Reader mengucapkan "Model diinstal" atau memberi tahu bahwa file tersebut bukan model yang didukung.
 
 #### Setelan AI di perangkat {#descriptions-on-device-settings}
 
@@ -214,15 +214,15 @@ Untuk menggunakan file yang Anda unduh sendiri, pilih **Gunakan file model dari 
 - **Unduh model**: mengunduh model yang dipilih. Ditampilkan sampai model selesai diunduh.
 - **Kelola model**: menampilkan daftar model yang sudah diunduh dan unduhan yang belum selesai, beserta penyimpanan yang terpakai. Pilih salah satu lalu pilih **Hapus** untuk mengosongkan penyimpanannya.
 - **Gunakan file model dari penyimpanan**: menginstal file model dari penyimpanan.
-- **Batas waktu jawaban**: berapa lama SandFly menunggu jawaban, dari 1 hingga 10 menit. Default-nya adalah 3 menit. **Deskripsikan layar** memerlukan waktu lebih lama daripada **Deskripsikan gambar**.
+- **Batas waktu jawaban**: berapa lama Access Tech Screen Reader menunggu jawaban, dari 1 hingga 10 menit. Default-nya adalah 3 menit. **Deskripsikan layar** memerlukan waktu lebih lama daripada **Deskripsikan gambar**.
 - **Deskripsi layar yang lebih singkat** (nonaktif secara default): **Deskripsikan layar** meminta lebih sedikit detail agar jawaban lebih cepat datang.
-- **Prosesor**: **CPU**, **GPU**, atau **NPU**. Hanya ditampilkan di ponsel yang dapat menjalankan model di GPU atau NPU. Dengan **NPU**, SandFly menggunakan model khusus untuk NPU tersebut, dan **Model** tidak dapat diubah.
+- **Prosesor**: **CPU**, **GPU**, atau **NPU**. Hanya ditampilkan di ponsel yang dapat menjalankan model di GPU atau NPU. Dengan **NPU**, Access Tech Screen Reader menggunakan model khusus untuk NPU tersebut, dan **Model** tidak dapat diubah.
 
-Saat model dimuat dan bekerja, SandFly memutar suara secara berulang. Anda dapat menonaktifkan suara ini di **Suara dan getaran** > **Suara dan getaran satu per satu**. Lihat [](#sound).
+Saat model dimuat dan bekerja, Access Tech Screen Reader memutar suara secara berulang. Anda dapat menonaktifkan suara ini di **Suara dan getaran** > **Suara dan getaran satu per satu**. Lihat [](#sound).
 
 #### Memori {#descriptions-on-device-memory}
 
-Model dimuat pada permintaan pertama dan berjalan di prosesnya sendiri. Sebelum memuat model, SandFly memeriksa apakah ponsel memiliki memori kosong yang cukup. Jika tidak cukup, SandFly mengucapkan "Memori kosong tidak cukup" beserta nama modelnya. Jika Android menghentikan model karena kekurangan memori, SandFly memberi tahu Anda. Dalam kedua kasus tersebut, tutup beberapa aplikasi atau pilih model yang lebih kecil.
+Model dimuat pada permintaan pertama dan berjalan di prosesnya sendiri. Sebelum memuat model, Access Tech Screen Reader memeriksa apakah ponsel memiliki memori kosong yang cukup. Jika tidak cukup, Access Tech Screen Reader mengucapkan "Memori kosong tidak cukup" beserta nama modelnya. Jika Android menghentikan model karena kekurangan memori, Access Tech Screen Reader memberi tahu Anda. Dalam kedua kasus tersebut, tutup beberapa aplikasi atau pilih model yang lebih kecil.
 
 **Abaikan batas memori AI di perangkat**, di **Setelan developer**, menampilkan semua model, memungkinkan Anda memilih model apa pun yang sudah diunduh, dan memuatnya tanpa memeriksa memori kosong.
 
@@ -230,7 +230,7 @@ Model dimuat pada permintaan pertama dan berjalan di prosesnya sendiri. Sebelum 
 
 Dua setelan berikut terdapat di **Layanan AI** dan di **Mengetik** > **Dikte**, dan berlaku untuk model AI di perangkat maupun model pengenalan ucapan untuk dikte:
 
-- **Biarkan model pengenalan tetap dimuat**: mengatur berapa lama model tetap berada di memori setelah digunakan: **Keluarkan dari memori setelah digunakan** (default), **5 menit**, **15 menit**, **30 menit**, atau **Sampai SandFly berhenti**. Model AI di perangkat selalu tetap dimuat setidaknya 2 menit setelah sebuah permintaan. Dengan **Sampai SandFly berhenti**, model AI di perangkat dimuat saat SandFly mulai berjalan.
+- **Biarkan model pengenalan tetap dimuat**: mengatur berapa lama model tetap berada di memori setelah digunakan: **Keluarkan dari memori setelah digunakan** (default), **5 menit**, **15 menit**, **30 menit**, atau **Sampai Access Tech Screen Reader berhenti**. Model AI di perangkat selalu tetap dimuat setidaknya 2 menit setelah sebuah permintaan. Dengan **Sampai Access Tech Screen Reader berhenti**, model AI di perangkat dimuat saat Access Tech Screen Reader mulai berjalan.
 - **Server unduhan model**: **Hugging Face** (default) atau **hf-mirror.com**, untuk wilayah yang tidak dapat mengakses Hugging Face.
 
 ### Pengenalan langsung {#descriptions-live-recognition}
@@ -246,16 +246,16 @@ Setiap mode diaktifkan dan dinonaktifkan secara terpisah dengan kotak centang di
 - **Deteksi pintu**: mendeskripsikan pintu dalam tampilan kamera.
 - **Deteksi warna**: menyebutkan warna di bagian tengah tampilan kamera, seperti "Biru tua", "Abu-abu muda", atau "Merah dan putih", atau mengucapkan "Warna campuran" jika tidak ada warna yang cukup menutupi bagian tersebut. Warna diucapkan saat berubah dan sudah bertahan sekitar setengah detik. Terang dan gelapnya bergantung pada cahaya dan eksposur otomatis kamera. Warna dikenali di ponsel.
 - **Tingkat cahaya**: membacakan tingkat cahaya dari sensor cahaya: **Gelap**, **Cahaya redup**, **Cahaya normal**, **Cahaya terang**, atau **Cahaya sangat terang**. Mode ini tidak menggunakan kamera.
-- **Nada tingkat cahaya**: memutar nada terus-menerus yang tinggi nadanya naik sesuai kecerahan tampilan kamera belakang, dari 200 Hz dalam gelap hingga 1600 Hz di bawah sinar matahari. Nada diputar pada volume suara SandFly, dan berhenti saat mode dinonaktifkan atau layar ditinggalkan.
+- **Nada tingkat cahaya**: memutar nada terus-menerus yang tinggi nadanya naik sesuai kecerahan tampilan kamera belakang, dari 200 Hz dalam gelap hingga 1600 Hz di bawah sinar matahari. Nada diputar pada volume suara Access Tech Screen Reader, dan berhenti saat mode dinonaktifkan atau layar ditinggalkan.
 
-Baris status menampilkan **Kamera aktif** atau **Kamera nonaktif**. SandFly meminta izin kamera saat pertama kali suatu mode membutuhkannya.
+Baris status menampilkan **Kamera aktif** atau **Kamera nonaktif**. Access Tech Screen Reader meminta izin kamera saat pertama kali suatu mode membutuhkannya.
 
 Deskripsi bisa saja salah. Jangan mengandalkannya agar dapat bergerak dengan aman. Orang dan pintu dideskripsikan hanya dari gambar, tanpa informasi jarak.
 
 #### Menggunakan Pengenalan langsung {#descriptions-live-recognition-use}
 
 1. Pilih kontrol pembacaan **Pengenalan langsung**. Fitur ini memerlukan Android 11 atau versi lebih baru.
-2. Geser ke atas atau ke bawah untuk memilih mode. SandFly menyebutkan mode dan apakah mode tersebut aktif.
+2. Geser ke atas atau ke bawah untuk memilih mode. Access Tech Screen Reader menyebutkan mode dan apakah mode tersebut aktif.
 3. Ketuk dua kali untuk mengaktifkan atau menonaktifkan mode tersebut. Jika layar Pengenalan langsung belum terbuka, layar itu akan terbuka.
 
 Saat layar terbuka:
@@ -263,41 +263,41 @@ Saat layar terbuka:
 - Ketuk dengan dua jari: menghentikan ucapan dan membacakan hasil berikutnya.
 - Gosok dengan dua jari: menonaktifkan semua mode dan menutup layar.
 
-Hasil dibacakan dengan suara SandFly, termasuk saat audio lain sedang diputar. Mikrofon tidak digunakan. Meninggalkan layar, mengunci ponsel, menjeda SandFly, atau menonaktifkan semua mode akan mematikan kamera.
+Hasil dibacakan dengan suara Access Tech Screen Reader, termasuk saat audio lain sedang diputar. Mikrofon tidak digunakan. Meninggalkan layar, mengunci ponsel, menjeda Access Tech Screen Reader, atau menonaktifkan semua mode akan mematikan kamera.
 
 #### Senter {#descriptions-live-recognition-torch}
 
 Layar Pengenalan langsung memiliki dua kotak centang untuk senter kamera belakang. Kotak centang ini hanya ada di perangkat yang memiliki lampu kilat kamera.
 
 - **Senter**: menyalakan atau mematikan senter selama kamera aktif. Kotak ini tidak dapat dicentang saat kamera nonaktif. Senter tetap seperti yang disetel sampai kamera nonaktif, atau sampai **Tingkat cahaya** atau **Nada tingkat cahaya** diaktifkan.
-- **Nyalakan senter saat gelap** (nonaktif secara default): selama kamera aktif, SandFly menyalakan senter saat sensor cahaya membaca kurang dari 10 lux, dan mematikannya saat pembacaan mencapai 50 lux. SandFly mengucapkan "Senter, aktif" atau "Senter, nonaktif" saat melakukannya. Memilih **Senter** secara manual menghentikan ini sampai kamera nonaktif. Senter tidak menyala sendiri selama **Tingkat cahaya** atau **Nada tingkat cahaya** aktif, karena cahaya senter mengubah apa yang diukur keduanya, dan mengaktifkan salah satunya akan mematikan senter.
+- **Nyalakan senter saat gelap** (nonaktif secara default): selama kamera aktif, Access Tech Screen Reader menyalakan senter saat sensor cahaya membaca kurang dari 10 lux, dan mematikannya saat pembacaan mencapai 50 lux. Access Tech Screen Reader mengucapkan "Senter, aktif" atau "Senter, nonaktif" saat melakukannya. Memilih **Senter** secara manual menghentikan ini sampai kamera nonaktif. Senter tidak menyala sendiri selama **Tingkat cahaya** atau **Nada tingkat cahaya** aktif, karena cahaya senter mengubah apa yang diukur keduanya, dan mengaktifkan salah satunya akan mematikan senter.
 
-Senter mati bersama kamera: saat layar ditinggalkan, ponsel dikunci, SandFly dijeda atau berhenti, atau setiap mode yang memakai kamera dinonaktifkan.
+Senter mati bersama kamera: saat layar ditinggalkan, ponsel dikunci, Access Tech Screen Reader dijeda atau berhenti, atau setiap mode yang memakai kamera dinonaktifkan.
 
 #### Tanyakan {#descriptions-live-recognition-ask}
 
 Selama **Tanyakan** aktif, layar Pengenalan langsung menampilkan kolom **Pertanyaan** di bawahnya, dengan dua tombol:
 
 - **Tetapkan pertanyaan**: menjadikan teks di kolom itu sebagai pertanyaan. **Selesai** di keyboard melakukan hal yang sama.
-- **Diktekan pertanyaan**: merekam pertanyaan dengan dikte SandFly, yang berhenti setelah jeda bicara, lalu menetapkannya. **Hentikan dikte** menghentikan perekaman. SandFly meminta izin mikrofon saat pertama kali.
+- **Diktekan pertanyaan**: merekam pertanyaan dengan dikte Access Tech Screen Reader, yang berhenti setelah jeda bicara, lalu menetapkannya. **Hentikan dikte** menghentikan perekaman. Access Tech Screen Reader meminta izin mikrofon saat pertama kali.
 
 Pertanyaan dikirim bersama setiap gambar kamera, dengan kecepatan yang sama seperti **Pemandangan**, dan jawabannya dibacakan. Jawaban yang sama tidak dibacakan lagi selama 30 detik, dan tidak ada yang dibacakan jika tampilan kamera tidak menjawab pertanyaan. Hasil tidak dibacakan selama pertanyaan direkam. Pertanyaan baru langsung berlaku, dan tetap berlaku sampai diubah, juga setelah layar ditutup. Mengosongkan kolom lalu memilih **Tetapkan pertanyaan** akan menghapus pertanyaan.
 
-Saat **Tanyakan** diaktifkan, SandFly mengucapkan pertanyaannya, atau **Belum ada pertanyaan**. Tanpa pertanyaan, **Tanyakan** tidak mengirim apa pun.
+Saat **Tanyakan** diaktifkan, Access Tech Screen Reader mengucapkan pertanyaannya, atau **Belum ada pertanyaan**. Tanpa pertanyaan, **Tanyakan** tidak mengirim apa pun.
 
 #### Apa yang mendeskripsikan tampilan kamera {#descriptions-live-recognition-ai}
 
 **Pemandangan**, **Tunjuk dan Baca**, **Deteksi orang**, dan **Deteksi pintu** menggunakan sumber yang sama dengan **Deskripsikan gambar**:
 
-- Jika **Gunakan AI di perangkat** aktif, SandFly memakai model di ponsel. Tidak ada data yang keluar dari ponsel.
-- Jika tidak, SandFly memakai layanan AI yang sedang digunakan, seperti SandFly Pro atau Claude. Layanan ini menerima gambar kamera setiap beberapa detik.
-- Jika Gemini menjadi layanan AI, SandFly memakai Gemini Live API, yang menerima gambar kamera setiap beberapa detik. SandFly membacakan teks jawabannya.
+- Jika **Gunakan AI di perangkat** aktif, Access Tech Screen Reader memakai model di ponsel. Tidak ada data yang keluar dari ponsel.
+- Jika tidak, Access Tech Screen Reader memakai layanan AI yang sedang digunakan, seperti SandFly Pro atau Claude. Layanan ini menerima gambar kamera setiap beberapa detik.
+- Jika Gemini menjadi layanan AI, Access Tech Screen Reader memakai Gemini Live API, yang menerima gambar kamera setiap beberapa detik. Access Tech Screen Reader membacakan teks jawabannya.
 
-Sebelum gambar kamera pertama dikirim ke suatu layanan, SandFly menampilkan dialog **Kirim gambar kamera ke Gemini?**, atau untuk layanan lain **Kirim gambar kamera ke** diikuti alamat layanan tersebut, seperti api.anthropic.com. Pilih **Kirim gambar**. Jika kunci API ditolak, batas penggunaan habis, atau terjadi kegagalan berulang, mode yang menggunakan AI dinonaktifkan, dan SandFly memberi tahu Anda.
+Sebelum gambar kamera pertama dikirim ke suatu layanan, Access Tech Screen Reader menampilkan dialog **Kirim gambar kamera ke Gemini?**, atau untuk layanan lain **Kirim gambar kamera ke** diikuti alamat layanan tersebut, seperti api.anthropic.com. Pilih **Kirim gambar**. Jika kunci API ditolak, batas penggunaan habis, atau terjadi kegagalan berulang, mode yang menggunakan AI dinonaktifkan, dan Access Tech Screen Reader memberi tahu Anda.
 
 ### Pesan error {#descriptions-errors}
 
-Jika deskripsi atau jawaban gagal, SandFly memberi tahu penyebabnya, misalnya:
+Jika deskripsi atau jawaban gagal, Access Tech Screen Reader memberi tahu penyebabnya, misalnya:
 
 - Layanan tidak menerima kunci API. Periksa kunci di **Layanan AI**.
 - Batas penggunaan layanan atau kunci API telah tercapai.
@@ -305,4 +305,4 @@ Jika deskripsi atau jawaban gagal, SandFly memberi tahu penyebabnya, misalnya:
 - Tidak ada koneksi internet.
 - "Tidak ada layanan AI yang digunakan. Siapkan satu atau pilih salah satu di Setelan layanan AI."
 
-Untuk error lainnya, SandFly membacakan kode error dan kalimat pertama dari pesan layanan, dalam bahasa Inggris.
+Untuk error lainnya, Access Tech Screen Reader membacakan kode error dan kalimat pertama dari pesan layanan, dalam bahasa Inggris.

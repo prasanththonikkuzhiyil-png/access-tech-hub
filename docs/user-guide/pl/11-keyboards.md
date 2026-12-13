@@ -1,12 +1,12 @@
 ## Klawiatury fizyczne {#keyboards}
 
-Z SandFly możesz używać klawiatury Bluetooth, USB lub wbudowanej w telefon. Polecenia uruchamiasz skrótami. W zależności od wybranej mapy możesz też poruszać się strzałkami i pojedynczymi literami lub przekazywać klawisze używanej aplikacji. Ten rozdział opisuje ekran **Skróty klawiszowe** oraz ustawienia klawiatury fizycznej na ekranie **Pisanie**. Domyślne skróty poleceń znajdziesz w [](#appendix-keyboard-shortcuts).
+Z Access Tech Screen Reader możesz używać klawiatury Bluetooth, USB lub wbudowanej w telefon. Polecenia uruchamiasz skrótami. W zależności od wybranej mapy możesz też poruszać się strzałkami i pojedynczymi literami lub przekazywać klawisze używanej aplikacji. Ten rozdział opisuje ekran **Skróty klawiszowe** oraz ustawienia klawiatury fizycznej na ekranie **Pisanie**. Domyślne skróty poleceń znajdziesz w [](#appendix-keyboard-shortcuts).
 
 Aby poznać skróty krok po kroku, skorzystaj z samouczka klawiatury. Zobacz [](#getting-started).
 
-### Klawisz SandFly {#keyboards-sandfly-key}
+### Klawisz Access Tech Screen Reader {#keyboards-sandfly-key}
 
-Większość skrótów składa się z klawisza SandFly i innych klawiszy. Na przykład klawisz SandFly + strzałka w prawo przenosi do następnego elementu. Klawisz SandFly to jeden klawisz lub dwa przytrzymywane razem. Wyboru dokonujesz osobno dla każdej mapy. W zależności od mapy masz do wyboru poniższe klawisze.
+Większość skrótów składa się z klawisza Access Tech Screen Reader i innych klawiszy. Na przykład klawisz Access Tech Screen Reader + strzałka w prawo przenosi do następnego elementu. Klawisz Access Tech Screen Reader to jeden klawisz lub dwa przytrzymywane razem. Wyboru dokonujesz osobno dla każdej mapy. W zależności od mapy masz do wyboru poniższe klawisze.
 
 - **Meta** to klawisz Windows obok lewego Alt. Na klawiaturach Apple jest to Command.
 - **Alt**.
@@ -17,55 +17,55 @@ Większość skrótów składa się z klawisza SandFly i innych klawiszy. Na prz
 - **Klawisz Insert na klawiaturze numerycznej** to zero przy wyłączonym Num Lock.
 - **Sym**, **Prawy Alt**, **Prawy Shift** i **Fn** to klawisze dostępne w telefonach z klawiaturą. Zobacz [](#keyboards-phones).
 
-Android nie traktuje Insert, Insert na klawiaturze numerycznej, Sym, prawego Alt, prawego Shift i Fn jako klawiszy modyfikujących. Gdy je przytrzymasz, obsługuje je SandFly, więc aplikacja ich nie otrzymuje.
+Android nie traktuje Insert, Insert na klawiaturze numerycznej, Sym, prawego Alt, prawego Shift i Fn jako klawiszy modyfikujących. Gdy je przytrzymasz, obsługuje je Access Tech Screen Reader, więc aplikacja ich nie otrzymuje.
 
-Gdy klawiszem SandFly jest Meta, jedno naciśnięcie samego Meta otwiera listę wszystkich aplikacji tak jak w Androidzie. Dwa szybkie naciśnięcia klawisza SandFly przełączają tryb przeglądania w mapach, które mają taki skrót. Zobacz [](#keyboards-browse-mode).
+Gdy klawiszem Access Tech Screen Reader jest Meta, jedno naciśnięcie samego Meta otwiera listę wszystkich aplikacji tak jak w Androidzie. Dwa szybkie naciśnięcia klawisza Access Tech Screen Reader przełączają tryb przeglądania w mapach, które mają taki skrót. Zobacz [](#keyboards-browse-mode).
 
-O wyborze klawisza SandFly przeczytasz w [](#keyboards-choose-sandfly-key).
+O wyborze klawisza Access Tech Screen Reader przeczytasz w [](#keyboards-choose-sandfly-key).
 
 ### Mapy klawiszy {#keyboards-keymaps}
 
-Mapa klawiszy to zestaw skrótów. W SandFly są poniższe mapy.
+Mapa klawiszy to zestaw skrótów. W Access Tech Screen Reader są poniższe mapy.
 
-- **Mapa klawiszy SandFly** jest domyślna. Klawiszem SandFly może być Meta, Insert lub Insert na klawiaturze numerycznej. Domyślnie jest to Meta.
-- **Mapa klawiszy VoiceOver** korzysta z poleceń klawiaturowych VoiceOver na iPhonie, z klawiszem SandFly w roli klawisza VO. Możesz wybrać Ctrl + Alt, Insert lub Insert na klawiaturze numerycznej. Domyślnie jest to Ctrl + Alt. Meta pełni rolę Command. W trybie przeglądania pojedyncze klawisze nawigują jak w trybie szybkiej nawigacji VoiceOver.
-- **Mapa klawiszy NVDA** odpowiada układowi laptopa NVDA, który nie wymaga klawiatury numerycznej. Klawisz SandFly pełni rolę klawisza NVDA. Możesz wybrać Insert (domyślnie), Insert na klawiaturze numerycznej lub Meta.
-- **Mapa klawiszy JAWS** korzysta ze skrótów układu stacjonarnego JAWS oraz klawiszy układu laptopa do kliknięć i kursorów. Klawisz SandFly pełni rolę klawisza JAWS. Możesz wybrać Insert (domyślnie), Insert na klawiaturze numerycznej lub Meta.
-- **Mapa klawiszy Orca** odpowiada układowi laptopa Orca. Klawisz SandFly jest modyfikatorem Orca. Do wyboru są Insert (domyślnie), Insert na klawiaturze numerycznej, Meta i Alt.
+- **Mapa klawiszy Access Tech Screen Reader** jest domyślna. Klawiszem Access Tech Screen Reader może być Meta, Insert lub Insert na klawiaturze numerycznej. Domyślnie jest to Meta.
+- **Mapa klawiszy VoiceOver** korzysta z poleceń klawiaturowych VoiceOver na iPhonie, z klawiszem Access Tech Screen Reader w roli klawisza VO. Możesz wybrać Ctrl + Alt, Insert lub Insert na klawiaturze numerycznej. Domyślnie jest to Ctrl + Alt. Meta pełni rolę Command. W trybie przeglądania pojedyncze klawisze nawigują jak w trybie szybkiej nawigacji VoiceOver.
+- **Mapa klawiszy NVDA** odpowiada układowi laptopa NVDA, który nie wymaga klawiatury numerycznej. Klawisz Access Tech Screen Reader pełni rolę klawisza NVDA. Możesz wybrać Insert (domyślnie), Insert na klawiaturze numerycznej lub Meta.
+- **Mapa klawiszy JAWS** korzysta ze skrótów układu stacjonarnego JAWS oraz klawiszy układu laptopa do kliknięć i kursorów. Klawisz Access Tech Screen Reader pełni rolę klawisza JAWS. Możesz wybrać Insert (domyślnie), Insert na klawiaturze numerycznej lub Meta.
+- **Mapa klawiszy Orca** odpowiada układowi laptopa Orca. Klawisz Access Tech Screen Reader jest modyfikatorem Orca. Do wyboru są Insert (domyślnie), Insert na klawiaturze numerycznej, Meta i Alt.
 - **Klawiatura telefonu** oraz **Klawiatura telefonu: pojedyncze klawisze** są przeznaczone dla urządzeń z wbudowaną klawiaturą bez Ctrl, Meta i strzałek. Zobacz [](#keyboards-phones).
 - **Mapa klawiszy BlackBerry** zawiera klawisze podobne do klawiszy BlackBerry 10 Screen Reader i jest przeznaczona dla telefonów z klawiaturą. Tryb BlackBerry wybiera ją na telefonach z klawiaturą. Zobacz [](#keyboards-phones) i [](#profiles-blackberry-mode).
 - Możesz też tworzyć własne mapy. Zobacz [](#keyboards-custom-keymaps).
 
-W mapach NVDA, JAWS i Orca strzałki i Tab nawigują bez klawisza SandFly, tak jak na komputerze. Zobacz [](#keyboards-desktop).
+W mapach NVDA, JAWS i Orca strzałki i Tab nawigują bez klawisza Access Tech Screen Reader, tak jak na komputerze. Zobacz [](#keyboards-desktop).
 
-Na telefonie z klawiaturą domyślna jest **Klawiatura telefonu**. Przy pierwszym uruchomieniu na takim telefonie SandFly jednorazowo przełącza mapę SandFly na mapę telefonu z klawiaturą.
+Na telefonie z klawiaturą domyślna jest **Klawiatura telefonu**. Przy pierwszym uruchomieniu na takim telefonie Access Tech Screen Reader jednorazowo przełącza mapę Access Tech Screen Reader na mapę telefonu z klawiaturą.
 
 #### Wybierz mapę klawiszy {#keyboards-choose-keymap}
 
-1. W ustawieniach SandFly otwórz **Skróty klawiszowe**.
+1. W ustawieniach Access Tech Screen Reader otwórz **Skróty klawiszowe**.
 2. Wybierz **Wybierz mapę klawiszy**.
 3. Wybierz mapę.
 
-SandFly odczytuje nazwę aktywnej mapy. Każda mapa przechowuje własne skróty, klawisz SandFly i ustawienia nawigacji strzałkami. Zmiana mapy nie modyfikuje innych map.
+Access Tech Screen Reader odczytuje nazwę aktywnej mapy. Każda mapa przechowuje własne skróty, klawisz Access Tech Screen Reader i ustawienia nawigacji strzałkami. Zmiana mapy nie modyfikuje innych map.
 
-#### Wybierz klawisz SandFly {#keyboards-choose-sandfly-key}
+#### Wybierz klawisz Access Tech Screen Reader {#keyboards-choose-sandfly-key}
 
-1. W ustawieniach SandFly otwórz **Skróty klawiszowe**.
-2. Wybierz **Wybierz klawisz SandFly**.
+1. W ustawieniach Access Tech Screen Reader otwórz **Skróty klawiszowe**.
+2. Wybierz **Wybierz klawisz Access Tech Screen Reader**.
 3. Wybierz klawisz.
 
-Opcja **Wybierz klawisz SandFly** zmienia klawisz dla używanej mapy. Dla wbudowanej mapy lista obejmuje tylko klawisze, przy których nadal działają wszystkie domyślne skróty mapy. Własna mapa oferuje wszystkie klawisze SandFly. Domyślne skróty zachowują pozostałe klawisze, a miejsce poprzedniego klawisza SandFly zajmuje nowy. Twoje zmiany skrótów są zapisywane osobno dla każdego klawisza SandFly w danej mapie.
+Opcja **Wybierz klawisz Access Tech Screen Reader** zmienia klawisz dla używanej mapy. Dla wbudowanej mapy lista obejmuje tylko klawisze, przy których nadal działają wszystkie domyślne skróty mapy. Własna mapa oferuje wszystkie klawisze Access Tech Screen Reader. Domyślne skróty zachowują pozostałe klawisze, a miejsce poprzedniego klawisza Access Tech Screen Reader zajmuje nowy. Twoje zmiany skrótów są zapisywane osobno dla każdego klawisza Access Tech Screen Reader w danej mapie.
 
 #### Własne mapy klawiszy {#keyboards-custom-keymaps}
 
-Nowa mapa jest kopią bieżącej mapy. Przejmuje jej skróty, klawisz SandFly i sposób działania klawiszy, np. nawigację strzałkami tak jak w mapie NVDA.
+Nowa mapa jest kopią bieżącej mapy. Przejmuje jej skróty, klawisz Access Tech Screen Reader i sposób działania klawiszy, np. nawigację strzałkami tak jak w mapie NVDA.
 
 1. Wybierz mapę do skopiowania. Zobacz [](#keyboards-choose-keymap).
 2. Na ekranie **Skróty klawiszowe** wybierz **Nowa mapa klawiszy**.
 3. Wpisz nazwę albo pozostaw pole puste, aby użyć sugerowanej nazwy, np. „Kopia mapy klawiszy NVDA”.
 4. Wybierz **OK**.
 
-Nowa mapa staje się aktywna. We własnej mapie możesz używać dowolnych klawiszy w skrótach, również bez klawisza SandFly. Skróty bez klawisza SandFly działają poza edytowanym polem tekstowym. Podczas edycji klawisze trafiają do pola. W mapach skopiowanych z SandFly lub VoiceOver skróty z Ctrl lub Alt działają także w polach tekstowych. Samodzielnie naciśnięte modyfikatory zawsze trafiają do aplikacji.
+Nowa mapa staje się aktywna. We własnej mapie możesz używać dowolnych klawiszy w skrótach, również bez klawisza Access Tech Screen Reader. Skróty bez klawisza Access Tech Screen Reader działają poza edytowanym polem tekstowym. Podczas edycji klawisze trafiają do pola. W mapach skopiowanych z Access Tech Screen Reader lub VoiceOver skróty z Ctrl lub Alt działają także w polach tekstowych. Samodzielnie naciśnięte modyfikatory zawsze trafiają do aplikacji.
 
 Przy aktywnej własnej mapie na ekranie **Skróty klawiszowe** są dwie dodatkowe opcje.
 
@@ -74,7 +74,7 @@ Przy aktywnej własnej mapie na ekranie **Skróty klawiszowe** są dwie dodatkow
 
 #### Eksportuj i importuj mapy klawiszy {#keyboards-keymap-files}
 
-- **Eksportuj do pliku** zapisuje aktywną mapę wraz z jej skrótami i klawiszem SandFly we wskazanym pliku.
+- **Eksportuj do pliku** zapisuje aktywną mapę wraz z jej skrótami i klawiszem Access Tech Screen Reader we wskazanym pliku.
 - **Importuj z pliku** dodaje mapę z pliku.
 
 Opcje są niedostępne na zegarkach. Format pliku opisuje [](#api-item-files).
@@ -88,19 +88,19 @@ Opcje są niedostępne na zegarkach. Format pliku opisuje [](#api-item-files).
 Na ekranie **Skróty klawiszowe** znajdziesz poniższe opcje.
 
 - **Szukaj** znajduje polecenie lub przypisanie strzałki według nazwy albo klawiszy oraz otwiera ekran skrótu.
-- **Mapa klawiszy** zawiera **Wybierz mapę klawiszy**, **Wybierz klawisz SandFly**, **Zresetuj mapę klawiszy**, **Wyświetl systemowe skróty klawiszowe**, **Nowa mapa klawiszy**, **Eksportuj do pliku** i **Importuj z pliku**. Własne mapy mają też **Zmień nazwę mapy klawiszy** i **Usuń mapę klawiszy**. Opcja **Wyświetl systemowe skróty klawiszowe** otwiera listę skrótów Androida i bieżącej aplikacji.
+- **Mapa klawiszy** zawiera **Wybierz mapę klawiszy**, **Wybierz klawisz Access Tech Screen Reader**, **Zresetuj mapę klawiszy**, **Wyświetl systemowe skróty klawiszowe**, **Nowa mapa klawiszy**, **Eksportuj do pliku** i **Importuj z pliku**. Własne mapy mają też **Zmień nazwę mapy klawiszy** i **Usuń mapę klawiszy**. Opcja **Wyświetl systemowe skróty klawiszowe** otwiera listę skrótów Androida i bieżącej aplikacji.
 - **Skróty klawiszowe w aplikacjach** pozwalają przypisać inne polecenia do skrótów w poszczególnych aplikacjach. Zobacz [](#keyboards-app-shortcuts).
 - **Keyboard input to apps** zawiera aplikacje, które proszą o klawisze. Zobacz [](#keyboards-apps-take-keys).
 - **Nawigacja strzałkami** jest dostępna w mapach, które ją obsługują. Zobacz [](#keyboards-arrow-keys).
 - Polecenia są podzielone na rozwijane grupy. Przy każdym jest skrót. Jeśli skrót działa tylko w trybie przeglądania, nazwa zawiera informację „w trybie przeglądania”, np. „Nawiguj do następnego nagłówka w trybie przeglądania”.
 
-Zmiana skrótów i reset mapy są dostępne, gdy SandFly jest włączony.
+Zmiana skrótów i reset mapy są dostępne, gdy Access Tech Screen Reader jest włączony.
 
 Możesz też sprawdzić lub zmienić skrót na ekranie danego polecenia w menu **Polecenia**. Zobacz [](#commands).
 
 ### Zmień skrót klawiszowy {#keyboards-change-shortcut}
 
-1. W ustawieniach SandFly otwórz **Skróty klawiszowe**.
+1. W ustawieniach Access Tech Screen Reader otwórz **Skróty klawiszowe**.
 2. Rozwiń grupę polecenia albo użyj **Szukaj** i wpisz jego nazwę.
 3. Wybierz polecenie.
 4. Naciśnij nowe klawisze.
@@ -109,26 +109,26 @@ Możesz też sprawdzić lub zmienić skrót na ekranie danego polecenia w menu *
 W oknie skrótu możesz użyć poniższych klawiszy.
 
 - Backspace usuwa skrót. Po jego naciśnięciu polecenie zostaje bez przypisania. To samo robi przycisk **Wyczyść**.
-- Ctrl + Backspace przywraca domyślny skrót w mapach SandFly i VoiceOver oraz mapach z nich skopiowanych.
+- Ctrl + Backspace przywraca domyślny skrót w mapach Access Tech Screen Reader i VoiceOver oraz mapach z nich skopiowanych.
 - Escape lub **Anuluj** zamyka okno bez zmiany.
 
-Gdy klawisze są już przypisane, SandFly pokazuje nazwę polecenia, które ich używa. Przy zapisie otworzy się okno **Klucz jest już używany**. Wybierz **OK**, jeśli chcesz przypisać te klawisze do edytowanego polecenia.
+Gdy klawisze są już przypisane, Access Tech Screen Reader pokazuje nazwę polecenia, które ich używa. Przy zapisie otworzy się okno **Klucz jest już używany**. Wybierz **OK**, jeśli chcesz przypisać te klawisze do edytowanego polecenia.
 
-Skrótem polecenia **Włącz lub wyłącz tryb przeglądania** mogą być dwa naciśnięcia klawisza SandFly w ciągu pół sekundy. Ta możliwość nie działa z kombinacjami Ctrl + Alt i Ctrl + Meta.
+Skrótem polecenia **Włącz lub wyłącz tryb przeglądania** mogą być dwa naciśnięcia klawisza Access Tech Screen Reader w ciągu pół sekundy. Ta możliwość nie działa z kombinacjami Ctrl + Alt i Ctrl + Meta.
 
 #### Skróty naciskane w dwóch etapach {#keyboards-sequences}
 
-W mapach SandFly i VoiceOver oraz mapach z nich skopiowanych możesz użyć klawisza SandFly + R lub klawisza SandFly + O, a następnie nacisnąć trzeci klawisz. Przykład to klawisz SandFly + O, a potem H. Naciśnij trzeci klawisz w ciągu trzech sekund, z klawiszem SandFly lub bez niego. Trzecim klawiszem nie może być Escape, Backspace, Enter ani modyfikator.
+W mapach Access Tech Screen Reader i VoiceOver oraz mapach z nich skopiowanych możesz użyć klawisza Access Tech Screen Reader + R lub klawisza Access Tech Screen Reader + O, a następnie nacisnąć trzeci klawisz. Przykład to klawisz Access Tech Screen Reader + O, a potem H. Naciśnij trzeci klawisz w ciągu trzech sekund, z klawiszem Access Tech Screen Reader lub bez niego. Trzecim klawiszem nie może być Escape, Backspace, Enter ani modyfikator.
 
-Aby zapisać taki skrót, naciśnij klawisz SandFly + R lub klawisz SandFly + O, a następnie trzeci klawisz.
+Aby zapisać taki skrót, naciśnij klawisz Access Tech Screen Reader + R lub klawisz Access Tech Screen Reader + O, a następnie trzeci klawisz.
 
 #### Skróty działające tylko podczas edycji {#keyboards-while-editing}
 
-Wybierz **Tylko podczas edycji** w oknie skrótu, aby działał wyłącznie podczas edycji pola tekstowego. Skrót naciskasz bez klawisza SandFly. Jego klawisze przejmuje SandFly, więc nie trafiają do pola. Poza polem działają jak bez skrótu. Przy nazwie skrótu jest dopisek o edycji, np. „Alt + spacja podczas edycji”.
+Wybierz **Tylko podczas edycji** w oknie skrótu, aby działał wyłącznie podczas edycji pola tekstowego. Skrót naciskasz bez klawisza Access Tech Screen Reader. Jego klawisze przejmuje Access Tech Screen Reader, więc nie trafiają do pola. Poza polem działają jak bez skrótu. Przy nazwie skrótu jest dopisek o edycji, np. „Alt + spacja podczas edycji”.
 
 #### Skróty działające tylko w trybie przeglądania {#keyboards-in-browse-mode}
 
-W mapach telefonu z klawiaturą wybierz **Tylko w trybie przeglądania** w oknie skrótu, aby działał wyłącznie w trybie przeglądania. Skrót naciskasz bez klawisza SandFly. W trybie przeglądania ma pierwszeństwo przed skrótem z tymi samymi klawiszami bez opcji **Tylko w trybie przeglądania**. Ten drugi skrót uruchamiasz wtedy klawiszem SandFly z tymi klawiszami. Poza trybem przeglądania klawisze działają jak bez skrótu. Przy nazwie skrótu jest dopisek o trybie przeglądania, np. „B w trybie przeglądania”.
+W mapach telefonu z klawiaturą wybierz **Tylko w trybie przeglądania** w oknie skrótu, aby działał wyłącznie w trybie przeglądania. Skrót naciskasz bez klawisza Access Tech Screen Reader. W trybie przeglądania ma pierwszeństwo przed skrótem z tymi samymi klawiszami bez opcji **Tylko w trybie przeglądania**. Ten drugi skrót uruchamiasz wtedy klawiszem Access Tech Screen Reader z tymi klawiszami. Poza trybem przeglądania klawisze działają jak bez skrótu. Przy nazwie skrótu jest dopisek o trybie przeglądania, np. „B w trybie przeglądania”.
 
 #### Naciśnięcia w mapach telefonu z klawiaturą {#keyboards-presses}
 
@@ -150,50 +150,50 @@ W menu **Skróty klawiszowe** > **Skróty klawiszowe w aplikacjach** przypiszesz
 3. W sekcji **Skróty klawiszowe** wybierz **Dodaj skrót klawiszowy**. Naciśnij klawisze i wybierz **Zapisz**.
 4. Wybierz grupę i polecenie lub **Nieprzypisany**.
 
-**Dodaj skrót klawiszowy** jest dostępne tylko przy włączonym SandFly. Wybierz skrót, aby użyć **Wybierz polecenie** lub **Usuń**. **Usuń aplikację** usuwa zarówno gesty, jak i skróty tej aplikacji.
+**Dodaj skrót klawiszowy** jest dostępne tylko przy włączonym Access Tech Screen Reader. Wybierz skrót, aby użyć **Wybierz polecenie** lub **Usuń**. **Usuń aplikację** usuwa zarówno gesty, jak i skróty tej aplikacji.
 
 Na tym samym ekranie znajdziesz gesty dla aplikacji. Więcej o nich w [](#gestures).
 
 ### Znajdź skrót klawiszowy {#keyboards-shortcut-list}
 
-Polecenie **Pokaż listę skrótów klawiszowych** otwiera przeszukiwalną listę poleceń z ich skrótami. Domyślnie uruchomisz je przez klawisz SandFly + Shift + / w mapach SandFly, VoiceOver, NVDA, JAWS i Orca, przez klawisz SandFly + Q w mapie telefonu z klawiaturą i mapie BlackBerry lub przez Q w mapie pojedynczych klawiszy telefonu.
+Polecenie **Pokaż listę skrótów klawiszowych** otwiera przeszukiwalną listę poleceń z ich skrótami. Domyślnie uruchomisz je przez klawisz Access Tech Screen Reader + Shift + / w mapach Access Tech Screen Reader, VoiceOver, NVDA, JAWS i Orca, przez klawisz Access Tech Screen Reader + Q w mapie telefonu z klawiaturą i mapie BlackBerry lub przez Q w mapie pojedynczych klawiszy telefonu.
 
 Opcja **Skróty klawiszowe** > **Szukaj** pozwala znaleźć polecenie według nazwy lub jego klawiszy. Domyślne skróty każdej mapy znajdziesz w [](#appendix-keyboard-shortcuts).
 
 ### Ćwiczenie klawiatury {#keyboards-practice}
 
-Gdy ćwiczenie klawiatury jest włączone, SandFly odczytuje każdy naciśnięty klawisz i polecenie, które ten klawisz uruchamia, ale niczego nie wykonuje. Klawisze nie trafiają do aplikacji. W ten sposób poznasz klawisze klawiatury i skróty używanej mapy.
+Gdy ćwiczenie klawiatury jest włączone, Access Tech Screen Reader odczytuje każdy naciśnięty klawisz i polecenie, które ten klawisz uruchamia, ale niczego nie wykonuje. Klawisze nie trafiają do aplikacji. W ten sposób poznasz klawisze klawiatury i skróty używanej mapy.
 
 - Klawisze są odczytywane pod nazwami z listy skrótów klawiszowych, a po nich polecenie, np. „Prawy Shift + W, Wypowiadaj tytuł okna”. Klawisze bez polecenia są odczytywane same.
-- Modyfikator jest odczytywany po naciśnięciu razem z poleceniem przypisanym do samych modyfikatorów. Sam klawisz SandFly jest dodatkowo odczytywany jako klawisz SandFly, np. „Prawy Shift, klawisz SandFly, Następny element”.
+- Modyfikator jest odczytywany po naciśnięciu razem z poleceniem przypisanym do samych modyfikatorów. Sam klawisz Access Tech Screen Reader jest dodatkowo odczytywany jako klawisz Access Tech Screen Reader, np. „Prawy Shift, klawisz Access Tech Screen Reader, Następny element”.
 - Klawisze naciśnięte dwa razy, przytrzymane klawisze i drugi klawisz skrótu naciskanego w dwóch etapach są odczytywane z poleceniem, np. „Alt dwukrotnie” lub „Alt + Shift przytrzymane”.
 - Gdy nawigacja strzałkami jest włączona, strzałki są odczytywane z poleceniami nawigacji strzałkami.
 - Przytrzymany klawisz jest odczytywany raz.
 
-Aby włączyć ćwiczenie klawiatury, wybierz **Skróty klawiszowe** > **Ćwiczenie klawiatury** lub **Pomoc i opinie** > **Ćwiczenie klawiatury** albo naciśnij skrót polecenia **Włącz lub wyłącz ćwiczenie klawiatury**: klawisz SandFly + K w mapie VoiceOver, klawisz SandFly + 1 w mapach NVDA i JAWS, klawisz SandFly + H w mapie Orca oraz klawisz SandFly + Shift + K w mapach telefonu z klawiaturą. Mapa SandFly nie ma domyślnego skrótu. Usłyszysz „Ćwiczenie klawiatury włączone”.
+Aby włączyć ćwiczenie klawiatury, wybierz **Skróty klawiszowe** > **Ćwiczenie klawiatury** lub **Pomoc i opinie** > **Ćwiczenie klawiatury** albo naciśnij skrót polecenia **Włącz lub wyłącz ćwiczenie klawiatury**: klawisz Access Tech Screen Reader + K w mapie VoiceOver, klawisz Access Tech Screen Reader + 1 w mapach NVDA i JAWS, klawisz Access Tech Screen Reader + H w mapie Orca oraz klawisz Access Tech Screen Reader + Shift + K w mapach telefonu z klawiaturą. Mapa Access Tech Screen Reader nie ma domyślnego skrótu. Usłyszysz „Ćwiczenie klawiatury włączone”.
 
-Aby wyłączyć ćwiczenie, naciśnij ponownie skrót, Wstecz lub Escape. Usłyszysz „Ćwiczenie klawiatury wyłączone”. Ćwiczenie wyłącza się też po ponownym uruchomieniu lub zawieszeniu SandFly.
+Aby wyłączyć ćwiczenie, naciśnij ponownie skrót, Wstecz lub Escape. Usłyszysz „Ćwiczenie klawiatury wyłączone”. Ćwiczenie wyłącza się też po ponownym uruchomieniu lub zawieszeniu Access Tech Screen Reader.
 
-Polecenie **Włącz lub wyłącz ćwiczenie klawiatury** jest w grupie **SandFly**, więc możesz je też przypisać do gestu lub dodać do menu SandFly. Klawisze głośności naciśnięte bez klawisza SandFly zmieniają głośność jak zwykle. Lekcja **Ćwiczenie klawiatury** w samouczku klawiatury działa inaczej: odczytuje tylko skróty klawiszowe na ekranie samouczka. Aby ją otworzyć, wybierz **Spis treści** w samouczku klawiatury lub uruchom **Opanuj skróty klawiszowe**, w mapie SandFly klawisz SandFly + 0.
+Polecenie **Włącz lub wyłącz ćwiczenie klawiatury** jest w grupie **Access Tech Screen Reader**, więc możesz je też przypisać do gestu lub dodać do menu Access Tech Screen Reader. Klawisze głośności naciśnięte bez klawisza Access Tech Screen Reader zmieniają głośność jak zwykle. Lekcja **Ćwiczenie klawiatury** w samouczku klawiatury działa inaczej: odczytuje tylko skróty klawiszowe na ekranie samouczka. Aby ją otworzyć, wybierz **Spis treści** w samouczku klawiatury lub uruchom **Opanuj skróty klawiszowe**, w mapie Access Tech Screen Reader klawisz Access Tech Screen Reader + 0.
 
 ### Tryb przeglądania {#keyboards-browse-mode}
 
-W trybie przeglądania pojedyncze klawisze same przesuwają fokus SandFly, tak jak w czytnikach ekranu na komputerze. W mapie SandFly klawisz H przechodzi do następnego nagłówka, K do linku, B do przycisku, D do punktu orientacyjnego, a F do kontrolki. Naciśnij ten sam klawisz razem z Shift, aby przejść wstecz. Strzałki poruszają się po wierszach i znakach, a Ctrl ze strzałką w lewo lub w prawo przechodzi po słowach. Tryb działa na stronach internetowych i w aplikacjach.
+W trybie przeglądania pojedyncze klawisze same przesuwają fokus Access Tech Screen Reader, tak jak w czytnikach ekranu na komputerze. W mapie Access Tech Screen Reader klawisz H przechodzi do następnego nagłówka, K do linku, B do przycisku, D do punktu orientacyjnego, a F do kontrolki. Naciśnij ten sam klawisz razem z Shift, aby przejść wstecz. Strzałki poruszają się po wierszach i znakach, a Ctrl ze strzałką w lewo lub w prawo przechodzi po słowach. Tryb działa na stronach internetowych i w aplikacjach.
 
 Domyślne skróty polecenia **Włącz lub wyłącz tryb przeglądania** zależą od mapy.
 
 | Mapa klawiszy | Skrót |
 | --- | --- |
-| **Mapa klawiszy SandFly** | Dwa naciśnięcia klawisza SandFly |
-| **Mapa klawiszy VoiceOver** | Klawisz SandFly + Q |
-| **Mapa klawiszy NVDA** | Klawisz SandFly + spacja |
-| **Mapa klawiszy JAWS** | Klawisz SandFly + Z |
-| **Mapa klawiszy Orca** | Klawisz SandFly + A |
-| **Klawiatura telefonu: pojedyncze klawisze** | Dwa naciśnięcia klawisza SandFly; klawisz SandFly + Q, gdy klawiszem SandFly jest Alt |
+| **Mapa klawiszy Access Tech Screen Reader** | Dwa naciśnięcia klawisza Access Tech Screen Reader |
+| **Mapa klawiszy VoiceOver** | Klawisz Access Tech Screen Reader + Q |
+| **Mapa klawiszy NVDA** | Klawisz Access Tech Screen Reader + spacja |
+| **Mapa klawiszy JAWS** | Klawisz Access Tech Screen Reader + Z |
+| **Mapa klawiszy Orca** | Klawisz Access Tech Screen Reader + A |
+| **Klawiatura telefonu: pojedyncze klawisze** | Dwa naciśnięcia klawisza Access Tech Screen Reader; klawisz Access Tech Screen Reader + Q, gdy klawiszem Access Tech Screen Reader jest Alt |
 
-SandFly odtworzy dźwięk lub odczyta „Tryb przeglądania włączony” albo „Tryb przeglądania wyłączony”.
+Access Tech Screen Reader odtworzy dźwięk lub odczyta „Tryb przeglądania włączony” albo „Tryb przeglądania wyłączony”.
 
-W mapach telefonu z klawiaturą polecenia wymagające trybu przeglądania w pozostałych mapach działają także bez niego. W mapie pojedynczych klawiszy telefonu tryb przeglądania zmienia działanie liter: B, C, D, I, K, L, R, T, U, V, X i cyfry od 1 do 6 przenoszą tak jak w trybie przeglądania mapy SandFly, a H, F, E i G przechodzą do nagłówka, kontrolki, pola edycji i grafiki w trybie przeglądania i poza nim. Klawisz SandFly z jedną z tych liter uruchamia skrót spoza trybu przeglądania, np. klawisz SandFly + B przenosi na dół ekranu, a klawisz SandFly + K przechodzi według opcji sterowania czytaniem. K i Shift + K w trybie przeglądania to na ekranie **Skróty klawiszowe** polecenia **Przejdź do następnego linku — drugi skrót** i **Przejdź do poprzedniego linku — drugi skrót**. Zobacz [](#keyboards-phones).
+W mapach telefonu z klawiaturą polecenia wymagające trybu przeglądania w pozostałych mapach działają także bez niego. W mapie pojedynczych klawiszy telefonu tryb przeglądania zmienia działanie liter: B, C, D, I, K, L, R, T, U, V, X i cyfry od 1 do 6 przenoszą tak jak w trybie przeglądania mapy Access Tech Screen Reader, a H, F, E i G przechodzą do nagłówka, kontrolki, pola edycji i grafiki w trybie przeglądania i poza nim. Klawisz Access Tech Screen Reader z jedną z tych liter uruchamia skrót spoza trybu przeglądania, np. klawisz Access Tech Screen Reader + B przenosi na dół ekranu, a klawisz Access Tech Screen Reader + K przechodzi według opcji sterowania czytaniem. K i Shift + K w trybie przeglądania to na ekranie **Skróty klawiszowe** polecenia **Przejdź do następnego linku — drugi skrót** i **Przejdź do poprzedniego linku — drugi skrót**. Zobacz [](#keyboards-phones).
 
 Na ekranie **Nawigacja** są dwie opcje dotyczące tego trybu.
 
@@ -204,17 +204,17 @@ O nawigacji po elementach stron przeczytasz w [](#web).
 
 #### Szybkie wyszukiwanie {#keyboards-fast-search}
 
-W trybie przeglądania klawisz szybkiego wyszukiwania z literą lub cyfrą przenosi fokus SandFly do następnego elementu, który zaczyna się od tej litery lub cyfry. Shift z oboma klawiszami przenosi do poprzedniego. Wielkość liter i znaki diakrytyczne nie mają znaczenia: E znajduje „Email” i „Écran”.
+W trybie przeglądania klawisz szybkiego wyszukiwania z literą lub cyfrą przenosi fokus Access Tech Screen Reader do następnego elementu, który zaczyna się od tej litery lub cyfry. Shift z oboma klawiszami przenosi do poprzedniego. Wielkość liter i znaki diakrytyczne nie mają znaczenia: E znajduje „Email” i „Écran”.
 
-Klawisz wybierasz w **Skróty klawiszowe** > **Szybkie wyszukiwanie** > **Klawisz szybkiego wyszukiwania**. Domyślnie jest ustawione **Wyłączone**. Na liście są Alt, Ctrl i Meta, każdy lewy lub prawy, a także Sym i Fn, z wyjątkiem klawiszy wchodzących w skład klawisza SandFly danej mapy. Jeśli zmienisz klawisz SandFly na taki, który obejmuje klawisz szybkiego wyszukiwania, szybkie wyszukiwanie w tej mapie zostanie wyłączone.
+Klawisz wybierasz w **Skróty klawiszowe** > **Szybkie wyszukiwanie** > **Klawisz szybkiego wyszukiwania**. Domyślnie jest ustawione **Wyłączone**. Na liście są Alt, Ctrl i Meta, każdy lewy lub prawy, a także Sym i Fn, z wyjątkiem klawiszy wchodzących w skład klawisza Access Tech Screen Reader danej mapy. Jeśli zmienisz klawisz Access Tech Screen Reader na taki, który obejmuje klawisz szybkiego wyszukiwania, szybkie wyszukiwanie w tej mapie zostanie wyłączone.
 
 Szybkie wyszukiwanie nie działa w polu tekstowym, w którym piszesz. Gdy klawisz szybkiego wyszukiwania jest przytrzymany, jego litery i cyfry nie uruchamiają innych skrótów.
 
-**Skróty klawiszowe** > **Szybkie wyszukiwanie** > **Zawijanie**: gdy żaden element za fokusem SandFly nie zaczyna się od danej litery, wyszukiwanie jest kontynuowane od góry ekranu, a przy przechodzeniu wstecz od dołu. Domyślnie opcja jest włączona. Gdy nie ma pasującego elementu, SandFly odczytuje „Nie znaleziono”.
+**Skróty klawiszowe** > **Szybkie wyszukiwanie** > **Zawijanie**: gdy żaden element za fokusem Access Tech Screen Reader nie zaczyna się od danej litery, wyszukiwanie jest kontynuowane od góry ekranu, a przy przechodzeniu wstecz od dołu. Domyślnie opcja jest włączona. Gdy nie ma pasującego elementu, Access Tech Screen Reader odczytuje „Nie znaleziono”.
 
 ### Nawigacja strzałkami {#keyboards-arrow-keys}
 
-Gdy nawigacja strzałkami jest włączona, strzałki uruchamiają polecenia bez klawisza SandFly. Naciśnij jedną, dwie jednocześnie albo połącz strzałkę z Ctrl lub Alt. Domyślne polecenia odpowiadają obsłudze strzałkami w VoiceOver na iPhonie.
+Gdy nawigacja strzałkami jest włączona, strzałki uruchamiają polecenia bez klawisza Access Tech Screen Reader. Naciśnij jedną, dwie jednocześnie albo połącz strzałkę z Ctrl lub Alt. Domyślne polecenia odpowiadają obsłudze strzałkami w VoiceOver na iPhonie.
 
 | Klawisze | Polecenie |
 | --- | --- |
@@ -239,15 +239,15 @@ Aby zmienić polecenie klawisza strzałki, wykonaj trzy kroki.
 
 Jeśli klawisz wchodzi w skład kombinacji dwóch strzałek, jego polecenie uruchamia się po zwolnieniu. Naciśnięcie drugiej strzałki wcześniej uruchamia polecenie kombinacji. Podczas edycji pola tekstowego pojedyncze strzałki przesuwają kursor. Jednoczesne naciśnięcia nadal wykonują polecenia. Aby wyłączyć nawigację strzałkami, przytrzymaj wtedy strzałki w lewo i w prawo przez 0,4 sekundy.
 
-Każda mapa ma osobne polecenia strzałek i własny przełącznik. W mapach NVDA, JAWS i Orca nawigacja strzałkami nie występuje, ponieważ strzałki przenoszą w nich fokus SandFly. Użycie polecenia w tych mapach wywołuje komunikat, że mapa nie obsługuje nawigacji strzałkami.
+Każda mapa ma osobne polecenia strzałek i własny przełącznik. W mapach NVDA, JAWS i Orca nawigacja strzałkami nie występuje, ponieważ strzałki przenoszą w nich fokus Access Tech Screen Reader. Użycie polecenia w tych mapach wywołuje komunikat, że mapa nie obsługuje nawigacji strzałkami.
 
 ### Nawigacja jak na komputerze {#keyboards-desktop}
 
 W mapach NVDA, JAWS i Orca oraz w mapach z nich skopiowanych klawisze działają następująco.
 
 - Strzałki w dół i w górę przenoszą do następnego i poprzedniego elementu. Strzałki w lewo i w prawo przechodzą po znakach, a z Ctrl po słowach. Ctrl + Home i Ctrl + End przechodzą do pierwszego i ostatniego elementu.
-- Tab i Shift + Tab przenoszą fokus wprowadzania i fokus SandFly do następnego lub poprzedniego elementu, który może otrzymać fokus wprowadzania.
-- Enter klika element, na którym jest fokus SandFly, chyba że element ma również fokus wprowadzania.
+- Tab i Shift + Tab przenoszą fokus wprowadzania i fokus Access Tech Screen Reader do następnego lub poprzedniego elementu, który może otrzymać fokus wprowadzania.
+- Enter klika element, na którym jest fokus Access Tech Screen Reader, chyba że element ma również fokus wprowadzania.
 - Escape działa jak **Wstecz**.
 - Podczas edycji pola tekstowego te klawisze trafiają do pola.
 
@@ -255,29 +255,29 @@ W trybie przeglądania pojedyncze litery przechodzą według rodzaju elementu, t
 
 #### Nawigacja obiektowa {#keyboards-object-navigation}
 
-Polecenia z grupy **Nawigacja obiektowa** przenoszą fokus w strukturze elementów udostępnionej przez aplikację. Obejmują kontenery, które SandFly zwykle pomija.
+Polecenia z grupy **Nawigacja obiektowa** przenoszą fokus w strukturze elementów udostępnionej przez aplikację. Obejmują kontenery, które Access Tech Screen Reader zwykle pomija.
 
 - **Przejdź do obiektu nadrzędnego**.
 - **Przejdź do pierwszego obiektu podrzędnego**.
 - **Przejdź do następnego obiektu**.
 - **Przejdź do poprzedniego obiektu**.
 
-Kontener bez etykiety SandFly odczytuje jako grupę i podaje liczbę jej elementów.
+Kontener bez etykiety Access Tech Screen Reader odczytuje jako grupę i podaje liczbę jej elementów.
 
 #### Kursor przeglądu {#keyboards-review-cursor}
 
-Kursor przeglądu odczytuje tekst na ekranie po wierszach, słowach i znakach w kolejności wyświetlania, od góry do dołu i od lewej do prawej. Fokus SandFly pozostaje na miejscu. Elementy obok siebie są czytane jako jeden wiersz. W grupie **Przegląd ekranu** znajdziesz poniższe polecenia.
+Kursor przeglądu odczytuje tekst na ekranie po wierszach, słowach i znakach w kolejności wyświetlania, od góry do dołu i od lewej do prawej. Fokus Access Tech Screen Reader pozostaje na miejscu. Elementy obok siebie są czytane jako jeden wiersz. W grupie **Przegląd ekranu** znajdziesz poniższe polecenia.
 
 - **Przegląd: poprzedni wiersz**, **Przegląd: bieżący wiersz** i **Przegląd: następny wiersz**.
 - **Przegląd: poprzednie słowo**, **Przegląd: bieżące słowo** i **Przegląd: następne słowo**.
 - **Przegląd: poprzedni znak**, **Przegląd: bieżący znak** i **Przegląd: następny znak**.
 - **Przegląd: pierwszy wiersz**, **Przegląd: ostatni wiersz**, **Przegląd: początek wiersza** i **Przegląd: koniec wiersza**.
 - **Wykonaj kliknięcie w miejscu kursora przeglądu** oraz **Wykonaj długie kliknięcie w miejscu kursora przeglądu** klikają element pod kursorem lub stukają w ekran w jego miejscu.
-- **Przenieś kursor przeglądu do fokusu SandFly** i **Przenieś fokus SandFly do kursora przeglądu** synchronizują pozycję w wybranym kierunku.
+- **Przenieś kursor przeglądu do fokusu Access Tech Screen Reader** i **Przenieś fokus Access Tech Screen Reader do kursora przeglądu** synchronizują pozycję w wybranym kierunku.
 - **Włącz kursor przeglądu** i **Wyłącz kursor przeglądu** przełączają kursor.
 - **Rozpoznaj tekst na ekranie** rozpoznaje tekst na zrzucie ekranu i pokazuje go w przeglądzie. Obejmuje to tekst, którego aplikacja nie udostępnia. Wymaga Androida 11 lub nowszego.
 
-Gdy kursor przeglądu jest wyłączony, polecenia przeglądu zaczynają od fokusu SandFly. Przy włączonym kursorze lub na ekranie rozpoznanego tekstu poniższe klawisze obsługują kursor i kliknięcia zamiast trafiać do aplikacji.
+Gdy kursor przeglądu jest wyłączony, polecenia przeglądu zaczynają od fokusu Access Tech Screen Reader. Przy włączonym kursorze lub na ekranie rozpoznanego tekstu poniższe klawisze obsługują kursor i kliknięcia zamiast trafiać do aplikacji.
 
 - Strzałki w górę i w dół przechodzą do poprzedniego i następnego wiersza.
 - Strzałki w lewo i w prawo przechodzą do poprzedniego i następnego znaku. Z Ctrl przechodzą po słowach.
@@ -290,33 +290,33 @@ W mapie JAWS kursor przeglądu działa jak kursor JAWS, a w mapie Orca jak płas
 
 ### Przekazuj klawisze aplikacji {#keyboards-pass-keys}
 
-Część aplikacji używa tych samych klawiszy co SandFly. Poniższe polecenia pozwalają je przekazać aplikacji.
+Część aplikacji używa tych samych klawiszy co Access Tech Screen Reader. Poniższe polecenia pozwalają je przekazać aplikacji.
 
-- **Przekaż do systemu** oddaje aplikacji następny klawisz lub klawisze naciśnięte razem. Po włączeniu usłyszysz, że następne naciśnięcie będzie pominięte przez SandFly.
-- **Przekazuj tej aplikacji klawisze bez klawisza SandFly** oddaje bieżącej aplikacji wszystkie klawisze naciskane bez klawisza SandFly, np. strzałki i litery trybu przeglądania. Zmiana działa w tej aplikacji do ponownego użycia polecenia. SandFly odczytuje nazwę aplikacji i informuje, czy przekazywanie jest włączone. Zapamiętuje wybór osobno dla każdej aplikacji. Włączony kursor przeglądu nadal przejmuje własne klawisze.
-- **Włącz lub wyłącz obsługę klawiatury przez SandFly** przekazuje Androidowi wszystkie klawisze, także skróty z klawiszem SandFly, aż jeszcze raz użyjesz skrótu tego polecenia. SandFly odczytuje, czy obsługa klawiatury jest włączona. Po ponownym uruchomieniu SandFly obsługa jest znów włączona.
+- **Przekaż do systemu** oddaje aplikacji następny klawisz lub klawisze naciśnięte razem. Po włączeniu usłyszysz, że następne naciśnięcie będzie pominięte przez Access Tech Screen Reader.
+- **Przekazuj tej aplikacji klawisze bez klawisza Access Tech Screen Reader** oddaje bieżącej aplikacji wszystkie klawisze naciskane bez klawisza Access Tech Screen Reader, np. strzałki i litery trybu przeglądania. Zmiana działa w tej aplikacji do ponownego użycia polecenia. Access Tech Screen Reader odczytuje nazwę aplikacji i informuje, czy przekazywanie jest włączone. Zapamiętuje wybór osobno dla każdej aplikacji. Włączony kursor przeglądu nadal przejmuje własne klawisze.
+- **Włącz lub wyłącz obsługę klawiatury przez Access Tech Screen Reader** przekazuje Androidowi wszystkie klawisze, także skróty z klawiszem Access Tech Screen Reader, aż jeszcze raz użyjesz skrótu tego polecenia. Access Tech Screen Reader odczytuje, czy obsługa klawiatury jest włączona. Po ponownym uruchomieniu Access Tech Screen Reader obsługa jest znów włączona.
 
 Poniższa tabela podaje domyślne skróty tych poleceń.
 
-| Mapa | **Przekaż do systemu** | **Przekazuj tej aplikacji klawisze bez klawisza SandFly** | **Włącz lub wyłącz obsługę klawiatury przez SandFly** |
+| Mapa | **Przekaż do systemu** | **Przekazuj tej aplikacji klawisze bez klawisza Access Tech Screen Reader** | **Włącz lub wyłącz obsługę klawiatury przez Access Tech Screen Reader** |
 | --- | --- | --- | --- |
-| **Mapa klawiszy SandFly** | Klawisz SandFly + Shift + Escape | Brak | Klawisz SandFly + Shift + K |
-| **Mapa klawiszy VoiceOver** | Brak | Brak | Klawisz SandFly + Shift + średnik |
-| **Mapa klawiszy NVDA** | Klawisz SandFly + F2 | Klawisz SandFly + Shift + spacja | Klawisz SandFly + Shift + K |
-| **Mapa klawiszy JAWS** | Klawisz SandFly + 3 | Klawisz SandFly + Shift + Z | Klawisz SandFly + Shift + K |
-| **Mapa klawiszy Orca** | Klawisz SandFly + Backspace | Klawisz SandFly + Shift + A | Klawisz SandFly + Shift + średnik |
-| **Klawiatura telefonu** | Klawisz SandFly + P | Klawisz SandFly + Shift + Q | Klawisz SandFly + Shift + P |
-| **Klawiatura telefonu: pojedyncze klawisze** | Klawisz SandFly + P | Shift + Q | Klawisz SandFly + Shift + P |
+| **Mapa klawiszy Access Tech Screen Reader** | Klawisz Access Tech Screen Reader + Shift + Escape | Brak | Klawisz Access Tech Screen Reader + Shift + K |
+| **Mapa klawiszy VoiceOver** | Brak | Brak | Klawisz Access Tech Screen Reader + Shift + średnik |
+| **Mapa klawiszy NVDA** | Klawisz Access Tech Screen Reader + F2 | Klawisz Access Tech Screen Reader + Shift + spacja | Klawisz Access Tech Screen Reader + Shift + K |
+| **Mapa klawiszy JAWS** | Klawisz Access Tech Screen Reader + 3 | Klawisz Access Tech Screen Reader + Shift + Z | Klawisz Access Tech Screen Reader + Shift + K |
+| **Mapa klawiszy Orca** | Klawisz Access Tech Screen Reader + Backspace | Klawisz Access Tech Screen Reader + Shift + A | Klawisz Access Tech Screen Reader + Shift + średnik |
+| **Klawiatura telefonu** | Klawisz Access Tech Screen Reader + P | Klawisz Access Tech Screen Reader + Shift + Q | Klawisz Access Tech Screen Reader + Shift + P |
+| **Klawiatura telefonu: pojedyncze klawisze** | Klawisz Access Tech Screen Reader + P | Shift + Q | Klawisz Access Tech Screen Reader + Shift + P |
 
-Polecenia są w grupie **Aktywacja**. Skrypt może też przekazywać wszystkie klawisze swojej aplikacji. Ponowne włączenie obsługi klawiatury przez SandFly zatrzymuje takie przekazywanie. Zobacz [](#scripts).
+Polecenia są w grupie **Aktywacja**. Skrypt może też przekazywać wszystkie klawisze swojej aplikacji. Ponowne włączenie obsługi klawiatury przez Access Tech Screen Reader zatrzymuje takie przekazywanie. Zobacz [](#scripts).
 
 #### Aplikacje, które przejmują klawisze {#keyboards-apps-take-keys}
 
-Aplikacje mogą przejmować klawisze od SandFly, np. aplikacje pulpitu zdalnego i aplikacje przypisujące klawiszom własne działania. Deklarują to w manifeście albo proszą o to podczas działania, dla wszystkich klawiszy lub tylko niektórych, gdy są na pierwszym planie albo także wtedy, gdy na pierwszym planie jest inna aplikacja. Przejęte klawisze trafiają do Androida, a SandFly nic z nimi nie robi: żadne polecenie się nie uruchamia i mowa nie milknie. Klawisze głośności zostają przy SandFly, chyba że aplikacja je wymieni.
+Aplikacje mogą przejmować klawisze od Access Tech Screen Reader, np. aplikacje pulpitu zdalnego i aplikacje przypisujące klawiszom własne działania. Deklarują to w manifeście albo proszą o to podczas działania, dla wszystkich klawiszy lub tylko niektórych, gdy są na pierwszym planie albo także wtedy, gdy na pierwszym planie jest inna aplikacja. Przejęte klawisze trafiają do Androida, a Access Tech Screen Reader nic z nimi nie robi: żadne polecenie się nie uruchamia i mowa nie milknie. Klawisze głośności zostają przy Access Tech Screen Reader, chyba że aplikacja je wymieni.
 
-Gdy aplikacja zaczyna przejmować wszystkie klawisze, SandFly mówi „Keyboard input to” i nazwę aplikacji, a gdy przestaje, mówi „SandFly keyboard input on”. Gdy urządzenie jest zablokowane, klawisze przejmuje tylko aplikacja na pierwszym planie.
+Gdy aplikacja zaczyna przejmować wszystkie klawisze, Access Tech Screen Reader mówi „Keyboard input to” i nazwę aplikacji, a gdy przestaje, mówi „Access Tech Screen Reader keyboard input on”. Gdy urządzenie jest zablokowane, klawisze przejmuje tylko aplikacja na pierwszym planie.
 
-- Skrót polecenia **Włącz lub wyłącz obsługę klawiatury przez SandFly** zostaje przy SandFly. Naciśnięty, gdy aplikacja przejmuje wszystkie klawisze, odbiera je aplikacji, dopóki ta nie poprosi o nie ponownie albo znów nie znajdzie się na pierwszym planie. Naciśnięty ponownie, oddaje je aplikacji.
+- Skrót polecenia **Włącz lub wyłącz obsługę klawiatury przez Access Tech Screen Reader** zostaje przy Access Tech Screen Reader. Naciśnięty, gdy aplikacja przejmuje wszystkie klawisze, odbiera je aplikacji, dopóki ta nie poprosi o nie ponownie albo znów nie znajdzie się na pierwszym planie. Naciśnięty ponownie, oddaje je aplikacji.
 - **Skróty klawiszowe** > **Keyboard input to apps** zawiera aplikacje, które proszą o klawisze. Odznacz aplikację, aby nie przejmowała klawiszy.
 
 Opis API znajdziesz w [](#api-keyboard-input).
@@ -325,44 +325,44 @@ Opis API znajdziesz w [](#api-keyboard-input).
 
 Polecenie **Przytrzymaj dotyk na elemencie z fokusem** umieszcza dotyk na środku elementu, na którym jest fokus, tak jak palec, i przytrzymuje go tak długo, jak chcesz. Przydaje się przy przyciskach, które działają, dopóki palec na nich spoczywa, np. przy przycisku wiadomości głosowej w Telegramie: nagrywanie trwa, dopóki dotyk jest przytrzymany, a wiadomość zostaje wysłana po zwolnieniu dotyku. Polecenie **Naciśnij i przytrzymaj** tego nie robi.
 
-- Przytrzymaj klawisze: dotyk trwa, dopóki je trzymasz. Zwolnienie ostatniego klawisza skrótu, np. V, zwalnia dotyk. Klawisz SandFly możesz zwolnić wcześniej. SandFly niczego nie odczytuje.
+- Przytrzymaj klawisze: dotyk trwa, dopóki je trzymasz. Zwolnienie ostatniego klawisza skrótu, np. V, zwalnia dotyk. Klawisz Access Tech Screen Reader możesz zwolnić wcześniej. Access Tech Screen Reader niczego nie odczytuje.
 - Naciśnij i zwolnij klawisze w ciągu pół sekundy: dotyk trwa bez trzymania klawiszy. Usłyszysz „Dotyk przytrzymany”. Aby go zwolnić, naciśnij ponownie skrót, Wstecz lub Escape. Usłyszysz „Dotyk zwolniony”.
 
-Domyślny skrót to klawisz SandFly + V w mapach telefonu z klawiaturą. Inne mapy nie mają skrótu. Gdy dotyk jest przytrzymany, pozostałe klawisze działają jak zwykle, a dotknięcia na całym ekranie trafiają do aplikacji. Dotyk zwalnia się po 10 minutach, gdy elementu nie ma już na ekranie, oraz po zawieszeniu SandFly. Inny dotyk wysłany na ekran, np. przez **Aktywuj dotknięciem**, anuluje go.
+Domyślny skrót to klawisz Access Tech Screen Reader + V w mapach telefonu z klawiaturą. Inne mapy nie mają skrótu. Gdy dotyk jest przytrzymany, pozostałe klawisze działają jak zwykle, a dotknięcia na całym ekranie trafiają do aplikacji. Dotyk zwalnia się po 10 minutach, gdy elementu nie ma już na ekranie, oraz po zawieszeniu Access Tech Screen Reader. Inny dotyk wysłany na ekran, np. przez **Aktywuj dotknięciem**, anuluje go.
 
-Polecenie jest w grupie **Aktywacja**, więc możesz je też przypisać do gestu lub dodać do menu SandFly. Uruchomione w ten sposób przytrzymuje dotyk, aż ponownie użyjesz polecenia albo naciśniesz Wstecz lub Escape. Wymaga Androida 11 lub nowszego. Na starszych wersjach oraz gdy elementu nie ma na ekranie usłyszysz „Niedostępne”. Gdy żaden element nie ma fokusu, usłyszysz „Żaden element nie ma fokusu”.
+Polecenie jest w grupie **Aktywacja**, więc możesz je też przypisać do gestu lub dodać do menu Access Tech Screen Reader. Uruchomione w ten sposób przytrzymuje dotyk, aż ponownie użyjesz polecenia albo naciśniesz Wstecz lub Escape. Wymaga Androida 11 lub nowszego. Na starszych wersjach oraz gdy elementu nie ma na ekranie usłyszysz „Niedostępne”. Gdy żaden element nie ma fokusu, usłyszysz „Żaden element nie ma fokusu”.
 
 ### Telefony z klawiaturą {#keyboards-phones}
 
-Niektóre telefony mają wbudowaną klawiaturę z literami, Shift, Alt i często Sym, a bez Ctrl, Meta i strzałek. Należą do nich telefony Unihertz Titan, BlackBerry KEYone, KEY2 i KEY2 LE oraz telefony Zinwa, np. Q25. Na tych urządzeniach SandFly wykrywa klawiaturę i uruchamia **Klawiatura telefonu**. Każdą z map dla telefonów z klawiaturą możesz wybrać na dowolnym telefonie.
+Niektóre telefony mają wbudowaną klawiaturę z literami, Shift, Alt i często Sym, a bez Ctrl, Meta i strzałek. Należą do nich telefony Unihertz Titan, BlackBerry KEYone, KEY2 i KEY2 LE oraz telefony Zinwa, np. Q25. Na tych urządzeniach Access Tech Screen Reader wykrywa klawiaturę i uruchamia **Klawiatura telefonu**. Każdą z map dla telefonów z klawiaturą możesz wybrać na dowolnym telefonie.
 
-- **Klawiatura telefonu** przypisuje najczęściej używane skróty do klawiszy, których nie potrzebujesz do pisania. Działają wszędzie, także w polach tekstowych. Sam klawisz SandFly przenosi do następnego elementu, a Shift z klawiszem SandFly do poprzedniego. Enter aktywuje element, na który przeniesiono fokus SandFly. Dwukrotny Alt odtwarza lub wstrzymuje multimedia i odbiera połączenia. Przytrzymanie Alt + Shift wybiera następny element sterowania czytaniem. Inne skróty łączą klawisz SandFly z literą, np. J, I i K do sterowania czytaniem, a T i B do początku lub końca ekranu.
-- **Mapa klawiszy BlackBerry** to mapa telefonu z klawiaturą z klawiszami podobnymi do klawiszy BlackBerry 10 Screen Reader dla klawiatury zewnętrznej, z klawiszem SandFly w miejscu Ctrl. Klawisz SandFly + A czyta od góry, a klawisz SandFly + Shift + A od elementu z fokusem. Klawisz SandFly + Enter odczytuje element z fokusem. Klawisz SandFly + S wstrzymuje mowę, a klawisz SandFly + Shift + S ukrywa lub pokazuje ekran. Klawisz SandFly + . odczytuje tytuł ekranu. Klawisz SandFly + Shift + T uruchamia szybkie zadania. Zobacz [](#gestures-quick-tasks). Strzałki, np. z gładzika Zinwa Q25, w prawo i w lewo przechodzą według ustawienia nawigacji, a w górę i w dół wybierają następne i poprzednie ustawienie nawigacji. Skróty mapy telefonu z klawiaturą przypisane do tych klawiszy zmieniają miejsce: długie naciśnięcie na klawisz SandFly + Shift + Enter, **Szukaj na ekranie** na klawisz SandFly + Shift + spacja, **Otwórz ustawienia SandFly** na klawisz SandFly + Shift + O, a **Opisz obraz** na klawisz SandFly + Z.
-- **Klawiatura telefonu: pojedyncze klawisze** pozwala uruchamiać polecenia pojedynczymi klawiszami. Spacja przechodzi do następnego elementu, Shift + spacja do poprzedniego, H do następnego nagłówka, a J, L, I i K służą do sterowania czytaniem. Pojedyncze klawisze działają poza polami tekstowymi w trakcie edycji. Z klawiszem SandFly działają także w tych polach, więc klawisz SandFly + spacja pozwala wyjść z pola. Shift + Z blokuje lub odblokowuje dotyk. Dwa naciśnięcia klawisza SandFly włączają lub wyłączają tryb przeglądania. W trybie przeglądania litery przechodzą po elementach jak w mapie SandFly, np. B do następnego przycisku, a K do następnego linku. Klawisz SandFly z literą uruchamia skrót spoza trybu przeglądania, np. klawisz SandFly + T przenosi na górę ekranu. Zobacz [](#keyboards-browse-mode).
+- **Klawiatura telefonu** przypisuje najczęściej używane skróty do klawiszy, których nie potrzebujesz do pisania. Działają wszędzie, także w polach tekstowych. Sam klawisz Access Tech Screen Reader przenosi do następnego elementu, a Shift z klawiszem Access Tech Screen Reader do poprzedniego. Enter aktywuje element, na który przeniesiono fokus Access Tech Screen Reader. Dwukrotny Alt odtwarza lub wstrzymuje multimedia i odbiera połączenia. Przytrzymanie Alt + Shift wybiera następny element sterowania czytaniem. Inne skróty łączą klawisz Access Tech Screen Reader z literą, np. J, I i K do sterowania czytaniem, a T i B do początku lub końca ekranu.
+- **Mapa klawiszy BlackBerry** to mapa telefonu z klawiaturą z klawiszami podobnymi do klawiszy BlackBerry 10 Screen Reader dla klawiatury zewnętrznej, z klawiszem Access Tech Screen Reader w miejscu Ctrl. Klawisz Access Tech Screen Reader + A czyta od góry, a klawisz Access Tech Screen Reader + Shift + A od elementu z fokusem. Klawisz Access Tech Screen Reader + Enter odczytuje element z fokusem. Klawisz Access Tech Screen Reader + S wstrzymuje mowę, a klawisz Access Tech Screen Reader + Shift + S ukrywa lub pokazuje ekran. Klawisz Access Tech Screen Reader + . odczytuje tytuł ekranu. Klawisz Access Tech Screen Reader + Shift + T uruchamia szybkie zadania. Zobacz [](#gestures-quick-tasks). Strzałki, np. z gładzika Zinwa Q25, w prawo i w lewo przechodzą według ustawienia nawigacji, a w górę i w dół wybierają następne i poprzednie ustawienie nawigacji. Skróty mapy telefonu z klawiaturą przypisane do tych klawiszy zmieniają miejsce: długie naciśnięcie na klawisz Access Tech Screen Reader + Shift + Enter, **Szukaj na ekranie** na klawisz Access Tech Screen Reader + Shift + spacja, **Otwórz ustawienia Access Tech Screen Reader** na klawisz Access Tech Screen Reader + Shift + O, a **Opisz obraz** na klawisz Access Tech Screen Reader + Z.
+- **Klawiatura telefonu: pojedyncze klawisze** pozwala uruchamiać polecenia pojedynczymi klawiszami. Spacja przechodzi do następnego elementu, Shift + spacja do poprzedniego, H do następnego nagłówka, a J, L, I i K służą do sterowania czytaniem. Pojedyncze klawisze działają poza polami tekstowymi w trakcie edycji. Z klawiszem Access Tech Screen Reader działają także w tych polach, więc klawisz Access Tech Screen Reader + spacja pozwala wyjść z pola. Shift + Z blokuje lub odblokowuje dotyk. Dwa naciśnięcia klawisza Access Tech Screen Reader włączają lub wyłączają tryb przeglądania. W trybie przeglądania litery przechodzą po elementach jak w mapie Access Tech Screen Reader, np. B do następnego przycisku, a K do następnego linku. Klawisz Access Tech Screen Reader z literą uruchamia skrót spoza trybu przeglądania, np. klawisz Access Tech Screen Reader + T przenosi na górę ekranu. Zobacz [](#keyboards-browse-mode).
 
 Poniższe zasady dotyczą wszystkich trzech map.
 
-- Enter aktywuje element, na który tuż wcześniej przeszedł fokus SandFly. Po wpisaniu tekstu Enter trafia do aplikacji, np. aby wysłać wiadomość. Gdy fokus jest na edytowanym polu, Enter również trafia do aplikacji.
+- Enter aktywuje element, na który tuż wcześniej przeszedł fokus Access Tech Screen Reader. Po wpisaniu tekstu Enter trafia do aplikacji, np. aby wysłać wiadomość. Gdy fokus jest na edytowanym polu, Enter również trafia do aplikacji.
 - Polecenia dostępne w trybie przeglądania w innych mapach działają bez niego.
 - Nawigacja strzałkami jest domyślnie włączona. Naciśnięcie gładzika, który wysyła Enter, np. w Zinwa Q25, aktywuje element.
-- Jeśli klawiszem SandFly jest Alt, Alt z literą wpisuje w edytowane pole przypisaną cyfrę lub symbol.
+- Jeśli klawiszem Access Tech Screen Reader jest Alt, Alt z literą wpisuje w edytowane pole przypisaną cyfrę lub symbol.
 - Skróty z Sym, Fn lub Ctrl działają także w polach tekstowych.
-- Klawisz SandFly + L blokuje lub odblokowuje dotyk w mapie telefonu z klawiaturą i mapie BlackBerry, a Shift + Z w mapie pojedynczych klawiszy telefonu. Zobacz [](#touch).
-- Klawisz SandFly + V przytrzymuje dotyk na elemencie z fokusem, np. na przycisku wiadomości głosowej w komunikatorze. Zobacz [](#keyboards-touch-hold).
-- Klawisz SandFly + Y literuje edytowane pole hasła, a klawisz SandFly + C włącza lub wyłącza tryb edycji. Jeśli klawiszem SandFly jest Alt, te skróty to klawisz SandFly + Shift + spacja i klawisz SandFly + Shift + Enter. Zobacz [](#keyboards-passwords) i [](#keyboards-editing-mode).
+- Klawisz Access Tech Screen Reader + L blokuje lub odblokowuje dotyk w mapie telefonu z klawiaturą i mapie BlackBerry, a Shift + Z w mapie pojedynczych klawiszy telefonu. Zobacz [](#touch).
+- Klawisz Access Tech Screen Reader + V przytrzymuje dotyk na elemencie z fokusem, np. na przycisku wiadomości głosowej w komunikatorze. Zobacz [](#keyboards-touch-hold).
+- Klawisz Access Tech Screen Reader + Y literuje edytowane pole hasła, a klawisz Access Tech Screen Reader + C włącza lub wyłącza tryb edycji. Jeśli klawiszem Access Tech Screen Reader jest Alt, te skróty to klawisz Access Tech Screen Reader + Shift + spacja i klawisz Access Tech Screen Reader + Shift + Enter. Zobacz [](#keyboards-passwords) i [](#keyboards-editing-mode).
 
 Pełna lista skrótów jest w [](#appendix-keyboard-shortcuts).
 
-#### Klawisz SandFly na telefonie z klawiaturą {#keyboards-phone-sandfly-key}
+#### Klawisz Access Tech Screen Reader na telefonie z klawiaturą {#keyboards-phone-sandfly-key}
 
-W mapach telefonu klawiszem SandFly może być Sym, Ctrl, prawy Shift, Fn, prawy Alt, Alt lub Meta. Domyślnie SandFly wybiera dla danego modelu klawisz, którego nie potrzeba do pisania.
+W mapach telefonu klawiszem Access Tech Screen Reader może być Sym, Ctrl, prawy Shift, Fn, prawy Alt, Alt lub Meta. Domyślnie Access Tech Screen Reader wybiera dla danego modelu klawisz, którego nie potrzeba do pisania.
 
 - Ctrl na telefonach Unihertz z Fn ustawionym w opcjach klawiatury na Ctrl, z wyjątkiem Titan 2 Elite.
 - Prawy Shift na Unihertz Titan 2 Elite, Zinwa Q25 i telefonach BlackBerry z prawym Shift.
 - Sym na pozostałych telefonach z klawiszem Sym.
 - Alt na telefonach bez Sym, np. pierwszym Unihertz Titan.
 
-Gdy Sym jest klawiszem SandFly, nie otworzysz nim warstwy symboli klawiatury. W telefonie Zinwa Q25 przycisk opisany jako Sym wysyła prawy Alt. W BlackBerry KEY2 funkcję Fn pełni klawisz Speed.
+Gdy Sym jest klawiszem Access Tech Screen Reader, nie otworzysz nim warstwy symboli klawiatury. W telefonie Zinwa Q25 przycisk opisany jako Sym wysyła prawy Alt. W BlackBerry KEY2 funkcję Fn pełni klawisz Speed.
 
 #### Ustawienia klawiatury fizycznej na ekranie Pisanie {#keyboards-typing-settings}
 
@@ -370,19 +370,19 @@ Menu **Pisanie** > **Klawiatura fizyczna** pojawia się po podłączeniu klawiat
 
 - **Klawisze liter naciskają przyciski klawiatury numerycznej** działa z klawiaturami, których litery mają również cyfry, np. w BlackBerry, Unihertz i Zinwa, gdzie W, E i R oznaczają 1, 2 i 3. Litery naciskają przyciski klawiatury PIN na ekranie blokady oraz klawiatury połączeń, która odtwarza przypisane tony. W kalkulatorach znaki dostępne z Alt, takie jak + i −, naciskają przyciski operatorów. Na ekranie blokady klawisze cyfr również naciskają przyciski klawiatury PIN, a Enter i Backspace naciskają jej przyciski Enter i Usuń. Gdy klawiatura PIN jest jeszcze ukryta, naciśnięcie litery lub cyfry otwiera ją i wpisuje cyfrę. Opcja pomija klawisze z modyfikatorem, klawisze cyfr poza ekranem blokady oraz znaki wpisywane do pola tekstowego, na przykład do pola hasła na ekranie blokady. Na obsługiwanych klawiaturach jest widoczna i domyślnie włączona.
 - **Enter wysyła wiadomości** naciska przycisk wysyłania, gdy w polu wiadomości jest tekst. Działa m.in. w aplikacjach Wiadomości, WhatsApp, Telegram, Signal i Slack. Shift + Enter i Alt + Enter trafiają do aplikacji, aby wstawić nowy wiersz. Opcja działa z każdą klawiaturą fizyczną. Domyślnie jest wyłączona.
-- **Klawiatura SandFly** otwiera ustawienia klawiatur Androida, w których ją włączysz. Zobacz [](#keyboards-sandfly-keyboard).
-- **Wpisywanie po przytrzymaniu klawisza** określa, jaki znak klawiatura SandFly wpisuje po przytrzymaniu klawisza.
-- **Znaki wpisywane dwukrotnym naciśnięciem** określają, co klawiatura SandFly wpisuje po naciśnięciu klawisza dwa razy. Zobacz [](#keyboards-double-press).
-- **Podwójna spacja wstawia kropkę** sprawia, że dwukrotna spacja po słowie wpisuje kropkę i spację. Działa z klawiaturą SandFly i domyślnie jest wyłączona.
-- **Braille input**, **Braille key presses** i **Braille keys** sprawiają, że sześć klawiszy wpisuje komórki brajlowskie klawiaturą SandFly. **Braille input** jest domyślnie wyłączone. Zobacz [](#keyboards-braille-input).
-- **UEB contractions** i **Abbreviations** sprawiają, że spacja lub Enter po skrócie wpisuje tekst, który skrót oznacza, np. today zamiast td. Działa z klawiaturą SandFly. **UEB contractions** jest domyślnie wyłączone. Zobacz [](#keyboards-abbreviations).
-- **Autokorekta**, **Podpowiedzi słów**, **Wypowiadaj podpowiedź**, **Enter wpisuje wypowiedzianą podpowiedź**, **Język listy słów** i **Usuń zapamiętane słowa** dotyczą poprawek i podpowiedzi dla słowa wpisywanego klawiaturą SandFly. **Autokorekta** i **Podpowiedzi słów** są domyślnie wyłączone. Zobacz [](#keyboards-word-suggestions).
-- **Odczytuj znaki hasła** sprawia, że SandFly w polach haseł z klawiaturą SandFly odczytuje każdy wpisany, usunięty lub mijany znak zamiast „punktor”. Domyślnie opcja jest wyłączona. Zobacz [](#keyboards-passwords).
+- **Klawiatura Access Tech Screen Reader** otwiera ustawienia klawiatur Androida, w których ją włączysz. Zobacz [](#keyboards-sandfly-keyboard).
+- **Wpisywanie po przytrzymaniu klawisza** określa, jaki znak klawiatura Access Tech Screen Reader wpisuje po przytrzymaniu klawisza.
+- **Znaki wpisywane dwukrotnym naciśnięciem** określają, co klawiatura Access Tech Screen Reader wpisuje po naciśnięciu klawisza dwa razy. Zobacz [](#keyboards-double-press).
+- **Podwójna spacja wstawia kropkę** sprawia, że dwukrotna spacja po słowie wpisuje kropkę i spację. Działa z klawiaturą Access Tech Screen Reader i domyślnie jest wyłączona.
+- **Braille input**, **Braille key presses** i **Braille keys** sprawiają, że sześć klawiszy wpisuje komórki brajlowskie klawiaturą Access Tech Screen Reader. **Braille input** jest domyślnie wyłączone. Zobacz [](#keyboards-braille-input).
+- **UEB contractions** i **Abbreviations** sprawiają, że spacja lub Enter po skrócie wpisuje tekst, który skrót oznacza, np. today zamiast td. Działa z klawiaturą Access Tech Screen Reader. **UEB contractions** jest domyślnie wyłączone. Zobacz [](#keyboards-abbreviations).
+- **Autokorekta**, **Podpowiedzi słów**, **Wypowiadaj podpowiedź**, **Enter wpisuje wypowiedzianą podpowiedź**, **Język listy słów** i **Usuń zapamiętane słowa** dotyczą poprawek i podpowiedzi dla słowa wpisywanego klawiaturą Access Tech Screen Reader. **Autokorekta** i **Podpowiedzi słów** są domyślnie wyłączone. Zobacz [](#keyboards-word-suggestions).
+- **Odczytuj znaki hasła** sprawia, że Access Tech Screen Reader w polach haseł z klawiaturą Access Tech Screen Reader odczytuje każdy wpisany, usunięty lub mijany znak zamiast „punktor”. Domyślnie opcja jest wyłączona. Zobacz [](#keyboards-passwords).
 - **Ustawienia klawiatury fizycznej Androida** otwierają systemowe ustawienia klawiatury, np. wybór układu.
 
-### Klawiatura SandFly {#keyboards-sandfly-keyboard}
+### Klawiatura Access Tech Screen Reader {#keyboards-sandfly-keyboard}
 
-Klawiatura SandFly to metoda wprowadzania tekstu dla klawiatur fizycznych. Nie wyświetla klawiszy na ekranie. Fizyczne klawisze wpisują tekst jak wcześniej, a klawiatura SandFly dodaje poniższe możliwości.
+Klawiatura Access Tech Screen Reader to metoda wprowadzania tekstu dla klawiatur fizycznych. Nie wyświetla klawiszy na ekranie. Fizyczne klawisze wpisują tekst jak wcześniej, a klawiatura Access Tech Screen Reader dodaje poniższe możliwości.
 
 - Dokładna informacja o tym, czy pole tekstowe przyjmuje wpisywany tekst. Dzięki niej pojedyncze skróty i Enter w mapach telefonów z klawiaturą działają we właściwych miejscach.
 - Wpisywanie znaku Alt lub wielkiej litery po przytrzymaniu klawisza.
@@ -393,16 +393,16 @@ Klawiatura SandFly to metoda wprowadzania tekstu dla klawiatur fizycznych. Nie w
 - Wyszukiwanie emoji i listę symboli.
 - Tryb edycji, w którym pojedyncze klawisze przesuwają kursor, zaznaczają, kopiują, wycinają i wklejają.
 
-Klawiatura SandFly jest dostępna na telefonach i tabletach. Jest niedostępna na zegarkach i telewizorach.
+Klawiatura Access Tech Screen Reader jest dostępna na telefonach i tabletach. Jest niedostępna na zegarkach i telewizorach.
 
-#### Włącz klawiaturę SandFly {#keyboards-turn-on-sandfly-keyboard}
+#### Włącz klawiaturę Access Tech Screen Reader {#keyboards-turn-on-sandfly-keyboard}
 
 1. Podłącz klawiaturę lub użyj klawiatury wbudowanej w telefon.
-2. W ustawieniach SandFly otwórz **Pisanie** > **Klawiatura fizyczna** > **Klawiatura SandFly**.
-3. Na liście klawiatur włącz **Klawiatura SandFly**.
-4. Przejdź do pola tekstowego i wybierz klawiaturę SandFly w systemowym przełączniku klawiatur. Możesz też użyć polecenia **Przełącz klawiaturę**, które przechodzi do następnej włączonej klawiatury. To polecenie wymaga Androida 11 lub nowszego.
+2. W ustawieniach Access Tech Screen Reader otwórz **Pisanie** > **Klawiatura fizyczna** > **Klawiatura Access Tech Screen Reader**.
+3. Na liście klawiatur włącz **Klawiatura Access Tech Screen Reader**.
+4. Przejdź do pola tekstowego i wybierz klawiaturę Access Tech Screen Reader w systemowym przełączniku klawiatur. Możesz też użyć polecenia **Przełącz klawiaturę**, które przechodzi do następnej włączonej klawiatury. To polecenie wymaga Androida 11 lub nowszego.
 
-Gdy używasz klawiatury SandFly, klawiatura ekranowa się nie pojawia.
+Gdy używasz klawiatury Access Tech Screen Reader, klawiatura ekranowa się nie pojawia.
 
 #### Wpisuj po przytrzymaniu klawisza {#keyboards-held-keys}
 
@@ -410,9 +410,9 @@ W menu **Pisanie** > **Klawiatura fizyczna** > **Wpisywanie po przytrzymaniu kla
 
 - **Znak uzyskiwany z Altem** wpisuje znak przypisany do klawisza z Alt, jak na klawiaturach BlackBerry. Jeśli klawisz go nie ma, wpisuje wielką literę. To ustawienie domyślne.
 - **Wielka litera** wpisuje wielką literę.
-- **Powtarzanie znaku** powtarza zwykły znak, tak jak bez klawiatury SandFly.
+- **Powtarzanie znaku** powtarza zwykły znak, tak jak bez klawiatury Access Tech Screen Reader.
 
-Z początku klawisz wpisuje zwykły znak. Gdy Android zaczyna go powtarzać, klawiatura SandFly zastępuje go znakiem przypisanym do przytrzymania.
+Z początku klawisz wpisuje zwykły znak. Gdy Android zaczyna go powtarzać, klawiatura Access Tech Screen Reader zastępuje go znakiem przypisanym do przytrzymania.
 
 #### Dwa naciśnięcia klawisza {#keyboards-double-press}
 
@@ -426,7 +426,7 @@ Ta funkcja jest pomijana w polach haseł.
 
 #### Wpisywanie brajlem {#keyboards-braille-input}
 
-Gdy **Pisanie** > **Klawiatura fizyczna** > **Braille input** jest włączone, sześć klawiszy klawiatury fizycznej to klawisze brajlowskie, a klawiatura SandFly wpisuje nimi brajl. Komórki przechodzą przez tablicę brajlowską i stopień brajla klawiatury brajlowskiej, więc brajl skrótowy działa jak na ekranie. Zobacz [](#braille-keyboard-languages). Domyślnie wpisywanie brajlem jest wyłączone.
+Gdy **Pisanie** > **Klawiatura fizyczna** > **Braille input** jest włączone, sześć klawiszy klawiatury fizycznej to klawisze brajlowskie, a klawiatura Access Tech Screen Reader wpisuje nimi brajl. Komórki przechodzą przez tablicę brajlowską i stopień brajla klawiatury brajlowskiej, więc brajl skrótowy działa jak na ekranie. Zobacz [](#braille-keyboard-languages). Domyślnie wpisywanie brajlem jest wyłączone.
 
 **Braille keys** określa, które klawisze są punktami:
 
@@ -439,24 +439,24 @@ To klawisze klawiatury amerykańskiej, niezależnie od układu, który wpisuje k
 **Braille key presses** określa sposób wpisywania komórki:
 
 - **Keys together**, domyślnie: naciśnij klawisze komórki jednocześnie. Komórka jest wpisywana po zwolnieniu ostatniego z nich.
-- **One key at a time**: każdy klawisz brajlowski dodaje swój punkt do komórki, a SandFly wypowiada punkty, np. „dots 1 4”. Ponowne naciśnięcie klawisza usuwa jego punkt. Spacja wpisuje komórkę; spacja bez punktów wpisuje spację. Backspace czyści komórkę, a SandFly mówi „No dots”. Klawiatury, które nie rejestrują kilku klawiszy naraz, jak w niektórych telefonach z klawiaturą, wpisują brajl w ten sposób.
+- **One key at a time**: każdy klawisz brajlowski dodaje swój punkt do komórki, a Access Tech Screen Reader wypowiada punkty, np. „dots 1 4”. Ponowne naciśnięcie klawisza usuwa jego punkt. Spacja wpisuje komórkę; spacja bez punktów wpisuje spację. Backspace czyści komórkę, a Access Tech Screen Reader mówi „No dots”. Klawiatury, które nie rejestrują kilku klawiszy naraz, jak w niektórych telefonach z klawiaturą, wpisują brajl w ten sposób.
 
-Spacja wpisuje spację, a Backspace i Delete usuwają. Enter i inne klawisze kończą słowo wpisane brajlem, a potem działają jak zwykle, więc Enter nadal wysyła wiadomość lub zaczyna nowy wiersz. Klawisze liter, które nie są klawiszami brajlowskimi, wpisują swoje litery. Klawisze z Shift, Alt, Ctrl lub innym modyfikatorem trafiają do aplikacji i SandFly jak bez wpisywania brajlem.
+Spacja wpisuje spację, a Backspace i Delete usuwają. Enter i inne klawisze kończą słowo wpisane brajlem, a potem działają jak zwykle, więc Enter nadal wysyła wiadomość lub zaczyna nowy wiersz. Klawisze liter, które nie są klawiszami brajlowskimi, wpisują swoje litery. Klawisze z Shift, Alt, Ctrl lub innym modyfikatorem trafiają do aplikacji i Access Tech Screen Reader jak bez wpisywania brajlem.
 
-Polecenie **Turn braille input on or off** w kategorii **Edytowanie tekstu** włącza lub wyłącza to ustawienie, a SandFly mówi „Braille input on” lub „Braille input off”. Nie ma domyślnego skrótu; przypisz go w **Skróty klawiszowe**.
+Polecenie **Turn braille input on or off** w kategorii **Edytowanie tekstu** włącza lub wyłącza to ustawienie, a Access Tech Screen Reader mówi „Braille input on” lub „Braille input off”. Nie ma domyślnego skrótu; przypisz go w **Skróty klawiszowe**.
 
 Komórki i słowa są wypowiadane zgodnie z ustawieniem **Echo klawiatury brajlowskiej**. Zobacz [](#typing-keyboard-echo). Wpisywanie brajlem działa w polach tekstowych, ale nie w polach liczb, telefonów i dat.
 
 #### Skróty {#keyboards-abbreviations}
 
-Z klawiaturą SandFly spacja lub Enter po skrócie zastępuje go tekstem, który oznacza, a SandFly wypowiada ten tekst. Między nimi może być znak interpunkcyjny: td. i spacja wpisują „today. ”.
+Z klawiaturą Access Tech Screen Reader spacja lub Enter po skrócie zastępuje go tekstem, który oznacza, a Access Tech Screen Reader wypowiada ten tekst. Między nimi może być znak interpunkcyjny: td. i spacja wpisują „today. ”.
 
 - **Pisanie** > **Klawiatura fizyczna** > **UEB contractions**, domyślnie wyłączone: skróty brajla Unified English Braille, wpisywane literami ich komórek. Są to alfabetyczne skróty wyrazowe, np. b dla but, c dla can i x dla it; ch dla child, sh dla shall, th dla this, wh dla which, ou dla out, st dla still i en dla enough; oraz skróty typu shortform, np. td dla today, abv dla above i brl dla braille. Komórkę skrótu wewnątrz shortformu wpisuje się jej literami: sch dla such, shd dla should, themvs dla themselves. Skrótów z komórkami, które nie są literami, np. punkty 5-6 + n dla -ation, nie da się wpisać. Pominięto shortformy bet, ben i alt, bo są osobnymi słowami.
 - **Pisanie** > **Klawiatura fizyczna** > **Abbreviations** pokazuje dodane przez Ciebie skróty. Wybierz **Add an abbreviation**. W polu **Abbreviation** wpisz od 1 do 32 liter, a w polu **Text** do 500 znaków w jednym wierszu. Wybierz zapisany skrót, aby użyć **Edytuj** lub **Usuń**. Twoje skróty mają pierwszeństwo przed UEB contractions. Aby skrót UEB nie był rozwijany, dodaj go z nim samym jako tekstem, np. st dla st.
 
 Skrót wpisany małymi literami jest rozwijany bez zmian. Skrót wpisany wielką pierwszą literą jest rozwijany tylko na początku zdania, z wielką literą: B dla But. Skróty wpisane wielkimi literami, np. TD, zostają bez zmian. Skrót jest rozwijany tylko po spacji, otwierającym cudzysłowie lub nawiasie albo na początku tekstu, więc e.g. i 4th zostają bez zmian. Skróty wyrazowe i shortformy przyjmują 's, 'd, 'll, 're i 've: y'll dla you'll, x's dla it's.
 
-Aby cofnąć rozwinięcie, naciśnij Backspace zaraz po nim. Skrót wraca w wpisanej postaci, ze spacją, a SandFly mówi „td, expansion undone”.
+Aby cofnąć rozwinięcie, naciśnij Backspace zaraz po nim. Skrót wraca w wpisanej postaci, ze spacją, a Access Tech Screen Reader mówi „td, expansion undone”.
 
 Gdy **Wypowiadaj podpowiedź** jest włączone, klawiatura wypowiada tekst skrótu podczas jego wpisywania. **Autokorekta** zostawia skróty bez zmian. Skróty nie działają w polach haseł, adresów e-mail, adresów internetowych i liczb ani w polach oznaczonych jako bez podpowiedzi.
 
@@ -466,16 +466,16 @@ Polecenia **Wyszukaj emoji** i **Wybierz symbol** otwierają listę w edytowanym
 
 1. Użyj **Wyszukaj emoji** lub **Wybierz symbol**. Usłyszysz „Wyszukiwanie emotikonów” lub „Symbole”. Na początku są ostatnio wybrane znaki.
 2. Wpisz słowa z nazwy znaku, np. „kciuk w górę”. Każde wpisane słowo musi pasować do początku jednego ze słów nazwy. Nazwy emoji są w języku telefonu.
-3. Przechodź po wynikach strzałkami albo klawiszami Tab i Shift + Tab. SandFly podaje wynik i pozycję, np. „1 z 5”.
+3. Przechodź po wynikach strzałkami albo klawiszami Tab i Shift + Tab. Access Tech Screen Reader podaje wynik i pozycję, np. „1 z 5”.
 4. Naciśnij Enter, aby wpisać znak.
 
-Alt + spacja przełącza między wyszukiwaniem emoji a listą symboli. Backspace usuwa ostatnią literę zapytania. Przy pustym zapytaniu zamyka listę. Wstecz lub Escape również zamyka listę. Jeśli w polu tekstowym nie działa klawiatura SandFly, usłyszysz „Wymaga klawiatury SandFly w polu tekstowym”.
+Alt + spacja przełącza między wyszukiwaniem emoji a listą symboli. Backspace usuwa ostatnią literę zapytania. Przy pustym zapytaniu zamyka listę. Wstecz lub Escape również zamyka listę. Jeśli w polu tekstowym nie działa klawiatura Access Tech Screen Reader, usłyszysz „Wymaga klawiatury Access Tech Screen Reader w polu tekstowym”.
 
-W mapach telefonu z klawiaturą skrót **Wyszukaj emoji** to klawisz SandFly + O, a skrót **Wybierz symbol** to Alt + spacja podczas edycji. W Zinwa Q25 Alt + spacja też otwiera listę symboli. Jeśli klawiszem SandFly jest Alt, klawisz SandFly + O wpisuje znak w polu tekstowym; naciśnij Alt + spacja, a potem jeszcze raz Alt + spacja, aby wyszukać emoji. W innych mapach przypiszesz je na ekranie **Skróty klawiszowe** w grupie **Edytowanie tekstu**.
+W mapach telefonu z klawiaturą skrót **Wyszukaj emoji** to klawisz Access Tech Screen Reader + O, a skrót **Wybierz symbol** to Alt + spacja podczas edycji. W Zinwa Q25 Alt + spacja też otwiera listę symboli. Jeśli klawiszem Access Tech Screen Reader jest Alt, klawisz Access Tech Screen Reader + O wpisuje znak w polu tekstowym; naciśnij Alt + spacja, a potem jeszcze raz Alt + spacja, aby wyszukać emoji. W innych mapach przypiszesz je na ekranie **Skróty klawiszowe** w grupie **Edytowanie tekstu**.
 
 #### Tryb edycji {#keyboards-editing-mode}
 
-Polecenie **Włącz lub wyłącz tryb edycji** włącza tryb edycji w bieżącym polu tekstowym. Usłyszysz „Tryb edycji włączony”. W tym trybie pojedyncze klawisze przesuwają kursor i edytują tekst. SandFly odczytuje zmiany pozycji.
+Polecenie **Włącz lub wyłącz tryb edycji** włącza tryb edycji w bieżącym polu tekstowym. Usłyszysz „Tryb edycji włączony”. W tym trybie pojedyncze klawisze przesuwają kursor i edytują tekst. Access Tech Screen Reader odczytuje zmiany pozycji.
 
 - J i L lub strzałki w lewo i w prawo przechodzą do poprzedniego i następnego znaku.
 - I i K lub strzałki w górę i w dół przechodzą do poprzedniego i następnego wiersza.
@@ -490,13 +490,13 @@ Polecenie **Włącz lub wyłącz tryb edycji** włącza tryb edycji w bieżącym
 - Klawisze usuwania kasują tekst.
 - Enter, Escape lub Wstecz wyłącza tryb edycji.
 
-Pozostałe klawisze wpisujące znaki są w tym trybie nieaktywne. W polu hasła R odczytuje „Nie jest odczytywane w polach haseł”, a C kopiuje bez odczytywania tekstu. Tryb wymaga klawiatury SandFly. W mapach telefonu z klawiaturą jego skrót to klawisz SandFly + C, a jeśli klawiszem SandFly jest Alt, klawisz SandFly + Shift + Enter.
+Pozostałe klawisze wpisujące znaki są w tym trybie nieaktywne. W polu hasła R odczytuje „Nie jest odczytywane w polach haseł”, a C kopiuje bez odczytywania tekstu. Tryb wymaga klawiatury Access Tech Screen Reader. W mapach telefonu z klawiaturą jego skrót to klawisz Access Tech Screen Reader + C, a jeśli klawiszem Access Tech Screen Reader jest Alt, klawisz Access Tech Screen Reader + Shift + Enter.
 
 #### Autokorekta i podpowiedzi słów {#keyboards-word-suggestions}
 
-Klawiatura SandFly może poprawiać wpisywane słowo i podpowiadać słowa. Obie funkcje są domyślnie wyłączone. Znajdziesz je w **Pisanie** > **Klawiatura fizyczna**.
+Klawiatura Access Tech Screen Reader może poprawiać wpisywane słowo i podpowiadać słowa. Obie funkcje są domyślnie wyłączone. Znajdziesz je w **Pisanie** > **Klawiatura fizyczna**.
 
-- **Autokorekta**: gdy po błędnie napisanym słowie wpiszesz spację, znak interpunkcyjny lub Enter, poprawka zastępuje słowo, a SandFly ją odczytuje, np. „receive, poprawiono”. Słowa zaczynające się wielką literą w środku zdania, słowa z wielkimi literami po pierwszej literze i słowa pisane wielkimi literami pozostają bez zmian. Słowa napisane poprawnie, takie jak gestures i swipes, pozostają bez zmian. Angielskie i, im i dont zmieniają się w I, I'm i don't.
+- **Autokorekta**: gdy po błędnie napisanym słowie wpiszesz spację, znak interpunkcyjny lub Enter, poprawka zastępuje słowo, a Access Tech Screen Reader ją odczytuje, np. „receive, poprawiono”. Słowa zaczynające się wielką literą w środku zdania, słowa z wielkimi literami po pierwszej literze i słowa pisane wielkimi literami pozostają bez zmian. Słowa napisane poprawnie, takie jak gestures i swipes, pozostają bez zmian. Angielskie i, im i dont zmieniają się w I, I'm i don't.
 - **Podpowiedzi słów**: podczas wpisywania słowa strzałki w górę i w dół przechodzą przez poprawki i dłuższe słowa zaczynające się od wpisanego tekstu, np. „keyboard, 1 z 8” dla „keyb”. W Zinwa Q25 te klawisze wysyła gładzik. Enter lub kliknięcie gładzika wpisuje podpowiedź ze spacją. Spacja lub znak interpunkcyjny wpisuje ją razem z tym znakiem. Wstecz lub Escape zamyka listę i zostawia słowo we wpisanej postaci. Każdy inny klawisz zamyka listę i działa jak zwykle, więc Backspace usuwa literę, a litera ją wpisuje. Gdy żadne słowo nie jest wpisywane, czyli po spacji, znaku interpunkcyjnym lub przesunięciu kursora, strzałki w górę i w dół poruszają się w tekście jak wcześniej.
 
 **Wypowiadaj podpowiedź**: podczas wpisywania słowa klawiatura odczytuje niższym głosem poprawkę, którą wpisałaby spacja, np. „receive, korekta”, a w przeciwnym razie pierwszą podpowiedź, np. „keyboard” dla „keyboa”. Pisz dalej, aby zachować słowo, naciśnij strzałkę w dół, aby usłyszeć inne podpowiedzi, lub spację, aby przyjąć poprawkę. Następny klawisz przerywa odczyt. Wybierz, kiedy podpowiedź jest odczytywana.
@@ -511,13 +511,13 @@ Opcja działa, gdy włączona jest **Autokorekta** lub **Podpowiedzi słów**.
 
 Przesunięcie po gładziku wysyła dwa lub więcej naciśnięć strzałek. Na liście naciśnięcia w tym samym kierunku w odstępie krótszym niż 0,1 sekundy przesuwają o jedną pozycję.
 
-Aby cofnąć poprawkę, naciśnij Backspace zaraz po niej. SandFly odczytuje słowo we wpisanej postaci, np. „recieve, korekta cofnięta”, a słowo nie będzie już poprawiane.
+Aby cofnąć poprawkę, naciśnij Backspace zaraz po niej. Access Tech Screen Reader odczytuje słowo we wpisanej postaci, np. „recieve, korekta cofnięta”, a słowo nie będzie już poprawiane.
 
 Słowa, które wpisujesz i wybierasz, zajmują wyższe miejsca w podpowiedziach. Te zapamiętane słowa oraz słowa, których poprawkę cofnięto, są przechowywane tylko w telefonie, osobno dla każdego języka. **Usuń zapamiętane słowa** je usuwa. W polach haseł i w polach, które wyłączają zapamiętywanie, np. w przeglądaniu prywatnym, nic nie jest zapamiętywane.
 
 **Język listy słów** ustawia język słów: **Język systemu** (domyślnie) albo angielski (USA), angielski (Wielka Brytania), niemiecki, hiszpański, francuski, portugalski (Brazylia), portugalski (Portugalia), węgierski, turecki, rosyjski, ukraiński lub arabski. Każdy język jest na liście pod własną nazwą, np. Deutsch. Bez listy słów dla języka systemu nic nie jest poprawiane ani podpowiadane, dopóki nie wybierzesz języka. Poprawki uwzględniają klawisze układu klawiatury: litera wpisana zamiast sąsiedniego klawisza jest poprawiana w pierwszej kolejności. Poprawiana jest też litera wpisana bez znaku diakrytycznego, np. fur zamiast für.
 
-**Pisanie** > **Pisownia** zawiera ustawienia sprawdzania pisowni, które dotyczą klawiatury SandFly, korekty, klawiatury brajlowskiej i klawiatury pisma odręcznego, z klawiaturą fizyczną lub bez niej. **Sprawdzanie pisowni** ustawia, co decyduje, czy słowo jest napisane poprawnie: **Sprawdzanie pisowni w Androidzie** (domyślnie), czyli sprawdzanie pisowni wybrane w ustawieniach Androida, np. Gboard; **Pobrany słownik**, słownik Hunspell (od 0,5 do 9 MB) pobierany w SandFly; albo **Wyłączone**, gdy decyduje tylko lista słów. Większość sprawdzań pisowni Androida akceptuje każde słowo wpisane inną klawiaturą: Gboard sprawdza pisownię tylko wtedy, gdy jest bieżącą klawiaturą, a Samsung akceptuje każde słowo. SandFly sprawdza to zmyślonym słowem i nie używa takiego sprawdzania; wtedy decyduje lista słów. **Język sprawdzania pisowni** ustawia sprawdzany język: **Taki sam jak język listy słów** (domyślnie) albo jeden z języków list słów, np. English (UK) na telefonie ustawionym na English (US). Przy **Pobrany słownik** wybierz **Pobierz słownik**, które przed pobraniem podaje język i rozmiar; do tego czasu pisownia nie jest sprawdzana. Razem ze słownikiem pobierany jest model kontekstu języka (od 1 do 2 MB), który ustala kolejność poprawek według poprzedniego słowa, niezależnie od wybranego sprawdzania pisowni. **Usuń słownik** usuwa oba. Przy **Pobrany słownik** słownik znajduje też błędnie napisane słowa dla elementu sterowania czytaniem **Proofread**, podpowiedzi o literówkach i menu sugestii, także w klawiaturze brajlowskiej, a klawiatura pisma odręcznego stawia na pierwszym miejscu słowo napisane poprawnie; w przeciwnym razie używają sprawdzania pisowni Androida albo żadnego, jak dotąd. Poza tym nic nie jest pobierane.
+**Pisanie** > **Pisownia** zawiera ustawienia sprawdzania pisowni, które dotyczą klawiatury Access Tech Screen Reader, korekty, klawiatury brajlowskiej i klawiatury pisma odręcznego, z klawiaturą fizyczną lub bez niej. **Sprawdzanie pisowni** ustawia, co decyduje, czy słowo jest napisane poprawnie: **Sprawdzanie pisowni w Androidzie** (domyślnie), czyli sprawdzanie pisowni wybrane w ustawieniach Androida, np. Gboard; **Pobrany słownik**, słownik Hunspell (od 0,5 do 9 MB) pobierany w Access Tech Screen Reader; albo **Wyłączone**, gdy decyduje tylko lista słów. Większość sprawdzań pisowni Androida akceptuje każde słowo wpisane inną klawiaturą: Gboard sprawdza pisownię tylko wtedy, gdy jest bieżącą klawiaturą, a Samsung akceptuje każde słowo. Access Tech Screen Reader sprawdza to zmyślonym słowem i nie używa takiego sprawdzania; wtedy decyduje lista słów. **Język sprawdzania pisowni** ustawia sprawdzany język: **Taki sam jak język listy słów** (domyślnie) albo jeden z języków list słów, np. English (UK) na telefonie ustawionym na English (US). Przy **Pobrany słownik** wybierz **Pobierz słownik**, które przed pobraniem podaje język i rozmiar; do tego czasu pisownia nie jest sprawdzana. Razem ze słownikiem pobierany jest model kontekstu języka (od 1 do 2 MB), który ustala kolejność poprawek według poprzedniego słowa, niezależnie od wybranego sprawdzania pisowni. **Usuń słownik** usuwa oba. Przy **Pobrany słownik** słownik znajduje też błędnie napisane słowa dla elementu sterowania czytaniem **Proofread**, podpowiedzi o literówkach i menu sugestii, także w klawiaturze brajlowskiej, a klawiatura pisma odręcznego stawia na pierwszym miejscu słowo napisane poprawnie; w przeciwnym razie używają sprawdzania pisowni Androida albo żadnego, jak dotąd. Poza tym nic nie jest pobierane.
 
 Autokorekta i podpowiedzi słów nie działają w polach haseł, adresów e-mail, adresów stron i liczb ani w polach oznaczonych jako bez podpowiedzi.
 
@@ -525,9 +525,9 @@ Bez strzałek użyj poleceń **Następna podpowiedź słowa**, **Poprzednia podp
 
 #### Pola haseł {#keyboards-passwords}
 
-Android przekazuje czytnikom ekranu zamiast tekstu pola hasła tylko punktory, więc SandFly odczytuje „punktor” dla każdego znaku. Klawiatura SandFly odczytuje tekst pola, do którego wpisuje, a SandFly może odczytywać znaki na dwa sposoby.
+Android przekazuje czytnikom ekranu zamiast tekstu pola hasła tylko punktory, więc Access Tech Screen Reader odczytuje „punktor” dla każdego znaku. Klawiatura Access Tech Screen Reader odczytuje tekst pola, do którego wpisuje, a Access Tech Screen Reader może odczytywać znaki na dwa sposoby.
 
-**Pisanie** > **Klawiatura fizyczna** > **Odczytuj znaki hasła**, domyślnie wyłączone: SandFly w polu hasła edytowanym klawiaturą SandFly odczytuje:
+**Pisanie** > **Klawiatura fizyczna** > **Odczytuj znaki hasła**, domyślnie wyłączone: Access Tech Screen Reader w polu hasła edytowanym klawiaturą Access Tech Screen Reader odczytuje:
 
 - Każdy wpisany znak, np. „wielka litera P”, „małpa” lub „1”. Znaki mają takie same nazwy jak w innych polach tekstowych, a wielkie litery są odczytywane zgodnie z ustawieniem **Szczegółowość** > **Wielkie litery**.
 - Każdy znak usunięty klawiszem Backspace lub Delete, np. „Usunięto a”.
@@ -536,14 +536,14 @@ Android przekazuje czytnikom ekranu zamiast tekstu pola hasła tylko punktory, w
 
 Wklejony lub wypełniony tekst, wyczyszczone pole, zaznaczenie i przejścia o więcej niż jeden znak są odczytywane jak wcześniej, jako punktory.
 
-Polecenie **Przeliteruj zawartość pola hasła** z grupy **Edytowanie tekstu** literuje cały tekst edytowanego pola hasła, każdy znak z jego pozycją, np. „1 wielka litera P, 2 a, 3 małpa, 4 1”. Wielkie litery są zawsze odczytywane jako „wielka litera”. Polecenie działa niezależnie od ustawienia **Odczytuj znaki hasła**. W polu tekstowym, które nie jest polem hasła, SandFly odczytuje „To nie jest pole hasła”, a bez klawiatury SandFly w polu tekstowym „Wymaga klawiatury SandFly w polu tekstowym”. W mapach telefonu z klawiaturą skrót polecenia to klawisz SandFly + Y, a jeśli klawiszem SandFly jest Alt, klawisz SandFly + Shift + spacja. W innych mapach przypisz go na ekranie **Skróty klawiszowe**. Możesz też przypisać polecenie do gestu lub dodać je do menu SandFly.
+Polecenie **Przeliteruj zawartość pola hasła** z grupy **Edytowanie tekstu** literuje cały tekst edytowanego pola hasła, każdy znak z jego pozycją, np. „1 wielka litera P, 2 a, 3 małpa, 4 1”. Wielkie litery są zawsze odczytywane jako „wielka litera”. Polecenie działa niezależnie od ustawienia **Odczytuj znaki hasła**. W polu tekstowym, które nie jest polem hasła, Access Tech Screen Reader odczytuje „To nie jest pole hasła”, a bez klawiatury Access Tech Screen Reader w polu tekstowym „Wymaga klawiatury Access Tech Screen Reader w polu tekstowym”. W mapach telefonu z klawiaturą skrót polecenia to klawisz Access Tech Screen Reader + Y, a jeśli klawiszem Access Tech Screen Reader jest Alt, klawisz Access Tech Screen Reader + Shift + spacja. W innych mapach przypisz go na ekranie **Skróty klawiszowe**. Możesz też przypisać polecenie do gestu lub dodać je do menu Access Tech Screen Reader.
 
-Znaki hasła są odczytywane tylko na te dwa sposoby. Nie są zachowywane dla poleceń **Powtórz ostatnią wypowiedź**, **Przeliteruj ostatnią wypowiedź**, **Skopiuj ostatnią wypowiedź** ani **Historia mowy**, a SandFly zapisuje w dzienniku tylko liczbę znaków w polu.
+Znaki hasła są odczytywane tylko na te dwa sposoby. Nie są zachowywane dla poleceń **Powtórz ostatnią wypowiedź**, **Przeliteruj ostatnią wypowiedź**, **Skopiuj ostatnią wypowiedź** ani **Historia mowy**, a Access Tech Screen Reader zapisuje w dzienniku tylko liczbę znaków w polu.
 
-Standardowe pola tekstowe Androida przekazują klawiaturze SandFly swój tekst, podobnie jak większość aplikacji. Gdy aplikacja go nie przekazuje, SandFly odczytuje „punktor” jak wcześniej, a **Przeliteruj zawartość pola hasła** odczytuje „Tekst pola hasła niedostępny”.
+Standardowe pola tekstowe Androida przekazują klawiaturze Access Tech Screen Reader swój tekst, podobnie jak większość aplikacji. Gdy aplikacja go nie przekazuje, Access Tech Screen Reader odczytuje „punktor” jak wcześniej, a **Przeliteruj zawartość pola hasła** odczytuje „Tekst pola hasła niedostępny”.
 
 ### Pozostałe ustawienia klawiatury {#keyboards-other-settings}
 
-- **Pisanie** > **Echo klawiatury** > **Klawiatura fizyczna** ustala, co SandFly odczytuje podczas pisania na klawiaturze fizycznej. Zobacz [](#typing).
+- **Pisanie** > **Echo klawiatury** > **Klawiatura fizyczna** ustala, co Access Tech Screen Reader odczytuje podczas pisania na klawiaturze fizycznej. Zobacz [](#typing).
 - Na klawiaturze fizycznej mowę zatrzymują wszystkie klawisze poza modyfikatorami, klawiszami blokad, np. Caps Lock, Num Lock i Scroll Lock, oraz klawiszami głośności. **Mowa** > **Przerywaj mowę podczas pisania** określa, kiedy znak zatrzymuje mowę. **Mowa** > **Przerywaj mowę po naciśnięciu klawisza Enter** określa, czy robi to Enter. Sam Ctrl wstrzymuje lub wznawia mowę. Zobacz [](#speech-stop).
-- Jeśli klawiatura fizyczna jest podłączona przy pierwszym uruchomieniu SandFly, otwiera się samouczek klawiatury. Jeśli później otworzysz samouczek na urządzeniu z ekranem dotykowym i podłączoną klawiaturą, wybierzesz **Samouczek dotyczący obsługi dotykowej** lub **Samouczek dotyczący klawiatury**. Zobacz [](#getting-started).
+- Jeśli klawiatura fizyczna jest podłączona przy pierwszym uruchomieniu Access Tech Screen Reader, otwiera się samouczek klawiatury. Jeśli później otworzysz samouczek na urządzeniu z ekranem dotykowym i podłączoną klawiaturą, wybierzesz **Samouczek dotyczący obsługi dotykowej** lub **Samouczek dotyczący klawiatury**. Zobacz [](#getting-started).

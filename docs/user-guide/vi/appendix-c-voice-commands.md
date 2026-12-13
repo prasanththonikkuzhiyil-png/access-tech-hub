@@ -1,6 +1,6 @@
 ## Lệnh thoại {#appendix-voice-commands}
 
-Đây là các cụm từ tiếng Việt mà SandFly nhận làm lệnh thoại. Từ viết hoa là phần bạn nói thay vào, chẳng hạn như một tên hoặc một văn bản. Từ trong ngoặc đơn có thể bỏ qua, và dấu gạch chéo ngăn cách các từ có thể thay thế nhau: “mô tả (bức) ảnh” là “mô tả ảnh” hoặc “mô tả bức ảnh”. Chữ hoa, chữ thường và dấu câu do trình nhận dạng lời nói thêm vào không ảnh hưởng. Để biết cách bắt đầu lệnh thoại, nối các lệnh và tạo cụm từ của riêng bạn, xem [](#voice-commands).
+Đây là các cụm từ tiếng Việt mà Access Tech Screen Reader nhận làm lệnh thoại. Từ viết hoa là phần bạn nói thay vào, chẳng hạn như một tên hoặc một văn bản. Từ trong ngoặc đơn có thể bỏ qua, và dấu gạch chéo ngăn cách các từ có thể thay thế nhau: “mô tả (bức) ảnh” là “mô tả ảnh” hoặc “mô tả bức ảnh”. Chữ hoa, chữ thường và dấu câu do trình nhận dạng lời nói thêm vào không ảnh hưởng. Để biết cách bắt đầu lệnh thoại, nối các lệnh và tạo cụm từ của riêng bạn, xem [](#voice-commands).
 
 Ngoài các cụm từ này, bạn có thể nói tên của bất kỳ lệnh nào như trên màn hình **Lệnh**, chẳng hạn như “Đọc từ trên cùng”, “Mục tiếp theo” hoặc “Mô tả hình ảnh”, kể cả tên của macro, trình đơn tuỳ chỉnh và lệnh tập lệnh. Tên của một ứng dụng mở ứng dụng đó, trừ khi có một lệnh mang tên đó. Lệnh thoại tuỳ chỉnh được ưu tiên hơn mọi cụm từ ở đây. Xem [](#voice-commands-phrases).
 
@@ -43,7 +43,7 @@ Nói “di chuyển theo”, “di chuyển”, “độ chi tiết” hoặc �
 | --- | --- |
 | “Đọc từ trên cùng” | Đọc màn hình từ trên cùng. |
 | “Đọc từ mục được đặt tiêu điểm” hoặc “đọc từ con trỏ” | Đọc màn hình từ mục đang được lấy tiêu điểm. |
-| “Sao chép cụm từ được nói gần đây nhất” | Sao chép cụm từ gần nhất mà SandFly đã đọc. |
+| “Sao chép cụm từ được nói gần đây nhất” | Sao chép cụm từ gần nhất mà Access Tech Screen Reader đã đọc. |
 
 ### Chỉnh sửa văn bản {#appendix-voice-commands-text-editing}
 
@@ -63,7 +63,7 @@ Các cụm từ này áp dụng cho trường văn bản đang được lấy ti
 
 ### Văn bản trong trường văn bản {#appendix-voice-commands-text}
 
-Các cụm từ này áp dụng cho văn bản của trường văn bản có tiêu điểm nhập. SỐ ĐƠN VỊ là một số và “ký tự”, “từ”, “câu”, “dòng” hoặc “đoạn”, chẳng hạn như “3 từ” hoặc “năm từ”, hoặc chỉ một trong các từ đó, chẳng hạn như “từ”. Số là từ 1 đến 20, nói bằng chữ hoặc chữ số. “Kí tự”, “chữ cái” và “đoạn văn” cũng được nhận. ĐƠN VỊ là “từ”, “câu”, “dòng”, “đoạn” hoặc “văn bản”; “trường”, “trường văn bản” và “tài liệu” cũng là toàn bộ văn bản. Để biết cách các cụm từ đếm đơn vị và những gì SandFly đọc, xem [](#voice-commands-text).
+Các cụm từ này áp dụng cho văn bản của trường văn bản có tiêu điểm nhập. SỐ ĐƠN VỊ là một số và “ký tự”, “từ”, “câu”, “dòng” hoặc “đoạn”, chẳng hạn như “3 từ” hoặc “năm từ”, hoặc chỉ một trong các từ đó, chẳng hạn như “từ”. Số là từ 1 đến 20, nói bằng chữ hoặc chữ số. “Kí tự”, “chữ cái” và “đoạn văn” cũng được nhận. ĐƠN VỊ là “từ”, “câu”, “dòng”, “đoạn” hoặc “văn bản”; “trường”, “trường văn bản” và “tài liệu” cũng là toàn bộ văn bản. Để biết cách các cụm từ đếm đơn vị và những gì Access Tech Screen Reader đọc, xem [](#voice-commands-text).
 
 | Nói | Kết quả |
 | --- | --- |
@@ -103,14 +103,14 @@ Các cụm từ này áp dụng cho văn bản của trường văn bản có ti
 | “Ứng dụng gần đây”, hoặc cụm từ có “tổng quan” hay “gần đây” | Mở danh sách ứng dụng gần đây. |
 | Cụm từ có “trợ lý” | Mở trợ lý giọng nói của thiết bị. |
 
-### SandFly {#appendix-voice-commands-sandfly}
+### Access Tech Screen Reader {#appendix-voice-commands-sandfly}
 
 | Nói | Kết quả |
 | --- | --- |
-| “Cài đặt SandFly” hoặc “cài đặt TalkBack” | Mở phần cài đặt SandFly. |
+| “Cài đặt Access Tech Screen Reader” hoặc “cài đặt TalkBack” | Mở phần cài đặt Access Tech Screen Reader. |
 | “Ẩn màn hình”, hoặc cụm từ có “làm mờ” hay “làm tối” | Ẩn màn hình. |
 | “Hiện rõ màn hình”, hoặc “làm sáng màn hình”, “khôi phục màn hình” hay “hủy làm mờ màn hình” | Hiện lại màn hình. |
-| “Gắn nhãn VĂN BẢN” | Gắn nhãn tùy chỉnh đó cho mục đang được lấy tiêu điểm. SandFly đọc “Đã lưu nhãn”. |
+| “Gắn nhãn VĂN BẢN” | Gắn nhãn tùy chỉnh đó cho mục đang được lấy tiêu điểm. Access Tech Screen Reader đọc “Đã lưu nhãn”. |
 | Cụm từ có “trợ giúp”, hoặc có cả “cái gì” và “nói đi” | Mở **Tổng quan về lệnh thoại**. |
 | “Dừng lại”, “hủy”, “huỷ”, “thôi”, “không cần nữa”, “im lặng” hoặc “kết thúc”, hoặc cụm từ có “dừng”, “thoát”, “tắt” hay “tạm dừng” | Dừng lệnh thoại đang chạy. |
 
@@ -127,7 +127,7 @@ Các cụm từ này áp dụng cho văn bản của trường văn bản có ti
 
 ### Cuộc gọi và tin nhắn {#appendix-voice-commands-calls}
 
-TÊN là tên người liên hệ hoặc số điện thoại. ỨNG DỤNG là tên của một ứng dụng nhắn tin, chẳng hạn như WhatsApp. Khi không có ứng dụng, hoặc với “SMS”, “tin nhắn”, “tin nhắn văn bản” hay “tin nhắn SMS”, tin nhắn được gửi qua ứng dụng SMS mặc định. Trong ứng dụng SMS và WhatsApp, SandFly viết tin nhắn cho người liên hệ, rồi yêu cầu xác nhận trước khi gửi. Các ứng dụng khác chỉ nhận văn bản, và bạn chọn cuộc trò chuyện trong ứng dụng.
+TÊN là tên người liên hệ hoặc số điện thoại. ỨNG DỤNG là tên của một ứng dụng nhắn tin, chẳng hạn như WhatsApp. Khi không có ứng dụng, hoặc với “SMS”, “tin nhắn”, “tin nhắn văn bản” hay “tin nhắn SMS”, tin nhắn được gửi qua ứng dụng SMS mặc định. Trong ứng dụng SMS và WhatsApp, Access Tech Screen Reader viết tin nhắn cho người liên hệ, rồi yêu cầu xác nhận trước khi gửi. Các ứng dụng khác chỉ nhận văn bản, và bạn chọn cuộc trò chuyện trong ứng dụng.
 
 | Nói | Kết quả |
 | --- | --- |
@@ -138,7 +138,7 @@ TÊN là tên người liên hệ hoặc số điện thoại. ỨNG DỤNG là 
 | “Gửi tin nhắn ỨNG DỤNG cho TÊN” | Ghi âm văn bản, rồi viết tin nhắn trong ứng dụng đó. |
 | “Trả lời cuộc gọi”, “Kết thúc cuộc gọi” hoặc “Đọc người gọi” | Chạy lệnh có tên đó: trả lời cuộc gọi đang đổ chuông, từ chối cuộc gọi đó hoặc kết thúc cuộc gọi đang diễn ra, hoặc đọc người gọi của cuộc gọi đang đổ chuông. |
 
-SandFly đọc “Gửi cho TÊN: VĂN BẢN?”, hoặc “Gửi cho TÊN?” với nội dung mô tả. Nói “có”, “vâng”, “ừ”, “dạ”, “đồng ý”, “gửi”, “gửi đi”, “ok”, “được”, “chắc chắn” hoặc “làm đi” để nhấn **Gửi**. Với câu trả lời khác, tin nhắn không được gửi và SandFly đọc “Chưa gửi tin nhắn”.
+Access Tech Screen Reader đọc “Gửi cho TÊN: VĂN BẢN?”, hoặc “Gửi cho TÊN?” với nội dung mô tả. Nói “có”, “vâng”, “ừ”, “dạ”, “đồng ý”, “gửi”, “gửi đi”, “ok”, “được”, “chắc chắn” hoặc “làm đi” để nhấn **Gửi**. Với câu trả lời khác, tin nhắn không được gửi và Access Tech Screen Reader đọc “Chưa gửi tin nhắn”.
 
 ### Mô tả {#appendix-voice-commands-descriptions}
 
@@ -146,8 +146,8 @@ SandFly đọc “Gửi cho TÊN: VĂN BẢN?”, hoặc “Gửi cho TÊN?” v
 | --- | --- |
 | “Mô tả màn hình”, hoặc “mô tả nội dung (trên) màn hình”, “trên màn hình có gì”, “màn hình đang hiển thị gì” hay “trên màn hình là gì” | Đọc nội dung mô tả màn hình. |
 | “Mô tả hình ảnh (này)”, hoặc “mô tả (bức) ảnh”, “mô tả ảnh này”, “trong hình ảnh có gì”, “trong (bức) ảnh có gì” hay “hình ảnh này có gì” | Đọc nội dung mô tả hình ảnh đang được lấy tiêu điểm. |
-| “Sao chép nó”, hoặc “sao chép”, “sao chép cái đó”, “sao chép mô tả”, “sao chép những gì bạn vừa nói”, “sao chép cụm từ vừa đọc gần nhất”, “sao chép cụm từ cuối” hay “sao chép câu cuối” | Sao chép nội dung mô tả của lệnh trước, nếu không có thì sao chép cụm từ gần nhất mà SandFly đã đọc. |
-| “Gửi nó cho TÊN”, hoặc “gửi cái đó cho TÊN”, “gửi mô tả cho TÊN”, “gửi cho TÊN”, “chia sẻ với TÊN” hay “gửi (nó) cho TÊN qua ỨNG DỤNG” | Gửi nội dung mô tả của lệnh trước, nếu không có thì gửi cụm từ gần nhất mà SandFly đã đọc, dưới dạng tin nhắn. |
+| “Sao chép nó”, hoặc “sao chép”, “sao chép cái đó”, “sao chép mô tả”, “sao chép những gì bạn vừa nói”, “sao chép cụm từ vừa đọc gần nhất”, “sao chép cụm từ cuối” hay “sao chép câu cuối” | Sao chép nội dung mô tả của lệnh trước, nếu không có thì sao chép cụm từ gần nhất mà Access Tech Screen Reader đã đọc. |
+| “Gửi nó cho TÊN”, hoặc “gửi cái đó cho TÊN”, “gửi mô tả cho TÊN”, “gửi cho TÊN”, “chia sẻ với TÊN” hay “gửi (nó) cho TÊN qua ỨNG DỤNG” | Gửi nội dung mô tả của lệnh trước, nếu không có thì gửi cụm từ gần nhất mà Access Tech Screen Reader đã đọc, dưới dạng tin nhắn. |
 | “Gửi mô tả hình ảnh (này) cho TÊN”, hoặc “gửi mô tả ảnh cho TÊN”, “gửi mô tả bức ảnh cho TÊN”, “gửi cho TÊN mô tả hình ảnh” hay “gửi cho TÊN mô tả ảnh” | Mô tả hình ảnh đang được lấy tiêu điểm và gửi nội dung mô tả dưới dạng tin nhắn. |
 | “Gửi mô tả (nội dung) màn hình cho TÊN” hoặc “gửi cho TÊN mô tả màn hình” | Mô tả màn hình và gửi nội dung mô tả dưới dạng tin nhắn. |
 

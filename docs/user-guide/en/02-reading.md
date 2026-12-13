@@ -1,22 +1,22 @@
 ## Explore and read the screen {#reading}
 
-SandFly reads the item that has SandFly focus. You move focus by touching the screen, by swiping, with a keyboard or a braille display, and SandFly reads each item it moves to. This chapter describes how to move through the screen, read text in pieces, read continuously and scroll, and lists the settings on the **Navigation** screen.
+Access Tech Screen Reader reads the item that has Access Tech Screen Reader focus. You move focus by touching the screen, by swiping, with a keyboard or a braille display, and Access Tech Screen Reader reads each item it moves to. This chapter describes how to move through the screen, read text in pieces, read continuously and scroll, and lists the settings on the **Navigation** screen.
 
-The gestures in this chapter are those of the default gesture layout, **SandFly gestures**. With **Gestures** > **Gesture layout** set to **VoiceOver gestures**, some gestures differ. For every default gesture, see [](#appendix-gestures). To change gestures, see [](#gestures).
+The gestures in this chapter are those of the default gesture layout, **Access Tech Screen Reader gestures**. With **Gestures** > **Gesture layout** set to **VoiceOver gestures**, some gestures differ. For every default gesture, see [](#appendix-gestures). To change gestures, see [](#gestures).
 
-### SandFly focus {#reading-focus}
+### Access Tech Screen Reader focus {#reading-focus}
 
-SandFly focus is the item that SandFly reads and acts on. A rectangle on the screen shows where it is; to change how it looks, see [](#display).
+Access Tech Screen Reader focus is the item that Access Tech Screen Reader reads and acts on. A rectangle on the screen shows where it is; to change how it looks, see [](#display).
 
-SandFly focus is separate from input focus, the item that receives typing from a keyboard. Text fields, and some web content, can have input focus while SandFly focus is elsewhere.
+Access Tech Screen Reader focus is separate from input focus, the item that receives typing from a keyboard. Text fields, and some web content, can have input focus while Access Tech Screen Reader focus is elsewhere.
 
-An item can be a button, a line of text, a list row, a picture or anything else an app shows. Apps decide how their screens are divided into items. When an item contains other text, SandFly reads it all as one item, unless **Navigation** > **Focus text inside items separately** is set to a choice other than **Off**. Buttons without a label inside an item are skipped unless **Navigation** > **Focus unlabeled buttons inside items** is on. See [](#reading-navigation-settings).
+An item can be a button, a line of text, a list row, a picture or anything else an app shows. Apps decide how their screens are divided into items. When an item contains other text, Access Tech Screen Reader reads it all as one item, unless **Navigation** > **Focus text inside items separately** is set to a choice other than **Off**. Buttons without a label inside an item are skipped unless **Navigation** > **Focus unlabeled buttons inside items** is on. See [](#reading-navigation-settings).
 
 ### Explore by touch {#reading-explore}
 
-Touch the screen and move your finger. SandFly focuses and reads the item under your finger. When your finger moves over an empty part of the screen, SandFly plays a sound.
+Touch the screen and move your finger. Access Tech Screen Reader focuses and reads the item under your finger. When your finger moves over an empty part of the screen, Access Tech Screen Reader plays a sound.
 
-SandFly waits a short time after you touch the screen, to tell a gesture from a touch, before it focuses the item under your finger. To change this wait, go to **Touch** > **Focus delay**. The default is 0.1 seconds. Touch settings are described in [](#touch).
+Access Tech Screen Reader waits a short time after you touch the screen, to tell a gesture from a touch, before it focuses the item under your finger. To change this wait, go to **Touch** > **Focus delay**. The default is 0.1 seconds. Touch settings are described in [](#touch).
 
 - Touching between the icons of the home screen doesn't read the page, such as "Home screen 1 of 2". Swiping still reaches it.
 - A picture-in-picture window, such as a video that plays over the home screen, is one item, named after the app and "picture in picture". The controls in the window are actions of that item. Touch still reaches each control.
@@ -26,7 +26,7 @@ SandFly waits a short time after you touch the screen, to tell a gesture from a 
 - To move to the next item, swipe right.
 - To move to the previous item, swipe left.
 
-Items are read in the order the app gives them, which is usually from the top left to the bottom right. When the next item is off screen in a list, SandFly scrolls the list. See [](#reading-scroll).
+Items are read in the order the app gives them, which is usually from the top left to the bottom right. When the next item is off screen in a list, Access Tech Screen Reader scrolls the list. See [](#reading-scroll).
 
 Swipes don't move into the status bar or the navigation bar. You reach them by touch, or with the **Windows** reading control. Swipes from the app don't move into the on-screen keyboard; see [](#typing).
 
@@ -76,7 +76,7 @@ A reading control sets what a swipe up or swipe down does. Most reading controls
 - On reading controls that change a value, such as **Adjust slider**, **Adjust value** and **Speech rate**, the direction of the swipe sets the change, whichever of the two commands the swipe runs: a swipe up or right increases the value, a swipe down or left decreases it. This applies to straight swipes with one to four fingers. With a right-to-left language, a swipe left increases the value and a swipe right decreases it. With other gestures, keyboard shortcuts and braille display commands, **Move reading control up or backward** increases the value and **Move reading control down or forward** decreases it.
 - The **Scroll** reading control also follows the direction of a straight swipe: a swipe up or right scrolls forward, a swipe down or left scrolls back. With a right-to-left language, a swipe left scrolls forward and a swipe right scrolls back. With other gestures, keyboard shortcuts and braille display commands, **Move reading control up or backward** scrolls forward and **Move reading control down or forward** scrolls back.
 
-SandFly reads the name of each reading control as you select it. Swiping right and left moves by item, whichever reading control is selected, except with **Rows and columns** in a table.
+Access Tech Screen Reader reads the name of each reading control as you select it. Swiping right and left moves by item, whichever reading control is selected, except with **Rows and columns** in a table.
 
 Reading controls that go only with some items, such as **Actions** on an item with actions or **Rows and columns** in a table, appear in the list only where they apply. **Reading controls** > **Change reading control automatically**, on by default, selects such a reading control when focus moves onto an item that uses it, such as **Actions**, **Adjust slider**, **Adjust value** or **Proofread**, and selects the earlier reading control again when focus moves away. Turn it off to keep the reading control you selected. In tables, **Rows and columns** is selected this way only with **Navigation** > **Switch to table navigation in tables** on.
 
@@ -96,7 +96,7 @@ These reading controls move through the text of the focused item, and then on to
 
 In a text field that is being edited, these reading controls move the cursor, and swipes stay in the field. For editing text, see [](#typing). The gestures of a gesture profile, such as **Navigate by text**, stay in the focused item's text too. See [](#gestures-profiles).
 
-SandFly also moves through text that an app draws itself and doesn't let screen readers move through, such as messages in Telegram. In that text, a line ends at a line break.
+Access Tech Screen Reader also moves through text that an app draws itself and doesn't let screen readers move through, such as messages in Telegram. In that text, a line ends at a line break.
 
 #### Move by kind of item {#reading-kinds}
 
@@ -109,7 +109,7 @@ These reading controls move to the next or previous item of one kind. Swipe down
 - **Vertical navigation**: the item below or above. See [](#reading-vertical).
 - **Place markers**: the items you marked on the screen. See [](#reading-place-markers). Not in the list by default.
 - **Screen search**: the results of the last screen search. See [](#reading-search).
-- **Scroll**: scrolls the list forward when you swipe up or right and back when you swipe down or left. When a list doesn't respond to scrolling, SandFly sends a swipe to the list instead. Not in the list by default.
+- **Scroll**: scrolls the list forward when you swipe up or right and back when you swipe down or left. When a list doesn't respond to scrolling, Access Tech Screen Reader sends a swipe to the list instead. Not in the list by default.
 
 The reading controls under **Element navigation** and **Heading levels** on the **Reading controls** screen, such as **Landmarks**, **Buttons**, **Edit fields**, **Lists** and **Tables**, move by the elements of web pages, and also work in apps. See [](#web).
 
@@ -123,30 +123,30 @@ You can assign a gesture or keyboard shortcut to move to the next or previous ch
 
 **Adjust slider** moves a slider one step at a time, by swipe, keyboard shortcut, braille display command, or the volume keys with **Volume keys adjust sliders** on. The **Navigation** screen has these settings under **Sliders**:
 
-- **Slider step**: **As the app sets it** (the default; a standard Android slider moves by 5% of its range), **1%**, or **Smallest step of the range**: 1 on a slider of whole numbers, 1% on other sliders. **1%** and **Smallest step of the range** apply to sliders whose value SandFly can set; other sliders use the app's step.
-- **Skip steps that don't change the value**: after a step that leaves the spoken value the same, SandFly takes further steps in the same direction until the value changes, the slider reaches the end of its range, or 200 steps are taken. A touch or a focus change stops it. Off by default.
+- **Slider step**: **As the app sets it** (the default; a standard Android slider moves by 5% of its range), **1%**, or **Smallest step of the range**: 1 on a slider of whole numbers, 1% on other sliders. **1%** and **Smallest step of the range** apply to sliders whose value Access Tech Screen Reader can set; other sliders use the app's step.
+- **Skip steps that don't change the value**: after a step that leaves the spoken value the same, Access Tech Screen Reader takes further steps in the same direction until the value changes, the slider reaches the end of its range, or 200 steps are taken. A touch or a focus change stops it. Off by default.
 
-**Enter value**, in the actions of a slider whose value SandFly can set, opens a field for a value between the lowest and highest values shown. On a slider that is spoken as a percentage, such as a volume slider spoken as 30%, the field shows that percentage and takes a percentage from 0 to 100, such as 30 or 12.5.
+**Enter value**, in the actions of a slider whose value Access Tech Screen Reader can set, opens a field for a value between the lowest and highest values shown. On a slider that is spoken as a percentage, such as a volume slider spoken as 30%, the field shows that percentage and takes a percentage from 0 to 100, such as 30 or 12.5.
 
 ### Read continuously {#reading-continuous}
 
-SandFly can read every item, one after another, and scroll lists on the way:
+Access Tech Screen Reader can read every item, one after another, and scroll lists on the way:
 
 - **Read from top**: reads from the first item on the screen.
-- **Read from focused item**: reads from the focused item. It is in the SandFly menu by default.
+- **Read from focused item**: reads from the focused item. It is in the Access Tech Screen Reader menu by default.
 - **Read from focused item by reading control**: reads from the focused item, and then only the items of the selected reading control, such as each heading or each link. A reading control that doesn't move between items of one kind reads every item.
 
-These commands are in the **Reading** category of commands and have no gesture by default. You can run them from the SandFly menu, which a tap with three fingers opens, or assign them to a gesture or a keyboard shortcut. See [](#commands).
+These commands are in the **Reading** category of commands and have no gesture by default. You can run them from the Access Tech Screen Reader menu, which a tap with three fingers opens, or assign them to a gesture or a keyboard shortcut. See [](#commands).
 
-While SandFly reads continuously:
+While Access Tech Screen Reader reads continuously:
 
 - Swipe right or left to skip to the next item or go back to the previous one. Reading goes on from there.
 - Press the volume keys to change the speech volume.
 - To stop reading, touch the screen or use another gesture.
 
-The first time you start continuous reading, SandFly shows **How continuous reading works**. To show it each time, select **Always show this message**.
+The first time you start continuous reading, Access Tech Screen Reader shows **How continuous reading works**. To show it each time, select **Always show this message**.
 
-SandFly keeps the screen on while it reads. See [](#speech-stop).
+Access Tech Screen Reader keeps the screen on while it reads. See [](#speech-stop).
 
 ### Scroll {#reading-scroll}
 
@@ -154,13 +154,13 @@ Swiping right and left scrolls lists by itself when the next item is off screen.
 
 - To scroll forward, swipe right then left. This is **Scroll forward**.
 - To scroll back, swipe left then right. This is **Scroll back**. At the top of a list, **Scroll back** pulls the list down, which refreshes it in most apps. Pulling needs Android 13 or later.
-- To scroll the app directly, drag two fingers on the screen, as you would drag one finger without SandFly.
+- To scroll the app directly, drag two fingers on the screen, as you would drag one finger without Access Tech Screen Reader.
 
-In the default gesture layout, two-finger swipes go to the app and scroll it. With **Gestures** > **Handle two-finger swipes in SandFly** on, as in the VoiceOver gesture layout, two-finger swipes run commands instead: by default **Scroll up**, **Scroll down**, **Scroll left** and **Scroll right**, which move the content in the direction of the swipe. They change sliders, number pickers, date pickers and time pickers only when these have focus. Where no item on the screen scrolls sideways, **Scroll left** and **Scroll right** send a one-finger swipe to the pager around the focused item, such as the folder tabs in Solid Explorer. These four commands need Android 11 or later, and aren't on watches.
+In the default gesture layout, two-finger swipes go to the app and scroll it. With **Gestures** > **Handle two-finger swipes in Access Tech Screen Reader** on, as in the VoiceOver gesture layout, two-finger swipes run commands instead: by default **Scroll up**, **Scroll down**, **Scroll left** and **Scroll right**, which move the content in the direction of the swipe. They change sliders, number pickers, date pickers and time pickers only when these have focus. Where no item on the screen scrolls sideways, **Scroll left** and **Scroll right** send a one-finger swipe to the pager around the focused item, such as the folder tabs in Solid Explorer. These four commands need Android 11 or later, and aren't on watches.
 
 In a PDF view that offers no scroll actions, such as the PDF viewer of Google Drive and other apps that use the Android PDF viewer library, **Scroll forward**, **Scroll back**, **Scroll up**, **Scroll down**, **Scroll left** and **Scroll right** send a one-finger swipe over the PDF view instead: up for **Scroll forward** and **Scroll up**, down for **Scroll back** and **Scroll down**, and left or right for **Scroll left** and **Scroll right**. The swipe goes over most of the view, so the document moves by most of a screen. This needs Android 13 or later.
 
-On a phone, if a two-finger scroll moves the focused item out of view, SandFly can move focus to a visible item in the same list. When you run **Scroll forward** or **Scroll back** from a list item, focus moves with the list.
+On a phone, if a two-finger scroll moves the focused item out of view, Access Tech Screen Reader can move focus to a visible item in the same list. When you run **Scroll forward** or **Scroll back** from a list item, focus moves with the list.
 
 When nothing on the screen can scroll that way, such as at the end of a list, **Scroll forward**, **Scroll back** and these four commands play the **Action done or end reached** sound. At the top of a list, **Scroll back** and **Scroll down** pull the list down instead, with no sound. From a braille display, **Scroll forward** and **Scroll back** play the **Braille command failed** sound instead.
 
@@ -170,19 +170,19 @@ These commands, in the **Scrolling** category, have no gesture by default:
 - **Refresh** scrolls the list to its top and pulls it down. It needs Android 13 or later.
 - **Zoom in** and **Zoom out** spread two fingers apart or pinch them together on the focused item, or on the middle of the screen without focus, as on maps, photos and some home screens. The fingers move along the longer side of the item, at least 3 cm apart and within the screen. They need Android 11 or later.
 
-While you scroll with two fingers, SandFly plays the scroll sound and a light vibration for each item that scrolls past. The pitch of the scroll sound rises from the top of the list to the bottom. Scrolls that SandFly makes to reach the next item make no sound. For sound and vibration settings, see [](#sound).
+While you scroll with two fingers, Access Tech Screen Reader plays the scroll sound and a light vibration for each item that scrolls past. The pitch of the scroll sound rises from the top of the list to the bottom. Scrolls that Access Tech Screen Reader makes to reach the next item make no sound. For sound and vibration settings, see [](#sound).
 
 #### Scrolling during swipes {#reading-scroll-swipes}
 
 These settings on the **Navigation** screen change how swipes scroll lists:
 
-- **Scroll ahead to the next item**: When the focused item is the last item of a list on the screen, SandFly scrolls the list forward while it reads the item, until the next item is on the screen, so that the next swipe doesn't wait for a scroll. Focus stays on the item, and the scroll makes no sound. After a move back, SandFly scrolls back instead. It doesn't scroll ahead in text fields, in web content or during continuous reading, and stops when you touch the screen, press a key or a window changes. On by default.
-- **Speak the next item while scrolling**: When a swipe has to scroll a list to reach the next item, SandFly focuses and reads the item as soon as it comes on the screen, while the list is still moving. At the edge of an Android scroll view, SandFly can move on as soon as it confirms that scrolling has reached the end. Turn it off to wait until the list slows down. On by default.
-- **Speak items before they scroll into view**: When a swipe moves to an item that is only partly on the screen, SandFly reads it at once, including the parts still past the edge of the list, instead of waiting for the list to scroll. Off by default, because some apps keep hidden text outside an item instead of hiding it, and that text is then read.
+- **Scroll ahead to the next item**: When the focused item is the last item of a list on the screen, Access Tech Screen Reader scrolls the list forward while it reads the item, until the next item is on the screen, so that the next swipe doesn't wait for a scroll. Focus stays on the item, and the scroll makes no sound. After a move back, Access Tech Screen Reader scrolls back instead. It doesn't scroll ahead in text fields, in web content or during continuous reading, and stops when you touch the screen, press a key or a window changes. On by default.
+- **Speak the next item while scrolling**: When a swipe has to scroll a list to reach the next item, Access Tech Screen Reader focuses and reads the item as soon as it comes on the screen, while the list is still moving. At the edge of an Android scroll view, Access Tech Screen Reader can move on as soon as it confirms that scrolling has reached the end. Turn it off to wait until the list slows down. On by default.
+- **Speak items before they scroll into view**: When a swipe moves to an item that is only partly on the screen, Access Tech Screen Reader reads it at once, including the parts still past the edge of the list, instead of waiting for the list to scroll. Off by default, because some apps keep hidden text outside an item instead of hiding it, and that text is then read.
 
 ### Lists and tables {#reading-lists-tables}
 
-When focus enters or leaves a list, SandFly reads list information, such as the position of the item. **Verbosity** > **Speak list information**, **Speak grid and table information** and **Always speak number of list items** set what is read. See [](#verbosity).
+When focus enters or leaves a list, Access Tech Screen Reader reads list information, such as the position of the item. **Verbosity** > **Speak list information**, **Speak grid and table information** and **Always speak number of list items** set what is read. See [](#verbosity).
 
 The **List items** reading control and the list item gestures and keyboard shortcuts move to the next or previous item of the list that has focus. They pass over the buttons and other parts inside each item, such as the Share button of a post, and scroll the list when the next item is off screen. After the last item, they go on to the next list. Outside a list, they move to the next list item on the screen.
 
@@ -193,43 +193,43 @@ In a table, the **Rows and columns** reading control moves by cell:
 - Swipe down or up to move to the next or previous row.
 - Swipe right or left to move to the next or previous column.
 
-While **Rows and columns** is selected, swipe right and swipe left always move by column, whatever a gesture profile, an app gesture or a script assigns to them. When focus leaves the table, SandFly selects the earlier reading control again.
+While **Rows and columns** is selected, swipe right and swipe left always move by column, whatever a gesture profile, an app gesture or a script assigns to them. When focus leaves the table, Access Tech Screen Reader selects the earlier reading control again.
 
 The **Row** and **Column** reading controls move only by row or only by column with swipes down and up. They aren't in the list by default. **Next row**, **Previous row**, **Next column** and **Previous column** are also commands, in the **Tables** category, that you can assign to gestures.
 
 **Navigation** > **Switch to table navigation in tables**, off by default, selects **Rows and columns** when focus enters a table.
 
-The table reading controls appear in the list only in tables. In Google Sheets, SandFly treats the grid of cells as a table, so the table reading controls and commands move between cells, and the actions of a cell include **Edit cell** and **Insert formula**.
+The table reading controls appear in the list only in tables. In Google Sheets, Access Tech Screen Reader treats the grid of cells as a table, so the table reading controls and commands move between cells, and the actions of a cell include **Edit cell** and **Insert formula**.
 
-Whether SandFly reads row and column numbers and column headers with each cell is set by **Verbosity** > **Speak row and column numbers** and **Read column headers**. See [](#verbosity). Keyboard commands that read the row and column headers are described in [](#keyboards).
+Whether Access Tech Screen Reader reads row and column numbers and column headers with each cell is set by **Verbosity** > **Speak row and column numbers** and **Read column headers**. See [](#verbosity). Keyboard commands that read the row and column headers are described in [](#keyboards).
 
 #### Read new items in a list {#reading-new-list-items}
 
-SandFly can read the items an app adds to a list while you do something else, such as the messages, gifts and joins in the chat of a TikTok live stream.
+Access Tech Screen Reader can read the items an app adds to a list while you do something else, such as the messages, gifts and joins in the chat of a TikTok live stream.
 
 1. Move focus to an item in the list.
-2. Open the SandFly menu and choose **Read new items in this list**.
+2. Open the Access Tech Screen Reader menu and choose **Read new items in this list**.
 
-SandFly then reads each item added to that list whenever its app shows the list, also after the app or the phone restarts. To stop, choose **Stop reading new items in this list** in the SandFly menu on an item in the list.
+Access Tech Screen Reader then reads each item added to that list whenever its app shows the list, also after the app or the phone restarts. To stop, choose **Stop reading new items in this list** in the Access Tech Screen Reader menu on an item in the list.
 
-The item is in the SandFly menu only when the focused item is in a list or is a list. To leave it out of the menu, remove it in **SandFly menu**. See [](#commands-edit-menu).
+The item is in the Access Tech Screen Reader menu only when the focused item is in a list or is a list. To leave it out of the menu, remove it in **Access Tech Screen Reader menu**. See [](#commands-edit-menu).
 
 The **Read new items in this list** command, in the **Reading** category, does the same for the list of the focused item: it turns reading the new items of the list on, or off when they are read. Outside a list, it says **Not in a list**. It has no gesture or keyboard shortcut by default.
 
-- New items are read after the speech in progress, one at a time and at most two a second. When more arrive than SandFly can read, the oldest waiting are left out, so that at most five wait.
+- New items are read after the speech in progress, one at a time and at most two a second. When more arrive than Access Tech Screen Reader can read, the oldest waiting are left out, so that at most five wait.
 - Moving focus or other speech that you cause stops the item being read; the next new item is read after it.
-- SandFly compares the rows on the screen with the rows before. Lists that add items at the end and lists that add them at the top both work. An item whose text changes, such as a gift counter, isn't read again.
+- Access Tech Screen Reader compares the rows on the screen with the rows before. Lists that add items at the end and lists that add them at the top both work. An item whose text changes, such as a gift counter, isn't read again.
 - Rows that appear because you scroll the list aren't read.
 
 **Verbosity** > **Read new items in lists** lists the lists whose new items are read, with the name of the app of each. Double-tap a list and choose **Remove**, or use **Remove** in its **Actions**, to stop reading its new items. **Remove all lists**, at the end, removes every list.
 
 #### Monitor the focused item {#reading-monitor-item}
 
-The **Turn monitoring of the focused item on or off** command, in the **Reading** category, monitors the focused item, such as a progress bar or a status text. SandFly announces **Item monitoring on**, and from then on reads the text of that item each time it changes, also after focus moves to other items. Run the command again to stop; SandFly announces **Item monitoring off**. It has no gesture or keyboard shortcut by default; see [](#gestures-change).
+The **Turn monitoring of the focused item on or off** command, in the **Reading** category, monitors the focused item, such as a progress bar or a status text. Access Tech Screen Reader announces **Item monitoring on**, and from then on reads the text of that item each time it changes, also after focus moves to other items. Run the command again to stop; Access Tech Screen Reader announces **Item monitoring off**. It has no gesture or keyboard shortcut by default; see [](#gestures-change).
 
-- SandFly reads the text, content description and state description of the item and of the items in it, such as the percent of a progress bar.
+- Access Tech Screen Reader reads the text, content description and state description of the item and of the items in it, such as the percent of a progress bar.
 - A change is read after the speech in progress, at most two a second. When the text changes again before it is read, only the newest text is read.
-- One item is monitored at a time. When the item or its window is no longer on the screen, monitoring stops and SandFly announces **Monitored item removed. Item monitoring off**. Monitoring also stops when SandFly pauses.
+- One item is monitored at a time. When the item or its window is no longer on the screen, monitoring stops and Access Tech Screen Reader announces **Monitored item removed. Item monitoring off**. Monitoring also stops when Access Tech Screen Reader pauses.
 - Without a focused item, the command says **No item has focus**.
 
 ### Windows, containers and items below {#reading-windows}
@@ -261,13 +261,13 @@ The commands are in the **Place markers** category. None has a gesture or keyboa
 
 The **Place markers** reading control moves to the next marker when you swipe down and the previous one when you swipe up, in the order of the screen, and plays the end sound when there is no other. Turn it on in **Reading controls**.
 
-Markers are kept when the app or the phone restarts. SandFly finds a marker's item again by its place on the screen and its text, so it is found after the screen turns or the phone unfolds, and after a web page loads again, as long as the item and the items around it are the same. When the item is in a list and isn't on the screen, SandFly scrolls the list to it. A list that can jump to a row jumps to the row the item was at. Otherwise SandFly scrolls a page at a time, playing a quiet sound for each page, at most 10 pages from where the list was: toward the item's row when the list numbers its rows, and up and then down when it doesn't. SandFly doesn't page toward a row more than 10 pages away, and doesn't scroll at all for a row past the end of the list. Touch the screen or press a key to stop. When the item isn't there, SandFly says that the marker isn't found, takes the list back to where it was, and leaves the marker and focus as they were. Focus moves only to an item that one node matches: a message with the same text in another chat isn't taken for the marked one, and when two items match equally, neither is focused.
+Markers are kept when the app or the phone restarts. Access Tech Screen Reader finds a marker's item again by its place on the screen and its text, so it is found after the screen turns or the phone unfolds, and after a web page loads again, as long as the item and the items around it are the same. When the item is in a list and isn't on the screen, Access Tech Screen Reader scrolls the list to it. A list that can jump to a row jumps to the row the item was at. Otherwise Access Tech Screen Reader scrolls a page at a time, playing a quiet sound for each page, at most 10 pages from where the list was: toward the item's row when the list numbers its rows, and up and then down when it doesn't. Access Tech Screen Reader doesn't page toward a row more than 10 pages away, and doesn't scroll at all for a row past the end of the list. Touch the screen or press a key to stop. When the item isn't there, Access Tech Screen Reader says that the marker isn't found, takes the list back to where it was, and leaves the marker and focus as they were. Focus moves only to an item that one node matches: a message with the same text in another chat isn't taken for the marked one, and when two items match equally, neither is focused.
 
-Markers keep the text of the items they mark, but not what is typed in text fields or anything of password fields. They aren't included in settings backups or settings profiles, and can't be used while the phone is locked. Right after SandFly starts, an app's screen is known only once the app changes windows, and in a browser a page is known only when the address bar shows its address. Until then, SandFly says **Screen unknown** when you set or delete a marker.
+Markers keep the text of the items they mark, but not what is typed in text fields or anything of password fields. They aren't included in settings backups or settings profiles, and can't be used while the phone is locked. Right after Access Tech Screen Reader starts, an app's screen is known only once the app changes windows, and in a browser a page is known only when the address bar shows its address. Until then, Access Tech Screen Reader says **Screen unknown** when you set or delete a marker.
 
 #### Manage place markers {#reading-place-markers-manage}
 
-**Place markers**, in SandFly settings, lists the screens that have markers. The **Manage place markers** command, in the **Place markers** category, opens the same list with the screen it was run on first, named **This screen**. The other screens follow, the one used most recently first. Each screen shows the name of its app, the name of the screen and its number of markers. The name of the screen is the title of its window, or of the page in a browser, when a marker was last set on it. Without a title, it is the name of the app's screen, such as **Conversation**, or **Page** in a browser.
+**Place markers**, in Access Tech Screen Reader settings, lists the screens that have markers. The **Manage place markers** command, in the **Place markers** category, opens the same list with the screen it was run on first, named **This screen**. The other screens follow, the one used most recently first. Each screen shows the name of its app, the name of the screen and its number of markers. The name of the screen is the title of its window, or of the page in a browser, when a marker was last set on it. Without a title, it is the name of the app's screen, such as **Conversation**, or **Page** in a browser.
 
 - Double-tap a screen to list its markers, with the number and the text of each. A marker on an item without text shows its role, such as **Button**.
 - Double-tap a marker and choose **Delete marker** to delete it. **Delete marker** is also in the **Actions** of each marker.
@@ -282,27 +282,27 @@ The list can't be opened while the phone is locked.
 
 - Jumping on from the marker to another keeps the position to return to, so **Return from marker** takes you back to where you started.
 - Returning makes the item you leave the position to return to, so running the command again takes you back to the marker.
-- There is one position to return to, on the screen of the last jump. On another screen, SandFly says **No position to return to on this screen**.
-- SandFly finds the position to return to like a marker, scrolling a list to it. When it isn't there, SandFly says **Position to return to not found** and leaves focus where it is.
+- There is one position to return to, on the screen of the last jump. On another screen, Access Tech Screen Reader says **No position to return to on this screen**.
+- Access Tech Screen Reader finds the position to return to like a marker, scrolling a list to it. When it isn't there, Access Tech Screen Reader says **Position to return to not found** and leaves focus where it is.
 
-The position to return to isn't saved, and is forgotten when SandFly turns off.
+The position to return to isn't saved, and is forgotten when Access Tech Screen Reader turns off.
 
 ### Focus when the screen changes {#reading-screen-changes}
 
-When a window opens, or you go back to a screen, SandFly moves focus into it: to the item you were on, to the text field with the cursor, or to the first item. This also applies to SandFly menus and dialogs.
+When a window opens, or you go back to a screen, Access Tech Screen Reader moves focus into it: to the item you were on, to the text field with the cursor, or to the first item. This also applies to Access Tech Screen Reader menus and dialogs.
 
 After you activate an item in a list, such as a folder in a file manager or a page in Settings, and go back, focus returns to that item when the list shows it again within two seconds. This also works in apps that change the list without opening a new window.
 
-To leave focus where it is, turn off **Navigation** > **Move focus to new windows**. SandFly then reads only the name of the window, and the next swipe moves to the first item. Focus follows input focus only when you move input focus with a key, such as an arrow key or Tab. On TVs, focus always moves to new windows.
+To leave focus where it is, turn off **Navigation** > **Move focus to new windows**. Access Tech Screen Reader then reads only the name of the window, and the next swipe moves to the first item. Focus follows input focus only when you move input focus with a key, such as an arrow key or Tab. On TVs, focus always moves to new windows.
 
-When the focused item disappears, such as an ad that collapses or a list row that is removed, SandFly focuses the item now at its place and reading goes on from there.
+When the focused item disappears, such as an ad that collapses or a list row that is removed, Access Tech Screen Reader focuses the item now at its place and reading goes on from there.
 
 ### Search the screen {#reading-search}
 
 Screen search finds items on the screen by their text.
 
-1. Swipe left then down. This is the **Screen search** command, in the **SandFly** category.
-2. Type a word in the search field. SandFly lists the matching items and reads the number of matches.
+1. Swipe left then down. This is the **Screen search** command, in the **Access Tech Screen Reader** category.
+2. Type a word in the search field. Access Tech Screen Reader lists the matching items and reads the number of matches.
 3. Double-tap a result to move focus to it.
 
 The search window also has **Next screen** and **Previous screen**, which scroll the screen behind it to search more of a list, **Clear input** and **Close search**.
@@ -315,18 +315,18 @@ The **Addresses and numbers** reading control lists the web addresses, email add
 
 1. On the **Reading controls** screen, add **Addresses and numbers**. It is off by default.
 2. Focus the item, and select **Addresses and numbers**.
-3. Swipe up or down until SandFly reads the address or number you want.
+3. Swipe up or down until Access Tech Screen Reader reads the address or number you want.
 4. Double-tap. A web address opens, an email address opens a new email, a phone number opens in the phone app (**Call** and the number), and a code is copied (**Copy** and the code).
 
-**Addresses and numbers** is also an item of the SandFly menu and a command, in the **Activation** category. **Reading controls** > **Addresses and numbers to include** turns each kind on or off: **Web addresses**, **Email addresses**, **Phone numbers** and **Codes**.
+**Addresses and numbers** is also an item of the Access Tech Screen Reader menu and a command, in the **Activation** category. **Reading controls** > **Addresses and numbers to include** turns each kind on or off: **Web addresses**, **Email addresses**, **Phone numbers** and **Codes**.
 
-Phone numbers are found by the text classifier of Android, which also finds dates, times, street addresses and flight numbers. Digits in any of these, and digits joined to a word, a user name, a time or an amount, aren't listed as codes. Other numbers of 4 to 8 digits, such as a year in a headline, are listed as codes. The text is read when you swipe the reading control or open the SandFly menu, which can take up to a second. On Android 8, and when the text classifier doesn't answer within a second, only web and email addresses are listed.
+Phone numbers are found by the text classifier of Android, which also finds dates, times, street addresses and flight numbers. Digits in any of these, and digits joined to a word, a user name, a time or an amount, aren't listed as codes. Other numbers of 4 to 8 digits, such as a year in a headline, are listed as codes. The text is read when you swipe the reading control or open the Access Tech Screen Reader menu, which can take up to a second. On Android 8, and when the text classifier doesn't answer within a second, only web and email addresses are listed.
 
 ### Copy text from screen {#reading-copy-text}
 
 **Copy text from screen**, a command in the **Text editing** category with no gesture by default, opens a window with the text on the screen as a list of check boxes.
 
-The window lists the text on the screen. When the screen has a list or page that scrolls, **Scroll up** above the list and **Scroll down** below it scroll that list a page past the text listed so far and add the text of that page. SandFly announces "Added" and the number of pieces added. Checked pieces stay checked. When the list is at its start or end, SandFly says "No more text". The list scrolls back to where it was when the window closes.
+The window lists the text on the screen. When the screen has a list or page that scrolls, **Scroll up** above the list and **Scroll down** below it scroll that list a page past the text listed so far and add the text of that page. Access Tech Screen Reader announces "Added" and the number of pieces added. Checked pieces stay checked. When the list is at its start or end, Access Tech Screen Reader says "No more text". The list scrolls back to where it was when the window closes.
 
 1. Run **Copy text from screen**.
 2. Under **Granularity**, choose how the text is divided: **Addresses and numbers**, **Characters**, **Words** or **Paragraphs**. **Words** is selected first.
@@ -339,7 +339,7 @@ The window holds at most 1,000 pieces; when the text is longer, it reads "List c
 
 ### Navigation settings {#reading-navigation-settings}
 
-The **Navigation** screen in SandFly settings has these settings:
+The **Navigation** screen in Access Tech Screen Reader settings has these settings:
 
 - **Wrap around**: Swiping past the last item goes to the first, and past the first goes to the last. On by default. See [](#reading-wrap).
 - **Stop at the last item before wrapping**: The first swipe past the end stops there; the next one wraps. On by default.
@@ -363,5 +363,5 @@ The **Navigation** screen in SandFly settings has these settings:
 
 In Telegram and apps built from it, such as Nekogram:
 
-- With **Navigation** > **Read Telegram reply quotes with the message** on, which is the default, SandFly reads the quote of the message that a message replies to with the message, after the time, as "replying to" the sender and the text. The quote isn't focused on its own; **Go to quoted message**, in the actions of the message, shows the quoted message. Turn the setting off to have the quote as an item of its own; **Go to quoted message** isn't offered then.
+- With **Navigation** > **Read Telegram reply quotes with the message** on, which is the default, Access Tech Screen Reader reads the quote of the message that a message replies to with the message, after the time, as "replying to" the sender and the text. The quote isn't focused on its own; **Go to quoted message**, in the actions of the message, shows the quoted message. Turn the setting off to have the quote as an item of its own; **Go to quoted message** isn't offered then.
 - The Share button beside each message in a channel isn't focused when you swipe or touch the screen. It is in the actions of the message, under the name Telegram gives it, such as **Share**.

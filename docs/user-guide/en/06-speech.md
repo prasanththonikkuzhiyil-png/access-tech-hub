@@ -1,32 +1,32 @@
 ## Speech {#speech}
 
-The **Speech** screen in SandFly settings sets the speech engine, voice, rate, pitch and volume, voice profiles, languages, pronunciation, and what stops speech. It has the groups **Voice**, **Languages**, **Pronunciation**, **Stopping speech** and **Other apps**.
+The **Speech** screen in Access Tech Screen Reader settings sets the speech engine, voice, rate, pitch and volume, voice profiles, languages, pronunciation, and what stops speech. It has the groups **Voice**, **Languages**, **Pronunciation**, **Stopping speech** and **Other apps**.
 
-Where speech plays, the volume it plays at, audio ducking and **Low-latency audio** are on the **Audio output** screen. See [](#sound). What SandFly says about each item, such as usage hints, punctuation and emoji, is on the **Verbosity** screen. See [](#verbosity).
+Where speech plays, the volume it plays at, audio ducking and **Low-latency audio** are on the **Audio output** screen. See [](#sound). What Access Tech Screen Reader says about each item, such as usage hints, punctuation and emoji, is on the **Verbosity** screen. See [](#verbosity).
 
 ### Choose a speech engine {#speech-engine}
 
-SandFly uses its own speech engine setting, separate from the Android default engine.
+Access Tech Screen Reader uses its own speech engine setting, separate from the Android default engine.
 
 1. Go to **Speech** > **Text-to-speech engine**.
 2. Choose an installed engine, or **System default** to use the engine set in Android.
 
-**Language** and **Voice**, below **Text-to-speech engine**, set the language and voice of **SandFly default**:
+**Language** and **Voice**, below **Text-to-speech engine**, set the language and voice of **Access Tech Screen Reader default**:
 
 - **Language**: **Default**, or one of the languages of the engine.
 - **Voice**: **Default**, or one of the voices of the engine in the chosen language. Choosing a voice while **Language** is **Default** also sets **Language** to the language of the voice.
 
-Both lists show "Loading" while SandFly starts the engine to list its languages and voices. Choosing another engine sets both to **Default**. With both on **Default**, SandFly speaks in the language set for the engine in Android, or else in the system language. Text in other languages still switches language, and languages with a voice in **Voices by language** use that voice. See [](#speech-voices-by-language).
+Both lists show "Loading" while Access Tech Screen Reader starts the engine to list its languages and voices. Choosing another engine sets both to **Default**. With both on **Default**, Access Tech Screen Reader speaks in the language set for the engine in Android, or else in the system language. Text in other languages still switches language, and languages with a voice in **Voices by language** use that voice. See [](#speech-voices-by-language).
 
 **Speech** > **System text-to-speech settings** opens the Android text-to-speech settings, where you can install voices and set the system default engine. It isn't shown on TVs.
 
-The **Speech engine** reading control switches between the installed engines when you swipe up or down. It changes the engine of **SandFly default** and sets **Language** and **Voice** to **Default**, so it isn't available while a voice profile is in use. It isn't in the reading controls by default. To add it, go to **Reading controls**. See [](#commands).
+The **Speech engine** reading control switches between the installed engines when you swipe up or down. It changes the engine of **Access Tech Screen Reader default** and sets **Language** and **Voice** to **Default**, so it isn't available while a voice profile is in use. It isn't in the reading controls by default. To add it, go to **Reading controls**. See [](#commands).
 
-Some engines play their audio themselves, such as engines that pass text on to other engines. SandFly detects them and plays their speech the usual way instead of through **Low-latency audio**.
+Some engines play their audio themselves, such as engines that pass text on to other engines. Access Tech Screen Reader detects them and plays their speech the usual way instead of through **Low-latency audio**.
 
 ### Change the speech rate, pitch and volume {#speech-rate}
 
-The sliders in the **Voice** group set the speech of **SandFly default**. They're available only while SandFly is on.
+The sliders in the **Voice** group set the speech of **Access Tech Screen Reader default**. They're available only while Access Tech Screen Reader is on.
 
 - **Speech rate**: from 10% to 600%. The default is 100%.
 - **Speech pitch**: from 20% to 200%. The default is 100%.
@@ -34,9 +34,9 @@ The sliders in the **Voice** group set the speech of **SandFly default**. They'r
 
 **Speech rate step**, below **Speech rate**, sets how much the rate changes at a time with the **Speech rate** sliders of this screen and of voice profiles, the **Speech rate** reading control and the speech rate commands. **10% of the rate**, the default, changes the rate in use by a tenth of it. **1%**, **2%**, **5%**, **10%** and **20%** move to the next multiple of that step, such as from 133% to 135% with **5%**.
 
-On Android 11 and later, when the engine of **SandFly default** is Google's speech engine, **Keep Google's newer voice model** asks Google to synthesize at up to twice the normal rate and at normal pitch. SandFly applies the selected rate and pitch during playback. The switch is off by default, so Google receives the selected rate and pitch directly. With the switch on, SandFly plays Google's speech even when **Low-latency audio** is off.
+On Android 11 and later, when the engine of **Access Tech Screen Reader default** is Google's speech engine, **Keep Google's newer voice model** asks Google to synthesize at up to twice the normal rate and at normal pitch. Access Tech Screen Reader applies the selected rate and pitch during playback. The switch is off by default, so Google receives the selected rate and pitch directly. With the switch on, Access Tech Screen Reader plays Google's speech even when **Low-latency audio** is off.
 
-**Reset speech settings**, below **Speech volume**, sets the speech rate, pitch and volume to 100% and the voice in use to **SandFly default**, after a confirmation. It doesn't change voice profiles, voices by language, or the speech engine, language and voice.
+**Reset speech settings**, below **Speech volume**, sets the speech rate, pitch and volume to 100% and the voice in use to **Access Tech Screen Reader default**, after a confirmation. It doesn't change voice profiles, voices by language, or the speech engine, language and voice.
 
 While a voice profile is in use, the **Voice profiles** item shows "In use:" and the name of the profile, and these sliders don't change how it sounds. Changing the rate or pitch with commands or reading controls then changes the profile in use. See [](#speech-voice-profiles).
 
@@ -50,7 +50,7 @@ To choose whether speech plays at the accessibility, media, ring or call volume,
 
 ### Speech before the first unlock {#speech-before-first-unlock}
 
-After the device starts, until you unlock it for the first time, Android runs only the speech engines that support direct boot, such as the engine that came with the device. If **Text-to-speech engine** isn't one of them, SandFly uses another installed engine until the first unlock.
+After the device starts, until you unlock it for the first time, Android runs only the speech engines that support direct boot, such as the engine that came with the device. If **Text-to-speech engine** isn't one of them, Access Tech Screen Reader uses another installed engine until the first unlock.
 
 **Speech** > **Before first unlock** sets the speech used until the first unlock:
 
@@ -61,7 +61,7 @@ After the device starts, until you unlock it for the first time, Android runs on
 
 Each setting starts with **Same as** and the name of the setting on the **Speech** screen, such as **Same as Speech rate**. That is the default, and uses the setting on the **Speech** screen or of the voice profile in use. The other choices apply over the voice profile in use. Voice effects are the same as after the first unlock.
 
-When you unlock the device, SandFly switches to the usual engine, rate, pitch and volume. The speech rate and pitch commands and reading controls change the usual settings, not these.
+When you unlock the device, Access Tech Screen Reader switches to the usual engine, rate, pitch and volume. The speech rate and pitch commands and reading controls change the usual settings, not these.
 
 ### Repeat the last phrase slower {#speech-repeat-slower}
 
@@ -73,9 +73,9 @@ To use the command, assign it to a gesture or keyboard shortcut, or add it to a 
 
 ### Voice profiles {#speech-voice-profiles}
 
-A voice profile is a set of speech settings that you can switch to at once: a speech engine, language, voice, volume, rate, pitch, voice effects, and **Send long text a sentence at a time**. For example, one profile can use another engine for reading long text while **SandFly default** stays fast.
+A voice profile is a set of speech settings that you can switch to at once: a speech engine, language, voice, volume, rate, pitch, voice effects, and **Send long text a sentence at a time**. For example, one profile can use another engine for reading long text while **Access Tech Screen Reader default** stays fast.
 
-**SandFly default** is always in the list. It uses the settings on the **Speech** screen. While a profile is in use, all speech uses the engine and voice of the profile, so SandFly doesn't switch language or dialect, except for languages that have a voice of their own in **Voices by language**. See [](#speech-voices-by-language).
+**Access Tech Screen Reader default** is always in the list. It uses the settings on the **Speech** screen. While a profile is in use, all speech uses the engine and voice of the profile, so Access Tech Screen Reader doesn't switch language or dialect, except for languages that have a voice of their own in **Voices by language**. See [](#speech-voices-by-language).
 
 Voice profiles are also used for emoji and for languages: see [](#speech-emoji) and [](#speech-voices-by-language).
 
@@ -85,7 +85,7 @@ Voice profiles are also used for emoji and for languages: see [](#speech-emoji) 
 2. Choose **Add voice profile**.
 3. Enter a name, or leave the field empty to use the suggested name, such as "Voice profile 1". Choose **OK**.
 
-SandFly opens the settings of the new profile. A new profile starts with the speech volume, rate, pitch, voice effects and **Send long text a sentence at a time** of **SandFly default**, and with its language and voice when the profile uses the same engine.
+Access Tech Screen Reader opens the settings of the new profile. A new profile starts with the speech volume, rate, pitch, voice effects and **Send long text a sentence at a time** of **Access Tech Screen Reader default**, and with its language and voice when the profile uses the same engine.
 
 #### Voice profile settings {#speech-voice-profile-settings}
 
@@ -95,7 +95,7 @@ To change a profile, go to **Speech** > **Voice profiles** and choose the profil
 - **Text-to-speech engine**: the engine of the profile. An engine that is no longer installed is listed with "not installed".
 - **Language** and **Voice**: as on the **Speech** screen, for this profile.
 - **Speech volume**, **Speech rate** and **Speech pitch**: as on the **Speech** screen, for this profile.
-- **Play sample**: speaks a sample sentence with the engine, voice, volume, rate, pitch and voice effects set here, in the language of the profile where SandFly has the sentence in it. "Sample not played" means that the engine didn't start or returned an error.
+- **Play sample**: speaks a sample sentence with the engine, voice, volume, rate, pitch and voice effects set here, in the language of the profile where Access Tech Screen Reader has the sentence in it. "Sample not played" means that the engine didn't start or returned an error.
 - **Voice effects**: the voice effects of this profile. See [](#voice-effects). Not on watches.
 - **Send long text a sentence at a time**: as on the **Speech** screen, for this profile. See [](#speech-pronunciation).
 - **Keep Google's newer voice model**: as on the **Speech** screen, for this profile. Shown when the profile's engine is Google's speech engine, on Android 11 and later. Off by default.
@@ -105,18 +105,18 @@ To change a profile, go to **Speech** > **Voice profiles** and choose the profil
 
 #### Switch voice profiles {#speech-switch-voice-profile}
 
-- **Speech** > **Voice profiles** > **Voice profile in use**: choose **SandFly default** or a profile.
-- The **Voice profile** reading control: swipe up or down to go through **SandFly default** and the profiles, in the order of the **Voice profiles** screen. It isn't in the reading controls by default. To add it, go to **Reading controls**.
+- **Speech** > **Voice profiles** > **Voice profile in use**: choose **Access Tech Screen Reader default** or a profile.
+- The **Voice profile** reading control: swipe up or down to go through **Access Tech Screen Reader default** and the profiles, in the order of the **Voice profiles** screen. It isn't in the reading controls by default. To add it, go to **Reading controls**.
 - The **Choose voice profile**, **Next voice profile** and **Previous voice profile** commands, in the **Speech** group of commands.
-- Once you have a profile, the **Voice profiles** group of commands has a **Use voice profile** command for **SandFly default** and for each profile, for gestures, keyboard shortcuts and menus.
+- Once you have a profile, the **Voice profiles** group of commands has a **Use voice profile** command for **Access Tech Screen Reader default** and for each profile, for gestures, keyboard shortcuts and menus.
 
-You can also add a **Voice profile** item to the SandFly menu. See [](#commands).
+You can also add a **Voice profile** item to the Access Tech Screen Reader menu. See [](#commands).
 
 #### Order, rename and delete voice profiles {#speech-manage-voice-profiles}
 
 On the **Voice profiles** screen:
 
-- To move a profile, touch and hold it and drag it up or down, or use its **Move up** and **Move down** actions. SandFly announces which profile it moved above or below.
+- To move a profile, touch and hold it and drag it up or down, or use its **Move up** and **Move down** actions. Access Tech Screen Reader announces which profile it moved above or below.
 - To rename or delete a profile, use its **Rename** and **Delete** actions, or touch and hold the profile to open a menu with them.
 
 **Keep the engine of the previous voice profile started**, on the **Voice profiles** screen, keeps the engine of the profile used before the current one running while the screen is on, so that switching back doesn't wait for the engine to start. It's off by default.
@@ -128,39 +128,39 @@ Two settings in the **Voice** group change how emoji sound:
 - **Emoji voice**: **Same as speech**, the default, or a voice profile to speak emoji with.
 - **Emoji speech rate**: the rate of emoji as a percentage of the speech rate, from 50% to 300%. The default is 100%.
 
-They apply whether the speech engine reads the emoji or SandFly replaces them with their names. Whether emoji are read, and how, is set in **Verbosity** > **Emoji**. See [](#verbosity-emoji).
+They apply whether the speech engine reads the emoji or Access Tech Screen Reader replaces them with their names. Whether emoji are read, and how, is set in **Verbosity** > **Emoji**. See [](#verbosity-emoji).
 
 ### Command feedback and text editing voice {#speech-command-feedback}
 
-**Speech** > **Voice for command feedback and text editing** sets the voice that says what a command or a text edit did. It covers the answers of commands, such as the time and date, the battery level, the status and the title of the window, and the result of copy, cut and paste. It doesn't cover voice commands, the questions and answers of the AI, or the speech of macros. **SandFly's voice**, the default, says them as always. A voice profile says them in that profile's voice instead. See [](#speech-voice-profiles).
+**Speech** > **Voice for command feedback and text editing** sets the voice that says what a command or a text edit did. It covers the answers of commands, such as the time and date, the battery level, the status and the title of the window, and the result of copy, cut and paste. It doesn't cover voice commands, the questions and answers of the AI, or the speech of macros. **Access Tech Screen Reader's voice**, the default, says them as always. A voice profile says them in that profile's voice instead. See [](#speech-voice-profiles).
 
-Speech that is off or muted, the speech filter and script rewrites, the pronunciation dictionary, and the speech history apply as to any speech, so **Repeat last spoken phrase** repeats these texts too. A touch, a gesture or a key that stops SandFly's speech stops this voice too, and only what it says. While the profile is reading a notification, SandFly's own voice says the text, so that the notification isn't cut off. The commands that copy, paste or select text don't stop a notification that a voice profile is reading, as other gestures and shortcuts do, so that the notification goes on.
+Speech that is off or muted, the speech filter and script rewrites, the pronunciation dictionary, and the speech history apply as to any speech, so **Repeat last spoken phrase** repeats these texts too. A touch, a gesture or a key that stops Access Tech Screen Reader's speech stops this voice too, and only what it says. While the profile is reading a notification, Access Tech Screen Reader's own voice says the text, so that the notification isn't cut off. The commands that copy, paste or select text don't stop a notification that a voice profile is reading, as other gestures and shortcuts do, so that the notification goes on.
 
-**Read command feedback over SandFly's speech** is available while a voice profile is chosen. With it off, the feedback waits in SandFly's speech queue. With it on, it is said at once, over what SandFly is saying. It's off by default.
+**Read command feedback over Access Tech Screen Reader's speech** is available while a voice profile is chosen. With it off, the feedback waits in Access Tech Screen Reader's speech queue. With it on, it is said at once, over what Access Tech Screen Reader is saying. It's off by default.
 
-**Queue command feedback** sets what happens when you give a command while the answer to a command is still being said, such as the time and date, and then the battery level. On, the default, the new answer waits for the one before it. Off, it replaces the one before it, so you hear the latest answer at once. Only the answer of a command is replaced: the speech and the notifications around it go on. It applies in SandFly's voice and in a voice profile, also with **Read command feedback over SandFly's speech** on, where the new answer stops the one before it in the profile and SandFly's speech isn't cut off. This includes a new answer said in SandFly's voice, as while the profile reads a notification. Notifications have their own setting, **Notifications** > **When another notification is read**.
+**Queue command feedback** sets what happens when you give a command while the answer to a command is still being said, such as the time and date, and then the battery level. On, the default, the new answer waits for the one before it. Off, it replaces the one before it, so you hear the latest answer at once. Only the answer of a command is replaced: the speech and the notifications around it go on. It applies in Access Tech Screen Reader's voice and in a voice profile, also with **Read command feedback over Access Tech Screen Reader's speech** on, where the new answer stops the one before it in the profile and Access Tech Screen Reader's speech isn't cut off. This includes a new answer said in Access Tech Screen Reader's voice, as while the profile reads a notification. Notifications have their own setting, **Notifications** > **When another notification is read**.
 
-If the engine of the voice profile doesn't start within 2 seconds, SandFly's own voice says the text. With **Read command feedback over SandFly's speech** on, the text is dropped instead.
+If the engine of the voice profile doesn't start within 2 seconds, Access Tech Screen Reader's own voice says the text. With **Read command feedback over Access Tech Screen Reader's speech** on, the text is dropped instead.
 
 ### Popups voice {#speech-popups}
 
-**Speech** > **Voice for popups** sets the voice that says popups, the short messages that Android and apps show over the screen for a few seconds, such as "Press back again to exit". **SandFly's voice**, the default, says them as always. A voice profile says them in that profile's voice instead. See [](#speech-voice-profiles).
+**Speech** > **Voice for popups** sets the voice that says popups, the short messages that Android and apps show over the screen for a few seconds, such as "Press back again to exit". **Access Tech Screen Reader's voice**, the default, says them as always. A voice profile says them in that profile's voice instead. See [](#speech-voice-profiles).
 
-It works as **Voice for command feedback and text editing** does: speech that is off or muted, the speech filter, the dictionary and the speech history apply, a touch or a gesture that stops SandFly's speech stops this voice too, and notifications read in the same profile go on.
+It works as **Voice for command feedback and text editing** does: speech that is off or muted, the speech filter, the dictionary and the speech history apply, a touch or a gesture that stops Access Tech Screen Reader's speech stops this voice too, and notifications read in the same profile go on.
 
-**Read popups over SandFly's speech** is available while a voice profile is chosen. With it off, the popup waits in SandFly's speech queue, after what SandFly is saying and what is queued before it, and what comes after it waits for the popup to end. With it on, the popup still waits for its turn in the queue, but its voice says it over what comes after it, which doesn't wait for it. It's off by default.
+**Read popups over Access Tech Screen Reader's speech** is available while a voice profile is chosen. With it off, the popup waits in Access Tech Screen Reader's speech queue, after what Access Tech Screen Reader is saying and what is queued before it, and what comes after it waits for the popup to end. With it on, the popup still waits for its turn in the queue, but its voice says it over what comes after it, which doesn't wait for it. It's off by default.
 
-**Queue popups** sets what happens when a popup comes while another is being said. On, the default, the new popup waits for the one before it. Off, it replaces the one before it. With **Read popups over SandFly's speech** on, the voice stops saying the old one, also when SandFly's voice says the new popup. Only popups are replaced.
+**Queue popups** sets what happens when a popup comes while another is being said. On, the default, the new popup waits for the one before it. Off, it replaces the one before it. With **Read popups over Access Tech Screen Reader's speech** on, the voice stops saying the old one, also when Access Tech Screen Reader's voice says the new popup. Only popups are replaced.
 
 ### Keyboard echo voice {#speech-keyboard-echo}
 
-**Speech** > **Voice for keyboard echo** sets the voice that says what you type and delete with the on-screen, physical, braille and handwriting keyboards and with a braille display. **SandFly's voice**, the default, says it as always. A voice profile says it in that profile's voice instead. See [](#speech-voice-profiles). What is said as you type is set in **Typing** > **Keyboard echo**. See [](#typing-keyboard-echo).
+**Speech** > **Voice for keyboard echo** sets the voice that says what you type and delete with the on-screen, physical, braille and handwriting keyboards and with a braille display. **Access Tech Screen Reader's voice**, the default, says it as always. A voice profile says it in that profile's voice instead. See [](#speech-voice-profiles). What is said as you type is set in **Typing** > **Keyboard echo**. See [](#typing-keyboard-echo).
 
-The next key interrupts the voice. While the profile is reading a notification, SandFly's own voice says the text.
+The next key interrupts the voice. While the profile is reading a notification, Access Tech Screen Reader's own voice says the text.
 
 ### Voice effects {#voice-effects}
 
-**Speech** > **Voice effects** sets an 11-band equalizer and compression effects for **SandFly default**. **Voice effects** on the screen of a voice profile sets them for that profile. A new profile starts with the voice effects of **SandFly default**, including the separate effects of each output and Bluetooth device. Voice effects aren't available on watches.
+**Speech** > **Voice effects** sets an 11-band equalizer and compression effects for **Access Tech Screen Reader default**. **Voice effects** on the screen of a voice profile sets them for that profile. A new profile starts with the voice effects of **Access Tech Screen Reader default**, including the separate effects of each output and Bluetooth device. Voice effects aren't available on watches.
 
 The **Voice effects** screen has:
 
@@ -168,45 +168,45 @@ The **Voice effects** screen has:
 - **Output**: **All outputs**, **Phone speaker**, **Wired headphones**, **Bluetooth**, then each Bluetooth device by name: those connected now and those with effects kept. The settings below are those of the chosen output or device. The output and device that speech plays on now are marked "in use". The screen opens with the device or output in use if it has separate effects, otherwise **All outputs**.
 - **Separate effects for this output**: shown for every choice except **All outputs**. On: the output or device uses its own preset, effects and bands, which start as the ones it used before. Off: an output uses those of **All outputs**, and a Bluetooth device those of **Bluetooth**; its own are kept. Off by default.
 - **Preset**: **Flat**, **Clarity**, **Bass boost**, **Bass cut**, **Treble boost**, **Treble cut**, **Warm**, **Reduce harshness**, **Reduce sibilance**, **Small speaker** or **Deep bass**, then your saved presets. A preset sets the bands and the effects. The bands start flat and the effects off. Changing a band or an effect sets **Preset** to **Custom**.
-- **Save as preset**: saves the bands and effects as a preset with a name. Saved presets are listed for **SandFly default** and for every voice profile. You can save up to 50 presets.
+- **Save as preset**: saves the bands and effects as a preset with a name. Saved presets are listed for **Access Tech Screen Reader default** and for every voice profile. You can save up to 50 presets.
 - **Saved presets**: renames or deletes a saved preset. Deleting a preset doesn't change voice effects set to it.
 - **Bass compression**, **Voice compression** and **Treble compression**: **Off**, **Low**, **Medium** or **High**. Each compresses speech in its range, below 200 Hz, 200 Hz to 4 kHz, or above 4 kHz, and raises its level, so that quiet parts of the range are louder. **Deep bass** uses **Bass compression** at **Medium**.
 - **Equalizer**: a slider for each band: 64 Hz, 125 Hz, 250 Hz, 500 Hz, 1 kHz, 2 kHz, 3 kHz, 4 kHz, 6 kHz, 8 kHz and 16 kHz, each from -12 dB to +12 dB.
 
 When a band boosts or an effect is on, a limiter keeps speech from clipping.
 
-**Phone speaker** includes the earpiece. **Wired headphones** includes USB headphones and headsets. **Bluetooth** includes Bluetooth speakers and hearing aids. A Bluetooth device is told apart by its name, so two devices with the same name share their effects, and renaming a device starts it without its own. A device is listed while it is connected, and stays listed once **Separate effects for this output** has been turned on for it. Effects are kept for up to 50 devices per voice; past that, the device whose effects were changed least recently is dropped, one without separate effects first. Other outputs, such as HDMI and casting, use the effects of **All outputs**. SandFly checks the output when an output is connected or removed, and at most every 2 seconds when speech starts. After a change in Android's output switcher, the first speech can still have the effects of the previous output.
+**Phone speaker** includes the earpiece. **Wired headphones** includes USB headphones and headsets. **Bluetooth** includes Bluetooth speakers and hearing aids. A Bluetooth device is told apart by its name, so two devices with the same name share their effects, and renaming a device starts it without its own. A device is listed while it is connected, and stays listed once **Separate effects for this output** has been turned on for it. Effects are kept for up to 50 devices per voice; past that, the device whose effects were changed least recently is dropped, one without separate effects first. Other outputs, such as HDMI and casting, use the effects of **All outputs**. Access Tech Screen Reader checks the output when an output is connected or removed, and at most every 2 seconds when speech starts. After a change in Android's output switcher, the first speech can still have the effects of the previous output.
 
-Voice effects apply to speech that SandFly plays through **Audio output** > **Low-latency audio**. With **Low-latency audio** off, they apply as an audio effect on Android 9 and later where the device supports it. Otherwise the **Voice effects** item reads "Needs Audio output > Low-latency audio". Engines that pass text on to other engines apply the effect only if they pass the audio session on as well. See [](#sound).
+Voice effects apply to speech that Access Tech Screen Reader plays through **Audio output** > **Low-latency audio**. With **Low-latency audio** off, they apply as an audio effect on Android 9 and later where the device supports it. Otherwise the **Voice effects** item reads "Needs Audio output > Low-latency audio". Engines that pass text on to other engines apply the effect only if they pass the audio session on as well. See [](#sound).
 
 Reading controls: **Voice effects** turns the voice effects of the voice in use on or off, and each equalizer band has a reading control, such as **Equalizer 1 kHz**. Swipe up or down to change the band by 1 dB. The band reading controls change the bands of the Bluetooth device or output in use if it has separate effects, otherwise those of **All outputs**. They aren't in the reading controls by default. To add them, go to **Reading controls**. The **Use voice effects** command, in the **Speech** group of commands, turns voice effects on or off.
 
 ### Languages {#speech-languages}
 
-When an app marks text as another language, SandFly switches the voice to that language. The **Languages** group sets how:
+When an app marks text as another language, Access Tech Screen Reader switches the voice to that language. The **Languages** group sets how:
 
 - **Switch language automatically**: switches to the voice of another language for text in that language. On by default.
 - **Switch dialect automatically**: switches to another regional form of the language of the voice, such as British English for text marked as British English while the voice speaks US English. On by default.
 - **Voices by language**: the languages you read, each with a voice. See [](#speech-voices-by-language).
 - **Identify languages from words**: tells apart languages that are written in the same script by their words, for text that apps don't mark. Off by default.
 
-With a change turned off, SandFly reads the text in the voice in use, without pauses around it.
+With a change turned off, Access Tech Screen Reader reads the text in the voice in use, without pauses around it.
 
-SandFly finds the engine's voice for each language in the background, and keeps it for the next time SandFly starts, until the speech engine is updated. When the engine starts, SandFly finds the voices of the languages in **Voices by language**, the device's languages and the languages of the enabled keyboards, and checks the kept ones again. For another language, the voice is found the first time text in that language is read. Until the voice is found, which can take a few seconds, and for a language the engine has no voice for, the text is read in the voice in use.
+Access Tech Screen Reader finds the engine's voice for each language in the background, and keeps it for the next time Access Tech Screen Reader starts, until the speech engine is updated. When the engine starts, Access Tech Screen Reader finds the voices of the languages in **Voices by language**, the device's languages and the languages of the enabled keyboards, and checks the kept ones again. For another language, the voice is found the first time text in that language is read. Until the voice is found, which can take a few seconds, and for a language the engine has no voice for, the text is read in the voice in use.
 
-With **Switch language automatically** on, SandFly also finds the language of text that apps don't mark from its script, such as Arabic or Greek letters in English text, and from letters that only one of your languages uses. Text in a script that none of your languages is written in is read in the language whose letters it uses, such as Ukrainian for Cyrillic with є, ї or ґ, and otherwise in the language most often written in that script, such as Russian for Cyrillic. **Identify languages from words** uses on-device language identification, for pieces of text of at least 12 letters.
+With **Switch language automatically** on, Access Tech Screen Reader also finds the language of text that apps don't mark from its script, such as Arabic or Greek letters in English text, and from letters that only one of your languages uses. Text in a script that none of your languages is written in is read in the language whose letters it uses, such as Ukrainian for Cyrillic with є, ї or ґ, and otherwise in the language most often written in that script, such as Russian for Cyrillic. **Identify languages from words** uses on-device language identification, for pieces of text of at least 12 letters.
 
 The **Switch language automatically** and **Identify languages from words** commands, in the **Speech** group of commands, turn these settings on or off.
 
 #### Voices by language {#speech-voices-by-language}
 
-**Speech** > **Voices by language** lists the languages you add. Each language is spoken with **SandFly default**, using the voice of the engine for that language, or with a voice profile. Use a profile when the default engine has a voice for the language that you don't want to use.
+**Speech** > **Voices by language** lists the languages you add. Each language is spoken with **Access Tech Screen Reader default**, using the voice of the engine for that language, or with a voice profile. Use a profile when the default engine has a voice for the language that you don't want to use.
 
 To add a language:
 
 1. Go to **Speech** > **Voices by language**.
-2. Choose **Add language**. SandFly lists the languages of all installed engines.
-3. Choose the language. SandFly adds it with **SandFly default**.
+2. Choose **Add language**. Access Tech Screen Reader lists the languages of all installed engines.
+3. Choose the language. Access Tech Screen Reader adds it with **Access Tech Screen Reader default**.
 4. To use a voice profile, choose the language in the list, then choose the profile.
 
 To remove a language, choose it and choose **Remove language**.
@@ -215,7 +215,7 @@ When two or more of the listed languages, or a listed language and the language 
 
 #### Change the spoken language {#speech-spoken-language}
 
-The **Spoken language** reading control and the **Change spoken language** command change the language of SandFly default speech. While a voice profile is in use, the profile sets the language, and the reading control has no value. A language installed in the engine while SandFly runs is offered by the second use of the reading control or the command a minute or more after it is installed. The reading control isn't in the reading controls by default.
+The **Spoken language** reading control and the **Change spoken language** command change the language of Access Tech Screen Reader default speech. While a voice profile is in use, the profile sets the language, and the reading control has no value. A language installed in the engine while Access Tech Screen Reader runs is offered by the second use of the reading control or the command a minute or more after it is installed. The reading control isn't in the reading controls by default.
 
 ### Pronunciation {#speech-pronunciation}
 
@@ -237,7 +237,7 @@ The two phonetic letter settings each have four choices:
 
 ### Speech dictionary {#speech-dictionary}
 
-**Speech** > **Speech dictionary** changes how text is spoken in all speech, such as a word said as another word, or a symbol said as a space. Entries apply in order, each to the text that the one before it left. They apply in SandFly settings too, except on the speech, symbol and braille dictionary screens and their dialogs, which are read as written.
+**Speech** > **Speech dictionary** changes how text is spoken in all speech, such as a word said as another word, or a symbol said as a space. Entries apply in order, each to the text that the one before it left. They apply in Access Tech Screen Reader settings too, except on the speech, symbol and braille dictionary screens and their dialogs, which are read as written.
 
 To add an entry:
 
@@ -250,7 +250,7 @@ To add an entry:
 
 Choose an entry for **Edit**, **Choose an app** and **Remove**. **Choose an app** limits the entry to one app, or **All apps**. An entry for one app applies while a window of that app is the last window shown.
 
-An entry for one text-to-speech engine applies only to text that engine says: as SandFly's engine, as the engine SandFly switches to when an engine fails, or as the engine of a voice profile that says it, such as one chosen in **Voice for command feedback and text editing**, **Emoji voice** or **Voices by language**. For that engine, it replaces the entries for **All engines** that find the same text. Entries for one engine apply after the entries for all engines.
+An entry for one text-to-speech engine applies only to text that engine says: as Access Tech Screen Reader's engine, as the engine Access Tech Screen Reader switches to when an engine fails, or as the engine of a voice profile that says it, such as one chosen in **Voice for command feedback and text editing**, **Emoji voice** or **Voices by language**. For that engine, it replaces the entries for **All engines** that find the same text. Entries for one engine apply after the entries for all engines.
 
 **Import from file** and **Export to file** load and save the entries as a file. See [](#api-item-files).
 
@@ -272,11 +272,11 @@ The **Pause or resume speech** command pauses speech and resumes it. By default,
 
 When speech resumes:
 
-- With **Audio output** > **Low-latency audio** on, speech stops mid-word and resumes from the same place. SandFly keeps up to 10 seconds of paused speech.
+- With **Audio output** > **Low-latency audio** on, speech stops mid-word and resumes from the same place. Access Tech Screen Reader keeps up to 10 seconds of paused speech.
 - Otherwise, with engines that report word positions, speech resumes from the word where it stopped.
-- With engines that don't report word positions, such as RHVoice and Gryphon, SandFly estimates how far the engine got from how fast it spoke earlier items, and resumes from the start of that sentence or phrase. It can repeat a few words, but doesn't skip any.
+- With engines that don't report word positions, such as RHVoice and Gryphon, Access Tech Screen Reader estimates how far the engine got from how fast it spoke earlier items, and resumes from the start of that sentence or phrase. It can repeat a few words, but doesn't skip any.
 
-SandFly doesn't play the sound and vibration of the item again when speech resumes.
+Access Tech Screen Reader doesn't play the sound and vibration of the item again when speech resumes.
 
 The **Turn speech on or off** command turns all speech off and on.
 
@@ -290,40 +290,40 @@ The **Stopping speech** group sets what stops speech:
 - **Interrupt speech when typing**: when a character typed on a physical keyboard stops speech. **Always**, the default, **In edit fields**, or **On keyboard echo**, only when the keyboard echo speaks the character or the word it ends. Not on watches.
 - **Interrupt speech on Enter**: Enter on a physical keyboard stops speech. On by default. Not on watches.
 - **Cover proximity sensor to stop speech**: covering the proximity sensor stops speech. Off by default. Not shown on TVs or on devices without a proximity sensor.
-- **Quiet while recording**: while an app records without headphones connected, SandFly speaks only within 2 seconds of a touch, gesture, key or braille input, and is quiet for other speech, such as notifications, so that it isn't recorded. Off by default.
+- **Quiet while recording**: while an app records without headphones connected, Access Tech Screen Reader speaks only within 2 seconds of a touch, gesture, key or braille input, and is quiet for other speech, such as notifications, so that it isn't recorded. Off by default.
 
 On a physical keyboard, every key except modifier keys, lock keys and the volume keys stops speech, and so do all shortcuts with Ctrl, Alt or Meta. Typed characters and Enter follow the settings above. Space outside an edit field always stops speech.
 
-While another app records from the microphone and during calls, SandFly still speaks what you ask for with a gesture or key, such as the time, the battery level or the window title.
+While another app records from the microphone and during calls, Access Tech Screen Reader still speaks what you ask for with a gesture or key, such as the time, the battery level or the window title.
 
-Without headphones, SandFly stops speaking when an app has recorded voice input, such as dictation or a voice assistant, for half a second.
+Without headphones, Access Tech Screen Reader stops speaking when an app has recorded voice input, such as dictation or a voice assistant, for half a second.
 
-Without headphones, when an app starts recording while you hold a button down with a double tap and hold, such as the voice message button in WhatsApp, SandFly stops speaking and says nothing more until you touch the screen, make a gesture or press a key again, whatever the **Quiet while recording** setting. Lifting the finger from the button, which locks the recording in WhatsApp, doesn't count.
+Without headphones, when an app starts recording while you hold a button down with a double tap and hold, such as the voice message button in WhatsApp, Access Tech Screen Reader stops speaking and says nothing more until you touch the screen, make a gesture or press a key again, whatever the **Quiet while recording** setting. Lifting the finger from the button, which locks the recording in WhatsApp, doesn't count.
 
-The screen doesn't time out while SandFly speaks, and the screen timeout starts again when speech ends. On the lock screen, only speech of the focused item and image descriptions keep the screen on, and notification readouts never do. Turning the screen off, with the power key or when it times out, stops speech.
+The screen doesn't time out while Access Tech Screen Reader speaks, and the screen timeout starts again when speech ends. On the lock screen, only speech of the focused item and image descriptions keep the screen on, and notification readouts never do. Turning the screen off, with the power key or when it times out, stops speech.
 
 ### Speech history {#speech-history}
 
-The **Speech history** command, in the **Reading** group of commands, opens a list of the last 100 texts SandFly spoke, newest first.
+The **Speech history** command, in the **Reading** group of commands, opens a list of the last 100 texts Access Tech Screen Reader spoke, newest first.
 
 - Choose a text for **Copy**, and for **Show all** when the list shortens the text.
 - **Clear history**, at the end of the list, removes every text, after you confirm when there is more than one.
 
-The history is kept in memory only, is never saved or logged, and is cleared when SandFly turns off. It doesn't include speech while a password field has focus, or speech while the list is open. Each text is kept to 2,000 characters.
+The history is kept in memory only, is never saved or logged, and is cleared when Access Tech Screen Reader turns off. It doesn't include speech while a password field has focus, or speech while the list is open. Each text is kept to 2,000 characters.
 
 To use the command, assign it to a gesture or keyboard shortcut, or add it to a menu. See [](#commands).
 
 ### Let other apps speak {#speech-other-apps}
 
-Apps and scripts can send text to SandFly to speak in your SandFly voice and settings. **Speech** > **Let other apps speak** sets which apps can:
+Apps and scripts can send text to Access Tech Screen Reader to speak in your Access Tech Screen Reader voice and settings. **Speech** > **Let other apps speak** sets which apps can:
 
 - **Let other apps speak**: turns speech from other apps on or off. Off by default.
-- **Play a sound before other apps speak**: plays a sound before each text from another app, so that it can't be mistaken for SandFly speech. Off by default.
+- **Play a sound before other apps speak**: plays a sound before each text from another app, so that it can't be mistaken for Access Tech Screen Reader speech. Off by default.
 - **Apps**: each app that has connected, with a check box to allow it. An app that can speak while the device is locked also has a check box with its name and "while the device is locked". "No app has connected yet." means the list is empty.
 
-The first time an app tries to speak, SandFly shows a notification, "Allow" and the name of the app "to speak through SandFly?", with **Allow** and **Don't allow**. Nothing from the app is spoken until you allow it. Nothing from other apps is spoken while SandFly is off or paused, and apps can't stop or replace SandFly speech.
+The first time an app tries to speak, Access Tech Screen Reader shows a notification, "Allow" and the name of the app "to speak through Access Tech Screen Reader?", with **Allow** and **Don't allow**. Nothing from the app is spoken until you allow it. Nothing from other apps is spoken while Access Tech Screen Reader is off or paused, and apps can't stop or replace Access Tech Screen Reader speech.
 
-The keyboard in use can speak without being in the list, and can turn off the SandFly keyboard echo of its own typing.
+The keyboard in use can speak without being in the list, and can turn off the Access Tech Screen Reader keyboard echo of its own typing.
 
 For developers, see [](#api-speech).
 

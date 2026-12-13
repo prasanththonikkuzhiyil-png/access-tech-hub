@@ -1,6 +1,6 @@
 ## Suara, getaran, dan output audio {#sound}
 
-SandFly memutar suara dan getaran untuk berbagai tindakan dan peristiwa, seperti memindahkan fokus, mengaktifkan item, menggulir, dan membuka jendela. **Suara dan getaran** di setelan SandFly mengaktifkan dan menonaktifkan suara serta getaran, mengatur volume dan kekuatannya, serta memuat tema suara dan suara kontrol. **Output audio** mengatur tempat ucapan dan suara diputar, pada volume mana, serta apa yang terjadi pada audio lain dan panggilan saat SandFly aktif.
+Access Tech Screen Reader memutar suara dan getaran untuk berbagai tindakan dan peristiwa, seperti memindahkan fokus, mengaktifkan item, menggulir, dan membuka jendela. **Suara dan getaran** di setelan Access Tech Screen Reader mengaktifkan dan menonaktifkan suara serta getaran, mengatur volume dan kekuatannya, serta memuat tema suara dan suara kontrol. **Output audio** mengatur tempat ucapan dan suara diputar, pada volume mana, serta apa yang terjadi pada audio lain dan panggilan saat Access Tech Screen Reader aktif.
 
 Untuk mesin ucapan, suara, kecepatan bicara, volume ucapan, dan efek ucapan, lihat [](#speech). Untuk tombol volume dan **Umpan balik perubahan volume**, lihat [](#buttons).
 
@@ -8,8 +8,8 @@ Untuk mesin ucapan, suara, kecepatan bicara, volume ucapan, dan efek ucapan, lih
 
 Grup **Suara** di **Suara dan getaran** memiliki setelan berikut:
 
-- **Respons suara**: memutar suara SandFly. Aktif secara default. Jika nonaktif, getaran tetap berfungsi.
-- **Volume respons suara**: volume suara SandFly, dari 5 hingga 100 persen dengan kelipatan 5. Defaultnya adalah 50 persen. Aktifkan penggeser untuk memasukkan persentase yang tepat.
+- **Respons suara**: memutar suara Access Tech Screen Reader. Aktif secara default. Jika nonaktif, getaran tetap berfungsi.
+- **Volume respons suara**: volume suara Access Tech Screen Reader, dari 5 hingga 100 persen dengan kelipatan 5. Defaultnya adalah 50 persen. Aktifkan penggeser untuk memasukkan persentase yang tepat.
 - **Tema suara**: membuka tema suara terinstal, suara kontrol, dan audio 3D. Lihat [](#sound-themes).
 - **Suara Tindakan tersedia**: kapan suara **Tindakan tersedia** diputar: **Nonaktif**, **Saat item difokuskan** (default), atau **Setelah item diucapkan**. Lihat [](#sound-actions-available).
 
@@ -21,9 +21,9 @@ Untuk menonaktifkan satu suara saja dan membiarkan sisanya aktif, lihat [](#soun
 
 Grup **Getaran** di **Suara dan getaran** memiliki setelan berikut. Pada perangkat tanpa motor getar, grup ini tidak ditampilkan.
 
-- **Respons getar**: memutar getaran SandFly. Aktif secara default. Jika nonaktif, suara tetap diputar.
+- **Respons getar**: memutar getaran Access Tech Screen Reader. Aktif secara default. Jika nonaktif, suara tetap diputar.
 - **Kekuatan getaran**: seberapa kuat getarannya, dari 1 hingga 200 persen. Defaultnya adalah 100 persen. Aktifkan penggeser untuk memasukkan persentase yang tepat. Setelan ini hanya ditampilkan pada perangkat yang motor getarnya dapat mengatur kekuatan.
-- **Jenis getaran**: cara getaran diputar. Daftar hanya menampilkan jenis yang didukung motor getar perangkat, dan setelan disembunyikan jika hanya ada satu jenis yang tersedia. Hingga Anda memilih jenisnya, SandFly menggunakan jenis pertama dalam daftar.
+- **Jenis getaran**: cara getaran diputar. Daftar hanya menampilkan jenis yang didukung motor getar perangkat, dan setelan disembunyikan jika hanya ada satu jenis yang tersedia. Hingga Anda memilih jenisnya, Access Tech Screen Reader menggunakan jenis pertama dalam daftar.
   - **Efek haptik**: efek terkomposisi seperti klik dan ketukan halus, pada Android 11 dan lebih baru dengan motor getar yang mendukungnya.
   - **Denyut**: getaran dengan kekuatan bervariasi, pada motor getar yang dapat mengatur kekuatan.
   - **Hidup dan mati**: motor getar menyala dan mati pada kekuatan penuh. Setiap motor getar mendukung jenis ini.
@@ -65,7 +65,7 @@ Berikut daftar suara sesuai nama yang ditampilkan di **Suara dan getaran satu pe
 | **Model AI di perangkat sedang dimuat** | Model AI di perangkat sedang dimuat. |
 | **Mode penjelajahan aktif** dan **Mode penjelajahan nonaktif** | Mode penjelajahan aktif atau nonaktif. Lihat [](#web). |
 | **Keyboard dibuka** dan **Keyboard ditutup** | Keyboard di layar terbuka atau tertutup. |
-| **Notifikasi SandFly** | SandFly mengirim notifikasi pada saluran notifikasi tanpa suara. |
+| **Notifikasi Access Tech Screen Reader** | Access Tech Screen Reader mengirim notifikasi pada saluran notifikasi tanpa suara. |
 | **Baterai penuh** | Baterai terisi penuh, saat **Umumkan saat baterai penuh** aktif. Lihat [](#verbosity-announcements). |
 | **Menu lingkaran** | Item-item menu lingkaran, berupa delapan nada. |
 | **Penampil braille terhubung**, **Penampil braille terputus**, **Perintah braille gagal**, **Gulir otomatis braille aktif**, **Gulir otomatis braille nonaktif**, dan **Keyboard braille dikalibrasi** | Penampil braille dan keyboard braille. Lihat [](#braille). |
@@ -73,7 +73,7 @@ Berikut daftar suara sesuai nama yang ditampilkan di **Suara dan getaran satu pe
 
 #### Suara navigasi {#sound-navigation-sounds}
 
-SandFly tidak memutar suara saat gerakan dimulai atau berakhir. Sebagai gantinya, suara-suara berikut memberi umpan balik selama navigasi:
+Access Tech Screen Reader tidak memutar suara saat gerakan dimulai atau berakhir. Sebagai gantinya, suara-suara berikut memberi umpan balik selama navigasi:
 
 - **Kontrol pembacaan berikutnya** dan **Kontrol pembacaan sebelumnya** diputar saat Anda memilih kontrol pembacaan lain dengan gerakan, menu lingkaran, pintasan keyboard, atau keyboard braille.
 - Suara gerakan tepi diputar saat jari menyentuh tepi tempat gerakan tepi dimulai (**Gerakan tepi bawah**, berupa ketukan rendah), saat gerakan mencapai tahap pertama (**Gerakan tepi tengah**), dan saat mencapai tahap kedua (**Gerakan tepi atas**). Menggeser kembali ke belakang memutar suara tahap yang dituju jari. Mengangkat jari tidak memutar suara apa pun. Untuk gerakan tepi, lihat [](#gestures).
@@ -81,7 +81,7 @@ SandFly tidak memutar suara saat gerakan dimulai atau berakhir. Sebagai gantinya
 
 #### Suara Tindakan tersedia {#sound-actions-available}
 
-Suara **Tindakan tersedia** diputar untuk item yang memiliki tindakan dari aplikasinya selain tindakan standar, seperti Balas dan Teruskan pada pesan chat di aplikasi perpesanan. Mengaktifkan, menyentuh lama, menggulir, meluaskan, dan tindakan standar lainnya tidak dihitung, sehingga tombol biasa tidak memutar suara **Tindakan tersedia**. Tombol keyboard di layar juga tidak dihitung. Tindakan tersebut ada di kontrol pembacaan **Tindakan** dan di menu SandFly.
+Suara **Tindakan tersedia** diputar untuk item yang memiliki tindakan dari aplikasinya selain tindakan standar, seperti Balas dan Teruskan pada pesan chat di aplikasi perpesanan. Mengaktifkan, menyentuh lama, menggulir, meluaskan, dan tindakan standar lainnya tidak dihitung, sehingga tombol biasa tidak memutar suara **Tindakan tersedia**. Tombol keyboard di layar juga tidak dihitung. Tindakan tersebut ada di kontrol pembacaan **Tindakan** dan di menu Access Tech Screen Reader.
 
 Suara ini tidak memiliki getaran bawaan. Tema suara dapat memberinya getaran.
 
@@ -91,11 +91,11 @@ Suara ini tidak memiliki getaran bawaan. Tema suara dapat memberinya getaran.
 - **Saat item difokuskan**: setelah suara fokus. Setelan default. Getaran yang diberikan tema untuk suara ini diputar menggantikan getaran fokus.
 - **Setelah item diucapkan**: setelah deskripsi item selesai diucapkan sampai akhir. Jika Anda berpindah sebelum itu, suara tidak diputar.
 
-Agar SandFly mengucapkan "Tindakan tersedia" setelah item seperti itu, lihat [](#verbosity-items).
+Agar Access Tech Screen Reader mengucapkan "Tindakan tersedia" setelah item seperti itu, lihat [](#verbosity-items).
 
 #### Ketukan saat menggulir {#sound-scroll-ticks}
 
-Saat Anda menggulir daftar dengan dua jari, SandFly memutar ketukan ringan untuk setiap item yang terlewati, sehingga seretan lambat berdetak pelan dan seretan cepat berdetak cepat. Di daftar yang tidak melaporkan itemnya, ketukan diputar setiap 48 dp pergeseran. Ketukan pertama diputar segera setelah seretan mencapai aplikasi. Suara gulir diputar bersamaan dengan ketukan, paling sering setiap 250 ms, dan nadanya makin tinggi dari atas daftar ke bawah. Saat SandFly sendiri yang menggulir, hanya suara gulir yang diputar.
+Saat Anda menggulir daftar dengan dua jari, Access Tech Screen Reader memutar ketukan ringan untuk setiap item yang terlewati, sehingga seretan lambat berdetak pelan dan seretan cepat berdetak cepat. Di daftar yang tidak melaporkan itemnya, ketukan diputar setiap 48 dp pergeseran. Ketukan pertama diputar segera setelah seretan mencapai aplikasi. Suara gulir diputar bersamaan dengan ketukan, paling sering setiap 250 ms, dan nadanya makin tinggi dari atas daftar ke bawah. Saat Access Tech Screen Reader sendiri yang menggulir, hanya suara gulir yang diputar.
 
 ### Menonaktifkan suara dan getaran satu per satu {#sound-individual}
 
@@ -113,13 +113,13 @@ Daftar **Getaran** juga memiliki tombol beralih untuk getaran tanpa suara: **Pen
 
 ### Tema suara {#sound-themes}
 
-Tema suara adalah sekumpulan suara dan getaran yang menggantikan bawaan SandFly. Setiap tema juga memiliki setelan **Suara dan getaran kontrol**, **Audio 3D**, dan **Tetap ucapkan jenis kontrol** sendiri. Suara bawaan disebut tema **SandFly**, yang tidak dapat dihapus.
+Tema suara adalah sekumpulan suara dan getaran yang menggantikan bawaan Access Tech Screen Reader. Setiap tema juga memiliki setelan **Suara dan getaran kontrol**, **Audio 3D**, dan **Tetap ucapkan jenis kontrol** sendiri. Suara bawaan disebut tema **Access Tech Screen Reader**, yang tidak dapat dihapus.
 
 **Suara dan getaran** > **Tema suara** memiliki bagian berikut:
 
 - **Buat tema baru**: membuat tema baru. Lihat [](#sound-themes-create).
 - **Tema terinstal**: setiap tema yang terinstal. Tema yang sedang dipakai menampilkan "Digunakan" pada ringkasannya. Pilih sebuah tema untuk membuka setelannya. Lihat [](#sound-themes-manage).
-- **Instal tema**: **Dari file**, **Dari tautan**, **Direktori SandFly**, dan **Dari sebuah sumber**. Lihat [](#sound-themes-install).
+- **Instal tema**: **Dari file**, **Dari tautan**, **Direktori Access Tech Screen Reader**, dan **Dari sebuah sumber**. Lihat [](#sound-themes-install).
 - **Pembaruan**: **Perbarui tema suara secara otomatis**, **Periksa pembaruan**, dan pembaruan yang menunggu. Lihat [](#sound-themes-updates).
 
 #### Menginstal tema suara {#sound-themes-install}
@@ -128,11 +128,11 @@ File tema berbentuk file ZIP. Untuk menginstalnya, gunakan salah satu cara berik
 
 - **Dari file**: pilih file tema melalui pemilih file sistem.
 - **Dari tautan**: masukkan atau tempel tautan ke file tema, atau ke repositori GitHub yang berisi tema, lalu pilih **Instal**. Tautan harus diawali `https`.
-- **Direktori SandFly**: tema yang diunggah pengguna SandFly. Pilih sebuah tema, lalu **Instal**, **Ulasan** (lihat [](#scripts-directory-reviews)), atau **Laporkan** untuk mengirim alasan ke developer SandFly. **Telusuri** mencari tema menurut nama, penulis, pengunggah, atau deskripsi. Masuk ke akun, unggahan, **Unggahan Anda**, dan **Notifikasi ulasan** bekerja seperti pada skrip; lihat [](#scripts-directory).
-- **Dari sebuah sumber**: daftar repositori di GitHub, GitLab, Codeberg, Gitea, atau Bitbucket. Pilih **Tambahkan sumber** dan masukkan alamat repositori, seperti `github.com/owner/repository`. Pilih sumber untuk melihat daftar file temanya, lalu pilih file tema untuk menginstalnya. Daftar ini diawali dengan repositori tema SandFly. **Hapus sumber** menghapus sumber dari daftar. Tema yang sudah diinstal dari sumber itu tetap terinstal.
-- Buka file tema dengan SandFly dari pengelola file atau unduhan browser, atau bagikan file tema atau tautan ke SandFly dari aplikasi lain, lalu pilih **Instal tema suara**.
+- **Direktori Access Tech Screen Reader**: tema yang diunggah pengguna Access Tech Screen Reader. Pilih sebuah tema, lalu **Instal**, **Ulasan** (lihat [](#scripts-directory-reviews)), atau **Laporkan** untuk mengirim alasan ke developer Access Tech Screen Reader. **Telusuri** mencari tema menurut nama, penulis, pengunggah, atau deskripsi. Masuk ke akun, unggahan, **Unggahan Anda**, dan **Notifikasi ulasan** bekerja seperti pada skrip; lihat [](#scripts-directory).
+- **Dari sebuah sumber**: daftar repositori di GitHub, GitLab, Codeberg, Gitea, atau Bitbucket. Pilih **Tambahkan sumber** dan masukkan alamat repositori, seperti `github.com/owner/repository`. Pilih sumber untuk melihat daftar file temanya, lalu pilih file tema untuk menginstalnya. Daftar ini diawali dengan repositori tema Access Tech Screen Reader. **Hapus sumber** menghapus sumber dari daftar. Tema yang sudah diinstal dari sumber itu tetap terinstal.
+- Buka file tema dengan Access Tech Screen Reader dari pengelola file atau unduhan browser, atau bagikan file tema atau tautan ke Access Tech Screen Reader dari aplikasi lain, lalu pilih **Instal tema suara**.
 
-Sebelum menginstal, SandFly menampilkan penulis, deskripsi, jumlah suara dan getaran, lisensi, serta file apa pun yang dilewati. Pilih **Instal dan gunakan** untuk menginstal sekaligus memakai tema tersebut, atau **Instal** untuk menginstalnya sambil tetap memakai tema saat ini. Tema dengan nama yang sama dengan tema terinstal akan menggantikannya.
+Sebelum menginstal, Access Tech Screen Reader menampilkan penulis, deskripsi, jumlah suara dan getaran, lisensi, serta file apa pun yang dilewati. Pilih **Instal dan gunakan** untuk menginstal sekaligus memakai tema tersebut, atau **Instal** untuk menginstalnya sambil tetap memakai tema saat ini. Tema dengan nama yang sama dengan tema terinstal akan menggantikannya.
 
 Catatan: Jam tangan tidak memiliki pemilih file. Di jam tangan, instal tema melalui tautan. **Dari sebuah sumber** hanya tersedia di ponsel.
 
@@ -146,20 +146,20 @@ Catatan: Jam tangan tidak memiliki pemilih file. Di jam tangan, instal tema mela
    - **Tentang tema ini**: menampilkan penulis, deskripsi, jumlah suara dan getaran, lisensi, dan situs web.
    - **Simpan sebagai file tema**: menyimpan tema sebagai file ZIP yang dapat Anda bagikan.
    - **Tetapkan versi**: menetapkan versi di `theme.json` tema, seperti `1.2`.
-   - **Unggah ke direktori SandFly**: mengunggah tema. Tema tanpa versi meminta versi lebih dulu. Tema dikenali dari namanya: akun pertama yang mengunggah sebuah nama menjadi pemiliknya, dan setiap unggahan memerlukan versi yang lebih tinggi. Tema dengan suara yang sama dengan tema yang sudah ada di direktori ditolak, walaupun namanya berbeda.
-   - **Hapus**: menghapus tema. Tidak tersedia untuk tema **SandFly**.
+   - **Unggah ke direktori Access Tech Screen Reader**: mengunggah tema. Tema tanpa versi meminta versi lebih dulu. Tema dikenali dari namanya: akun pertama yang mengunggah sebuah nama menjadi pemiliknya, dan setiap unggahan memerlukan versi yang lebih tinggi. Tema dengan suara yang sama dengan tema yang sudah ada di direktori ditolak, walaupun namanya berbeda.
+   - **Hapus**: menghapus tema. Tidak tersedia untuk tema **Access Tech Screen Reader**.
 
 Setelan dan suara tema yang tidak sedang digunakan dapat diubah dan didengarkan contohnya; tema yang sedang digunakan tetap digunakan. Menu tindakan setiap tema di daftar memiliki **Gunakan tema ini**, **Suara**, **Simpan sebagai file tema**, dan **Hapus**.
 
 #### Memperbarui tema suara {#sound-themes-updates}
 
-SandFly memeriksa versi baru tema yang diinstal dari direktori SandFly atau dari sebuah sumber sekali sehari. Sebuah tema lebih baru jika `version` di `theme.json`-nya lebih tinggi. Untuk memeriksa sekarang, buka **Tema suara** > **Periksa pembaruan**.
+Access Tech Screen Reader memeriksa versi baru tema yang diinstal dari direktori Access Tech Screen Reader atau dari sebuah sumber sekali sehari. Sebuah tema lebih baru jika `version` di `theme.json`-nya lebih tinggi. Untuk memeriksa sekarang, buka **Tema suara** > **Periksa pembaruan**.
 
-Jika **Perbarui tema suara secara otomatis** aktif, SandFly menginstal versi yang lebih baru tanpa bertanya. Tema yang sedang digunakan tetap digunakan, dengan setelan dari versi baru. Jika nonaktif, versi yang lebih baru dicantumkan di bawah **Pembaruan**; pilih salah satunya untuk membuka dialog instal. Tema yang diinstal dari file atau tautan tidak diperbarui.
+Jika **Perbarui tema suara secara otomatis** aktif, Access Tech Screen Reader menginstal versi yang lebih baru tanpa bertanya. Tema yang sedang digunakan tetap digunakan, dengan setelan dari versi baru. Jika nonaktif, versi yang lebih baru dicantumkan di bawah **Pembaruan**; pilih salah satunya untuk membuka dialog instal. Tema yang diinstal dari file atau tautan tidak diperbarui.
 
 #### Mengganti satu suara {#sound-themes-replace}
 
-Anda dapat mengganti suara mana pun dari sebuah tema dengan file suara lain. Untuk mengganti suara tanpa menginstal tema, gunakan tema **SandFly**.
+Anda dapat mengganti suara mana pun dari sebuah tema dengan file suara lain. Untuk mengganti suara tanpa menginstal tema, gunakan tema **Access Tech Screen Reader**.
 
 1. Buka **Suara dan getaran** > **Tema suara**.
 2. Pilih sebuah tema, lalu **Suara**.
@@ -170,9 +170,9 @@ Anda dapat mengganti suara mana pun dari sebuah tema dengan file suara lain. Unt
    - **Ganti folder**: membuka pemilih folder untuk memilih folder lain bagi **Pilih dari folder**. Ditampilkan setelah folder dipilih.
    - **Dengarkan**: memutar suara tersebut.
    - **Tanpa suara**: tidak memutar suara untuk peristiwa tersebut.
-   - **Gunakan suara SandFly**: kembali ke suara bawaan.
+   - **Gunakan suara Access Tech Screen Reader**: kembali ke suara bawaan.
 
-Ringkasan setiap suara menampilkan **Suara SandFly**, **Suara tema**, atau **Tanpa suara**. Tindakan yang sama tersedia di menu tindakan setiap suara, yaitu **Dengarkan**, **Setel ke tanpa suara**, **Gunakan suara SandFly**, dan **Pilih file suara**. **Gunakan suara SandFly untuk semua** menghapus semua suara tema dan memakai suara bawaan.
+Ringkasan setiap suara menampilkan **Suara Access Tech Screen Reader**, **Suara tema**, atau **Tanpa suara**. Tindakan yang sama tersedia di menu tindakan setiap suara, yaitu **Dengarkan**, **Setel ke tanpa suara**, **Gunakan suara Access Tech Screen Reader**, dan **Pilih file suara**. **Gunakan suara Access Tech Screen Reader untuk semua** menghapus semua suara tema dan memakai suara bawaan.
 
 Daftar suara ini juga memuat suara yang tidak ada di **Suara dan getaran satu per satu**: **Perubahan volume**, yang diputar pada setiap langkah perubahan volume saat **Umpan balik perubahan volume** disetel ke nada (lihat [](#buttons)), dan suara pengetikan keyboard braille, yang diputar saat **Suara pengetikan** aktif di setelan keyboard braille (lihat [](#braille)).
 
@@ -186,7 +186,7 @@ Daftar menampilkan subfolder terlebih dahulu, lalu file suara, masing-masing diu
 - Pilih sebuah file untuk menggunakannya sebagai suara tersebut.
 - Pilih sebuah subfolder untuk menampilkan isinya. **Folder induk** atau Kembali membawa Anda ke folder di atasnya.
 
-Jika folder dihapus atau SandFly tidak dapat lagi membacanya, pemilih folder akan terbuka kembali.
+Jika folder dihapus atau Access Tech Screen Reader tidak dapat lagi membacanya, pemilih folder akan terbuka kembali.
 
 #### Membuat tema suara {#sound-themes-create}
 
@@ -212,7 +212,7 @@ Untuk format file lengkap beserta seluruh nama suara dan getaran, lihat [Tema su
 
 ### Suara dan getaran kontrol {#sound-control-sounds}
 
-Saat suara kontrol aktif, memfokuskan sebuah kontrol akan memutar suara dan getaran sesuai jenis kontrolnya sebagai pengganti suara dan getaran fokus, dan SandFly tidak menyebutkan jenis kontrol tersebut, seperti "tombol". Tersedia suara untuk tombol, kotak centang (termasuk tombol beralih dan tombol pengalih), tombol pilihan, kolom teks, daftar tarik-turun, penggeser, gambar, jam, tab, item menu, dan item daftar, serta, di halaman web, tautan dan item hierarki.
+Saat suara kontrol aktif, memfokuskan sebuah kontrol akan memutar suara dan getaran sesuai jenis kontrolnya sebagai pengganti suara dan getaran fokus, dan Access Tech Screen Reader tidak menyebutkan jenis kontrol tersebut, seperti "tombol". Tersedia suara untuk tombol, kotak centang (termasuk tombol beralih dan tombol pengalih), tombol pilihan, kolom teks, daftar tarik-turun, penggeser, gambar, jam, tab, item menu, dan item daftar, serta, di halaman web, tautan dan item hierarki.
 
 Untuk mengaktifkan suara kontrol:
 
@@ -223,9 +223,9 @@ Setelan setiap tema:
 
 - **Suara dan getaran kontrol**: memutar suara dan getaran kontrol.
 - **Audio 3D**: kapan suara kontrol diputar sesuai posisi kontrol di layar. Lihat [](#sound-3d-audio).
-- **Tetap ucapkan jenis kontrol**: tetap mengucapkan jenis kontrol setelah suaranya diputar. Aktif secara default untuk tema **SandFly**, dan nonaktif untuk tema lain kecuali ditentukan oleh tema tersebut.
+- **Tetap ucapkan jenis kontrol**: tetap mengucapkan jenis kontrol setelah suaranya diputar. Aktif secara default untuk tema **Access Tech Screen Reader**, dan nonaktif untuk tema lain kecuali ditentukan oleh tema tersebut.
 
-Item yang bukan kontrol itu sendiri, seperti satu baris di Setelan, memutar suara dari kontrol pertama di dalamnya, seperti tombol beralihnya, atau suara sesuai jenis itemnya, seperti item daftar. Tombol keyboard di layar tetap menggunakan suara fokus. Getaran kontrol tetap bergetar meski **Respons suara** nonaktif, sehingga Anda dapat membedakan kontrol lewat getaran. Jenis kontrol yang suaranya dinonaktifkan di **Suara dan getaran satu per satu**, atau disetel tanpa suara oleh tema, akan memutar suara fokus dan SandFly tetap mengucapkan jenis kontrol tersebut.
+Item yang bukan kontrol itu sendiri, seperti satu baris di Setelan, memutar suara dari kontrol pertama di dalamnya, seperti tombol beralihnya, atau suara sesuai jenis itemnya, seperti item daftar. Tombol keyboard di layar tetap menggunakan suara fokus. Getaran kontrol tetap bergetar meski **Respons suara** nonaktif, sehingga Anda dapat membedakan kontrol lewat getaran. Jenis kontrol yang suaranya dinonaktifkan di **Suara dan getaran satu per satu**, atau disetel tanpa suara oleh tema, akan memutar suara fokus dan Access Tech Screen Reader tetap mengucapkan jenis kontrol tersebut.
 
 Setiap tema menyimpan setelan suara kontrolnya sendiri. Mengganti tema akan ikut mengganti setelan tersebut.
 
@@ -235,17 +235,17 @@ Suara kontrol diputar dari posisi kontrol di layar: dari sebelah kiri untuk kont
 
 **Audio 3D** memiliki pilihan berikut:
 
-- **Dengan headphone**: default. Audio 3D diputar saat audio SandFly dikirim ke headphone berkabel atau USB, headset atau headphone Bluetooth, atau alat bantu dengar. Di Android 13 dan lebih baru, SandFly memeriksa tujuan pemutaran audionya, sehingga speaker Bluetooth atau sistem mobil yang terhubung tetapi tidak memutar audio SandFly tidak dihitung. Di versi lebih lama, semua headphone yang terhubung dihitung.
+- **Dengan headphone**: default. Audio 3D diputar saat audio Access Tech Screen Reader dikirim ke headphone berkabel atau USB, headset atau headphone Bluetooth, atau alat bantu dengar. Di Android 13 dan lebih baru, Access Tech Screen Reader memeriksa tujuan pemutaran audionya, sehingga speaker Bluetooth atau sistem mobil yang terhubung tetapi tidak memutar audio Access Tech Screen Reader tidak dihitung. Di versi lebih lama, semua headphone yang terhubung dihitung.
 - **Selalu**: audio 3D juga diputar di speaker ponsel.
 - **Tidak pernah, hanya kiri dan kanan**: suara hanya berpindah antara kiri dan kanan.
 - **Dengan headphone, tanpa headphone di tengah**: audio 3D saat memakai headphone, seperti **Dengan headphone**. Di speaker ponsel dan output lainnya, suara diputar dari tengah, tanpa berpindah antara kiri dan kanan.
 
 ### Setelan output audio {#sound-audio-output}
 
-**Output audio** di setelan SandFly memiliki setelan berikut:
+**Output audio** di setelan Access Tech Screen Reader memiliki setelan berikut:
 
 - **Perangkat output audio**: tempat ucapan dan suara diputar. Lihat [](#sound-output-device).
-- **Speaker ponsel dengan perangkat ini**: perangkat output yang memindahkan audio SandFly ke speaker ponsel saat terhubung. Lihat [](#sound-speaker-devices).
+- **Speaker ponsel dengan perangkat ini**: perangkat output yang memindahkan audio Access Tech Screen Reader ke speaker ponsel saat terhubung. Lihat [](#sound-speaker-devices).
 - **Speaker saat jauh dari telinga**: mengalihkan panggilan antara lubang suara dan speaker. Lihat [](#sound-calls).
 - **Pertahankan ucapan di ponsel saat mentransmisikan layar**: lihat [](#sound-casting).
 - **Reset audio aksesibilitas setelah panggilan**: lihat [](#sound-calls).
@@ -255,7 +255,7 @@ Suara kontrol diputar dari posisi kontrol di layar: dari sebelah kiri untuk kont
 
 ### Memilih perangkat output audio {#sound-output-device}
 
-**Output audio** > **Perangkat output audio** menentukan tempat ucapan dan suara SandFly diputar:
+**Output audio** > **Perangkat output audio** menentukan tempat ucapan dan suara Access Tech Screen Reader diputar:
 
 - **Default sistem**: default. Android yang memilih outputnya.
 - **Speaker ponsel**: speaker ponsel, termasuk saat headphone Bluetooth atau berkabel sedang terhubung.
@@ -269,13 +269,13 @@ Kontrol pembacaan **Perangkat output audio** mengubah setelan ini dengan geser k
 
 ### Memutar di speaker ponsel dengan perangkat tertentu {#sound-speaker-devices}
 
-**Output audio** > **Speaker ponsel dengan perangkat ini** mencantumkan output Bluetooth, berkabel, dan USB yang sedang terhubung sekarang maupun yang pernah terhubung sebelumnya saat SandFly aktif. Saat perangkat yang Anda centang terhubung, SandFly memutar ucapan dan suara di speaker ponsel, apa pun pilihan pada **Perangkat output audio**. Misalnya, centang speaker Bluetooth agar ucapan tetap terdengar di ponsel sementara musik diputar di speaker, dan biarkan earbud tidak dicentang agar ucapan tetap masuk ke earbud.
+**Output audio** > **Speaker ponsel dengan perangkat ini** mencantumkan output Bluetooth, berkabel, dan USB yang sedang terhubung sekarang maupun yang pernah terhubung sebelumnya saat Access Tech Screen Reader aktif. Saat perangkat yang Anda centang terhubung, Access Tech Screen Reader memutar ucapan dan suara di speaker ponsel, apa pun pilihan pada **Perangkat output audio**. Misalnya, centang speaker Bluetooth agar ucapan tetap terdengar di ponsel sementara musik diputar di speaker, dan biarkan earbud tidak dicentang agar ucapan tetap masuk ke earbud.
 
 Perangkat dicantumkan berdasarkan namanya, sehingga dua perangkat dengan nama yang sama menjadi satu pilihan. Sebelum ada perangkat yang terhubung, setelan menampilkan "Belum ada perangkat Bluetooth atau kabel yang terhubung".
 
 ### Memilih volume untuk ucapan {#sound-speech-volume}
 
-**Output audio** > **Kontrol volume untuk ucapan** mengatur volume yang digunakan oleh ucapan dan suara SandFly:
+**Output audio** > **Kontrol volume untuk ucapan** mengatur volume yang digunakan oleh ucapan dan suara Access Tech Screen Reader:
 
 - **Volume aksesibilitas**: default.
 - **Volume media**.
@@ -288,13 +288,13 @@ Saat ucapan tidak menggunakan volume aksesibilitas, Android memutar suara aksesi
 
 Kontrol pembacaan **Volume ucapan** beralih di antara volume-volume ini, dan kontrol pembacaan **Volume aksesibilitas** mengubah volume aksesibilitas. Lihat [](#sound-reading-controls).
 
-### Mengecilkan audio lain saat SandFly berbicara {#sound-ducking}
+### Mengecilkan audio lain saat Access Tech Screen Reader berbicara {#sound-ducking}
 
-**Output audio** > **Pengecilan volume audio** mengecilkan volume audio lain, seperti musik, saat SandFly berbicara. Setelan ini aktif secara default. Kontrol pembacaan **Pengecilan volume audio** dan perintah **Pengecilan volume audio**, di grup perintah **Ucapan**, mengaktifkan dan menonaktifkannya.
+**Output audio** > **Pengecilan volume audio** mengecilkan volume audio lain, seperti musik, saat Access Tech Screen Reader berbicara. Setelan ini aktif secara default. Kontrol pembacaan **Pengecilan volume audio** dan perintah **Pengecilan volume audio**, di grup perintah **Ucapan**, mengaktifkan dan menonaktifkannya.
 
 ### Audio latensi rendah {#sound-low-latency}
 
-**Output audio** > **Audio latensi rendah** memutar suara dan ucapan SandFly melalui jalur audio tercepat di perangkat sehingga mulai terdengar lebih cepat. Setelan ini aktif secara default di ponsel dan tablet, serta nonaktif secara default di jam tangan. Jika ucapan atau suara terputus-putus atau terdengar tidak normal, nonaktifkan setelan ini.
+**Output audio** > **Audio latensi rendah** memutar suara dan ucapan Access Tech Screen Reader melalui jalur audio tercepat di perangkat sehingga mulai terdengar lebih cepat. Setelan ini aktif secara default di ponsel dan tablet, serta nonaktif secara default di jam tangan. Jika ucapan atau suara terputus-putus atau terdengar tidak normal, nonaktifkan setelan ini.
 
 - Ucapan menggunakan jalur cepat di Android 11 dan lebih baru. Di versi lebih lama, hanya suara yang menggunakannya.
 - Ucapan diputar dengan cara biasa selama panggilan, sesaat setelah panggilan dimulai atau berakhir, saat aplikasi merekam dengan mikrofon, serta pada mesin ucapan yang memutar audionya sendiri.
@@ -302,22 +302,22 @@ Kontrol pembacaan **Volume ucapan** beralih di antara volume-volume ini, dan kon
 
 ### Mempertahankan ucapan di ponsel saat mentransmisikan layar {#sound-casting}
 
-**Output audio** > **Pertahankan ucapan di ponsel saat mentransmisikan layar** mencegah transmisi layar dan pencerminan layar mengirim ucapan serta suara SandFly ke TV atau speaker. Rekaman layar pun tidak menyertakan audio SandFly. Setelan ini nonaktif secara default. Memerlukan Android 10 atau lebih baru.
+**Output audio** > **Pertahankan ucapan di ponsel saat mentransmisikan layar** mencegah transmisi layar dan pencerminan layar mengirim ucapan serta suara Access Tech Screen Reader ke TV atau speaker. Rekaman layar pun tidak menyertakan audio Access Tech Screen Reader. Setelan ini nonaktif secara default. Memerlukan Android 10 atau lebih baru.
 
 ### Panggilan {#sound-calls}
 
 **Output audio** memiliki dua setelan untuk panggilan.
 
-**Speaker saat jauh dari telinga** mengalihkan panggilan ke speaker saat Anda menjauhkan ponsel dari telinga, dan kembali ke lubang suara saat Anda mendekatkannya lagi ke telinga. Setelan ini nonaktif secara default dan memerlukan Android 12 atau lebih baru. Fitur ini hanya bekerja saat SandFly aktif dan tidak dijeda, dan hanya memindahkan panggilan antara lubang suara dan speaker: headset Bluetooth dan berkabel tetap digunakan. Panggilan yang dimulai saat ponsel jauh dari telinga langsung dialihkan ke speaker.
+**Speaker saat jauh dari telinga** mengalihkan panggilan ke speaker saat Anda menjauhkan ponsel dari telinga, dan kembali ke lubang suara saat Anda mendekatkannya lagi ke telinga. Setelan ini nonaktif secara default dan memerlukan Android 12 atau lebih baru. Fitur ini hanya bekerja saat Access Tech Screen Reader aktif dan tidak dijeda, dan hanya memindahkan panggilan antara lubang suara dan speaker: headset Bluetooth dan berkabel tetap digunakan. Panggilan yang dimulai saat ponsel jauh dari telinga langsung dialihkan ke speaker.
 
 Setelan ini memerlukan izin yang tidak diberikan Android kepada pembaca layar. Hingga izin diberikan, ringkasannya menampilkan perintah untuk memberikannya. Untuk memberikan izin, lakukan salah satu langkah berikut:
 
-- Saat Shizuku berjalan, aktifkan setelan ini. SandFly memberikan izin melalui Shizuku. Lihat [](#updates).
+- Saat Shizuku berjalan, aktifkan setelan ini. Access Tech Screen Reader memberikan izin melalui Shizuku. Lihat [](#updates).
 - Jalankan perintah tersebut dengan adb. Untuk menyalin perintah, buka menu tindakan pada setelan ini lalu pilih **Salin perintah**. Setelah itu kembali ke **Output audio**. Tanpa Shizuku, tombol beralih tidak tersedia hingga izin diberikan.
 
-SandFly menggunakan sensor kedekatan untuk mendeteksi ponsel di dekat telinga Anda.
+Access Tech Screen Reader menggunakan sensor kedekatan untuk mendeteksi ponsel di dekat telinga Anda.
 
-**Reset audio aksesibilitas setelah panggilan** mengembalikan audio SandFly dari lubang suara saat Android membiarkan audio aksesibilitas tertinggal di lubang suara setelah panggilan berakhir, seperti panggilan di aplikasi perpesanan. Setelan ini nonaktif secara default, memerlukan Android 13 atau lebih baru, dan dijalankan melalui Shizuku atau root. Mengaktifkannya akan meminta Shizuku mengizinkan SandFly. Tanpa Shizuku, ringkasannya menampilkan perintah adb untuk menyetel ulang audio satu kali. Untuk menyalinnya, buka menu tindakan pada setelan ini, lalu pilih **Salin perintah**.
+**Reset audio aksesibilitas setelah panggilan** mengembalikan audio Access Tech Screen Reader dari lubang suara saat Android membiarkan audio aksesibilitas tertinggal di lubang suara setelah panggilan berakhir, seperti panggilan di aplikasi perpesanan. Setelan ini nonaktif secara default, memerlukan Android 13 atau lebih baru, dan dijalankan melalui Shizuku atau root. Mengaktifkannya akan meminta Shizuku mengizinkan Access Tech Screen Reader. Tanpa Shizuku, ringkasannya menampilkan perintah adb untuk menyetel ulang audio satu kali. Untuk menyalinnya, buka menu tindakan pada setelan ini, lalu pilih **Salin perintah**.
 
 ### Kontrol pembacaan untuk suara dan volume {#sound-reading-controls}
 

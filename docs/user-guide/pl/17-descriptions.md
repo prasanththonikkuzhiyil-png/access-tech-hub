@@ -1,6 +1,6 @@
 ## Opisy obrazów i ekranu {#descriptions}
 
-SandFly może opisać obraz, na którym jest fokus, cały ekran albo widok z tylnego aparatu. Może też odpowiadać na pytania o to, co jest na obrazie. Masz do wyboru trzy źródła opisów.
+Access Tech Screen Reader może opisać obraz, na którym jest fokus, cały ekran albo widok z tylnego aparatu. Może też odpowiadać na pytania o to, co jest na obrazie. Masz do wyboru trzy źródła opisów.
 
 - Usługa AI, taka jak Gemini, Claude lub OpenAI, z własnym kluczem API. Zobacz [](#descriptions-ai-services).
 - SandFly Pro, bez własnego klucza API. Zobacz [](#pro).
@@ -16,7 +16,7 @@ Na ekranie **Opisy obrazów i ekranu** możesz włączyć szczegółowe opisy i 
 2. Otwórz **Opisy obrazów i ekranu** i włącz **Szczegółowe opisy obrazów**.
 3. Przeczytaj informację o tym, jakie dane i do kogo trafią. Wybierz **Włącz**.
 
-Jeśli użyjesz **Opisz obraz** przy wyłączonej opcji **Szczegółowe opisy obrazów**, pojawi się okno **Włączyć szczegółowe opisy obrazów?**. Wybierz **Włącz**, żeby włączyć ustawienie i opisać obraz. Jeśli wybierzesz **Nie, dziękuję**, SandFly odczyta tylko rozpoznany tekst, a ustawienie pozostanie wyłączone.
+Jeśli użyjesz **Opisz obraz** przy wyłączonej opcji **Szczegółowe opisy obrazów**, pojawi się okno **Włączyć szczegółowe opisy obrazów?**. Wybierz **Włącz**, żeby włączyć ustawienie i opisać obraz. Jeśli wybierzesz **Nie, dziękuję**, Access Tech Screen Reader odczyta tylko rozpoznany tekst, a ustawienie pozostanie wyłączone.
 
 Przy pierwszym użyciu **Opisz ekran** pojawi się okno **Opis ekranu** z informacją o przesyłaniu zrzutu. Wybierz **Włącz**, żeby uzyskać opis.
 
@@ -29,7 +29,7 @@ Przy pierwszym użyciu **Opisz ekran** pojawi się okno **Opis ekranu** z inform
 
 ### Rozpoznawanie tekstu cyrylicą {#descriptions-text-models}
 
-Rozpoznawanie tekstu odczytuje tekst zapisany cyrylicą za pomocą modelu dla danego języka, który najpierw trzeba pobrać. SandFly używa modelu języka mowy lub pierwszego języka telefonu zapisywanego cyrylicą. Bez modelu odczytywane są tylko litery łacińskie, a SandFly jednorazowo informuje, że model nie jest pobrany.
+Rozpoznawanie tekstu odczytuje tekst zapisany cyrylicą za pomocą modelu dla danego języka, który najpierw trzeba pobrać. Access Tech Screen Reader używa modelu języka mowy lub pierwszego języka telefonu zapisywanego cyrylicą. Bez modelu odczytywane są tylko litery łacińskie, a Access Tech Screen Reader jednorazowo informuje, że model nie jest pobrany.
 
 1. Otwórz **Opisy obrazów i ekranu** > **Rozpoznawanie tekstu cyrylicą**.
 2. Wybierz język. Model o rozmiarze kilku megabajtów zostanie pobrany, za pierwszym razem razem z modelem liter łacińskich, aby odczytywać tekst w obu alfabetach. Przy komórkowej transmisji danych najpierw otwiera się okno potwierdzenia.
@@ -39,17 +39,17 @@ Aby zatrzymać pobieranie, ponownie wybierz język. Aby usunąć model, wybierz 
 ### Opisz obraz {#descriptions-describe-image}
 
 1. Przenieś fokus na obraz.
-2. Wybierz **Opisz obraz** w menu SandFly lub użyj przypisanego gestu albo klawisza. Zobacz [](#descriptions-commands).
+2. Wybierz **Opisz obraz** w menu Access Tech Screen Reader lub użyj przypisanego gestu albo klawisza. Zobacz [](#descriptions-commands).
 
 W oknie **Opis obrazu** znajdziesz opis i tekst rozpoznany na obrazie. Możesz skopiować opis, ocenić go lub zadać pytanie. Zobacz [](#descriptions-questions).
 
-Jeśli szczegółowy opis jest niedostępny, SandFly odczyta sam tekst z obrazu i poda powód. Na przykład może odczytać „Nie można uzyskać bardziej szczegółowego opisu obrazu” i wyjaśnienie albo poinformować, że opis wymaga połączenia z internetem.
+Jeśli szczegółowy opis jest niedostępny, Access Tech Screen Reader odczyta sam tekst z obrazu i poda powód. Na przykład może odczytać „Nie można uzyskać bardziej szczegółowego opisu obrazu” i wyjaśnienie albo poinformować, że opis wymaga połączenia z internetem.
 
 Żeby usłyszeć opis bez otwierania okna, uruchom **Odczytaj opis obrazu**.
 
 ### Opisz ekran {#descriptions-describe-screen}
 
-Uruchom **Opisz ekran**. SandFly zrobi zrzut, prześle go razem z elementami ekranu i otworzy okno **Opis ekranu**. W tym samym oknie możesz zadać pytania o ekran. Zobacz [](#descriptions-questions).
+Uruchom **Opisz ekran**. Access Tech Screen Reader zrobi zrzut, prześle go razem z elementami ekranu i otworzy okno **Opis ekranu**. W tym samym oknie możesz zadać pytania o ekran. Zobacz [](#descriptions-questions).
 
 Żeby usłyszeć wynik bez otwierania okna, użyj **Odczytaj opis ekranu**.
 
@@ -59,7 +59,7 @@ Uruchom **Opisz ekran**. SandFly zrobi zrzut, prześle go razem z elementami ekr
 
 Pytania trafiają do tej samej usługi AI albo do tego samego modelu co opis. W oknie **Opis obrazu** lub **Opis ekranu** są dwie możliwości.
 
-- **Zapytaj głosem** nagrywa pytanie przy użyciu mechanizmu rozpoznawania mowy wybranego w **Pisanie** > **Dyktowanie**. SandFly wyśle pytanie, a następnie odczyta odpowiedź. Żeby zakończyć nagrywanie, wybierz **Przestań słuchać**. Zobacz [](#typing).
+- **Zapytaj głosem** nagrywa pytanie przy użyciu mechanizmu rozpoznawania mowy wybranego w **Pisanie** > **Dyktowanie**. Access Tech Screen Reader wyśle pytanie, a następnie odczyta odpowiedź. Żeby zakończyć nagrywanie, wybierz **Przestań słuchać**. Zobacz [](#typing).
 - **Wpisz pytanie** otwiera pole tekstowe. Wpisz pytanie i wybierz **Zapytaj**.
 
 Odpowiedzi zostają w oknie. Możesz zadawać kolejne pytania o ten sam obraz lub ekran.
@@ -67,14 +67,14 @@ Odpowiedzi zostają w oknie. Możesz zadawać kolejne pytania o ten sam obraz lu
 Możesz też od razu użyć polecenia **Zapytaj o obraz** lub **Zapytaj o ekran**.
 
 1. Jeśli pytasz o obraz, przenieś na niego fokus.
-2. Uruchom odpowiednie polecenie. SandFly zrobi zrzut obrazu lub ekranu i zacznie nagrywanie.
+2. Uruchom odpowiednie polecenie. Access Tech Screen Reader zrobi zrzut obrazu lub ekranu i zacznie nagrywanie.
 3. Wypowiedz pytanie. Nagrywanie zakończy się po przerwie w mówieniu lub przy ponownym użyciu polecenia.
 
-SandFly wyśle pytanie i odczyta odpowiedź. Gdy nagrywania nie da się rozpocząć, otworzy się pole tekstowe. Wpisz pytanie i wybierz **Zapytaj**. Jeśli jeszcze nie wyraziłeś zgody na przesyłanie zrzutów do usługi AI, polecenie otworzy odpowiednio **Opisz obraz** lub **Opisz ekran**, gdzie znajdziesz okno zgody.
+Access Tech Screen Reader wyśle pytanie i odczyta odpowiedź. Gdy nagrywania nie da się rozpocząć, otworzy się pole tekstowe. Wpisz pytanie i wybierz **Zapytaj**. Jeśli jeszcze nie wyraziłeś zgody na przesyłanie zrzutów do usługi AI, polecenie otworzy odpowiednio **Opisz obraz** lub **Opisz ekran**, gdzie znajdziesz okno zgody.
 
 ### Polecenia dotyczące opisów {#descriptions-commands}
 
-W ustawieniach **Polecenia** otwórz kategorię **Opisy obrazów i ekranu**. Możesz tam przypisać polecenia do gestów i klawiszy lub dodać je do menu SandFly. Zobacz [](#commands).
+W ustawieniach **Polecenia** otwórz kategorię **Opisy obrazów i ekranu**. Możesz tam przypisać polecenia do gestów i klawiszy lub dodać je do menu Access Tech Screen Reader. Zobacz [](#commands).
 
 - **Zrób zdjęcie i opisz** robi zdjęcie tylnym aparatem i je opisuje. Zobacz [](#descriptions-take-picture).
 - **Opisz obraz** wyświetla opis obrazu, na którym jest fokus. **Odczytaj opis obrazu** czyta go na głos, a **Zapytaj o obraz** odpowiada na wypowiedziane pytanie.
@@ -96,13 +96,13 @@ Opcja **Czynności AI** pozwala wybrać polecenie bez otwierania menu. Wymaga An
 2. Przesuń palcem w górę lub w dół, żeby wybrać czynność.
 3. Stuknij dwa razy, żeby ją wykonać.
 
-Dwukrotne stuknięcie uruchamia ostatnio odczytaną czynność, dopóki fokus pozostaje na tym samym elemencie. W **Sterowanie czytaniem** > **Uwzględniane czynności AI** możesz wybrać, co znajdzie się na liście. Domyślnie włączone są wszystkie czynności. SandFly pomija te, które są w danej chwili niedostępne. Zobacz [](#commands).
+Dwukrotne stuknięcie uruchamia ostatnio odczytaną czynność, dopóki fokus pozostaje na tym samym elemencie. W **Sterowanie czytaniem** > **Uwzględniane czynności AI** możesz wybrać, co znajdzie się na liście. Domyślnie włączone są wszystkie czynności. Access Tech Screen Reader pomija te, które są w danej chwili niedostępne. Zobacz [](#commands).
 
 ### Zrób zdjęcie z opisem {#descriptions-take-picture}
 
 **Zrób zdjęcie i opisz** robi jedno zdjęcie tylnym aparatem i opisuje je tak samo jak **Opisz obraz**. W oknie opisu możesz też zadawać pytania o zdjęcie. Polecenie jest dostępne na urządzeniach z aparatem.
 
-1. Uruchom **Zrób zdjęcie i opisz**. Usłyszysz „Trzymaj telefon nieruchomo”, po czym SandFly zrobi zdjęcie.
+1. Uruchom **Zrób zdjęcie i opisz**. Usłyszysz „Trzymaj telefon nieruchomo”, po czym Access Tech Screen Reader zrobi zdjęcie.
 2. Przeczytaj opis. Jeśli potrzebujesz szczegółów, zadaj pytanie o zdjęcie.
 3. Żeby zrobić następne zdjęcie, wybierz **Zrób kolejne zdjęcie**.
 
@@ -122,9 +122,9 @@ Na głównym ekranie ustawień otwórz **Usługi AI**. Tu wybierasz źródło op
 1. Otwórz **Usługi AI** i ustawienia usługi, na przykład **Ustawienia Claude**.
 2. W przypadku **Inna usługa** wybierz **Adres**. Wpisz adres zaczynający się od `https://`. Usługa musi udostępniać interfejs czatu zgodny z OpenAI i przyjmować obrazy.
 3. Otwórz pozycję klucza API, na przykład **Klucz API Claude**. Jeśli dostawca udostępnia stronę tworzenia klucza, przejdziesz do niej przyciskiem **Uzyskaj klucz**. Wklej klucz i wybierz **Zapisz**.
-4. Otwórz pozycję modelu, na przykład **Model Claude**. SandFly pobierze listę modeli dostępnych dla Twojego klucza. Wybierz model z listy lub użyj **Wprowadź nazwę modelu** i wpisz ją ręcznie. Jeśli pobranie listy się nie powiedzie, SandFly poda przyczynę i otworzy pole nazwy.
+4. Otwórz pozycję modelu, na przykład **Model Claude**. Access Tech Screen Reader pobierze listę modeli dostępnych dla Twojego klucza. Wybierz model z listy lub użyj **Wprowadź nazwę modelu** i wpisz ją ręcznie. Jeśli pobranie listy się nie powiedzie, Access Tech Screen Reader poda przyczynę i otworzy pole nazwy.
 
-Usługa jest gotowa, gdy ma adres, klucz API i model. Jeżeli nie używasz innej usługi, SandFly od razu zacznie korzystać z nowo skonfigurowanej. Żeby usunąć klucz, wyczyść jego pole i wybierz **Zapisz**. Gdy używana usługa straci klucz lub model, SandFly przejdzie na następną skonfigurowaną usługę albo wybierze **Brak**.
+Usługa jest gotowa, gdy ma adres, klucz API i model. Jeżeli nie używasz innej usługi, Access Tech Screen Reader od razu zacznie korzystać z nowo skonfigurowanej. Żeby usunąć klucz, wyczyść jego pole i wybierz **Zapisz**. Gdy używana usługa straci klucz lub model, Access Tech Screen Reader przejdzie na następną skonfigurowaną usługę albo wybierze **Brak**.
 
 Klucze API pozostają w telefonie. Eksport ustawień ich nie obejmuje. Zobacz [](#profiles).
 
@@ -140,13 +140,13 @@ Jeśli żadna usługa nie jest skonfigurowana, pojawi się komunikat „Nie skon
 W **Ustawienia Gemini** są dwie pozycje.
 
 - **Klucz API Gemini** to klucz z Google AI Studio. Przycisk **Uzyskaj klucz** otwiera stronę, na której możesz go utworzyć.
-- W ustawieniu **Model Gemini** domyślna opcja **Automatyczny** używa Gemini Flash. Gdy Flash jest zajęty, SandFly przechodzi na Flash-Lite. Możesz też wybrać inny model z listy dostępnej dla Twojego klucza. Gdy wybrany model jest zajęty lub zbyt długo nie odpowiada, SandFly używa Flash-Lite.
+- W ustawieniu **Model Gemini** domyślna opcja **Automatyczny** używa Gemini Flash. Gdy Flash jest zajęty, Access Tech Screen Reader przechodzi na Flash-Lite. Możesz też wybrać inny model z listy dostępnej dla Twojego klucza. Gdy wybrany model jest zajęty lub zbyt długo nie odpowiada, Access Tech Screen Reader używa Flash-Lite.
 
 W bezpłatnym wariancie Gemini API Google może zachowywać otrzymane materiały i wykorzystywać je do ulepszania swoich produktów.
 
 #### Dane przekazywane do usługi {#descriptions-privacy}
 
-Wybrana usługa otrzymuje obrazy, zrzuty oraz pytania, które jej przekazujesz. Przed pierwszą wysyłką SandFly pokazuje adres usługi. Obowiązują zasady prywatności danego dostawcy. Z włączoną opcją **Używaj AI na urządzeniu** opisy nie wychodzą z telefonu.
+Wybrana usługa otrzymuje obrazy, zrzuty oraz pytania, które jej przekazujesz. Przed pierwszą wysyłką Access Tech Screen Reader pokazuje adres usługi. Obowiązują zasady prywatności danego dostawcy. Z włączoną opcją **Używaj AI na urządzeniu** opisy nie wychodzą z telefonu.
 
 ### AI działające na urządzeniu {#descriptions-on-device}
 
@@ -163,9 +163,9 @@ Po włączeniu **Używaj AI na urządzeniu** model obsługuje opisy obrazów i e
 
 Zalecany model to Gemma 4 E2B. Jeśli telefon ma wystarczająco dużo pamięci, jest to wybór domyślny. Na innych telefonach domyślny jest największy model, który się mieści. Modele eksperymentalne mogą działać gorzej.
 
-Podczas pobierania pozycja pokazuje postęp i pozostały czas. SandFly odczytuje postęp po każdej ćwiartce, a na końcu mówi „Model pobrany”. Postęp znajdziesz też w powiadomieniu. Wybierz pozycję pobierania, żeby je zatrzymać. Jeśli rozpoczniesz ponownie, pobieranie ruszy od tego samego miejsca. SandFly sprawdzi plik i usunie go, jeśli nie odpowiada wybranemu modelowi.
+Podczas pobierania pozycja pokazuje postęp i pozostały czas. Access Tech Screen Reader odczytuje postęp po każdej ćwiartce, a na końcu mówi „Model pobrany”. Postęp znajdziesz też w powiadomieniu. Wybierz pozycję pobierania, żeby je zatrzymać. Jeśli rozpoczniesz ponownie, pobieranie ruszy od tego samego miejsca. Access Tech Screen Reader sprawdzi plik i usunie go, jeśli nie odpowiada wybranemu modelowi.
 
-Jeśli samodzielnie pobrałeś model Gemma 4, wybierz **Użyj pliku modelu z pamięci urządzenia** i wskaż plik `.litertlm`. SandFly odczyta „Model zainstalowany” albo poinformuje, że plik jest nieobsługiwany.
+Jeśli samodzielnie pobrałeś model Gemma 4, wybierz **Użyj pliku modelu z pamięci urządzenia** i wskaż plik `.litertlm`. Access Tech Screen Reader odczyta „Model zainstalowany” albo poinformuje, że plik jest nieobsługiwany.
 
 #### Ustawienia modelu na urządzeniu {#descriptions-on-device-settings}
 
@@ -176,13 +176,13 @@ Jeśli samodzielnie pobrałeś model Gemma 4, wybierz **Użyj pliku modelu z pam
 - **Użyj pliku modelu z pamięci urządzenia** instaluje model ze wskazanego pliku.
 - **Limit czasu oczekiwania na odpowiedź** pozwala ustawić od 1 do 10 minut. Domyślnie są to 3 minuty. **Opisz ekran** potrzebuje więcej czasu niż **Opisz obraz**.
 - **Krótsze opisy ekranu** ogranicza zakres odpowiedzi polecenia **Opisz ekran**, dzięki czemu wynik pojawia się wcześniej. Opcja jest domyślnie wyłączona.
-- W **Procesor** możesz wybrać **CPU**, **GPU** lub **NPU**. Ta pozycja pojawia się tylko na telefonie, na którym model może działać na GPU lub NPU. Po wybraniu **NPU** SandFly używa modelu przygotowanego dla danego układu. Ustawienia **Model** nie można wtedy zmienić.
+- W **Procesor** możesz wybrać **CPU**, **GPU** lub **NPU**. Ta pozycja pojawia się tylko na telefonie, na którym model może działać na GPU lub NPU. Po wybraniu **NPU** Access Tech Screen Reader używa modelu przygotowanego dla danego układu. Ustawienia **Model** nie można wtedy zmienić.
 
-Podczas ładowania i działania modelu SandFly odtwarza powtarzające się dźwięki. Możesz je wyłączyć w **Dźwięk i wibracje** > **Poszczególne dźwięki i wibracje**. Zobacz [](#sound).
+Podczas ładowania i działania modelu Access Tech Screen Reader odtwarza powtarzające się dźwięki. Możesz je wyłączyć w **Dźwięk i wibracje** > **Poszczególne dźwięki i wibracje**. Zobacz [](#sound).
 
 #### Pamięć modelu {#descriptions-on-device-memory}
 
-Model startuje przy pierwszym żądaniu i działa w osobnym procesie. Jeśli brakuje wolnej pamięci lub Android zatrzyma model z jej braku, SandFly poda przyczynę. Zamknij część aplikacji albo wybierz mniejszy model.
+Model startuje przy pierwszym żądaniu i działa w osobnym procesie. Jeśli brakuje wolnej pamięci lub Android zatrzyma model z jej braku, Access Tech Screen Reader poda przyczynę. Zamknij część aplikacji albo wybierz mniejszy model.
 
 Opcja **Ignoruj limity pamięci RAM dla AI na urządzeniu** w **Ustawienia programisty** pokazuje wszystkie modele i pozwala uruchomić pobrany model bez sprawdzania wolnego miejsca w RAM.
 
@@ -190,7 +190,7 @@ Opcja **Ignoruj limity pamięci RAM dla AI na urządzeniu** w **Ustawienia progr
 
 Te ustawienia znajdziesz w **Usługi AI** oraz w **Pisanie** > **Dyktowanie**. Obejmują lokalne modele AI i modele rozpoznawania mowy do dyktowania.
 
-- **Utrzymuj modele rozpoznawania w pamięci** określa, jak długo modele pozostają w pamięci po użyciu. Możesz wybrać domyślne **Zwolnij po użyciu**, **5 minut**, **15 minut**, **30 minut** lub **Do zatrzymania SandFly**. Lokalny model AI pozostaje w pamięci przez co najmniej 2 minuty po każdym żądaniu. Jeśli wybierzesz **Do zatrzymania SandFly**, model AI ładuje się już przy uruchomieniu SandFly.
+- **Utrzymuj modele rozpoznawania w pamięci** określa, jak długo modele pozostają w pamięci po użyciu. Możesz wybrać domyślne **Zwolnij po użyciu**, **5 minut**, **15 minut**, **30 minut** lub **Do zatrzymania Access Tech Screen Reader**. Lokalny model AI pozostaje w pamięci przez co najmniej 2 minuty po każdym żądaniu. Jeśli wybierzesz **Do zatrzymania Access Tech Screen Reader**, model AI ładuje się już przy uruchomieniu Access Tech Screen Reader.
 - W **Serwer pobierania modeli** wybierz domyślne **Hugging Face** lub **hf-mirror.com**, jeśli Hugging Face jest niedostępne.
 
 ### Rozpoznawanie na żywo {#descriptions-live-recognition}
@@ -200,13 +200,13 @@ Ekran **Rozpoznawanie na żywo** opisuje to, co widzi tylny aparat. Otwórz **Op
 Każdy tryb możesz włączyć lub wyłączyć osobnym polem wyboru.
 
 - **Sceny** opisują to, co widzi aparat.
-- **Tekst** odczytuje napisy widoczne w kadrze. SandFly rozpoznaje tekst na telefonie.
+- **Tekst** odczytuje napisy widoczne w kadrze. Access Tech Screen Reader rozpoznaje tekst na telefonie.
 - **Wskaż i czytaj** odczytuje tekst wskazany palcem w kadrze. Wybierz domyślne **Odczytuj tekst nad czubkiem palca** lub **Odczytuj tekst pod czubkiem palca**.
 - **Wykrywanie osób** opisuje osoby widoczne w kadrze.
 - **Wykrywanie drzwi** opisuje drzwi widoczne w kadrze.
-- **Wykrywanie kolorów** podaje kolory w środku kadru, np. „Ciemnoniebieski”, „Jasnoszary” lub „Czerwony i biały”, albo odczytuje „Mieszane kolory”, gdy żaden kolor nie zajmuje wystarczającej części kadru. Kolor jest odczytywany, gdy się zmieni i utrzyma przez około pół sekundy. Jasność i ciemność zależą od oświetlenia i automatycznej ekspozycji aparatu. SandFly rozpoznaje kolory na telefonie.
+- **Wykrywanie kolorów** podaje kolory w środku kadru, np. „Ciemnoniebieski”, „Jasnoszary” lub „Czerwony i biały”, albo odczytuje „Mieszane kolory”, gdy żaden kolor nie zajmuje wystarczającej części kadru. Kolor jest odczytywany, gdy się zmieni i utrzyma przez około pół sekundy. Jasność i ciemność zależą od oświetlenia i automatycznej ekspozycji aparatu. Access Tech Screen Reader rozpoznaje kolory na telefonie.
 - **Poziom światła** odczytuje poziom z czujnika, od **Ciemno** przez **Słabe światło**, **Normalne światło** i **Jasne światło** po **Bardzo jasne światło**. Ten tryb nie używa aparatu.
-- **Sygnalizuj poziom światła dźwiękiem** odtwarza ciągły dźwięk, którego wysokość rośnie z jasnością obrazu z tylnego aparatu, od 200 Hz w ciemności do 1600 Hz w pełnym słońcu. Dźwięk ma głośność dźwięków SandFly i cichnie po wyłączeniu trybu lub opuszczeniu ekranu.
+- **Sygnalizuj poziom światła dźwiękiem** odtwarza ciągły dźwięk, którego wysokość rośnie z jasnością obrazu z tylnego aparatu, od 200 Hz w ciemności do 1600 Hz w pełnym słońcu. Dźwięk ma głośność dźwięków Access Tech Screen Reader i cichnie po wyłączeniu trybu lub opuszczeniu ekranu.
 
 W wierszu stanu zobaczysz **Aparat włączony** lub **Aparat wyłączony**. Gdy po raz pierwszy uruchomisz tryb korzystający z aparatu, pojawi się systemowa prośba o uprawnienie.
 
@@ -223,7 +223,7 @@ Gdy ekran rozpoznawania jest otwarty, możesz wykonać dwa gesty.
 - Stuknij dwoma palcami, żeby przerwać mowę i odczytać następny wynik.
 - [Przesuń szybko dwa palce tam i z powrotem](#gestures-scrub-pinch-spread), żeby wyłączyć wszystkie tryby i zamknąć ekran.
 
-SandFly odczytuje wyniki własnym głosem, również podczas odtwarzania innego dźwięku. Rozpoznawanie nie używa mikrofonu. Aparat wyłączy się po opuszczeniu ekranu, zablokowaniu telefonu, wstrzymaniu SandFly lub wyłączeniu wszystkich trybów.
+Access Tech Screen Reader odczytuje wyniki własnym głosem, również podczas odtwarzania innego dźwięku. Rozpoznawanie nie używa mikrofonu. Aparat wyłączy się po opuszczeniu ekranu, zablokowaniu telefonu, wstrzymaniu Access Tech Screen Reader lub wyłączeniu wszystkich trybów.
 
 #### Skąd pochodzą opisy z aparatu {#descriptions-live-recognition-ai}
 
@@ -231,13 +231,13 @@ SandFly odczytuje wyniki własnym głosem, również podczas odtwarzania innego 
 
 - Przy włączonej opcji **Używaj AI na urządzeniu** kadry przetwarza model w telefonie. Dane nie opuszczają telefonu.
 - W pozostałych przypadkach bieżąca usługa AI, na przykład SandFly Pro lub Claude, otrzymuje obraz z aparatu co kilka sekund.
-- Jeśli wybraną usługą jest Gemini, obrazy trafiają co kilka sekund do Gemini Live API. SandFly odczytuje otrzymany tekst.
+- Jeśli wybraną usługą jest Gemini, obrazy trafiają co kilka sekund do Gemini Live API. Access Tech Screen Reader odczytuje otrzymany tekst.
 
-Przed wysłaniem pierwszego obrazu pojawi się okno **Wysyłać obrazy z aparatu do Gemini?**. Przy innej usłudze okno pokaże jej adres, na przykład api.anthropic.com. Żeby wyrazić zgodę, wybierz **Wysyłaj obrazy**. Jeśli usługa odrzuci klucz API, skończy się limit lub błędy się powtarzają, tryby korzystające z AI zostaną wyłączone. SandFly poinformuje o tym głosem.
+Przed wysłaniem pierwszego obrazu pojawi się okno **Wysyłać obrazy z aparatu do Gemini?**. Przy innej usłudze okno pokaże jej adres, na przykład api.anthropic.com. Żeby wyrazić zgodę, wybierz **Wysyłaj obrazy**. Jeśli usługa odrzuci klucz API, skończy się limit lub błędy się powtarzają, tryby korzystające z AI zostaną wyłączone. Access Tech Screen Reader poinformuje o tym głosem.
 
 ### Komunikaty o błędach {#descriptions-errors}
 
-Jeśli nie uda się uzyskać opisu lub odpowiedzi, SandFly odczyta przyczynę.
+Jeśli nie uda się uzyskać opisu lub odpowiedzi, Access Tech Screen Reader odczyta przyczynę.
 
 - Usługa odrzuciła klucz API. Sprawdź klucz na ekranie **Usługi AI**.
 - Wykorzystano limit usługi lub klucza API.
@@ -245,4 +245,4 @@ Jeśli nie uda się uzyskać opisu lub odpowiedzi, SandFly odczyta przyczynę.
 - Brakuje połączenia z internetem.
 - „Nie jest używana żadna usługa AI. Skonfiguruj lub wybierz jedną w sekcji „Usługi AI”.”
 
-W przypadku innych błędów SandFly odczyta kod i pierwsze zdanie komunikatu usługi po angielsku.
+W przypadku innych błędów Access Tech Screen Reader odczyta kod i pierwsze zdanie komunikatu usługi po angielsku.

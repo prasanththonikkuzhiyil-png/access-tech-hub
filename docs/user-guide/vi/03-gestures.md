@@ -1,16 +1,16 @@
 ## Cử chỉ {#gestures}
 
-SandFly chạy một lệnh cho mỗi cử chỉ bạn thực hiện trên màn hình cảm ứng: vuốt, nhấn, trượt từ cạnh màn hình, xoay hai ngón tay và nhiều cử chỉ khác. Hầu hết các cử chỉ có thể chạy bất kỳ lệnh nào, và bạn có thể thay đổi chúng trong **Cử chỉ**. Chương này mô tả các loại cử chỉ, các chế độ cài đặt trên màn hình **Cử chỉ**, cử chỉ trong từng ứng dụng và hồ sơ cử chỉ.
+Access Tech Screen Reader chạy một lệnh cho mỗi cử chỉ bạn thực hiện trên màn hình cảm ứng: vuốt, nhấn, trượt từ cạnh màn hình, xoay hai ngón tay và nhiều cử chỉ khác. Hầu hết các cử chỉ có thể chạy bất kỳ lệnh nào, và bạn có thể thay đổi chúng trong **Cử chỉ**. Chương này mô tả các loại cử chỉ, các chế độ cài đặt trên màn hình **Cử chỉ**, cử chỉ trong từng ứng dụng và hồ sơ cử chỉ.
 
 Các lệnh mà mỗi cử chỉ chạy theo mặc định được liệt kê trong [](#appendix-gestures). Bản thân các lệnh được mô tả trong [](#commands).
 
-### Cách SandFly nhận dạng cử chỉ {#gestures-recognition}
+### Cách Access Tech Screen Reader nhận dạng cử chỉ {#gestures-recognition}
 
-Thao tác chạm đặt yên trên màn hình hoặc di chuyển chậm là khám phá bằng cách chạm: SandFly đọc mục dưới ngón tay. Thao tác chạm di chuyển nhanh, hoặc thao tác nhấn, là cử chỉ. Xem [](#reading) để biết về khám phá bằng cách chạm.
+Thao tác chạm đặt yên trên màn hình hoặc di chuyển chậm là khám phá bằng cách chạm: Access Tech Screen Reader đọc mục dưới ngón tay. Thao tác chạm di chuyển nhanh, hoặc thao tác nhấn, là cử chỉ. Xem [](#reading) để biết về khám phá bằng cách chạm.
 
-Trên Android 13 trở lên, SandFly tự nhận dạng cử chỉ. Nhiều cử chỉ trong chương này cần điều này: núm xoay, cử chỉ cạnh, cử chỉ góc, chà, chụm và tách, vuốt và giữ, vuốt ba đoạn, vuốt hai nét, nhấn rồi vuốt, cử chỉ tạo góc bằng hai ngón tay, nhấn 3 lần và nhấn 4 lần bằng một ngón tay, nhấn 4 lần bằng ba ngón tay, nhấn đúp bằng hai ngón tay ở phía trên và phía dưới màn hình, và nhấn bằng bốn ngón tay vào nửa trên hoặc nửa dưới màn hình. Các chế độ cài đặt thời gian trên màn hình **Cử chỉ** cũng cần điều này. Cử chỉ bằng hai ngón tay trở lên cần Android 11 trở lên.
+Trên Android 13 trở lên, Access Tech Screen Reader tự nhận dạng cử chỉ. Nhiều cử chỉ trong chương này cần điều này: núm xoay, cử chỉ cạnh, cử chỉ góc, chà, chụm và tách, vuốt và giữ, vuốt ba đoạn, vuốt hai nét, nhấn rồi vuốt, cử chỉ tạo góc bằng hai ngón tay, nhấn 3 lần và nhấn 4 lần bằng một ngón tay, nhấn 4 lần bằng ba ngón tay, nhấn đúp bằng hai ngón tay ở phía trên và phía dưới màn hình, và nhấn bằng bốn ngón tay vào nửa trên hoặc nửa dưới màn hình. Các chế độ cài đặt thời gian trên màn hình **Cử chỉ** cũng cần điều này. Cử chỉ bằng hai ngón tay trở lên cần Android 11 trở lên.
 
-Việc SandFly nhận dạng cử chỉ được điều khiển bằng **Chế độ cài đặt cho nhà phát triển** > **Điều khiển cử chỉ trong SandFly**, bật theo mặc định. Khi bạn tắt chế độ cài đặt này, Android nhận dạng cử chỉ, và các cử chỉ cùng chế độ cài đặt nêu trên không dùng được. Tắt rồi bật lại SandFly sau khi thay đổi chế độ cài đặt này.
+Việc Access Tech Screen Reader nhận dạng cử chỉ được điều khiển bằng **Chế độ cài đặt cho nhà phát triển** > **Điều khiển cử chỉ trong Access Tech Screen Reader**, bật theo mặc định. Khi bạn tắt chế độ cài đặt này, Android nhận dạng cử chỉ, và các cử chỉ cùng chế độ cài đặt nêu trên không dùng được. Tắt rồi bật lại Access Tech Screen Reader sau khi thay đổi chế độ cài đặt này.
 
 ### Nhấn {#gestures-taps}
 
@@ -19,23 +19,23 @@ Việc SandFly nhận dạng cử chỉ được điều khiển bằng **Chế 
 - **Hai ngón tay ở phía trên và phía dưới**: **Nhấn đúp bằng 2 ngón tay, phía trên và phía dưới** là một cử chỉ riêng. Khi cử chỉ này có lệnh, thao tác nhấn đúp bằng hai ngón tay với một ngón ở một phần ba trên cùng của màn hình và ngón kia ở một phần ba dưới cùng sẽ chạy lệnh đó thay cho **Nhấn đúp bằng 2 ngón tay**. Phía trên và phía dưới là hai đầu của thiết bị khi cầm dọc: trên điện thoại, đó là đầu có loa thoại và đầu có cổng sạc, kể cả khi màn hình xoay ngang.
 - **Bốn ngón tay trên một nửa màn hình**: **Nhấn bằng 4 ngón tay vào nửa trên** và **Nhấn bằng 4 ngón tay vào nửa dưới** là các cử chỉ riêng. Khi một trong hai cử chỉ có lệnh, thao tác nhấn bằng bốn ngón tay vào nửa đó sẽ chạy lệnh này thay cho **Nhấn bằng 4 ngón tay**.
 
-Thao tác nhấn bằng hai, ba hoặc bốn ngón tay chạy lệnh khi các ngón tay nhấc lên, trừ khi một cử chỉ dài hơn bắt đầu bằng cùng các lần nhấn có lệnh, chẳng hạn như thêm một lần nhấn, nhấn và giữ, hoặc nhấn rồi vuốt. Khi đó, SandFly chờ lần nhấn tiếp theo. Khi bất kỳ ngón tay nào di chuyển trong lúc nhấn bằng nhiều ngón tay, thao tác chạm không còn là thao tác nhấn. Nhấn 4 lần bằng ba ngón tay luôn chạy ngay.
+Thao tác nhấn bằng hai, ba hoặc bốn ngón tay chạy lệnh khi các ngón tay nhấc lên, trừ khi một cử chỉ dài hơn bắt đầu bằng cùng các lần nhấn có lệnh, chẳng hạn như thêm một lần nhấn, nhấn và giữ, hoặc nhấn rồi vuốt. Khi đó, Access Tech Screen Reader chờ lần nhấn tiếp theo. Khi bất kỳ ngón tay nào di chuyển trong lúc nhấn bằng nhiều ngón tay, thao tác chạm không còn là thao tác nhấn. Nhấn 4 lần bằng ba ngón tay luôn chạy ngay.
 
-Nhấn đúp bằng một ngón tay chạy khi ngón tay nhấc lên, trừ khi **Nhấn 3 lần** hoặc **Nhấn 4 lần** có lệnh. Khi đó, SandFly chờ thêm một lần nhấn, và nhấn đúp kích hoạt sau thời gian chờ đó. Nhấn 3 lần chỉ chờ khi **Nhấn 4 lần** có lệnh. Ở một góc có cử chỉ góc, các lần nhấn là nhấn góc. Xem [](#gestures-corners).
+Nhấn đúp bằng một ngón tay chạy khi ngón tay nhấc lên, trừ khi **Nhấn 3 lần** hoặc **Nhấn 4 lần** có lệnh. Khi đó, Access Tech Screen Reader chờ thêm một lần nhấn, và nhấn đúp kích hoạt sau thời gian chờ đó. Nhấn 3 lần chỉ chờ khi **Nhấn 4 lần** có lệnh. Ở một góc có cử chỉ góc, các lần nhấn là nhấn góc. Xem [](#gestures-corners).
 
-**Thời gian giữa các lần nhấn bằng một ngón tay** đặt thời gian SandFly chờ thêm một lần nhấn bằng một ngón tay. Xem [](#gestures-timing).
+**Thời gian giữa các lần nhấn bằng một ngón tay** đặt thời gian Access Tech Screen Reader chờ thêm một lần nhấn bằng một ngón tay. Xem [](#gestures-timing).
 
 ### Vuốt {#gestures-swipes}
 
 Thao tác vuốt di chuyển một hoặc nhiều ngón tay nhanh qua màn hình theo một hướng. Vuốt sang trái và sang phải bằng một ngón tay di chuyển đến mục trước và mục tiếp theo, còn vuốt lên và xuống thay đổi giá trị của chế độ điều khiển chức năng đọc hiện tại. Xem [](#reading).
 
-Thao tác vuốt bằng hai ngón tay cuộn ứng dụng hoặc chạy lệnh SandFly. Xem [](#gestures-two-finger-swipes). Thao tác vuốt bằng ba và bốn ngón tay chạy lệnh SandFly.
+Thao tác vuốt bằng hai ngón tay cuộn ứng dụng hoặc chạy lệnh Access Tech Screen Reader. Xem [](#gestures-two-finger-swipes). Thao tác vuốt bằng ba và bốn ngón tay chạy lệnh Access Tech Screen Reader.
 
 #### Cử chỉ tiến lùi và cử chỉ tạo góc {#gestures-two-direction}
 
 Cử chỉ tiến lùi vuốt theo một hướng rồi quay lại mà không nhấc ngón tay, chẳng hạn như **Vuốt lên rồi vuốt xuống**. Cử chỉ tạo góc vuốt theo một hướng rồi rẽ vuông góc, chẳng hạn như **Vuốt xuống rồi sang phải**. Các cử chỉ này nằm trong danh mục **Cử chỉ tiến lùi bằng 1 ngón tay** và **Cử chỉ tạo góc bằng 1 ngón tay** của màn hình **Cử chỉ**.
 
-**Cử chỉ tạo góc bằng 2 ngón tay** có tám cử chỉ tạo góc bằng hai ngón tay, chẳng hạn như **Vuốt lên rồi sang phải bằng 2 ngón tay**. Các cử chỉ này không làm gì theo mặc định, chỉ hoạt động khi **Xử lý thao tác vuốt bằng 2 ngón tay trong SandFly** bật và bị ẩn khi chế độ cài đặt đó tắt. Di chuyển hai ngón tay theo một hướng rồi quay lại là cử chỉ chà, nên không có cử chỉ tiến lùi bằng hai ngón tay.
+**Cử chỉ tạo góc bằng 2 ngón tay** có tám cử chỉ tạo góc bằng hai ngón tay, chẳng hạn như **Vuốt lên rồi sang phải bằng 2 ngón tay**. Các cử chỉ này không làm gì theo mặc định, chỉ hoạt động khi **Xử lý thao tác vuốt bằng 2 ngón tay trong Access Tech Screen Reader** bật và bị ẩn khi chế độ cài đặt đó tắt. Di chuyển hai ngón tay theo một hướng rồi quay lại là cử chỉ chà, nên không có cử chỉ tiến lùi bằng hai ngón tay.
 
 **Nhận dạng thao tác vuốt trước khi nhấc ngón tay** tắt và ẩn các cử chỉ tiến lùi và cử chỉ tạo góc bằng một ngón tay, cùng các cử chỉ tạo góc bằng hai ngón tay. Xem [](#gestures-swipes-before-lift).
 
@@ -55,7 +55,7 @@ Một lần dừng ngắn hơn thời gian giữ tại chỗ rẽ của thao tá
 
 Thao tác vuốt hai nét là hai lần vuốt bằng một ngón tay, nhấc ngón tay giữa hai lần, chẳng hạn như **Vuốt sang phải, nhấc tay rồi vuốt lên**. Mỗi lần vuốt có thể là vuốt một hướng, vuốt tiến lùi hoặc vuốt tạo góc, chẳng hạn như **Vuốt lên rồi sang trái, nhấc tay rồi vuốt sang phải** hoặc **Vuốt lên, nhấc tay rồi vuốt sang phải rồi xuống dưới**, tổng cộng 256 cử chỉ, bao gồm cả cùng một thao tác vuốt hai lần. Các cử chỉ này không làm gì theo mặc định. Trên màn hình **Cử chỉ**, 16 cử chỉ gồm các thao tác vuốt một hướng nằm trong danh mục **Vuốt hai nét**, các cử chỉ bắt đầu bằng vuốt một hướng và kết thúc bằng vuốt tiến lùi hoặc vuốt tạo góc nằm trong **Vuốt hai nét kết thúc bằng cử chỉ qua lại hoặc theo góc**, và các cử chỉ còn lại nằm trong một danh mục cho mỗi lần vuốt đầu tiên, chẳng hạn như **Vuốt hai nét bắt đầu bằng Vuốt lên rồi sang trái**.
 
-Các cử chỉ này chỉ hoạt động khi **Thời gian giữa hai nét vuốt** được đặt. Xem [](#gestures-timing). Khi chế độ cài đặt này là **Tắt**, các danh mục vuốt hai nét bị ẩn. Lần vuốt thứ hai phải bắt đầu trong khoảng thời gian đó sau khi lần vuốt đầu tiên nhấc lên. Sau một lần vuốt, SandFly chỉ chờ lần vuốt thứ hai khi một thao tác vuốt hai nét bắt đầu bằng lần vuốt đó có lệnh, trong bố cục cử chỉ, hồ sơ cử chỉ đang dùng hoặc cử chỉ của ứng dụng. Các thao tác vuốt khác chạy ngay. Khi hết thời gian, hoặc khi thao tác chạm tiếp theo là nhấn, khám phá bằng cách chạm hoặc cử chỉ có nhiều ngón tay hơn, lần vuốt đầu tiên chạy như một thao tác vuốt thông thường.
+Các cử chỉ này chỉ hoạt động khi **Thời gian giữa hai nét vuốt** được đặt. Xem [](#gestures-timing). Khi chế độ cài đặt này là **Tắt**, các danh mục vuốt hai nét bị ẩn. Lần vuốt thứ hai phải bắt đầu trong khoảng thời gian đó sau khi lần vuốt đầu tiên nhấc lên. Sau một lần vuốt, Access Tech Screen Reader chỉ chờ lần vuốt thứ hai khi một thao tác vuốt hai nét bắt đầu bằng lần vuốt đó có lệnh, trong bố cục cử chỉ, hồ sơ cử chỉ đang dùng hoặc cử chỉ của ứng dụng. Các thao tác vuốt khác chạy ngay. Khi hết thời gian, hoặc khi thao tác chạm tiếp theo là nhấn, khám phá bằng cách chạm hoặc cử chỉ có nhiều ngón tay hơn, lần vuốt đầu tiên chạy như một thao tác vuốt thông thường.
 
 Thao tác vuốt hai nét bắt đầu bằng vuốt tiến lùi hoặc vuốt tạo góc không làm thao tác vuốt một hướng nào phải chờ lần vuốt thứ hai, nên có thể đặt lệnh cho các thao tác vuốt hai nét trong khi các thao tác vuốt một hướng vẫn chạy ngay. Thao tác vuốt tiến lùi hoặc vuốt tạo góc trong một thao tác vuốt hai nét có lệnh vẫn được nhận dạng, kể cả khi bản thân thao tác đó không có lệnh. **Nhận dạng thao tác vuốt trước khi nhấc ngón tay** tắt và ẩn các thao tác vuốt hai nét có vuốt tiến lùi hoặc vuốt tạo góc. Không có trên đồng hồ.
 
@@ -83,7 +83,7 @@ Cử chỉ cạnh bắt đầu ở sát cạnh màn hình, chẳng hạn như tr
 
 Trượt một ngón tay vào từ một cạnh:
 
-- **Vuốt lên từ cạnh dưới**: sau khoảng 1 cm, SandFly phát một tiếng tách giống nút màn hình chính. Nhấc ngón tay tại đó để chuyển đến màn hình chính. Tiếp tục trượt thêm khoảng 4 cm đến tiếng tách thứ hai, và nhấc ngón tay tại đó để chạy **Vuốt dài lên từ cạnh dưới**, cử chỉ này mở ứng dụng gần đây.
+- **Vuốt lên từ cạnh dưới**: sau khoảng 1 cm, Access Tech Screen Reader phát một tiếng tách giống nút màn hình chính. Nhấc ngón tay tại đó để chuyển đến màn hình chính. Tiếp tục trượt thêm khoảng 4 cm đến tiếng tách thứ hai, và nhấc ngón tay tại đó để chạy **Vuốt dài lên từ cạnh dưới**, cử chỉ này mở ứng dụng gần đây.
 - **Vuốt xuống từ góc trên bên trái** mở thông báo và **Vuốt xuống từ góc trên bên phải** mở cài đặt nhanh, sau cùng tiếng tách đầu tiên. **Vuốt dài xuống từ góc trên bên trái** và **Vuốt dài xuống từ góc trên bên phải**, ở tiếng tách thứ hai, không làm gì theo mặc định.
 - Sang phải từ cạnh trái và sang trái từ cạnh phải. Nửa trên và nửa dưới của mỗi cạnh bên là các cử chỉ riêng, mỗi cử chỉ có một thao tác vuốt ngắn và một thao tác vuốt dài, chẳng hạn như **Vuốt sang phải từ nửa trên của cạnh trái**. Các cử chỉ này không làm gì theo mặc định.
 
@@ -115,7 +115,7 @@ Mỗi cạnh trái, phải, trên và dưới có thể là một trình đơn l
 
 Mỗi lệnh có **Thay đổi lệnh**, **Di chuyển lên**, **Di chuyển xuống** và **Xoá**.
 
-Để dùng trình đơn, bắt đầu ở sát cạnh và trượt dọc theo cạnh: lên hoặc xuống dọc cạnh trái và cạnh phải, sang trái hoặc sang phải dọc cạnh trên và cạnh dưới. Các lệnh chia đều chiều dài của cạnh, tính từ phía trên hoặc từ bên trái, nên mỗi lệnh luôn ở cùng một vị trí. SandFly đọc tên của từng lệnh kèm một tiếng tích khi ngón tay đến lệnh đó, và nhấc ngón tay sẽ chạy lệnh dưới ngón tay. Các lệnh thay đổi hồ sơ hoặc mở ứng dụng bắt đầu bằng tên, chẳng hạn như "Tiếng Tây Ban Nha, hồ sơ giọng nói" hoặc "Gmail", và các lệnh danh sách web bỏ chữ "Hiện", chẳng hạn như "Danh sách đường liên kết". Di chuyển vào trong từ cạnh quá ba lần độ rộng cạnh sẽ đọc "Huỷ", và nhấc ngón tay tại đó không chạy lệnh nào. Di chuyển trở lại cạnh sẽ quay lại các lệnh.
+Để dùng trình đơn, bắt đầu ở sát cạnh và trượt dọc theo cạnh: lên hoặc xuống dọc cạnh trái và cạnh phải, sang trái hoặc sang phải dọc cạnh trên và cạnh dưới. Các lệnh chia đều chiều dài của cạnh, tính từ phía trên hoặc từ bên trái, nên mỗi lệnh luôn ở cùng một vị trí. Access Tech Screen Reader đọc tên của từng lệnh kèm một tiếng tích khi ngón tay đến lệnh đó, và nhấc ngón tay sẽ chạy lệnh dưới ngón tay. Các lệnh thay đổi hồ sơ hoặc mở ứng dụng bắt đầu bằng tên, chẳng hạn như "Tiếng Tây Ban Nha, hồ sơ giọng nói" hoặc "Gmail", và các lệnh danh sách web bỏ chữ "Hiện", chẳng hạn như "Danh sách đường liên kết". Di chuyển vào trong từ cạnh quá ba lần độ rộng cạnh sẽ đọc "Huỷ", và nhấc ngón tay tại đó không chạy lệnh nào. Di chuyển trở lại cạnh sẽ quay lại các lệnh.
 
 Trình đơn của cạnh trái và cạnh phải bắt đầu cách xa các góc, vì các góc thuộc về cạnh trên và cạnh dưới. Trình đơn của cạnh trên và cạnh dưới bắt đầu ở bất kỳ đâu dọc theo cạnh, kể cả các góc.
 
@@ -127,12 +127,12 @@ Khi một cạnh là trình đơn, các cử chỉ trượt dọc theo cạnh đ
 
 Trình đơn cạnh có thể chứa trình đơn con, và trình đơn con có thể chứa lệnh và các trình đơn con khác. Chọn **Thêm trình đơn con** trên màn hình của trình đơn và nhập tên. Trình đơn con chứa tối đa 20 mục và là một trong 20 mục của trình đơn chứa nó. Mỗi trình đơn con có **Mở**, **Di chuyển lên**, **Di chuyển xuống**, **Đổi tên** và **Xoá**. Màn hình của trình đơn con có **Mở ở cạnh còn lại**, tắt theo mặc định, **Thêm lệnh**, **Thêm trình đơn con**, **Đổi tên** và **Xoá**.
 
-SandFly đọc trình đơn con với chữ "Trình đơn" trước tên, chẳng hạn như "Trình đơn Âm nhạc". Nhấc ngón tay trên trình đơn con sẽ mở trình đơn con đó:
+Access Tech Screen Reader đọc trình đơn con với chữ "Trình đơn" trước tên, chẳng hạn như "Trình đơn Âm nhạc". Nhấc ngón tay trên trình đơn con sẽ mở trình đơn con đó:
 
 - Khi **Mở ở cạnh còn lại** tắt, các mục của trình đơn con thay thế các mục trên cùng cạnh.
 - Khi **Mở ở cạnh còn lại** bật, các mục của trình đơn con nằm ở cạnh đối diện: cạnh phải cho cạnh trái, cạnh dưới cho cạnh trên, và ngược lại. Cạnh đó hiển thị các mục này kể cả khi cạnh không phải là trình đơn. Cạnh nơi chọn trình đơn con giữ nguyên các mục của mình.
 
-Sau đó SandFly đọc trình đơn con và cạnh của trình đơn con, chẳng hạn như "Trình đơn Âm nhạc, cạnh phải". Các mục chia cạnh giống như các lệnh của chính trình đơn, và đi dọc theo cạnh hoặc vào từ cạnh giống như trình đơn nơi mở trình đơn con. Nhấc ngón tay trên một lệnh sẽ chạy lệnh đó, và cả hai cạnh trở về trình đơn của mình. Nhấc ngón tay ở nơi SandFly đọc "Huỷ" sẽ đưa cạnh đó về trình đơn trước và đọc tên trình đơn đó. Bất kỳ thao tác chạm nào khác, chẳng hạn như vuốt hoặc khám phá bằng cách chạm, sẽ đóng mọi trình đơn con đang mở. Trình đơn con không có lệnh nào bị bỏ khỏi trình đơn.
+Sau đó Access Tech Screen Reader đọc trình đơn con và cạnh của trình đơn con, chẳng hạn như "Trình đơn Âm nhạc, cạnh phải". Các mục chia cạnh giống như các lệnh của chính trình đơn, và đi dọc theo cạnh hoặc vào từ cạnh giống như trình đơn nơi mở trình đơn con. Nhấc ngón tay trên một lệnh sẽ chạy lệnh đó, và cả hai cạnh trở về trình đơn của mình. Nhấc ngón tay ở nơi Access Tech Screen Reader đọc "Huỷ" sẽ đưa cạnh đó về trình đơn trước và đọc tên trình đơn đó. Bất kỳ thao tác chạm nào khác, chẳng hạn như vuốt hoặc khám phá bằng cách chạm, sẽ đóng mọi trình đơn con đang mở. Trình đơn con không có lệnh nào bị bỏ khỏi trình đơn.
 
 #### Cài đặt cạnh {#gestures-edge-settings}
 
@@ -141,13 +141,13 @@ Trong **Cạnh màn hình** trên màn hình **Cử chỉ**:
 - **Độ rộng cạnh**: khoảng cách tối đa tính từ cạnh mà thao tác chạm có thể bắt đầu, từ 0,5 đến 2 cm. Giá trị mặc định là 0,5 cm.
 - **Khoảng cách đến tiếng tách đầu tiên**: khoảng cách bạn trượt vào từ cạnh, hoặc dọc theo cạnh, đến tiếng tách đầu tiên, từ 0,5 đến 2 cm. Giá trị mặc định là 1 cm.
 - **Khoảng cách từ tiếng tách thứ nhất đến thứ hai**: khoảng cách bạn trượt tiếp đến tiếng tách thứ hai, từ 1 đến 5 cm. Giá trị mặc định là 4 cm.
-- **Đọc lệnh ở mỗi lần nhấp**: ở mỗi tiếng tách của thao tác trượt vào từ cạnh, SandFly đọc lệnh sẽ chạy khi nhấc ngón tay tại đó, chẳng hạn như "Màn hình chính". Tắt theo mặc định.
+- **Đọc lệnh ở mỗi lần nhấp**: ở mỗi tiếng tách của thao tác trượt vào từ cạnh, Access Tech Screen Reader đọc lệnh sẽ chạy khi nhấc ngón tay tại đó, chẳng hạn như "Màn hình chính". Tắt theo mặc định.
 
 ### Cử chỉ góc {#gestures-corners}
 
 Mỗi góc màn hình có năm cử chỉ bằng một ngón tay, trong **Góc màn hình**: nhấn, nhấn đúp, nhấn 3 lần, nhấn đúp và giữ, và nhấn 3 lần và giữ, chẳng hạn như **Nhấn đúp góc trên bên trái**. Các cử chỉ này không làm gì theo mặc định. **Dùng cử chỉ điều hướng của Android** tắt và ẩn các cử chỉ này. Xem [](#gestures-android-navigation).
 
-Góc không được chỉ định lệnh hoạt động như bình thường. Ở góc được chỉ định lệnh, các lần nhấn mà SandFly không dùng là thao tác nhấn thông thường: nhấn đúp vẫn kích hoạt. Nhấn đúp chỉ chờ lần nhấn thứ ba khi góc có lệnh nhấn 3 lần. Thao tác chạm di chuyển, thêm ngón tay hoặc đặt yên mà không có cử chỉ giữ là thao tác chạm thông thường, nên thao tác vuốt và cử chỉ cạnh từ góc vẫn hoạt động. Cử chỉ góc không bắt đầu trên bàn phím.
+Góc không được chỉ định lệnh hoạt động như bình thường. Ở góc được chỉ định lệnh, các lần nhấn mà Access Tech Screen Reader không dùng là thao tác nhấn thông thường: nhấn đúp vẫn kích hoạt. Nhấn đúp chỉ chờ lần nhấn thứ ba khi góc có lệnh nhấn 3 lần. Thao tác chạm di chuyển, thêm ngón tay hoặc đặt yên mà không có cử chỉ giữ là thao tác chạm thông thường, nên thao tác vuốt và cử chỉ cạnh từ góc vẫn hoạt động. Cử chỉ góc không bắt đầu trên bàn phím.
 
 - **Kích thước góc**: kích thước hình vuông ở mỗi góc, từ 0,5 đến 2 cm. Giá trị mặc định là **Giống độ rộng cạnh**.
 - **Giới hạn thời gian nhấn góc**: thời gian tối đa một lần nhấn ở góc có thể giữ trước khi được tính là giữ, từ 0,15 đến 0,5 giây. Giá trị mặc định là **Mặc định của hệ thống**. Lần nhấn có cử chỉ giữ được chỉ định lệnh sẽ thành thao tác giữ đó sau **Thời gian nhấn và giữ** khi thời gian này ngắn hơn.
@@ -162,7 +162,7 @@ Thao tác vuốt là thao tác chạm tiếp theo sau lần nhấn cuối cùng 
 
 ### Nhấn vào mặt sau {#gestures-back-tap}
 
-Nhấn vào mặt sau điện thoại hai, ba hoặc bốn lần bằng một ngón tay để chạy **Nhấn đúp vào mặt sau**, **Nhấn 3 lần vào mặt sau** hoặc **Nhấn 4 lần vào mặt sau**, trong **Nhấn vào mặt sau** trên màn hình **Cử chỉ**. Các cử chỉ này không làm gì theo mặc định. SandFly phát hiện các lần nhấn bằng gia tốc kế, chỉ khi màn hình bật, SandFly không bị tạm dừng và một cử chỉ nhấn vào mặt sau có lệnh. Các lần nhấn trong khi bạn chạm vào màn hình không được tính.
+Nhấn vào mặt sau điện thoại hai, ba hoặc bốn lần bằng một ngón tay để chạy **Nhấn đúp vào mặt sau**, **Nhấn 3 lần vào mặt sau** hoặc **Nhấn 4 lần vào mặt sau**, trong **Nhấn vào mặt sau** trên màn hình **Cử chỉ**. Các cử chỉ này không làm gì theo mặc định. Access Tech Screen Reader phát hiện các lần nhấn bằng gia tốc kế, chỉ khi màn hình bật, Access Tech Screen Reader không bị tạm dừng và một cử chỉ nhấn vào mặt sau có lệnh. Các lần nhấn trong khi bạn chạm vào màn hình không được tính.
 
 **Độ nhạy khi nhấn vào mặt sau** đặt độ mạnh cần thiết của một lần nhấn: **Thấp** cần các lần nhấn mạnh nhất, **Cao** cần các lần nhấn nhẹ nhất. Giá trị mặc định là **Vừa**. Tăng độ nhạy nếu các lần nhấn bị bỏ sót, và giảm độ nhạy nếu cử chỉ nhấn vào mặt sau chạy khi bạn đặt điện thoại xuống hoặc mang theo điện thoại.
 
@@ -170,7 +170,7 @@ Các lần nhấn chỉ chờ lần nhấn tiếp theo khi một cử chỉ có 
 
 ### Lắc {#gestures-shake}
 
-Lắc nhanh điện thoại qua lại để chạy **Lắc**, trong **Lắc** trên màn hình **Cử chỉ**. Cử chỉ này không làm gì theo mặc định. Một lần lắc là ít nhất hai lần đưa qua mỗi hướng trong khoảng hai phần ba giây. Lắc liên tục chỉ chạy **Lắc** một lần. Lần lắc tiếp theo được tính sau khi điện thoại đứng yên trong giây lát. SandFly phát hiện lắc bằng gia tốc kế, chỉ khi màn hình bật, SandFly không bị tạm dừng và **Lắc** có lệnh.
+Lắc nhanh điện thoại qua lại để chạy **Lắc**, trong **Lắc** trên màn hình **Cử chỉ**. Cử chỉ này không làm gì theo mặc định. Một lần lắc là ít nhất hai lần đưa qua mỗi hướng trong khoảng hai phần ba giây. Lắc liên tục chỉ chạy **Lắc** một lần. Lần lắc tiếp theo được tính sau khi điện thoại đứng yên trong giây lát. Access Tech Screen Reader phát hiện lắc bằng gia tốc kế, chỉ khi màn hình bật, Access Tech Screen Reader không bị tạm dừng và **Lắc** có lệnh.
 
 **Độ nhạy khi lắc** đặt độ mạnh cần thiết khi lắc điện thoại: **Thấp** cần lắc mạnh nhất, **Cao** cần lắc nhẹ nhất. Giá trị mặc định là **Vừa**.
 
@@ -182,14 +182,14 @@ Trên điện thoại có cảm biến vân tay báo cáo thao tác vuốt, danh
 
 ### Màn hình Cử chỉ {#gestures-screen}
 
-**Cử chỉ** trong phần cài đặt SandFly có, từ trên xuống:
+**Cử chỉ** trong phần cài đặt Access Tech Screen Reader có, từ trên xuống:
 
 - **Tìm kiếm**: tìm cử chỉ theo tên hoặc theo lệnh mà cử chỉ chạy, và mở danh sách lệnh của cử chỉ đó.
-- **Thực hành cử chỉ**: mở một trang nơi SandFly đọc việc mà mỗi cử chỉ bạn thực hiện sẽ làm. Xem [](#gestures-practice).
+- **Thực hành cử chỉ**: mở một trang nơi Access Tech Screen Reader đọc việc mà mỗi cử chỉ bạn thực hiện sẽ làm. Xem [](#gestures-practice).
 - **Luyện cử chỉ**: xem [](#gestures-trainer).
 - **Đặt lại chế độ cài đặt cử chỉ**: xem [](#gestures-reset).
 - **Xuất ra tệp** và **Nhập từ tệp**: xem [](#gestures-files).
-- **Bố cục cử chỉ** và **Xử lý thao tác vuốt bằng 2 ngón tay trong SandFly**: xem [](#gestures-layout) và [](#gestures-two-finger-swipes).
+- **Bố cục cử chỉ** và **Xử lý thao tác vuốt bằng 2 ngón tay trong Access Tech Screen Reader**: xem [](#gestures-layout) và [](#gestures-two-finger-swipes).
 - Các chế độ cài đặt thời gian: xem [](#gestures-timing).
 - **Nhận dạng thao tác vuốt trước khi nhấc ngón tay**: xem [](#gestures-swipes-before-lift).
 - **Dùng cử chỉ điều hướng của Android**: xem [](#gestures-android-navigation).
@@ -204,15 +204,15 @@ Trên đồng hồ, màn hình này còn có **Dành cử chỉ cho Vibration Wa
 
 **Bố cục cử chỉ** chọn các cử chỉ mà màn hình **Cử chỉ** bắt đầu:
 
-- **Cử chỉ SandFly**: các cử chỉ mặc định của SandFly.
+- **Cử chỉ Access Tech Screen Reader**: các cử chỉ mặc định của Access Tech Screen Reader.
 - **Cử chỉ VoiceOver**: các cử chỉ của VoiceOver trên iPhone, chẳng hạn như nhấn bằng hai ngón tay để tạm dừng lời nói, nhấn đúp bằng hai ngón tay cho **Nhập bằng giọng nói, phát hoặc tạm dừng nội dung nghe nhìn**, vuốt bằng ba ngón tay để cuộn và nhấn bằng ba ngón tay cho **Đọc vị trí**. Các cử chỉ mà VoiceOver không có được đặt thành **Chưa gán**, và bạn có thể chỉ định lệnh cho chúng.
 - **Cử chỉ BlackBerry**: các cử chỉ tương tự cử chỉ của BlackBerry 10 Screen Reader (BlackBerry 10 OS 10.3). Không phải cử chỉ nào cũng giống. Vuốt sang phải và sang trái di chuyển theo chế độ cài đặt điều hướng, và vuốt lên và xuống chọn chế độ cài đặt điều hướng tiếp theo và trước đó, chẳng hạn như ký tự, từ hoặc dòng. Vuốt xuống rồi sang trái tạm dừng lời nói, vuốt xuống rồi sang phải bắt đầu Tác vụ nhanh, vuốt xuống rồi vuốt lên đọc giờ và ngày, và vuốt lên rồi vuốt xuống đọc trạng thái. Nhấn bằng hai ngón tay đọc tiêu đề màn hình, nhấn đúp bằng hai ngón tay là **Nhập bằng giọng nói, phát hoặc tạm dừng nội dung nghe nhìn**, lệnh này trả lời và kết thúc cuộc gọi, và nhấn đúp và giữ bằng hai ngón tay kết thúc cuộc gọi. Vuốt lên và xuống bằng hai ngón tay cuộn lùi và cuộn về phía trước, và vuốt xuống rồi sang trái bằng hai ngón tay bật hoặc tắt lời nói. Vuốt xuống bằng ba ngón tay đọc từ trên cùng, và vuốt sang phải và sang trái bằng ba ngón tay cuộn sang phải và sang trái. **Vuốt xuống từ góc trên bên trái** và **Vuốt xuống từ góc trên bên phải** mở cài đặt nhanh, và các thao tác vuốt dài mở thông báo. Các cử chỉ mà BlackBerry 10 Screen Reader không có được đặt thành **Chưa gán**, và bạn có thể chỉ định lệnh cho chúng. Xem [](#gestures-quick-tasks). Các cử chỉ này có thể xa lạ nếu bạn chưa từng dùng BlackBerry 10, nên chọn bố cục này sẽ mở hộp thoại **Sử dụng cử chỉ BlackBerry?**. Chọn **Sử dụng** để xác nhận. Bố cục này không có trong hộp thoại **Chọn cử chỉ**.
 
-Lần đầu tiên SandFly khởi động, SandFly mở hộp thoại **Chọn cử chỉ**, nơi bạn chọn **Cử chỉ SandFly** hoặc **Cử chỉ VoiceOver**. Mỗi bố cục giữ các thay đổi riêng, nên khi chuyển lại, các cử chỉ được khôi phục như bạn đã đặt. Chọn một bố cục sẽ bật **Xử lý thao tác vuốt bằng 2 ngón tay trong SandFly** cho **Cử chỉ VoiceOver** và **Cử chỉ BlackBerry**, và tắt chế độ này cho **Cử chỉ SandFly**. Với **Cử chỉ VoiceOver** và **Cử chỉ BlackBerry**, **Màn hình chính** trên màn hình khóa gửi một thao tác vuốt lên, thao tác này mở khóa điện thoại hoặc hiển thị mã PIN, hình mở khóa hoặc mật khẩu. Cử chỉ trong ứng dụng và hồ sơ cử chỉ áp dụng cho mọi bố cục.
+Lần đầu tiên Access Tech Screen Reader khởi động, Access Tech Screen Reader mở hộp thoại **Chọn cử chỉ**, nơi bạn chọn **Cử chỉ Access Tech Screen Reader** hoặc **Cử chỉ VoiceOver**. Mỗi bố cục giữ các thay đổi riêng, nên khi chuyển lại, các cử chỉ được khôi phục như bạn đã đặt. Chọn một bố cục sẽ bật **Xử lý thao tác vuốt bằng 2 ngón tay trong Access Tech Screen Reader** cho **Cử chỉ VoiceOver** và **Cử chỉ BlackBerry**, và tắt chế độ này cho **Cử chỉ Access Tech Screen Reader**. Với **Cử chỉ VoiceOver** và **Cử chỉ BlackBerry**, **Màn hình chính** trên màn hình khóa gửi một thao tác vuốt lên, thao tác này mở khóa điện thoại hoặc hiển thị mã PIN, hình mở khóa hoặc mật khẩu. Cử chỉ trong ứng dụng và hồ sơ cử chỉ áp dụng cho mọi bố cục.
 
 #### Tác vụ nhanh {#gestures-quick-tasks}
 
-**Tác vụ nhanh** tương tự chế độ Quick Tasks của BlackBerry 10 Screen Reader. SandFly đọc "Tác vụ nhanh", và trong 3 giây, các cử chỉ của **Cử chỉ** > **Tác vụ nhanh** chạy các lệnh được đặt tại đó. Theo mặc định, các cử chỉ này chạy các lệnh sau:
+**Tác vụ nhanh** tương tự chế độ Quick Tasks của BlackBerry 10 Screen Reader. Access Tech Screen Reader đọc "Tác vụ nhanh", và trong 3 giây, các cử chỉ của **Cử chỉ** > **Tác vụ nhanh** chạy các lệnh được đặt tại đó. Theo mặc định, các cử chỉ này chạy các lệnh sau:
 
 | Cử chỉ | Lệnh |
 | --- | --- |
@@ -222,38 +222,38 @@ Lần đầu tiên SandFly khởi động, SandFly mở hộp thoại **Chọn c
 | Vuốt xuống bằng 2 ngón tay | Đánh vần cụm từ được nói gần đây nhất |
 | Nhấn bằng 2 ngón tay | Ẩn hoặc hiện màn hình |
 
-Mỗi cử chỉ này cho thêm 3 giây. Bất kỳ cử chỉ nào khác sẽ kết thúc Tác vụ nhanh và chạy lệnh của cử chỉ đó. Khi hết thời gian, điện thoại rung. Trong bố cục BlackBerry, Tác vụ nhanh là vuốt xuống rồi sang phải. Trong các bố cục khác, hãy chỉ định cử chỉ cho lệnh này trên màn hình **Cử chỉ**. Lệnh này nằm trong **SandFly** trên màn hình **Lệnh**.
+Mỗi cử chỉ này cho thêm 3 giây. Bất kỳ cử chỉ nào khác sẽ kết thúc Tác vụ nhanh và chạy lệnh của cử chỉ đó. Khi hết thời gian, điện thoại rung. Trong bố cục BlackBerry, Tác vụ nhanh là vuốt xuống rồi sang phải. Trong các bố cục khác, hãy chỉ định cử chỉ cho lệnh này trên màn hình **Cử chỉ**. Lệnh này nằm trong **Access Tech Screen Reader** trên màn hình **Lệnh**.
 
-**Cử chỉ** > **Tác vụ nhanh** liệt kê các cử chỉ trong các danh mục của màn hình **Cử chỉ**, trừ nhấn vào mặt sau, lắc và cử chỉ vân tay. Kích hoạt một cử chỉ để chọn lệnh của cử chỉ đó trong Tác vụ nhanh. **Không có trong Tác vụ nhanh**, ở đầu danh sách, đưa cử chỉ ra khỏi Tác vụ nhanh. **Chưa gán** làm cử chỉ không làm gì khi Tác vụ nhanh đang bật. **Đặt lại Tác vụ nhanh** khôi phục các cử chỉ mặc định. Khi Tác vụ nhanh có thao tác vuốt bằng hai ngón tay hoặc cử chỉ tạo góc bằng 2 ngón tay đang bật, SandFly nhận các thao tác vuốt bằng hai ngón tay, kể cả khi **Xử lý thao tác vuốt bằng 2 ngón tay trong SandFly** tắt. Thao tác vuốt bằng hai ngón tay không thuộc Tác vụ nhanh sẽ kết thúc Tác vụ nhanh, giống như các cử chỉ khác. Xem [](#gestures-two-finger-swipes).
+**Cử chỉ** > **Tác vụ nhanh** liệt kê các cử chỉ trong các danh mục của màn hình **Cử chỉ**, trừ nhấn vào mặt sau, lắc và cử chỉ vân tay. Kích hoạt một cử chỉ để chọn lệnh của cử chỉ đó trong Tác vụ nhanh. **Không có trong Tác vụ nhanh**, ở đầu danh sách, đưa cử chỉ ra khỏi Tác vụ nhanh. **Chưa gán** làm cử chỉ không làm gì khi Tác vụ nhanh đang bật. **Đặt lại Tác vụ nhanh** khôi phục các cử chỉ mặc định. Khi Tác vụ nhanh có thao tác vuốt bằng hai ngón tay hoặc cử chỉ tạo góc bằng 2 ngón tay đang bật, Access Tech Screen Reader nhận các thao tác vuốt bằng hai ngón tay, kể cả khi **Xử lý thao tác vuốt bằng 2 ngón tay trong Access Tech Screen Reader** tắt. Thao tác vuốt bằng hai ngón tay không thuộc Tác vụ nhanh sẽ kết thúc Tác vụ nhanh, giống như các cử chỉ khác. Xem [](#gestures-two-finger-swipes).
 
-#### Xử lý thao tác vuốt bằng 2 ngón tay trong SandFly {#gestures-two-finger-swipes}
+#### Xử lý thao tác vuốt bằng 2 ngón tay trong Access Tech Screen Reader {#gestures-two-finger-swipes}
 
-Khi **Xử lý thao tác vuốt bằng 2 ngón tay trong SandFly** tắt, thao tác vuốt bằng hai ngón tay được chuyển đến ứng dụng, ứng dụng cuộn theo các thao tác này, và bốn thao tác vuốt bằng hai ngón tay trên màn hình **Cử chỉ** hiển thị "không tùy chỉnh được", trừ khi Tác vụ nhanh có thao tác vuốt bằng hai ngón tay đang bật. Xem [](#gestures-quick-tasks). Khi chế độ cài đặt này bật, thao tác vuốt bằng hai ngón tay chạy các lệnh được chỉ định, và các cử chỉ **Cử chỉ tạo góc bằng 2 ngón tay** dùng được. Chế độ cài đặt này cần Android 11 trở lên.
+Khi **Xử lý thao tác vuốt bằng 2 ngón tay trong Access Tech Screen Reader** tắt, thao tác vuốt bằng hai ngón tay được chuyển đến ứng dụng, ứng dụng cuộn theo các thao tác này, và bốn thao tác vuốt bằng hai ngón tay trên màn hình **Cử chỉ** hiển thị "không tùy chỉnh được", trừ khi Tác vụ nhanh có thao tác vuốt bằng hai ngón tay đang bật. Xem [](#gestures-quick-tasks). Khi chế độ cài đặt này bật, thao tác vuốt bằng hai ngón tay chạy các lệnh được chỉ định, và các cử chỉ **Cử chỉ tạo góc bằng 2 ngón tay** dùng được. Chế độ cài đặt này cần Android 11 trở lên.
 
 Trên màn hình khóa và màn hình chính, các lệnh cuộn gửi thao tác vuốt, bất kể cử chỉ nào chạy các lệnh này. Cử chỉ cho **Di chuyển lên** gửi một thao tác vuốt lên, thao tác này mở khóa điện thoại, hiển thị mã PIN, hình mở khóa hoặc mật khẩu, hoặc mở danh sách ứng dụng. Trên màn hình chính, cử chỉ cho **Di chuyển xuống** gửi một thao tác vuốt xuống, thao tác này mở bảng thông báo ở nơi ứng dụng màn hình chính hỗ trợ việc đó, còn **Di chuyển sang trái** và **Di chuyển sang phải** gửi một thao tác vuốt ngang màn hình ở nơi không còn trang nào để cuộn đến, chẳng hạn như trang bên trái trang đầu tiên trong One UI Home. **Di chuyển về phía trước** và **Cuộn lùi** trên một thao tác vuốt thẳng thực hiện giống lệnh cuộn theo hướng của thao tác vuốt đó, chẳng hạn như **Di chuyển lên** cho thao tác vuốt lên bằng ba ngón tay của bố cục cử chỉ VoiceOver. Các danh sách trong ứng dụng màn hình chính, chẳng hạn như danh sách ứng dụng, danh sách tiện ích và phần cài đặt, cuộn như trong các ứng dụng khác, và danh sách trên màn hình khóa, chẳng hạn như thông báo, cũng vậy cho đến khi đến cuối danh sách.
 
 #### Cài đặt thời gian {#gestures-timing}
 
-- **Thời gian giữa các lần nhấn bằng một ngón tay**: thời gian SandFly chờ thêm một lần nhấn trước khi xác định cử chỉ nhấn bằng một ngón tay đã kết thúc, từ 0,1 đến 2 giây. Giá trị mặc định là 0,25 giây. Thời gian ngắn hơn giúp nhấn đúp bằng một ngón tay phản hồi nhanh hơn, nhưng khi đó, nhấn đúp chậm có thể được tính là hai lần nhấn. Với thời gian dài hơn, hai lần nhấn vào một mục trong khoảng thời gian đó sẽ kích hoạt mục, và các lần nhấn góc cùng thao tác nhấn một lần bằng nhiều ngón tay sẽ chờ lâu hơn. Với thời gian dài hơn 0,3 giây, một lần nhấn đặt tiêu điểm vào mục dưới ngón tay 0,25 giây sau khi ngón tay nhấc lên, và lần nhấn thứ hai trong khoảng thời gian đó vẫn kích hoạt mục. Các lần nhấn bằng hai ngón tay trở lên luôn cho phép ít nhất 0,25 giây giữa các lần nhấn.
+- **Thời gian giữa các lần nhấn bằng một ngón tay**: thời gian Access Tech Screen Reader chờ thêm một lần nhấn trước khi xác định cử chỉ nhấn bằng một ngón tay đã kết thúc, từ 0,1 đến 2 giây. Giá trị mặc định là 0,25 giây. Thời gian ngắn hơn giúp nhấn đúp bằng một ngón tay phản hồi nhanh hơn, nhưng khi đó, nhấn đúp chậm có thể được tính là hai lần nhấn. Với thời gian dài hơn, hai lần nhấn vào một mục trong khoảng thời gian đó sẽ kích hoạt mục, và các lần nhấn góc cùng thao tác nhấn một lần bằng nhiều ngón tay sẽ chờ lâu hơn. Với thời gian dài hơn 0,3 giây, một lần nhấn đặt tiêu điểm vào mục dưới ngón tay 0,25 giây sau khi ngón tay nhấc lên, và lần nhấn thứ hai trong khoảng thời gian đó vẫn kích hoạt mục. Các lần nhấn bằng hai ngón tay trở lên luôn cho phép ít nhất 0,25 giây giữa các lần nhấn.
 - **Longest one-finger tap**: thời gian tối đa ngón tay có thể giữ trên màn hình ở mỗi lần nhấn của cử chỉ nhấn đúp, nhấn 3 lần hoặc nhấn đúp và giữ bằng một ngón tay: **Mặc định của hệ thống**, 0,15, 0,2 hoặc 0,25 giây. Giá trị mặc định, **Mặc định của hệ thống**, là thời gian chờ nhấn của Android, 0,1 giây trên hầu hết điện thoại. Lần nhấn giữ lâu hơn không phải là thao tác nhấn, nên nhấn đúp có lần nhấn đó sẽ không làm gì. Chọn thời gian dài hơn nếu công cụ luyện cử chỉ cho biết ngón tay giữ quá lâu khi nhấn. Với thời gian dài hơn, ngón tay giữ yên chỉ bắt đầu khám phá bằng cách chạm sau thời gian đó, trừ trên bàn phím.
 - **Thời gian giữ sau khi vuốt**: thời gian ngón tay đặt yên sau thao tác vuốt cho cử chỉ vuốt và giữ, từ 0,1 đến 0,5 giây. Giá trị mặc định là 0,25 giây. Xem [](#gestures-swipe-and-hold).
-- **Thời gian nhấn và giữ**: thời gian lần nhấn cuối cùng của cử chỉ nhấn và giữ phải giữ trước khi cử chỉ chạy, chẳng hạn như nhấn đúp và giữ bằng một ngón tay để chạm và giữ mục được đặt tiêu điểm, **Nhấn đúp và giữ bằng 2 ngón tay** hoặc nhấn đúp và giữ ở góc, từ 0,2 đến 2 giây. Giá trị mặc định, **Mặc định của hệ thống**, là độ trễ chạm và giữ của Android. Thao tác giữ bằng 2, 3 hoặc 4 ngón tay kéo dài ít nhất 0,25, 0,35 hoặc 0,45 giây. Việc giữ 2 ngón tay trong 5 giây để tắt SandFly không thay đổi.
+- **Thời gian nhấn và giữ**: thời gian lần nhấn cuối cùng của cử chỉ nhấn và giữ phải giữ trước khi cử chỉ chạy, chẳng hạn như nhấn đúp và giữ bằng một ngón tay để chạm và giữ mục được đặt tiêu điểm, **Nhấn đúp và giữ bằng 2 ngón tay** hoặc nhấn đúp và giữ ở góc, từ 0,2 đến 2 giây. Giá trị mặc định, **Mặc định của hệ thống**, là độ trễ chạm và giữ của Android. Thao tác giữ bằng 2, 3 hoặc 4 ngón tay kéo dài ít nhất 0,25, 0,35 hoặc 0,45 giây. Việc giữ 2 ngón tay trong 5 giây để tắt Access Tech Screen Reader không thay đổi.
 - **Thời gian bắt đầu cử chỉ**: thời gian tối đa một thao tác vuốt bằng một ngón tay có thể dùng để di chuyển centimet đầu tiên, hoặc 8,5 mm trên đồng hồ, trước khi thao tác chạm trở thành khám phá bằng cách chạm, từ 0,15 đến 2 giây. Giá trị mặc định là 0,15 giây. Chọn thời gian dài hơn nếu thao tác vuốt chậm bắt đầu khám phá bằng cách chạm.
 - **Thời gian giữa hai nét vuốt**: thời gian tối đa sau một lần vuốt mà lần vuốt thứ hai của thao tác vuốt hai nét có thể bắt đầu: **Tắt**, 0,25, 0,5, 1, 1,5 hoặc 2 giây. Giá trị mặc định là **Tắt**, giá trị này tắt thao tác vuốt hai nét và ẩn các danh mục của chúng. Xem [](#gestures-two-stroke).
 
-Các chế độ cài đặt này cần SandFly nhận dạng cử chỉ. Xem [](#gestures-recognition). **Thời gian giữ sau khi vuốt**, **Thời gian nhấn và giữ** và **Thời gian giữa hai nét vuốt** không có trên đồng hồ.
+Các chế độ cài đặt này cần Access Tech Screen Reader nhận dạng cử chỉ. Xem [](#gestures-recognition). **Thời gian giữ sau khi vuốt**, **Thời gian nhấn và giữ** và **Thời gian giữa hai nét vuốt** không có trên đồng hồ.
 
 #### Nhận dạng thao tác vuốt trước khi nhấc ngón tay {#gestures-swipes-before-lift}
 
 Khi **Nhận dạng thao tác vuốt trước khi nhấc ngón tay** bật, thao tác vuốt bằng một ngón tay chạy lệnh ngay khi ngón tay đã di chuyển 1 cm, trước khi bạn nhấc ngón tay. Cử chỉ tiến lùi và cử chỉ tạo góc bắt đầu giống một thao tác vuốt đơn, nên chế độ cài đặt này tắt và ẩn các danh mục **Cử chỉ tiến lùi bằng 1 ngón tay**, **Cử chỉ tạo góc bằng 1 ngón tay**, **Vuốt ba đoạn** và **Cử chỉ tạo góc bằng 2 ngón tay**, cùng các danh mục vuốt hai nét có vuốt tiến lùi và vuốt tạo góc. Thao tác vuốt vẫn chờ nhấc ngón tay khi thao tác vuốt và giữ theo hướng đó có lệnh, hoặc khi vẫn có thể là cử chỉ cạnh. Tắt theo mặc định.
 
-Khi chế độ cài đặt này tắt, thao tác vuốt cũng chạy trước khi nhấc ngón tay khi không có cử chỉ nào bắt đầu theo hướng đó có lệnh: không có cử chỉ tiến lùi hoặc cử chỉ tạo góc, không có thao tác vuốt và giữ của các cử chỉ đó, và không có thao tác vuốt ba đoạn. Với **Cử chỉ SandFly**, các cử chỉ tiến lùi có lệnh. Với **Cử chỉ VoiceOver**, không cử chỉ nào trong số này có lệnh.
+Khi chế độ cài đặt này tắt, thao tác vuốt cũng chạy trước khi nhấc ngón tay khi không có cử chỉ nào bắt đầu theo hướng đó có lệnh: không có cử chỉ tiến lùi hoặc cử chỉ tạo góc, không có thao tác vuốt và giữ của các cử chỉ đó, và không có thao tác vuốt ba đoạn. Với **Cử chỉ Access Tech Screen Reader**, các cử chỉ tiến lùi có lệnh. Với **Cử chỉ VoiceOver**, không cử chỉ nào trong số này có lệnh.
 
 Mỗi hồ sơ cử chỉ có thể tự bật hoặc tắt chế độ cài đặt này. Xem [](#gestures-profiles). Không có trên đồng hồ.
 
 #### Dùng cử chỉ điều hướng của Android {#gestures-android-navigation}
 
-Khi **Dùng cử chỉ điều hướng của Android** bật, các thao tác chạm bắt đầu trong vùng điều hướng bằng cử chỉ của Android ở cạnh dưới, cạnh trái và cạnh phải màn hình được chuyển đến Android mà không có khám phá bằng cách chạm. Khi đó, cử chỉ điều hướng của Android hoạt động trong mọi ứng dụng, kể cả SandFly: vuốt lên từ cạnh dưới để chuyển đến **Màn hình chính**, vuốt lên từ cạnh dưới và giữ để mở **Ứng dụng gần đây**, và vuốt vào từ cạnh trái hoặc cạnh phải để **Quay lại**. Thao tác nhấn trong các vùng này có thể kích hoạt mục dưới ngón tay mà không đặt tiêu điểm trước. Android đặt kích thước của các vùng này.
+Khi **Dùng cử chỉ điều hướng của Android** bật, các thao tác chạm bắt đầu trong vùng điều hướng bằng cử chỉ của Android ở cạnh dưới, cạnh trái và cạnh phải màn hình được chuyển đến Android mà không có khám phá bằng cách chạm. Khi đó, cử chỉ điều hướng của Android hoạt động trong mọi ứng dụng, kể cả Access Tech Screen Reader: vuốt lên từ cạnh dưới để chuyển đến **Màn hình chính**, vuốt lên từ cạnh dưới và giữ để mở **Ứng dụng gần đây**, và vuốt vào từ cạnh trái hoặc cạnh phải để **Quay lại**. Thao tác nhấn trong các vùng này có thể kích hoạt mục dưới ngón tay mà không đặt tiêu điểm trước. Android đặt kích thước của các vùng này.
 
 Chế độ cài đặt này tắt và ẩn các danh mục **Cạnh màn hình** và **Góc màn hình**, cùng các nhóm cạnh và góc của công cụ luyện cử chỉ. Chế độ cài đặt này áp dụng bất kể Android dùng chế độ điều hướng nào. Với chế độ điều hướng bằng ba nút, thao tác nhấn trên thanh điều hướng được chuyển đến Android mà không có khám phá bằng cách chạm. Tắt theo mặc định. Cần Android 11 trở lên. Không có trên đồng hồ hoặc TV.
 
@@ -274,7 +274,7 @@ Bạn cũng có thể chỉ định cử chỉ cho một lệnh từ màn hình 
 
 ### Xuất và nhập cử chỉ {#gestures-files}
 
-**Cử chỉ** > **Xuất ra tệp** lưu mọi cử chỉ của bố cục cử chỉ đang dùng vào một tệp mục, dưới dạng hồ sơ cử chỉ được đặt tên theo bố cục, chẳng hạn như **Cử chỉ SandFly**. Mọi cử chỉ trong tệp đều có lệnh, nên có thể chia sẻ tệp, hoặc nhập tệp dưới dạng hồ sơ trên **Cử chỉ** > **Hồ sơ cử chỉ**.
+**Cử chỉ** > **Xuất ra tệp** lưu mọi cử chỉ của bố cục cử chỉ đang dùng vào một tệp mục, dưới dạng hồ sơ cử chỉ được đặt tên theo bố cục, chẳng hạn như **Cử chỉ Access Tech Screen Reader**. Mọi cử chỉ trong tệp đều có lệnh, nên có thể chia sẻ tệp, hoặc nhập tệp dưới dạng hồ sơ trên **Cử chỉ** > **Hồ sơ cử chỉ**.
 
 **Cử chỉ** > **Nhập từ tệp** mở hộp thoại **Thay thế cử chỉ?**. Chọn **Nhập từ tệp**, sau đó chọn tệp. Các cử chỉ của hồ sơ cử chỉ đầu tiên trong tệp thay thế các cử chỉ của bố cục cử chỉ đang dùng. Các cử chỉ mà tệp bỏ qua, hoặc đặt thành **Mặc định**, không thay đổi. Các hồ sơ cử chỉ khác trong tệp không được nhập. Các mục khác, chẳng hạn như macro, được nhập. Xem [](#profiles-item-files).
 
@@ -293,7 +293,7 @@ Mỗi cử chỉ trên màn hình của ứng dụng hiển thị lệnh của c
 
 Lệnh **Cử chỉ cho ứng dụng này** mở màn hình của ứng dụng đang ở phía trước, để bạn có thể thêm cử chỉ trong khi dùng ứng dụng.
 
-**Xuất ra tệp** và **Nhập từ tệp** lưu cử chỉ của các ứng dụng vào tệp và đọc lại từ tệp. Xem [](#api-item-files). **SandFly directory** liệt kê cử chỉ và phím tắt của ứng dụng mà người dùng SandFly đã tải lên. Trên màn hình của một ứng dụng, mục này liệt kê cử chỉ và phím tắt của ứng dụng đó. **Upload to the SandFly directory** trên màn hình của một ứng dụng tải lên cử chỉ và phím tắt của ứng dụng, cùng với các macro mà chúng chạy. Xem [](#profiles-item-directory). Hồ sơ cử chỉ được ưu tiên hơn cử chỉ trong ứng dụng. Xem [](#gestures-profiles).
+**Xuất ra tệp** và **Nhập từ tệp** lưu cử chỉ của các ứng dụng vào tệp và đọc lại từ tệp. Xem [](#api-item-files). **Access Tech Screen Reader directory** liệt kê cử chỉ và phím tắt của ứng dụng mà người dùng Access Tech Screen Reader đã tải lên. Trên màn hình của một ứng dụng, mục này liệt kê cử chỉ và phím tắt của ứng dụng đó. **Upload to the Access Tech Screen Reader directory** trên màn hình của một ứng dụng tải lên cử chỉ và phím tắt của ứng dụng, cùng với các macro mà chúng chạy. Xem [](#profiles-item-directory). Hồ sơ cử chỉ được ưu tiên hơn cử chỉ trong ứng dụng. Xem [](#gestures-profiles).
 
 ### Hồ sơ cử chỉ {#gestures-profiles}
 
@@ -307,19 +307,19 @@ Hồ sơ cử chỉ là một bộ cử chỉ chạy các lệnh khác khi hồ 
 
 Ban đầu, mỗi cử chỉ trong hồ sơ là **Mặc định**, và chạy lệnh mà cử chỉ chạy khi không có hồ sơ: lệnh của cử chỉ trên màn hình **Cử chỉ**, trong **Cử chỉ trong ứng dụng** hoặc trong một tập lệnh. Cử chỉ được đặt thành một lệnh sẽ chạy lệnh đó, trước cử chỉ trong ứng dụng và tập lệnh. Danh sách lệnh có **Mặc định** ở đầu.
 
-Màn hình **Hồ sơ cử chỉ** cũng có **SandFly directory**, với các hồ sơ cử chỉ mà người dùng SandFly đã tải lên. Màn hình của một hồ sơ cũng có **Đổi tên**, **Di chuyển lên**, **Di chuyển xuống**, **Xuất ra tệp**, **Upload to the SandFly directory** và **Xoá hồ sơ cử chỉ**, cùng nút chuyển **Nhận dạng thao tác vuốt trước khi nhấc ngón tay** riêng, nút này theo màn hình **Cử chỉ** cho đến khi bạn thay đổi.
+Màn hình **Hồ sơ cử chỉ** cũng có **Access Tech Screen Reader directory**, với các hồ sơ cử chỉ mà người dùng Access Tech Screen Reader đã tải lên. Màn hình của một hồ sơ cũng có **Đổi tên**, **Di chuyển lên**, **Di chuyển xuống**, **Xuất ra tệp**, **Upload to the Access Tech Screen Reader directory** và **Xoá hồ sơ cử chỉ**, cùng nút chuyển **Nhận dạng thao tác vuốt trước khi nhấc ngón tay** riêng, nút này theo màn hình **Cử chỉ** cho đến khi bạn thay đổi.
 
 Để thay đổi hồ sơ đang dùng:
 
 - **Cử chỉ** > **Hồ sơ cử chỉ** > **Hồ sơ cử chỉ đang dùng**.
-- Chế độ điều khiển chức năng đọc **Hồ sơ cử chỉ** và mục **Hồ sơ cử chỉ** trong Trình đơn SandFly, hiển thị khi đã có hồ sơ.
+- Chế độ điều khiển chức năng đọc **Hồ sơ cử chỉ** và mục **Hồ sơ cử chỉ** trong Trình đơn Access Tech Screen Reader, hiển thị khi đã có hồ sơ.
 - Các lệnh **Chọn hồ sơ cử chỉ**, **Hồ sơ cử chỉ tiếp theo** và **Hồ sơ cử chỉ trước**, cùng **Dùng hồ sơ cử chỉ** cho từng hồ sơ và **Mặc định**. Bạn có thể chỉ định các lệnh này cho cử chỉ, kể cả cử chỉ trong hồ sơ, và cho phím tắt.
 
-SandFly đọc tên hồ sơ khi hồ sơ thay đổi. Tiếp theo và trước đi qua **Mặc định** rồi đến các hồ sơ theo thứ tự trên màn hình **Hồ sơ cử chỉ**. Hồ sơ không thay đổi cử chỉ vân tay hoặc phím tắt. Hồ sơ cài đặt, thay đổi các chế độ cài đặt khác, được mô tả trong [](#profiles).
+Access Tech Screen Reader đọc tên hồ sơ khi hồ sơ thay đổi. Tiếp theo và trước đi qua **Mặc định** rồi đến các hồ sơ theo thứ tự trên màn hình **Hồ sơ cử chỉ**. Hồ sơ không thay đổi cử chỉ vân tay hoặc phím tắt. Hồ sơ cài đặt, thay đổi các chế độ cài đặt khác, được mô tả trong [](#profiles).
 
 ### Liệt kê cử chỉ {#gestures-list}
 
-Lệnh **List gestures** mở danh sách các cử chỉ có lệnh, theo các danh mục của màn hình **Cử chỉ**, mỗi cử chỉ kèm lệnh của nó, chẳng hạn như "Vuốt lên rồi sang phải: Đọc từ trên cùng". Khi một hồ sơ cử chỉ đang được dùng, các cử chỉ của hồ sơ thay thế các cử chỉ của màn hình **Cử chỉ**, và tiêu đề danh sách nêu tên hồ sơ. Lệnh **List gestures in this app** chỉ liệt kê các cử chỉ của ứng dụng đang ở phía trước trong **Cử chỉ trong ứng dụng**, kể cả các cử chỉ được đặt thành **Chưa gán**. Khi ứng dụng không có cử chỉ nào, SandFly đọc "No gestures in this app". Kích hoạt một cử chỉ trong một trong hai danh sách để đóng danh sách và chạy lệnh của cử chỉ đó trong ứng dụng. Cả hai lệnh nằm trong danh mục **SandFly** và không có cử chỉ theo mặc định.
+Lệnh **List gestures** mở danh sách các cử chỉ có lệnh, theo các danh mục của màn hình **Cử chỉ**, mỗi cử chỉ kèm lệnh của nó, chẳng hạn như "Vuốt lên rồi sang phải: Đọc từ trên cùng". Khi một hồ sơ cử chỉ đang được dùng, các cử chỉ của hồ sơ thay thế các cử chỉ của màn hình **Cử chỉ**, và tiêu đề danh sách nêu tên hồ sơ. Lệnh **List gestures in this app** chỉ liệt kê các cử chỉ của ứng dụng đang ở phía trước trong **Cử chỉ trong ứng dụng**, kể cả các cử chỉ được đặt thành **Chưa gán**. Khi ứng dụng không có cử chỉ nào, Access Tech Screen Reader đọc "No gestures in this app". Kích hoạt một cử chỉ trong một trong hai danh sách để đóng danh sách và chạy lệnh của cử chỉ đó trong ứng dụng. Cả hai lệnh nằm trong danh mục **Access Tech Screen Reader** và không có cử chỉ theo mặc định.
 
 ### Lối tắt ứng dụng {#gestures-app-shortcuts}
 
@@ -335,11 +335,11 @@ Lối tắt được thêm vào danh sách, nơi bạn có thể đổi tên ho�
 
 ### Thực hành cử chỉ {#gestures-practice}
 
-**Cử chỉ** > **Thực hành cử chỉ** mở một trang nơi bạn có thể thử bất kỳ cử chỉ nào. SandFly đọc việc mà cử chỉ thực hiện thay vì chạy cử chỉ đó. Lệnh **Thực hành cử chỉ** mở cùng trang này.
+**Cử chỉ** > **Thực hành cử chỉ** mở một trang nơi bạn có thể thử bất kỳ cử chỉ nào. Access Tech Screen Reader đọc việc mà cử chỉ thực hiện thay vì chạy cử chỉ đó. Lệnh **Thực hành cử chỉ** mở cùng trang này.
 
 ### Luyện cử chỉ {#gestures-trainer}
 
-**Cử chỉ** > **Luyện cử chỉ** và **Trợ giúp và phản hồi** > **Luyện cử chỉ** đo cử chỉ so với các giới hạn mà SandFly dùng với chế độ cài đặt của bạn. Tính năng này cần Android 13 trở lên và không có trên đồng hồ hoặc TV.
+**Cử chỉ** > **Luyện cử chỉ** và **Trợ giúp và phản hồi** > **Luyện cử chỉ** đo cử chỉ so với các giới hạn mà Access Tech Screen Reader dùng với chế độ cài đặt của bạn. Tính năng này cần Android 13 trở lên và không có trên đồng hồ hoặc TV.
 
 1. Chọn một nhóm, chẳng hạn như **Một ngón tay**, **Trình đơn cạnh** hoặc **Nhấn vào mặt sau**.
 2. Đọc nội dung mô tả cử chỉ, và chọn **Bắt đầu**.

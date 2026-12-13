@@ -1,23 +1,23 @@
 ## Thông báo {#notifications}
 
-SandFly đọc thông báo mới khi thông báo đến, và có thể đọc các thông báo trong ngăn thông báo khi bạn yêu cầu hoặc vào một giờ đã đặt. **Thông báo** trong phần cài đặt SandFly đặt những thông báo nào được đọc, nội dung đọc, giọng đọc và thời điểm đọc. Mục này cũng bật danh sách thông báo của SandFly, có thể dùng thay cho ngăn thông báo.
+Access Tech Screen Reader đọc thông báo mới khi thông báo đến, và có thể đọc các thông báo trong ngăn thông báo khi bạn yêu cầu hoặc vào một giờ đã đặt. **Thông báo** trong phần cài đặt Access Tech Screen Reader đặt những thông báo nào được đọc, nội dung đọc, giọng đọc và thời điểm đọc. Mục này cũng bật danh sách thông báo của Access Tech Screen Reader, có thể dùng thay cho ngăn thông báo.
 
 Cuộc gọi đến luôn được đọc, bất kể chế độ cài đặt thông báo. **Độ chi tiết** > **Thông báo người gọi** đặt việc đọc người gọi một lần, hai đến năm lần, lặp lại trong khi cuộc gọi đổ chuông, hoặc không đọc. Xem [](#verbosity-announcements).
 
 ### Quyền truy cập thông báo {#notifications-access}
 
-Một số tính năng cần quyền truy cập thông báo cho SandFly. Bạn cấp quyền này trong phần cài đặt Android:
+Một số tính năng cần quyền truy cập thông báo cho Access Tech Screen Reader. Bạn cấp quyền này trong phần cài đặt Android:
 
 - Đọc các thông báo mà Android không gửi tới trình đọc màn hình. Xem [](#notifications-not-announced).
 - Đọc đầy đủ thông báo riêng tư khi điện thoại bị khoá.
-- **Đọc thông báo được chế độ Không làm phiền cho phép**. Khi không có quyền truy cập thông báo, SandFly không đọc thông báo nào trong khi chế độ Không làm phiền đang bật với lựa chọn này.
+- **Đọc thông báo được chế độ Không làm phiền cho phép**. Khi không có quyền truy cập thông báo, Access Tech Screen Reader không đọc thông báo nào trong khi chế độ Không làm phiền đang bật với lựa chọn này.
 - Dừng đọc một thông báo khi thông báo bị loại bỏ hoặc bị xoá.
 - Tổng hợp các thông báo trong ngăn thông báo.
-- Danh sách thông báo của SandFly.
+- Danh sách thông báo của Access Tech Screen Reader.
 - Kết thúc cuộc gọi đang diễn ra của một ứng dụng, chẳng hạn như WhatsApp, bằng **Kết thúc cuộc gọi**. Xem [](#commands-calls).
 - Đọc lặp lại người gọi trong cuộc gọi của một ứng dụng bằng **Độ chi tiết** > **Thông báo người gọi**. Xem [](#verbosity-announcements).
 
-Để cấp quyền truy cập thông báo, chọn **Bật quyền truy cập thông báo** trên màn hình **Thời điểm đọc**, **Dừng đọc** hoặc **Tổng hợp và thời gian**, rồi bật SandFly trong danh sách. Mục này chỉ hiện khi SandFly chưa có quyền truy cập thông báo. SandFly chỉ kết nối với thông báo trong khi SandFly đang bật.
+Để cấp quyền truy cập thông báo, chọn **Bật quyền truy cập thông báo** trên màn hình **Thời điểm đọc**, **Dừng đọc** hoặc **Tổng hợp và thời gian**, rồi bật Access Tech Screen Reader trong danh sách. Mục này chỉ hiện khi Access Tech Screen Reader chưa có quyền truy cập thông báo. Access Tech Screen Reader chỉ kết nối với thông báo trong khi Access Tech Screen Reader đang bật.
 
 ### Bật hoặc tắt đọc thông báo {#notifications-speech-on-off}
 
@@ -26,7 +26,7 @@ Một số tính năng cần quyền truy cập thông báo cho SandFly. Bạn c
 Bạn cũng có thể bật hoặc tắt đọc thông báo bằng:
 
 - Ô cài đặt nhanh **Đọc thông báo**.
-- Lệnh **Bật hoặc tắt đọc thông báo**. Bạn có thể gán lệnh này cho một cử chỉ hoặc phím tắt. SandFly đọc “Đã bật đọc thông báo” hoặc “Đã tắt đọc thông báo”.
+- Lệnh **Bật hoặc tắt đọc thông báo**. Bạn có thể gán lệnh này cho một cử chỉ hoặc phím tắt. Access Tech Screen Reader đọc “Đã bật đọc thông báo” hoặc “Đã tắt đọc thông báo”.
 - Một ứng dụng tự động hoá. Xem [](#notifications-automation).
 
 ### Lệnh cho thông báo {#notifications-commands}
@@ -34,21 +34,21 @@ Bạn cũng có thể bật hoặc tắt đọc thông báo bằng:
 Danh mục **Thông báo** trong **Lệnh** có:
 
 - **Đọc thông báo**: đọc các thông báo trong ngăn thông báo theo **Tổng hợp và thời gian**. Xem [](#notifications-summary).
-- **Đọc lại thông báo gần nhất**: đọc lại thông báo gần nhất mà SandFly đã đọc. Khi không có thông báo nào, SandFly đọc “Chưa đọc thông báo nào”.
+- **Đọc lại thông báo gần nhất**: đọc lại thông báo gần nhất mà Access Tech Screen Reader đã đọc. Khi không có thông báo nào, Access Tech Screen Reader đọc “Chưa đọc thông báo nào”.
 - **Dừng đọc thông báo**: dừng thông báo đang đọc và các thông báo đang chờ đọc.
 - **Bật hoặc tắt đọc thông báo**
-- **Bật hoặc tắt thông báo giờ**: đặt **Đọc giờ sau mỗi** thành **Tắt**, hoặc trở lại khoảng thời gian trước đó, hoặc thành 1 giờ nếu chưa đặt khoảng thời gian nào. SandFly đọc “Đã bật thông báo giờ” hoặc “Đã tắt thông báo giờ”.
+- **Bật hoặc tắt thông báo giờ**: đặt **Đọc giờ sau mỗi** thành **Tắt**, hoặc trở lại khoảng thời gian trước đó, hoặc thành 1 giờ nếu chưa đặt khoảng thời gian nào. Access Tech Screen Reader đọc “Đã bật thông báo giờ” hoặc “Đã tắt thông báo giờ”.
 
 Bạn có thể gán các lệnh này cho cử chỉ, phím tắt và các phương thức nhập khác. Xem [](#commands).
 
-Khi bạn dùng một cử chỉ, phím tắt hoặc phím trong lúc một thông báo đang được đọc, SandFly dừng thông báo đó và đọc chức năng của cử chỉ hoặc phím.
+Khi bạn dùng một cử chỉ, phím tắt hoặc phím trong lúc một thông báo đang được đọc, Access Tech Screen Reader dừng thông báo đó và đọc chức năng của cử chỉ hoặc phím.
 
 ### Thay đổi nội dung được đọc {#notifications-reading}
 
-**Thông báo** > **Đọc thông báo** đặt nội dung SandFly đọc cho một thông báo và cách đọc. Trong **Nội dung được đọc**:
+**Thông báo** > **Đọc thông báo** đặt nội dung Access Tech Screen Reader đọc cho một thông báo và cách đọc. Trong **Nội dung được đọc**:
 
-- **Định dạng lời đọc**: văn bản SandFly đọc cho mỗi thông báo, gồm các phần giữ chỗ: `{app}`, `{title}`, `{text}`, `{content}` (toàn bộ văn bản), `{bigtext}`, `{subtext}`, `{ticker}`, `{category}` và `{time}`. Mặc định là `{category}, {title}, {text}`.
-- **Nội dung đọc cho thông báo riêng tư**: nội dung SandFly đọc thay cho nội dung của thông báo riêng tư, với các phần giữ chỗ `{app}`, `{category}` và `{time}`. Mặc định là `{app}`.
+- **Định dạng lời đọc**: văn bản Access Tech Screen Reader đọc cho mỗi thông báo, gồm các phần giữ chỗ: `{app}`, `{title}`, `{text}`, `{content}` (toàn bộ văn bản), `{bigtext}`, `{subtext}`, `{ticker}`, `{category}` và `{time}`. Mặc định là `{category}, {title}, {text}`.
+- **Nội dung đọc cho thông báo riêng tư**: nội dung Access Tech Screen Reader đọc thay cho nội dung của thông báo riêng tư, với các phần giữ chỗ `{app}`, `{category}` và `{time}`. Mặc định là `{app}`.
 
 Trong **Văn bản**:
 
@@ -77,10 +77,10 @@ Về các chế độ cài đặt giọng nói trên màn hình này, xem [](#no
 
 Trong **Thông báo** > **Đọc thông báo** > **Giọng nói**:
 
-- **Giọng nói**: đọc thông báo bằng một trong các hồ sơ giọng nói của bạn, với mọi chế độ cài đặt của hồ sơ đó, chẳng hạn như công cụ chuyển văn bản thành lời nói khác, tốc độ và cao độ. Mặc định là **Giọng nói của SandFly**.
+- **Giọng nói**: đọc thông báo bằng một trong các hồ sơ giọng nói của bạn, với mọi chế độ cài đặt của hồ sơ đó, chẳng hạn như công cụ chuyển văn bản thành lời nói khác, tốc độ và cao độ. Mặc định là **Giọng nói của Access Tech Screen Reader**.
 - **Hồ sơ giọng nói**: mở các hồ sơ giọng nói, nơi bạn tạo và thay đổi hồ sơ. Xem [](#speech-voice-profiles).
-- **Đọc chồng lên lời nói của SandFly bằng giọng khác**: xem bên dưới. Tắt theo mặc định.
-- **Điều khiển âm lượng cho việc đọc thông báo**: âm lượng dùng để đọc thông báo: **Giống lời nói** (mặc định), **Âm lượng hỗ trợ tiếp cận**, **Âm lượng nội dung nghe nhìn**, **Âm lượng thông báo**, **Âm lượng chuông**, **Âm lượng chuông báo** hoặc **Âm lượng cuộc gọi, loa thoại**. **Giống lời nói** theo **Đầu ra âm thanh** > **Điều khiển âm lượng cho lời nói**. Xem [](#sound-speech-volume). Với âm lượng khác, thông báo đọc bằng giọng nói của SandFly được đọc trên một kết nối riêng tới công cụ chuyển văn bản thành lời nói, sau lời nói hiện tại, kể cả khi **Đọc chồng lên lời nói của SandFly bằng giọng khác** đang bật. Bản tổng hợp, giờ và mức pin đọc bằng giọng đọc thông báo được đọc trên cùng kết nối đó, trong một hàng đợi. Việc đọc thông báo không được tính là âm thanh của ứng dụng khác: việc này không dừng hoặc tắt tiếng lời nói của SandFly, **Khi đang phát nội dung nghe nhìn** không áp dụng, và ở âm lượng cuộc gọi, các phím âm lượng không hoạt động như trong cuộc gọi. Âm thanh phát trên thiết bị mà Android dùng cho âm lượng đó, không phải thiết bị đã chọn trong **Đầu ra âm thanh**, và âm thanh khác không bị giảm âm lượng trong khi phát. Âm lượng thông báo, chuông và chuông báo tuân theo chế độ im lặng và chế độ Không làm phiền như Android áp dụng cho âm lượng đó. Âm thanh trước thông báo phát ở âm lượng của âm thanh SandFly.
+- **Đọc chồng lên lời nói của Access Tech Screen Reader bằng giọng khác**: xem bên dưới. Tắt theo mặc định.
+- **Điều khiển âm lượng cho việc đọc thông báo**: âm lượng dùng để đọc thông báo: **Giống lời nói** (mặc định), **Âm lượng hỗ trợ tiếp cận**, **Âm lượng nội dung nghe nhìn**, **Âm lượng thông báo**, **Âm lượng chuông**, **Âm lượng chuông báo** hoặc **Âm lượng cuộc gọi, loa thoại**. **Giống lời nói** theo **Đầu ra âm thanh** > **Điều khiển âm lượng cho lời nói**. Xem [](#sound-speech-volume). Với âm lượng khác, thông báo đọc bằng giọng nói của Access Tech Screen Reader được đọc trên một kết nối riêng tới công cụ chuyển văn bản thành lời nói, sau lời nói hiện tại, kể cả khi **Đọc chồng lên lời nói của Access Tech Screen Reader bằng giọng khác** đang bật. Bản tổng hợp, giờ và mức pin đọc bằng giọng đọc thông báo được đọc trên cùng kết nối đó, trong một hàng đợi. Việc đọc thông báo không được tính là âm thanh của ứng dụng khác: việc này không dừng hoặc tắt tiếng lời nói của Access Tech Screen Reader, **Khi đang phát nội dung nghe nhìn** không áp dụng, và ở âm lượng cuộc gọi, các phím âm lượng không hoạt động như trong cuộc gọi. Âm thanh phát trên thiết bị mà Android dùng cho âm lượng đó, không phải thiết bị đã chọn trong **Đầu ra âm thanh**, và âm thanh khác không bị giảm âm lượng trong khi phát. Âm lượng thông báo, chuông và chuông báo tuân theo chế độ im lặng và chế độ Không làm phiền như Android áp dụng cho âm lượng đó. Âm thanh trước thông báo phát ở âm lượng của âm thanh Access Tech Screen Reader.
 - **Phát hiện ngôn ngữ**: đọc mỗi thông báo bằng ngôn ngữ của thông báo đó. Chế độ này cần **Lời nói** > **Tự động chuyển ngôn ngữ**. Xem [](#speech-languages). Tắt theo mặc định.
 - **Âm thanh trước thông báo**: phát một âm thanh trước mỗi thông báo. Tắt theo mặc định.
 
@@ -88,28 +88,28 @@ Trong **Thông báo** > **Đọc thông báo** > **Giọng nói**:
 
 Cách đọc thông báo bằng các giọng nói khác nhau:
 
-- Thông báo dùng hồ sơ giọng nói mà SandFly đang dùng được đọc sau lời nói hiện tại, trong cùng hàng đợi lời nói.
-- Thông báo dùng giọng nói khác cũng được đọc sau lời nói hiện tại, để hai giọng nói không đọc cùng lúc. Thông báo chờ tối đa 45 giây. Khi **Đọc chồng lên lời nói của SandFly bằng giọng khác** đang bật, thông báo được đọc ngay, chồng lên lời nói hiện tại.
-- **Đọc chồng lên lời nói của SandFly bằng giọng khác** không áp dụng khi **Chỉ đọc tiêu điểm do người dùng di chuyển** áp dụng cho ứng dụng ở phía trước, hoặc khi trợ lý hay cuộc gọi đang phát âm thanh. Xem [](#verbosity-own-speech).
+- Thông báo dùng hồ sơ giọng nói mà Access Tech Screen Reader đang dùng được đọc sau lời nói hiện tại, trong cùng hàng đợi lời nói.
+- Thông báo dùng giọng nói khác cũng được đọc sau lời nói hiện tại, để hai giọng nói không đọc cùng lúc. Thông báo chờ tối đa 45 giây. Khi **Đọc chồng lên lời nói của Access Tech Screen Reader bằng giọng khác** đang bật, thông báo được đọc ngay, chồng lên lời nói hiện tại.
+- **Đọc chồng lên lời nói của Access Tech Screen Reader bằng giọng khác** không áp dụng khi **Chỉ đọc tiêu điểm do người dùng di chuyển** áp dụng cho ứng dụng ở phía trước, hoặc khi trợ lý hay cuộc gọi đang phát âm thanh. Xem [](#verbosity-own-speech).
 - Khi **Im lặng khi ghi âm** trong **Lời nói** đang áp dụng, không thông báo nào được đọc. Xem [](#speech).
 - Khi các thông báo dùng giọng nói khác nhau đến cùng lúc, mỗi thông báo chờ thông báo trước đó.
 
-Nếu công cụ của một hồ sơ giọng nói gặp lỗi, SandFly đọc thông báo bằng giọng nói của SandFly.
+Nếu công cụ của một hồ sơ giọng nói gặp lỗi, Access Tech Screen Reader đọc thông báo bằng giọng nói của Access Tech Screen Reader.
 
 ### Ứng dụng {#notifications-apps}
 
 **Thông báo** > **Ứng dụng** đặt cách đọc thông báo của từng ứng dụng.
 
-- **Ứng dụng khác**: cách SandFly đọc thông báo của các ứng dụng không có chế độ cài đặt riêng: **Đọc** (mặc định), **Chỉ đọc tên ứng dụng** hoặc **Không đọc**.
+- **Ứng dụng khác**: cách Access Tech Screen Reader đọc thông báo của các ứng dụng không có chế độ cài đặt riêng: **Đọc** (mặc định), **Chỉ đọc tên ứng dụng** hoặc **Không đọc**.
 - **Ứng dụng**: các ứng dụng trong trình chạy ứng dụng, các ứng dụng có chế độ cài đặt riêng và các ứng dụng trong nhật ký, theo tên. Mỗi ứng dụng hiện chế độ cài đặt của ứng dụng đó.
 
 Cho một ứng dụng:
 
 - **Thông báo**: **Giống các ứng dụng khác** (mặc định), **Đọc**, **Chỉ đọc tên ứng dụng**, **Đọc trước** hoặc **Không đọc**. **Chỉ đọc tên ứng dụng** không bao giờ đọc nội dung thông báo. Thông báo **Đọc trước** ngắt thông báo đang được đọc.
-- **Tên được đọc**: tên SandFly đọc cho ứng dụng.
+- **Tên được đọc**: tên Access Tech Screen Reader đọc cho ứng dụng.
 - **Khoảng cách giữa các thông báo của một ứng dụng**: khoảng thời gian ngắn nhất giữa hai thông báo được đọc của ứng dụng. **Giống các ứng dụng khác** dùng chế độ cài đặt trong **Thông báo lặp lại**.
 - **Định dạng lời đọc**: định dạng lời đọc cho ứng dụng. Xem [](#notifications-reading).
-- **Giọng nói**: **Giống các ứng dụng khác**, **Giọng nói của SandFly** hoặc một hồ sơ giọng nói, chẳng hạn như hồ sơ dùng công cụ chuyển văn bản thành lời nói khác.
+- **Giọng nói**: **Giống các ứng dụng khác**, **Giọng nói của Access Tech Screen Reader** hoặc một hồ sơ giọng nói, chẳng hạn như hồ sơ dùng công cụ chuyển văn bản thành lời nói khác.
 - **Đặt lại**: xoá chế độ cài đặt của ứng dụng. Chỉ hiện cho ứng dụng có chế độ cài đặt riêng.
 
 ### Từ và nội dung thay thế {#notifications-words}
@@ -119,7 +119,7 @@ Cho một ứng dụng:
 - **Chỉ đọc thông báo có**: khi danh sách có từ, chỉ những thông báo chứa một trong các từ đó được đọc.
 - **Không đọc thông báo có**: không đọc thông báo chứa một trong các từ này.
 - **Chỉ đọc tên ứng dụng đối với**: với thông báo chứa một trong các từ này, chỉ đọc tên ứng dụng.
-- **Đọc khác đi**: văn bản mà SandFly đọc theo cách khác, chẳng hạn như đọc “lol” thành “cười lớn”. Mỗi nội dung thay thế có **Văn bản**, **Đọc là**, **Chỉ khớp toàn bộ từ** (bật theo mặc định) và **Biểu thức chính quy**.
+- **Đọc khác đi**: văn bản mà Access Tech Screen Reader đọc theo cách khác, chẳng hạn như đọc “lol” thành “cười lớn”. Mỗi nội dung thay thế có **Văn bản**, **Đọc là**, **Chỉ khớp toàn bộ từ** (bật theo mặc định) và **Biểu thức chính quy**.
 
 Để thêm một từ, chọn **Thêm từ** bên dưới danh sách, nhập văn bản, rồi chọn **OK**. Để thêm một nội dung thay thế, chọn **Thêm nội dung thay thế**. Chọn một mục để **Chỉnh sửa** hoặc **Xoá** mục đó.
 
@@ -173,7 +173,7 @@ Một quy tắc có:
 - **Thì**: các hành động. Chọn một hành động để xoá hành động đó.
 - **Xoá quy tắc**
 
-Các điều kiện là **Thiết bị Bluetooth** (một thiết bị bạn chọn hoặc **Thiết bị bất kỳ**), **Tai nghe có dây**, **Mạng Wi-Fi** (theo tên), **Thời gian trong ngày** (với **Từ**, **Đến** và **Ngày**), **Màn hình bật**, **Điện thoại bị khoá**, **Thông báo từ ứng dụng**, **Ứng dụng ở phía trước**, **Thông báo chứa** (một văn bản hoặc biểu thức chính quy), **Mức pin dưới** (một tỷ lệ phần trăm), **Đang sạc**, **Hướng ngang**, **Chế độ im lặng hoặc rung** và **Đang phát nội dung nghe nhìn**. **Thiết bị Bluetooth** cần quyền Thiết bị lân cận trên Android 12 trở lên, còn **Mạng Wi-Fi** cần quyền truy cập vị trí; SandFly yêu cầu các quyền này khi bạn thêm điều kiện.
+Các điều kiện là **Thiết bị Bluetooth** (một thiết bị bạn chọn hoặc **Thiết bị bất kỳ**), **Tai nghe có dây**, **Mạng Wi-Fi** (theo tên), **Thời gian trong ngày** (với **Từ**, **Đến** và **Ngày**), **Màn hình bật**, **Điện thoại bị khoá**, **Thông báo từ ứng dụng**, **Ứng dụng ở phía trước**, **Thông báo chứa** (một văn bản hoặc biểu thức chính quy), **Mức pin dưới** (một tỷ lệ phần trăm), **Đang sạc**, **Hướng ngang**, **Chế độ im lặng hoặc rung** và **Đang phát nội dung nghe nhìn**. **Thiết bị Bluetooth** cần quyền Thiết bị lân cận trên Android 12 trở lên, còn **Mạng Wi-Fi** cần quyền truy cập vị trí; Access Tech Screen Reader yêu cầu các quyền này khi bạn thêm điều kiện.
 
 Các hành động là: không đọc, chỉ đọc tên ứng dụng, đọc đầy đủ kể cả khi thông báo là riêng tư, dùng một định dạng lời đọc, đọc tối đa một số từ, đọc không giới hạn độ dài, giữ biểu tượng cảm xúc, đọc số liền nhau, đọc trước, đọc cả trong giờ yên lặng và những lúc khác không đọc thông báo, và đọc bằng một hồ sơ giọng nói.
 
@@ -183,12 +183,12 @@ Các mẫu là **Chỉ khi dùng tai nghe**, **Im lặng vào ban đêm** (22:00
 
 **Thông báo** > **Thông báo lặp lại** xử lý thông báo đến lại nhiều lần và ứng dụng đăng nhiều thông báo:
 
-- **Thời gian bỏ qua thông báo giống nhau**: không đọc thông báo có cùng văn bản với một thông báo đã đọc trong khoảng thời gian này. Các lựa chọn là **Tắt** (mặc định), từ 10 giây đến 1 giờ, và **Đến khi SandFly khởi động lại**.
+- **Thời gian bỏ qua thông báo giống nhau**: không đọc thông báo có cùng văn bản với một thông báo đã đọc trong khoảng thời gian này. Các lựa chọn là **Tắt** (mặc định), từ 10 giây đến 1 giờ, và **Đến khi Access Tech Screen Reader khởi động lại**.
 - **Coi các số khác nhau là giống nhau**: các thông báo chỉ khác nhau về số, chẳng hạn như tỷ lệ phần trăm của một lượt tải xuống, được coi là giống nhau. Tắt theo mặc định.
 - **Khoảng cách giữa các thông báo của một ứng dụng**: khoảng thời gian ngắn nhất giữa hai thông báo được đọc của một ứng dụng, từ 5 giây đến 15 phút. **Tắt** theo mặc định. Mỗi ứng dụng có thể có giá trị riêng. Xem [](#notifications-apps).
-- **Bỏ qua phần đầu lặp lại**: bỏ qua phần đầu lặp lại trong thông báo của một ứng dụng, chẳng hạn như tên nhóm trong ứng dụng trò chuyện. Tắt theo mặc định. **Thời gian ghi nhớ phần đầu** đặt thời gian SandFly ghi nhớ phần đầu: từ 30 giây đến 15 phút, mặc định là 1 phút.
+- **Bỏ qua phần đầu lặp lại**: bỏ qua phần đầu lặp lại trong thông báo của một ứng dụng, chẳng hạn như tên nhóm trong ứng dụng trò chuyện. Tắt theo mặc định. **Thời gian ghi nhớ phần đầu** đặt thời gian Access Tech Screen Reader ghi nhớ phần đầu: từ 30 giây đến 15 phút, mặc định là 1 phút.
 
-SandFly cũng chỉ đọc một lần khi một ứng dụng đăng lại thông báo có cùng tiêu đề và văn bản trong vòng 5 giây, hoặc đăng cùng văn bản dưới dạng thông báo tổng hợp nhóm.
+Access Tech Screen Reader cũng chỉ đọc một lần khi một ứng dụng đăng lại thông báo có cùng tiêu đề và văn bản trong vòng 5 giây, hoặc đăng cùng văn bản dưới dạng thông báo tổng hợp nhóm.
 
 ### Dừng đọc {#notifications-stop}
 
@@ -206,8 +206,8 @@ Tất cả, trừ **Chế độ bỏ túi** và **Kể cả khi loại bỏ trê
 
 **Thông báo** > **Tổng hợp và thời gian** đọc các thông báo trong ngăn thông báo và đọc giờ theo một khoảng thời gian. Trong **Tổng hợp**:
 
-- **Bật quyền truy cập thông báo**: bản tổng hợp cần quyền này. Chỉ hiện khi SandFly chưa có quyền truy cập thông báo.
-- **Đọc thông báo ngay**: đọc các thông báo trong ngăn thông báo. Cần SandFly đang bật.
+- **Bật quyền truy cập thông báo**: bản tổng hợp cần quyền này. Chỉ hiện khi Access Tech Screen Reader chưa có quyền truy cập thông báo.
+- **Đọc thông báo ngay**: đọc các thông báo trong ngăn thông báo. Cần Access Tech Screen Reader đang bật.
 - **Đọc thông báo hằng ngày**: đọc thông báo mỗi ngày vào **Thời gian**, mặc định là 08:00.
 - **Thông báo mới nhất trước**: đọc thông báo mới nhất trước. Tắt theo mặc định.
 - **Tên của bạn**: tên dùng trong lời chào ở đầu, chẳng hạn như “Chào buổi sáng. Sam.”
@@ -218,9 +218,9 @@ Bản tổng hợp bắt đầu bằng lời chào và số thông báo, chẳng
 Trong **Thông báo giờ**:
 
 - **Đọc giờ sau mỗi**: **Tắt** (mặc định), 15 phút, 30 phút, 1 giờ hoặc 3 giờ.
-- **Bật Chuông báo và lời nhắc**: mở chế độ cài đặt Android cho phép SandFly đọc giờ đúng thời điểm. Nếu không có chế độ này, Android có thể làm chậm thông báo giờ. Chỉ hiện khi **Đọc giờ sau mỗi** không phải **Tắt** và chế độ cài đặt đó đang tắt. SandFly cũng mở chế độ cài đặt Android này khi bạn chọn một khoảng thời gian cho **Đọc giờ sau mỗi** hoặc bật **Đọc thông báo hằng ngày**, trừ khi chế độ này đã bật.
-- **Định dạng thời gian**: nội dung SandFly đọc, với các phần giữ chỗ `{time}`, `{date}` và `{battery}` (tỷ lệ phần trăm pin). Mặc định là “Bây giờ là {time}”.
-- **Giọng nói**: **Giọng nói cho thông báo** (mặc định), **Giọng nói của SandFly** hoặc một hồ sơ giọng nói.
+- **Bật Chuông báo và lời nhắc**: mở chế độ cài đặt Android cho phép Access Tech Screen Reader đọc giờ đúng thời điểm. Nếu không có chế độ này, Android có thể làm chậm thông báo giờ. Chỉ hiện khi **Đọc giờ sau mỗi** không phải **Tắt** và chế độ cài đặt đó đang tắt. Access Tech Screen Reader cũng mở chế độ cài đặt Android này khi bạn chọn một khoảng thời gian cho **Đọc giờ sau mỗi** hoặc bật **Đọc thông báo hằng ngày**, trừ khi chế độ này đã bật.
+- **Định dạng thời gian**: nội dung Access Tech Screen Reader đọc, với các phần giữ chỗ `{time}`, `{date}` và `{battery}` (tỷ lệ phần trăm pin). Mặc định là “Bây giờ là {time}”.
+- **Giọng nói**: **Giọng nói cho thông báo** (mặc định), **Giọng nói của Access Tech Screen Reader** hoặc một hồ sơ giọng nói.
 
 Bản tổng hợp được đọc bằng giọng đọc thông báo.
 
@@ -228,7 +228,7 @@ Bản tổng hợp được đọc bằng giọng đọc thông báo.
 
 ### Nhật ký {#notifications-history}
 
-**Thông báo** > **Nhật ký** liệt kê 100 thông báo gần nhất đã đến kể từ khi SandFly khởi động, kèm thời gian đến của mỗi thông báo, thông báo đã được đọc hay chưa, lý do không đọc (chẳng hạn như “Không đọc: chế độ Không làm phiền”) và nội dung SandFly đã đọc. Nhật ký chỉ được lưu trong bộ nhớ.
+**Thông báo** > **Nhật ký** liệt kê 100 thông báo gần nhất đã đến kể từ khi Access Tech Screen Reader khởi động, kèm thời gian đến của mỗi thông báo, thông báo đã được đọc hay chưa, lý do không đọc (chẳng hạn như “Không đọc: chế độ Không làm phiền”) và nội dung Access Tech Screen Reader đã đọc. Nhật ký chỉ được lưu trong bộ nhớ.
 
 - **Lưu nhật ký**: bật theo mặc định.
 - **Xoá nhật ký**
@@ -243,11 +243,11 @@ Chọn một thông báo để dùng các thao tác sau, hiện kèm tên ứng 
 
 ### Kiểm tra chế độ cài đặt {#notifications-test}
 
-**Thông báo** > **Gửi thông báo thử** đăng một thông báo thử của SandFly sau 5 giây, để bạn có thể tắt màn hình hoặc mở ứng dụng khác trước. SandFly đọc thông báo đó theo chế độ cài đặt thông báo của bạn. SandFly cần quyền hiển thị thông báo.
+**Thông báo** > **Gửi thông báo thử** đăng một thông báo thử của Access Tech Screen Reader sau 5 giây, để bạn có thể tắt màn hình hoặc mở ứng dụng khác trước. Access Tech Screen Reader đọc thông báo đó theo chế độ cài đặt thông báo của bạn. Access Tech Screen Reader cần quyền hiển thị thông báo.
 
 ### Tự động hoá {#notifications-automation}
 
-Các ứng dụng tự động hoá, chẳng hạn như Tasker hoặc MacroDroid, có thể điều khiển việc đọc thông báo bằng cách gửi broadcast tới SandFly. Trước tiên, bật **Thông báo** > **Cho phép ứng dụng tự động hoá**; chế độ này tắt theo mặc định, vì mọi ứng dụng đều có thể gửi broadcast. **Thông báo** > **Tự động hoá** liệt kê các thao tác, mỗi thao tác có một broadcast action: tên gói của SandFly, theo sau là một action như `.action.READ_NOTIFICATIONS`. Chọn một thao tác để sao chép broadcast action của thao tác đó:
+Các ứng dụng tự động hoá, chẳng hạn như Tasker hoặc MacroDroid, có thể điều khiển việc đọc thông báo bằng cách gửi broadcast tới Access Tech Screen Reader. Trước tiên, bật **Thông báo** > **Cho phép ứng dụng tự động hoá**; chế độ này tắt theo mặc định, vì mọi ứng dụng đều có thể gửi broadcast. **Thông báo** > **Tự động hoá** liệt kê các thao tác, mỗi thao tác có một broadcast action: tên gói của Access Tech Screen Reader, theo sau là một action như `.action.READ_NOTIFICATIONS`. Chọn một thao tác để sao chép broadcast action của thao tác đó:
 
 - **Bật đọc thông báo**
 - **Tắt đọc thông báo**
@@ -255,9 +255,9 @@ Các ứng dụng tự động hoá, chẳng hạn như Tasker hoặc MacroDroid
 - **Dừng thông báo đang đọc**
 - **Đọc thông báo**
 
-### Danh sách thông báo của SandFly {#notifications-list}
+### Danh sách thông báo của Access Tech Screen Reader {#notifications-list}
 
-Khi **Thông báo** > **Dùng danh sách thông báo của SandFly** đang bật, lệnh **Thông báo** mở một danh sách của SandFly thay cho ngăn thông báo của hệ thống. Trên một số điện thoại, chẳng hạn như điện thoại Samsung có nhiều thông báo, ngăn thông báo của hệ thống được vẽ lại thường xuyên đến mức di chuyển trong ngăn bị chậm. Chế độ này tắt theo mặc định và cần quyền truy cập thông báo.
+Khi **Thông báo** > **Dùng danh sách thông báo của Access Tech Screen Reader** đang bật, lệnh **Thông báo** mở một danh sách của Access Tech Screen Reader thay cho ngăn thông báo của hệ thống. Trên một số điện thoại, chẳng hạn như điện thoại Samsung có nhiều thông báo, ngăn thông báo của hệ thống được vẽ lại thường xuyên đến mức di chuyển trong ngăn bị chậm. Chế độ này tắt theo mặc định và cần quyền truy cập thông báo.
 
 Trong danh sách:
 
@@ -272,7 +272,7 @@ Trong danh sách:
 - **Loại bỏ** xoá một thông báo, còn **Xoá tất cả** xoá mọi thông báo có thể xoá.
 - **Cài đặt nhanh** mở phần cài đặt nhanh.
 
-Khi điện thoại bị khoá, lệnh **Thông báo** mở ngăn thông báo của hệ thống, nơi ẩn những nội dung bạn đã chọn ẩn trên màn hình khoá. Lệnh **Ngăn thông báo của hệ thống** luôn mở ngăn thông báo của hệ thống. Danh sách của SandFly mở dưới dạng một màn hình riêng, nên ứng dụng ở phía trước bị tạm dừng. Một số ứng dụng kết thúc việc đang làm khi bị tạm dừng: việc ghép nối gỡ lỗi không dây trong Cài đặt không thành công khi bạn nhập mã ghép nối từ danh sách của SandFly. Với những trường hợp đó, hãy dùng **Ngăn thông báo của hệ thống**.
+Khi điện thoại bị khoá, lệnh **Thông báo** mở ngăn thông báo của hệ thống, nơi ẩn những nội dung bạn đã chọn ẩn trên màn hình khoá. Lệnh **Ngăn thông báo của hệ thống** luôn mở ngăn thông báo của hệ thống. Danh sách của Access Tech Screen Reader mở dưới dạng một màn hình riêng, nên ứng dụng ở phía trước bị tạm dừng. Một số ứng dụng kết thúc việc đang làm khi bị tạm dừng: việc ghép nối gỡ lỗi không dây trong Cài đặt không thành công khi bạn nhập mã ghép nối từ danh sách của Access Tech Screen Reader. Với những trường hợp đó, hãy dùng **Ngăn thông báo của hệ thống**.
 
 Chế độ cài đặt cho danh sách:
 
@@ -282,15 +282,15 @@ Chế độ cài đặt cho danh sách:
 
 ### Thông báo mà Android không thông báo {#notifications-not-announced}
 
-Android chỉ báo cho trình đọc màn hình về một thông báo mới khi thông báo đó cảnh báo người dùng. Thông báo bị chế độ Không làm phiền giữ lại, hoặc bản cập nhật mà ứng dụng đăng không kèm cảnh báo lần nữa, chẳng hạn như ứng dụng chuông cửa thay thế cảnh báo chuyển động gần nhất, không được thông báo. Khi SandFly có quyền truy cập thông báo, SandFly cũng nhận các thông báo này và đọc theo chế độ cài đặt thông báo, nên **Thời điểm đọc** > **Không làm phiền** cũng áp dụng cho các thông báo này. Thông báo tiến trình và thông báo liên tục bị bỏ qua.
+Android chỉ báo cho trình đọc màn hình về một thông báo mới khi thông báo đó cảnh báo người dùng. Thông báo bị chế độ Không làm phiền giữ lại, hoặc bản cập nhật mà ứng dụng đăng không kèm cảnh báo lần nữa, chẳng hạn như ứng dụng chuông cửa thay thế cảnh báo chuyển động gần nhất, không được thông báo. Khi Access Tech Screen Reader có quyền truy cập thông báo, Access Tech Screen Reader cũng nhận các thông báo này và đọc theo chế độ cài đặt thông báo, nên **Thời điểm đọc** > **Không làm phiền** cũng áp dụng cho các thông báo này. Thông báo tiến trình và thông báo liên tục bị bỏ qua.
 
-Khi điện thoại bị khoá, Android chỉ cung cấp cho trình đọc màn hình phiên bản công khai của thông báo riêng tư, và nhiều ứng dụng không có phiên bản này. Khi có quyền truy cập thông báo, SandFly đọc toàn bộ thông báo theo chế độ cài đặt thông báo, chẳng hạn như **Nội dung đọc cho thông báo riêng tư** và **Chỉ đọc tên ứng dụng khi bị khoá**.
+Khi điện thoại bị khoá, Android chỉ cung cấp cho trình đọc màn hình phiên bản công khai của thông báo riêng tư, và nhiều ứng dụng không có phiên bản này. Khi có quyền truy cập thông báo, Access Tech Screen Reader đọc toàn bộ thông báo theo chế độ cài đặt thông báo, chẳng hạn như **Nội dung đọc cho thông báo riêng tư** và **Chỉ đọc tên ứng dụng khi bị khoá**.
 
 ### Hành vi khác của thông báo {#notifications-other}
 
 - Thông báo ngắn (toast), tức các tin nhắn ngắn mà ứng dụng hiện ở cuối màn hình, vẫn được đọc khi chế độ Không làm phiền đang bật. Chế độ cài đặt Không làm phiền chỉ áp dụng cho thông báo.
-- Trên màn hình khoá và trong ngăn thông báo, SandFly không đọc “đã thu gọn” cho mỗi thông báo. SandFly đọc “đã mở rộng” khi bạn mở rộng một thông báo.
-- Trên những điện thoại hiện bảng của ngăn thông báo khi có thông báo cảnh báo nổi, chẳng hạn như điện thoại Vivo, SandFly không đọc tên của bảng trong vòng 3 giây sau khi thông báo đến, trừ khi sau đó bạn đã chạm vào màn hình, nhấn một phím, dùng màn hình chữ nổi hoặc ra lệnh thoại.
-- Bạn có thể loại bỏ các thông báo của SandFly, chẳng hạn như thông báo về bản cập nhật hoặc về cử chỉ đã thay đổi, kể cả trên màn hình khoá. Thông báo về việc tạm dừng SandFly và về việc tải mô hình trên thiết bị xuống vẫn còn trong khi các việc đó tiếp tục.
-- Trên đồng hồ Samsung, SandFly đọc thẻ thông báo theo thứ tự ứng dụng và tiêu đề, rồi đến tin nhắn, rồi đến thời gian, kể cả khi nhãn của thẻ không có tin nhắn. Xem [](#devices).
+- Trên màn hình khoá và trong ngăn thông báo, Access Tech Screen Reader không đọc “đã thu gọn” cho mỗi thông báo. Access Tech Screen Reader đọc “đã mở rộng” khi bạn mở rộng một thông báo.
+- Trên những điện thoại hiện bảng của ngăn thông báo khi có thông báo cảnh báo nổi, chẳng hạn như điện thoại Vivo, Access Tech Screen Reader không đọc tên của bảng trong vòng 3 giây sau khi thông báo đến, trừ khi sau đó bạn đã chạm vào màn hình, nhấn một phím, dùng màn hình chữ nổi hoặc ra lệnh thoại.
+- Bạn có thể loại bỏ các thông báo của Access Tech Screen Reader, chẳng hạn như thông báo về bản cập nhật hoặc về cử chỉ đã thay đổi, kể cả trên màn hình khoá. Thông báo về việc tạm dừng Access Tech Screen Reader và về việc tải mô hình trên thiết bị xuống vẫn còn trong khi các việc đó tiếp tục.
+- Trên đồng hồ Samsung, Access Tech Screen Reader đọc thẻ thông báo theo thứ tự ứng dụng và tiêu đề, rồi đến tin nhắn, rồi đến thời gian, kể cả khi nhãn của thẻ không có tin nhắn. Xem [](#devices).
 - Để dịch thông báo, xem [](#translation).

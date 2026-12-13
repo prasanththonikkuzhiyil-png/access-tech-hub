@@ -1,6 +1,6 @@
 ## Sound, vibration and audio output {#sound}
 
-SandFly plays a sound and a vibration for actions and events, such as moving focus, activating an item, scrolling and opening a window. **Sound and vibration** in SandFly settings turns sounds and vibrations on and off, sets their volume and strength, and holds sound themes and control sounds. **Audio output** sets where speech and sounds play, at which volume, and what happens to other audio and to calls while SandFly is on.
+Access Tech Screen Reader plays a sound and a vibration for actions and events, such as moving focus, activating an item, scrolling and opening a window. **Sound and vibration** in Access Tech Screen Reader settings turns sounds and vibrations on and off, sets their volume and strength, and holds sound themes and control sounds. **Audio output** sets where speech and sounds play, at which volume, and what happens to other audio and to calls while Access Tech Screen Reader is on.
 
 For the speech engine, voices, speech rate, speech volume and voice effects, see [](#speech). For the volume keys and **Volume change feedback**, see [](#buttons).
 
@@ -8,7 +8,7 @@ For the speech engine, voices, speech rate, speech volume and voice effects, see
 
 The **Sounds** group of **Sound and vibration** has these settings:
 
-- **Sound feedback**: plays the SandFly sounds. On by default. With it off, vibrations still play.
+- **Sound feedback**: plays the Access Tech Screen Reader sounds. On by default. With it off, vibrations still play.
 - **Sound feedback volume**: the volume of the sounds, from 5 to 100 percent in steps of 5. The default is 50 percent. Activate the slider to enter an exact percentage.
 - **Sound themes**: opens the installed sound themes, control sounds and 3D audio. See [](#sound-themes).
 - **Actions available sound**: when the **Actions available** sound plays: **Off**, **When the item gets focus**, the default, or **After the item is spoken**. See [](#sound-actions-available).
@@ -21,9 +21,9 @@ To turn off a single sound and keep the rest, see [](#sound-individual).
 
 The **Vibration** group of **Sound and vibration** has these settings. On devices without a vibrator, the group isn't shown.
 
-- **Vibration feedback**: plays the SandFly vibrations. On by default. With it off, sounds still play.
+- **Vibration feedback**: plays the Access Tech Screen Reader vibrations. On by default. With it off, sounds still play.
 - **Vibration strength**: how strong vibrations are, from 1 to 200 percent. The default is 100 percent. Activate the slider to enter an exact percentage. The setting is shown only on devices whose vibrator can vary its strength.
-- **Vibration type**: how vibrations are played. The list shows only the types the vibrator can play, and the setting is hidden when only one type is available. Until you choose a type, SandFly uses the first one in the list.
+- **Vibration type**: how vibrations are played. The list shows only the types the vibrator can play, and the setting is hidden when only one type is available. Until you choose a type, Access Tech Screen Reader uses the first one in the list.
   - **Haptic effects**: composed effects such as clicks and ticks, on Android 11 and later with a vibrator that supports them.
   - **Pulses**: vibrations of varying strength, on vibrators that can vary their strength.
   - **On and off**: the vibrator turns on and off at full strength. Every vibrator can play this type.
@@ -67,7 +67,7 @@ The sounds, by the names shown in **Individual sounds and vibrations** and in th
 | **On-device AI model loading** | The on-device AI model is loading. |
 | **Browse mode on** and **Browse mode off** | Browse mode turns on or off. See [](#web). |
 | **Keyboard opened** and **Keyboard closed** | An on-screen keyboard opens or closes. |
-| **SandFly notification** | SandFly posts a notification on a notification channel without a sound. |
+| **Access Tech Screen Reader notification** | Access Tech Screen Reader posts a notification on a notification channel without a sound. |
 | **Full charge** | The battery is fully charged, with **Announce full charge** on. See [](#verbosity-announcements). |
 | **Circle menu** | The items of the circle menu, eight notes. |
 | **Braille display connected**, **Braille display disconnected**, **Braille command failed**, **Braille auto scroll on**, **Braille auto scroll off** and **Braille keyboard calibrated** | Braille displays and the braille keyboard. See [](#braille). |
@@ -75,7 +75,7 @@ The sounds, by the names shown in **Individual sounds and vibrations** and in th
 
 #### Navigation sounds {#sound-navigation-sounds}
 
-SandFly plays no sound when a gesture starts or ends. These sounds give feedback during navigation instead:
+Access Tech Screen Reader plays no sound when a gesture starts or ends. These sounds give feedback during navigation instead:
 
 - **Next reading control** and **Previous reading control** play when you select another reading control with a gesture, the circle menu, a keyboard shortcut or the braille keyboard.
 - The edge gesture sounds play when a finger touches an edge where an edge gesture starts (**Edge gesture bottom**, a low tick), when the gesture reaches its first stage (**Edge gesture middle**), and when it reaches its second stage (**Edge gesture top**). Sliding back plays the sound of the stage the finger returns to. Lifting the finger plays nothing. For edge gestures, see [](#gestures).
@@ -84,7 +84,7 @@ SandFly plays no sound when a gesture starts or ends. These sounds give feedback
 
 #### Actions available sound {#sound-actions-available}
 
-The **Actions available** sound plays for an item with actions of its app beyond the standard ones, such as Reply and Forward on a chat message in a messaging app. Activating, long pressing, scrolling, expanding and other standard actions don't count, so an ordinary button plays no **Actions available** sound. Keys of on-screen keyboards don't count either. The actions are in the **Actions** reading control and in the SandFly menu.
+The **Actions available** sound plays for an item with actions of its app beyond the standard ones, such as Reply and Forward on a chat message in a messaging app. Activating, long pressing, scrolling, expanding and other standard actions don't count, so an ordinary button plays no **Actions available** sound. Keys of on-screen keyboards don't count either. The actions are in the **Actions** reading control and in the Access Tech Screen Reader menu.
 
 The sound has no built-in vibration; a sound theme can give it one.
 
@@ -94,11 +94,11 @@ The sound has no built-in vibration; a sound theme can give it one.
 - **When the item gets focus**: after the focus sound. The default. A vibration that the theme gives it plays in place of the focus vibration.
 - **After the item is spoken**: once the description of the item has been spoken to the end. If you move on before then, it doesn't play. While speech is off or muted by a script, it plays after the focus sound.
 
-To have SandFly say "Actions available" after such items, see [](#verbosity-items).
+To have Access Tech Screen Reader say "Actions available" after such items, see [](#verbosity-items).
 
 #### Ticks while scrolling {#sound-scroll-ticks}
 
-While you scroll a list with two fingers, SandFly plays a light tick for each item that scrolls past, so a slow drag ticks slowly and a fast drag ticks quickly. In lists that don't report their items, a tick plays for every 48 dp of scrolling. The first tick plays as soon as the drag reaches the app. The scroll sound plays with the ticks, at most every 250 ms, and its pitch rises from the top of the list to the bottom. Scrolls that SandFly makes itself play the scroll sound only.
+While you scroll a list with two fingers, Access Tech Screen Reader plays a light tick for each item that scrolls past, so a slow drag ticks slowly and a fast drag ticks quickly. In lists that don't report their items, a tick plays for every 48 dp of scrolling. The first tick plays as soon as the drag reaches the app. The scroll sound plays with the ticks, at most every 250 ms, and its pitch rises from the top of the list to the bottom. Scrolls that Access Tech Screen Reader makes itself play the scroll sound only.
 
 ### Turn off individual sounds and vibrations {#sound-individual}
 
@@ -116,13 +116,13 @@ The **Vibrations** list also has switches for vibrations without a sound: **Anno
 
 ### Sound themes {#sound-themes}
 
-A sound theme is a set of sounds and vibrations that replace the built-in ones. Each theme also has its own **Control sounds and vibrations**, **3D audio** and **Still say the kind of control** settings. The built-in sounds are the **SandFly** theme, which can't be removed.
+A sound theme is a set of sounds and vibrations that replace the built-in ones. Each theme also has its own **Control sounds and vibrations**, **3D audio** and **Still say the kind of control** settings. The built-in sounds are the **Access Tech Screen Reader** theme, which can't be removed.
 
 **Sound and vibration** > **Sound themes** has these parts:
 
 - **Create new theme**: makes a new theme. See [](#sound-themes-create).
 - **Installed themes**: each installed theme. The theme in use shows "In use" in its summary. Choose a theme to open its settings. See [](#sound-themes-manage).
-- **Install a theme**: **From a file**, **From a link**, **SandFly directory** and **From a source**. See [](#sound-themes-install).
+- **Install a theme**: **From a file**, **From a link**, **Access Tech Screen Reader directory** and **From a source**. See [](#sound-themes-install).
 - **Updates**: **Update sound themes automatically**, **Check for updates**, and the updates that wait. See [](#sound-themes-updates).
 
 #### Install a sound theme {#sound-themes-install}
@@ -131,13 +131,13 @@ A theme file is a ZIP file. To install one, use one of these:
 
 - **From a file**: choose a theme file with the system file picker.
 - **From a link**: enter or paste a link to a theme file, or to a GitHub repository with a theme in it, and choose **Install**. Links must start with `https`.
-- **SandFly directory**: themes that SandFly users uploaded. Select a theme, then **Install**, **Reviews** (see [](#scripts-directory-reviews)), or **Report** to send a reason to SandFly's developer. **Search** finds themes by name, author, uploader or description. Signing in, uploads, **Your uploads** and **Review notifications** work as for scripts; see [](#scripts-directory).
-- **From a source**: a list of repositories on GitHub, GitLab, Codeberg, Gitea or Bitbucket. Choose **Add source** and enter the address of a repository, such as `github.com/owner/repository`. Choose a source to list its theme files, and choose a theme file to install it. The list starts with the SandFly themes repository. **Remove source** removes a source from the list; themes installed from it stay installed.
-- Open a theme file with SandFly from a file manager or the downloads of a browser, or share a theme file or a link with SandFly from another app, and choose **Install sound theme**.
+- **Access Tech Screen Reader directory**: themes that Access Tech Screen Reader users uploaded. Select a theme, then **Install**, **Reviews** (see [](#scripts-directory-reviews)), or **Report** to send a reason to Access Tech Screen Reader's developer. **Search** finds themes by name, author, uploader or description. Signing in, uploads, **Your uploads** and **Review notifications** work as for scripts; see [](#scripts-directory).
+- **From a source**: a list of repositories on GitHub, GitLab, Codeberg, Gitea or Bitbucket. Choose **Add source** and enter the address of a repository, such as `github.com/owner/repository`. Choose a source to list its theme files, and choose a theme file to install it. The list starts with the Access Tech Screen Reader themes repository. **Remove source** removes a source from the list; themes installed from it stay installed.
+- Open a theme file with Access Tech Screen Reader from a file manager or the downloads of a browser, or share a theme file or a link with Access Tech Screen Reader from another app, and choose **Install sound theme**.
 
-Before installing, SandFly shows the author, the description, the number of sounds and vibrations, the license and any files it left out. Choose **Install and use** to install the theme and use it, or **Install** to install it and keep the theme in use. A theme with the same name as an installed theme replaces it.
+Before installing, Access Tech Screen Reader shows the author, the description, the number of sounds and vibrations, the license and any files it left out. Choose **Install and use** to install the theme and use it, or **Install** to install it and keep the theme in use. A theme with the same name as an installed theme replaces it.
 
-Note: Watches have no file picker. On a watch, install themes from a link. **SandFly directory**, **From a source** and updates are available on phones only.
+Note: Watches have no file picker. On a watch, install themes from a link. **Access Tech Screen Reader directory**, **From a source** and updates are available on phones only.
 
 #### Choose and manage themes {#sound-themes-manage}
 
@@ -149,20 +149,20 @@ Note: Watches have no file picker. On a watch, install themes from a link. **San
    - **About this theme**: shows the author, the description, the number of sounds and vibrations, the license and the website.
    - **Save as a theme file**: saves the theme as a ZIP file that you can share.
    - **Set version**: sets the version in the theme's `theme.json`, such as `1.2`.
-   - **Upload to the SandFly directory**: uploads the theme. A theme without a version asks for one first. A theme is identified by its name: the first account to upload a name owns it, and each upload needs a higher version. A theme with the same sounds as a theme already in the directory is refused, even with another name.
-   - **Remove**: removes the theme. Not available for the **SandFly** theme.
+   - **Upload to the Access Tech Screen Reader directory**: uploads the theme. A theme without a version asks for one first. A theme is identified by its name: the first account to upload a name owns it, and each upload needs a higher version. A theme with the same sounds as a theme already in the directory is refused, even with another name.
+   - **Remove**: removes the theme. Not available for the **Access Tech Screen Reader** theme.
 
 The settings and sounds of a theme that isn't in use can be changed and previewed; the theme in use stays in use. The actions menu of each theme in the list has **Use this theme**, **Sounds**, **Save as a theme file** and **Remove**.
 
 #### Update sound themes {#sound-themes-updates}
 
-SandFly checks themes installed from the SandFly directory or from a source for newer versions once a day. A theme is newer when the `version` in its `theme.json` is higher. To check now, go to **Sound themes** > **Check for updates**.
+Access Tech Screen Reader checks themes installed from the Access Tech Screen Reader directory or from a source for newer versions once a day. A theme is newer when the `version` in its `theme.json` is higher. To check now, go to **Sound themes** > **Check for updates**.
 
-With **Update sound themes automatically** on, SandFly installs newer versions without asking. A theme in use stays in use, with the settings of the new version. With it off, newer versions are listed under **Updates**; select one to open the install dialog. Themes installed from a file or a link aren't updated.
+With **Update sound themes automatically** on, Access Tech Screen Reader installs newer versions without asking. A theme in use stays in use, with the settings of the new version. With it off, newer versions are listed under **Updates**; select one to open the install dialog. Themes installed from a file or a link aren't updated.
 
 #### Replace single sounds {#sound-themes-replace}
 
-You can replace any sound of a theme with a sound file. To replace sounds without installing a theme, use the **SandFly** theme.
+You can replace any sound of a theme with a sound file. To replace sounds without installing a theme, use the **Access Tech Screen Reader** theme.
 
 1. Go to **Sound and vibration** > **Sound themes**.
 2. Choose a theme, then **Sounds**.
@@ -173,9 +173,9 @@ You can replace any sound of a theme with a sound file. To replace sounds withou
    - **Change folder**: opens the folder picker to choose another folder for **Choose from folder**. Shown after a folder is chosen.
    - **Preview**: plays the sound.
    - **No sound**: plays no sound for the event.
-   - **Use SandFly's sound**: goes back to the built-in sound.
+   - **Use Access Tech Screen Reader's sound**: goes back to the built-in sound.
 
-The summary of each sound shows **SandFly's sound**, **Theme sound** or **No sound**. **Unlock**, which has no built-in sound, shows **No sound** until you choose a file for it. The same actions are in the actions menu of each sound, as **Preview**, **Set to no sound**, **Use SandFly's sound** and **Choose a sound file**. **Use SandFly's sounds for all** removes every sound of the theme and uses the built-in sounds.
+The summary of each sound shows **Access Tech Screen Reader's sound**, **Theme sound** or **No sound**. **Unlock**, which has no built-in sound, shows **No sound** until you choose a file for it. The same actions are in the actions menu of each sound, as **Preview**, **Set to no sound**, **Use Access Tech Screen Reader's sound** and **Choose a sound file**. **Use Access Tech Screen Reader's sounds for all** removes every sound of the theme and uses the built-in sounds.
 
 The sound list also has sounds that **Individual sounds and vibrations** doesn't: **Volume change**, which plays for each volume step when **Volume change feedback** is set to a tone (see [](#buttons)), and the braille keyboard typing sounds, which play with **Typing sounds** on in the braille keyboard settings (see [](#braille)).
 
@@ -184,11 +184,11 @@ The sound list also has sounds that **Individual sounds and vibrations** doesn't
 Below the built-in sounds, **Sounds** lists events that have no built-in sound. They play only a sound that you choose or that a theme gives them, so nothing changes until you choose one. Their summary shows **No sound** or **Theme sound**. **No sound** removes the sound. They have no vibration and no switch in **Individual sounds and vibrations**.
 
 - **Typing**: **Character typed**, **Capital letter typed**, **Space typed**, **New line typed**, **Character typed in a password field** and **Character deleted**. They play for every keyboard, on-screen or physical, except the braille keyboard, which has its own typing sounds. A word that a keyboard replaces, such as a correction or a suggestion, plays no typing sound.
-- **Text editing**: **Text deleted**, for more than one character deleted at once; **Text cut**, **Text copied** and **Text pasted**, for the **Cut**, **Copy** and **Paste** commands of SandFly.
+- **Text editing**: **Text deleted**, for more than one character deleted at once; **Text cut**, **Text copied** and **Text pasted**, for the **Cut**, **Copy** and **Paste** commands of Access Tech Screen Reader.
 - **Moving through text**: **Move by character**, **Move by word**, **Move by line** and **Move by paragraph**. In a text field being edited, the sound plays in place of **Insertion point moved**.
 - **Focused item**: **Heading**, **Bold text** and **Italic text** (text with a bold or italic part), **Disabled item**, **Checked** and **Not checked** (checkboxes and radio buttons), **Switch on** and **Switch off** (switches and toggle buttons), and **First item in a list** and **Last item in a list**. They play with the focus sound. **Checked**, **Not checked**, **Switch on** and **Switch off** also play when a click changes the state. The last item of a list counts only when the app gives the number of items.
-- **Screen changes**: **Dialog opened**; **Pop-up opened** and **Pop-up closed**, for pop-up menus, drop-down lists and the options of an app on the home screen; **Expanded** and **Collapsed**, when a click expands or collapses an item; **Progress complete**, when a progress bar that SandFly follows reaches 100%. **Pop-up closed** plays only for a pop-up in a window of its own.
-- **SandFly**: **SandFly on** and **SandFly off**, **Speech on** and **Speech off** (the **Turn speech on or off** command), **Direct touch on** and **Direct touch off**, **Automatic translation on** and **Automatic translation off** (the **Automatic translation** reading control), and **Speech translated**, when automatic translation translates speech or a notification.
+- **Screen changes**: **Dialog opened**; **Pop-up opened** and **Pop-up closed**, for pop-up menus, drop-down lists and the options of an app on the home screen; **Expanded** and **Collapsed**, when a click expands or collapses an item; **Progress complete**, when a progress bar that Access Tech Screen Reader follows reaches 100%. **Pop-up closed** plays only for a pop-up in a window of its own.
+- **Access Tech Screen Reader**: **Access Tech Screen Reader on** and **Access Tech Screen Reader off**, **Speech on** and **Speech off** (the **Turn speech on or off** command), **Direct touch on** and **Direct touch off**, **Automatic translation on** and **Automatic translation off** (the **Automatic translation** reading control), and **Speech translated**, when automatic translation translates speech or a notification.
 
 #### Choose sounds from a folder {#sound-themes-folder}
 
@@ -200,7 +200,7 @@ The list shows subfolders first, then sound files, each sorted by name. Up to 2,
 - Choose a file to use it for the sound.
 - Choose a subfolder to list it. **Parent folder** or Back returns to the folder above.
 
-If the folder is removed or SandFly can no longer read it, the folder picker opens again.
+If the folder is removed or Access Tech Screen Reader can no longer read it, the folder picker opens again.
 
 #### Create a sound theme {#sound-themes-create}
 
@@ -226,7 +226,7 @@ For the complete file format, with every sound and vibration name, see [Sound th
 
 ### Control sounds and vibrations {#sound-control-sounds}
 
-With control sounds on, focus on a control plays a sound and a vibration for its kind of control in place of the focus sound and vibration, and SandFly doesn't say the kind of control, such as "button". There are sounds for buttons, checkboxes (also switches and toggle buttons), radio buttons, edit fields, drop-down lists, sliders, images, clocks, tabs, menu items and list items, and on web pages, links and tree items.
+With control sounds on, focus on a control plays a sound and a vibration for its kind of control in place of the focus sound and vibration, and Access Tech Screen Reader doesn't say the kind of control, such as "button". There are sounds for buttons, checkboxes (also switches and toggle buttons), radio buttons, edit fields, drop-down lists, sliders, images, clocks, tabs, menu items and list items, and on web pages, links and tree items.
 
 To turn on control sounds:
 
@@ -237,9 +237,9 @@ The settings of each theme:
 
 - **Control sounds and vibrations**: plays control sounds and vibrations.
 - **3D audio**: when control sounds play from the position of the control. See [](#sound-3d-audio).
-- **Still say the kind of control**: says the kind of control after its sound. On by default for the **SandFly** theme, off for other themes unless the theme sets it.
+- **Still say the kind of control**: says the kind of control after its sound. On by default for the **Access Tech Screen Reader** theme, off for other themes unless the theme sets it.
 
-An item that isn't a control itself, such as a row in Settings, plays the sound of the first control in it, such as its switch, and otherwise the sound of its kind of item, such as a list item. Keys of the on-screen keyboard keep the focus sound. A control vibration plays with **Sound feedback** off, so you can tell controls apart by vibration. A kind of control whose sound is turned off in **Individual sounds and vibrations**, or set to no sound by the theme, plays the focus sound, and SandFly says the kind of control.
+An item that isn't a control itself, such as a row in Settings, plays the sound of the first control in it, such as its switch, and otherwise the sound of its kind of item, such as a list item. Keys of the on-screen keyboard keep the focus sound. A control vibration plays with **Sound feedback** off, so you can tell controls apart by vibration. A kind of control whose sound is turned off in **Individual sounds and vibrations**, or set to no sound by the theme, plays the focus sound, and Access Tech Screen Reader says the kind of control.
 
 Each theme keeps its own control sound settings. Switching themes switches them.
 
@@ -249,18 +249,18 @@ Control sounds play from the position of the control on the screen: from the lef
 
 **3D audio** has these options:
 
-- **With headphones**: the default. 3D audio plays when SandFly audio goes to wired or USB headphones, a Bluetooth headset or headphones, or hearing aids. On Android 13 and later, SandFly checks where its audio plays, so a connected Bluetooth speaker or car that doesn't play SandFly audio doesn't count. On earlier versions, any connected headphones count.
+- **With headphones**: the default. 3D audio plays when Access Tech Screen Reader audio goes to wired or USB headphones, a Bluetooth headset or headphones, or hearing aids. On Android 13 and later, Access Tech Screen Reader checks where its audio plays, so a connected Bluetooth speaker or car that doesn't play Access Tech Screen Reader audio doesn't count. On earlier versions, any connected headphones count.
 - **Always**: 3D audio also on the phone speaker.
 - **Never, only left and right**: the sounds move only between left and right.
 - **With headphones, centred otherwise**: 3D audio with headphones, as **With headphones**. On the phone speaker and other outputs, the sounds play from the centre, without moving between left and right.
 
 ### Audio output settings {#sound-audio-output}
 
-**Audio output** in SandFly settings has these settings:
+**Audio output** in Access Tech Screen Reader settings has these settings:
 
 - **Audio output device**: where speech and sounds play. See [](#sound-output-device).
-- **Change output with these devices**: outputs that move SandFly audio to another output while connected. See [](#sound-speaker-devices).
-- **Output with these devices**: where SandFly audio plays while one of those outputs is connected. See [](#sound-speaker-devices).
+- **Change output with these devices**: outputs that move Access Tech Screen Reader audio to another output while connected. See [](#sound-speaker-devices).
+- **Output with these devices**: where Access Tech Screen Reader audio plays while one of those outputs is connected. See [](#sound-speaker-devices).
 - **Speaker when away from your ear**: switches calls between the earpiece and the speaker. See [](#sound-calls).
 - **Keep speech on the phone while casting**: see [](#sound-casting).
 - **Reset accessibility audio after calls**: see [](#sound-calls).
@@ -270,7 +270,7 @@ Control sounds play from the position of the control on the screen: from the lef
 
 ### Choose the audio output device {#sound-output-device}
 
-**Audio output** > **Audio output device** sets where SandFly speech and sounds play:
+**Audio output** > **Audio output device** sets where Access Tech Screen Reader speech and sounds play:
 
 - **System default**: the default. Android chooses the output.
 - **Phone speaker**: the phone speaker, also while Bluetooth or wired headphones are connected.
@@ -284,7 +284,7 @@ The **Audio output device** reading control changes the setting with a swipe up 
 
 ### Change the output with some devices {#sound-speaker-devices}
 
-**Audio output** > **Change output with these devices** lists the Bluetooth, wired and USB outputs connected now and those connected before while SandFly was on. While a device that you check is connected, SandFly plays speech and sounds on the output set in **Output with these devices**, whatever **Audio output device** is set to. For example, check a Bluetooth speaker to have speech on the phone while music plays on the speaker, and leave your earbuds unchecked to have speech in them.
+**Audio output** > **Change output with these devices** lists the Bluetooth, wired and USB outputs connected now and those connected before while Access Tech Screen Reader was on. While a device that you check is connected, Access Tech Screen Reader plays speech and sounds on the output set in **Output with these devices**, whatever **Audio output device** is set to. For example, check a Bluetooth speaker to have speech on the phone while music plays on the speaker, and leave your earbuds unchecked to have speech in them.
 
 Devices are listed by name, so two devices with the same name are one choice. Until a device has been connected, the setting shows "No Bluetooth or wired devices connected yet".
 
@@ -298,7 +298,7 @@ While the chosen output isn't connected, speech and sounds play on the phone spe
 
 ### Choose the volume for speech {#sound-speech-volume}
 
-**Audio output** > **Volume control for speech** sets the volume that speech and SandFly sounds play at:
+**Audio output** > **Volume control for speech** sets the volume that speech and Access Tech Screen Reader sounds play at:
 
 - **Accessibility volume**: the default.
 - **Media volume**.
@@ -311,15 +311,15 @@ While speech doesn't use the accessibility volume, Android plays the accessibili
 
 The **Speech volume** reading control switches between these volumes, and the **Accessibility volume** reading control changes the accessibility volume. See [](#sound-reading-controls).
 
-The **Speech on earpiece** command, in the **Speech** category of commands, switches **Volume control for speech** to **Call volume, earpiece**, and back to the volume chosen before, or to **Accessibility volume** if that is unknown. SandFly announces the volume it switched to. The command has no gesture by default; see [](#gestures-change). It changes only where SandFly speech and sounds play, not the audio of other apps.
+The **Speech on earpiece** command, in the **Speech** category of commands, switches **Volume control for speech** to **Call volume, earpiece**, and back to the volume chosen before, or to **Accessibility volume** if that is unknown. Access Tech Screen Reader announces the volume it switched to. The command has no gesture by default; see [](#gestures-change). It changes only where Access Tech Screen Reader speech and sounds play, not the audio of other apps.
 
-### Lower other audio while SandFly speaks {#sound-ducking}
+### Lower other audio while Access Tech Screen Reader speaks {#sound-ducking}
 
-**Audio output** > **Audio ducking** lowers the volume of other audio, such as music, while SandFly speaks. It's on by default. The **Audio ducking** reading control and the **Audio ducking** command, in the **Speech** group of commands, turn it on and off.
+**Audio output** > **Audio ducking** lowers the volume of other audio, such as music, while Access Tech Screen Reader speaks. It's on by default. The **Audio ducking** reading control and the **Audio ducking** command, in the **Speech** group of commands, turn it on and off.
 
 ### Low-latency audio {#sound-low-latency}
 
-**Audio output** > **Low-latency audio** plays SandFly sounds and speech through the fastest audio path of the device, so they start sooner. It's on by default on phones and tablets and off by default on watches. If speech or sounds break up or sound wrong, turn it off.
+**Audio output** > **Low-latency audio** plays Access Tech Screen Reader sounds and speech through the fastest audio path of the device, so they start sooner. It's on by default on phones and tablets and off by default on watches. If speech or sounds break up or sound wrong, turn it off.
 
 - Speech uses the fast path on Android 11 and later. On earlier versions, only sounds use it.
 - Speech plays the usual way during calls, shortly after a call starts or ends, while an app records with the microphone, and with speech engines that play their own audio.
@@ -327,22 +327,22 @@ The **Speech on earpiece** command, in the **Speech** category of commands, swit
 
 ### Keep speech on the phone while casting {#sound-casting}
 
-**Audio output** > **Keep speech on the phone while casting** stops screen casting and screen mirroring from sending SandFly speech and sounds to the TV or speaker. Screen recordings then have no SandFly audio either. It's off by default. Requires Android 10 or later.
+**Audio output** > **Keep speech on the phone while casting** stops screen casting and screen mirroring from sending Access Tech Screen Reader speech and sounds to the TV or speaker. Screen recordings then have no Access Tech Screen Reader audio either. It's off by default. Requires Android 10 or later.
 
 ### Calls {#sound-calls}
 
 **Audio output** has two settings for calls.
 
-**Speaker when away from your ear** switches a call to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up again. It's off by default and requires Android 12 or later. It works only while SandFly is on and not paused, and only moves the call between the earpiece and the speaker: Bluetooth and wired headsets stay in use. A call that starts with the phone away from your ear goes to the speaker.
+**Speaker when away from your ear** switches a call to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up again. It's off by default and requires Android 12 or later. It works only while Access Tech Screen Reader is on and not paused, and only moves the call between the earpiece and the speaker: Bluetooth and wired headsets stay in use. A call that starts with the phone away from your ear goes to the speaker.
 
 The setting needs a permission that Android doesn't give to screen readers. Until the permission is granted, the summary shows the command that grants it. To grant it, do one of these:
 
-- With Shizuku running, turn on the setting. SandFly grants the permission through Shizuku. See [](#updates).
+- With Shizuku running, turn on the setting. Access Tech Screen Reader grants the permission through Shizuku. See [](#updates).
 - Run the command with adb. To copy the command, open the actions menu on the setting and choose **Copy command**. Then return to **Audio output**. Without Shizuku, the switch is unavailable until the permission is granted.
 
-SandFly uses the proximity sensor to detect the phone at your ear.
+Access Tech Screen Reader uses the proximity sensor to detect the phone at your ear.
 
-**Reset accessibility audio after calls** moves SandFly audio back from the earpiece when Android leaves accessibility audio on the earpiece after a call, such as a call in a messaging app. It's off by default, requires Android 13 or later, and runs through Shizuku or root. Turning it on asks Shizuku to allow SandFly. Without Shizuku, the summary shows an adb command that resets the audio once; open the actions menu on the setting and choose **Copy command** to copy it.
+**Reset accessibility audio after calls** moves Access Tech Screen Reader audio back from the earpiece when Android leaves accessibility audio on the earpiece after a call, such as a call in a messaging app. It's off by default, requires Android 13 or later, and runs through Shizuku or root. Turning it on asks Shizuku to allow Access Tech Screen Reader. Without Shizuku, the summary shows an adb command that resets the audio once; open the actions menu on the setting and choose **Copy command** to copy it.
 
 ### Reading controls for sound and volume {#sound-reading-controls}
 

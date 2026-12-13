@@ -4,7 +4,7 @@ SandFly Pro to płatny dodatek z funkcjami AI.
 
 - Agent AI wykonuje w otwartej aplikacji zadanie, które wypowiesz lub wpiszesz. Możesz na przykład zlecić rozpoczęcie nowej gry. Zobacz [](#pro-agent).
 - Rozpoznawanie ekranu znajduje przyciski i inne elementy, których aplikacja nie udostępnia przez mechanizmy dostępności. Dodaje je do ekranu, żeby można je było odczytać, odnaleźć dotykiem i aktywować. Zobacz [](#pro-screen-recognition).
-- Agent do skryptów przygotowuje skrypt SandFly na podstawie opisu. Wynik możesz przejrzeć w kreatorze skryptów. Zobacz [](#pro-scripts).
+- Agent do skryptów przygotowuje skrypt Access Tech Screen Reader na podstawie opisu. Wynik możesz przejrzeć w kreatorze skryptów. Zobacz [](#pro-scripts).
 - SandFly Pro jako usługa AI opisuje obrazy i ekrany, odpowiada na pytania, obsługuje rozpoznawanie na żywo i tłumaczy tekst. Nie potrzebujesz własnego klucza API. Zobacz [](#pro-ai-service).
 
 Funkcje Pro wymagają dostępu do internetu. Agent AI, rozpoznawanie ekranu i tworzenie skryptów wymagają Androida 11 lub nowszego. Każdy kod ma miesięczny limit użycia. Zobacz [](#pro-usage).
@@ -15,7 +15,7 @@ Na głównym ekranie ustawień pozycja **SandFly Pro** znajduje się za **Usług
 
 1. Otwórz **SandFly Pro** i wybierz **Kup**. Strona zakupu otworzy się w przeglądarce.
 2. Wybierz pakiet i okres, a potem zapłać. Na tej samej stronie możesz włączyć automatyczne odnawianie. Zobacz [](#pro-auto-renewal).
-3. Po zakupie strona pokaże kod i odsyłacz, który otwiera SandFly i aktywuje kod na tym urządzeniu. Możesz też wpisać go ręcznie. Zobacz [](#pro-enter-code).
+3. Po zakupie strona pokaże kod i odsyłacz, który otwiera Access Tech Screen Reader i aktywuje kod na tym urządzeniu. Możesz też wpisać go ręcznie. Zobacz [](#pro-enter-code).
 
 Strona zakupu pokazuje ceny dla Twojego kraju. W ustawieniach **SandFly Pro** znajdziesz odsyłacze **Warunki sprzedaży** i **Polityka prywatności**.
 
@@ -29,9 +29,9 @@ Do wyboru są **SandFly Pro**, **SandFly Pro (2x)** i **SandFly Pro (4x)**. Wszy
 2. Wpisz lub wklej kod.
 3. Wybierz **Aktywuj**.
 
-SandFly poda datę, do której Pro jest aktywny na tym urządzeniu. Jeśli masz już aktywny kod, nowy okres zacznie się po zakończeniu bieżącego. SandFly odczyta nową datę ważności.
+Access Tech Screen Reader poda datę, do której Pro jest aktywny na tym urządzeniu. Jeśli masz już aktywny kod, nowy okres zacznie się po zakończeniu bieżącego. Access Tech Screen Reader odczyta nową datę ważności.
 
-Jeśli aktywacja się nie powiedzie, SandFly poda powód.
+Jeśli aktywacja się nie powiedzie, Access Tech Screen Reader poda powód.
 
 - Jeśli takiego kodu nie ma, sprawdź, czy nie ma w nim literówek.
 - Jeśli kod wygasł, **Dodaj czas** otworzy stronę odnowienia.
@@ -60,11 +60,11 @@ Automatyczne odnawianie jest domyślnie wyłączone. Możesz je wybrać podczas 
 
 Przy aktywnym odnawianiu stan zaczyna się od **Aktywne. Odnowienie** i podaje datę. Żeby zmienić kartę lub anulować odnawianie, wybierz **Zarządzaj subskrypcją**.
 
-SandFly wyświetla powiadomienie 7 dni przed odnowieniem, a przed wygaśnięciem kodu 7 dni i dzień wcześniej. Informuje też o nieudanej płatności za odnowienie. Stan podaje wtedy **Płatność nie powiodła się. Aktywne do** i datę. Zaktualizuj kartę w **Zarządzaj subskrypcją** przed tym terminem.
+Access Tech Screen Reader wyświetla powiadomienie 7 dni przed odnowieniem, a przed wygaśnięciem kodu 7 dni i dzień wcześniej. Informuje też o nieudanej płatności za odnowienie. Stan podaje wtedy **Płatność nie powiodła się. Aktywne do** i datę. Zaktualizuj kartę w **Zarządzaj subskrypcją** przed tym terminem.
 
 ### Limit użycia {#pro-usage}
 
-Każdy kod ma miesięczny limit. Wspólnie korzystają z niego agent AI, agent do skryptów, rozpoznawanie ekranu i SandFly Pro jako usługa AI. Wykorzystanie limitu sprawdzisz w stanie dostępu na ekranie **SandFly Pro**. Gdy osiągnie co najmniej 80%, SandFly poinformuje o tym po zadaniu agenta, raz w miesiącu.
+Każdy kod ma miesięczny limit. Wspólnie korzystają z niego agent AI, agent do skryptów, rozpoznawanie ekranu i SandFly Pro jako usługa AI. Wykorzystanie limitu sprawdzisz w stanie dostępu na ekranie **SandFly Pro**. Gdy osiągnie co najmniej 80%, Access Tech Screen Reader poinformuje o tym po zadaniu agenta, raz w miesiącu.
 
 Po wyczerpaniu limitu usłyszysz „Osiągnięto limit użycia SandFly Pro w tym miesiącu”. Funkcje staną się ponownie dostępne w następnym miesiącu.
 
@@ -80,18 +80,18 @@ Kod może być aktywny na ograniczonej liczbie urządzeń naraz. Żeby przenieś
 
 Jeśli nie masz dostępu do starego urządzenia, otwórz **Pomoc i opinie** > **Prześlij opinię**. Pomoc techniczna może zwolnić zajęte miejsca. Zobacz [](#help).
 
-Jeśli ta sama aktywacja zostanie wykryta na dwóch urządzeniach, na przykład po skopiowaniu ustawień z jednego telefonu na drugi, SandFly wyłączy Pro na tym urządzeniu i poinformuje o tym. Wpisz kod ponownie na ekranie **SandFly Pro**.
+Jeśli ta sama aktywacja zostanie wykryta na dwóch urządzeniach, na przykład po skopiowaniu ustawień z jednego telefonu na drugi, Access Tech Screen Reader wyłączy Pro na tym urządzeniu i poinformuje o tym. Wpisz kod ponownie na ekranie **SandFly Pro**.
 
 ### Synchronizacja ustawień {#pro-sync}
 
-**Settings sync** utrzymuje te same ustawienia na urządzeniach zalogowanych na to samo konto SandFly, w tej samej grupie synchronizacji. Każde urządzenie potrzebuje aktywnego kodu SandFly Pro. Urządzenia nie muszą mieć tego samego kodu, więc jedno konto może synchronizować więcej urządzeń, niż pozwala jeden kod. Synchronizacja jest wyłączona, dopóki jej nie włączysz, osobno na każdym urządzeniu.
+**Settings sync** utrzymuje te same ustawienia na urządzeniach zalogowanych na to samo konto Access Tech Screen Reader, w tej samej grupie synchronizacji. Każde urządzenie potrzebuje aktywnego kodu SandFly Pro. Urządzenia nie muszą mieć tego samego kodu, więc jedno konto może synchronizować więcej urządzeń, niż pozwala jeden kod. Synchronizacja jest wyłączona, dopóki jej nie włączysz, osobno na każdym urządzeniu.
 
 1. Otwórz **Kopia zapasowa i przywracanie** > **Settings sync**.
-2. Wybierz **SandFly account** i zaloguj się, jeśli na tym urządzeniu nie jest zalogowane żadne konto. Zobacz [](#sandfly-account).
+2. Wybierz **Access Tech Screen Reader account** i zaloguj się, jeśli na tym urządzeniu nie jest zalogowane żadne konto. Zobacz [](#sandfly-account).
 3. Wybierz grupę synchronizacji w **Sync group**. Zobacz [](#pro-sync-groups).
 4. Włącz **Sync this device**. Jeśli inne urządzenia w grupie mają już zsynchronizowane dane, wybierz **Replace this device's data**, żeby je pobrać, albo **Replace synced data**, żeby wysłać dane tego urządzenia.
 
-SandFly synchronizuje dane po uruchomieniu, minutę po zmianie ustawienia, co 30 minut oraz po wybraniu **Sync now**. W **What to sync** wyłącz części, których to urządzenie nie synchronizuje. Klucze API, licencja SandFly Pro i historia schowka nigdy nie są synchronizowane.
+Access Tech Screen Reader synchronizuje dane po uruchomieniu, minutę po zmianie ustawienia, co 30 minut oraz po wybraniu **Sync now**. W **What to sync** wyłącz części, których to urządzenie nie synchronizuje. Klucze API, licencja SandFly Pro i historia schowka nigdy nie są synchronizowane.
 
 **Delete synced data** usuwa z serwera dane grupy synchronizacji tego urządzenia i wyłącza synchronizację na tym urządzeniu.
 
@@ -108,22 +108,22 @@ Jeśli synchronizacja jest włączona, a grupa ma zsynchronizowane dane, wybierz
 
 Żeby usunąć dane innej grupy, wybierz ją w **Sync group**, a potem wybierz **Delete synced data**. Konto może mieć 20 grup synchronizacji.
 
-Dane zsynchronizowane przed wprowadzeniem kont SandFly należą do swojego kodu. Przejmuje je pierwsze konto, które zsynchronizuje dane na urządzeniu z tym kodem.
+Dane zsynchronizowane przed wprowadzeniem kont Access Tech Screen Reader należą do swojego kodu. Przejmuje je pierwsze konto, które zsynchronizuje dane na urządzeniu z tym kodem.
 
-#### Konto SandFly {#sandfly-account}
+#### Konto Access Tech Screen Reader {#sandfly-account}
 
-Konto SandFly to adres e-mail i nazwa. Korzystają z niego **Settings sync** i przesyłanie do katalogu SandFly. Żeby się zalogować, wykonaj te kroki.
+Konto Access Tech Screen Reader to adres e-mail i nazwa. Korzystają z niego **Settings sync** i przesyłanie do katalogu Access Tech Screen Reader. Żeby się zalogować, wykonaj te kroki.
 
-1. Wybierz **SandFly account** na ekranie **Settings sync** albo na ekranie **SandFly directory**.
-2. Wpisz swój adres e-mail. Serwer SandFly wyśle na niego kod. Adres nie jest pokazywany innym.
+1. Wybierz **Access Tech Screen Reader account** na ekranie **Settings sync** albo na ekranie **Access Tech Screen Reader directory**.
+2. Wpisz swój adres e-mail. Serwer Access Tech Screen Reader wyśle na niego kod. Adres nie jest pokazywany innym.
 3. Wpisz kod. Każde logowanie wymaga nowego kodu.
 4. W przypadku nowego konta wpisz nazwę pokazywaną przy przesłanych elementach, od 2 do 40 znaków.
 
-Gdy konto jest zalogowane, **SandFly account** pokazuje jego nazwę i adres. Wybierz je, a potem **Name shown on uploads**, żeby zmienić nazwę, albo **Sign out**, żeby wylogować się na tym urządzeniu.
+Gdy konto jest zalogowane, **Access Tech Screen Reader account** pokazuje jego nazwę i adres. Wybierz je, a potem **Name shown on uploads**, żeby zmienić nazwę, albo **Sign out**, żeby wylogować się na tym urządzeniu.
 
 ### Użyj SandFly Pro jako usługi AI {#pro-ai-service}
 
-Po aktywacji otwórz **Usługi AI** > **Usługa AI** i wybierz **SandFly Pro**. Bez własnego klucza API możesz wtedy opisywać obrazy i ekrany, zadawać o nie pytania, opisywać widok z aparatu w rozpoznawaniu na żywo oraz tłumaczyć w trybie **Usługa AI**. Jeśli w chwili aktywacji nie jest używana inna usługa, SandFly wybierze Pro automatycznie. Zobacz [](#descriptions-ai-services).
+Po aktywacji otwórz **Usługi AI** > **Usługa AI** i wybierz **SandFly Pro**. Bez własnego klucza API możesz wtedy opisywać obrazy i ekrany, zadawać o nie pytania, opisywać widok z aparatu w rozpoznawaniu na żywo oraz tłumaczyć w trybie **Usługa AI**. Jeśli w chwili aktywacji nie jest używana inna usługa, Access Tech Screen Reader wybierze Pro automatycznie. Zobacz [](#descriptions-ai-services).
 
 Jeśli SandFly Pro jest wybraną usługą AI, ale nie jest aktywny, usłyszysz komunikat „SandFly Pro nie jest aktywny. Wpisz kod w ustawieniach, w sekcji «SandFly Pro»”.
 
@@ -139,17 +139,17 @@ Agent wykonuje zadanie w otwartej aplikacji. Może stukać, przesuwać palcem, w
 
 Żeby wpisać zadanie, użyj **Wpisz zadanie dla agenta AI**. W oknie **Zadanie agenta AI** opisz zadanie i wybierz **Rozpocznij**. Możesz też wybrać **Mów**, żeby je nagrać. To samo okno otworzy się, jeśli nagrywanie nie może się rozpocząć. Gdy agent już coś robi, po użyciu **Wpisz zadanie dla agenta AI** usłyszysz „Zadanie agenta jest w toku”.
 
-Podczas pracy SandFly odczytuje komunikaty agenta. Dźwięki sygnalizują uruchomienie, pytanie i koniec. Na końcu usłyszysz podsumowanie i komunikat „Zadanie zakończone” lub „Nie ukończono zadania”.
+Podczas pracy Access Tech Screen Reader odczytuje komunikaty agenta. Dźwięki sygnalizują uruchomienie, pytanie i koniec. Na końcu usłyszysz podsumowanie i komunikat „Zadanie zakończone” lub „Nie ukończono zadania”.
 
 Oba polecenia znajdziesz w **Polecenia**, gdzie możesz przypisać je do gestów i klawiszy, oraz w opcji sterowania czytaniem **Czynności AI**. Zobacz [](#commands) i [](#descriptions-ai-actions).
 
 #### Odpowiedz na pytanie lub potwierdź czynność {#pro-agent-questions}
 
-Gdy agent potrzebuje dodatkowych informacji, SandFly odczyta pytanie i zacznie nagrywać odpowiedź. Jeśli zadanie było wpisane, otworzy się pole tekstowe. Wpisz odpowiedź i wybierz **Odpowiedz**.
+Gdy agent potrzebuje dodatkowych informacji, Access Tech Screen Reader odczyta pytanie i zacznie nagrywać odpowiedź. Jeśli zadanie było wpisane, otworzy się pole tekstowe. Wpisz odpowiedź i wybierz **Odpowiedz**.
 
 Niektóre czynności wymagają zgody. Należą do nich płatności, wysyłanie wiadomości lub wpisów, usuwanie danych, zmiana ustawień zabezpieczeń, prywatności lub dostępności, przyznawanie uprawnień, instalowanie aplikacji i wykonywanie połączeń. W oknie **Zezwolić na tę czynność?** wybierz **Zezwól** lub **Nie zezwalaj**. Gdy sprawdzenie bezpieczeństwa jest niedostępne, okno potwierdzenia pojawi się przy każdej czynności.
 
-Blokowane są między innymi wpisywanie haseł lub kodów, których nie podyktowałeś, wyłączanie SandFly oraz czynności zlecone agentowi przez tekst na ekranie. Usłyszysz „Kontrola bezpieczeństwa zablokowała czynność agenta” oraz powód. Agent nigdy nie wpisuje tekstu w polach haseł.
+Blokowane są między innymi wpisywanie haseł lub kodów, których nie podyktowałeś, wyłączanie Access Tech Screen Reader oraz czynności zlecone agentowi przez tekst na ekranie. Usłyszysz „Kontrola bezpieczeństwa zablokowała czynność agenta” oraz powód. Agent nigdy nie wpisuje tekstu w polach haseł.
 
 #### Dodaj kolejne polecenie {#pro-agent-follow-up}
 
@@ -159,7 +159,7 @@ Przez 10 minut po zakończeniu zadania kolejne zadanie kontynuuje tę samą rozm
 
 Gdy agent pracuje, ponownie użyj **Uruchom lub zatrzymaj zadanie agenta AI**. Usłyszysz „Agent zatrzymany”. Jeśli w tym momencie trwa nagrywanie zadania, to samo polecenie kończy nagranie.
 
-Po osiągnięciu limitu kroków lub czasu agent zatrzyma się sam. SandFly odczyta odpowiedni komunikat.
+Po osiągnięciu limitu kroków lub czasu agent zatrzyma się sam. Access Tech Screen Reader odczyta odpowiedni komunikat.
 
 #### Wymagania i ograniczenia {#pro-agent-limits}
 
@@ -169,25 +169,25 @@ Po osiągnięciu limitu kroków lub czasu agent zatrzyma się sam. SandFly odczy
 
 ### Rozpoznawanie elementów ekranu {#pro-screen-recognition}
 
-SandFly przesyła zrzut ekranu aplikacji do usługi Pro. Usługa znajduje elementy, których aplikacja nie udostępnia przez mechanizmy dostępności, i dodaje etykiety do elementów bez nazw. SandFly odczytuje znalezione elementy. Możesz do nich przejść dotykiem lub gestami. Dwukrotne stuknięcie powoduje dotknięcie ekranu w miejscu elementu.
+Access Tech Screen Reader przesyła zrzut ekranu aplikacji do usługi Pro. Usługa znajduje elementy, których aplikacja nie udostępnia przez mechanizmy dostępności, i dodaje etykiety do elementów bez nazw. Access Tech Screen Reader odczytuje znalezione elementy. Możesz do nich przejść dotykiem lub gestami. Dwukrotne stuknięcie powoduje dotknięcie ekranu w miejscu elementu.
 
 1. Otwórz aplikację.
-2. Wybierz **Rozpoznaj ekran** w menu SandFly lub użyj polecenia o tej samej nazwie.
+2. Wybierz **Rozpoznaj ekran** w menu Access Tech Screen Reader lub użyj polecenia o tej samej nazwie.
 
-Najpierw usłyszysz „Trwa rozpoznawanie ekranu”. Potem SandFly poda liczbę rozpoznanych elementów lub powie „Nie rozpoznano żadnych elementów”. Kolejne ekrany tej samej aplikacji będą rozpoznawane przy zmianach, dopóki nie przejdziesz do innej aplikacji albo na ekran główny.
+Najpierw usłyszysz „Trwa rozpoznawanie ekranu”. Potem Access Tech Screen Reader poda liczbę rozpoznanych elementów lub powie „Nie rozpoznano żadnych elementów”. Kolejne ekrany tej samej aplikacji będą rozpoznawane przy zmianach, dopóki nie przejdziesz do innej aplikacji albo na ekran główny.
 
-Żeby zatrzymać rozpoznawanie w aplikacji i usunąć znalezione elementy, wybierz **Wyłącz rozpoznawanie ekranu w aplikacji** z nazwą aplikacji z menu SandFly lub użyj **Włącz lub wyłącz rozpoznawanie ekranu w bieżącej aplikacji**.
+Żeby zatrzymać rozpoznawanie w aplikacji i usunąć znalezione elementy, wybierz **Wyłącz rozpoznawanie ekranu w aplikacji** z nazwą aplikacji z menu Access Tech Screen Reader lub użyj **Włącz lub wyłącz rozpoznawanie ekranu w bieżącej aplikacji**.
 
 Możesz też rozpoznawać wszystkie ekrany wybranej aplikacji przy każdym użyciu.
 
-- W otwartej aplikacji wybierz **Włącz rozpoznawanie ekranu w aplikacji** z jej nazwą w menu SandFly. Możesz użyć polecenia **Włącz lub wyłącz rozpoznawanie ekranu w bieżącej aplikacji**. Ta sama pozycja pozwala wyłączyć funkcję.
+- W otwartej aplikacji wybierz **Włącz rozpoznawanie ekranu w aplikacji** z jej nazwą w menu Access Tech Screen Reader. Możesz użyć polecenia **Włącz lub wyłącz rozpoznawanie ekranu w bieżącej aplikacji**. Ta sama pozycja pozwala wyłączyć funkcję.
 - Możesz też otworzyć **SandFly Pro** > **Automatyczne rozpoznawanie ekranu** i wybrać aplikacje z listy. Domyślnie żadna nie jest wybrana.
 
-SandFly zapamiętuje rozpoznane ekrany i pokazuje ich elementy bez kolejnego żądania. Żeby rozpoznać je od nowa, wybierz **SandFly Pro** > **Zapomnij rozpoznane ekrany**.
+Access Tech Screen Reader zapamiętuje rozpoznane ekrany i pokazuje ich elementy bez kolejnego żądania. Żeby rozpoznać je od nowa, wybierz **SandFly Pro** > **Zapomnij rozpoznane ekrany**.
 
-Obie pozycje rozpoznawania na liście **Menu SandFly** są domyślnie włączone. Możesz je tam ukryć. Zobacz [](#commands).
+Obie pozycje rozpoznawania na liście **Menu Access Tech Screen Reader** są domyślnie włączone. Możesz je tam ukryć. Zobacz [](#commands).
 
-Rozpoznawanie ekranu wymaga Androida 11 lub nowszego. Przed Androidem 14 SandFly nie może zrobić zrzutu przy ukrytym ekranie. Możesz stuknąć rozpoznane pole tekstowe, żeby przenieść do niego fokus. Polecenia edycji tekstu SandFly są w takim polu niedostępne.
+Rozpoznawanie ekranu wymaga Androida 11 lub nowszego. Przed Androidem 14 Access Tech Screen Reader nie może zrobić zrzutu przy ukrytym ekranie. Możesz stuknąć rozpoznane pole tekstowe, żeby przenieść do niego fokus. Polecenia edycji tekstu Access Tech Screen Reader są w takim polu niedostępne.
 
 ### Utwórz skrypt za pomocą SandFly Pro {#pro-scripts}
 
@@ -200,7 +200,7 @@ Agent przygotowuje skrypt na podstawie opisu i testuje go na telefonie. Korzysta
 5. Gdy pojawi się powiadomienie **SandFly Pro czeka na ekran**, otwórz wskazany ekran, a potem wybierz **Gotowe** w powiadomieniu lub ponownie uruchom **Utwórz skrypt za pomocą SandFly Pro**. Jeśli potrzebny jest test, na przykład wykonanie gestu, instrukcję znajdziesz w powiadomieniu **SandFly Pro tworzy skrypt**. Wykonaj test i wybierz **Gotowe** lub użyj **Odpowiedz**, żeby opisać wynik.
 6. Żeby wysłać wiadomość, wybierz **Odpowiedz** w powiadomieniu. Możesz na przykład zlecić pominięcie ekranu albo zakończenie pracy z zapisaniem dotychczasowego wyniku.
 
-Podczas pracy w powiadomieniu **SandFly Pro tworzy skrypt** są przyciski **Odpowiedz** i **Zatrzymaj**. Wiadomość zostanie przekazana do agenta przy następnym kroku. Jeśli w menu SandFly masz **Utwórz skrypt za pomocą SandFly Pro**, podczas pracy pozycja zmienia się na **Zatrzymaj agenta SandFly Pro**. Kiedy agent pracuje i nie czeka na Twoje działanie, ponowne użycie polecenia **Utwórz skrypt za pomocą SandFly Pro** również go zatrzymuje.
+Podczas pracy w powiadomieniu **SandFly Pro tworzy skrypt** są przyciski **Odpowiedz** i **Zatrzymaj**. Wiadomość zostanie przekazana do agenta przy następnym kroku. Jeśli w menu Access Tech Screen Reader masz **Utwórz skrypt za pomocą SandFly Pro**, podczas pracy pozycja zmienia się na **Zatrzymaj agenta SandFly Pro**. Kiedy agent pracuje i nie czeka na Twoje działanie, ponowne użycie polecenia **Utwórz skrypt za pomocą SandFly Pro** również go zatrzymuje.
 
 Po zakończeniu lub zatrzymaniu pracy skrypt otworzy się w kreatorze w sekcji **Napisany przez SandFly Pro**. Przeczytaj podsumowanie i wybierz **Akceptuj**, **Poproś o zmiany** albo **Odrzuć**. Dopóki nie zaakceptujesz wyniku, skrypt działa bez uprawnień do sieci i interfejsu Javy. Jeśli nic nie zapisano, usłyszysz „Nie zapisano żadnego skryptu”.
 

@@ -1,14 +1,14 @@
 ## Szczegółowość {#verbosity}
 
-Na ekranie **Szczegółowość** w ustawieniach SandFly możesz wybrać, co SandFly czyta o elementach, tekście, symbolach, tabelach i zmianach na ekranie. Tutaj ustawisz też, kiedy ograniczać odczyt w aplikacjach z własną mową. Ustawienia są podzielone na **Elementy**, **Tekst i symbole**, **Tabele**, **Komunikaty** i **Aplikacje z własną mową**.
+Na ekranie **Szczegółowość** w ustawieniach Access Tech Screen Reader możesz wybrać, co Access Tech Screen Reader czyta o elementach, tekście, symbolach, tabelach i zmianach na ekranie. Tutaj ustawisz też, kiedy ograniczać odczyt w aplikacjach z własną mową. Ustawienia są podzielone na **Elementy**, **Tekst i symbole**, **Tabele**, **Komunikaty** i **Aplikacje z własną mową**.
 
 Ustawienia wymowy, w tym odczyt fonetyczny i słownik mowy, znajdziesz na ekranie **Mowa**. Zobacz [](#speech). Echo klawiatury ustawisz na ekranie **Pisanie**. Zobacz [](#typing).
 
-Ten ekran otwiera polecenie **Szczegółowość**. Możesz je też dodać do menu SandFly. Zobacz [](#commands).
+Ten ekran otwiera polecenie **Szczegółowość**. Możesz je też dodać do menu Access Tech Screen Reader. Zobacz [](#commands).
 
 ### Elementy {#verbosity-items}
 
-W grupie **Elementy** wybierzesz, jakie informacje SandFly podaje o każdym elemencie.
+W grupie **Elementy** wybierzesz, jakie informacje Access Tech Screen Reader podaje o każdym elemencie.
 
 - **Odczytuj wskazówki użytkowania** odczytuje po opisie elementu podpowiedź obsługi, np. „Kliknij dwukrotnie, aby aktywować”. Domyślnie opcja jest włączona.
 - **Odczytuj typ elementu** podaje jego typ, np. „Przycisk” lub „Pole wyboru”. Domyślnie opcja jest włączona.
@@ -25,12 +25,12 @@ Ekran **Szczegółowość** > **Kolejność odczytywania informacji o elemencie*
 
 Kolejność możesz zmienić na dwa sposoby.
 
-- Naciśnij i przytrzymaj pozycję, po czym przeciągnij ją w górę lub w dół. Przy włączonym SandFly stuknij dwa razy, przytrzymaj i przeciągnij.
+- Naciśnij i przytrzymaj pozycję, po czym przeciągnij ją w górę lub w dół. Przy włączonym Access Tech Screen Reader stuknij dwa razy, przytrzymaj i przeciągnij.
 - Użyj czynności **Przenieś w górę** lub **Przenieś w dół**.
 
-SandFly podaje pozycję podczas podnoszenia, przesuwania i odkładania szczegółu.
+Access Tech Screen Reader podaje pozycję podczas podnoszenia, przesuwania i odkładania szczegółu.
 
-Ta kolejność dotyczy także wierszy z polem wyboru lub przełącznikiem bez własnego tekstu. SandFly odczytuje taki wiersz jako jeden element z tekstem wiersza w roli nazwy. Ustawienie obejmuje też przyciski i karty, których etykieta jest osobnym elementem w środku.
+Ta kolejność dotyczy także wierszy z polem wyboru lub przełącznikiem bez własnego tekstu. Access Tech Screen Reader odczytuje taki wiersz jako jeden element z tekstem wiersza w roli nazwy. Ustawienie obejmuje też przyciski i karty, których etykieta jest osobnym elementem w środku.
 
 ### Tekst i symbole {#verbosity-text}
 
@@ -38,7 +38,7 @@ W grupie **Tekst i symbole** ustawisz czytanie tekstu, interpunkcji, wielkich li
 
 - **Odczytuj znaki interpunkcyjne i symbole** ma cztery poziomy. **Wszystkie** czyta każdy znak przestankowy i symbol. **Większość** czyta większość symboli, np. & i @, a zwykłą interpunkcję, taką jak przecinki i apostrofy, zostawia syntezatorowi. **Niektóre** to opcja domyślna. Syntezator decyduje wtedy, jak czytać interpunkcję i symbole. **Brak** pomija te znaki w mowie, z wyjątkiem znaku czytanego osobno, np. przy nawigacji znak po znaku. Apostrofy i łączniki wewnątrz słów, separatory wewnątrz liczb i znaki przestankowe na końcu słów pozostają do odczytu przez syntezator. **Więcej informacji** na liście otwiera stronę o poziomach interpunkcji.
 - Opcja **Odczytuj symbole zmieniające znaczenie** pojawia się przy poziomie **Brak**. Pozostawia syntezatorowi plus lub minus bezpośrednio przed liczbą, znaki stopnia, procentu, promila i walut, a także + − × ÷ = < > między liczbami. Domyślnie opcja jest wyłączona.
-- W opcji **Wielkie litery** wybierz **Nic nie rób**, **Powiedz „wielkie”** (domyślnie), **Zmień wysokość głosu** lub **Odtwórz dźwięk**. Jeśli wybierzesz coś innego niż **Powiedz „wielkie”**, pojedynczą wielką literę SandFly przekaże syntezatorowi jako małą.
+- W opcji **Wielkie litery** wybierz **Nic nie rób**, **Powiedz „wielkie”** (domyślnie), **Zmień wysokość głosu** lub **Odtwórz dźwięk**. Jeśli wybierzesz coś innego niż **Powiedz „wielkie”**, pojedynczą wielką literę Access Tech Screen Reader przekaże syntezatorowi jako małą.
 - **Emoji**, **Podawaj liczbę powtórzonych emoji** i **Odczytuj „emoji” po nazwach emoji** są opisane w [](#verbosity-emoji).
 - **Podawaj liczbę powtórzonych symboli** podaje liczbę wystąpień symbolu, jeśli powtarza się co najmniej cztery razy. Domyślnie opcja jest włączona.
 - **Informuj o formatowaniu tekstu** i **Opcje formatowania tekstu** są opisane w [](#verbosity-text-formatting).
@@ -49,16 +49,16 @@ Poziom interpunkcji zmienisz pozycją **Odczytuj znaki interpunkcyjne i symbole*
 
 Niektóre syntezatory odczytują emoji niewyraźnie, nadają im własne nazwy lub je pomijają. Wybierz **Szczegółowość** > **Emoji**, aby ustawić sposób odczytu.
 
-- **Odczytywane przez syntezator mowy** to opcja domyślna. SandFly przekazuje emoji do syntezatora w oryginalnej postaci.
-- **Odczytywane przez SandFly** zastępuje emoji nazwami z Unicode CLDR w języku odczytywanego tekstu. Odcień skóry, rodzina, flaga i klawisz są odczytywane jako jedno emoji z jedną nazwą. Emoji bez nazwy SandFly przekazuje syntezatorowi. Gdy nazwy brakuje tylko w danym języku, używa angielskiej.
-- **Nie odczytuj** pomija emoji w tekście. Jeśli tekst składa się wyłącznie z emoji, np. przycisk reakcji, SandFly odczytuje nazwę.
+- **Odczytywane przez syntezator mowy** to opcja domyślna. Access Tech Screen Reader przekazuje emoji do syntezatora w oryginalnej postaci.
+- **Odczytywane przez Access Tech Screen Reader** zastępuje emoji nazwami z Unicode CLDR w języku odczytywanego tekstu. Odcień skóry, rodzina, flaga i klawisz są odczytywane jako jedno emoji z jedną nazwą. Emoji bez nazwy Access Tech Screen Reader przekazuje syntezatorowi. Gdy nazwy brakuje tylko w danym języku, używa angielskiej.
+- **Nie odczytuj** pomija emoji w tekście. Jeśli tekst składa się wyłącznie z emoji, np. przycisk reakcji, Access Tech Screen Reader odczytuje nazwę.
 
 Od opcji **Emoji** zależą jeszcze dwa ustawienia.
 
-- **Podawaj liczbę powtórzonych emoji** działa przy **Odczytywane przez SandFly**. Powtarzające się obok siebie emoji czyta raz z podaniem liczby, np. „3 uśmiechnięte buźki”. Do wyboru są **Wyłączone** (domyślnie) oraz progi od **2 lub więcej** do **6 lub więcej**.
+- **Podawaj liczbę powtórzonych emoji** działa przy **Odczytywane przez Access Tech Screen Reader**. Powtarzające się obok siebie emoji czyta raz z podaniem liczby, np. „3 uśmiechnięte buźki”. Do wyboru są **Wyłączone** (domyślnie) oraz progi od **2 lub więcej** do **6 lub więcej**.
 - **Odczytuj „emoji” po nazwach emoji** dodaje słowo „emoji” po każdej nazwie. Domyślnie opcja jest wyłączona. Po wybraniu **Nie odczytuj** jest niedostępna.
 
-Przy **Odczytywane przez SandFly** nawigacja po znakach podaje nazwę całego emoji raz, a nawigacja po słowach zatrzymuje się na emoji. Przy **Nie odczytuj** nawigacja po słowach je pomija. Kopiowanie lub literowanie ostatniej wypowiedzi daje same emoji w oryginalnej postaci.
+Przy **Odczytywane przez Access Tech Screen Reader** nawigacja po znakach podaje nazwę całego emoji raz, a nawigacja po słowach zatrzymuje się na emoji. Przy **Nie odczytuj** nawigacja po słowach je pomija. Kopiowanie lub literowanie ostatniej wypowiedzi daje same emoji w oryginalnej postaci.
 
 Ustawienie możesz zmieniać poleceniem **Emoji** i pozycją **Emoji** w sterowaniu czytaniem. Głos i szybkość odczytu emoji ustawisz na ekranie **Mowa**. Zobacz [](#speech-emoji).
 
@@ -82,13 +82,13 @@ Ustawienia z grupy **Tabele** działają po włączeniu **Odczytywanie informacj
 
 ### Komunikaty {#verbosity-announcements}
 
-W grupie **Komunikaty** wybierzesz, co SandFly mówi, gdy na urządzeniu coś się zmienia.
+W grupie **Komunikaty** wybierzesz, co Access Tech Screen Reader mówi, gdy na urządzeniu coś się zmienia.
 
 - W opcji **Nazwy okien** wartość **Zawsze** podaje nazwę przy otwarciu okna i po przeniesieniu fokusu z innego okna, przed odczytaniem pierwszego elementu. Domyślne **Zawsze, do rozpoczęcia odczytu pierwszego elementu** działa tak samo, ale odczyt pierwszego elementu nowego okna przerywa nazwę. **Tylko wtedy, gdy okno się otworzy** podaje nazwę przy otwarciu. **Nigdy** pomija nazwy.
-- **Zawsze odczytuj liczbę elementów z listy** podaje widoczne pozycje po każdym przewinięciu. Domyślnie opcja jest wyłączona. Wtedy SandFly nie podaje pozycji listy podczas przewijania.
+- **Zawsze odczytuj liczbę elementów z listy** podaje widoczne pozycje po każdym przewinięciu. Domyślnie opcja jest wyłączona. Wtedy Access Tech Screen Reader nie podaje pozycji listy podczas przewijania.
 - **Informuj o pełnym naładowaniu** raz mówi, że bateria jest pełna, i odtwarza dźwięk **Pełne naładowanie**, jeśli ładowarka jest podłączona. Domyślnie opcja jest wyłączona.
 - **Poziom baterii** odczytuje stan baterii podczas ładowania i poza nim. Możesz wybrać odczyt przy osiągnięciu wielokrotności 5% lub 10% albo co 15 minut, 30 minut lub godzinę. Przy wygaszonym ekranie odczyt jest pomijany. Domyślnie opcja jest wyłączona.
-- W opcji **Głos ogłaszania poziomu baterii** wybierz **Głos powiadomień**, **Głos SandFly** (domyślnie) lub jeden z profili głosowych. Zobacz [](#notifications-voice).
+- W opcji **Głos ogłaszania poziomu baterii** wybierz **Głos powiadomień**, **Głos Access Tech Screen Reader** (domyślnie) lub jeden z profili głosowych. Zobacz [](#notifications-voice).
 - **Odczytuj czas trwania połączenia** podaje długość połączenia po jego zakończeniu, liczoną od odebrania lub wybrania numeru. Połączenia nieodebrane są pomijane. Domyślnie opcja jest wyłączona.
 - **Informowanie o pokazaniu lub ukryciu klawiatury** jest domyślnie włączone.
 - **Włączanie i wyłączanie ekranu** określa komunikaty przy wygaszaniu, wybudzaniu i odblokowaniu. Zobacz [](#verbosity-screen-on-off).
@@ -127,13 +127,13 @@ Ekran **Odczytywanie stanu urządzenia** jest niedostępny na telewizorach.
 
 ### Aplikacje z własną mową {#verbosity-own-speech}
 
-Niektóre aplikacje i klawiatury mają własną mowę. Na przykład asystent czyta odpowiedź w trakcie przenoszenia fokusu ułatwień dostępu na kolejne fragmenty, a klawiatura może sama czytać klawisze. W grupie **Aplikacje z własną mową** możesz ograniczyć mowę SandFly, żeby nie słyszeć tej samej treści dwa razy. Nadal działa przenoszenie fokusu oraz odtwarzanie dźwięków i wibracji. SandFly zawsze czyta swoje ekrany.
+Niektóre aplikacje i klawiatury mają własną mowę. Na przykład asystent czyta odpowiedź w trakcie przenoszenia fokusu ułatwień dostępu na kolejne fragmenty, a klawiatura może sama czytać klawisze. W grupie **Aplikacje z własną mową** możesz ograniczyć mowę Access Tech Screen Reader, żeby nie słyszeć tej samej treści dwa razy. Nadal działa przenoszenie fokusu oraz odtwarzanie dźwięków i wibracji. Access Tech Screen Reader zawsze czyta swoje ekrany.
 
-- W opcji **Odczytuj elementy tylko po przeniesieniu fokusu przez użytkownika** wybierz **Wyłączone** (domyślnie), **We wszystkich aplikacjach** lub **W wybranych aplikacjach**. Gdy opcja działa, SandFly czyta elementy, na które przenosisz fokus dotykiem, gestem, klawiszami, monitorem brajlowskim lub poleceniem. Pomija fokus przeniesiony przez aplikację, komunikaty, zmiany obszarów dynamicznych, nazwy okien i komunikaty o zmianie okna. Dotyczy to też fokusu przeniesionego przez SandFly po zmianie okna, przewinięciu lub w ślad za fokusem wprowadzania.
+- W opcji **Odczytuj elementy tylko po przeniesieniu fokusu przez użytkownika** wybierz **Wyłączone** (domyślnie), **We wszystkich aplikacjach** lub **W wybranych aplikacjach**. Gdy opcja działa, Access Tech Screen Reader czyta elementy, na które przenosisz fokus dotykiem, gestem, klawiszami, monitorem brajlowskim lub poleceniem. Pomija fokus przeniesiony przez aplikację, komunikaty, zmiany obszarów dynamicznych, nazwy okien i komunikaty o zmianie okna. Dotyczy to też fokusu przeniesionego przez Access Tech Screen Reader po zmianie okna, przewinięciu lub w ślad za fokusem wprowadzania.
 - **Wybrane aplikacje** to lista dostępna po ustawieniu wartości **W wybranych aplikacjach**. Wybierz **Dodaj aplikację**, żeby dodać pozycję, lub wybierz już dodaną aplikację, żeby ją usunąć.
 - **Odczytuj elementy tylko po przeniesieniu fokusu przez użytkownika podczas odtwarzania dźwięku asystenta lub rozmowy** stosuje tę zasadę we wszystkich aplikacjach w trakcie odtwarzania dźwięku asystenta lub rozmowy przez inną aplikację. Fokus przenoszony przez Ciebie nadal jest odczytywany. Domyślnie opcja jest wyłączona.
-- Jeśli wyświetlana klawiatura jest na liście **Klawiatury z własną mową**, SandFly pomija jej klawisze, wpisywany i usuwany tekst oraz ruch kursora w polu edycji. Gesty i polecenia działają dalej. Nadal słyszysz tekst podczas nawigacji za pomocą sterowania czytaniem. Aby dodać klawiaturę, wybierz **Dodaj klawiaturę**.
+- Jeśli wyświetlana klawiatura jest na liście **Klawiatury z własną mową**, Access Tech Screen Reader pomija jej klawisze, wpisywany i usuwany tekst oraz ruch kursora w polu edycji. Gesty i polecenia działają dalej. Nadal słyszysz tekst podczas nawigacji za pomocą sterowania czytaniem. Aby dodać klawiaturę, wybierz **Dodaj klawiaturę**.
 
-SandFly pomija komunikaty, zmiany obszarów dynamicznych i zmiany okien usługi `com.oplus.viewtalk` na telefonach realme i OPPO. To usługa ułatwień dostępu, która przekazuje opisy obrazów, np. „Obraz może zawierać…”.
+Access Tech Screen Reader pomija komunikaty, zmiany obszarów dynamicznych i zmiany okien usługi `com.oplus.viewtalk` na telefonach realme i OPPO. To usługa ułatwień dostępu, która przekazuje opisy obrazów, np. „Obraz może zawierać…”.
 
 Pozycja **Odczytuj elementy tylko po przeniesieniu fokusu przez użytkownika** w sterowaniu czytaniem zmienia pierwsze ustawienie z tej grupy. Polecenie o tej samej nazwie wyłącza je. Przy ponownym włączeniu wybiera **W wybranych aplikacjach**, jeśli lista zawiera aplikacje, albo **We wszystkich aplikacjach**, jeśli jest pusta. Pozycja nie należy do domyślnego sterowania czytaniem. Zobacz [](#commands).

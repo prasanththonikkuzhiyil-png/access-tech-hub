@@ -1,25 +1,25 @@
 ## Commands and menus {#commands}
 
-Everything SandFly does on request is a command: moving focus, reading from the top, describing an image, opening the SandFly menu, running a macro. A command runs from a gesture, a keyboard shortcut, an arrow key, a braille cell, a menu item, a reading control or a voice command. This chapter describes the list of commands and the menus built from them: the SandFly menu, custom menus and the list of reading controls.
+Everything Access Tech Screen Reader does on request is a command: moving focus, reading from the top, describing an image, opening the Access Tech Screen Reader menu, running a macro. A command runs from a gesture, a keyboard shortcut, an arrow key, a braille cell, a menu item, a reading control or a voice command. This chapter describes the list of commands and the menus built from them: the Access Tech Screen Reader menu, custom menus and the list of reading controls.
 
 For gestures and gesture profiles, see [](#gestures). For keyboard shortcuts and keymaps, see [](#keyboards). For how to use reading controls while you read, see [](#reading). For voice commands and macros, see [](#voice-commands) and [](#macros).
 
 ### Commands {#commands-list}
 
-**Commands** in SandFly settings lists every command, in categories. Each category opens the list of its commands. Under the name of a command, SandFly lists the gestures and the keyboard shortcut that run it.
+**Commands** in Access Tech Screen Reader settings lists every command, in categories. Each category opens the list of its commands. Under the name of a command, Access Tech Screen Reader lists the gestures and the keyboard shortcut that run it.
 
-**Search commands**, at the top of the screen, stays in place while the list scrolls. As you type, the list shows the commands of every category that have each word you typed in their names, also inside a word, with the category under each name. Names that start with what you typed come first. Case and accents are ignored. SandFly says how many commands it found. The **Search** key of the keyboard closes the keyboard. Clear the field to see the categories again.
+**Search commands**, at the top of the screen, stays in place while the list scrolls. As you type, the list shows the commands of every category that have each word you typed in their names, also inside a word, with the category under each name. Names that start with what you typed come first. Case and accents are ignored. Access Tech Screen Reader says how many commands it found. The **Search** key of the keyboard closes the keyboard. Clear the field to see the categories again.
 
 The list holds only the commands that the device supports. For example, commands that need Android 11 or later, a vibrator or a braille display aren't listed on devices without them.
 
-Commands and SandFly menu items that open a settings screen, such as **Speech history**, **List gestures** or **Verbosity**, open it over the SandFly settings screen in front. Back returns to that screen. From another app, Back from the opened screen leaves the SandFly settings.
+Commands and Access Tech Screen Reader menu items that open a settings screen, such as **Speech history**, **List gestures** or **Verbosity**, open it over the Access Tech Screen Reader settings screen in front. Back returns to that screen. From another app, Back from the opened screen leaves the Access Tech Screen Reader settings.
 
 #### Command categories {#commands-categories}
 
 - **Navigation**: next and previous item, the item above, below, left and right, first and last item on the screen, containers, windows, and **Focus text inside items separately**.
 - **Navigation setting**: the **Navigation** menu, **Page navigation**, and next and previous navigation setting.
 - **Object navigation** and **Screen review**: commands for desktop-style object navigation and the review cursor, mostly for keyboards. See [](#keyboards).
-- **Activation**: **Activate**, **Touch and hold**, **Activate with a tap**, **Hold a touch on the focused item**, **Activate confirm button**, **Activate cancel button**, **Show custom actions**, **Addresses and numbers**, **Add or edit labels**, **Open SandFly menu**, **Pass through system gesture**, **Turn direct touch on or off for this app**, **Double tap taps the screen in this app**, **Ctrl in this app**, **Screen grid**, **Saved points** and **Name this point**.
+- **Activation**: **Activate**, **Touch and hold**, **Activate with a tap**, **Hold a touch on the focused item**, **Activate confirm button**, **Activate cancel button**, **Show custom actions**, **Addresses and numbers**, **Add or edit labels**, **Open Access Tech Screen Reader menu**, **Pass through system gesture**, **Turn direct touch on or off for this app**, **Double tap taps the screen in this app**, **Ctrl in this app**, **Screen grid**, **Saved points** and **Name this point**.
 - **Swipes on item**: **Swipe up on item**, **Swipe down on item**, **Swipe left on item**, **Swipe right on item**, **Hold then swipe up on item**, **Hold then swipe down on item**, **Hold then swipe left on item** and **Hold then swipe right on item**. See [](#touch-swipe-on-item).
 - **Scrolling**: scroll forward, back, up, down, left and right, to the top and to the bottom, **Refresh**, **Zoom in** and **Zoom out**.
 - **Navigate by text** and **Navigate by element**: next and previous character, word, line, sentence, paragraph, heading, link, control, button, list, table, landmark and other kinds of item.
@@ -36,7 +36,7 @@ Commands and SandFly menu items that open a settings screen, such as **Speech hi
 - **Image and screen descriptions**: **Take picture and describe**, **Describe image**, **Describe screen**, their **Speak** and **Ask about** versions, **Read text in image**, **Read text on screen**, **Read subtitles**, **Read subtitles in focused item**, **Share image of focused item**, **Share screenshot** and **Report AI response**. With SandFly Pro, also the screen recognition commands. See [](#descriptions).
 - **Live recognition**: a command for each Live recognition mode, and **Stop Live recognition**.
 - **Braille**: **Switch to braille keyboard**, **Braille commands**, **Find text**, braille command profiles, and braille display commands. See [](#braille).
-- **SandFly**: **Pause SandFly**, **Hide or show screen**, **Keep screen on or allow screen timeout**, **Show the focus indicator**, **Screen search**, gesture and settings profiles, **Gestures for this app**, **List gestures**, **List gestures in this app**, **Quick Tasks**, **Turn BlackBerry mode on or off**, **Turn arrow key navigation on or off**, **Lock or unlock touch**, **Turn explore by touch on or off**, **Turn all scripts on or off**, **Script commands**, **Verbosity**, **Turn off SandFly**, **Open tutorial**, **Practice gestures** and **Turn keyboard practice on or off**. With SandFly Pro, also **Start or stop AI agent task**.
+- **Access Tech Screen Reader**: **Pause Access Tech Screen Reader**, **Hide or show screen**, **Keep screen on or allow screen timeout**, **Show the focus indicator**, **Screen search**, gesture and settings profiles, **Gestures for this app**, **List gestures**, **List gestures in this app**, **Quick Tasks**, **Turn BlackBerry mode on or off**, **Turn arrow key navigation on or off**, **Lock or unlock touch**, **Turn explore by touch on or off**, **Turn all scripts on or off**, **Script commands**, **Verbosity**, **Turn off Access Tech Screen Reader**, **Open tutorial**, **Practice gestures** and **Turn keyboard practice on or off**. With SandFly Pro, also **Start or stop AI agent task**.
 - **Developer settings**: **Inspect focused item**, **Copy item details** and **Copy screen tree**. See [](#macros-inspect).
 - **Setting values**: a next value and a previous value command for each reading control that changes a setting, such as **Punctuation: next value**, and commands that turn settings such as **Wrap around** on or off.
 
@@ -49,8 +49,8 @@ These categories list what you add yourself, and are shown only when they have c
 - **Reading control lists**: **Next item in** and **Previous item in** a list, for each list. See [](#commands-reading-control-lists).
 - **Open app**: one command for each installed app, named **Open** and the name of the app, such as **Open Gmail**.
 - **App shortcuts** and **Accessibility shortcuts**: the shortcuts of apps and of other accessibility features. See [](#gestures-app-shortcuts).
-- **App tiles**: the quick settings tiles of installed apps. SandFly clicks the tile in the system quick settings, which it opens and closes. With Shizuku running, SandFly first adds the tile to the system quick settings when it isn't there, and clicks it through Shizuku when it isn't found there. A tile is named as the system quick settings showed it when SandFly last read them, such as the name of the device that a Bluetooth tile connects.
-- **System tiles**: the tiles of the system quick settings that **Add system tile** in the quick settings panel settings found last. With Shizuku running, **Add system tile** gives SandFly DUMP and usage access and reads the tiles from the system; otherwise it looks through the system quick settings. While SandFly has DUMP and usage access, it reads the tiles again when it starts. A system tile that SandFly has a control for, such as Wi-Fi, Hotspot or the sound mode, is that control, named as in the SandFly quick settings panel; the Internet tile is Wi-Fi. When a control needs Shizuku and Shizuku isn't running, SandFly announces "Shizuku not running". Other system tiles, such as screen recording, are named as the system names them, and are activated in the system quick settings, which SandFly opens and closes; SandFly then announces the new state. See [](#display-quick-settings-edit).
+- **App tiles**: the quick settings tiles of installed apps. Access Tech Screen Reader clicks the tile in the system quick settings, which it opens and closes. With Shizuku running, Access Tech Screen Reader first adds the tile to the system quick settings when it isn't there, and clicks it through Shizuku when it isn't found there. A tile is named as the system quick settings showed it when Access Tech Screen Reader last read them, such as the name of the device that a Bluetooth tile connects.
+- **System tiles**: the tiles of the system quick settings that **Add system tile** in the quick settings panel settings found last. With Shizuku running, **Add system tile** gives Access Tech Screen Reader DUMP and usage access and reads the tiles from the system; otherwise it looks through the system quick settings. While Access Tech Screen Reader has DUMP and usage access, it reads the tiles again when it starts. A system tile that Access Tech Screen Reader has a control for, such as Wi-Fi, Hotspot or the sound mode, is that control, named as in the Access Tech Screen Reader quick settings panel; the Internet tile is Wi-Fi. When a control needs Shizuku and Shizuku isn't running, Access Tech Screen Reader announces "Shizuku not running". Other system tiles, such as screen recording, are named as the system names them, and are activated in the system quick settings, which Access Tech Screen Reader opens and closes; Access Tech Screen Reader then announces the new state. See [](#display-quick-settings-edit).
 
 #### Speak status {#commands-status}
 
@@ -64,13 +64,13 @@ These categories list what you add yourself, and are shown only when they have c
 - In text: the character after the cursor, the length of the text, the paragraph when there is more than one, and how far into the text the cursor is, such as "Character 120 of 800, paragraph 2 of 5, 15%". In a text field with the cursor in it, this is the cursor of the field. In other text, it is the place reached by moving through the text with **Characters**, **Words**, **Lines**, **Sentences** or **Paragraphs** since focus moved to the item. Paragraphs are separated by line breaks.
 - In a list, page or other view that scrolls: how far it is scrolled, such as "Scroll position 40%". At the start it is 0% and at the end 100%. In between, the percentage is from the last scroll of the view since the window opened; before the view has scrolled, it is left out.
 
-When none of these applies, SandFly says "No position". With VoiceOver gestures, a three-finger tap runs it.
+When none of these applies, Access Tech Screen Reader says "No position". With VoiceOver gestures, a three-finger tap runs it.
 
 #### Activate confirm button and Activate cancel button {#commands-button-commands}
 
 **Activate confirm button** and **Activate cancel button**, in the **Activation** category and unassigned by default, activate a button on the screen by its label, without moving focus. **Activate confirm button** looks for labels such as **OK**, **Yes**, **Send**, **Done**, **Next**, **Save** and **Allow**; **Activate cancel button** for labels such as **Cancel**, **No**, **Close**, **Back**, **Not now** and **Skip**. A label matches when it is the same word, ignoring case and punctuation at the end.
 
-SandFly looks in the active window first, such as a dialog, then in the other app windows from the top. When several buttons match, the one nearest to the focused item is activated; with no focused item, the lowest one on the screen. When no button matches, SandFly says "No confirm button" or "No cancel button".
+Access Tech Screen Reader looks in the active window first, such as a dialog, then in the other app windows from the top. When several buttons match, the one nearest to the focused item is activated; with no focused item, the lowest one on the screen. When no button matches, Access Tech Screen Reader says "No confirm button" or "No cancel button".
 
 To change the labels, choose the command in **Commands**, then **Button labels**, and enter one label per line. Your list replaces the built-in one. To use the built-in list again, delete every label.
 
@@ -78,38 +78,38 @@ To change the labels, choose the command in **Commands**, then **Button labels**
 
 **Answer call** and **End call**, in the **System actions** category, and **Say caller**, in the **Reading** category, act on phone calls and on the calls of apps such as WhatsApp. They are unassigned by default.
 
-- **Answer call** answers the ringing call. SandFly says "No incoming call" when none rings.
-- **End call** declines the ringing call, or else ends the call in progress. SandFly says "No call" when there is none.
-- **Say caller** says the caller of the ringing call, also with **Verbosity** > **Announce caller** off. SandFly says "No incoming call" when none rings. See [](#verbosity-announcements).
+- **Answer call** answers the ringing call. Access Tech Screen Reader says "No incoming call" when none rings.
+- **End call** declines the ringing call, or else ends the call in progress. Access Tech Screen Reader says "No call" when there is none.
+- **Say caller** says the caller of the ringing call, also with **Verbosity** > **Announce caller** off. Access Tech Screen Reader says "No incoming call" when none rings. See [](#verbosity-announcements).
 
-Phone calls are answered and ended through Android. The first time, SandFly requests permission to answer calls. The calls of apps are answered, declined and ended with the buttons of their call notification. Ending a call in progress needs notification access for SandFly. See [](#notifications-access).
+Phone calls are answered and ended through Android. The first time, Access Tech Screen Reader requests permission to answer calls. The calls of apps are answered, declined and ended with the buttons of their call notification. Ending a call in progress needs notification access for Access Tech Screen Reader. See [](#notifications-access).
 
 ### Assign a gesture or keyboard shortcut to a command {#commands-assign}
 
-1. In SandFly settings, choose **Commands**.
+1. In Access Tech Screen Reader settings, choose **Commands**.
 2. Choose a category, then a command.
 3. Under **Gestures**, choose **Add gesture**, then a gesture. A gesture that runs another command shows that command after its name. Or choose **Perform gesture**, at the top of the list, make the gesture, then choose **Assign**. See [](#gestures-perform).
-4. If the gesture already runs another command, SandFly asks whether to use it for this command instead. Choose **Replace**.
+4. If the gesture already runs another command, Access Tech Screen Reader asks whether to use it for this command instead. Choose **Replace**.
 
 The command screen has these items and groups:
 
-- **Run command**: closes SandFly settings, which brings back the app shown before, and runs the command there after one second. Available only while SandFly is on.
-- **Add to SandFly menu**: adds the command at the end of the SandFly menu. While the command is in the SandFly menu or one of its submenus, the item is **Remove from SandFly menu**, which takes it out of the SandFly menu and its submenus. Custom menus aren't changed. See [](#commands-edit-menu).
+- **Run command**: closes Access Tech Screen Reader settings, which brings back the app shown before, and runs the command there after one second. Available only while Access Tech Screen Reader is on.
+- **Add to Access Tech Screen Reader menu**: adds the command at the end of the Access Tech Screen Reader menu. While the command is in the Access Tech Screen Reader menu or one of its submenus, the item is **Remove from Access Tech Screen Reader menu**, which takes it out of the Access Tech Screen Reader menu and its submenus. Custom menus aren't changed. See [](#commands-edit-menu).
 - **Add to edge menu**: adds the command at the end of the edge menu or submenu you choose. The edge is a menu while its switch is on. See [](#gestures-edge-menus).
 - **Button labels**: only for **Activate confirm button** and **Activate cancel button**, the labels that the command looks for. See [](#commands-button-commands).
 - **Gestures**: the gestures that run the command. To remove one, choose it, then **Remove gesture**.
 - **Quick Tasks**: the gestures that run the command while Quick Tasks are on, with **Add Quick Tasks gesture**. To take one out of Quick Tasks, choose it, then **Remove from Quick Tasks**. See [](#gestures-quick-tasks).
 - **Arrow key navigation**: the arrow keys of arrow key navigation that run the command, with **Add arrow keys** and **Remove arrow keys**. The group is shown only with a keymap that has arrow key navigation. See [](#keyboards).
-- **Braille cells**: the braille cells that run the command in the **Default** braille commands. **Add braille cell** records a cell that you type on the SandFly braille surface. To remove a cell, choose it, then **Remove braille cell**. See [](#braille).
-- **Keyboard shortcut**: the keyboard shortcut of the command. Choose it and press the new keys. Recording a shortcut works only while SandFly is on.
+- **Braille cells**: the braille cells that run the command in the **Default** braille commands. **Add braille cell** records a cell that you type on the Access Tech Screen Reader braille surface. To remove a cell, choose it, then **Remove braille cell**. See [](#braille).
+- **Keyboard shortcut**: the keyboard shortcut of the command. Choose it and press the new keys. Recording a shortcut works only while Access Tech Screen Reader is on.
 
 A gesture or arrow key runs one command. A command can have several gestures. To see every gesture at once, use the **Gestures** screen. See [](#gestures).
 
 The menus, macros and voice commands that this chapter describes have a **Gestures and keyboard shortcut** item on their own screens, which opens this screen for the command that runs them.
 
-### SandFly menu {#commands-sandfly-menu}
+### Access Tech Screen Reader menu {#commands-sandfly-menu}
 
-The SandFly menu lists commands and settings for the focused item and for SandFly. To open it, use the **Open SandFly menu** command. In the SandFly gesture layout, swipe up then right, swipe down then right, or tap with three fingers. See [](#appendix-gestures).
+The Access Tech Screen Reader menu lists commands and settings for the focused item and for Access Tech Screen Reader. To open it, use the **Open Access Tech Screen Reader menu** command. In the Access Tech Screen Reader gesture layout, swipe up then right, swipe down then right, or tap with three fingers. See [](#appendix-gestures).
 
 The menu opens as a list. Swipe right or left to move through the items, and double-tap to choose one. An item that opens more items opens a submenu. To close the menu without choosing an item, use **Back**.
 
@@ -127,21 +127,21 @@ Some items appear only when they apply to the focused item or the screen:
 
 #### Circle menu {#commands-circle-menu}
 
-**SandFly menu** > **Circle menu** shows the SandFly menu as a circle. Each item is a slice of the screen around the middle of the circle. Slide your finger to an item and lift it to choose the item, or lift in the middle of the circle to close the menu. An item that opens more items shows them in a new circle at the same place. Off by default.
+**Access Tech Screen Reader menu** > **Circle menu** shows the Access Tech Screen Reader menu as a circle. Each item is a slice of the screen around the middle of the circle. Slide your finger to an item and lift it to choose the item, or lift in the middle of the circle to close the menu. An item that opens more items shows them in a new circle at the same place. Off by default.
 
 The middle of the circle is where the gesture that opened the menu ended; for a gesture with more than one finger, the point between the fingers. Near an edge of the screen, the circle moves only as far as needed to stay clear of the status bar, the navigation bar and the camera cutout. A menu opened with a keyboard, a braille display or a voice command, or on Android 12 and earlier, opens in the middle of the screen.
 
 If you open the menu with a gesture that ends with your fingers on the screen, such as a double-tap and hold, slide those fingers to an item and lift them. The place where your fingers were is the middle of the circle.
 
-### Change the SandFly menu {#commands-edit-menu}
+### Change the Access Tech Screen Reader menu {#commands-edit-menu}
 
-The SandFly menu is a list of commands and submenus. Any command can be in it.
+The Access Tech Screen Reader menu is a list of commands and submenus. Any command can be in it.
 
-1. In SandFly settings, choose **SandFly menu**.
+1. In Access Tech Screen Reader settings, choose **Access Tech Screen Reader menu**.
 2. Choose **Add command**. The commands are listed by category. Categories are collapsed; double-tap a category to expand it. To find a command by name, type in the **Search** field at the top.
-3. Double-tap a command. SandFly adds it at the end of the menu and announces "added". The command leaves the list, and focus stays in the category, or, among the commands that **Search** found, moves to the next one.
+3. Double-tap a command. Access Tech Screen Reader adds it at the end of the menu and announces "added". The command leaves the list, and focus stays in the category, or, among the commands that **Search** found, moves to the next one.
 
-You can also add a command from its screen in **Commands**, with **Add to SandFly menu**. See [](#commands-assign).
+You can also add a command from its screen in **Commands**, with **Add to Access Tech Screen Reader menu**. See [](#commands-assign).
 
 To add a submenu, choose **Add submenu** and enter its name. Choose the submenu in the list and then **Open** to add commands and more submenus to it, with **Add command** and **Add submenu** on its own screen. Submenus can be nested up to 12 levels.
 
@@ -151,7 +151,7 @@ To add a submenu, choose **Add submenu** and enter its name. Choose the submenu 
 - **Move up** and **Move down**: move the item one place.
 - **Move to top** and **Move to bottom**: move the item to the first or last place.
 - **Move before…**: lists the other items, and moves the item right before the one you choose.
-- **Move to**: moves the item to the end of another menu or submenu, named by its path, such as "SandFly menu > Reading". A command already there isn't added twice.
+- **Move to**: moves the item to the end of another menu or submenu, named by its path, such as "Access Tech Screen Reader menu > Reading". A command already there isn't added twice.
 - **Rename** and **Delete**: rename or delete a submenu. Deleting a submenu deletes everything in it.
 - **Remove**: removes a command from the menu.
 
@@ -162,32 +162,32 @@ Some items have options, which follow the item in **Current** and are hidden whi
 
 **Circle menu** follows the list. See [](#commands-circle-menu).
 
-**Reset to default** restores the default items and order of the SandFly menu, after you confirm.
+**Reset to default** restores the default items and order of the Access Tech Screen Reader menu, after you confirm.
 
 #### Default items {#commands-menu-defaults}
 
-By default, the SandFly menu has **Spelling / grammar suggestions**, script items, **Describe image**, **Describe screen**, **Read from focused item**, **Gesture profile**, **Gestures for this app**, **Hide or show screen**, **Pause SandFly**, **Turn off SandFly**, **SandFly settings**, **Send feedback**, **Text-to-speech** and **Split screen**. With SandFly Pro, it also has the screen recognition items. Items such as **Actions**, **Screen search**, **Navigation**, **Read from top**, **Copy last spoken phrase**, **Voice commands**, **Verbosity**, **Spoken language**, **Inspect focused item** and **Copy item details** are off by default; add them with **Add command**.
+By default, the Access Tech Screen Reader menu has **Spelling / grammar suggestions**, script items, **Describe image**, **Describe screen**, **Read from focused item**, **Gesture profile**, **Gestures for this app**, **Hide or show screen**, **Pause Access Tech Screen Reader**, **Turn off Access Tech Screen Reader**, **Access Tech Screen Reader settings**, **Send feedback**, **Text-to-speech** and **Split screen**. With SandFly Pro, it also has the screen recognition items. Items such as **Actions**, **Screen search**, **Navigation**, **Read from top**, **Copy last spoken phrase**, **Voice commands**, **Verbosity**, **Spoken language**, **Inspect focused item** and **Copy item details** are off by default; add them with **Add command**.
 
-On watches, the SandFly menu settings are a list of switches in a fixed order. See [](#devices).
+On watches, the Access Tech Screen Reader menu settings are a list of switches in a fixed order. See [](#devices).
 
 ### Custom menus {#commands-custom-menus}
 
-A custom menu is a menu of commands and submenus that you make, apart from the SandFly menu. Each custom menu is a command in the **Custom menus** category, so a gesture, a keyboard shortcut, an arrow key or a menu item can open it.
+A custom menu is a menu of commands and submenus that you make, apart from the Access Tech Screen Reader menu. Each custom menu is a command in the **Custom menus** category, so a gesture, a keyboard shortcut, an arrow key or a menu item can open it.
 
 To make a custom menu:
 
-1. In SandFly settings, choose **Custom menus**.
+1. In Access Tech Screen Reader settings, choose **Custom menus**.
 2. Choose **Add menu** and enter a name.
-3. Choose the new menu, then **Add command** or **Add submenu**. The menu screen works as the SandFly menu screen does. See [](#commands-edit-menu).
+3. Choose the new menu, then **Add command** or **Add submenu**. The menu screen works as the Access Tech Screen Reader menu screen does. See [](#commands-edit-menu).
 4. To open the menu with a gesture or keyboard shortcut, choose **Gestures and keyboard shortcut**. See [](#commands-assign).
 
 The menu screen also has **Rename** and **Delete**. Deleting a menu deletes everything in it.
 
-A custom menu added to another menu, or to the SandFly menu, appears there as a submenu with its current items. A menu inside itself is left out.
+A custom menu added to another menu, or to the Access Tech Screen Reader menu, appears there as a submenu with its current items. A menu inside itself is left out.
 
 ### Reading controls settings {#commands-reading-controls}
 
-Reading controls change what swipe up and swipe down do, such as moving by words or headings, or changing the speech rate. **Reading controls** in SandFly settings sets which reading controls are in the list that you move through, and in what order. For how to use them, see [](#reading).
+Reading controls change what swipe up and swipe down do, such as moving by words or headings, or changing the speech rate. **Reading controls** in Access Tech Screen Reader settings sets which reading controls are in the list that you move through, and in what order. For how to use them, see [](#reading).
 
 The screen has these groups:
 
@@ -195,11 +195,11 @@ The screen has these groups:
 - **Options**: the settings of the screen. See [](#commands-reading-control-options).
 - **Not in reading controls**: the reading controls that aren't in the list, in groups. Double-tap a control to add it at the end of **Current**. Groups are collapsed until you double-tap them.
 
-When you change the reading control or its value with a gesture, SandFly also shows the change on the screen for about 3 seconds.
+When you change the reading control or its value with a gesture, Access Tech Screen Reader also shows the change on the screen for about 3 seconds.
 
 #### Reading controls you can add {#commands-reading-control-groups}
 
-- **Actions for current item**: **Actions**, **Addresses and numbers**, **Clipboard history**, **Word suggestions**, which moves through the suggestions for the word typed with the SandFly keyboard, and **Proofread**, which moves between spelling and grammar suggestions. See [](#keyboards-word-suggestions). With **Actions** selected, swipe up or down to choose a command for the focused item, then double-tap to run it. Apps can offer commands such as **Reply** or **Archive**.
+- **Actions for current item**: **Actions**, **Addresses and numbers**, **Clipboard history**, **Word suggestions**, which moves through the suggestions for the word typed with the Access Tech Screen Reader keyboard, and **Proofread**, which moves between spelling and grammar suggestions. See [](#keyboards-word-suggestions). With **Actions** selected, swipe up or down to choose a command for the focused item, then double-tap to run it. Apps can offer commands such as **Reply** or **Archive**.
 - **Basic navigation**: **Default navigation**, **Windows**, **Containers**, **Screen search**, **Vertical navigation**, **Place markers**, **Scroll** and **Wrap around**.
 - **Navigate by text**: **Characters**, **Words**, **Lines**, **Sentences** and **Paragraphs**.
 - **Element navigation**: **Headings**, **Links**, **Controls**, **Landmarks**, **Buttons**, **Checkboxes**, **Radio buttons**, **Edit fields**, **Combo boxes**, **Focusable items**, **Images and videos**, **Lists**, **List items**, **Tables**, **Visited links** and **Unvisited links**.
@@ -227,15 +227,15 @@ Some controls have options, which follow the control in **Current** and are hidd
 
 #### Options {#commands-reading-control-options}
 
-- **Change reading control automatically**: when focus moves to an item with a reading control of its own, such as **Actions** for an item with actions, SandFly selects that control, and returns to the one before when focus leaves the item. On by default. With it off, the reading control changes only when you change it.
-- **Remember reading control in each app**: when focus moves to another app, SandFly selects the reading control last selected in that app. A reading control selected automatically, such as **Actions**, counts as the one it replaced. Off by default.
+- **Change reading control automatically**: when focus moves to an item with a reading control of its own, such as **Actions** for an item with actions, Access Tech Screen Reader selects that control, and returns to the one before when focus leaves the item. On by default. With it off, the reading control changes only when you change it.
+- **Remember reading control in each app**: when focus moves to another app, Access Tech Screen Reader selects the reading control last selected in that app. A reading control selected automatically, such as **Actions**, counts as the one it replaced. Off by default.
 - **Handwriting letters**: the letter of each reading control. See [](#commands-handwriting-letters).
 - **Custom reading controls**: see [](#commands-custom-reading-controls).
 - **Reading control lists**: see [](#commands-reading-control-lists).
 
 #### Handwriting letters {#commands-handwriting-letters}
 
-The **Write the letter of a reading control** command opens a surface on the whole screen. Write a letter on it with one finger, and SandFly selects the next reading control that has that letter, or else the next one whose name starts with it. A tap closes the surface. Handwriting recognition uses a model that SandFly downloads the first time, after you confirm.
+The **Write the letter of a reading control** command opens a surface on the whole screen. Write a letter on it with one finger, and Access Tech Screen Reader selects the next reading control that has that letter, or else the next one whose name starts with it. A tap closes the surface. Handwriting recognition uses a model that Access Tech Screen Reader downloads the first time, after you confirm.
 
 **Reading controls** > **Handwriting letters** lists the reading controls with their letters. Choose a control to give it a letter from A to Z, or **None**. Several controls can share a letter; writing it again moves to the next one. Default letters include H for **Headings**, K for **Links**, L for **Lines**, A for **Landmarks**, W for **Words**, C for **Characters**, P for **Paragraphs**, O for **Controls**, B for **Buttons**, E for **Edit fields**, T for **Tables** and S for **Speech rate**.
 
@@ -247,7 +247,7 @@ A custom reading control is a reading control made of commands. With it selected
 2. Choose **Add reading control** and enter a name.
 3. Choose the new control, then **Add command**, and double-tap the commands to add.
 
-The control screen lists its commands under **Current**, with the same actions as the SandFly menu, and has **Gestures and keyboard shortcut**, **Rename** and **Delete**. A custom reading control can't hold submenus. A new custom reading control is added at the end of the reading controls list; move or remove it there like any other. A control without commands isn't in the list.
+The control screen lists its commands under **Current**, with the same actions as the Access Tech Screen Reader menu, and has **Gestures and keyboard shortcut**, **Rename** and **Delete**. A custom reading control can't hold submenus. A new custom reading control is added at the end of the reading controls list; move or remove it there like any other. A control without commands isn't in the list.
 
 #### Reading control lists {#commands-reading-control-lists}
 

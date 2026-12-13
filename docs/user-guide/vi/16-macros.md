@@ -1,13 +1,13 @@
 ## Macro {#macros}
 
-Macro là một danh sách các bước có tên mà SandFly chạy lần lượt: lệnh, thao tác nhấn vào mục, văn bản cần nhập, thời gian chờ, và các bước kiểm tra màn hình rồi lặp lại hoặc bỏ qua các bước khác. Mỗi macro là một lệnh, nên một cử chỉ, phím tắt, mục trình đơn, lệnh thoại hoặc lối tắt trên màn hình chính có thể chạy macro đó.
+Macro là một danh sách các bước có tên mà Access Tech Screen Reader chạy lần lượt: lệnh, thao tác nhấn vào mục, văn bản cần nhập, thời gian chờ, và các bước kiểm tra màn hình rồi lặp lại hoặc bỏ qua các bước khác. Mỗi macro là một lệnh, nên một cử chỉ, phím tắt, mục trình đơn, lệnh thoại hoặc lối tắt trên màn hình chính có thể chạy macro đó.
 
-Bạn tạo macro trong **Macro** trong phần cài đặt SandFly, bằng cách thêm các bước hoặc ghi lại những gì bạn làm. Không dùng được macro trên đồng hồ. Về tập lệnh, có thể làm nhiều việc hơn macro, xem [](#scripts).
+Bạn tạo macro trong **Macro** trong phần cài đặt Access Tech Screen Reader, bằng cách thêm các bước hoặc ghi lại những gì bạn làm. Không dùng được macro trên đồng hồ. Về tập lệnh, có thể làm nhiều việc hơn macro, xem [](#scripts).
 
 ### Tạo macro {#macros-add}
 
-1. Trong phần cài đặt SandFly, chọn **Macro**.
-2. Chọn **Thêm macro** rồi nhập tên. SandFly mở màn hình của macro mới.
+1. Trong phần cài đặt Access Tech Screen Reader, chọn **Macro**.
+2. Chọn **Thêm macro** rồi nhập tên. Access Tech Screen Reader mở màn hình của macro mới.
 3. Chọn **Thêm bước**, chọn loại bước, rồi điền thông tin cho bước đó. Xem [](#macros-steps).
 4. Lặp lại bước 3 cho mỗi bước.
 5. Để thử macro, chọn **Chạy ngay**.
@@ -22,7 +22,7 @@ Màn hình **Macro** có:
 - **Thêm macro**: tạo một macro cho mọi ứng dụng.
 - **Thêm ứng dụng**: chọn một ứng dụng và mở danh sách macro của ứng dụng đó, nơi **Thêm macro** tạo một macro chỉ chạy trong ứng dụng đó.
 - **Nhập từ tệp** và **Xuất ra tệp**: đọc macro từ một tệp, hoặc lưu mọi macro vào một tệp. Trong danh sách của một ứng dụng, **Xuất ra tệp** lưu các macro của ứng dụng đó. Xem [](#api-item-files).
-- **SandFly directory**: các macro do người dùng SandFly tải lên. Xem [](#profiles-item-directory).
+- **Access Tech Screen Reader directory**: các macro do người dùng Access Tech Screen Reader tải lên. Xem [](#profiles-item-directory).
 - **Tất cả ứng dụng**: các macro chạy trong mọi ứng dụng.
 - **Ứng dụng**: mỗi ứng dụng có macro, kèm số macro của ứng dụng đó. Chọn một ứng dụng để mở danh sách của ứng dụng đó.
 
@@ -32,8 +32,8 @@ Macro cũng được lưu trong bản sao lưu chế độ cài đặt. Xem [](#
 
 Màn hình của một macro có:
 
-- **Chạy ngay**: chạy macro. Khi SandFly đang tắt, mục này hiện “SandFly đang tắt”.
-- **Thêm bước**: thêm một bước. Bên dưới mục này, SandFly hiện vị trí của bước: **Ở cuối**, **Ở đầu** hoặc sau một bước. Bước mới được đặt sau bước bạn thêm gần nhất, để các bước thêm sau **Nếu** hoặc một vòng lặp nằm trong khối của bước đó.
+- **Chạy ngay**: chạy macro. Khi Access Tech Screen Reader đang tắt, mục này hiện “Access Tech Screen Reader đang tắt”.
+- **Thêm bước**: thêm một bước. Bên dưới mục này, Access Tech Screen Reader hiện vị trí của bước: **Ở cuối**, **Ở đầu** hoặc sau một bước. Bước mới được đặt sau bước bạn thêm gần nhất, để các bước thêm sau **Nếu** hoặc một vòng lặp nằm trong khối của bước đó.
 - **Ghi các bước**: ghi các bước vào vị trí mà **Thêm bước** thêm bước. Xem [](#macros-record).
 - **Chỉ chạy khi**: một điều kiện phải được đáp ứng để macro chạy. **Luôn luôn** theo mặc định. Khi điều kiện không được đáp ứng, macro không làm gì, và **Chạy ngay** thông báo “Macro không chạy. Chỉ chạy khi: chưa đáp ứng”. Xem [](#macros-conditions).
 - **Ứng dụng**: ứng dụng mà macro chạy trong đó, hoặc **Tất cả ứng dụng** (mặc định). Macro gắn với một ứng dụng chỉ chạy khi ứng dụng đó ở phía trước; ở nơi khác, **Chạy ngay** thông báo “Chưa chạy macro. Macro chỉ chạy trong” và tên ứng dụng.
@@ -42,9 +42,9 @@ Màn hình của một macro có:
 - **Các bước**: các bước theo thứ tự. Các bước nằm trong **Nếu** hoặc một vòng lặp được thụt lề.
 - **Cử chỉ và phím tắt**: các cử chỉ, phím mũi tên, ô chữ nổi và phím tắt chạy macro.
 - **Thêm vào màn hình chính**: thêm một lối tắt trên màn hình chính để chạy macro trên màn hình mà bạn mở lối tắt. Khi đổi tên macro, lối tắt cũng được đổi tên; khi xoá macro, lối tắt bị vô hiệu hoá. Không phải trình chạy ứng dụng nào cũng hỗ trợ lối tắt.
-- **Đổi tên**, **Xuất ra tệp**, **Upload to the SandFly directory** và **Xoá macro**. Bản tải lên gồm cả các macro mà macro này chạy. Xem [](#profiles-item-directory).
+- **Đổi tên**, **Xuất ra tệp**, **Upload to the Access Tech Screen Reader directory** và **Xoá macro**. Bản tải lên gồm cả các macro mà macro này chạy. Xem [](#profiles-item-directory).
 
-Chọn một bước để dùng các thao tác sau, đây cũng là các thao tác hỗ trợ tiếp cận trên bước: **Chỉnh sửa**, **Thêm bước sau**, **Di chuyển lên**, **Di chuyển xuống** và **Xoá**. Khi xoá **Nếu** hoặc một vòng lặp, SandFly cũng xoá các bước **Nếu không thì nếu**, **Nếu không** và bước kết thúc của khối, và giữ lại các bước bên trong. Một macro có tối đa 200 bước.
+Chọn một bước để dùng các thao tác sau, đây cũng là các thao tác hỗ trợ tiếp cận trên bước: **Chỉnh sửa**, **Thêm bước sau**, **Di chuyển lên**, **Di chuyển xuống** và **Xoá**. Khi xoá **Nếu** hoặc một vòng lặp, Access Tech Screen Reader cũng xoá các bước **Nếu không thì nếu**, **Nếu không** và bước kết thúc của khối, và giữ lại các bước bên trong. Một macro có tối đa 200 bước.
 
 Khi các khối của một macro không khớp nhau, chẳng hạn như **Nếu** không có **Hết nếu**, màn hình hiện bước đó và vấn đề trong **Các bước**, và macro không chạy.
 
@@ -53,12 +53,12 @@ Khi các khối của một macro không khớp nhau, chẳng hạn như **Nếu
 **Thêm bước** có các bước sau:
 
 - **Chạy lệnh**: chạy bất kỳ lệnh nào trừ macro. Chọn một danh mục, rồi chọn lệnh.
-- **Nhấn vào mục**: kích hoạt mục đầu tiên trên màn hình có văn bản hoặc nội dung mô tả chứa một văn bản, không phân biệt chữ hoa và chữ thường. Mục có toàn bộ văn bản là văn bản đó được ưu tiên. SandFly chờ mục xuất hiện, mặc định là 3 giây, đặt bằng **Số giây chờ mục**.
+- **Nhấn vào mục**: kích hoạt mục đầu tiên trên màn hình có văn bản hoặc nội dung mô tả chứa một văn bản, không phân biệt chữ hoa và chữ thường. Mục có toàn bộ văn bản là văn bản đó được ưu tiên. Access Tech Screen Reader chờ mục xuất hiện, mặc định là 3 giây, đặt bằng **Số giây chờ mục**.
 - **Nhấn tại vị trí**: nhấn vào màn hình tại một toạ độ X và Y tính bằng pixel từ góc trên cùng bên trái. Cần Android 11 trở lên.
 - **Chạm và giữ mục**: chạm vào tâm của một mục trong **Số giây giữ** (mặc định là 1 giây), rồi nhấc ngón tay tại chỗ, hoặc trượt lên, xuống, sang trái hay sang phải một khoảng tính bằng dp trước khi nhấc. Dùng cho các nút hoạt động trong khi được giữ, chẳng hạn như nút tin nhắn thoại của ứng dụng trò chuyện. Cần Android 11 trở lên.
-- **Đặt tiêu điểm vào mục**: tìm một mục như **Nhấn vào mục** và di chuyển tiêu điểm hỗ trợ tiếp cận đến mục đó, SandFly đọc mục đó.
+- **Đặt tiêu điểm vào mục**: tìm một mục như **Nhấn vào mục** và di chuyển tiêu điểm hỗ trợ tiếp cận đến mục đó, Access Tech Screen Reader đọc mục đó.
 - **Đọc mục**: tìm một mục như **Nhấn vào mục** và đọc tên của mục mà không di chuyển tiêu điểm.
-- **Nhấn và giữ hoặc cuộn một mục**: nhấn và giữ, cuộn tới hoặc cuộn lùi một mục một số lần. Với mục không thực hiện được thao tác đó, SandFly dùng mục gần nhất xung quanh có thể thực hiện, chẳng hạn như thanh tua. Thao tác cuộn không có văn bản của mục sẽ cuộn danh sách lớn nhất trên màn hình.
+- **Nhấn và giữ hoặc cuộn một mục**: nhấn và giữ, cuộn tới hoặc cuộn lùi một mục một số lần. Với mục không thực hiện được thao tác đó, Access Tech Screen Reader dùng mục gần nhất xung quanh có thể thực hiện, chẳng hạn như thanh tua. Thao tác cuộn không có văn bản của mục sẽ cuộn danh sách lớn nhất trên màn hình.
 - **Đọc văn bản**: đọc một văn bản.
 - **Nhập văn bản**: nhập một văn bản vào trường chỉnh sửa đang được lấy tiêu điểm, tại con trỏ. Với **Thay văn bản trong trường**, văn bản này thay thế văn bản của trường.
 - **Mở ứng dụng**: mở một ứng dụng.
@@ -69,7 +69,7 @@ Khi các khối của một macro không khớp nhau, chẳng hạn như **Nếu
 - **Lặp lại**, **Lặp lại khi**, **Hết lặp lại** và **Thoát vòng lặp**: chạy các bước nhiều lần. Xem [](#macros-repeat).
 - **Dừng macro**: dừng macro.
 
-Khi một bước không thành công, SandFly đọc “Macro đã dừng. Thất bại:” và bước đó, rồi macro dừng. Khi không tìm thấy mục của một bước, SandFly đọc “Macro đã dừng. Không tìm thấy:” và văn bản của mục. Khi **Chờ đến khi** hết thời gian, SandFly đọc “Macro đã dừng. Hết thời gian chờ:” và bước đó.
+Khi một bước không thành công, Access Tech Screen Reader đọc “Macro đã dừng. Thất bại:” và bước đó, rồi macro dừng. Khi không tìm thấy mục của một bước, Access Tech Screen Reader đọc “Macro đã dừng. Không tìm thấy:” và văn bản của mục. Khi **Chờ đến khi** hết thời gian, Access Tech Screen Reader đọc “Macro đã dừng. Hết thời gian chờ:” và bước đó.
 
 #### Tìm mục {#macros-find-items}
 
@@ -84,7 +84,7 @@ Các bước và điều kiện tìm một mục có các trường sau:
 
 #### Bước khác {#macros-more-steps}
 
-- **Phát âm thanh**: phát một trong các âm thanh của SandFly.
+- **Phát âm thanh**: phát một trong các âm thanh của Access Tech Screen Reader.
 - **Rung** và **Phát âm báo**.
 - **Sao chép văn bản**: sao chép một văn bản vào bảng nhớ tạm.
 - **Mở đường liên kết**: mở một địa chỉ.
@@ -92,7 +92,7 @@ Các bước và điều kiện tìm một mục có các trường sau:
 - **Chia sẻ văn bản**: mở màn hình chia sẻ với một văn bản.
 - **Đặt âm lượng**: đặt âm lượng của một luồng âm thanh theo tỷ lệ phần trăm, chẳng hạn như nội dung nghe nhìn, chuông hoặc hỗ trợ tiếp cận.
 - **Đặt chế độ chuông**: bình thường, rung hoặc im lặng.
-- **Cài đặt thiết bị**: thay đổi một tuỳ chọn điều khiển trong bảng cài đặt nhanh của SandFly, chẳng hạn như Wi-Fi, đèn pin, chế độ Không làm phiền hoặc độ sáng: **Bật**, **Tắt** hoặc **Bật hoặc tắt** cho nút chuyển; một số, một tỷ lệ phần trăm như 50%, hoặc +1 hay -1 cho thanh trượt; một lựa chọn, hoặc lựa chọn tiếp theo, cho mục có nhiều lựa chọn. Xem [](#display).
+- **Cài đặt thiết bị**: thay đổi một tuỳ chọn điều khiển trong bảng cài đặt nhanh của Access Tech Screen Reader, chẳng hạn như Wi-Fi, đèn pin, chế độ Không làm phiền hoặc độ sáng: **Bật**, **Tắt** hoặc **Bật hoặc tắt** cho nút chuyển; một số, một tỷ lệ phần trăm như 50%, hoặc +1 hay -1 cho thanh trượt; một lựa chọn, hoặc lựa chọn tiếp theo, cho mục có nhiều lựa chọn. Xem [](#display).
 - **Phím nội dung nghe nhìn**: **Phát hoặc tạm dừng**, **Phát**, **Tạm dừng**, **Tiếp theo**, **Trước**, **Dừng**, **Tua lại** hoặc **Tua đi**.
 - **Đặt hẹn giờ**: một số giây, tối đa 86.400, kèm nhãn không bắt buộc.
 - **Đặt báo thức**: một giờ như 08:30, kèm nhãn không bắt buộc.
@@ -141,7 +141,7 @@ Khi một điều kiện đã có phép kiểm tra, **Thêm điều kiện** tr�
 #### Lặp lại {#macros-repeat}
 
 - **Lặp lại**: chạy các bước cho đến **Hết lặp lại** một số lần, từ 1 đến 1.000.
-- **Lặp lại khi**: chạy các bước cho đến **Hết lặp lại** trong khi một điều kiện được đáp ứng, tối đa 1.000 lần trong một lần chạy macro. Sau 1.000 lần, SandFly đọc “Macro đã dừng. Đã lặp lại 1000 lần:” và bước đó, rồi macro dừng.
+- **Lặp lại khi**: chạy các bước cho đến **Hết lặp lại** trong khi một điều kiện được đáp ứng, tối đa 1.000 lần trong một lần chạy macro. Sau 1.000 lần, Access Tech Screen Reader đọc “Macro đã dừng. Đã lặp lại 1000 lần:” và bước đó, rồi macro dừng.
 - **Thoát vòng lặp**: tiếp tục sau **Hết lặp lại** của vòng lặp chứa bước này.
 
 **Thêm bước** thêm một vòng lặp cùng **Hết lặp lại** của vòng lặp đó, và các bước bạn thêm tiếp theo nằm bên trong vòng lặp.
@@ -154,20 +154,20 @@ Khi một điều kiện đã có phép kiểm tra, **Thêm điều kiện** tr�
 
 ### Ghi macro {#macros-record}
 
-SandFly có thể ghi các bước của một macro khi bạn thực hiện chúng trong ứng dụng.
+Access Tech Screen Reader có thể ghi các bước của một macro khi bạn thực hiện chúng trong ứng dụng.
 
 Để ghi một macro mới:
 
 1. Đi đến màn hình nơi macro bắt đầu.
-2. Dùng lệnh **Ghi macro** trong danh mục **Macro**. Trước tiên, hãy gán lệnh này cho một cử chỉ hoặc thêm lệnh vào trình đơn SandFly. Xem [](#commands-assign) và [](#commands-edit-menu).
-3. SandFly tạo một macro có tên “Bản ghi” kèm ngày giờ, và hiện thông báo **Đang ghi các bước của macro**.
+2. Dùng lệnh **Ghi macro** trong danh mục **Macro**. Trước tiên, hãy gán lệnh này cho một cử chỉ hoặc thêm lệnh vào trình đơn Access Tech Screen Reader. Xem [](#commands-assign) và [](#commands-edit-menu).
+3. Access Tech Screen Reader tạo một macro có tên “Bản ghi” kèm ngày giờ, và hiện thông báo **Đang ghi các bước của macro**.
 4. Thực hiện các bước.
-5. Để dừng, dùng lại **Ghi macro**, dùng **Dừng macro**, hoặc mở thông báo. SandFly mở macro và liệt kê các bước đã ghi.
+5. Để dừng, dùng lại **Ghi macro**, dùng **Dừng macro**, hoặc mở thông báo. Access Tech Screen Reader mở macro và liệt kê các bước đã ghi.
 6. Chọn **Lưu** để thêm các bước, **Ghi lại lần nữa** để bắt đầu lại, hoặc **Hủy**. **Hủy** xoá macro.
 
-Để ghi các bước vào một macro có sẵn, chọn **Ghi các bước** trên màn hình của macro đó. SandFly quay lại ứng dụng đã mở trước phần cài đặt, hoặc mở ứng dụng của macro, rồi ghi. Các bước được đặt ở vị trí mà **Thêm bước** thêm bước.
+Để ghi các bước vào một macro có sẵn, chọn **Ghi các bước** trên màn hình của macro đó. Access Tech Screen Reader quay lại ứng dụng đã mở trước phần cài đặt, hoặc mở ứng dụng của macro, rồi ghi. Các bước được đặt ở vị trí mà **Thêm bước** thêm bước.
 
-SandFly ghi các thao tác nhấn và nhấn giữ trên mục, bằng cách chạm hoặc bằng SandFly, thao tác cuộn, văn bản đã nhập, ứng dụng mở từ trình chạy ứng dụng, và các lệnh **Quay lại**, **Màn hình chính**, **Tổng quan**, **Thông báo**, **Cài đặt nhanh**, **Tất cả ứng dụng**, **Chọn tất cả**, **Sao chép**, **Cắt** và **Dán**. Lệnh thông báo, Cài đặt nhanh, tổng quan hoặc tất cả ứng dụng dùng để dừng ghi ở cuối bị bỏ qua. Văn bản nhập trong trường mật khẩu và các màn hình của SandFly không được ghi.
+Access Tech Screen Reader ghi các thao tác nhấn và nhấn giữ trên mục, bằng cách chạm hoặc bằng Access Tech Screen Reader, thao tác cuộn, văn bản đã nhập, ứng dụng mở từ trình chạy ứng dụng, và các lệnh **Quay lại**, **Màn hình chính**, **Tổng quan**, **Thông báo**, **Cài đặt nhanh**, **Tất cả ứng dụng**, **Chọn tất cả**, **Sao chép**, **Cắt** và **Dán**. Lệnh thông báo, Cài đặt nhanh, tổng quan hoặc tất cả ứng dụng dùng để dừng ghi ở cuối bị bỏ qua. Văn bản nhập trong trường mật khẩu và các màn hình của Access Tech Screen Reader không được ghi.
 
 Các bước đã ghi cũng chứa những gì mà các thao tác ngụ ý:
 
@@ -182,13 +182,13 @@ Các bước đã ghi tìm mục theo toàn bộ văn bản, dưới dạng bi�
 ### Chạy macro {#macros-run}
 
 - Một cử chỉ, phím tắt, phím mũi tên hoặc ô chữ nổi được gán cho macro. Xem [](#commands-assign).
-- Một mục trình đơn: thêm macro vào trình đơn SandFly, một trình đơn tuỳ chỉnh hoặc một chế độ điều khiển chức năng đọc tuỳ chỉnh từ danh mục **Macro**. Xem [](#commands).
+- Một mục trình đơn: thêm macro vào trình đơn Access Tech Screen Reader, một trình đơn tuỳ chỉnh hoặc một chế độ điều khiển chức năng đọc tuỳ chỉnh từ danh mục **Macro**. Xem [](#commands).
 - Trình đơn hoặc chế độ điều khiển chức năng đọc **Thao tác**, khi **Hiện trong Thao tác** đang bật.
 - Một lối tắt trên màn hình chính, bằng **Thêm vào màn hình chính**.
 - Một lệnh thoại: nói tên của macro, hoặc “chạy macro” và tên. Một lệnh thoại tuỳ chỉnh cũng có thể chạy macro. Xem [](#voice-commands).
 - **Chạy ngay** trên màn hình của macro.
 
-Khi bắt đầu một macro, macro đang chạy sẽ dừng. Lệnh **Dừng macro** dừng macro đang chạy. Khi xoá một macro, SandFly xoá macro đó khỏi các cử chỉ, phím và trình đơn chạy macro.
+Khi bắt đầu một macro, macro đang chạy sẽ dừng. Lệnh **Dừng macro** dừng macro đang chạy. Khi xoá một macro, Access Tech Screen Reader xoá macro đó khỏi các cử chỉ, phím và trình đơn chạy macro.
 
 ### Kiểm tra mục cho macro {#macros-inspect}
 
@@ -204,4 +204,4 @@ Kích hoạt một dòng để sao chép giá trị của dòng đó. **Sao ché
 
 **Sao chép chi tiết mục** sao chép cùng các chi tiết đó mà không mở cửa sổ, và đọc “Đã sao chép chi tiết mục”. **Sao chép cây màn hình** sao chép mọi mục trên màn hình dưới dạng văn bản, mỗi mục một dòng với lớp, ID, vai trò, trạng thái và văn bản của mục, để viết tập lệnh.
 
-Có thể thêm **Kiểm tra mục đang có tiêu điểm**, **Sao chép chi tiết mục** và **Sao chép cây màn hình** vào trình đơn SandFly; các lệnh này tắt theo mặc định. Để kiểm tra một mục, di chuyển tiêu điểm đến mục đó, rồi mở trình đơn SandFly và chọn **Kiểm tra mục đang có tiêu điểm**: cửa sổ hiện mục có tiêu điểm trước khi mở trình đơn.
+Có thể thêm **Kiểm tra mục đang có tiêu điểm**, **Sao chép chi tiết mục** và **Sao chép cây màn hình** vào trình đơn Access Tech Screen Reader; các lệnh này tắt theo mặc định. Để kiểm tra một mục, di chuyển tiêu điểm đến mục đó, rồi mở trình đơn Access Tech Screen Reader và chọn **Kiểm tra mục đang có tiêu điểm**: cửa sổ hiện mục có tiêu điểm trước khi mở trình đơn.

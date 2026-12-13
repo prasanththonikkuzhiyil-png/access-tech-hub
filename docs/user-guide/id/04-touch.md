@@ -1,14 +1,14 @@
 ## Sentuhan {#touch}
 
-**Sentuhan** di setelan SandFly mengatur cara sentuhan di layar memfokuskan dan mengaktifkan item, kapan sentuhan dikunci, serta aplikasi mana yang menerima sentuhan secara langsung. Gerakan dijelaskan di [](#gestures), dan membaca layar dengan sentuhan di [](#reading).
+**Sentuhan** di setelan Access Tech Screen Reader mengatur cara sentuhan di layar memfokuskan dan mengaktifkan item, kapan sentuhan dikunci, serta aplikasi mana yang menerima sentuhan secara langsung. Gerakan dijelaskan di [](#gestures), dan membaca layar dengan sentuhan di [](#reading).
 
 ### Memfokuskan dan mengaktifkan item {#touch-activation}
 
-Secara default, menyentuh suatu item akan memfokuskannya dan SandFly membacakannya, lalu ketukan dua kali di mana saja di layar akan mengaktifkan item yang difokuskan. Setelan di bagian ini mengubah perilaku tersebut.
+Secara default, menyentuh suatu item akan memfokuskannya dan Access Tech Screen Reader membacakannya, lalu ketukan dua kali di mana saja di layar akan mengaktifkan item yang difokuskan. Setelan di bagian ini mengubah perilaku tersebut.
 
 #### Penundaan fokus {#touch-focus-delay}
 
-**Sentuhan** > **Penundaan fokus** mengatur berapa lama jari diam di atas suatu item sebelum SandFly memfokuskan dan membacakannya, dari **Tanpa penundaan** (0,01 detik) hingga 2 detik. Default-nya adalah 0,1 detik. Penundaan yang lebih singkat membuat SandFly berbicara lebih cepat setelah Anda menyentuh layar. Geseran yang mulai bergerak dalam waktu penundaan tetap menjadi geseran; dengan 0,05 detik atau kurang, gerakan 0,4 mm dalam waktu penundaan sudah dihitung. Penundaan singkat ini tidak pernah lebih singkat dari waktu yang dibutuhkan layar sentuh untuk melaporkan bahwa jari geseran bergerak; SandFly mempelajarinya dari geseran yang dikenalinya, dan di beberapa ponsel waktunya sekitar 0,05 detik. Memilih penundaan yang lebih singkat dari 0,1 detik mengaktifkan **Satu ketukan untuk mengaktifkan**, setelah peringatan, karena ketukan pertama dari ketuk dua kali sudah akan memfokuskan item di bawah jari. Memerlukan Android 13 atau yang lebih baru.
+**Sentuhan** > **Penundaan fokus** mengatur berapa lama jari diam di atas suatu item sebelum Access Tech Screen Reader memfokuskan dan membacakannya, dari **Tanpa penundaan** (0,01 detik) hingga 2 detik. Default-nya adalah 0,1 detik. Penundaan yang lebih singkat membuat Access Tech Screen Reader berbicara lebih cepat setelah Anda menyentuh layar. Geseran yang mulai bergerak dalam waktu penundaan tetap menjadi geseran; dengan 0,05 detik atau kurang, gerakan 0,4 mm dalam waktu penundaan sudah dihitung. Penundaan singkat ini tidak pernah lebih singkat dari waktu yang dibutuhkan layar sentuh untuk melaporkan bahwa jari geseran bergerak; Access Tech Screen Reader mempelajarinya dari geseran yang dikenalinya, dan di beberapa ponsel waktunya sekitar 0,05 detik. Memilih penundaan yang lebih singkat dari 0,1 detik mengaktifkan **Satu ketukan untuk mengaktifkan**, setelah peringatan, karena ketukan pertama dari ketuk dua kali sudah akan memfokuskan item di bawah jari. Memerlukan Android 13 atau yang lebih baru.
 
 **Penundaan fokus** juga merupakan kontrol pembacaan, yang nonaktif secara default. Lihat [](#commands).
 
@@ -16,7 +16,7 @@ Secara default, menyentuh suatu item akan memfokuskannya dan SandFly membacakann
 
 Dengan **Sentuhan** > **Satu ketukan untuk mengaktifkan** aktif, satu ketukan pada atau di dekat item yang difokuskan menjalankan perintah ketuk dua kali. Jari yang ditahan diam di sana selama waktu tekan lama Android menjalankan perintah ketuk dua kali lalu tahan. Ketukan kedua dalam **Waktu antara ketukan satu jari** setelah yang pertama tidak melakukan apa-apa, sehingga ketuk dua kali karena kebiasaan menjalankan perintah sekali. Ketukan di tempat lain dibacakan saat jari diangkat, tanpa menunggu ketukan kedua, kecuali jika **Ketuk dua kali setelah geseran** aktif. Setelan ini nonaktif secara default. Fitur ini memerlukan jelajahi dengan sentuhan, dan tidak tersedia di TV.
 
-- **Jarak satu ketukan**: seberapa jauh dari item yang difokuskan ketukan masih dihitung: **Di item**, 0,5 cm, 1 cm, 1,5 cm, atau 2 cm. Default-nya adalah 0,5 cm. Di sekitar item yang menutupi lebih dari separuh layar, hanya ketukan pada item yang dihitung. Ketukan pada item lain dalam jarak tersebut, atau pada kontrol di dalam item yang difokuskan, memfokuskan item itu. Hanya item yang Anda fokuskan sendiri yang dihitung, bukan item yang difokuskan oleh SandFly atau aplikasi, seperti item pertama di layar baru, dan hanya selama item itu masih menampilkan item yang sama.
+- **Jarak satu ketukan**: seberapa jauh dari item yang difokuskan ketukan masih dihitung: **Di item**, 0,5 cm, 1 cm, 1,5 cm, atau 2 cm. Default-nya adalah 0,5 cm. Di sekitar item yang menutupi lebih dari separuh layar, hanya ketukan pada item yang dihitung. Ketukan pada item lain dalam jarak tersebut, atau pada kontrol di dalam item yang difokuskan, memfokuskan item itu. Hanya item yang Anda fokuskan sendiri yang dihitung, bukan item yang difokuskan oleh Access Tech Screen Reader atau aplikasi, seperti item pertama di layar baru, dan hanya selama item itu masih menampilkan item yang sama.
 - **Satu ketukan hanya dalam waktu antara ketukan**: ketukan hanya dihitung dalam **Waktu antara ketukan satu jari** setelah sentuhan sebelumnya; ketukan yang lebih lambat memfokuskan item di bawah jari. Setelan ini nonaktif secara default.
 - **Ketuk dua kali setelah geseran**: setelah geseran atau perintah memfokuskan sebuah item, ketuk dua kali di mana saja di layar menjalankan perintah ketuk dua kali pada item itu. Ketukan yang jauh dari item lalu menunggu kemungkinan ketukan kedua sebelum dijelajahi, dan jari yang ditahan di layar baru dijelajahi setelah menempel lebih lama dari sebuah ketukan, walaupun **Penundaan fokus** lebih singkat. Ini berakhir saat Anda menyentuh sebuah item. Nonaktif secara default.
 - **Berhenti menunggu ketuk dua kali setelah**: mengakhiri **Ketuk dua kali setelah geseran** 1, 2, 3, atau 5 detik setelah geseran atau perintah, walaupun Anda belum menyentuh item. Default-nya adalah **Nonaktif**.
@@ -35,8 +35,8 @@ Dengan angkat untuk mengaktifkan, mengangkat jari setelah menyentuh item akan me
 
 Saat **Angkat untuk mengaktifkan** aktif, ada dua cara mengangkat jari tanpa mengaktifkan item:
 
-- Geser jari keluar ke tepi bawah layar. Mengangkat jari di area 3,5 mm paling bawah layar tidak mengaktifkan apa pun, termasuk tombol keyboard yang mengetik saat jari diangkat. SandFly memutar suara dan getaran saat jari mencapai tepi bawah.
-- Tahan jari pada item. **Sentuhan** > **Tahan untuk membatalkan** mengatur durasinya: **1 detik**, **2 detik**, **3 detik**, atau **5 detik**. Setelah waktu tersebut pada satu item, mengangkat jari tidak mengaktifkan apa pun, dan SandFly memutar suara serta getaran yang sama. Default-nya adalah **Nonaktif**. Tombol keyboard yang mengetik saat jari diangkat tetap mempertahankan fungsi sentuh lamanya sendiri.
+- Geser jari keluar ke tepi bawah layar. Mengangkat jari di area 3,5 mm paling bawah layar tidak mengaktifkan apa pun, termasuk tombol keyboard yang mengetik saat jari diangkat. Access Tech Screen Reader memutar suara dan getaran saat jari mencapai tepi bawah.
+- Tahan jari pada item. **Sentuhan** > **Tahan untuk membatalkan** mengatur durasinya: **1 detik**, **2 detik**, **3 detik**, atau **5 detik**. Setelah waktu tersebut pada satu item, mengangkat jari tidak mengaktifkan apa pun, dan Access Tech Screen Reader memutar suara serta getaran yang sama. Default-nya adalah **Nonaktif**. Tombol keyboard yang mengetik saat jari diangkat tetap mempertahankan fungsi sentuh lamanya sendiri.
 
 #### Ketuk untuk mengaktifkan {#touch-tap-to-activate}
 
@@ -46,11 +46,11 @@ Dengan **Sentuhan** > **Ketuk untuk mengaktifkan** aktif, ketukan cepat yang dia
 
 Dengan **Sentuhan** > **Ketuk untuk mengaktifkan tombol bilah navigasi** aktif, sentuhan di bilah navigasi langsung diteruskan ke Android: satu ketukan menekan tombol, dan menahan Layar utama akan menahannya. Setelan ini nonaktif secara default dan memerlukan Android 11 atau yang lebih baru. Saat aktif, **Angkat untuk mengaktifkan** tidak berlaku pada bilah navigasi.
 
-SandFly tidak membacakan tombol saat Anda menyentuhnya, tetapi mengucapkan tombol yang ditekan oleh ketukan, seperti "Kembali" atau "Layar utama". Untuk menonaktifkannya, nonaktifkan **Sentuhan** > **Ucapkan tombol bilah navigasi**, yang aktif secara default.
+Access Tech Screen Reader tidak membacakan tombol saat Anda menyentuhnya, tetapi mengucapkan tombol yang ditekan oleh ketukan, seperti "Kembali" atau "Layar utama". Untuk menonaktifkannya, nonaktifkan **Sentuhan** > **Ucapkan tombol bilah navigasi**, yang aktif secara default.
 
 #### Aktifkan dengan ketukan {#touch-activate-with-tap}
 
-Beberapa kontrol mengabaikan aktivasi yang dikirim SandFly dan hanya bereaksi terhadap jari di layar. Perintah **Aktifkan dengan ketukan**, yang tidak ditetapkan secara default, mengetuk bagian tengah item yang difokuskan sebagai gantinya. Tetapkan perintah ini ke gerakan atau pintasan keyboard. Lihat [](#gestures). Skrip juga dapat melakukan hal yang sama untuk item pilihan setiap kali item itu diaktifkan. Lihat [](#scripts). Keduanya memerlukan Android 11 atau yang lebih baru. Di versi yang lebih lama, item diaktifkan seperti biasa.
+Beberapa kontrol mengabaikan aktivasi yang dikirim Access Tech Screen Reader dan hanya bereaksi terhadap jari di layar. Perintah **Aktifkan dengan ketukan**, yang tidak ditetapkan secara default, mengetuk bagian tengah item yang difokuskan sebagai gantinya. Tetapkan perintah ini ke gerakan atau pintasan keyboard. Lihat [](#gestures). Skrip juga dapat melakukan hal yang sama untuk item pilihan setiap kali item itu diaktifkan. Lihat [](#scripts). Keduanya memerlukan Android 11 atau yang lebih baru. Di versi yang lebih lama, item diaktifkan seperti biasa.
 
 Untuk aplikasi yang tidak bereaksi saat item diaktifkan, aktifkan aplikasi tersebut di **Sentuhan** > **Ketuk dua kali mengetuk layar**, atau jalankan perintah **Ketuk dua kali mengetuk layar di aplikasi ini**, yang tidak ditetapkan secara default, di aplikasi tersebut. Mengaktifkan item di aplikasi itu kemudian mengetuk item tersebut. Perintah ini mengucapkan "Ketuk dua kali mengetuk layar aktif" atau "Ketuk dua kali mengetuk layar nonaktif", atau "Tidak ada aplikasi di depan" jika tidak ada aplikasi di depan. Fitur ini juga memerlukan Android 11 atau yang lebih baru, dan tidak tersedia di jam tangan atau TV.
 
@@ -60,9 +60,9 @@ Secara default, menyentuh layar menghentikan ucapan. Agar ucapan tetap berlanjut
 
 ### Mengunci sentuhan {#touch-lock}
 
-Saat sentuhan dikunci, sentuhan dan gerakan di layar tidak melakukan apa pun, dan tidak ada yang diteruskan ke aplikasi. Tombol fisik, perintah tombol volume, gerakan sidik jari, ketuk belakang, dan goyangkan tetap berfungsi. Perintah yang menyentuh layar, seperti **Aktifkan dengan ketukan**, **Tahan sentuhan pada item yang difokuskan**, dan sentuhan di makro, tetap diteruskan ke aplikasi. Kunci sentuhan memerlukan Android 13 atau yang lebih baru serta **Setelan developer** > **Kelola gerakan di SandFly**.
+Saat sentuhan dikunci, sentuhan dan gerakan di layar tidak melakukan apa pun, dan tidak ada yang diteruskan ke aplikasi. Tombol fisik, perintah tombol volume, gerakan sidik jari, ketuk belakang, dan goyangkan tetap berfungsi. Perintah yang menyentuh layar, seperti **Aktifkan dengan ketukan**, **Tahan sentuhan pada item yang difokuskan**, dan sentuhan di makro, tetap diteruskan ke aplikasi. Kunci sentuhan memerlukan Android 13 atau yang lebih baru serta **Setelan developer** > **Kelola gerakan di Access Tech Screen Reader**.
 
-Untuk mengunci atau membuka kunci sentuhan, gunakan perintah **Kunci atau buka kunci sentuhan**. SandFly mengucapkan "Sentuhan dikunci" atau "Kunci sentuhan dibuka". Tetapkan perintah ini ke penekanan tombol volume, pintasan keyboard, atau ketuk belakang, agar Anda dapat membuka kunci sentuhan tanpa menggunakan layar. Lihat [](#buttons) dan [](#gestures-back-tap). Menekan kedua tombol volume bersamaan selalu membuka kunci sentuhan.
+Untuk mengunci atau membuka kunci sentuhan, gunakan perintah **Kunci atau buka kunci sentuhan**. Access Tech Screen Reader mengucapkan "Sentuhan dikunci" atau "Kunci sentuhan dibuka". Tetapkan perintah ini ke penekanan tombol volume, pintasan keyboard, atau ketuk belakang, agar Anda dapat membuka kunci sentuhan tanpa menggunakan layar. Lihat [](#buttons) dan [](#gestures-back-tap). Menekan kedua tombol volume bersamaan selalu membuka kunci sentuhan.
 
 **Sentuhan** > **Kunci sentuhan secara otomatis** mengunci sentuhan tanpa menjalankan perintah:
 
@@ -71,7 +71,7 @@ Untuk mengunci atau membuka kunci sentuhan, gunakan perintah **Kunci atau buka k
 - **Di layar kunci**: hingga Anda membuka kunci ponsel.
 - **Saat sensor jarak tertutup**: saat layar menyala dan sesuatu menutupi sensor jarak, seperti telinga atau saku.
 
-SandFly tidak mengucapkan apa pun saat sentuhan dikunci secara otomatis.
+Access Tech Screen Reader tidak mengucapkan apa pun saat sentuhan dikunci secara otomatis.
 
 **Sentuhan** > **Sentuhan saat sentuhan dikunci** mengatur respons ketika layar yang terkunci disentuh: **Tidak ada** (default), **Suara**, atau **Getaran**.
 
@@ -79,18 +79,18 @@ Skrip juga dapat mengunci sentuhan hingga 10 detik. Lihat [](#scripts).
 
 ### Menonaktifkan Jelajahi dengan sentuhan {#touch-explore-by-touch-off}
 
-Perintah **Aktifkan atau nonaktifkan Jelajahi dengan sentuhan**, di kategori **SandFly**, menonaktifkan Jelajahi dengan sentuhan tanpa dialog konfirmasi, lalu mengaktifkannya lagi. Selama nonaktif, SandFly tetap berbicara, sentuhan diteruskan ke aplikasi seperti saat tidak ada pembaca layar yang aktif, dan gerakan sentuh tidak melakukan apa pun. Tombol, perintah tombol volume, gerakan sidik jari, ketuk belakang, dan guncang tetap berfungsi, jadi tetapkan perintah ini ke tekanan tombol volume atau pintasan keyboard agar dapat mengaktifkan Jelajahi dengan sentuhan lagi; lihat [](#buttons). Jelajahi dengan sentuhan aktif lagi saat SandFly dimatikan lalu dinyalakan. Setelan **Jelajahi dengan sentuhan** di **Setelan developer** tidak berubah. Perintah ini tidak tersedia di jam tangan atau TV.
+Perintah **Aktifkan atau nonaktifkan Jelajahi dengan sentuhan**, di kategori **Access Tech Screen Reader**, menonaktifkan Jelajahi dengan sentuhan tanpa dialog konfirmasi, lalu mengaktifkannya lagi. Selama nonaktif, Access Tech Screen Reader tetap berbicara, sentuhan diteruskan ke aplikasi seperti saat tidak ada pembaca layar yang aktif, dan gerakan sentuh tidak melakukan apa pun. Tombol, perintah tombol volume, gerakan sidik jari, ketuk belakang, dan guncang tetap berfungsi, jadi tetapkan perintah ini ke tekanan tombol volume atau pintasan keyboard agar dapat mengaktifkan Jelajahi dengan sentuhan lagi; lihat [](#buttons). Jelajahi dengan sentuhan aktif lagi saat Access Tech Screen Reader dimatikan lalu dinyalakan. Setelan **Jelajahi dengan sentuhan** di **Setelan developer** tidak berubah. Perintah ini tidak tersedia di jam tangan atau TV.
 
 ### Sentuhan langsung {#touch-direct-touch}
 
-Beberapa aplikasi, seperti gim audio, perlu menerima sentuhan persis seperti yang Anda lakukan, tetapi jelajahi dengan sentuhan menangkap ketukan dan geseran lebih dulu. Dengan sentuhan langsung, SandFly meneruskan sentuhan langsung ke aplikasi yang Anda pilih, sementara SandFly tetap aktif dan tetap berbicara. Sentuhan langsung memerlukan Android 11 atau yang lebih baru serta tidak tersedia di jam tangan atau TV.
+Beberapa aplikasi, seperti gim audio, perlu menerima sentuhan persis seperti yang Anda lakukan, tetapi jelajahi dengan sentuhan menangkap ketukan dan geseran lebih dulu. Dengan sentuhan langsung, Access Tech Screen Reader meneruskan sentuhan langsung ke aplikasi yang Anda pilih, sementara Access Tech Screen Reader tetap aktif dan tetap berbicara. Sentuhan langsung memerlukan Android 11 atau yang lebih baru serta tidak tersedia di jam tangan atau TV.
 
 #### Mengaktifkan sentuhan langsung untuk aplikasi {#touch-direct-touch-apps}
 
 1. Buka **Sentuhan** > **Sentuhan langsung**.
 2. Di bawah **Aplikasi**, aktifkan setiap aplikasi yang akan menerima sentuhan langsung.
 
-Saat aplikasi yang Anda pilih berada di depan, SandFly mengucapkan "Sentuhan langsung aktif", dan saat sentuhan kembali ke SandFly, "Sentuhan langsung nonaktif".
+Saat aplikasi yang Anda pilih berada di depan, Access Tech Screen Reader mengucapkan "Sentuhan langsung aktif", dan saat sentuhan kembali ke Access Tech Screen Reader, "Sentuhan langsung nonaktif".
 
 Layar **Sentuhan langsung** memiliki:
 
@@ -100,13 +100,13 @@ Layar **Sentuhan langsung** memiliki:
 - **Cadangkan setelan** dan **Pulihkan setelan**: menyimpan setelan sentuhan langsung ke file dan memuatnya kembali, misalnya di perangkat lain.
 - **Aplikasi**: daftar aplikasi dan keyboard di layar, masing-masing dengan kotak centang.
 
-Perintah **Aktifkan atau nonaktifkan sentuhan langsung untuk aplikasi ini** menambahkan aplikasi yang sedang di depan ke daftar atau menghapusnya, serta mengaktifkan **Sentuhan langsung** saat mengaktifkan suatu aplikasi. Tetapkan perintah ini ke penekanan tombol volume agar pendamping yang melihat dapat menggunakan aplikasi yang tidak bekerja dengan SandFly sementara SandFly tetap berbicara, dan Anda dapat menonaktifkan sentuhan langsung tanpa menyentuh layar. Jika SandFly atau panel notifikasi sedang berada di depan, SandFly mengucapkan "Tidak ada aplikasi untuk sentuhan langsung".
+Perintah **Aktifkan atau nonaktifkan sentuhan langsung untuk aplikasi ini** menambahkan aplikasi yang sedang di depan ke daftar atau menghapusnya, serta mengaktifkan **Sentuhan langsung** saat mengaktifkan suatu aplikasi. Tetapkan perintah ini ke penekanan tombol volume agar pendamping yang melihat dapat menggunakan aplikasi yang tidak bekerja dengan Access Tech Screen Reader sementara Access Tech Screen Reader tetap berbicara, dan Anda dapat menonaktifkan sentuhan langsung tanpa menyentuh layar. Jika Access Tech Screen Reader atau panel notifikasi sedang berada di depan, Access Tech Screen Reader mengucapkan "Tidak ada aplikasi untuk sentuhan langsung".
 
 Untuk menonaktifkan dan mengaktifkan kembali sentuhan langsung tanpa meninggalkan aplikasi, tambahkan ubin **Sentuhan langsung** ke setelan cepat.
 
-#### Saat SandFly mengambil alih sentuhan kembali {#touch-direct-touch-return}
+#### Saat Access Tech Screen Reader mengambil alih sentuhan kembali {#touch-direct-touch-return}
 
-Sentuhan kembali ke SandFly saat dialog terbuka, aplikasi lain terbuka di atasnya, panel notifikasi atau setelan cepat menutupi separuh layar atau lebih, kolom teks difokuskan, atau layar mati. Sentuhan kembali ke aplikasi setelah semua itu hilang. Keyboard di layar selalu tetap ditangani SandFly, sehingga Anda dapat menjelajahinya sementara bagian layar lainnya memakai sentuhan langsung.
+Sentuhan kembali ke Access Tech Screen Reader saat dialog terbuka, aplikasi lain terbuka di atasnya, panel notifikasi atau setelan cepat menutupi separuh layar atau lebih, kolom teks difokuskan, atau layar mati. Sentuhan kembali ke aplikasi setelah semua itu hilang. Keyboard di layar selalu tetap ditangani Access Tech Screen Reader, sehingga Anda dapat menjelajahinya sementara bagian layar lainnya memakai sentuhan langsung.
 
 #### Pengetikan langsung {#touch-direct-typing}
 
@@ -114,31 +114,31 @@ Untuk aplikasi yang menggambar keyboard-nya sendiri, aktifkan pengetikan langsun
 
 #### Keyboard yang berbicara {#touch-direct-touch-keyboards}
 
-Keyboard yang berbicara sendiri, seperti aplikasi keyboard braille, membutuhkan sentuhan di setiap aplikasi. Aktifkan di daftar **Aplikasi**. Saat keyboard tersebut tampil, sentuhan di atasnya langsung diteruskan ke keyboard di aplikasi mana pun, sementara bagian layar lainnya tetap ditangani SandFly. Keyboard yang menggambar tombolnya di overlay aksesibilitas dan memiliki layanan aksesibilitas sendiri yang aktif tetap mendapatkan area sentuh yang ditetapkannya, tanpa harus ada di daftar.
+Keyboard yang berbicara sendiri, seperti aplikasi keyboard braille, membutuhkan sentuhan di setiap aplikasi. Aktifkan di daftar **Aplikasi**. Saat keyboard tersebut tampil, sentuhan di atasnya langsung diteruskan ke keyboard di aplikasi mana pun, sementara bagian layar lainnya tetap ditangani Access Tech Screen Reader. Keyboard yang menggambar tombolnya di overlay aksesibilitas dan memiliki layanan aksesibilitas sendiri yang aktif tetap mendapatkan area sentuh yang ditetapkannya, tanpa harus ada di daftar.
 
 #### Aplikasi yang memilih area sentuhan langsungnya sendiri {#touch-direct-touch-areas}
 
-Aplikasi dapat menyatakan bahwa dirinya memerlukan sentuhan langsung. SandFly mengaktifkan aplikasi seperti itu saat pertama kali tampil di depan. Anda dapat menonaktifkannya di daftar **Aplikasi**. Aplikasi juga dapat mengambil sentuhan langsung hanya pada bagian tertentu layarnya, seperti papan permainan, sementara jelajahi dengan sentuhan tetap bekerja di bagian lain, dan dapat menghentikan sentuhan langsung untuk dirinya sendiri. Aplikasi-aplikasi ini hanya bekerja selama diaktifkan di daftar **Aplikasi**. Bagi developer, antarmukanya dijelaskan di [](#api-direct-touch).
+Aplikasi dapat menyatakan bahwa dirinya memerlukan sentuhan langsung. Access Tech Screen Reader mengaktifkan aplikasi seperti itu saat pertama kali tampil di depan. Anda dapat menonaktifkannya di daftar **Aplikasi**. Aplikasi juga dapat mengambil sentuhan langsung hanya pada bagian tertentu layarnya, seperti papan permainan, sementara jelajahi dengan sentuhan tetap bekerja di bagian lain, dan dapat menghentikan sentuhan langsung untuk dirinya sendiri. Aplikasi-aplikasi ini hanya bekerja selama diaktifkan di daftar **Aplikasi**. Bagi developer, antarmukanya dijelaskan di [](#api-direct-touch).
 
 ### Kisi layar {#touch-screen-grid}
 
-Beberapa aplikasi, seperti game, menggambar kontrolnya dengan cara yang tidak dapat dibaca SandFly, sehingga eksplorasi sentuhan tidak menemukan apa pun di layarnya. Kisi layar membagi layar menjadi sel yang dapat Anda jelajahi dan ketuk, serta menyimpan titik bernama untuk setiap aplikasi. Fitur ini memerlukan Android 11 atau yang lebih baru dan tidak tersedia di jam tangan atau TV.
+Beberapa aplikasi, seperti game, menggambar kontrolnya dengan cara yang tidak dapat dibaca Access Tech Screen Reader, sehingga eksplorasi sentuhan tidak menemukan apa pun di layarnya. Kisi layar membagi layar menjadi sel yang dapat Anda jelajahi dan ketuk, serta menyimpan titik bernama untuk setiap aplikasi. Fitur ini memerlukan Android 11 atau yang lebih baru dan tidak tersedia di jam tangan atau TV.
 
 #### Menggunakan kisi layar {#touch-screen-grid-use}
 
 1. Tetapkan perintah **Kisi layar**, di kategori **Aktivasi**, ke gerakan, pintasan keyboard, atau tekanan tombol volume. Secara default, perintah ini tidak memilikinya. Lihat [](#commands-assign).
-2. Buka aplikasinya lalu jalankan **Kisi layar**. SandFly mengucapkan "Kisi layar" dan memindahkan fokus ke sel pertama.
+2. Buka aplikasinya lalu jalankan **Kisi layar**. Access Tech Screen Reader mengucapkan "Kisi layar" dan memindahkan fokus ke sel pertama.
 
 - Setiap sel dibacakan sebagai baris dan kolomnya, seperti "Baris 3, kolom 2", diikuti nama titik tersimpan di dalamnya. Jelajahi dengan sentuhan, atau geser untuk berpindah sel demi sel, dari kiri ke kanan dan dari atas ke bawah.
 - Ketuk dua kali sebuah sel untuk menutup kisi dan mengetuk layar di tengah sel itu, sehingga Anda dapat menjelajahi apa yang ditampilkan aplikasi berikutnya.
-- Untuk menyimpan sebuah sel sebagai titik aplikasi, fokuskan sel itu, buka Menu SandFly, lalu pilih **Beri nama titik ini**. Masukkan nama lalu pilih **Oke**. SandFly menyimpan titik tengah sel itu. Jika titik tengah sel itu sudah menjadi sebuah titik, namanya sudah terisi dan nama baru menggantikannya. **Beri nama titik ini** ada di Menu SandFly hanya pada sel kisi. Item ini juga merupakan perintah di kategori **Aktivasi**.
-- Untuk menutup kisi, gunakan gerakan **Kembali**, tekan Kembali atau Escape, atau jalankan **Kisi layar** lagi. SandFly mengucapkan "Kisi layar ditutup".
+- Untuk menyimpan sebuah sel sebagai titik aplikasi, fokuskan sel itu, buka Menu Access Tech Screen Reader, lalu pilih **Beri nama titik ini**. Masukkan nama lalu pilih **Oke**. Access Tech Screen Reader menyimpan titik tengah sel itu. Jika titik tengah sel itu sudah menjadi sebuah titik, namanya sudah terisi dan nama baru menggantikannya. **Beri nama titik ini** ada di Menu Access Tech Screen Reader hanya pada sel kisi. Item ini juga merupakan perintah di kategori **Aktivasi**.
+- Untuk menutup kisi, gunakan gerakan **Kembali**, tekan Kembali atau Escape, atau jalankan **Kisi layar** lagi. Access Tech Screen Reader mengucapkan "Kisi layar ditutup".
 
-Kisi menutupi seluruh layar, termasuk bilah status dan bilah navigasi. Kisi menampilkan garis sel dan teks setiap sel, sehingga orang yang dapat melihat bisa memberi tahu Anda di sel mana sebuah kontrol berada. Kisi tertutup saat aplikasi lain muncul di depan, layar mati, panggilan dimulai, atau SandFly dijeda atau dimatikan.
+Kisi menutupi seluruh layar, termasuk bilah status dan bilah navigasi. Kisi menampilkan garis sel dan teks setiap sel, sehingga orang yang dapat melihat bisa memberi tahu Anda di sel mana sebuah kontrol berada. Kisi tertutup saat aplikasi lain muncul di depan, layar mati, panggilan dimulai, atau Access Tech Screen Reader dijeda atau dimatikan.
 
 #### Mengetuk titik tersimpan {#touch-screen-grid-tap-point}
 
-Perintah **Titik tersimpan**, di kategori **Aktivasi**, membuka menu titik tersimpan dari aplikasi di depan. Pilih sebuah titik untuk mengetuk layar di sana. Selama kisi terbuka, menu berisi titik dari aplikasi di bawah kisi, dan kisi tetap terbuka setelah ketukan. Jika aplikasi tidak memiliki titik, SandFly mengucapkan "Tidak ada titik tersimpan di aplikasi ini".
+Perintah **Titik tersimpan**, di kategori **Aktivasi**, membuka menu titik tersimpan dari aplikasi di depan. Pilih sebuah titik untuk mengetuk layar di sana. Selama kisi terbuka, menu berisi titik dari aplikasi di bawah kisi, dan kisi tetap terbuka setelah ketukan. Jika aplikasi tidak memiliki titik, Access Tech Screen Reader mengucapkan "Tidak ada titik tersimpan di aplikasi ini".
 
 Titik disimpan sebagai bagian dari lebar dan tinggi layar, sehingga berada di tempat yang sama di layar setelah layar berputar atau ponsel dibuka lipatannya. Aplikasi yang menata kontrolnya secara berbeda pada layar dengan bentuk lain memerlukan titik tersendiri untuk bentuk itu.
 
@@ -146,7 +146,7 @@ Untuk mengetuk sebuah titik dari makro, tambahkan langkah **Ketuk di posisi** de
 
 #### Setelan kisi layar {#touch-screen-grid-settings}
 
-Buka **Kisi layar** di setelan SandFly:
+Buka **Kisi layar** di setelan Access Tech Screen Reader:
 
 - **Kolom**: 2 sampai 10. Default-nya 4.
 - **Baris**: 2 sampai 20. Default-nya 8.
@@ -162,20 +162,20 @@ Setiap aplikasi menyimpan hingga 100 titik, dan titik disimpan untuk hingga 200 
 
 Di beberapa ponsel, setelah sentuhan dengan beberapa jari, Android dapat menghentikan eksplorasi sentuhan untuk semua pembaca layar hingga ponsel dimulai ulang. Geseran dan ketukan tetap berfungsi, tetapi menggerakkan jari di layar tidak membacakan apa pun.
 
-**Sentuhan** > **Perbaiki eksplorasi sentuhan yang macet**, yang aktif secara default, mendeteksi hal ini dari sentuhan eksplorasi yang tidak menemukan item. Untuk memperbaikinya, SandFly memerlukan izin DUMP:
+**Sentuhan** > **Perbaiki eksplorasi sentuhan yang macet**, yang aktif secara default, mendeteksi hal ini dari sentuhan eksplorasi yang tidak menemukan item. Untuk memperbaikinya, Access Tech Screen Reader memerlukan izin DUMP:
 
-- Saat Shizuku berjalan, SandFly memberikan izin tersebut saat dimulai dan saat Anda mengaktifkan setelan ini. Pada saat pertama kali, Shizuku menampilkan permintaan untuk mengizinkan SandFly. Lihat [](#updates).
+- Saat Shizuku berjalan, Access Tech Screen Reader memberikan izin tersebut saat dimulai dan saat Anda mengaktifkan setelan ini. Pada saat pertama kali, Shizuku menampilkan permintaan untuk mengizinkan Access Tech Screen Reader. Lihat [](#updates).
 - Tanpa Shizuku, berikan izin tersebut sekali melalui adb. Selama izin belum diberikan, setelan ini menampilkan perintahnya, dan tindakan **Salin perintah** akan menyalinnya:
 
 ```
 adb shell pm grant io.github.aaron_gh.sandfly android.permission.DUMP
 ```
 
-Dengan izin tersebut, SandFly mengucapkan "Memperbaiki eksplorasi sentuhan", mengakhiri sentuhan yang ditinggalkan Android dalam keadaan menempel, lalu mengucapkan "Eksplorasi sentuh diperbaiki". Sentuhan selama proses perbaikan langsung diteruskan ke aplikasi. Cara ini berfungsi pada ponsel yang mencantumkan sentuhan tersebut di `dumpsys input`, seperti ponsel Samsung.
+Dengan izin tersebut, Access Tech Screen Reader mengucapkan "Memperbaiki eksplorasi sentuhan", mengakhiri sentuhan yang ditinggalkan Android dalam keadaan menempel, lalu mengucapkan "Eksplorasi sentuh diperbaiki". Sentuhan selama proses perbaikan langsung diteruskan ke aplikasi. Cara ini berfungsi pada ponsel yang mencantumkan sentuhan tersebut di `dumpsys input`, seperti ponsel Samsung.
 
-Tanpa izin tersebut, atau di ponsel lain, SandFly hanya dapat memberi tahu bahwa eksplorasi sentuhan mungkin macet dan Anda perlu memulai ulang ponsel. Menjelajahi area tanpa item yang bisa dibaca, seperti gim, juga tidak menemukan item, sehingga peringatan ini dapat muncul secara keliru paling sering sekali setiap 10 menit.
+Tanpa izin tersebut, atau di ponsel lain, Access Tech Screen Reader hanya dapat memberi tahu bahwa eksplorasi sentuhan mungkin macet dan Anda perlu memulai ulang ponsel. Menjelajahi area tanpa item yang bisa dibaca, seperti gim, juga tidak menemukan item, sehingga peringatan ini dapat muncul secara keliru paling sering sekali setiap 10 menit.
 
-Jika layar mati selama sentuhan, Android dapat tetap menganggap jari yang sudah diangkat masih menempel, sehingga hanya eksplorasi sentuhan yang berfungsi: gerakan dan ketuk dua kali tidak melakukan apa pun. SandFly mendeteksi hal ini saat layar mati selama sentuhan, atau saat dua sentuhan berturut-turut berakhir sebagai eksplorasi sentuhan, lalu menonaktifkan dan mengaktifkan kembali eksplorasi sentuhan. Sentuhan yang berakhir karena jari berikutnya menyentuh layar, seperti saat mengetik cepat, tidak dihitung. Hal ini tidak bergantung pada **Perbaiki eksplorasi sentuhan yang macet** atau izin DUMP.
+Jika layar mati selama sentuhan, Android dapat tetap menganggap jari yang sudah diangkat masih menempel, sehingga hanya eksplorasi sentuhan yang berfungsi: gerakan dan ketuk dua kali tidak melakukan apa pun. Access Tech Screen Reader mendeteksi hal ini saat layar mati selama sentuhan, atau saat dua sentuhan berturut-turut berakhir sebagai eksplorasi sentuhan, lalu menonaktifkan dan mengaktifkan kembali eksplorasi sentuhan. Sentuhan yang berakhir karena jari berikutnya menyentuh layar, seperti saat mengetik cepat, tidak dihitung. Hal ini tidak bergantung pada **Perbaiki eksplorasi sentuhan yang macet** atau izin DUMP.
 
 ### Mereset semua setelan penundaan {#touch-reset-delays}
 

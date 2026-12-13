@@ -1,6 +1,6 @@
 ## Trang web và phần tử {#web}
 
-Nội dung web là một trang trong trình duyệt, chẳng hạn như Chrome, hoặc một chế độ xem web bên trong ứng dụng. SandFly đọc nội dung web bằng các cử chỉ giống như trên các màn hình khác, và bổ sung các cách di chuyển theo phần tử: theo tiêu đề, đường liên kết, mốc, thành phần điều khiển của biểu mẫu, danh sách hoặc bảng. Các cách di chuyển theo phần tử này cũng hoạt động trong ứng dụng.
+Nội dung web là một trang trong trình duyệt, chẳng hạn như Chrome, hoặc một chế độ xem web bên trong ứng dụng. Access Tech Screen Reader đọc nội dung web bằng các cử chỉ giống như trên các màn hình khác, và bổ sung các cách di chuyển theo phần tử: theo tiêu đề, đường liên kết, mốc, thành phần điều khiển của biểu mẫu, danh sách hoặc bảng. Các cách di chuyển theo phần tử này cũng hoạt động trong ứng dụng.
 
 Để biết cách di chuyển theo mục, chế độ điều khiển chức năng đọc và đọc liên tục, xem [](#reading). Phím tắt cho trang web, bao gồm phím tắt một phím của chế độ duyệt web, được mô tả trong [](#keyboards).
 
@@ -10,21 +10,21 @@ Nội dung web là một trang trong trình duyệt, chẳng hạn như Chrome, 
 - Chạm vào màn hình để đọc mục dưới ngón tay.
 - Để đọc toàn bộ trang, dùng **Đọc từ trên cùng** hoặc **Đọc từ mục được đặt tiêu điểm**. Xem [](#reading-continuous).
 
-SandFly lấy mục tiếp theo và mục trước từ các mục của trang, theo thứ tự trong trang, và chỉ yêu cầu trang cung cấp mục tiếp theo khi cần, để không bỏ qua các mục của trang vừa mở.
+Access Tech Screen Reader lấy mục tiếp theo và mục trước từ các mục của trang, theo thứ tự trong trang, và chỉ yêu cầu trang cung cấp mục tiếp theo khi cần, để không bỏ qua các mục của trang vừa mở.
 
-Khi bạn tự cuộn trang, bằng hai ngón tay hoặc bằng lệnh cuộn, và mục được đặt tiêu điểm cuộn ra khỏi vùng hiển thị, SandFly di chuyển tiêu điểm đến mục đầu tiên trong vùng hiển thị, hoặc đến mục cuối cùng trong vùng hiển thị khi bạn cuộn ngược lại. Khi trang thay đổi hoặc tải lại và mục được đặt tiêu điểm biến mất, SandFly đặt tiêu điểm vào mục hiện ở vị trí đó.
+Khi bạn tự cuộn trang, bằng hai ngón tay hoặc bằng lệnh cuộn, và mục được đặt tiêu điểm cuộn ra khỏi vùng hiển thị, Access Tech Screen Reader di chuyển tiêu điểm đến mục đầu tiên trong vùng hiển thị, hoặc đến mục cuối cùng trong vùng hiển thị khi bạn cuộn ngược lại. Khi trang thay đổi hoặc tải lại và mục được đặt tiêu điểm biến mất, Access Tech Screen Reader đặt tiêu điểm vào mục hiện ở vị trí đó.
 
 Cách đọc một số phần tử:
 
 - Một mốc, chẳng hạn như điều hướng hoặc nội dung chính, được đọc theo loại và tên, không đọc toàn bộ nội dung bên trong.
 - Hộp đánh dấu và nút chọn được đọc cùng với nhãn.
-- Khi trang di chuyển tiêu điểm đến một phần tử như bài đăng, như Mastodon làm với phím J và K, SandFly đọc văn bản của các đường liên kết trong phần tử đó, chẳng hạn như tác giả, thời gian và hashtag, nhưng không đọc các nút. Khoảng trắng giữa các đường liên kết không được đọc.
+- Khi trang di chuyển tiêu điểm đến một phần tử như bài đăng, như Mastodon làm với phím J và K, Access Tech Screen Reader đọc văn bản của các đường liên kết trong phần tử đó, chẳng hạn như tác giả, thời gian và hashtag, nhưng không đọc các nút. Khoảng trắng giữa các đường liên kết không được đọc.
 
 Lưu ý: Một số công cụ chuyển văn bản thành lời nói, chẳng hạn như Gryphon, chỉ dừng giữa các đoạn văn bản mà công cụ nhận được. Nếu lời nói của mục tiếp theo bắt đầu muộn sau khi bạn vuốt khỏi một đoạn văn dài, hãy bật **Lời nói** > **Gửi văn bản dài theo từng câu**. Xem [](#speech-pronunciation).
 
 ### Di chuyển theo phần tử {#web-elements}
 
-Để di chuyển theo một loại phần tử, chọn chế độ điều khiển chức năng đọc của loại đó, sau đó vuốt xuống để đến phần tử tiếp theo và vuốt lên để đến phần tử trước. Khi không còn phần tử nào thuộc loại đó, SandFly đọc, ví dụ, "Không có tiêu đề tiếp theo".
+Để di chuyển theo một loại phần tử, chọn chế độ điều khiển chức năng đọc của loại đó, sau đó vuốt xuống để đến phần tử tiếp theo và vuốt lên để đến phần tử trước. Khi không còn phần tử nào thuộc loại đó, Access Tech Screen Reader đọc, ví dụ, "Không có tiêu đề tiếp theo".
 
 Các chế độ điều khiển chức năng đọc sau bật theo mặc định:
 
@@ -53,7 +53,7 @@ Bạn có thể thêm các chế độ điều khiển chức năng đọc sau t
 
 Bạn cũng có thể di chuyển theo phần tử mà không cần đổi chế độ điều khiển chức năng đọc: gán cử chỉ cho các lệnh trong danh mục **Di chuyển theo phần tử**, chẳng hạn như **Tiêu đề tiếp theo**, **Tiêu đề trước** và **Tiêu đề 1 tiếp theo**. Xem [](#gestures). Trên bàn phím vật lý, mỗi phần tử có một phím tắt; xem [](#keyboards).
 
-Lệnh **Cách di chuyển**, có thể thêm vào Trình đơn SandFly, liệt kê các kiểu di chuyển để chọn, chẳng hạn như ký tự, tiêu đề hoặc mốc. Khi lệnh này có trong Trình đơn SandFly, **Chỉnh sửa cách di chuyển**, bên dưới lệnh trên màn hình **Trình đơn SandFly**, chọn các kiểu mà lệnh liệt kê. Xem [](#commands).
+Lệnh **Cách di chuyển**, có thể thêm vào Trình đơn Access Tech Screen Reader, liệt kê các kiểu di chuyển để chọn, chẳng hạn như ký tự, tiêu đề hoặc mốc. Khi lệnh này có trong Trình đơn Access Tech Screen Reader, **Chỉnh sửa cách di chuyển**, bên dưới lệnh trên màn hình **Trình đơn Access Tech Screen Reader**, chọn các kiểu mà lệnh liệt kê. Xem [](#commands).
 
 #### Phần tử trong ứng dụng {#web-elements-in-apps}
 
@@ -75,10 +75,10 @@ Mọi chế độ điều khiển chức năng đọc, cử chỉ và phím tắ
 | Danh sách | Danh sách và tập hợp không phải bảng. |
 | Mục trong danh sách | Các hàng của danh sách đang có tiêu điểm. Xem [](#reading-lists-tables). |
 | Bảng | Bảng và lưới có hàng và cột. |
-| Đường liên kết đã truy cập | Không có. Ứng dụng không báo đường liên kết đã truy cập, nên SandFly đọc "Không có đường liên kết đã truy cập tiếp theo". |
+| Đường liên kết đã truy cập | Không có. Ứng dụng không báo đường liên kết đã truy cập, nên Access Tech Screen Reader đọc "Không có đường liên kết đã truy cập tiếp theo". |
 | Đường liên kết chưa truy cập | Mọi đường liên kết. |
 
-Khi phần tử tiếp theo nằm ngoài màn hình, SandFly cuộn danh sách chứa phần tử đó, tối đa 10 lần.
+Khi phần tử tiếp theo nằm ngoài màn hình, Access Tech Screen Reader cuộn danh sách chứa phần tử đó, tối đa 10 lần.
 
 **Chế độ điều khiển chức năng đọc** > **Chỉ dùng Đường liên kết và Chế độ điều khiển trong nội dung web**, tắt theo mặc định, bỏ chế độ điều khiển chức năng đọc **Đường liên kết** và **Các thành phần điều khiển** khỏi danh sách khi bạn ở ngoài nội dung web. Cử chỉ và phím tắt vẫn hoạt động ở mọi nơi.
 
@@ -92,11 +92,11 @@ Bàn phím vật lý có thêm các lệnh cho bảng, trong danh mục **Bảng
 
 ### Thao tác trên trang web {#web-actions}
 
-Khi **Chế độ điều khiển chức năng đọc** > **Tự động đổi chế độ điều khiển chức năng đọc** bật, SandFly chọn chế độ điều khiển chức năng đọc **Thao tác** khi tiêu điểm di chuyển đến một mục có thao tác. Trên trang web, SandFly chỉ chọn chế độ này trên các mục có thao tác riêng, không chọn trên văn bản hoặc trên đường liên kết bên trong văn bản, để chế độ điều khiển chức năng đọc bạn đã chọn, chẳng hạn như **Đầu đề**, vẫn được chọn trong khi bạn đọc. Ở mục tiếp theo không có thao tác, SandFly chọn lại chế độ điều khiển chức năng đọc trước đó. Khi **Thao tác** được chọn tự động và không có gì cho mục được đặt tiêu điểm, vuốt lên hoặc xuống sẽ dùng chế độ điều khiển chức năng đọc mà **Thao tác** đã thay thế.
+Khi **Chế độ điều khiển chức năng đọc** > **Tự động đổi chế độ điều khiển chức năng đọc** bật, Access Tech Screen Reader chọn chế độ điều khiển chức năng đọc **Thao tác** khi tiêu điểm di chuyển đến một mục có thao tác. Trên trang web, Access Tech Screen Reader chỉ chọn chế độ này trên các mục có thao tác riêng, không chọn trên văn bản hoặc trên đường liên kết bên trong văn bản, để chế độ điều khiển chức năng đọc bạn đã chọn, chẳng hạn như **Đầu đề**, vẫn được chọn trong khi bạn đọc. Ở mục tiếp theo không có thao tác, Access Tech Screen Reader chọn lại chế độ điều khiển chức năng đọc trước đó. Khi **Thao tác** được chọn tự động và không có gì cho mục được đặt tiêu điểm, vuốt lên hoặc xuống sẽ dùng chế độ điều khiển chức năng đọc mà **Thao tác** đã thay thế.
 
 ### Chế độ duyệt web {#web-browse-mode}
 
-Chế độ duyệt web thay đổi chức năng của các phím trên bàn phím vật lý và các lệnh của màn hình chữ nổi. Khi chế độ duyệt web bật, các phím đơn di chuyển theo phần tử, chẳng hạn như H để đến tiêu đề tiếp theo, thay vì được chuyển đến trang. Khi chế độ duyệt web tắt, các phím được chuyển đến trang, để nhập vào trường văn bản và để dùng các thành phần điều khiển dùng phím mũi tên. SandFly đọc "Chế độ duyệt web đang bật" hoặc "Chế độ duyệt web đang tắt" và phát âm thanh khi chế độ này thay đổi.
+Chế độ duyệt web thay đổi chức năng của các phím trên bàn phím vật lý và các lệnh của màn hình chữ nổi. Khi chế độ duyệt web bật, các phím đơn di chuyển theo phần tử, chẳng hạn như H để đến tiêu đề tiếp theo, thay vì được chuyển đến trang. Khi chế độ duyệt web tắt, các phím được chuyển đến trang, để nhập vào trường văn bản và để dùng các thành phần điều khiển dùng phím mũi tên. Access Tech Screen Reader đọc "Chế độ duyệt web đang bật" hoặc "Chế độ duyệt web đang tắt" và phát âm thanh khi chế độ này thay đổi.
 
 Để bật hoặc tắt chế độ duyệt web, dùng lệnh **Bật hoặc tắt chế độ duyệt web**, trong danh mục **Web**. Bạn có thể gán lệnh này cho một cử chỉ. Mỗi sơ đồ phím cũng có một phím tắt cho lệnh này. Xem [](#keyboards).
 
@@ -104,8 +104,8 @@ Trong chế độ duyệt web, phím tìm kiếm nhanh cùng với một chữ c
 
 Các chế độ cài đặt sau nằm trên màn hình **Điều hướng**:
 
-- **Chế độ duyệt web thông minh**: bật hoặc tắt chế độ duyệt web cho mục được đặt tiêu điểm. Bật theo mặc định. SandFly bật chế độ duyệt web khi tiêu điểm di chuyển đến một mục trong nội dung web, và tắt chế độ này trên trường văn bản và trên các thành phần điều khiển dùng phím mũi tên, chẳng hạn như thanh trượt, hộp danh sách, thanh trình đơn, trình đơn, chế độ xem dạng cây, lưới, hộp kết hợp và nút xoay. Khi một lệnh bàn phím di chuyển tiêu điểm SandFly đến một trong các mục này, tiêu điểm nhập cũng di chuyển đến đó. Khi bạn tự tắt chế độ duyệt web trong nội dung web, việc di chuyển tiêu điểm trong nội dung web không bật lại chế độ này. Chế độ duyệt web cũng tắt khi tiêu điểm nhập di chuyển đến một trường văn bản hoặc thanh trượt trong ứng dụng.
-- **Ghi nhớ chế độ duyệt trong từng ứng dụng**: SandFly giữ chế độ duyệt web theo lần bật hoặc tắt gần nhất của bạn trong từng ứng dụng. Trong ứng dụng mà bạn chưa bật hoặc tắt chế độ này, chế độ duyệt web tắt, trừ khi **Chế độ duyệt web thông minh** bật chế độ này trong nội dung web. Tắt theo mặc định.
+- **Chế độ duyệt web thông minh**: bật hoặc tắt chế độ duyệt web cho mục được đặt tiêu điểm. Bật theo mặc định. Access Tech Screen Reader bật chế độ duyệt web khi tiêu điểm di chuyển đến một mục trong nội dung web, và tắt chế độ này trên trường văn bản và trên các thành phần điều khiển dùng phím mũi tên, chẳng hạn như thanh trượt, hộp danh sách, thanh trình đơn, trình đơn, chế độ xem dạng cây, lưới, hộp kết hợp và nút xoay. Khi một lệnh bàn phím di chuyển tiêu điểm Access Tech Screen Reader đến một trong các mục này, tiêu điểm nhập cũng di chuyển đến đó. Khi bạn tự tắt chế độ duyệt web trong nội dung web, việc di chuyển tiêu điểm trong nội dung web không bật lại chế độ này. Chế độ duyệt web cũng tắt khi tiêu điểm nhập di chuyển đến một trường văn bản hoặc thanh trượt trong ứng dụng.
+- **Ghi nhớ chế độ duyệt trong từng ứng dụng**: Access Tech Screen Reader giữ chế độ duyệt web theo lần bật hoặc tắt gần nhất của bạn trong từng ứng dụng. Trong ứng dụng mà bạn chưa bật hoặc tắt chế độ này, chế độ duyệt web tắt, trừ khi **Chế độ duyệt web thông minh** bật chế độ này trong nội dung web. Tắt theo mặc định.
 
 ### Danh sách phần tử và địa chỉ {#web-lists}
 
