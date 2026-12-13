@@ -3,7 +3,6 @@
 Access Tech Screen Reader can describe the focused image, the whole screen and the view of the rear camera, and answer questions about them. Descriptions come from one of these:
 
 - An AI service, such as Gemini, Claude or OpenAI, with your own API key. See [](#descriptions-ai-services).
-- SandFly Pro, without an API key. See [](#pro).
 - A model that runs on the phone, with nothing sent over the network. See [](#descriptions-on-device).
 
 Text in images is recognized on the phone and needs none of these.
@@ -12,7 +11,7 @@ Settings for descriptions are on two screens: **Image and screen descriptions** 
 
 ### Set up image and screen descriptions {#descriptions-set-up}
 
-1. Set up an AI service, SandFly Pro or on-device AI. See [](#descriptions-set-up-service), [](#pro) or [](#descriptions-on-device-download).
+1. Set up an AI service or on-device AI. See [](#descriptions-set-up-service) or [](#descriptions-on-device-download).
 2. Go to **Image and screen descriptions** and turn on **Detailed image descriptions**.
 3. Read the dialog about what is sent and to whom, then choose **Turn on**.
 
@@ -73,7 +72,7 @@ To have the description read aloud without the window, run **Speak screen descri
 
 **Read text in image** reads the text in the focused item, and **Read text on screen** the text on the whole screen. Access Tech Screen Reader takes a screenshot, recognizes the text on the phone and reads it, from top to bottom. Text in Cyrillic, Arabic, Hebrew, Greek, Thai and other scripts needs the model of the language. See [](#descriptions-text-models).
 
-The AI service for descriptions, SandFly Pro or the on-device model transcribes the screenshot instead:
+The AI service for descriptions, or the on-device model, transcribes the screenshot instead:
 
 - when no text is recognized on the phone
 - first, when the speech language, the language of Access Tech Screen Reader or the phone language is written in a script that isn't recognized on the phone: a script with a model that isn't downloaded, such as Arabic before its model is downloaded, or a script without a model
@@ -123,15 +122,13 @@ These commands are in the **Image and screen descriptions** category in **Comman
 - **Share image of focused item** and **Share screenshot**: take a screenshot of the focused item or the whole screen and open the Android share sheet with it, to send it to another app. Needs Android 11 or later. Secure windows are black in the screenshot.
 - **Report AI response**: opens a problem report with the last text an AI model gave, such as a description or an answer. See [](#help).
 
-With SandFly Pro, the category also has the screen recognition commands. See [](#pro-screen-recognition).
-
 The **Live recognition** category has a command for each Live recognition mode, such as **Live recognition: Scenes**, and **Stop Live recognition**. See [](#descriptions-live-recognition).
 
 For default gestures and keyboard shortcuts, see [](#appendix-gestures) and [](#appendix-keyboard-shortcuts).
 
 #### AI actions reading control {#descriptions-ai-actions}
 
-The **AI actions** reading control runs **Describe screen**, **Speak screen description**, **Ask about screen**, **Describe image**, **Speak image description**, **Ask about image**, **Read text in image**, **Read text on screen**, **Share image of focused item** and **Share screenshot**, and with SandFly Pro, **Start or stop AI agent task** and **Type AI agent task**. It needs Android 11 or later.
+The **AI actions** reading control runs **Describe screen**, **Speak screen description**, **Ask about screen**, **Describe image**, **Speak image description**, **Ask about image**, **Read text in image**, **Read text on screen**, **Share image of focused item** and **Share screenshot**. It needs Android 11 or later.
 
 1. Choose the **AI actions** reading control.
 2. Swipe up or down to choose an action.
@@ -172,8 +169,8 @@ The guidance uses the text that text recognition finds on the phone, a few frame
 The screen has these items:
 
 - **AI service**: the service in use. It lists only the services that are set up, and **None**.
-- A settings item for each service: **SandFly Pro settings**, **Gemini settings**, **Claude settings**, **OpenAI (ChatGPT) settings**, **Mistral settings**, **Groq settings**, **OpenRouter settings**, **Ollama Cloud settings**, **Qwen settings**, **Zhipu GLM settings**, **Baichuan settings**, **DeepSeek settings**, **Kimi settings**, **Hunyuan settings**, **SiliconFlow settings** and **Other service settings**. The item of the service in use says **In use**; the item of a service that isn't set up says **Not set up**. **SandFly Pro settings** is in builds with SandFly Pro and opens the SandFly Pro screen. See [](#pro).
-- **Language of AI answers**: the language of descriptions, answers to questions, Live recognition results, replies to voice commands and messages of the SandFly Pro agent. **Device language** (the default); **Language of the question or text**, the language of the question, or for a description without a question, of the text on the screen or in the image, and the device language when there is no text; or a language from the list. An on-device model that doesn't support the language answers in English, translated on the phone. Translation uses its own target language; see [](#translation).
+- A settings item for each service: **Gemini settings**, **Claude settings**, **OpenAI (ChatGPT) settings**, **Mistral settings**, **Groq settings**, **OpenRouter settings**, **Ollama Cloud settings**, **Qwen settings**, **Zhipu GLM settings**, **Baichuan settings**, **DeepSeek settings**, **Kimi settings**, **Hunyuan settings**, **SiliconFlow settings** and **Other service settings**. The item of the service in use says **In use**; the item of a service that isn't set up says **Not set up**.
+- **Language of AI answers**: the language of descriptions, answers to questions, Live recognition results, replies to voice commands. **Device language** (the default); **Language of the question or text**, the language of the question, or for a description without a question, of the text on the screen or in the image, and the device language when there is no text; or a language from the list. An on-device model that doesn't support the language answers in English, translated on the phone. Translation uses its own target language; see [](#translation).
 - **On-device AI**: see [](#descriptions-on-device).
 - **Keep recognition models loaded** and **Model download server**: see [](#descriptions-model-settings).
 
@@ -197,7 +194,7 @@ API keys stay on the phone: exported settings don't include them. See [](#profil
 
 When no service is set up, Access Tech Screen Reader says "No AI service is set up. Set one up in its settings below."
 
-The **AI service** reading control, off by default, changes the same setting. Swipe up or down to switch between the services that are set up; Access Tech Screen Reader says the name of the service. **None** and SandFly Pro without a licence aren't in it. With fewer than two services set up, Access Tech Screen Reader says "Only one AI service set up" or "No AI service set up" and the setting stays. Add it in **Reading controls**; see [](#commands). The **AI service: next value** and **AI service: previous value** commands, in **Setting values**, do the same without selecting the reading control.
+The **AI service** reading control, off by default, changes the same setting. Swipe up or down to switch between the services that are set up; Access Tech Screen Reader says the name of the service. **None** isn't in it. With fewer than two services set up, Access Tech Screen Reader says "Only one AI service set up" or "No AI service set up" and the setting stays. Add it in **Reading controls**; see [](#commands). The **AI service: next value** and **AI service: previous value** commands, in **Setting values**, do the same without selecting the reading control.
 
 #### AI service for descriptions and translation {#descriptions-service-per-use}
 
@@ -205,7 +202,7 @@ Descriptions and translation can each use a service other than the one in **AI s
 
 1. Go to **Image and screen descriptions** > **AI service for descriptions**, or **Translation** > **AI service for translation**. The translation setting is shown while **Translation service** is **AI service**.
 2. Choose **Same as AI services** (the default), or a service that is set up.
-3. For a service, choose its model: **Model in** _service_ **settings**, a model from the list of the service, or **Enter a model name**. SandFly Pro has no model choice.
+3. For a service, choose its model: **Model in** _service_ **settings**, a model from the list of the service, or **Enter a model name**.
 
 When the chosen service is no longer set up, the setting shows "not set up", and the service in **AI services** is used. While **Use on-device AI** is on, the on-device model is used for both. Other features, such as voice commands with AI, use the service in **AI services**. The **AI service** reading control changes only the service in **AI services**.
 
@@ -333,7 +330,7 @@ When **Ask** is turned on, Access Tech Screen Reader says the question, or **No 
 **Scenes**, **Point and Speak**, **People detection**, **Door detection** and **Ask** use the same as **Describe image**:
 
 - With **Use on-device AI** on, the model on the phone. Nothing leaves the phone.
-- Otherwise the AI service in use, such as SandFly Pro or Claude, which gets a camera image every few seconds.
+- Otherwise the AI service in use, such as Claude, which gets a camera image every few seconds.
 - With Gemini as the AI service, the Gemini Live API, which gets a camera image every few seconds. Access Tech Screen Reader reads the text of the answer.
 
 Before the first camera image goes to a service, Access Tech Screen Reader shows the dialog **Send camera images to Gemini?**, or for other services **Send camera images to** and the address of the service, such as api.anthropic.com. Choose **Send images**. A rejected API key, a used-up usage limit or repeated failures turn off the modes that use AI, and Access Tech Screen Reader says so.

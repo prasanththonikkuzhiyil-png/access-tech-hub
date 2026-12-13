@@ -13,7 +13,7 @@ A profile can be used in two ways:
 - **Use now** uses the profile everywhere, until you stop it. One profile at a time is used this way. See [](#profiles-use).
 - **Use automatically** and **Apps** use the profile in web content, during continuous reading, while editing text, in selection mode, in the apps you choose, or while a keyboard you choose is shown. See [](#profiles-automatic).
 
-A profile can hold the main Access Tech Screen Reader settings, the braille keyboard settings and the braille display settings, including gestures, keyboard shortcuts, gesture profiles and the gesture profile in use. A profile doesn't hold API keys, the SandFly Pro license, the time of the last update check, installed scripts and their settings, sound theme drafts, or the state of this phone, such as which tutorials and dialogs were shown.
+A profile can hold the main Access Tech Screen Reader settings, the braille keyboard settings and the braille display settings, including gestures, keyboard shortcuts, gesture profiles and the gesture profile in use. A profile doesn't hold API keys, the time of the last update check, installed scripts and their settings, sound theme drafts, or the state of this phone, such as which tutorials and dialogs were shown.
 
 ### BlackBerry mode {#profiles-blackberry-mode}
 
@@ -109,7 +109,6 @@ The .zip file holds every Access Tech Screen Reader setting, and:
 It leaves out:
 
 - API keys, so that you can share or sync the file.
-- The SandFly Pro license. On another phone, activate SandFly Pro as a device of its own. See [](#pro).
 - The time of the last update check.
 - Downloaded AI and speech recognition models, logs and problem reports.
 - Sound theme drafts.
@@ -170,7 +169,7 @@ After an import, Access Tech Screen Reader lists what it left out, such as unkno
 
 #### Share items in the Access Tech Screen Reader directory {#profiles-item-directory}
 
-Macros, gesture profiles, keymaps, and the gestures and keyboard shortcuts of an app can be uploaded to the Access Tech Screen Reader directory, where other Access Tech Screen Reader users find and install them. Uploads need a Access Tech Screen Reader account; see [](#sandfly-account).
+Macros, gesture profiles, keymaps, and the gestures and keyboard shortcuts of an app can be uploaded to the Access Tech Screen Reader directory, where other Access Tech Screen Reader users find and install them. Uploads need a Access Tech Screen Reader account.
 
 To upload an item:
 

@@ -36,12 +36,6 @@ object SettingsGuideSections : SettingsHelp.Provider {
   private const val BRAILLE = "io.github.aaron_gh.sandfly.braille"
   private const val BRAILLE_IME = "io.github.aaron_gh.sandfly.brailleime"
 
-  /** The SandFly Pro settings screen, whose class is in the SandFly AI module. */
-  const val PRO_SETTINGS = "pro-settings"
-
-  /** The Settings sync screen, whose class is in the SandFly AI module. */
-  const val PRO_SYNC = "pro-sync"
-
   /** The app keyboard shortcuts screen, which is the app gestures screen opened from Keyboard shortcuts. */
   const val APP_KEYBOARD_SHORTCUTS = "keyboards-app-shortcuts"
 
@@ -244,11 +238,8 @@ object SettingsGuideSections : SettingsHelp.Provider {
       return APP_KEYBOARD_SHORTCUTS
     }
     SECTIONS[className]?.let { return it }
-    return when (className) {
-      SandflyAi.features?.settingsFragment -> PRO_SETTINGS
-      SandflyAi.features?.syncFragment -> PRO_SYNC
-      else -> SandflyAi.features?.guideSection(className)
-    }
+    // Screens of the SandFly AI module have their own sections; see SandflyAi.features.
+    return SandflyAi.features?.guideSection(className)
   }
 
   override fun helpIntent(activity: Activity, screen: Fragment?): Intent? {

@@ -82,8 +82,6 @@ When the next element is off screen, Access Tech Screen Reader scrolls the list 
 
 **Reading controls** > **Links and Controls only in web content**, off by default, leaves the **Links** and **Controls** reading controls out of the list outside web content. The gestures and keyboard shortcuts still work everywhere.
 
-When SandFly Pro screen recognition adds the elements of an app that doesn't report them, those elements are read, found by touch and navigated like the items of the app. See [](#pro).
-
 ### Tables on web pages {#web-tables}
 
 On a web page, the **Tables** reading control moves from table to table. Inside a table, the **Rows and columns**, **Row** and **Column** reading controls move between cells, as in apps. See [](#reading-tables).

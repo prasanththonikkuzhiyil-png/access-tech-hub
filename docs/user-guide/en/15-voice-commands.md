@@ -116,7 +116,7 @@ Speech is silenced while Access Tech Screen Reader records, so that it isn't rec
 
 **Voice commands** > **Understand voice commands with AI** sends a voice command that Access Tech Screen Reader doesn't understand, or a chain that isn't completely understood, to the AI service in use, which turns it into commands. Access Tech Screen Reader sends what you said, the names of the commands and the texts of the items on the screen. Off by default.
 
-The switch needs an AI service set up in **AI services**: on-device AI, SandFly Pro, or another service with a key. See [](#descriptions) and [](#pro). The AI answer can run commands, activate items, open apps, type text, wait, make calls, send messages, describe the screen or an image, copy, or speak a short answer.
+The switch needs an AI service set up in **AI services**: on-device AI, or another service with a key. See [](#descriptions). The AI answer can run commands, activate items, open apps, type text, wait, make calls, send messages, describe the screen or an image, copy, or speak a short answer.
 
 ### Custom voice commands {#voice-commands-custom}
 

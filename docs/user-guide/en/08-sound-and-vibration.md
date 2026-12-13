@@ -55,7 +55,6 @@ The sounds, by the names shown in **Individual sounds and vibrations** and in th
 | **Insertion point moved** | Moving by character, word, line or paragraph moves the cursor in a text field that you edit. |
 | **Column wrap** and **Column wrap back** | A swipe moves focus to an item on a row below or above. |
 | **Wrap around** | A swipe goes past the last item to the first, or past the first item to the last. See [](#reading-wrap). |
-| **Agent task started**, **Agent task complete**, **Agent question**, **Agent stopped at a sensitive action** and **Agent task failed** | The SandFly Pro agent. Only in builds with SandFly Pro. See [](#pro). |
 | **Spelling error** | A misspelled word. |
 | **Link** | A link in text. |
 | **Formatted text** | Formatted text, such as bold. |

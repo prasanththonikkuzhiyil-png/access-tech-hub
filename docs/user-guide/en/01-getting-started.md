@@ -10,7 +10,7 @@ Access Tech Screen Reader runs on:
 - Wear OS watches. See [](#devices-watch).
 - Android TV and Google TV. See [](#devices-tv).
 
-Some features need a later version of Android, and some need Shizuku or root, which give Access Tech Screen Reader permissions that Android grants only through adb. The sections that describe those features say so. See [](#updates-shizuku). SandFly Pro is a subscription that adds AI features. See [](#pro).
+Some features need a later version of Android, and some need Shizuku or root, which give Access Tech Screen Reader permissions that Android grants only through adb. The sections that describe those features say so. See [](#updates-shizuku).
 
 ### Install Access Tech Screen Reader {#getting-started-install}
 
@@ -126,7 +126,7 @@ To open the Access Tech Screen Reader settings, do one of the following:
 - Choose **Access Tech Screen Reader settings** in the Access Tech Screen Reader menu.
 - In the Android settings, go to **Accessibility** > **Access Tech Screen Reader** > **Settings**.
 
-The main settings screen lists the settings screens: Speech, Verbosity, Sound and vibration, Audio output, Touch, Gestures, Keyboard shortcuts, Volume keys, Commands, Reading controls, Access Tech Screen Reader menu, Custom menus, Macros, Voice commands, Navigation, Typing, Braille, Display, Notifications, Translation, Image and screen descriptions, AI services, SandFly Pro, Scripts, Custom labels, Quick settings, Overview, Pause and turn off, Settings profiles, Back up and restore, Updates and installation, Shizuku and root, Help & feedback and Developer settings. Some screens are not shown on watches and TVs, or on devices that lack the hardware a feature needs.
+The main settings screen lists the settings screens: Speech, Verbosity, Sound and vibration, Audio output, Touch, Gestures, Keyboard shortcuts, Volume keys, Commands, Reading controls, Access Tech Screen Reader menu, Custom menus, Macros, Voice commands, Navigation, Typing, Braille, Display, Notifications, Translation, Image and screen descriptions, AI services, Scripts, Custom labels, Quick settings, Overview, Pause and turn off, Settings profiles, Back up and restore, Updates and installation, Shizuku and root, Help & feedback and Developer settings. Some screens are not shown on watches and TVs, or on devices that lack the hardware a feature needs.
 
 **Android accessibility settings**, after **Shizuku and root**, opens **Accessibility** in the Android settings. Back returns to the Access Tech Screen Reader settings.
 
