@@ -219,12 +219,10 @@ jobs:
           count=$(git rev-list --count "$base..HEAD")
           hash=$(git rev-parse HEAD)
           short=${hash:0:7}
-          # The full phone build is AccessTechScreenReader.apk, which the updater on phones looks
-          # for, and the watch build is sandfly-wear.apk, which the updater on watches looks for.
-          # The Google Play build and the add-on are built, but not published: they are for a
-          # release on Google Play, and the add-on exists only for the Play build to reach Shizuku.
-          for build in sandfly-phone-full-debug:AccessTechScreenReader.apk \
-              sandfly-wear-full-debug:sandfly-wear.apk; do
+          # The release carries the full phone build, AccessTechScreenReader.apk, which the
+          # updater on phones looks for, and the licence. The watch build, the Google Play build
+          # and the add-on are built, but not published.
+          for build in sandfly-phone-full-debug:AccessTechScreenReader.apk; do
             apk=$(find apks -name "${build%%:*}.apk" | head -n 1)
             if [ -z "$apk" ]; then
               echo "${build%%:*}.apk was not found." >&2
@@ -232,7 +230,7 @@ jobs:
             fi
             cp "$apk" "${build#*:}"
           done
-          assets="AccessTechScreenReader.apk sandfly-wear.apk"
+          assets="AccessTechScreenReader.apk LICENSE"
 
           # %H cut to 7 characters, since %h can be longer when a short hash is ambiguous.
           changes() {
