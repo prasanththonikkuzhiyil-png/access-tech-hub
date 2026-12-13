@@ -314,11 +314,11 @@ class ScriptBuilderScreensTest {
     val page = open(ScriptBuilderFragment::class.java, Bundle().apply { putString(ScriptScreenFragment.ARG_ID, id) })
     page.click("Add rule")
     val rule = current()
-    val group = rule.row("Read as one item") as androidx.preference.CheckBoxPreference
+    val group = rule.row("Read as one item") as androidx.preference.SwitchPreferenceCompat
     val label = rule.row("Label")
     group.performClick()
     idle()
-    // The same rows, updated, so that accessibility focus stays on the checkbox.
+    // The same rows, updated, so that accessibility focus stays on the switch.
     assertTrue(rule.row("Read as one item") === group)
     assertTrue(group.isChecked)
     assertTrue(rule.row("Label") === label)
