@@ -19,6 +19,7 @@ import android.app.Activity;
 import android.content.res.Configuration;
 import android.os.Build;
 import android.view.View;
+import android.view.Window;
 import android.view.WindowInsetsController;
 
 /**
@@ -39,16 +40,23 @@ public final class WindowAppearance {
     boolean darkMode =
         (activity.getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
             == Configuration.UI_MODE_NIGHT_YES;
+    Window window = activity.getWindow();
+    // A window makes its decor view the first time it is asked for one, and until it has one it
+    // cannot answer for the appearance of its bars: asking it earlier crashes. Asking for the view
+    // here makes the window able to answer, and is safe at any time, including as the screen is
+    // created and before it has shown anything.
+    View decorView = window.getDecorView();
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
-      WindowInsetsController controller = activity.getWindow().getInsetsController();
+      WindowInsetsController controller = window.getInsetsController();
       if (controller != null) {
         controller.setSystemBarsAppearance(
             darkMode ? 0 : WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS,
             WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS);
+        return;
       }
-      return;
     }
-    View decorView = activity.getWindow().getDecorView();
+    // Before Android 11, and on Android 11 and later until the view is attached to the window: the
+    // older flag, which the platform applies when the view is attached.
     int flags = decorView.getSystemUiVisibility();
     decorView.setSystemUiVisibility(
         darkMode
