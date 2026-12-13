@@ -1,5 +1,12 @@
 # SandFly
 
+> **This repository is Access Tech Screen Reader, a modified version of SandFly.** Access Tech Hub
+> changes the app's name, application id and signing key, sends problem reports by email instead of
+> to the upstream report server, points updates and links at Access Tech Hub's repository, leaves out
+> the upstream project's script and theme directory and SandFly Pro, and revises the bundled user
+> guide. See [NOTICE](NOTICE) for the full list, and [privacy.md](privacy.md) for the privacy policy
+> of the app as we ship it. Everything below describes the upstream project.
+
 SandFly is a screen reader for Android. It reads the screen with text-to-speech, plays sounds and vibrations, and changes how touch gestures work, so that you can use an Android device without seeing the screen. It also works with braille displays, an on-screen braille keyboard and physical keyboards.
 
 SandFly runs on phones and tablets with Android 8 or later, on Wear OS watches, and on Android TV and Google TV. It installs as a separate app, `io.github.aaron_gh.sandfly`, with its own settings, next to any other screen reader.

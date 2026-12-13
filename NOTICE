@@ -1,0 +1,35 @@
+Access Tech Screen Reader
+Copyright 2026 Access Tech Hub
+
+This is a modified version of SandFly, https://github.com/aaron-gh/SandFly,
+Copyright 2026 SandFly contributors, licensed under the Apache License,
+Version 2.0.
+
+SandFly is a fork of Backtalk, https://github.com/trypsynth/backtalk, Copyright
+2026 Backtalk contributors, licensed under the Apache License, Version 2.0.
+Backtalk is a fork of Google TalkBack, https://github.com/google/talkback,
+Copyright Google LLC, licensed under the Apache License, Version 2.0.
+
+The changes made for Access Tech Screen Reader are:
+
+- The application id is com.accesstechhub.screenreader, and the app is signed
+  with Access Tech Hub's own key.
+- The app's name, the text it shows and speaks, and its icon are Access Tech
+  Screen Reader's. The modifier key is named after the app.
+- Problem reports go by email to the maintainer instead of to the report server
+  of the upstream project.
+- The update check, the version history row and the user guide's links point at
+  Access Tech Hub's repository and releases.
+- The rows that opened the upstream project's script and theme directory are not
+  part of this build, and neither is SandFly Pro.
+- The bundled user guide is revised for this build, and the privacy policy is
+  Access Tech Hub's.
+- The files listed in the commits of this repository carry these changes, and
+  each file that was changed says so at its top.
+
+The text of the Apache License, Version 2.0 is in LICENSE.
+
+This product includes the third-party components whose licences are in
+screenreader/src/main/assets: LuaJava, word lists, emoji names and libkuraji,
+and the spelling dictionaries and context models that are downloaded on request,
+under the licences in that directory and in the app's Licences screen.

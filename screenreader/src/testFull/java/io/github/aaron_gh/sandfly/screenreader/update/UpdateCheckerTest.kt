@@ -1,3 +1,4 @@
+// Modified for Access Tech Screen Reader: see NOTICE.
 /*
  * Copyright 2026 Backtalk contributors
  *
