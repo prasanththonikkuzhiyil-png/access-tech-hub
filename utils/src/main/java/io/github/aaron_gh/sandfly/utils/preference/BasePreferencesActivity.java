@@ -17,10 +17,13 @@ package io.github.aaron_gh.sandfly.utils.preference;
 
 import android.graphics.drawable.Drawable;
 import android.os.Bundle;
+import android.text.TextUtils;
 import android.view.MenuItem;
 import android.view.View;
+import android.widget.TextView;
 import androidx.appcompat.app.ActionBar;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.Toolbar;
 import io.github.aaron_gh.sandfly.utils.FeatureSupport;
 import io.github.aaron_gh.sandfly.utils.WindowAppearance;
 import org.checkerframework.checker.nullness.qual.Nullable;
@@ -36,6 +39,9 @@ public abstract class BasePreferencesActivity extends AppCompatActivity {
   public static final String FRAGMENT_ARGS = "FragmentArgs";
 
   private static final int DEFAULT_CONTAINER_ID = android.R.id.content;
+
+  /** The title as it is drawn, which may name the lines it is drawn on. */
+  private @Nullable CharSequence drawnTitle;
 
   @Override
   protected void onCreate(@Nullable Bundle savedInstanceState) {
@@ -63,6 +69,61 @@ public abstract class BasePreferencesActivity extends AppCompatActivity {
   protected void onPostCreate(@Nullable Bundle savedInstanceState) {
     super.onPostCreate(savedInstanceState);
     readActionBarFirst();
+    // The bar exists now, so a title set before it did can be drawn on its lines.
+    if (drawnTitle != null) {
+      setTitle(drawnTitle);
+    }
+  }
+
+  /**
+   * Sets the app bar's title. The title may name the lines it is drawn on, with a line break: the
+   * bar draws it that way, and a screen reader reads one phrase, without the break. A title with no
+   * break is drawn and read as it always was.
+   */
+  @Override
+  public void setTitle(@Nullable CharSequence title) {
+    drawnTitle = title;
+    if (title == null) {
+      super.setTitle(null);
+      return;
+    }
+    String spoken = title.toString().replace('\n', ' ');
+    // The window's title, which a screen reader announces for the window, has no break in it.
+    super.setTitle(spoken);
+    showTitleWithItsLines(title, spoken);
+  }
+
+  /**
+   * Draws the title in the app bar, on as many lines as it names, and lets it grow past one line
+   * rather than being cut off at the end. The bar is as tall as its title needs, so the content
+   * below it moves down and nothing is hidden.
+   */
+  private void showTitleWithItsLines(CharSequence drawn, CharSequence spoken) {
+    Toolbar toolbar = findViewById(androidx.appcompat.R.id.action_bar);
+    if (toolbar == null) {
+      return;
+    }
+    TextView titleView = findTitleView(toolbar, spoken);
+    if (titleView == null) {
+      return;
+    }
+    titleView.setSingleLine(false);
+    titleView.setMaxLines(Integer.MAX_VALUE);
+    titleView.setEllipsize(null);
+    titleView.setText(drawn);
+    // The name is one phrase, however many lines it is drawn on.
+    titleView.setContentDescription(spoken);
+  }
+
+  /** The app bar's title view: the bar's own title text, not its subtitle or its logo. */
+  private static @Nullable TextView findTitleView(Toolbar toolbar, CharSequence title) {
+    for (int i = 0; i < toolbar.getChildCount(); i++) {
+      View child = toolbar.getChildAt(i);
+      if (child instanceof TextView && TextUtils.equals(((TextView) child).getText(), title)) {
+        return (TextView) child;
+      }
+    }
+    return null;
   }
 
   /**

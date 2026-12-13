@@ -81,7 +81,7 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
 
   @Override
   public CharSequence getTitle() {
-    return getText(R.string.sandfly_preferences_title);
+    return getText(R.string.sandfly_settings_title);
   }
 
   /**

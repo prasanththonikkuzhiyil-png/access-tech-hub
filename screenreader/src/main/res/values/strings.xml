@@ -48,6 +48,10 @@
       Description: This is presented to the user when managing TalkBack settings. [CHAR_LIMIT=NONE]
     -->
     <string name="sandfly_preferences_title">Access Tech Screen Reader settings</string>
+    <!-- The title of the first settings screen. It is the app's name, so it is the same in every
+         language, and it is drawn on two lines: the break is a line on the screen, and a screen
+         reader reads the two lines as one phrase. [CHAR_LIMIT=60] -->
+    <string name="sandfly_settings_title" translatable="false">Access Tech\nScreen Reader</string>
 
     <!--
       Source: Title for the activity that manages Text to speech settings.
