@@ -214,7 +214,11 @@ public abstract class SandFlyBaseFragment extends BasePreferencesFragment
     if (preference.getFragment() != null || preference.getIntent() != null) {
       return true;
     }
-    return preference instanceof PreferenceScreen && preference.getPreferenceCount() > 0;
+    if (!(preference instanceof PreferenceScreen)) {
+      return false;
+    }
+    // A folder holds the rows of the screen it opens; getPreferenceCount is a group's method.
+    return ((PreferenceScreen) preference).getPreferenceCount() > 0;
   }
 
   /** Whether the row shows a control of its own, such as a switch, in place of an arrow. */
