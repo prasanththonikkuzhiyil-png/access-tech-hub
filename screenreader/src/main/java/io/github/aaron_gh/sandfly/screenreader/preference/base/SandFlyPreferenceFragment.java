@@ -23,6 +23,7 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.widget.Toast;
@@ -37,6 +38,7 @@ import androidx.preference.TwoStatePreference;
 import io.github.aaron_gh.sandfly.screenreader.preference.PreferencesActivityUtils;
 import io.github.aaron_gh.sandfly.screenreader.preference.SandFlyPreferencesActivity.HatsRequesterViewModel;
 import io.github.aaron_gh.sandfly.screenreader.HatsSurveyRequester;
+import io.github.aaron_gh.sandfly.screenreader.BuildConfig;
 import io.github.aaron_gh.sandfly.screenreader.HelpAndFeedbackUtils;
 import io.github.aaron_gh.sandfly.screenreader.NotificationActivity;
 import io.github.aaron_gh.sandfly.screenreader.R;
@@ -57,6 +59,7 @@ import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingUtils;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.tv.TvTutorialInitiator;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.tv.VendorConfigReader;
 import io.github.aaron_gh.sandfly.screenreader.userguide.UserGuideActivity;
+import io.github.aaron_gh.sandfly.screenreader.utils.ClipboardUtils;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference;
 import io.github.aaron_gh.sandfly.utils.FeatureSupport;
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
@@ -76,6 +79,10 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
   private static final String KEY_USER_GUIDE = "pref_user_guide";
   /** Keyboard practice, which the Help and feedback category of the home page holds. */
   private static final String KEY_PRACTICE = "pref_key_practice_help";
+  /** About's version row, which shows the version and the build number. */
+  private static final String KEY_ABOUT_VERSION = "pref_about_version";
+  /** About's row that copies the version and the phone's details. */
+  private static final String KEY_ABOUT_COPY_VERSION = "pref_about_copy_version";
 
   private Context context;
   private SharedPreferences prefs;
@@ -172,11 +179,12 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
     // sets up what that screen used to set up.
     AdvancedSettingFragment.setUpHelp(this);
     setUpHelpAndFeedback();
+    setUpAbout();
   }
 
   /**
-   * The rows of the Help and feedback category that need code behind them: the user guide,
-   * keyboard practice, the version history and the privacy policy.
+   * The rows of the Help and feedback category that need code behind them: the user guide and
+   * keyboard practice, and the version history and privacy policy that About now holds.
    */
   private void setUpHelpAndFeedback() {
     Preference userGuide = findPreference(KEY_USER_GUIDE);
@@ -209,6 +217,54 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
             return true;
           });
     }
+  }
+
+  /** About: the version, read from the app, and a copy of the version and the phone's details. */
+  private void setUpAbout() {
+    Preference version = findPreference(KEY_ABOUT_VERSION);
+    if (version != null) {
+      version.setSummary(
+          getString(R.string.about_version_summary, versionName(), BuildConfig.COMMIT_COUNT));
+    }
+    Preference copy = findPreference(KEY_ABOUT_COPY_VERSION);
+    if (copy != null) {
+      copy.setOnPreferenceClickListener(
+          clicked -> {
+            copyVersionDetails();
+            return true;
+          });
+    }
+  }
+
+  /** The app's version name, as the package manager reports it. */
+  private String versionName() {
+    try {
+      String name =
+          context.getPackageManager().getPackageInfo(context.getPackageName(), 0).versionName;
+      if (name != null) {
+        return name;
+      }
+    } catch (PackageManager.NameNotFoundException e) {
+      // The app is installed, so this can't happen; the build's own version answers anyway.
+    }
+    return BuildConfig.SANDFLY_VERSION;
+  }
+
+  /** Puts the app's version and the phone's details on the clipboard, and says that it copied. */
+  private void copyVersionDetails() {
+    String details =
+        getString(
+            R.string.about_version_details,
+            getString(R.string.app_label),
+            versionName(),
+            BuildConfig.COMMIT_COUNT,
+            Build.VERSION.RELEASE,
+            Build.MANUFACTURER + " " + Build.MODEL);
+    if (!ClipboardUtils.copyToClipboard(context, details)) {
+      return;
+    }
+    // Copied, the word every other copy in the app says.
+    getListView().announceForAccessibility(getString(R.string.notification_copied));
   }
 
   /** Makes the preference with the key {@code keyRes} open the address {@code urlRes}. */

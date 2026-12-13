@@ -84,5 +84,10 @@
         <ignore regexp="summary_pref_notification_sensitive" />
         <!-- The About folder's title is new, so it is untranslated. -->
         <ignore regexp="title_pref_category_about" />
+        <!-- The About rows are new, so their text is untranslated. -->
+        <ignore regexp="title_pref_about_version" />
+        <ignore regexp="title_pref_about_copy_version" />
+        <ignore regexp="about_version_summary" />
+        <ignore regexp="about_version_details" />
     </issue>
 </lint>
