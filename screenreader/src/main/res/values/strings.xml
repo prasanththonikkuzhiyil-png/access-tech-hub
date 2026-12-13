@@ -51,7 +51,7 @@
     <!-- The title of the first settings screen. It is the app's name, so it is the same in every
          language, and it is drawn on two lines: the break is a line on the screen, and a screen
          reader reads the two lines as one phrase. [CHAR_LIMIT=60] -->
-    <string name="sandfly_settings_title" translatable="false">Access Tech\nScreen Reader</string>
+    <string name="sandfly_settings_title" translatable="false">Access Tech</string>
 
     <!--
       Source: Title for the activity that manages Text to speech settings.
@@ -5140,7 +5140,7 @@
     <string name="title_pref_volume_change_interrupts_speech">Interrupt speech to announce the volume</string>
     <!-- Title of the switch that leaves out the spoken announcement of the new speech volume when the volume keys change it while SandFly is speaking, so speech continues at the new volume. The tone still plays if chosen. [CHAR LIMIT=NONE] -->
     <string name="title_pref_volume_change_silent_while_speaking">Change speech volume silently</string>
-  <string name="summary_pref_volume_change_silent_while_speaking">Without a tone or an announcement</string>
+  <string name="summary_pref_volume_change_silent_while_speaking">While speech is playing, without a tone or an announcement</string>
     <!-- Title of the switch that makes the volume keys change the speech volume while SandFly is speaking, instead of the media or ring volume. [CHAR LIMIT=NONE] -->
     <string name="title_pref_volume_keys_speech_volume_while_speaking">Volume keys change speech volume</string>
   <string name="summary_pref_volume_keys_speech_volume_while_speaking">Only while speech is playing</string>
