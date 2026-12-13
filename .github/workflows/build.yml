@@ -255,7 +255,7 @@ jobs:
               fi
             } > release-notes.md
             gh release create "$tag" $assets --verify-tag --latest \
-              --title "SandFly ${tag#v}" --notes-file release-notes.md
+              --title "Access Tech Screen Reader ${tag#v}" --notes-file release-notes.md
             exit 0
           fi
 
