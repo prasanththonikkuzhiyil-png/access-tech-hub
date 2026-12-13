@@ -6,7 +6,7 @@
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">レッスン完了。<xliff:g id="keys" example="Meta + スペース">%1$s</xliff:g>を押して次のレッスンを開始します。</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">レッスン完了。<xliff:g id="keys" example="Meta + スペース">%1$s</xliff:g>を押してチュートリアルを終了します。</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">ウェブページ</string>
-    <string name="sandfly_keyboard_tutorial_welcome_intro">このチュートリアルでは SandFly のキーボード ショートカットを学びます。ほとんどのショートカットは、SandFly キー（<xliff:g id="key" example="Action">%1$s</xliff:g>）と他のキーを組み合わせて使います。<xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g>Ctrl キーで読み上げが止まります。各レッスンでは指示が出され、指示されたキーを押すと次の指示に進みます。指示はレッスン名の次の項目です。[目次] にはすべてのレッスンがあり、チュートリアルは前回のレッスンから再開します。</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">このチュートリアルでは Access Tech Screen Reader のキーボード ショートカットを学びます。ほとんどのショートカットは、Access Tech Screen Reader キー（<xliff:g id="key" example="Action">%1$s</xliff:g>）と他のキーを組み合わせて使います。<xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g>Ctrl キーで読み上げが止まります。各レッスンでは指示が出され、指示されたキーを押すと次の指示に進みます。指示はレッスン名の次の項目です。[目次] にはすべてのレッスンがあり、チュートリアルは前回のレッスンから再開します。</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Meta キーは Windows キーで、左の Alt キーの隣にあります。Apple のキーボードでは、スペースバーの隣にある command キーです。</string>
     <string name="sandfly_keyboard_tutorial_welcome_start"><xliff:g id="keys" example="Meta + スペース">%1$s</xliff:g>を押して開始します。</string>
     <string name="sandfly_keyboard_tutorial_move_intro">[次の項目] と [前の項目] で、画面上の項目を読み上げ順に移動します。</string>

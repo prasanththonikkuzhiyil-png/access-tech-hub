@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">कीमॅप निवडा</string>
   <string name="keycombo_menu_reset_keymap">कीमॅप रीसेट करा</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">सिस्टीमचे कीबोर्ड शॉर्टकट पहा</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly की निवडा</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly की %1$s वर बदलली आहे.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader की निवडा</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader की %1$s वर बदलली आहे.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s आता सक्रिय आहे.</string>
   <string name="keycombo_menu_announce_reset_keymap">की नकाशा रीसेट केला गेला आहे.</string>
   <string name="keycombo_announce_shortcut_not_supported">शॉर्टकटला सपोर्ट नाही</string>
@@ -2789,7 +2789,7 @@ Access Tech Screen Reader सेटिंग्जमध्ये Access Tech Sc
     <string name="keycombo_menu_toggle_key_practice">कीबोर्ड सराव सुरू किंवा बंद करा</string>
     <string name="key_practice_on">कीबोर्ड सराव सुरू केला</string>
     <string name="key_practice_off">कीबोर्ड सराव बंद केला</string>
-    <string name="key_practice_sandfly_key">SandFly की</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader की</string>
     <string name="key_practice_title">कीबोर्ड सराव</string>
     <string name="key_practice_summary">प्रेस केलेली प्रत्येक की आणि तिची कमांड चालवण्याऐवजी सांगते. मागे जा किंवा एस्केप प्रेस केल्यावर हे बंद होते.</string>
     <string name="keycombo_menu_touch_hold_focus">फोकस केलेल्या आयटमवर टच धरून ठेवा</string>

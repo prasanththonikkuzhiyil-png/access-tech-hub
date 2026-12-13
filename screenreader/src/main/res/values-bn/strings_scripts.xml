@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">স্ক্রিপ্ট লেখার জন্য স্ক্রিনের সব আইটেম টেক্সট হিসেবে কপি করুন</string>
     <string name="script_inspect_clip_label">আইটেমের বিবরণ</string>
     <string name="summary_inspect_item_menu">স্ক্রিপ্ট ও ম্যাক্রো লেখার জন্য যে আইটেমে ছিলেন সেটির বিবরণ দেখান</string>
-    <string name="script_keys_sandfly_modifier">SandFly পরিবর্তক কী</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader পরিবর্তক কী</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, তারপর <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">কমান্ড</string>
     <string name="script_commands_summary">চালু থাকা স্ক্রিপ্টের জেসচার ও কী Access Tech Screen Reader-এর জেসচার ও কী-এর আগে কাজ করে। Access Tech Screen Reader-এরটি রাখতে কোনওটি বন্ধ করুন।</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">ডিফল্ট ফিরিয়ে আনুন</string>
     <string name="script_binding_restored">ডিফল্ট ফিরিয়ে আনা হয়েছে</string>
     <string name="script_binding_perform">জেসচার করুন বা কী টিপুন</string>
-    <string name="script_binding_perform_summary">পরের জেসচার বা SandFly পরিবর্তক কী দিয়ে টেপা কী অ্যাসাইন করুন</string>
+    <string name="script_binding_perform_summary">পরের জেসচার বা Access Tech Screen Reader পরিবর্তক কী দিয়ে টেপা কী অ্যাসাইন করুন</string>
     <string name="script_binding_perform_message">জেসচারটি করুন বা কীগুলি টিপুন।</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g> <xliff:g id="command">%2$s</xliff:g>-এ অ্যাসাইন করবেন?</string>
     <string name="script_binding_assign">অ্যাসাইন করুন</string>

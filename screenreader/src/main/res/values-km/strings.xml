@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">ជ្រើសរើសផែនទីគ្រាប់ចុច</string>
   <string name="keycombo_menu_reset_keymap">កំណត់ផែនទីគ្រាប់ចុចឡើងវិញ</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">មើលផ្លូវកាត់​ក្ដារ​ចុចប្រព័ន្ធ</string>
-  <string name="keycombo_menu_choose_trigger_modifier">ជ្រើសរើសគ្រាប់ចុច SandFly</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">គ្រាប់ចុច SandFly ត្រូវបានប្ដូរទៅ %1$s។</string>
+  <string name="keycombo_menu_choose_trigger_modifier">ជ្រើសរើសគ្រាប់ចុច Access Tech Screen Reader</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">គ្រាប់ចុច Access Tech Screen Reader ត្រូវបានប្ដូរទៅ %1$s។</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s ឥឡូវនេះសកម្ម</string>
   <string name="keycombo_menu_announce_reset_keymap">ផែនទីគ្រាប់ចុចត្រូវបានកំណត់ឡើងវិញ</string>
   <string name="keycombo_announce_shortcut_not_supported">មិនគាំទ្រផ្លូវកាត់ទេ</string>
@@ -2779,7 +2779,7 @@
     <string name="keycombo_menu_toggle_key_practice">បើក ឬបិទការអនុវត្តក្ដារចុច</string>
     <string name="key_practice_on">បានបើកការអនុវត្តក្ដារចុច</string>
     <string name="key_practice_off">បានបិទការអនុវត្តក្ដារចុច</string>
-    <string name="key_practice_sandfly_key">គ្រាប់ចុច SandFly</string>
+    <string name="key_practice_sandfly_key">គ្រាប់ចុច Access Tech Screen Reader</string>
     <string name="key_practice_title">ការអនុវត្តក្ដារចុច</string>
     <string name="key_practice_summary">និយាយគ្រាប់ចុចនីមួយៗដែលបានចុច និងពាក្យបញ្ជារបស់វា ជំនួសឱ្យការដំណើរការពាក្យបញ្ជា។ Back ឬ Escape បិទវា។</string>
     <string name="keycombo_menu_touch_hold_focus">សង្កត់ការប៉ះលើធាតុដែលបានផ្ដោត</string>

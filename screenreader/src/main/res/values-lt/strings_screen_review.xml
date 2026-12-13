@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Nėra kito objekto</string>
     <string name="object_navigation_no_previous">Nėra ankstesnio objekto</string>
     <string name="no_focusable_item">Nėra fokusuojamo elemento</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Perduoti šiai programai klavišus be SandFly klavišo</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Perduoti šiai programai klavišus be Access Tech Screen Reader klavišo</string>
     <string name="pass_keys_to_app_on">Klavišai perduodami programai %1$s</string>
     <string name="pass_keys_to_app_off">Klavišai neperduodami programai %1$s</string>
     <plurals name="object_navigation_group">

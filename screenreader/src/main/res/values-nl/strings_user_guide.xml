@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Gebaar</string>
     <string name="user_guide_command">Opdracht</string>
     <string name="user_guide_keyboard_shortcut">Sneltoets</string>
-    <string name="user_guide_sandfly_key">SandFly-toets: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-toets: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">De gebruikershandleiding kan niet worden geopend op dit apparaat.</string>
 </resources>

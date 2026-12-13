@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">ທ່າທາງ</string>
     <string name="user_guide_command">ຄຳສັ່ງ</string>
     <string name="user_guide_keyboard_shortcut">ປຸ່ມລັດແປ້ນພິມ</string>
-    <string name="user_guide_sandfly_key">ປຸ່ມ SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">ປຸ່ມ Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">ບໍ່ສາມາດເປີດຄູ່ມືຜູ້ໃຊ້ໃນອຸປະກອນນີ້ໄດ້.</string>
 </resources>

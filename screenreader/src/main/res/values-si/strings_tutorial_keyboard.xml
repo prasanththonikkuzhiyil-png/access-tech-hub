@@ -7,7 +7,7 @@
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">පාඩම සම්පූර්ණයි. නිබන්ධනය අවසන් කිරීමට <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> ඔබන්න.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">වෙබ් පිටු</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">මෙම නිබන්ධනය SandFly හි යතුරු පුවරු කෙටිමං උගන්වයි. ඒවායින් බොහොමයක් SandFly යතුර, <xliff:g id="key" example="Action">%1$s</xliff:g>, වෙනත් යතුරු සමඟ භාවිත කරයි. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl කථනය නවත්වයි. සෑම පාඩමක්ම උපදෙසක් ලබා දී, එහි සඳහන් යතුරු ඔබ ඔබන තෙක් රැඳී, ඉන්පසු ඊළඟ උපදෙස ලබා දෙයි. උපදෙස පාඩමේ නමෙන් පසු පළමු අයිතමයයි. “පටුන” සෑම පාඩමක්ම ලැයිස්තුගත කරයි, නිබන්ධනය ඔබ සිටි පාඩමෙන් නැවත විවෘත වේ.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">මෙම නිබන්ධනය Access Tech Screen Reader හි යතුරු පුවරු කෙටිමං උගන්වයි. ඒවායින් බොහොමයක් Access Tech Screen Reader යතුර, <xliff:g id="key" example="Action">%1$s</xliff:g>, වෙනත් යතුරු සමඟ භාවිත කරයි. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl කථනය නවත්වයි. සෑම පාඩමක්ම උපදෙසක් ලබා දී, එහි සඳහන් යතුරු ඔබ ඔබන තෙක් රැඳී, ඉන්පසු ඊළඟ උපදෙස ලබා දෙයි. උපදෙස පාඩමේ නමෙන් පසු පළමු අයිතමයයි. “පටුන” සෑම පාඩමක්ම ලැයිස්තුගත කරයි, නිබන්ධනය ඔබ සිටි පාඩමෙන් නැවත විවෘත වේ.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Meta යතුර යනු වම් Alt යතුර අසල ඇති Windows යතුරයි. Apple යතුරු පුවරුවල, එය ඉඩ යතුර අසල ඇති Command යතුරයි.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">ආරම්භ කිරීමට <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> ඔබන්න.</string>
 

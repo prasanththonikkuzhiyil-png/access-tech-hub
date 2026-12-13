@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">తర్వాతి ఆబ్జెక్ట్ లేదు</string>
     <string name="object_navigation_no_previous">మునుపటి ఆబ్జెక్ట్ లేదు</string>
     <string name="no_focusable_item">ఫోకస్ చేయగల ఐటెమ్ లేదు</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly కీ లేకుండా నొక్కిన కీలను ఈ యాప్‌కు పంపు</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader కీ లేకుండా నొక్కిన కీలను ఈ యాప్‌కు పంపు</string>
     <string name="pass_keys_to_app_on">కీలను %1$sకు పంపుతోంది</string>
     <string name="pass_keys_to_app_off">కీలను %1$sకు పంపడం లేదు</string>
     <plurals name="object_navigation_group">

@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Kopiere alle elementer på skjermen som tekst, for å skrive skript</string>
     <string name="script_inspect_clip_label">Elementdetaljer</string>
     <string name="summary_inspect_item_menu">Vis detaljer om elementet som sist var i fokus, for å skrive skript og makroer</string>
-    <string name="script_keys_sandfly_modifier">SandFly-modifikatortast</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader-modifikatortast</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, deretter <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Kommandoer</string>
     <string name="script_commands_summary">Bevegelser og taster i et kjørende skript går foran Access Tech Screen Readers. Slå av skriptets for å beholde Access Tech Screen Readers.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Gjenopprett standardinnstillinger</string>
     <string name="script_binding_restored">Standarder gjenopprettet</string>
     <string name="script_binding_perform">Utfør en bevegelse eller trykk på taster</string>
-    <string name="script_binding_perform_summary">Tilordne neste bevegelse, eller taster trykket med SandFly-modifikatortasten</string>
+    <string name="script_binding_perform_summary">Tilordne neste bevegelse, eller taster trykket med Access Tech Screen Reader-modifikatortasten</string>
     <string name="script_binding_perform_message">Gjør bevegelsen eller trykk på tastene.</string>
     <string name="script_binding_assign_title">Tilordne <xliff:g id="binding">%1$s</xliff:g> til <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Tilordne</string>

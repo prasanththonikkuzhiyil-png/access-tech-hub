@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">選擇按鍵配置</string>
   <string name="keycombo_menu_reset_keymap">重設按鍵配置</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">查看系統鍵盤快速鍵</string>
-  <string name="keycombo_menu_choose_trigger_modifier">選擇 SandFly 鍵</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly 鍵已經改咗做「%1$s」。</string>
+  <string name="keycombo_menu_choose_trigger_modifier">選擇 Access Tech Screen Reader 鍵</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader 鍵已經改咗做「%1$s」。</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s已啟用。</string>
   <string name="keycombo_menu_announce_reset_keymap">按鍵配置已重設。</string>
   <string name="keycombo_announce_shortcut_not_supported">不支援快速鍵</string>
@@ -2778,7 +2778,7 @@
     <string name="keycombo_menu_toggle_key_practice">開啟或關閉鍵盤練習</string>
     <string name="key_practice_on">鍵盤練習已開啟</string>
     <string name="key_practice_off">鍵盤練習已關閉</string>
-    <string name="key_practice_sandfly_key">SandFly 鍵</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader 鍵</string>
     <string name="key_practice_title">鍵盤練習</string>
     <string name="key_practice_summary">讀出按下的每個按鍵及其指令，但不執行指令。按返回鍵或 Esc 鍵即可關閉。</string>
     <string name="keycombo_menu_touch_hold_focus">在焦點項目上保持觸控</string>

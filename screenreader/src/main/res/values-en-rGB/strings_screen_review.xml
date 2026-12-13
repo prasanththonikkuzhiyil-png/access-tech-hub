@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">No next object</string>
     <string name="object_navigation_no_previous">No previous object</string>
     <string name="no_focusable_item">No focusable item</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Pass keys without the SandFly key to this app</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Pass keys without the Access Tech Screen Reader key to this app</string>
     <string name="pass_keys_to_app_on">Passing keys to %1$s</string>
     <string name="pass_keys_to_app_off">Not passing keys to %1$s</string>
     <plurals name="object_navigation_group">

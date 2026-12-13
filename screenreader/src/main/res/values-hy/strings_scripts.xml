@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Պատճենել էկրանի բոլոր տարրերը որպես տեքստ՝ սկրիպտներ գրելու համար</string>
     <string name="script_inspect_clip_label">Տարրի մանրամասներ</string>
     <string name="summary_inspect_item_menu">Ցուցադրում է ընտրված տարրի մանրամասները՝ սկրիպտներ և մակրոներ գրելու համար</string>
-    <string name="script_keys_sandfly_modifier">SandFly-ի կերպափոխիչ ստեղն</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader-ի կերպափոխիչ ստեղն</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, ապա <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Հրամաններ</string>
     <string name="script_commands_summary">Աշխատող սկրիպտի ժեստերն ու ստեղները գերակայում են Access Tech Screen Reader-ի ժեստերի ու ստեղների նկատմամբ։ Անջատեք դրանցից որևէ մեկը՝ Access Tech Screen Reader-ինը պահպանելու համար։</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Վերականգնել կանխադրվածները</string>
     <string name="script_binding_restored">Կանխադրվածները վերականգնվեցին</string>
     <string name="script_binding_perform">Կատարել ժեստ կամ սեղմել ստեղներ</string>
-    <string name="script_binding_perform_summary">Հաջորդ ժեստի կամ SandFly-ի կերպափոխիչ ստեղնի հետ սեղմված ստեղների նշանակում</string>
+    <string name="script_binding_perform_summary">Հաջորդ ժեստի կամ Access Tech Screen Reader-ի կերպափոխիչ ստեղնի հետ սեղմված ստեղների նշանակում</string>
     <string name="script_binding_perform_message">Կատարեք ժեստը կամ սեղմեք ստեղները։</string>
     <string name="script_binding_assign_title">Նշանակե՞լ <xliff:g id="binding">%1$s</xliff:g>-ը <xliff:g id="command">%2$s</xliff:g> հրամանին</string>
     <string name="script_binding_assign">Նշանակել</string>

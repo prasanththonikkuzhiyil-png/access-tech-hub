@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Ez dago hurrengo objekturik</string>
     <string name="object_navigation_no_previous">Ez dago aurreko objekturik</string>
     <string name="no_focusable_item">Ez dago elementu fokagarririk</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Pasatu SandFly-en teklarik gabeko teklak aplikazio honi</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Pasatu Access Tech Screen Reader-en teklarik gabeko teklak aplikazio honi</string>
     <string name="pass_keys_to_app_on">Teklak %1$s aplikazioari pasatzen zaizkio</string>
     <string name="pass_keys_to_app_off">Teklak ez zaizkio %1$s aplikazioari pasatzen</string>
     <plurals name="object_navigation_group">

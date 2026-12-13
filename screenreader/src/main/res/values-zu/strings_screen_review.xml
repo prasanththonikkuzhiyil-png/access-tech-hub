@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Ayikho into elandelayo</string>
     <string name="object_navigation_no_previous">Ayikho into yangaphambilini</string>
     <string name="no_focusable_item">Ayikho into egxilayo</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Dlulisela okhiye ngaphandle kokhiye we-SandFly kule app</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Dlulisela okhiye ngaphandle kokhiye we-Access Tech Screen Reader kule app</string>
     <string name="pass_keys_to_app_on">Idlulisela okhiye ku-%1$s</string>
     <string name="pass_keys_to_app_off">Ayidluliseli okhiye ku-%1$s</string>
     <plurals name="object_navigation_group">

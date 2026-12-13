@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Gest</string>
     <string name="user_guide_command">Ordre</string>
     <string name="user_guide_keyboard_shortcut">Tecla de drecera</string>
-    <string name="user_guide_sandfly_key">Tecla de SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Tecla de Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">La guia de l\'usuari no es pot obrir en aquest dispositiu.</string>
 </resources>

@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Нема следећег објекта</string>
     <string name="object_navigation_no_previous">Нема претходног објекта</string>
     <string name="no_focusable_item">Нема ставке која може да се фокусира</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Прослеђуј овој апликацији тастере без тастера за SandFly</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Прослеђуј овој апликацији тастере без тастера за Access Tech Screen Reader</string>
     <string name="pass_keys_to_app_on">Тастери се прослеђују апликацији %1$s</string>
     <string name="pass_keys_to_app_off">Тастери се не прослеђују апликацији %1$s</string>
     <plurals name="object_navigation_group">

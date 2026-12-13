@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Kopjimi i të gjithë artikujve në ekran si tekst, për shkrimin e skripteve</string>
     <string name="script_inspect_clip_label">Detajet e elementit</string>
     <string name="summary_inspect_item_menu">Shfaqja e detajeve të artikullit të fundit në fokus, për shkrimin e skripteve dhe makrove</string>
-    <string name="script_keys_sandfly_modifier">Tasti modifikues i SandFly</string>
+    <string name="script_keys_sandfly_modifier">Tasti modifikues i Access Tech Screen Reader</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, pastaj <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Komandat</string>
     <string name="script_commands_summary">Gjestet dhe tastet e një skripti që po ekzekutohet kanë përparësi ndaj atyre të Access Tech Screen Reader. Çaktivizoni atë të skriptit për të mbajtur atë të Access Tech Screen Reader.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Rikthe standardet</string>
     <string name="script_binding_restored">Parazgjedhjet u rivendosën</string>
     <string name="script_binding_perform">Kryeni gjestin ose shtypni tastet</string>
-    <string name="script_binding_perform_summary">Caktimi i gjestit të radhës ose i tasteve të shtypura me tastin modifikues të SandFly</string>
+    <string name="script_binding_perform_summary">Caktimi i gjestit të radhës ose i tasteve të shtypura me tastin modifikues të Access Tech Screen Reader</string>
     <string name="script_binding_perform_message">Bëni gjestin ose shtypni tastet.</string>
     <string name="script_binding_assign_title">Të caktohet <xliff:g id="binding">%1$s</xliff:g> për <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Cakto</string>

@@ -6,7 +6,7 @@
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">레슨 완료. <xliff:g id="keys" example="Action + Space">%1$s</xliff:g>을(를) 누르면 다음 레슨을 시작합니다.</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">레슨 완료. <xliff:g id="keys" example="Action + Space">%1$s</xliff:g>을(를) 누르면 튜토리얼을 마칩니다.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">웹페이지</string>
-    <string name="sandfly_keyboard_tutorial_welcome_intro">이 튜토리얼에서는 SandFly의 단축키를 배웁니다. 대부분의 단축키는 SandFly 키인 <xliff:g id="key" example="Action">%1$s</xliff:g> 키를 다른 키와 함께 사용합니다. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl 키를 누르면 음성이 중지됩니다. 각 레슨은 안내를 제공하고, 안내에 나온 키를 누를 때까지 기다린 다음 다음 안내를 제공합니다. 안내는 레슨 이름 다음의 첫 번째 항목입니다. 목차에는 모든 레슨이 있으며, 튜토리얼은 마지막으로 진행한 레슨에서 다시 열립니다.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">이 튜토리얼에서는 Access Tech Screen Reader의 단축키를 배웁니다. 대부분의 단축키는 Access Tech Screen Reader 키인 <xliff:g id="key" example="Action">%1$s</xliff:g> 키를 다른 키와 함께 사용합니다. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl 키를 누르면 음성이 중지됩니다. 각 레슨은 안내를 제공하고, 안내에 나온 키를 누를 때까지 기다린 다음 다음 안내를 제공합니다. 안내는 레슨 이름 다음의 첫 번째 항목입니다. 목차에는 모든 레슨이 있으며, 튜토리얼은 마지막으로 진행한 레슨에서 다시 열립니다.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Meta 키는 Windows 키이며 왼쪽 Alt 키 옆에 있습니다. Apple 키보드에서는 스페이스 바 옆에 있는 Command 키입니다.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start"><xliff:g id="keys" example="Action + Space">%1$s</xliff:g>을(를) 누르면 시작합니다.</string>
     <string name="sandfly_keyboard_tutorial_move_intro">다음 항목과 이전 항목은 읽기 순서에 따라 화면의 항목 간에 이동합니다.</string>

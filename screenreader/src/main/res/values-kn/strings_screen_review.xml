@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">ಮುಂದಿನ ಆಬ್ಜೆಕ್ಟ್ ಇಲ್ಲ</string>
     <string name="object_navigation_no_previous">ಹಿಂದಿನ ಆಬ್ಜೆಕ್ಟ್ ಇಲ್ಲ</string>
     <string name="no_focusable_item">ಫೋಕಸ್ ಮಾಡಬಹುದಾದ ಐಟಂ ಇಲ್ಲ</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly ಕೀ ಇಲ್ಲದ ಕೀಗಳನ್ನು ಈ ಆ್ಯಪ್‌ಗೆ ರವಾನಿಸಿ</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader ಕೀ ಇಲ್ಲದ ಕೀಗಳನ್ನು ಈ ಆ್ಯಪ್‌ಗೆ ರವಾನಿಸಿ</string>
     <string name="pass_keys_to_app_on">%1$s ಗೆ ಕೀಗಳನ್ನು ರವಾನಿಸಲಾಗುತ್ತಿದೆ</string>
     <string name="pass_keys_to_app_off">%1$s ಗೆ ಕೀಗಳನ್ನು ರವಾನಿಸಲಾಗುತ್ತಿಲ್ಲ</string>
     <plurals name="object_navigation_group">

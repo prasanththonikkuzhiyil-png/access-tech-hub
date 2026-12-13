@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Bending</string>
     <string name="user_guide_command">Skipun</string>
     <string name="user_guide_keyboard_shortcut">Flýtilykill</string>
-    <string name="user_guide_sandfly_key">SandFly-lykill: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-lykill: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Ekki er hægt að opna notendahandbókina í þessu tæki.</string>
 </resources>

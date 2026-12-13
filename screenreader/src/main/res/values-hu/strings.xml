@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Billentyűzetkiosztás választása</string>
   <string name="keycombo_menu_reset_keymap">Billentyűzetkiosztás visszaállítása</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Rendszer-billentyűparancsok megtekintése</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly-billentyű kiválasztása</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">A SandFly-billentyű a következőre módosult: %1$s.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader-billentyű kiválasztása</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">A Access Tech Screen Reader-billentyű a következőre módosult: %1$s.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s mostantól aktív.</string>
   <string name="keycombo_menu_announce_reset_keymap">Billentyűzetkiosztás visszaállítva.</string>
   <string name="keycombo_announce_shortcut_not_supported">A billentyűkód nem támogatott</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">Billentyűzet-gyakorlás be/ki</string>
     <string name="key_practice_on">Billentyűzet-gyakorlás be</string>
     <string name="key_practice_off">Billentyűzet-gyakorlás ki</string>
-    <string name="key_practice_sandfly_key">SandFly-billentyű</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader-billentyű</string>
     <string name="key_practice_title">Billentyűzet-gyakorlás</string>
     <string name="key_practice_summary">Kimondja az egyes lenyomott billentyűket és parancsaikat a parancs futtatása helyett. A Vissza vagy az Escape kikapcsolja.</string>
     <string name="keycombo_menu_touch_hold_focus">Érintés nyomva tartása a fókuszált elemen</string>

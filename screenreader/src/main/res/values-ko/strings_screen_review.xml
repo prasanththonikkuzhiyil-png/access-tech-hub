@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">다음 객체 없음</string>
     <string name="object_navigation_no_previous">이전 객체 없음</string>
     <string name="no_focusable_item">포커스 가능한 항목 없음</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly 키 없이 누른 키를 이 앱에 전달</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader 키 없이 누른 키를 이 앱에 전달</string>
     <string name="pass_keys_to_app_on">%1$s에 키 전달 중</string>
     <string name="pass_keys_to_app_off">%1$s에 키 전달 안함</string>
     <plurals name="object_navigation_group">

@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Velg et tastaturoppsett</string>
   <string name="keycombo_menu_reset_keymap">Tilbakestill tastaturoppsettet</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Se hurtigtaster for systemet</string>
-  <string name="keycombo_menu_choose_trigger_modifier">Velg SandFly-tast</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly-tasten er endret til %1$s.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Velg Access Tech Screen Reader-tast</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader-tasten er endret til %1$s.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s er nå aktivt.</string>
   <string name="keycombo_menu_announce_reset_keymap">Tastaturoppsettet er tilbakestilt.</string>
   <string name="keycombo_announce_shortcut_not_supported">Hurtigtasten støttes ikke</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">Slå tastaturøving på eller av</string>
     <string name="key_practice_on">Tastaturøving på</string>
     <string name="key_practice_off">Tastaturøving av</string>
-    <string name="key_practice_sandfly_key">SandFly-tast</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader-tast</string>
     <string name="key_practice_title">Tastaturøving</string>
     <string name="key_practice_summary">Leser opp hver tast som trykkes, og kommandoen dens i stedet for å kjøre den. Tilbake eller Escape slår den av.</string>
     <string name="keycombo_menu_touch_hold_focus">Hold en berøring på det fokuserte elementet</string>

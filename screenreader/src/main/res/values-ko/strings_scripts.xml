@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">스크립트 작성을 위해 화면의 모든 항목을 텍스트로 복사합니다</string>
     <string name="script_inspect_clip_label">항목 세부정보</string>
     <string name="summary_inspect_item_menu">스크립트와 매크로 작성을 위해 마지막으로 포커스된 항목의 세부정보를 표시합니다</string>
-    <string name="script_keys_sandfly_modifier">SandFly 보조키</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader 보조키</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, 그다음 <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">명령</string>
     <string name="script_commands_summary">실행 중인 스크립트의 동작과 키가 Access Tech Screen Reader의 동작과 키보다 우선합니다. Access Tech Screen Reader의 것을 유지하려면 스크립트의 항목을 끄세요.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">기본값 복원</string>
     <string name="script_binding_restored">기본값 복원됨</string>
     <string name="script_binding_perform">동작 또는 키 수행</string>
-    <string name="script_binding_perform_summary">다음 동작 또는 SandFly 보조키와 함께 누른 키 할당</string>
+    <string name="script_binding_perform_summary">다음 동작 또는 Access Tech Screen Reader 보조키와 함께 누른 키 할당</string>
     <string name="script_binding_perform_message">동작을 하거나 키를 누르세요.</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g>을(를) <xliff:g id="command">%2$s</xliff:g>에 할당할까요?</string>
     <string name="script_binding_assign">할당</string>

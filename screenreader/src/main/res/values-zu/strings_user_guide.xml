@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Ukunyakaza</string>
     <string name="user_guide_command">Umyalo</string>
     <string name="user_guide_keyboard_shortcut">Isinqamuleli sekhibhodi</string>
-    <string name="user_guide_sandfly_key">Ukhiye we-SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Ukhiye we-Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Umhlahlandlela womsebenzisi awukwazi ukuvuleka kule divayisi.</string>
 </resources>

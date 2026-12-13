@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">পৰৱৰ্তী অবজেক্ট নাই</string>
     <string name="object_navigation_no_previous">পূৰ্বৱৰ্তী অবজেক্ট নাই</string>
     <string name="no_focusable_item">ফ’কাছ কৰিব পৰা কোনো বস্তু নাই</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly কী নোহোৱাকৈ টিপা কী এই এপলৈ পঠিয়াওক</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader কী নোহোৱাকৈ টিপা কী এই এপলৈ পঠিয়াওক</string>
     <string name="pass_keys_to_app_on">কীসমূহ %1$sলৈ পঠিওৱা হৈছে</string>
     <string name="pass_keys_to_app_off">কীসমূহ %1$sলৈ পঠিওৱা হোৱা নাই</string>
     <plurals name="object_navigation_group">

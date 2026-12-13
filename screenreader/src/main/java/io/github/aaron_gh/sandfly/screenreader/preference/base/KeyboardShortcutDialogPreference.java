@@ -479,9 +479,9 @@ public class KeyboardShortcutDialogPreference extends Preference
     StringBuilder note = new StringBuilder("Opened for ").append(getKey()).append(", ");
     if (model instanceof NewKeyComboModel newModel) {
       note.append(newModel.getCustomKeymap() != null ? "custom keymap" : newModel.getKeymap().name())
-          .append(", SandFly key ")
+          .append(", Access Tech Screen Reader key ")
           .append(newModel.getSandFlyKey().name());
-      note.append(", keys without the SandFly key ").append(newModel.getBehavior().getKeys().getValue());
+      note.append(", keys without the Access Tech Screen Reader key ").append(newModel.getBehavior().getKeys().getValue());
       if (newModel.usesPresses()) {
         note.append(", presses");
       }

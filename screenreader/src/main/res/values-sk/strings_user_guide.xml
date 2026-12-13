@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Gesto</string>
     <string name="user_guide_command">Príkaz</string>
     <string name="user_guide_keyboard_shortcut">Klávesová skratka</string>
-    <string name="user_guide_sandfly_key">Kláves SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Kláves Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Používateľskú príručku nie je možné otvoriť v tomto zariadení.</string>
 </resources>

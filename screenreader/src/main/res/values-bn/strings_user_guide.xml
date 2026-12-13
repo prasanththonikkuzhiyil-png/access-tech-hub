@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">জেসচার</string>
     <string name="user_guide_command">কমান্ড</string>
     <string name="user_guide_keyboard_shortcut">কীবোর্ড শর্টকাট</string>
-    <string name="user_guide_sandfly_key">SandFly কী: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader কী: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">এই ডিভাইসে ব্যবহারকারী নির্দেশিকা খোলা যায় না।</string>
 </resources>

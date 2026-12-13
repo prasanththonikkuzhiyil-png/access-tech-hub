@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">没有下一个对象</string>
     <string name="object_navigation_no_previous">没有上一个对象</string>
     <string name="no_focusable_item">没有可聚焦项</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">将不含 SandFly 键的按键传递给此应用</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">将不含 Access Tech Screen Reader 键的按键传递给此应用</string>
     <string name="pass_keys_to_app_on">正在将按键传递给 %1$s</string>
     <string name="pass_keys_to_app_off">不再将按键传递给 %1$s</string>
     <plurals name="object_navigation_group">

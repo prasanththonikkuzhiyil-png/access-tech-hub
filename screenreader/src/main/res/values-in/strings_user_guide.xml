@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Gerakan</string>
     <string name="user_guide_command">Perintah</string>
     <string name="user_guide_keyboard_shortcut">Pintasan keyboard</string>
-    <string name="user_guide_sandfly_key">Tombol SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Tombol Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Panduan pengguna tidak dapat dibuka di perangkat ini.</string>
 </resources>

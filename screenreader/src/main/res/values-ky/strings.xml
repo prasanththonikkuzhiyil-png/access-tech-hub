@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Баскычтардын жайгашуусун тандоо</string>
   <string name="keycombo_menu_reset_keymap">Баскычтардын жайгашуусун кайра коюу</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Тутумдун ыкчам баскычтарын көрүү</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly баскычын тандоо</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly баскычы %1$s болуп өзгөрдү.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader баскычын тандоо</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader баскычы %1$s болуп өзгөрдү.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s азыр иштеп жатат.</string>
   <string name="keycombo_menu_announce_reset_keymap">Баскычтардын жайгашуусу баштапкы абалга келтирилди.</string>
   <string name="keycombo_announce_shortcut_not_supported">Кыска жол колдоого алынбайт</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">Баскычтоп көнүгүүсүн күйгүзүү же өчүрүү</string>
     <string name="key_practice_on">Баскычтоп көнүгүүсү күйүк</string>
     <string name="key_practice_off">Баскычтоп көнүгүүсү өчүк</string>
-    <string name="key_practice_sandfly_key">SandFly баскычы</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader баскычы</string>
     <string name="key_practice_title">Баскычтоп көнүгүүсү</string>
     <string name="key_practice_summary">Ар бир басылган баскычты жана анын буйругун аткарбай айтат. «Артка» баскычы же Escape аны өчүрөт.</string>
     <string name="keycombo_menu_touch_hold_focus">Фокустагы элементте тийүүнү кармап туруу</string>

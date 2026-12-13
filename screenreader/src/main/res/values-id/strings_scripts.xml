@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Menyalin semua item di layar sebagai teks, untuk menulis skrip</string>
     <string name="script_inspect_clip_label">Detail item</string>
     <string name="summary_inspect_item_menu">Menampilkan detail item yang terakhir difokuskan, untuk menulis skrip dan makro</string>
-    <string name="script_keys_sandfly_modifier">Tombol pengubah SandFly</string>
+    <string name="script_keys_sandfly_modifier">Tombol pengubah Access Tech Screen Reader</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, lalu <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Perintah</string>
     <string name="script_commands_summary">Gerakan dan tombol skrip yang berjalan didahulukan dari milik Access Tech Screen Reader. Nonaktifkan salah satunya untuk mempertahankan milik Access Tech Screen Reader.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Pulihkan default</string>
     <string name="script_binding_restored">Default dipulihkan</string>
     <string name="script_binding_perform">Lakukan gerakan atau tekan tombol</string>
-    <string name="script_binding_perform_summary">Menetapkan gerakan berikutnya, atau tombol yang ditekan dengan tombol pengubah SandFly</string>
+    <string name="script_binding_perform_summary">Menetapkan gerakan berikutnya, atau tombol yang ditekan dengan tombol pengubah Access Tech Screen Reader</string>
     <string name="script_binding_perform_message">Lakukan gerakan atau tekan tombol.</string>
     <string name="script_binding_assign_title">Tetapkan <xliff:g id="binding">%1$s</xliff:g> untuk <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Tetapkan</string>

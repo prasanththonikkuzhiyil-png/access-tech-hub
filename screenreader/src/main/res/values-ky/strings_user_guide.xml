@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Жаңсоо</string>
     <string name="user_guide_command">Команда</string>
     <string name="user_guide_keyboard_shortcut">Ыкчам баскыч</string>
-    <string name="user_guide_sandfly_key">SandFly баскычы: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader баскычы: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Колдонуу нускамасы бул түзмөктө ачылбайт.</string>
 </resources>

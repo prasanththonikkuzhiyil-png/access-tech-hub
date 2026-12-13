@@ -7,7 +7,7 @@
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">Lekcia dokončená. <xliff:g id="keys" example="Action + Space">%1$s</xliff:g>: dokončenie návodu.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">Webové stránky</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">Tento návod učí klávesové skratky SandFly. Väčšina z nich používa kláves SandFly, <xliff:g id="key" example="Action">%1$s</xliff:g>, spolu s inými klávesmi. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl zastaví reč. Každá lekcia zadá pokyn, počká, kým stlačíte klávesy, ktoré uvádza, a potom zadá ďalší. Pokyn je prvá položka za názvom lekcie. Obsah uvádza všetky lekcie a návod sa znova otvorí na lekcii, v ktorej ste skončili.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">Tento návod učí klávesové skratky Access Tech Screen Reader. Väčšina z nich používa kláves Access Tech Screen Reader, <xliff:g id="key" example="Action">%1$s</xliff:g>, spolu s inými klávesmi. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl zastaví reč. Každá lekcia zadá pokyn, počká, kým stlačíte klávesy, ktoré uvádza, a potom zadá ďalší. Pokyn je prvá položka za názvom lekcie. Obsah uvádza všetky lekcie a návod sa znova otvorí na lekcii, v ktorej ste skončili.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Kláves Meta je kláves Windows vedľa ľavého klávesa Alt. Na klávesniciach Apple je to kláves Command vedľa medzerníka.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start"><xliff:g id="keys" example="Action + Space">%1$s</xliff:g>: začatie.</string>
 

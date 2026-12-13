@@ -1672,9 +1672,9 @@
     <!-- View system keyboard shortcuts [CHAR LIMIT=60] -->
     <string name="keycombo_menu_view_system_keyboard_shortcuts">View system keyboard shortcuts</string>
     <!-- Setting that chooses the SandFly key, the key keyboard shortcuts are pressed with. [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_choose_trigger_modifier">Choose SandFly key</string>
+    <string name="keycombo_menu_choose_trigger_modifier">Choose Access Tech Screen Reader key</string>
     <!-- Announce that modifier key is changed -->
-    <string name="keycombo_menu_announce_new_trigger_modifier">SandFly key has been changed to <xliff:g id="new_trigger_modifier" example="Insert">%1$s</xliff:g>.</string>
+    <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader key has been changed to <xliff:g id="new_trigger_modifier" example="Insert">%1$s</xliff:g>.</string>
     <!-- Announce active keymap -->
     <string name="keycombo_menu_announce_active_keymap"><xliff:g id="keymap_name" example="Default keymap">%1$s</xliff:g> is now active.</string>
     <!-- Announce reset the keymap -->
@@ -1908,7 +1908,7 @@
     <!-- Value of Start editing text fields: only activating a text field, such as with Enter, starts editing it. [CHAR LIMIT=40] -->
     <string name="text_field_editing_on_activation">On activation</string>
     <!-- Setting of a keymap: where shortcuts pressed without the SandFly key work. [CHAR LIMIT=40] -->
-    <string name="title_pref_keys_without_sandfly_key">Keys without the SandFly key</string>
+    <string name="title_pref_keys_without_sandfly_key">Keys without the Access Tech Screen Reader key</string>
     <!-- Value of Keys without the SandFly key: such shortcuts work anywhere except in a text field being edited. [CHAR LIMIT=40] -->
     <string name="keys_without_sandfly_key_outside_editing">Outside text fields being edited</string>
     <!-- Value of Keys without the SandFly key: the arrow keys, Tab and Enter work as in NVDA, JAWS and Orca. [CHAR LIMIT=40] -->
@@ -1940,7 +1940,7 @@
     <!-- Spoken when keyboard practice turns off and keys work again. [CHAR LIMIT=NONE] -->
     <string name="key_practice_off">Keyboard practice off</string>
     <!-- Spoken in keyboard practice after the name of a key that is the SandFly key, such as "Right Shift, SandFly key". SandFly is the app name. [CHAR LIMIT=NONE] -->
-    <string name="key_practice_sandfly_key">SandFly key</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader key</string>
     <!-- Title of the item in Keyboard shortcuts settings that turns keyboard practice on. [CHAR LIMIT=40] -->
     <string name="key_practice_title">Keyboard practice</string>
     <!-- Summary of the item in Keyboard shortcuts settings that turns keyboard practice on. [CHAR LIMIT=NONE] -->

@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">సంజ్ఞ</string>
     <string name="user_guide_command">ఆదేశం</string>
     <string name="user_guide_keyboard_shortcut">కీబోర్డ్ షార్ట్‌కట్</string>
-    <string name="user_guide_sandfly_key">SandFly కీ: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader కీ: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">ఈ పరికరంలో యూజర్ గైడ్ తెరవబడదు.</string>
 </resources>

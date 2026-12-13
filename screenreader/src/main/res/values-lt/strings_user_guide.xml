@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Gestas</string>
     <string name="user_guide_command">Komanda</string>
     <string name="user_guide_keyboard_shortcut">Spartusis klavišas</string>
-    <string name="user_guide_sandfly_key">SandFly klavišas: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader klavišas: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Šiame įrenginyje naudotojo vadovo atidaryti negalima.</string>
 </resources>

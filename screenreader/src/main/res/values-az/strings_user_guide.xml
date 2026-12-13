@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Jest</string>
     <string name="user_guide_command">Əmr</string>
     <string name="user_guide_keyboard_shortcut">Klaviatura qısayolu</string>
-    <string name="user_guide_sandfly_key">SandFly düyməsi: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader düyməsi: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">İstifadəçi təlimatı bu cihazda açıla bilmir.</string>
 </resources>

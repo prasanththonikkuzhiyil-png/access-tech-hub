@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">ジェスチャー</string>
     <string name="user_guide_command">コマンド</string>
     <string name="user_guide_keyboard_shortcut">キーボード ショートカット</string>
-    <string name="user_guide_sandfly_key">SandFly キー: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader キー: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">このデバイスではユーザーガイドを開けません。</string>
 </resources>

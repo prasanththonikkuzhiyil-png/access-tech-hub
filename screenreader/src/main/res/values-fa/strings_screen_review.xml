@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">شیء بعدی وجود ندارد</string>
     <string name="object_navigation_no_previous">شیء قبلی وجود ندارد</string>
     <string name="no_focusable_item">مورد قابل تمرکزی وجود ندارد</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">ارسال کلیدهای بدون کلید SandFly به این برنامه</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">ارسال کلیدهای بدون کلید Access Tech Screen Reader به این برنامه</string>
     <string name="pass_keys_to_app_on">کلیدها به %1$s ارسال می‌شوند</string>
     <string name="pass_keys_to_app_off">کلیدها به %1$s ارسال نمی‌شوند</string>
     <plurals name="object_navigation_group">

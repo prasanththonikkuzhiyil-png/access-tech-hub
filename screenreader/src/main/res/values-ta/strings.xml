@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">கீ-மேப்பைத் தேர்ந்தெடு</string>
   <string name="keycombo_menu_reset_keymap">கீ-மேப்பை மீட்டமை</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">சிஸ்டம் கீபோர்டு ஷார்ட்கட்களைக் காட்டு</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly பட்டனைத் தேர்வுசெய்தல்</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly பட்டன் %1$s என்று மாற்றப்பட்டது.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader பட்டனைத் தேர்வுசெய்தல்</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader பட்டன் %1$s என்று மாற்றப்பட்டது.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s இப்போது செயலில் உள்ளது.</string>
   <string name="keycombo_menu_announce_reset_keymap">விசைவரைபடம் மீட்டமைக்கப்பட்டது.</string>
   <string name="keycombo_announce_shortcut_not_supported">ஷார்ட்கட் ஆதரிக்கப்படவில்லை</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">கீபோர்டு பயிற்சியை ஆன்/ஆஃப் செய்</string>
     <string name="key_practice_on">கீபோர்டு பயிற்சி இயக்கப்பட்டது</string>
     <string name="key_practice_off">கீபோர்டு பயிற்சி முடக்கப்பட்டது</string>
-    <string name="key_practice_sandfly_key">SandFly விசை</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader விசை</string>
     <string name="key_practice_title">கீபோர்டு பயிற்சி</string>
     <string name="key_practice_summary">அழுத்திய ஒவ்வொரு விசையையும் அதன் கட்டளையையும் இயக்காமல் வாசிக்கும். Back அல்லது Escape இதை முடக்கும்.</string>
     <string name="keycombo_menu_touch_hold_focus">ஃபோகஸ் செய்த உருப்படியில் தொடுதலைப் பிடித்து வை</string>

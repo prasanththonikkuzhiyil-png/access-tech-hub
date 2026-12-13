@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">स्क्रिप्ट लिहिण्यासाठी स्क्रीनवरील सर्व आयटम मजकूर म्हणून कॉपी करणे</string>
     <string name="script_inspect_clip_label">आयटम तपशील</string>
     <string name="summary_inspect_item_menu">स्क्रिप्ट आणि मॅक्रो लिहिण्यासाठी तुम्ही ज्या आयटमवर होता त्याचे तपशील दाखवते</string>
-    <string name="script_keys_sandfly_modifier">SandFly मॉडिफायर की</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader मॉडिफायर की</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, नंतर <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">कमांड</string>
     <string name="script_commands_summary">चालू स्क्रिप्टचे जेश्चर आणि की Access Tech Screen Reader च्या जेश्चर आणि कीपेक्षा प्राधान्य घेतात. Access Tech Screen Reader चे ठेवण्यासाठी स्क्रिप्टचे बंद करा.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">डीफॉल्ट पुनर्संचयित करा</string>
     <string name="script_binding_restored">डीफॉल्ट पुनर्संचयित केले</string>
     <string name="script_binding_perform">जेश्चर करा किंवा की दाबा</string>
-    <string name="script_binding_perform_summary">पुढील जेश्चर किंवा SandFly मॉडिफायर कीसह दाबलेल्या की नियुक्त करणे</string>
+    <string name="script_binding_perform_summary">पुढील जेश्चर किंवा Access Tech Screen Reader मॉडिफायर कीसह दाबलेल्या की नियुक्त करणे</string>
     <string name="script_binding_perform_message">जेश्चर करा किंवा कळा दाबा.</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g> <xliff:g id="command">%2$s</xliff:g> ला नियुक्त करायचे?</string>
     <string name="script_binding_assign">नियुक्त करा</string>

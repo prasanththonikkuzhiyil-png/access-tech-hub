@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Velja lyklaskipan</string>
   <string name="keycombo_menu_reset_keymap">Endurstilla lyklaskipanina</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Sjá flýtilykla kerfis</string>
-  <string name="keycombo_menu_choose_trigger_modifier">Velja SandFly-lykil</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly-lyklinum var breytt í %1$s.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Velja Access Tech Screen Reader-lykil</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader-lyklinum var breytt í %1$s.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s er nú virk.</string>
   <string name="keycombo_menu_announce_reset_keymap">Lyklaskipanin hefur verið endurstillt.</string>
   <string name="keycombo_announce_shortcut_not_supported">Flýtilykill ekki studdur</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">Kveikja eða slökkva á lyklaborðsæfingu</string>
     <string name="key_practice_on">Kveikt á lyklaborðsæfingu</string>
     <string name="key_practice_off">Slökkt á lyklaborðsæfingu</string>
-    <string name="key_practice_sandfly_key">SandFly-lykill</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader-lykill</string>
     <string name="key_practice_title">Lyklaborðsæfing</string>
     <string name="key_practice_summary">Les upp hvern lykil sem ýtt er á og skipun hans í stað þess að keyra hana. Til baka eða Esc slekkur á henni.</string>
     <string name="keycombo_menu_touch_hold_focus">Halda snertingu á atriði í fókus</string>

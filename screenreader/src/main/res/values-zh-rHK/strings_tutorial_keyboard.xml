@@ -7,7 +7,7 @@
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">課程完成。按下<xliff:g id="keys" example="Action + Space">%1$s</xliff:g>即可完成教學課程。</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">網頁</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">本教學課程介紹 SandFly 的鍵盤快速鍵。大部分快速鍵會將 SandFly 鍵（<xliff:g id="key" example="Action">%1$s</xliff:g>）與其他按鍵一起使用。<xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g>按下 Ctrl 鍵會停止語音。每個課程會提供一項指示，等你按下指示中所說的按鍵後，再提供下一項。指示是課程名稱後的第一個項目。「目錄」會列出所有課程，教學課程會在你上次所在的課程重新開啟。</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">本教學課程介紹 Access Tech Screen Reader 的鍵盤快速鍵。大部分快速鍵會將 Access Tech Screen Reader 鍵（<xliff:g id="key" example="Action">%1$s</xliff:g>）與其他按鍵一起使用。<xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g>按下 Ctrl 鍵會停止語音。每個課程會提供一項指示，等你按下指示中所說的按鍵後，再提供下一項。指示是課程名稱後的第一個項目。「目錄」會列出所有課程，教學課程會在你上次所在的課程重新開啟。</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Meta 鍵是 Windows 鍵，位於左 Alt 鍵旁邊。在 Apple 鍵盤上，Meta 鍵是 Command 鍵，位於空白鍵旁邊。</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">按下<xliff:g id="keys" example="Action + Space">%1$s</xliff:g>即可開始。</string>
 

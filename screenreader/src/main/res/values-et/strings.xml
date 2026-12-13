@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Klahvitabeli valimine</string>
   <string name="keycombo_menu_reset_keymap">Klahvitabeli lähtestamine</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Kuva süsteemi klaviatuuri otseteed</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFlyi klahvi valimine</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFlyi klahviks on nüüd muudetud klahv %1$s.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Readeri klahvi valimine</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Readeri klahviks on nüüd muudetud klahv %1$s.</string>
   <string name="keycombo_menu_announce_active_keymap">Üksus %1$s on nüüd aktiivne.</string>
   <string name="keycombo_menu_announce_reset_keymap">Klahvitabel lähtestati.</string>
   <string name="keycombo_announce_shortcut_not_supported">Otseteed ei toetata</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">Klaviatuuri harjutamine sisse/välja</string>
     <string name="key_practice_on">Klaviatuuri harjutamine sees</string>
     <string name="key_practice_off">Klaviatuuri harjutamine väljas</string>
-    <string name="key_practice_sandfly_key">SandFly klahv</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader klahv</string>
     <string name="key_practice_title">Klaviatuuri harjutamine</string>
     <string name="key_practice_summary">Loeb ette iga vajutatud klahvi ja selle käsu, ilma käsku käivitamata. Tagasi või Esc lülitab selle välja.</string>
     <string name="keycombo_menu_touch_hold_focus">Fookuses oleva üksuse puudutuse hoidmine</string>

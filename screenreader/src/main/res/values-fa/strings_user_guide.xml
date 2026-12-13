@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">اشاره</string>
     <string name="user_guide_command">فرمان</string>
     <string name="user_guide_keyboard_shortcut">میان‌بر صفحه‌کلید</string>
-    <string name="user_guide_sandfly_key">‏کلید SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">‏کلید Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">راهنمای کاربر در این دستگاه باز نمی‌شود.</string>
 </resources>

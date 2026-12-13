@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Sonraki nesne yok</string>
     <string name="object_navigation_no_previous">Önceki nesne yok</string>
     <string name="no_focusable_item">Odaklanılabilir öğe yok</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly tuşu olmadan basılan tuşları bu uygulamaya ilet</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader tuşu olmadan basılan tuşları bu uygulamaya ilet</string>
     <string name="pass_keys_to_app_on">Tuşlar %1$s uygulamasına iletiliyor</string>
     <string name="pass_keys_to_app_off">Tuşlar %1$s uygulamasına iletilmiyor</string>
     <plurals name="object_navigation_group">

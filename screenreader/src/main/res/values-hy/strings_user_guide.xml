@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Ժեստ</string>
     <string name="user_guide_command">Հրաման</string>
     <string name="user_guide_keyboard_shortcut">Ստեղնային դյուրանցում</string>
-    <string name="user_guide_sandfly_key">SandFly ստեղն՝ <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader ստեղն՝ <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Օգտագործողի ուղեցույցը չի կարող բացվել այս սարքում։</string>
 </resources>

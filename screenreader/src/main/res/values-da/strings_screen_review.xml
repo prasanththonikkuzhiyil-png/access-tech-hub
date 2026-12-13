@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Intet næste objekt</string>
     <string name="object_navigation_no_previous">Intet forrige objekt</string>
     <string name="no_focusable_item">Intet fokuserbart element</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Send taster uden SandFly-tasten til denne app</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Send taster uden Access Tech Screen Reader-tasten til denne app</string>
     <string name="pass_keys_to_app_on">Sender taster til %1$s</string>
     <string name="pass_keys_to_app_off">Sender ikke taster til %1$s</string>
     <plurals name="object_navigation_group">

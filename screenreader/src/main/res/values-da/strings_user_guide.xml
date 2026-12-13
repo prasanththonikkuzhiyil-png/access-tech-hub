@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Bevægelse</string>
     <string name="user_guide_command">Kommando</string>
     <string name="user_guide_keyboard_shortcut">Tastaturgenvej</string>
-    <string name="user_guide_sandfly_key">SandFly-tast: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-tast: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Brugervejledningen kan ikke åbnes på denne enhed.</string>
 </resources>

@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Kopiranje svih stavki na ekranu kao tekst, za pisanje skripti</string>
     <string name="script_inspect_clip_label">Detalji stavke</string>
     <string name="summary_inspect_item_menu">Prikazivanje detalja poslednje fokusirane stavke, za pisanje skripti i makroa</string>
-    <string name="script_keys_sandfly_modifier">SandFly modifikatorski taster</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader modifikatorski taster</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, zatim <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Komande</string>
     <string name="script_commands_summary">Pokreti i tasteri pokrenute skripte imaju prednost nad onima iz Access Tech Screen Reader-a. Isključite ih u skripti da biste zadržali one iz Access Tech Screen Reader-a.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Vrati podrazumevane vrednosti</string>
     <string name="script_binding_restored">Podrazumevane vrednosti su vraćene</string>
     <string name="script_binding_perform">Izvedite pokret ili pritisnite tastere</string>
-    <string name="script_binding_perform_summary">Dodeljivanje sledećeg pokreta ili tastera pritisnutih sa SandFly modifikatorskim tasterom</string>
+    <string name="script_binding_perform_summary">Dodeljivanje sledećeg pokreta ili tastera pritisnutih sa Access Tech Screen Reader modifikatorskim tasterom</string>
     <string name="script_binding_perform_message">Napravite pokret ili pritisnite tastere.</string>
     <string name="script_binding_assign_title">Dodeliti <xliff:g id="binding">%1$s</xliff:g> komandi <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Dodeli</string>

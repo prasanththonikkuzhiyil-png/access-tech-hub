@@ -7,7 +7,7 @@
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">จบบทเรียนแล้ว กด <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> เพื่อจบบทแนะนำ</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">หน้าเว็บ</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">บทแนะนำนี้สอนแป้นพิมพ์ลัดของ SandFly แป้นพิมพ์ลัดส่วนใหญ่ใช้แป้น SandFly ซึ่งคือ <xliff:g id="key" example="Action">%1$s</xliff:g> ร่วมกับแป้นอื่น <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl หยุดการพูด แต่ละบทเรียนจะให้คำแนะนำ รอจนกว่าคุณกดแป้นที่ระบุ แล้วจึงให้คำแนะนำถัดไป คำแนะนำคือรายการแรกต่อจากชื่อบทเรียน สารบัญแสดงทุกบทเรียน และบทแนะนำจะเปิดอีกครั้งที่บทเรียนที่คุณเรียนอยู่</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">บทแนะนำนี้สอนแป้นพิมพ์ลัดของ Access Tech Screen Reader แป้นพิมพ์ลัดส่วนใหญ่ใช้แป้น Access Tech Screen Reader ซึ่งคือ <xliff:g id="key" example="Action">%1$s</xliff:g> ร่วมกับแป้นอื่น <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl หยุดการพูด แต่ละบทเรียนจะให้คำแนะนำ รอจนกว่าคุณกดแป้นที่ระบุ แล้วจึงให้คำแนะนำถัดไป คำแนะนำคือรายการแรกต่อจากชื่อบทเรียน สารบัญแสดงทุกบทเรียน และบทแนะนำจะเปิดอีกครั้งที่บทเรียนที่คุณเรียนอยู่</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">แป้น Meta คือแป้น Windows ซึ่งอยู่ข้างแป้น Alt ด้านซ้าย สำหรับแป้นพิมพ์ Apple จะเป็นแป้น Command ซึ่งอยู่ข้างแป้นเว้นวรรค</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">กด <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> เพื่อเริ่ม</string>
 

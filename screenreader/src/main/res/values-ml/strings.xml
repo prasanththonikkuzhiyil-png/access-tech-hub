@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">ഒരു കീമാപ്പ് തിരഞ്ഞെടുക്കുക</string>
   <string name="keycombo_menu_reset_keymap">കീമാപ്പ് പുനഃക്രമീകരിക്കുക</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">സിസ്റ്റം കീബോർഡ് കുറുക്കുവഴികൾ കാണുക</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly കീ തിരഞ്ഞെടുക്കുക</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly കീ %1$s എന്നതിലേക്ക് മാറ്റി.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader കീ തിരഞ്ഞെടുക്കുക</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader കീ %1$s എന്നതിലേക്ക് മാറ്റി.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s ഇപ്പോൾ സജീവമാണ്.</string>
   <string name="keycombo_menu_announce_reset_keymap">കീമാപ്പ് പുനഃക്രമീകരിച്ചു.</string>
   <string name="keycombo_announce_shortcut_not_supported">കുറുക്കുവഴിക്ക് പിന്തുണയില്ല</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">കീബോർഡ് പരിശീലനം ഓണാക്കുകയോ ഓഫാക്കുകയോ ചെയ്യുക</string>
     <string name="key_practice_on">കീബോർഡ് പരിശീലനം ഓൺ</string>
     <string name="key_practice_off">കീബോർഡ് പരിശീലനം ഓഫ്</string>
-    <string name="key_practice_sandfly_key">SandFly കീ</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader കീ</string>
     <string name="key_practice_title">കീബോർഡ് പരിശീലനം</string>
     <string name="key_practice_summary">അമർത്തുന്ന ഓരോ കീയും അതിന്റെ കമാൻഡും പ്രവർത്തിപ്പിക്കാതെ പറയുന്നു. Back അല്ലെങ്കിൽ Escape ഇത് ഓഫാക്കുന്നു.</string>
     <string name="keycombo_menu_touch_hold_focus">ഫോക്കസ് ചെയ്ത ഇനത്തിൽ സ്പർശനം അമർത്തിപ്പിടിക്കുക</string>

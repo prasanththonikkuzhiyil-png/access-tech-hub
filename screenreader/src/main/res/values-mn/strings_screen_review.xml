@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Дараагийн объект алга</string>
     <string name="object_navigation_no_previous">Өмнөх объект алга</string>
     <string name="no_focusable_item">Сонгох боломжтой зүйл алга</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly-н товчгүй дарсан товчийг энэ апп руу дамжуулах</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader-н товчгүй дарсан товчийг энэ апп руу дамжуулах</string>
     <string name="pass_keys_to_app_on">Товчийг %1$s руу дамжуулж байна</string>
     <string name="pass_keys_to_app_off">Товчийг %1$s руу дамжуулахгүй байна</string>
     <plurals name="object_navigation_group">

@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Скрипт жазу үшін экрандағы барлық элементті мәтін ретінде көшіру</string>
     <string name="script_inspect_clip_label">Элемент мәліметтері</string>
     <string name="summary_inspect_item_menu">Скрипттер мен макростар жазу үшін соңғы фокусталған элементтің мәліметтерін көрсету</string>
-    <string name="script_keys_sandfly_modifier">SandFly модификатор пернесі</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader модификатор пернесі</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, содан кейін <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Командалар</string>
     <string name="script_commands_summary">Іске қосылған скрипттің қимылдары мен пернелері Access Tech Screen Reader қимылдары мен пернелерінен басым. Access Tech Screen Reader қимылын не пернесін қалдыру үшін скрипттегісін өшіріңіз.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Әдепкі мәндерді қалпына келтіру</string>
     <string name="script_binding_restored">Әдепкілер қалпына келтірілді</string>
     <string name="script_binding_perform">Қимыл жасаңыз немесе пернелерді басыңыз</string>
-    <string name="script_binding_perform_summary">Келесі қимылды немесе SandFly модификатор пернесімен басылған пернелерді тағайындау</string>
+    <string name="script_binding_perform_summary">Келесі қимылды немесе Access Tech Screen Reader модификатор пернесімен басылған пернелерді тағайындау</string>
     <string name="script_binding_perform_message">Қимыл жасаңыз немесе пернелерді басыңыз.</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g> <xliff:g id="command">%2$s</xliff:g> командасына тағайындалсын ба?</string>
     <string name="script_binding_assign">Тағайындау</string>

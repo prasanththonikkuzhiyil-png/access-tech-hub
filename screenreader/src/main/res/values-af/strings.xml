@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Kies ’n sleutelkaart</string>
   <string name="keycombo_menu_reset_keymap">Stel die sleutelkaart terug</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Bekyk stelselkortpadsleutels</string>
-  <string name="keycombo_menu_choose_trigger_modifier">Kies SandFly-sleutel</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly-sleutel is na %1$s verander.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Kies Access Tech Screen Reader-sleutel</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader-sleutel is na %1$s verander.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s is nou aktief</string>
   <string name="keycombo_menu_announce_reset_keymap">Die sleutelkaart is teruggestel.</string>
   <string name="keycombo_announce_shortcut_not_supported">Kortpad nie gesteun nie</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">Skakel sleutelbordoefening aan of af</string>
     <string name="key_practice_on">Sleutelbordoefening aan</string>
     <string name="key_practice_off">Sleutelbordoefening af</string>
-    <string name="key_practice_sandfly_key">SandFly-sleutel</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader-sleutel</string>
     <string name="key_practice_title">Sleutelbordoefening</string>
     <string name="key_practice_summary">Sê elke sleutel wat gedruk word en sy opdrag in plaas daarvan om dit uit te voer. Terug of Escape skakel dit af.</string>
     <string name="keycombo_menu_touch_hold_focus">Hou \'n aanraking op die item met fokus</string>

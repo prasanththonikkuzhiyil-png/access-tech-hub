@@ -7,7 +7,7 @@
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">Đã hoàn tất bài học. Nhấn <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> để hoàn tất hướng dẫn.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">Trang web</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">Hướng dẫn này dạy các phím tắt của SandFly. Hầu hết các phím tắt dùng phím SandFly, <xliff:g id="key" example="Action">%1$s</xliff:g>, cùng với các phím khác. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl dừng lời nói. Mỗi bài học đưa ra một chỉ dẫn, chờ đến khi bạn nhấn các phím được nêu, rồi đưa ra chỉ dẫn tiếp theo. Chỉ dẫn là mục đầu tiên sau tên bài học. Mục lục liệt kê mọi bài học, và hướng dẫn mở lại ở bài học bạn đang học.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">Hướng dẫn này dạy các phím tắt của Access Tech Screen Reader. Hầu hết các phím tắt dùng phím Access Tech Screen Reader, <xliff:g id="key" example="Action">%1$s</xliff:g>, cùng với các phím khác. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl dừng lời nói. Mỗi bài học đưa ra một chỉ dẫn, chờ đến khi bạn nhấn các phím được nêu, rồi đưa ra chỉ dẫn tiếp theo. Chỉ dẫn là mục đầu tiên sau tên bài học. Mục lục liệt kê mọi bài học, và hướng dẫn mở lại ở bài học bạn đang học.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Phím Meta là phím Windows, nằm cạnh phím Alt bên trái. Trên bàn phím Apple, đó là phím Command, nằm cạnh phím cách.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">Nhấn <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> để bắt đầu.</string>
 

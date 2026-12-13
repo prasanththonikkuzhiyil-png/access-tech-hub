@@ -144,7 +144,7 @@ class ItemFilesTest {
       imported(
         """{"apps":[{"package":"org.telegram.messenger","name":"Telegram",
             "gestures":{"pref_shortcut_up":"READ_FROM_TOP"},
-            "keys":{"Ctrl+Enter":"UNASSIGNED","SandFly+M":"NEXT","SandFly+Nope":"NEXT"}},
+            "keys":{"Ctrl+Enter":"UNASSIGNED","Access Tech Screen Reader+M":"NEXT","Access Tech Screen Reader+Nope":"NEXT"}},
            {"package":"not a package"}]}"""
       )
     assertEquals(1, result.counts[ItemFiles.Kind.APPS])
@@ -160,13 +160,13 @@ class ItemFilesTest {
     )
     // And back.
     val exported = JSONObject(ItemFiles.exportApps(context)).getJSONArray("apps").getJSONObject(0)
-    assertEquals("NEXT", exported.getJSONObject("keys").getString("SandFly+M"))
+    assertEquals("NEXT", exported.getJSONObject("keys").getString("Access Tech Screen Reader+M"))
   }
 
   @Test
   fun importsKeymapAsCustomKeymapAndReplacesIt() {
     val file =
-      """{"keymaps":[{"name":"Mine","sandFlyKey":"insert","shortcuts":{"NEXT":"SandFly+Right","PREVIOUS":"SandFly+Right"}}]}"""
+      """{"keymaps":[{"name":"Mine","sandFlyKey":"insert","shortcuts":{"NEXT":"Access Tech Screen Reader+Right","PREVIOUS":"Access Tech Screen Reader+Right"}}]}"""
     val result = imported(file)
     assertEquals(1, result.counts[ItemFiles.Kind.KEYMAPS])
     assertEquals(1, result.problems.size)
@@ -175,7 +175,7 @@ class ItemFilesTest {
     val saved = KeyComboPersister(context, keymap.persisterPrefix)
     assertEquals(1, saved.keysStartingWith("").size)
 
-    imported("""{"keymaps":[{"name":"mine","shortcuts":{"PREVIOUS":"SandFly+Left"}}]}""")
+    imported("""{"keymaps":[{"name":"mine","shortcuts":{"PREVIOUS":"Access Tech Screen Reader+Left"}}]}""")
     assertEquals(1, CustomKeymaps.all(context).size)
     val replaced = KeyComboPersister(context, keymap.persisterPrefix)
     val keys = replaced.keysStartingWith("")

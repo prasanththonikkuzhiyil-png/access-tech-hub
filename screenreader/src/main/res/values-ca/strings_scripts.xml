@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Copia tots els elements de la pantalla com a text, per escriure scripts</string>
     <string name="script_inspect_clip_label">Detalls de l\'element</string>
     <string name="summary_inspect_item_menu">Mostra els detalls de l\'element on eres, per escriure scripts i macros</string>
-    <string name="script_keys_sandfly_modifier">Tecla modificadora de SandFly</string>
+    <string name="script_keys_sandfly_modifier">Tecla modificadora de Access Tech Screen Reader</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g> i després <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Ordres</string>
     <string name="script_commands_summary">Els gestos i les tecles d\'un script en execució tenen prioritat sobre els de Access Tech Screen Reader. Desactiva\'n un per conservar el de Access Tech Screen Reader.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Restableix els valors predeterminats</string>
     <string name="script_binding_restored">S\'han restablert els valors predeterminats</string>
     <string name="script_binding_perform">Fes el gest o prem les tecles</string>
-    <string name="script_binding_perform_summary">Assigna el gest següent, o les tecles premudes amb la tecla modificadora de SandFly</string>
+    <string name="script_binding_perform_summary">Assigna el gest següent, o les tecles premudes amb la tecla modificadora de Access Tech Screen Reader</string>
     <string name="script_binding_perform_message">Fes el gest o prem les tecles.</string>
     <string name="script_binding_assign_title">Vols assignar <xliff:g id="binding">%1$s</xliff:g> a <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Assigna</string>

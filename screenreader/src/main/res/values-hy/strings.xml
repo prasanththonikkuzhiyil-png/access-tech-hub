@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Ընտրել ստեղների դասավորությունը</string>
   <string name="keycombo_menu_reset_keymap">Վերակայել ստեղների դասավորությունը</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Դիտել համակարգի ստեղնային դյուրանցումները</string>
-  <string name="keycombo_menu_choose_trigger_modifier">Ընտրեք SandFly-ի ստեղնը</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly-ի ստեղն այժմ %1$s-ն է։</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Ընտրեք Access Tech Screen Reader-ի ստեղնը</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader-ի ստեղն այժմ %1$s-ն է։</string>
   <string name="keycombo_menu_announce_active_keymap"><xliff:g id="keymap_name" example="Default keymap">%1$s</xliff:g> ստեղների դասավորությունն այժմ ակտիվ է։</string>
   <string name="keycombo_menu_announce_reset_keymap">Ստեղների դասավորությունը վերակայվել է։</string>
   <string name="keycombo_announce_shortcut_not_supported">Դյուրանցումը չի աջակցվում</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">Միացնել կամ անջատել ստեղնաշարի վարժանքը</string>
     <string name="key_practice_on">Ստեղնաշարի վարժանքը միացված է</string>
     <string name="key_practice_off">Ստեղնաշարի վարժանքն անջատված է</string>
-    <string name="key_practice_sandfly_key">SandFly-ի ստեղն</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader-ի ստեղն</string>
     <string name="key_practice_title">Ստեղնաշարի վարժանք</string>
     <string name="key_practice_summary">Հնչեցնում է սեղմված յուրաքանչյուր ստեղն ու դրա հրամանը՝ հրամանը կատարելու փոխարեն։ Անջատվում է Հետ կամ Escape ստեղնով։</string>
     <string name="keycombo_menu_touch_hold_focus">Պահել հպումը ֆոկուսում գտնվող տարրի վրա</string>

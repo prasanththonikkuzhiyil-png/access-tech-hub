@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">ท่าทางสัมผัส</string>
     <string name="user_guide_command">คำสั่ง</string>
     <string name="user_guide_keyboard_shortcut">แป้นพิมพ์ลัด</string>
-    <string name="user_guide_sandfly_key">แป้น SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">แป้น Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">เปิดคู่มือผู้ใช้ในอุปกรณ์นี้ไม่ได้</string>
 </resources>

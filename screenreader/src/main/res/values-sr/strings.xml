@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Изабери распоред тастера</string>
   <string name="keycombo_menu_reset_keymap">Ресетуј распоред тастера</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Прикажи системске тастерске пречице</string>
-  <string name="keycombo_menu_choose_trigger_modifier">Одаберите тастер за SandFly</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">Тастер за SandFly је промењен у %1$s.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Одаберите тастер за Access Tech Screen Reader</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Тастер за Access Tech Screen Reader је промењен у %1$s.</string>
   <string name="keycombo_menu_announce_active_keymap">Распоред тастера %1$s је сада активан.</string>
   <string name="keycombo_menu_announce_reset_keymap">Распоред тастера је ресетован.</string>
   <string name="keycombo_announce_shortcut_not_supported">Пречица није подржана</string>
@@ -2797,7 +2797,7 @@
     <string name="keycombo_menu_toggle_key_practice">Укључи или искључи вежбање тастатуре</string>
     <string name="key_practice_on">Вежбање тастатуре је укључено</string>
     <string name="key_practice_off">Вежбање тастатуре је искључено</string>
-    <string name="key_practice_sandfly_key">тастер за SandFly</string>
+    <string name="key_practice_sandfly_key">тастер за Access Tech Screen Reader</string>
     <string name="key_practice_title">Вежбање тастатуре</string>
     <string name="key_practice_summary">Изговара сваки притиснути тастер и његову команду уместо да је изврши. Искључује се тастером Назад или Escape.</string>
     <string name="keycombo_menu_touch_hold_focus">Задржи додир на фокусираној ставци</string>

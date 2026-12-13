@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">နောက် အရာဝတ္ထု မရှိပါ</string>
     <string name="object_navigation_no_previous">ယခင် အရာဝတ္ထု မရှိပါ</string>
     <string name="no_focusable_item">ဆုံချက်ထားနိုင်သော အရာ မရှိပါ</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly ကီးမပါဘဲ နှိပ်သော ကီးများကို ဤအက်ပ်သို့ ပေးပို့ရန်</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader ကီးမပါဘဲ နှိပ်သော ကီးများကို ဤအက်ပ်သို့ ပေးပို့ရန်</string>
     <string name="pass_keys_to_app_on">ကီးများကို %1$s သို့ ပေးပို့နေသည်</string>
     <string name="pass_keys_to_app_off">ကီးများကို %1$s သို့ မပေးပို့ပါ</string>
     <plurals name="object_navigation_group">

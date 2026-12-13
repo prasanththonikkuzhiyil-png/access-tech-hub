@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">စခရစ်ရေးရန် ဖန်သားပြင်ပေါ်ရှိ အရာအားလုံးကို စာသားအဖြစ် ကူးယူခြင်း</string>
     <string name="script_inspect_clip_label">အရာ၏ အသေးစိတ်</string>
     <string name="summary_inspect_item_menu">စခရစ်နှင့် မက်ခရိုများ ရေးရန် နောက်ဆုံး ဖိုကပ်စ်ထားခဲ့သည့် အရာ၏ အသေးစိတ်ကို ပြသည်</string>
-    <string name="script_keys_sandfly_modifier">SandFly မွမ်းမံခလုတ်</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader မွမ်းမံခလုတ်</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g> ထို့နောက် <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">ကွန်မန်းများ</string>
     <string name="script_commands_summary">လုပ်ဆောင်နေသော စခရစ်၏ လက်ဟန်များနှင့် ခလုတ်များသည် Access Tech Screen Reader ၏ လက်ဟန်နှင့် ခလုတ်များထက် ဦးစားပေးသည်။ Access Tech Screen Reader ၏အရာကို ဆက်သုံးရန် စခရစ်၏အရာကို ပိတ်ပါ။</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">မူရင်းများကို ပြန်ယူပါ</string>
     <string name="script_binding_restored">ပုံသေများကို ပြန်လည်ရယူခဲ့သည်</string>
     <string name="script_binding_perform">လက်ဟန် လုပ်ပါ သို့မဟုတ် ခလုတ်များ နှိပ်ပါ</string>
-    <string name="script_binding_perform_summary">နောက်လက်ဟန် သို့မဟုတ် SandFly မွမ်းမံခလုတ်နှင့်အတူ နှိပ်သည့် ခလုတ်များကို သတ်မှတ်ခြင်း</string>
+    <string name="script_binding_perform_summary">နောက်လက်ဟန် သို့မဟုတ် Access Tech Screen Reader မွမ်းမံခလုတ်နှင့်အတူ နှိပ်သည့် ခလုတ်များကို သတ်မှတ်ခြင်း</string>
     <string name="script_binding_perform_message">လက်ဟန်လုပ်ပါ သို့မဟုတ် ခလုတ်များကို နှိပ်ပါ။</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g> ကို <xliff:g id="command">%2$s</xliff:g> တွင် သတ်မှတ်မလား။</string>
     <string name="script_binding_assign">သတ်မှတ်ရန်</string>

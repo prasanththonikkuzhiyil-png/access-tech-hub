@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">スクリプト作成用に、画面上のすべての項目を テキストとしてコピーします</string>
     <string name="script_inspect_clip_label">項目の詳細</string>
     <string name="summary_inspect_item_menu">スクリプトやマクロの作成用に、最後にフォーカスした項目の詳細を表示します</string>
-    <string name="script_keys_sandfly_modifier">SandFly 修飾キー</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader 修飾キー</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>、次に <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">コマンド</string>
     <string name="script_commands_summary">実行中のスクリプトのジェスチャーとキーは、Access Tech Screen Reader のものより優先されます。Access Tech Screen Reader のものを使うには、スクリプト側をオフにします。</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">デフォルトに戻す</string>
     <string name="script_binding_restored">デフォルトに戻しました</string>
     <string name="script_binding_perform">ジェスチャーを実行するか、キーを押してください</string>
-    <string name="script_binding_perform_summary">次のジェスチャー、または SandFly 修飾キーと一緒に押したキーを割り当てます</string>
+    <string name="script_binding_perform_summary">次のジェスチャー、または Access Tech Screen Reader 修飾キーと一緒に押したキーを割り当てます</string>
     <string name="script_binding_perform_message">ジェスチャーを行うか、キーを押してください。</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g>を<xliff:g id="command">%2$s</xliff:g>に割り当てますか?</string>
     <string name="script_binding_assign">割り当て</string>

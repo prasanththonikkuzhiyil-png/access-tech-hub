@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Капіраванне ўсіх элементаў на экране ў выглядзе тэксту для напісання скрыптоў</string>
     <string name="script_inspect_clip_label">Звесткі пра элемент</string>
     <string name="summary_inspect_item_menu">Паказ звестак пра бягучы элемент для напісання скрыптоў і макрасаў</string>
-    <string name="script_keys_sandfly_modifier">Клавіша-мадыфікатар SandFly</string>
+    <string name="script_keys_sandfly_modifier">Клавіша-мадыфікатар Access Tech Screen Reader</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, затым <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Каманды</string>
     <string name="script_commands_summary">Жэсты і клавішы запушчанага скрыпту маюць прыярытэт над жэстамі і клавішамі Access Tech Screen Reader. Выключыце каманду, каб пакінуць дзеянне Access Tech Screen Reader.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Аднавіць стандартныя</string>
     <string name="script_binding_restored">Стандартныя значэнні адноўлены</string>
     <string name="script_binding_perform">Выканаць жэст або націснуць клавішы</string>
-    <string name="script_binding_perform_summary">Прызначэнне наступнага жэсту або клавіш, націснутых з мадыфікатарам SandFly</string>
+    <string name="script_binding_perform_summary">Прызначэнне наступнага жэсту або клавіш, націснутых з мадыфікатарам Access Tech Screen Reader</string>
     <string name="script_binding_perform_message">Выканайце жэст або націсніце клавішы.</string>
     <string name="script_binding_assign_title">Прызначыць <xliff:g id="binding">%1$s</xliff:g> для каманды <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Прызначыць</string>

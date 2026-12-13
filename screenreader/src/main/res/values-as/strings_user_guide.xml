@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">নিৰ্দেশ</string>
     <string name="user_guide_command">কামাণ্ড</string>
     <string name="user_guide_keyboard_shortcut">কীব’ৰ্ডৰ শ্বৰ্টকাট</string>
-    <string name="user_guide_sandfly_key">SandFly কী: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader কী: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">এই ডিভাইচত ব্যৱহাৰকাৰীৰ নিৰ্দেশিকা খুলিব নোৱাৰি।</string>
 </resources>

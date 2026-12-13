@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Copy all items on screen as text, for writing scripts</string>
     <string name="script_inspect_clip_label">Item details</string>
     <string name="summary_inspect_item_menu">Show details of the item you were on, for writing scripts and macros</string>
-    <string name="script_keys_sandfly_modifier">SandFly modifier</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader modifier</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, then <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Commands</string>
     <string name="script_commands_summary">Gestures and keys of a running script come before Access Tech Screen Reader\'s. Turn one off to keep Access Tech Screen Reader\'s.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Restore defaults</string>
     <string name="script_binding_restored">Defaults restored</string>
     <string name="script_binding_perform">Perform gesture or keys</string>
-    <string name="script_binding_perform_summary">Assign the next gesture, or keys pressed with the SandFly modifier</string>
+    <string name="script_binding_perform_summary">Assign the next gesture, or keys pressed with the Access Tech Screen Reader modifier</string>
     <string name="script_binding_perform_message">Make the gesture or press the keys.</string>
     <string name="script_binding_assign_title">Assign <xliff:g id="binding">%1$s</xliff:g> to <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Assign</string>

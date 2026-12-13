@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Rörelse</string>
     <string name="user_guide_command">Kommando</string>
     <string name="user_guide_keyboard_shortcut">Kortkommando</string>
-    <string name="user_guide_sandfly_key">SandFly-tangent: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-tangent: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Användarhandboken kan inte öppnas på den här enheten.</string>
 </resources>

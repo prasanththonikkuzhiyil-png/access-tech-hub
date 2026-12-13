@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Keinua</string>
     <string name="user_guide_command">Agindua</string>
     <string name="user_guide_keyboard_shortcut">Lasterbidea</string>
-    <string name="user_guide_sandfly_key">SandFly-en tekla: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-en tekla: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Erabiltzailearen gida ezin da ireki gailu honetan.</string>
 </resources>

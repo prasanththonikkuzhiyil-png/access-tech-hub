@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Ni naslednjega predmeta</string>
     <string name="object_navigation_no_previous">Ni prejšnjega predmeta</string>
     <string name="no_focusable_item">Ni elementa z možnostjo izbire</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Pošiljanje tipk brez tipke za SandFly tej aplikaciji</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Pošiljanje tipk brez tipke za Access Tech Screen Reader tej aplikaciji</string>
     <string name="pass_keys_to_app_on">Tipke se pošiljajo aplikaciji %1$s</string>
     <string name="pass_keys_to_app_off">Tipke se ne pošiljajo aplikaciji %1$s</string>
     <plurals name="object_navigation_group">

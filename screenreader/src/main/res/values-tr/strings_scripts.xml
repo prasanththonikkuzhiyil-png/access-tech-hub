@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Komut dosyası yazmak için ekrandaki tüm öğeleri metin olarak kopyalama</string>
     <string name="script_inspect_clip_label">Öğe ayrıntıları</string>
     <string name="summary_inspect_item_menu">Komut dosyası ve makro yazmak için üzerinde bulunduğunuz öğenin ayrıntılarını gösterir</string>
-    <string name="script_keys_sandfly_modifier">SandFly değiştirici tuşu</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader değiştirici tuşu</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, ardından <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Komutlar</string>
     <string name="script_commands_summary">Çalışan bir komut dosyasının hareketleri ve tuşları Access Tech Screen Reader\'ınkilerden önce gelir. Access Tech Screen Reader\'ınkini korumak için komut dosyasınınkini kapatın.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Varsayılanları geri yükle</string>
     <string name="script_binding_restored">Varsayılanlar geri yüklendi</string>
     <string name="script_binding_perform">Hareketi yapın veya tuşlara basın</string>
-    <string name="script_binding_perform_summary">Sonraki hareketi veya SandFly değiştirici tuşuyla basılan tuşları atama</string>
+    <string name="script_binding_perform_summary">Sonraki hareketi veya Access Tech Screen Reader değiştirici tuşuyla basılan tuşları atama</string>
     <string name="script_binding_perform_message">Hareketi yapın veya tuşlara basın.</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g>, <xliff:g id="command">%2$s</xliff:g> komutuna atansın mı?</string>
     <string name="script_binding_assign">Ata</string>

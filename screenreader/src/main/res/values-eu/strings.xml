@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Aukeratu teklen mapa bat</string>
   <string name="keycombo_menu_reset_keymap">Berrezarri teklen mapa</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Ikusi sistemaren lasterbideak</string>
-  <string name="keycombo_menu_choose_trigger_modifier">Aukeratu SandFly-en tekla</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly-en tekla aldatu da, eta %1$s ezarri.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Aukeratu Access Tech Screen Reader-en tekla</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader-en tekla aldatu da, eta %1$s ezarri.</string>
   <string name="keycombo_menu_announce_active_keymap">Aktibo dago %1$s.</string>
   <string name="keycombo_menu_announce_reset_keymap">Berrezarri da teklen mapa.</string>
   <string name="keycombo_announce_shortcut_not_supported">Ez da onartzen lasterbidea</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">Aktibatu edo desaktibatu teklatu-praktika</string>
     <string name="key_practice_on">Teklatu-praktika aktibatuta</string>
     <string name="key_practice_off">Teklatu-praktika desaktibatuta</string>
-    <string name="key_practice_sandfly_key">SandFly-en tekla</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader-en tekla</string>
     <string name="key_practice_title">Teklatu-praktika</string>
     <string name="key_practice_summary">Sakatutako tekla bakoitza eta haren komandoa esaten ditu, komandoa exekutatu beharrean. Atzera edo Escape sakatuta desaktibatzen da.</string>
     <string name="keycombo_menu_touch_hold_focus">Mantendu ukipena fokuratutako elementuan</string>

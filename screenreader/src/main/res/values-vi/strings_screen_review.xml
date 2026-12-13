@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Không có đối tượng tiếp theo</string>
     <string name="object_navigation_no_previous">Không có đối tượng trước</string>
     <string name="no_focusable_item">Không có mục nào có thể lấy tiêu điểm</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Chuyển phím không kèm phím SandFly cho ứng dụng này</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Chuyển phím không kèm phím Access Tech Screen Reader cho ứng dụng này</string>
     <string name="pass_keys_to_app_on">Đang chuyển phím cho %1$s</string>
     <string name="pass_keys_to_app_off">Không chuyển phím cho %1$s</string>
     <plurals name="object_navigation_group">

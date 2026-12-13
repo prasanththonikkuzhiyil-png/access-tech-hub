@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Izvēlēties taustiņu piesaisti</string>
   <string name="keycombo_menu_reset_keymap">Atiestatīt taustiņu piesaisti</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Skatīt sistēmas īsinājumtaustiņus</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly taustiņa izvēle</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly taustiņš ir mainīts uz %1$s.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader taustiņa izvēle</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader taustiņš ir mainīts uz %1$s.</string>
   <string name="keycombo_menu_announce_active_keymap">Taustiņu piesaiste %1$s ir aktīva.</string>
   <string name="keycombo_menu_announce_reset_keymap">Taustiņu piesaiste tika atiestatīta.</string>
   <string name="keycombo_announce_shortcut_not_supported">Īsinājumtaustiņš netiek atbalstīts.</string>
@@ -2780,7 +2780,7 @@
     <string name="keycombo_menu_toggle_key_practice">Ieslēgt vai izslēgt tastatūras praksi</string>
     <string name="key_practice_on">Tastatūras prakse ieslēgta</string>
     <string name="key_practice_off">Tastatūras prakse izslēgta</string>
-    <string name="key_practice_sandfly_key">SandFly taustiņš</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader taustiņš</string>
     <string name="key_practice_title">Tastatūras prakse</string>
     <string name="key_practice_summary">Izrunā katru nospiesto taustiņu un tā komandu, to neizpildot. Atpakaļ vai Esc to izslēdz.</string>
     <string name="keycombo_menu_touch_hold_focus">Turēt pieskārienu uz fokusētā vienuma</string>

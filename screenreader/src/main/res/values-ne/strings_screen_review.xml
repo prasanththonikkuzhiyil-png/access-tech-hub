@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">अर्को अब्जेक्ट छैन</string>
     <string name="object_navigation_no_previous">अघिल्लो अब्जेक्ट छैन</string>
     <string name="no_focusable_item">फोकस गर्न मिल्ने कुनै वस्तु छैन</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly की बिनाका कीहरू यो एपमा पठाउनुहोस्</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader की बिनाका कीहरू यो एपमा पठाउनुहोस्</string>
     <string name="pass_keys_to_app_on">कीहरू %1$s मा पठाइँदै छ</string>
     <string name="pass_keys_to_app_off">कीहरू %1$s मा पठाइँदैन</string>
     <plurals name="object_navigation_group">

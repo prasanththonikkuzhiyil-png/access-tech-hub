@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Gebaar</string>
     <string name="user_guide_command">Opdrag</string>
     <string name="user_guide_keyboard_shortcut">Kortpadsleutel</string>
-    <string name="user_guide_sandfly_key">SandFly-sleutel: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-sleutel: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Die gebruikersgids kan nie op hierdie toestel oopmaak nie.</string>
 </resources>

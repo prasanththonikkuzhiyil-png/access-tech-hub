@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Poteza</string>
     <string name="user_guide_command">Ukaz</string>
     <string name="user_guide_keyboard_shortcut">Bližnjična tipka</string>
-    <string name="user_guide_sandfly_key">Tipka SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Tipka Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Uporabniškega priročnika ni mogoče odpreti v tej napravi.</string>
 </resources>

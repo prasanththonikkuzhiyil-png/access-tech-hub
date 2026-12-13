@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Жэст</string>
     <string name="user_guide_command">Каманда</string>
     <string name="user_guide_keyboard_shortcut">Спалучэнне клавіш</string>
-    <string name="user_guide_sandfly_key">Клавіша SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Клавіша Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Кіраўніцтва карыстальніка не адкрываецца на гэтай прыладзе.</string>
 </resources>

@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">ਇਸ਼ਾਰਾ</string>
     <string name="user_guide_command">ਕਮਾਂਡ</string>
     <string name="user_guide_keyboard_shortcut">ਕੀ-ਬੋਰਡ ਸ਼ਾਰਟਕੱਟ</string>
-    <string name="user_guide_sandfly_key">SandFly ਕੁੰਜੀ: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader ਕੁੰਜੀ: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">ਇਸ ਡੀਵਾਈਸ \'ਤੇ ਵਰਤੋਂਕਾਰ ਗਾਈਡ ਨਹੀਂ ਖੁੱਲ੍ਹ ਸਕਦੀ।</string>
 </resources>

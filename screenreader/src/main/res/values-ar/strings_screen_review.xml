@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">لا يوجد كائن تالٍ</string>
     <string name="object_navigation_no_previous">لا يوجد كائن سابق</string>
     <string name="no_focusable_item">لا يوجد عنصر قابل للتركيز</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">تمرير المفاتيح بدون مفتاح SandFly إلى هذا التطبيق</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">تمرير المفاتيح بدون مفتاح Access Tech Screen Reader إلى هذا التطبيق</string>
     <string name="pass_keys_to_app_on">يتم تمرير المفاتيح إلى %1$s</string>
     <string name="pass_keys_to_app_off">لا يتم تمرير المفاتيح إلى %1$s</string>
     <plurals name="object_navigation_group">

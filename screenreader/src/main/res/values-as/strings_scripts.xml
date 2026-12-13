@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">স্ক্ৰিপ্ট লিখাৰ বাবে স্ক্ৰীনত থকা আটাইবোৰ বস্তু পাঠ হিচাপে প্ৰতিলিপি কৰক</string>
     <string name="script_inspect_clip_label">বস্তুৰ সবিশেষ</string>
     <string name="summary_inspect_item_menu">স্ক্ৰিপ্ট আৰু মেক্ৰ’ লিখাৰ বাবে আপুনি থকা বস্তুটোৰ সবিশেষ দেখুৱায়</string>
-    <string name="script_keys_sandfly_modifier">SandFly সংশোধক কী</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader সংশোধক কী</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, তাৰ পাছত <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">কামাণ্ড</string>
     <string name="script_commands_summary">চলি থকা স্ক্ৰিপ্টৰ নিৰ্দেশ আৰু কী Access Tech Screen Readerৰ নিৰ্দেশ আৰু কীতকৈ অগ্ৰাধিকাৰ পায়। Access Tech Screen Readerৰটো ৰাখিবলৈ এটা অফ কৰক।</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">ডিফ’ল্ট পুনঃস্থাপন কৰক</string>
     <string name="script_binding_restored">ডিফ’ল্ট পুনঃস্থাপন কৰা হ’ল</string>
     <string name="script_binding_perform">জেষ্টাৰ কৰক বা কী টিপক</string>
-    <string name="script_binding_perform_summary">পৰৱৰ্তী নিৰ্দেশ, বা SandFly সংশোধক কীৰ সৈতে টিপা কী অৰ্পণ কৰক</string>
+    <string name="script_binding_perform_summary">পৰৱৰ্তী নিৰ্দেশ, বা Access Tech Screen Reader সংশোধক কীৰ সৈতে টিপা কী অৰ্পণ কৰক</string>
     <string name="script_binding_perform_message">জেষ্টাৰ কৰক বা কীবোৰ টিপক।</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g> <xliff:g id="command">%2$s</xliff:g>ত অৰ্পণ কৰিবনে?</string>
     <string name="script_binding_assign">অৰ্পণ কৰক</string>

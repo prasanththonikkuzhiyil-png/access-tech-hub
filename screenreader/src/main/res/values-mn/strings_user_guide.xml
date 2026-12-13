@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Зангаа</string>
     <string name="user_guide_command">Тушаал</string>
     <string name="user_guide_keyboard_shortcut">Гарын товчлол</string>
-    <string name="user_guide_sandfly_key">SandFly-н товч: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-н товч: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Энэ төхөөрөмж дээр хэрэглэгчийн гарын авлагыг нээх боломжгүй.</string>
 </resources>

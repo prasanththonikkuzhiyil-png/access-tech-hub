@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Нема следен објект</string>
     <string name="object_navigation_no_previous">Нема претходен објект</string>
     <string name="no_focusable_item">Нема ставка што може да се нагласи</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Пренесувај копчиња без копчето за SandFly до апликацијава</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Пренесувај копчиња без копчето за Access Tech Screen Reader до апликацијава</string>
     <string name="pass_keys_to_app_on">Копчињата се пренесуваат до %1$s</string>
     <string name="pass_keys_to_app_off">Копчињата не се пренесуваат до %1$s</string>
     <plurals name="object_navigation_group">

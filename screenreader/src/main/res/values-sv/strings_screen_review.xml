@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Inget nästa objekt</string>
     <string name="object_navigation_no_previous">Inget föregående objekt</string>
     <string name="no_focusable_item">Inget fokuserbart objekt</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Skicka tangenter utan SandFly-tangenten till den här appen</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Skicka tangenter utan Access Tech Screen Reader-tangenten till den här appen</string>
     <string name="pass_keys_to_app_on">Skickar tangenter till %1$s</string>
     <string name="pass_keys_to_app_off">Skickar inte tangenter till %1$s</string>
     <plurals name="object_navigation_group">

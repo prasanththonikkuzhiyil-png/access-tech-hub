@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Кийинки объект жок</string>
     <string name="object_navigation_no_previous">Мурунку объект жок</string>
     <string name="no_focusable_item">Фокусталуучу нерсе жок</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly баскычысыз баскычтарды бул колдонмого өткөрүү</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader баскычысыз баскычтарды бул колдонмого өткөрүү</string>
     <string name="pass_keys_to_app_on">Баскычтар %1$s колдонмосуна өткөрүлүүдө</string>
     <string name="pass_keys_to_app_off">Баскычтар %1$s колдонмосуна өткөрүлбөйт</string>
     <plurals name="object_navigation_group">

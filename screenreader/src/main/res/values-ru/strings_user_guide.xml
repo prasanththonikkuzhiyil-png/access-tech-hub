@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Жест</string>
     <string name="user_guide_command">Команда</string>
     <string name="user_guide_keyboard_shortcut">Быстрая клавиша</string>
-    <string name="user_guide_sandfly_key">Клавиша SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Клавиша Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Руководство пользователя не открывается на этом устройстве.</string>
 </resources>

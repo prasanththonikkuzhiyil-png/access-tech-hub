@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">ଏକ କୀମେପ ବାଛନ୍ତୁ</string>
   <string name="keycombo_menu_reset_keymap">କୀମେପ ରିସେଟ କରନ୍ତୁ</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">ସିଷ୍ଟମ କୀବୋର୍ଡ ସର୍ଟକଟଗୁଡ଼ିକୁ ଭ୍ୟୁ କରନ୍ତୁ</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly କୀ ବାଛନ୍ତୁ</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly କୀ %1$sକୁ ପରିବର୍ତ୍ତନ ହୋଇଛି।</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader କୀ ବାଛନ୍ତୁ</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader କୀ %1$sକୁ ପରିବର୍ତ୍ତନ ହୋଇଛି।</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s ବର୍ତ୍ତମାନ ସକ୍ରିୟ ଅଟେ</string>
   <string name="keycombo_menu_announce_reset_keymap">କୀମ୍ୟାପ୍‌ ସେଟ୍‌ କରାଯାଇଛି।</string>
   <string name="keycombo_announce_shortcut_not_supported">ସର୍ଟକଟ୍‌ ସପୋର୍ଟ କରେ ନାହିଁ</string>
@@ -2785,7 +2785,7 @@
     <string name="keycombo_menu_toggle_key_practice">କୀବୋର୍ଡ ଅଭ୍ୟାସ ଚାଲୁ କିମ୍ବା ବନ୍ଦ କରନ୍ତୁ</string>
     <string name="key_practice_on">କୀବୋର୍ଡ ଅଭ୍ୟାସ ଚାଲୁ ଅଛି</string>
     <string name="key_practice_off">କୀବୋର୍ଡ ଅଭ୍ୟାସ ବନ୍ଦ ଅଛି</string>
-    <string name="key_practice_sandfly_key">SandFly କୀ</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader କୀ</string>
     <string name="key_practice_title">କୀବୋର୍ଡ ଅଭ୍ୟାସ</string>
     <string name="key_practice_summary">ଦବାଯାଇଥିବା ପ୍ରତ୍ୟେକ କୀ ଏବଂ ଏହାର ନିର୍ଦ୍ଦେଶ ଚଲାଇବା ବଦଳରେ କୁହେ। ପଛକୁ ଫେରନ୍ତୁ କିମ୍ବା ଏସକେପ ଦବାଇଲେ ଏହା ବନ୍ଦ ହୁଏ।</string>
     <string name="keycombo_menu_touch_hold_focus">ଫୋକସ ଥିବା ଆଇଟମରେ ଟଚ ଧରି ରଖନ୍ତୁ</string>

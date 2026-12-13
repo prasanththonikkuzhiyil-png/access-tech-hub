@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">ඊළඟ වස්තුවක් නැත</string>
     <string name="object_navigation_no_previous">පෙර වස්තුවක් නැත</string>
     <string name="no_focusable_item">නාභිගත කළ හැකි අයිතමයක් නැත</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly යතුර නොමැතිව එබූ යතුරු මෙම යෙදුමට යවන්න</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader යතුර නොමැතිව එබූ යතුරු මෙම යෙදුමට යවන්න</string>
     <string name="pass_keys_to_app_on">යතුරු %1$s වෙත යවමින්</string>
     <string name="pass_keys_to_app_off">යතුරු %1$s වෙත නොයවයි</string>
     <plurals name="object_navigation_group">

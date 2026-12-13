@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Gesto</string>
     <string name="user_guide_command">Comando</string>
     <string name="user_guide_keyboard_shortcut">Combinación de teclas</string>
-    <string name="user_guide_sandfly_key">Tecla de SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Tecla de Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">La guía del usuario no se puede abrir en este dispositivo.</string>
 </resources>

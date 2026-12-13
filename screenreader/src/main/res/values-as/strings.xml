@@ -126,8 +126,8 @@
   <string name="keycombo_menu_select_keymap">কীমেপ বাছনি কৰক</string>
   <string name="keycombo_menu_reset_keymap">কীমেপ ৰিছেট কৰক</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">ছিষ্টেম সম্পৰ্কীয় কীব’ৰ্ডৰ শ্বৰ্টকাটসমূহ চাওক</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly কী বাছনি কৰক</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly কীটো %1$sলৈ সলনি কৰা হৈছে।</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader কী বাছনি কৰক</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader কীটো %1$sলৈ সলনি কৰা হৈছে।</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s এতিয়া সক্ৰিয় হৈ আছে।</string>
   <string name="keycombo_menu_announce_reset_keymap">কীমেপ ৰিছেট কৰা হ’ল।</string>
   <string name="keycombo_announce_shortcut_not_supported">শ্বৰ্টকাট ব্যৱহাৰ কৰিব পৰা নাযায়।</string>
@@ -2783,7 +2783,7 @@
     <string name="keycombo_menu_toggle_key_practice">কীব’ৰ্ডৰ অনুশীলন অন অথবা অফ কৰক</string>
     <string name="key_practice_on">কীব’ৰ্ডৰ অনুশীলন অন আছে</string>
     <string name="key_practice_off">কীব’ৰ্ডৰ অনুশীলন অফ আছে</string>
-    <string name="key_practice_sandfly_key">SandFly কী</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader কী</string>
     <string name="key_practice_title">কীব’ৰ্ডৰ অনুশীলন</string>
     <string name="key_practice_summary">টিপা প্ৰতিটো কী আৰু তাৰ কামাণ্ড চলোৱাৰ সলনি কয়। উভতি যাওক বা এস্কে’প টিপিলে এইটো অফ হয়।</string>
     <string name="keycombo_menu_touch_hold_focus">ফ’কাছ কৰা বস্তুটোত স্পৰ্শ ধৰি ৰাখক</string>

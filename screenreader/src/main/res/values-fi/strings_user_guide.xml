@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Ele</string>
     <string name="user_guide_command">Komento</string>
     <string name="user_guide_keyboard_shortcut">Pikanäppäin</string>
-    <string name="user_guide_sandfly_key">SandFly-näppäin: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-näppäin: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Käyttöopasta ei voi avata tällä laitteella.</string>
 </resources>

@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Niciun obiect următor</string>
     <string name="object_navigation_no_previous">Niciun obiect anterior</string>
     <string name="no_focusable_item">Niciun element focalizabil</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Transmite acestei aplicații tastele fără tasta SandFly</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Transmite acestei aplicații tastele fără tasta Access Tech Screen Reader</string>
     <string name="pass_keys_to_app_on">Tastele se transmit către %1$s</string>
     <string name="pass_keys_to_app_off">Tastele nu se transmit către %1$s</string>
     <plurals name="object_navigation_group">

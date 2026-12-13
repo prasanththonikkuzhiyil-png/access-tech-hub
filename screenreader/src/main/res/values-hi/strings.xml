@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">कीमैप चुनें</string>
   <string name="keycombo_menu_reset_keymap">कीमैप रीसेट करें</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">सिस्टम के कीबोर्ड शॉर्टकट देखें</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly बटन चुनें</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly बटन को बदलकर %1$s कर दिया गया है.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader बटन चुनें</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader बटन को बदलकर %1$s कर दिया गया है.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s अब सक्रिय है</string>
   <string name="keycombo_menu_announce_reset_keymap">कीमैप रीसेट कर दिया गया है.</string>
   <string name="keycombo_announce_shortcut_not_supported">शॉर्टकट समर्थित नहीं है</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">कीबोर्ड अभ्यास चालू या बंद करें</string>
     <string name="key_practice_on">कीबोर्ड अभ्यास चालू है</string>
     <string name="key_practice_off">कीबोर्ड अभ्यास बंद है</string>
-    <string name="key_practice_sandfly_key">SandFly कुंजी</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader कुंजी</string>
     <string name="key_practice_title">कीबोर्ड अभ्यास</string>
     <string name="key_practice_summary">दबाई गई हर कुंजी और उसका निर्देश चलाने के बजाय बोलता है. वापस जाएं या Escape दबाने पर यह बंद हो जाता है.</string>
     <string name="keycombo_menu_touch_hold_focus">फ़ोकस वाले आइटम पर टच दबाकर रखें</string>

@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">የእጅ ምልክት</string>
     <string name="user_guide_command">ትዕዛዝ</string>
     <string name="user_guide_keyboard_shortcut">የቁልፍ ሰሌዳ አቋራጭ</string>
-    <string name="user_guide_sandfly_key">የSandFly ቁልፍ፦ <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">የAccess Tech Screen Reader ቁልፍ፦ <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">የተጠቃሚ መመሪያው በዚህ መሣሪያ ላይ መከፈት አይችልም።</string>
 </resources>

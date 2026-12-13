@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">אין אובייקט הבא</string>
     <string name="object_navigation_no_previous">אין אובייקט קודם</string>
     <string name="no_focusable_item">אין פריט שניתן למיקוד</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">העברת מקשים בלי מקש SandFly לאפליקציה הזו</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">העברת מקשים בלי מקש Access Tech Screen Reader לאפליקציה הזו</string>
     <string name="pass_keys_to_app_on">המקשים מועברים אל %1$s</string>
     <string name="pass_keys_to_app_off">המקשים לא מועברים אל %1$s</string>
     <plurals name="object_navigation_group">

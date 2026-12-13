@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">ჟესტი</string>
     <string name="user_guide_command">ბრძანება</string>
     <string name="user_guide_keyboard_shortcut">კლავიატურის მალსახმობი</string>
-    <string name="user_guide_sandfly_key">SandFly კლავიში: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader კლავიში: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">მომხმარებლის სახელმძღვანელო ამ მოწყობილობაზე ვერ იხსნება.</string>
 </resources>

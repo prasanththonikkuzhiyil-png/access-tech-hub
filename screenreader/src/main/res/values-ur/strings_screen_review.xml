@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">کوئی اگلا آبجیکٹ نہیں</string>
     <string name="object_navigation_no_previous">کوئی پچھلا آبجیکٹ نہیں</string>
     <string name="no_focusable_item">فوکس کے قابل کوئی آئٹم نہیں</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">‏SandFly کلید کے بغیر دبائی گئی کلیدیں اس ایپ کو بھیجیں</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">‏Access Tech Screen Reader کلید کے بغیر دبائی گئی کلیدیں اس ایپ کو بھیجیں</string>
     <string name="pass_keys_to_app_on">کلیدیں %1$s کو بھیجی جا رہی ہیں</string>
     <string name="pass_keys_to_app_off">کلیدیں %1$s کو نہیں بھیجی جا رہیں</string>
     <plurals name="object_navigation_group">

@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Движење</string>
     <string name="user_guide_command">Наредба</string>
     <string name="user_guide_keyboard_shortcut">Кратенка од тастатурата</string>
-    <string name="user_guide_sandfly_key">Копче SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Копче Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Упатството за користење не може да се отвори на овој уред.</string>
 </resources>

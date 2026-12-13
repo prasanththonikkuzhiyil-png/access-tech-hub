@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Қимыл</string>
     <string name="user_guide_command">Команда</string>
     <string name="user_guide_keyboard_shortcut">Перне тіркесімі</string>
-    <string name="user_guide_sandfly_key">SandFly пернесі: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader пернесі: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Пайдаланушы нұсқаулығы бұл құрылғыда ашылмайды.</string>
 </resources>

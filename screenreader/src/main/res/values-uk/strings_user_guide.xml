@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Жест</string>
     <string name="user_guide_command">Команда</string>
     <string name="user_guide_keyboard_shortcut">Комбінація клавіш</string>
-    <string name="user_guide_sandfly_key">Клавіша SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Клавіша Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Посібник користувача не відкривається на цьому пристрої.</string>
 </resources>

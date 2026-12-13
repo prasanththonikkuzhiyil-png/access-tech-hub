@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Žests</string>
     <string name="user_guide_command">Komanda</string>
     <string name="user_guide_keyboard_shortcut">Īsinājumtaustiņš</string>
-    <string name="user_guide_sandfly_key">SandFly taustiņš: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader taustiņš: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Lietotāja rokasgrāmatu šajā ierīcē nevar atvērt.</string>
 </resources>

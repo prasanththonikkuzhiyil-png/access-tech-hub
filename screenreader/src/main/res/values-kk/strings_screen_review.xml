@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Келесі объекті жоқ</string>
     <string name="object_navigation_no_previous">Алдыңғы объекті жоқ</string>
     <string name="no_focusable_item">Фокусталатын элемент жоқ</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly пернесінсіз басылған пернелерді осы қолданбаға жіберу</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader пернесінсіз басылған пернелерді осы қолданбаға жіберу</string>
     <string name="pass_keys_to_app_on">Пернелер %1$s қолданбасына жіберілуде</string>
     <string name="pass_keys_to_app_off">Пернелер %1$s қолданбасына жіберілмейді</string>
     <plurals name="object_navigation_group">

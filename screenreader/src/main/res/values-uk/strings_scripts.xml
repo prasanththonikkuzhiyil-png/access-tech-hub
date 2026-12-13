@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Копіювання всіх елементів на екрані у вигляді тексту для написання скриптів</string>
     <string name="script_inspect_clip_label">Відомості про елемент</string>
     <string name="summary_inspect_item_menu">Показ відомостей про останній елемент у фокусі для написання скриптів і макросів</string>
-    <string name="script_keys_sandfly_modifier">Клавіша-модифікатор SandFly</string>
+    <string name="script_keys_sandfly_modifier">Клавіша-модифікатор Access Tech Screen Reader</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, потім <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Команди</string>
     <string name="script_commands_summary">Жести й клавіші запущеного скрипту мають пріоритет над жестами й клавішами Access Tech Screen Reader. Щоб залишити жест чи клавішу Access Tech Screen Reader, вимкніть їх у скрипті.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Відновити налаштування за замовчуванням</string>
     <string name="script_binding_restored">Стандартні параметри відновлено</string>
     <string name="script_binding_perform">Виконайте жест або натисніть клавіші</string>
-    <string name="script_binding_perform_summary">Призначення наступного жесту або клавіш, натиснутих із клавішею-модифікатором SandFly</string>
+    <string name="script_binding_perform_summary">Призначення наступного жесту або клавіш, натиснутих із клавішею-модифікатором Access Tech Screen Reader</string>
     <string name="script_binding_perform_message">Зробіть жест або натисніть клавіші.</string>
     <string name="script_binding_assign_title">Призначити <xliff:g id="binding">%1$s</xliff:g> для <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Призначити</string>

@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">手势</string>
     <string name="user_guide_command">命令</string>
     <string name="user_guide_keyboard_shortcut">键盘快捷键</string>
-    <string name="user_guide_sandfly_key">SandFly 键：<xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader 键：<xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">无法在此设备上打开用户指南。</string>
 </resources>

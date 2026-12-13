@@ -32,12 +32,12 @@ class KeyTextTest {
   fun writesAndReadsShortcuts() {
     val shortcuts =
       listOf(
-        KeyCombo(KeyEvent.META_SHIFT_ON, KeyEvent.KEYCODE_DPAD_RIGHT, true) to "SandFly+Shift+Right",
+        KeyCombo(KeyEvent.META_SHIFT_ON, KeyEvent.KEYCODE_DPAD_RIGHT, true) to "Access Tech Screen Reader+Shift+Right",
         KeyCombo(KeyEvent.META_CTRL_ON or KeyEvent.META_ALT_ON, KeyEvent.KEYCODE_H, false) to "Ctrl+Alt+H",
-        KeyCombo(0, KeyEvent.KEYCODE_O, KeyEvent.KEYCODE_H, true) to "SandFly+O, H",
+        KeyCombo(0, KeyEvent.KEYCODE_O, KeyEvent.KEYCODE_H, true) to "Access Tech Screen Reader+O, H",
         KeyCombo(0, KeyEvent.KEYCODE_F5, false) to "F5",
-        KeyCombo(0, KeyEvent.KEYCODE_FORWARD_DEL, true) to "SandFly+Delete",
-        KeyCombo.sandFlyKeyPressedTwice() to "SandFly twice",
+        KeyCombo(0, KeyEvent.KEYCODE_FORWARD_DEL, true) to "Access Tech Screen Reader+Delete",
+        KeyCombo.sandFlyKeyPressedTwice() to "Access Tech Screen Reader twice",
       )
     for ((keyCombo, text) in shortcuts) {
       assertEquals(text, KeyText.of(keyCombo))
@@ -50,8 +50,8 @@ class KeyTextTest {
     val keyCombo = KeyCombo(KeyEvent.META_ALT_ON, KeyEvent.KEYCODE_SPACE, false).withWhileEditing(true)
     assertEquals("Alt+Space while editing", KeyText.of(keyCombo))
     assertEquals(keyCombo, KeyText.parse("Alt+Space while editing"))
-    // Not with the SandFly key, nor pressed twice.
-    assertEquals(null, KeyText.parse("SandFly+Space while editing"))
+    // Not with the modifier key, nor pressed twice.
+    assertEquals(null, KeyText.parse("Access Tech Screen Reader+Space while editing"))
     assertEquals(null, KeyText.parse("Enter twice while editing"))
   }
 
@@ -67,7 +67,7 @@ class KeyTextTest {
 
   @Test
   fun refusesWhatIsNoShortcut() {
-    for (text in listOf("", "SandFly+", "SandFly+Foo", "Hyper+H", "Shift", "SandFly+H, ", "Ctrl+Shift")) {
+    for (text in listOf("", "Access Tech Screen Reader+", "Access Tech Screen Reader+Foo", "Hyper+H", "Shift", "Access Tech Screen Reader+H, ", "Ctrl+Shift")) {
       assertNull(text, KeyText.parse(text))
     }
     assertNull(KeyText.of(KeyCombo()))
@@ -77,8 +77,8 @@ class KeyTextTest {
   fun pressesOfTheKeyboardPhoneKeymapGoBothWays() {
     val presses =
       mapOf(
-        "SandFly alone" to KeyCombo.modifierKeys(0, true),
-        "SandFly+Shift alone" to KeyCombo.modifierKeys(KeyEvent.META_SHIFT_ON, true),
+        "Access Tech Screen Reader alone" to KeyCombo.modifierKeys(0, true),
+        "Access Tech Screen Reader+Shift alone" to KeyCombo.modifierKeys(KeyEvent.META_SHIFT_ON, true),
         "Alt alone twice" to
           KeyCombo.modifierKeys(KeyEvent.META_ALT_ON, false).withPressType(KeyCombo.PRESSED_TWICE),
         "Shift+Alt held" to
@@ -88,7 +88,7 @@ class KeyTextTest {
           KeyCombo(0, 0, KeyEvent.KEYCODE_ENTER, false).withPressType(KeyCombo.PRESSED_TWICE),
         "K held" to KeyCombo(0, 0, KeyEvent.KEYCODE_K, false).withPressType(KeyCombo.HELD_DOWN),
         "Sym alone" to KeyCombo.modifierKeys(KeyEvent.META_SYM_ON, false),
-        "SandFly+Shift+K held" to
+        "Access Tech Screen Reader+Shift+K held" to
           KeyCombo(KeyEvent.META_SHIFT_ON, 0, KeyEvent.KEYCODE_K, true)
             .withPressType(KeyCombo.HELD_DOWN),
       )
@@ -96,7 +96,21 @@ class KeyTextTest {
       assertEquals(text, combo, KeyText.parse(text))
       assertEquals(text, combo, KeyText.parse(KeyText.of(combo)!!))
     }
-    // The SandFly key twice is still browse mode's.
+    // The key twice is still browse mode's.
+    assertEquals(KeyCombo.sandFlyKeyPressedTwice(), KeyText.parse("Access Tech Screen Reader twice"))
+  }
+
+  @Test
+  fun readsTheNameTheKeyHadBeforeTheRename() {
+    // Item files exported before the app was renamed name the key SandFly; they still import.
+    assertEquals(
+      KeyCombo(0, KeyEvent.KEYCODE_M, true),
+      KeyText.parse("SandFly+M"),
+    )
     assertEquals(KeyCombo.sandFlyKeyPressedTwice(), KeyText.parse("SandFly twice"))
+    assertEquals(
+      KeyCombo.modifierKeys(KeyEvent.META_SHIFT_ON, true),
+      KeyText.parse("SandFly+Shift alone"),
+    )
   }
 }

@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Odaberite konfiguraciju prečaca</string>
   <string name="keycombo_menu_reset_keymap">Poništi konfiguraciju prečaca</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Prikaz tipkovnih prečaca sustava</string>
-  <string name="keycombo_menu_choose_trigger_modifier">Odaberite tipku SandFlya</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">Tipka SandFlya promijenjena je u %1$s.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Odaberite tipku Access Tech Screen Readera</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Tipka Access Tech Screen Readera promijenjena je u %1$s.</string>
   <string name="keycombo_menu_announce_active_keymap">Uspješno ste aktivirali %1$s.</string>
   <string name="keycombo_menu_announce_reset_keymap">Poništili ste kartu tipkovnice.</string>
   <string name="keycombo_announce_shortcut_not_supported">Prečac nije podržan</string>
@@ -2797,7 +2797,7 @@
     <string name="keycombo_menu_toggle_key_practice">Uključi ili isključi vježbu tipkovnice</string>
     <string name="key_practice_on">Vježba tipkovnice uključena</string>
     <string name="key_practice_off">Vježba tipkovnice isključena</string>
-    <string name="key_practice_sandfly_key">tipka SandFlya</string>
+    <string name="key_practice_sandfly_key">tipka Access Tech Screen Readera</string>
     <string name="key_practice_title">Vježba tipkovnice</string>
     <string name="key_practice_summary">Izgovara svaku pritisnutu tipku i njezinu naredbu umjesto da je izvrši. Isključuje se tipkom Natrag ili Esc.</string>
     <string name="keycombo_menu_touch_hold_focus">Zadrži dodir na fokusiranoj stavci</string>

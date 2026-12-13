@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Liigutus</string>
     <string name="user_guide_command">Käsk</string>
     <string name="user_guide_keyboard_shortcut">Klaviatuuri otsetee</string>
-    <string name="user_guide_sandfly_key">SandFlyi klahv: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Readeri klahv: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Kasutusjuhendit ei saa selles seadmes avada.</string>
 </resources>

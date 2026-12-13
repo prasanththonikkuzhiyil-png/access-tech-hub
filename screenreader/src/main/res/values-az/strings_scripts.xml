@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Skript yazmaq üçün ekrandakı bütün elementləri mətn kimi kopyalayın</string>
     <string name="script_inspect_clip_label">Element detalları</string>
     <string name="summary_inspect_item_menu">Skript və makro yazmaq üçün olduğunuz elementin detallarını göstərir</string>
-    <string name="script_keys_sandfly_modifier">SandFly dəyişdirici düyməsi</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader dəyişdirici düyməsi</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, sonra <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Əmrlər</string>
     <string name="script_commands_summary">İşləyən skriptin jestləri və düymələri Access Tech Screen Reader-ınkılardan öncə gəlir. Access Tech Screen Reader-ınkını saxlamaq üçün birini deaktiv edin.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Defolt ayarları bərpa et</string>
     <string name="script_binding_restored">Defolt ayarlar bərpa edildi</string>
     <string name="script_binding_perform">Jesti edin və ya düymələri basın</string>
-    <string name="script_binding_perform_summary">Növbəti jesti və ya SandFly dəyişdirici düyməsi ilə basılan düymələri təyin edin</string>
+    <string name="script_binding_perform_summary">Növbəti jesti və ya Access Tech Screen Reader dəyişdirici düyməsi ilə basılan düymələri təyin edin</string>
     <string name="script_binding_perform_message">Jesti edin və ya düymələri basın.</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g> <xliff:g id="command">%2$s</xliff:g> əmrinə təyin edilsin?</string>
     <string name="script_binding_assign">Təyin et</string>

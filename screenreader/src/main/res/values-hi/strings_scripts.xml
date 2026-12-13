@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">स्क्रिप्ट लिखने के लिए, स्क्रीन पर मौजूद सभी आइटम टेक्स्ट के तौर पर कॉपी करें</string>
     <string name="script_inspect_clip_label">आइटम की जानकारी</string>
     <string name="summary_inspect_item_menu">स्क्रिप्ट और मैक्रो लिखने के लिए, जिस आइटम पर आप थे उसकी जानकारी दिखाएं</string>
-    <string name="script_keys_sandfly_modifier">SandFly मॉडिफ़ायर</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader मॉडिफ़ायर</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, फिर <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">निर्देश</string>
     <string name="script_commands_summary">चल रही स्क्रिप्ट के जेस्चर और कुंजियां, Access Tech Screen Reader के जेस्चर और कुंजियों से पहले आती हैं. Access Tech Screen Reader वाला रखने के लिए किसी को बंद करें.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">डिफ़ॉल्ट वापस लाएं</string>
     <string name="script_binding_restored">डिफ़ॉल्ट वापस लाए गए</string>
     <string name="script_binding_perform">जेस्चर करें या कुंजियां दबाएं</string>
-    <string name="script_binding_perform_summary">अगला जेस्चर, या SandFly मॉडिफ़ायर के साथ दबाई गई कुंजियां असाइन करें</string>
+    <string name="script_binding_perform_summary">अगला जेस्चर, या Access Tech Screen Reader मॉडिफ़ायर के साथ दबाई गई कुंजियां असाइन करें</string>
     <string name="script_binding_perform_message">जेस्चर करें या कुंजियां दबाएं.</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g> को <xliff:g id="command">%2$s</xliff:g> के लिए असाइन करें?</string>
     <string name="script_binding_assign">असाइन करें</string>

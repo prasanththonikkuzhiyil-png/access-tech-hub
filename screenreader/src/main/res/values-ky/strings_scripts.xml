@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Скрипт жазуу үчүн экрандагы бардык элементтерди текст катары көчүрүү</string>
     <string name="script_inspect_clip_label">Элементтин чоо-жайы</string>
     <string name="summary_inspect_item_menu">Скрипттерди жана макросторду жазуу үчүн акыркы фокустагы элементтин чоо-жайын көрсөтүү</string>
-    <string name="script_keys_sandfly_modifier">SandFly өзгөрткүч баскычы</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader өзгөрткүч баскычы</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, андан кийин <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Командалар</string>
     <string name="script_commands_summary">Иштеп жаткан скрипттин жаңсоолору жана баскычтары Access Tech Screen Reader\'дыкынан артыкчылыктуу. Access Tech Screen Reader\'дыкын калтыруу үчүн скрипттикин өчүрүңүз.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Демейки параметрлерди калыбына келтирүү</string>
     <string name="script_binding_restored">Демейкилер калыбына келтирилди</string>
     <string name="script_binding_perform">Жаңсоо жасаңыз же баскычтарды басыңыз</string>
-    <string name="script_binding_perform_summary">Кийинки жаңсоону же SandFly өзгөрткүч баскычы менен басылган баскычтарды дайындоо</string>
+    <string name="script_binding_perform_summary">Кийинки жаңсоону же Access Tech Screen Reader өзгөрткүч баскычы менен басылган баскычтарды дайындоо</string>
     <string name="script_binding_perform_message">Жаңсоону аткарыңыз же баскычтарды басыңыз.</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g> <xliff:g id="command">%2$s</xliff:g> буйругуна дайындалсынбы?</string>
     <string name="script_binding_assign">Дайындоо</string>

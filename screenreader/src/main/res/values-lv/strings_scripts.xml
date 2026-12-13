@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Visu ekrānā redzamo vienumu kopēšana teksta formātā skriptu rakstīšanai</string>
     <string name="script_inspect_clip_label">Vienuma informācija</string>
     <string name="summary_inspect_item_menu">Pēdējā fokusētā vienuma informācijas rādīšana skriptu un makro rakstīšanai</string>
-    <string name="script_keys_sandfly_modifier">SandFly modifikatora taustiņš</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader modifikatora taustiņš</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, pēc tam <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Komandas</string>
     <string name="script_commands_summary">Darbojoša skripta žestiem un taustiņiem ir prioritāte pār Access Tech Screen Reader žestiem un taustiņiem. Lai saglabātu Access Tech Screen Reader žestu vai taustiņu, izslēdziet skripta.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Atjaunot noklusējuma iestatījumus</string>
     <string name="script_binding_restored">Atjaunoti noklusējuma iestatījumi</string>
     <string name="script_binding_perform">Veiciet žestu vai nospiediet taustiņus</string>
-    <string name="script_binding_perform_summary">Piešķirt nākamo žestu vai taustiņus, kas nospiesti kopā ar SandFly modifikatora taustiņu</string>
+    <string name="script_binding_perform_summary">Piešķirt nākamo žestu vai taustiņus, kas nospiesti kopā ar Access Tech Screen Reader modifikatora taustiņu</string>
     <string name="script_binding_perform_message">Veiciet žestu vai nospiediet taustiņus.</string>
     <string name="script_binding_assign_title">Vai piešķirt <xliff:g id="binding">%1$s</xliff:g> komandai <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Piešķirt</string>

@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">העתקת כל הפריטים במסך כטקסט, לכתיבת סקריפטים</string>
     <string name="script_inspect_clip_label">פרטי פריט</string>
     <string name="summary_inspect_item_menu">הצגת פרטי הפריט האחרון שהיה בפוקוס, לכתיבת סקריפטים ומאקרו</string>
-    <string name="script_keys_sandfly_modifier">מקש השינוי של SandFly</string>
+    <string name="script_keys_sandfly_modifier">מקש השינוי של Access Tech Screen Reader</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, ואז <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">פקודות</string>
     <string name="script_commands_summary">תנועות ומקשים של סקריפט פועל קודמים לאלה של Access Tech Screen Reader. כדי לשמור על אלה של Access Tech Screen Reader, יש להשבית אותם בסקריפט.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">שחזור ברירות המחדל</string>
     <string name="script_binding_restored">ברירות המחדל שוחזרו</string>
     <string name="script_binding_perform">יש לבצע תנועה או ללחוץ על מקשים</string>
-    <string name="script_binding_perform_summary">הקצאת התנועה הבאה, או מקשים שנלחצים עם מקש השינוי של SandFly</string>
+    <string name="script_binding_perform_summary">הקצאת התנועה הבאה, או מקשים שנלחצים עם מקש השינוי של Access Tech Screen Reader</string>
     <string name="script_binding_perform_message">יש לבצע את התנועה או ללחוץ על המקשים.</string>
     <string name="script_binding_assign_title">להקצות את <xliff:g id="binding">%1$s</xliff:g> ל-<xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">הקצאה</string>

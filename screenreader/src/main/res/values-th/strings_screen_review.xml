@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">ไม่มีออบเจ็กต์ถัดไป</string>
     <string name="object_navigation_no_previous">ไม่มีออบเจ็กต์ก่อนหน้า</string>
     <string name="no_focusable_item">ไม่มีรายการที่โฟกัสได้</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">ส่งแป้นที่ไม่ใช้แป้น SandFly ไปยังแอปนี้</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">ส่งแป้นที่ไม่ใช้แป้น Access Tech Screen Reader ไปยังแอปนี้</string>
     <string name="pass_keys_to_app_on">กำลังส่งแป้นไปยัง %1$s</string>
     <string name="pass_keys_to_app_off">ไม่ส่งแป้นไปยัง %1$s</string>
     <plurals name="object_navigation_group">

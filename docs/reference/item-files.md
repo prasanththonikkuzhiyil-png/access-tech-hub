@@ -66,11 +66,11 @@ A gesture is written as its key, such as `"pref_shortcut_up"` for Swipe up. The 
 
 ## Keyboard shortcuts
 
-A keyboard shortcut is written as its keys joined with `+`, such as `"SandFly+Shift+Right"` or `"Ctrl+Alt+H"`. `SandFly` is the keymap's SandFly key. Modifiers are `Shift`, `Ctrl`, `Alt`, `Meta`, `Sym` and `Fn`. A key is a letter, a digit, or a name: `Left`, `Right`, `Up`, `Down`, `Enter`, `Space`, `Backspace`, `Delete`, `Escape`, `Tab`, `PageUp`, `PageDown`, `Home`, `End`, `Insert`, `Menu`, `Grave`, `Minus`, `Equals`, `LeftBracket`, `RightBracket`, `Backslash`, `Semicolon`, `Apostrophe`, `Comma`, `Period`, `Slash`, or Android's name for the key without `KEYCODE_`, such as `F5` or `Numpad_5`. Names are not case-sensitive.
+A keyboard shortcut is written as its keys joined with `+`, such as `"Access Tech Screen Reader+Shift+Right"` or `"Ctrl+Alt+H"`. `Access Tech Screen Reader` is the keymap's Access Tech Screen Reader key. Modifiers are `Shift`, `Ctrl`, `Alt`, `Meta`, `Sym` and `Fn`. A key is a letter, a digit, or a name: `Left`, `Right`, `Up`, `Down`, `Enter`, `Space`, `Backspace`, `Delete`, `Escape`, `Tab`, `PageUp`, `PageDown`, `Home`, `End`, `Insert`, `Menu`, `Grave`, `Minus`, `Equals`, `LeftBracket`, `RightBracket`, `Backslash`, `Semicolon`, `Apostrophe`, `Comma`, `Period`, `Slash`, or Android's name for the key without `KEYCODE_`, such as `F5` or `Numpad_5`. Names are not case-sensitive.
 
-A sequence, as in the SandFly keymap, has its first keys, a comma and the second key: `"SandFly+O, H"`. The SandFly key pressed twice is `"SandFly twice"`.
+A sequence, as in the Access Tech Screen Reader keymap, has its first keys, a comma and the second key: `"Access Tech Screen Reader+O, H"`. The Access Tech Screen Reader key pressed twice is `"Access Tech Screen Reader twice"`.
 
-The keyboard phone keymap also takes presses. Modifier keys pressed on their own end with `alone`: `"SandFly alone"`, `"SandFly+Shift alone"`. A key or modifier keys pressed twice in a row end with `twice`: `"Enter twice"`, `"Alt alone twice"`. Keys held down end with `held`: modifier keys on their own, `"Alt+Shift held"`, or a key, `"K held"`, which outside typing runs its shortcut when held and the key's own shortcut when pressed briefly.
+The keyboard phone keymap also takes presses. Modifier keys pressed on their own end with `alone`: `"Access Tech Screen Reader alone"`, `"Access Tech Screen Reader+Shift alone"`. A key or modifier keys pressed twice in a row end with `twice`: `"Enter twice"`, `"Alt alone twice"`. Keys held down end with `held`: modifier keys on their own, `"Alt+Shift held"`, or a key, `"K held"`, which outside typing runs its shortcut when held and the key's own shortcut when pressed briefly.
 
 ## Macros
 
@@ -158,21 +158,21 @@ Export to file on the Gestures screen writes the gesture layout in use as one ge
   "arrowsNavigate": false,
   "plainKeys": false,
   "shortcuts": {
-    "NEXT": "SandFly+Right",
-    "PREVIOUS": "SandFly+Left",
-    "READ_FROM_TOP": "SandFly+A"
+    "NEXT": "Access Tech Screen Reader+Right",
+    "PREVIOUS": "Access Tech Screen Reader+Left",
+    "READ_FROM_TOP": "Access Tech Screen Reader+A"
   }
 }
 ```
 
 An imported keymap is a custom keymap; choose it in Settings > Keyboard shortcuts > Choose a keymap. Commands left out of `shortcuts` have no keyboard shortcut in it, so start from an exported keymap to change a few shortcuts. Each command has one shortcut, and two commands can't have the same keys.
 
-`sandFlyKey` is `Meta`, `Alt`, `Ctrl+Alt`, `Ctrl+Meta`, `Insert`, `Numpad Insert`, `Sym`, `Right Alt`, `Ctrl`, `Right Shift` or `Fn`; `Meta` by default. `sequences` is whether shortcuts can be sequences. `arrowsNavigate` is whether arrow keys and other shortcuts without the SandFly key work outside browse mode, as in NVDA. `plainKeys` is optional, `false` by default: whether the SandFly key with a shortcut without it runs that shortcut anywhere, text fields too, as in the keyboard phone keymap. These three are the defaults of the keymap; export writes the values in use.
+`sandFlyKey` is `Meta`, `Alt`, `Ctrl+Alt`, `Ctrl+Meta`, `Insert`, `Numpad Insert`, `Sym`, `Right Alt`, `Ctrl`, `Right Shift` or `Fn`; `Meta` by default. `sequences` is whether shortcuts can be sequences. `arrowsNavigate` is whether arrow keys and other shortcuts without the Access Tech Screen Reader key work outside browse mode, as in NVDA. `plainKeys` is optional, `false` by default: whether the Access Tech Screen Reader key with a shortcut without it runs that shortcut anywhere, text fields too, as in the keyboard phone keymap. These three are the defaults of the keymap; export writes the values in use.
 
 `behavior` is optional: the settings in **Keymap behavior** that the keymap has of its own. Settings left out take **Defaults for all keymaps**. Its fields are:
 
 - `text_fields`: **Start editing text fields**, `on_reaching`, `on_tab_or_activation` or `on_activation`.
-- `keys`: **Keys without the SandFly key**, `browse_mode`, `outside_editing`, `desktop` or `keyboard_phone`.
+- `keys`: **Keys without the Access Tech Screen Reader key**, `browse_mode`, `outside_editing`, `desktop` or `keyboard_phone`.
 - `sequences`: **Shortcuts of two keys in a row**, `on` or `off`.
 - `presses`: **Double presses and held keys**, `on` or `off`.
 
@@ -187,11 +187,11 @@ An imported keymap is a custom keymap; choose it in Settings > Keyboard shortcut
   "package": "org.telegram.messenger",
   "name": "Telegram",
   "gestures": { "pref_shortcut_up": "MACRO:Open mail" },
-  "keys": { "Ctrl+Enter": "UNASSIGNED", "SandFly+M": "READ_FROM_TOP" }
+  "keys": { "Ctrl+Enter": "UNASSIGNED", "Access Tech Screen Reader+M": "READ_FROM_TOP" }
 }
 ```
 
-Each item is one app, by its package name, and replaces what that app had. In `keys`, keys without `SandFly` work without the SandFly key.
+Each item is one app, by its package name, and replaces what that app had. In `keys`, keys without `Access Tech Screen Reader` work without the Access Tech Screen Reader key.
 
 ## Settings profiles
 

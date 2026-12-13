@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">ਇੱਕ ਕੀਮੈਪ ਚੁਣੋ</string>
   <string name="keycombo_menu_reset_keymap">ਕੀਮੈਪ ਰੀਸੈੱਟ ਕਰੋ</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">ਸਿਸਟਮ ਕੀ-ਬੋਰਡ ਸ਼ਾਰਟਕੱਟ ਦੇਖੋ</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly ਕੁੰਜੀ ਚੁਣੋ</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly ਕੁੰਜੀ ਨੂੰ ਬਦਲ ਕੇ %1$s ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader ਕੁੰਜੀ ਚੁਣੋ</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader ਕੁੰਜੀ ਨੂੰ ਬਦਲ ਕੇ %1$s ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s ਹੁਣ ਕਿਰਿਆਸ਼ੀਲ ਹੈ।</string>
   <string name="keycombo_menu_announce_reset_keymap">ਕੀਮੈਪ ਨੂੰ  ਮੁੜ-ਸੈੱਟ ਕੀਤਾ ਗਿਆ।</string>
   <string name="keycombo_announce_shortcut_not_supported">ਸ਼ਾਰਟਕੱਟ ਨੂੰ ਸਮਰਥਨ ਨਹੀਂ ਹੈ</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">ਕੀ-ਬੋਰਡ ਅਭਿਆਸ ਚਾਲੂ ਜਾਂ ਬੰਦ ਕਰੋ</string>
     <string name="key_practice_on">ਕੀ-ਬੋਰਡ ਅਭਿਆਸ ਚਾਲੂ ਹੈ</string>
     <string name="key_practice_off">ਕੀ-ਬੋਰਡ ਅਭਿਆਸ ਬੰਦ ਹੈ</string>
-    <string name="key_practice_sandfly_key">SandFly ਕੁੰਜੀ</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader ਕੁੰਜੀ</string>
     <string name="key_practice_title">ਕੀ-ਬੋਰਡ ਅਭਿਆਸ</string>
     <string name="key_practice_summary">ਦਬਾਈ ਗਈ ਹਰ ਕੁੰਜੀ ਅਤੇ ਉਸਦੀ ਕਮਾਂਡ ਚਲਾਉਣ ਦੀ ਬਜਾਏ ਬੋਲਦਾ ਹੈ। ਪਿੱਛੇ ਜਾਂ Escape ਦਬਾਉਣ ਨਾਲ ਇਹ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
     <string name="keycombo_menu_touch_hold_focus">ਫੋਕਸ ਆਈਟਮ \'ਤੇ ਟੱਚ ਦਬਾ ਕੇ ਰੱਖੋ</string>

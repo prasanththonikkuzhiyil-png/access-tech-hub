@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Nincs következő objektum</string>
     <string name="object_navigation_no_previous">Nincs előző objektum</string>
     <string name="no_focusable_item">Nincs fókuszálható elem</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly-billentyű nélküli billentyűk továbbítása ennek az alkalmazásnak</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader-billentyű nélküli billentyűk továbbítása ennek az alkalmazásnak</string>
     <string name="pass_keys_to_app_on">Billentyűk továbbítása ide: %1$s</string>
     <string name="pass_keys_to_app_off">Nincs billentyűtovábbítás ide: %1$s</string>
     <plurals name="object_navigation_group">

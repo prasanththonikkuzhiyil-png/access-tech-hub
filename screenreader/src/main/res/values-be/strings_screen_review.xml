@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Няма наступнага аб’екта</string>
     <string name="object_navigation_no_previous">Няма папярэдняга аб’екта</string>
     <string name="no_focusable_item">Няма фокус-элементаў</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Перадаваць гэтай праграме клавішы без клавішы SandFly</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Перадаваць гэтай праграме клавішы без клавішы Access Tech Screen Reader</string>
     <string name="pass_keys_to_app_on">Клавішы перадаюцца ў %1$s</string>
     <string name="pass_keys_to_app_off">Клавішы не перадаюцца ў %1$s</string>
     <plurals name="object_navigation_group">

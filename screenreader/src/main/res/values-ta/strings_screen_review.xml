@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">அடுத்த பொருள் இல்லை</string>
     <string name="object_navigation_no_previous">முந்தைய பொருள் இல்லை</string>
     <string name="no_focusable_item">ஃபோகஸ் செய்யக்கூடிய உருப்படி இல்லை</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly பட்டன் இல்லாத விசைகளை இந்த ஆப்ஸுக்கு அனுப்பு</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader பட்டன் இல்லாத விசைகளை இந்த ஆப்ஸுக்கு அனுப்பு</string>
     <string name="pass_keys_to_app_on">விசைகள் %1$s ஆப்ஸுக்கு அனுப்பப்படுகின்றன</string>
     <string name="pass_keys_to_app_off">விசைகள் %1$s ஆப்ஸுக்கு அனுப்பப்படவில்லை</string>
     <plurals name="object_navigation_group">

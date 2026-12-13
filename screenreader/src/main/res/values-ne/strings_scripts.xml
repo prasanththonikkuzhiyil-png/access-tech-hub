@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">स्क्रिप्ट लेख्न स्क्रिनका सबै वस्तुहरू पाठका रूपमा प्रतिलिपि गर्ने</string>
     <string name="script_inspect_clip_label">वस्तु विवरण</string>
     <string name="summary_inspect_item_menu">स्क्रिप्ट र म्याक्रो लेख्न अन्तिम पटक फोकस गरिएको वस्तुको विवरण देखाउने</string>
-    <string name="script_keys_sandfly_modifier">SandFly मोडिफायर कुञ्जी</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader मोडिफायर कुञ्जी</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, त्यसपछि <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">आदेशहरू</string>
     <string name="script_commands_summary">चलिरहेको स्क्रिप्टका जेस्चर र कुञ्जीहरूले Access Tech Screen Reader का भन्दा प्राथमिकता पाउँछन्। Access Tech Screen Reader को राख्न स्क्रिप्टको बन्द गर्नुहोस्।</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">पूर्वनिर्धारितहरू पुनर्स्थापित गर्नुहोस्</string>
     <string name="script_binding_restored">पूर्वनिर्धारितहरू पुनर्स्थापित गरियो</string>
     <string name="script_binding_perform">जेस्चर गर्नुहोस् वा कुञ्जीहरू थिच्नुहोस्</string>
-    <string name="script_binding_perform_summary">अर्को जेस्चर वा SandFly मोडिफायर कुञ्जीसँग थिचिएका कुञ्जीहरू तोक्ने</string>
+    <string name="script_binding_perform_summary">अर्को जेस्चर वा Access Tech Screen Reader मोडिफायर कुञ्जीसँग थिचिएका कुञ्जीहरू तोक्ने</string>
     <string name="script_binding_perform_message">जेस्चर गर्नुहोस् वा कुञ्जीहरू थिच्नुहोस्।</string>
     <string name="script_binding_assign_title"><xliff:g id="binding">%1$s</xliff:g> लाई <xliff:g id="command">%2$s</xliff:g> तोक्ने हो?</string>
     <string name="script_binding_assign">असाइन गर्नुहोस्</string>

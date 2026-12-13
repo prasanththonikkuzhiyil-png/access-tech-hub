@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Покрет</string>
     <string name="user_guide_command">Команда</string>
     <string name="user_guide_keyboard_shortcut">Тастерска пречица</string>
-    <string name="user_guide_sandfly_key">Тастер за SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Тастер за Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Упутство за коришћење не може да се отвори на овом уређају.</string>
 </resources>

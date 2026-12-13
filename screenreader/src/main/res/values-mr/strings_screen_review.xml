@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">पुढील ऑब्जेक्ट नाही</string>
     <string name="object_navigation_no_previous">मागील ऑब्जेक्ट नाही</string>
     <string name="no_focusable_item">फोकस करण्यायोग्य आयटम नाही</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly की शिवाय दाबलेल्या की या ॲपला पाठवा</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader की शिवाय दाबलेल्या की या ॲपला पाठवा</string>
     <string name="pass_keys_to_app_on">%1$s ला की पाठवत आहे</string>
     <string name="pass_keys_to_app_off">%1$s ला की पाठवत नाही</string>
     <plurals name="object_navigation_group">

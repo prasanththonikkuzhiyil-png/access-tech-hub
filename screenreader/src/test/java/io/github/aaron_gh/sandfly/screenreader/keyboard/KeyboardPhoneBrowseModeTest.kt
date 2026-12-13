@@ -221,7 +221,7 @@ class KeyboardPhoneBrowseModeTest {
     assertTrue(button.isInBrowseMode)
     assertEquals("B in browse mode", KeyText.of(button))
     assertEquals(button, KeyText.parse("B in browse mode"))
-    assertEquals(null, KeyText.parse("SandFly+B in browse mode"))
+    assertEquals(null, KeyText.parse("Access Tech Screen Reader+B in browse mode"))
   }
 
   @Test

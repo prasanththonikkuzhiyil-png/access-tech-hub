@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Järgmist objekti pole</string>
     <string name="object_navigation_no_previous">Eelmist objekti pole</string>
     <string name="no_focusable_item">Fokuseeritavat üksust pole</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Ilma SandFlyi klahvita vajutatud klahvide edastamine sellele rakendusele</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Ilma Access Tech Screen Readeri klahvita vajutatud klahvide edastamine sellele rakendusele</string>
     <string name="pass_keys_to_app_on">Klahvid edastatakse rakendusele %1$s</string>
     <string name="pass_keys_to_app_off">Klahve ei edastata rakendusele %1$s</string>
     <plurals name="object_navigation_group">

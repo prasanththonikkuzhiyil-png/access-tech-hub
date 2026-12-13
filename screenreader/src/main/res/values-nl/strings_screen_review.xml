@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Geen volgend object</string>
     <string name="object_navigation_no_previous">Geen vorig object</string>
     <string name="no_focusable_item">Geen focusbaar item</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Toetsen zonder SandFly-toets doorgeven aan deze app</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Toetsen zonder Access Tech Screen Reader-toets doorgeven aan deze app</string>
     <string name="pass_keys_to_app_on">Toetsen worden doorgegeven aan %1$s</string>
     <string name="pass_keys_to_app_off">Toetsen worden niet doorgegeven aan %1$s</string>
     <plurals name="object_navigation_group">

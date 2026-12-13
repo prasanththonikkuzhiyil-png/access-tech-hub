@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Hareket</string>
     <string name="user_guide_command">Komut</string>
     <string name="user_guide_keyboard_shortcut">Klavye kısayolu</string>
-    <string name="user_guide_sandfly_key">SandFly tuşu: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader tuşu: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Kullanım kılavuzu bu cihazda açılamıyor.</string>
 </resources>

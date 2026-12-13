@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Khetha ukhiye wemephu</string>
   <string name="keycombo_menu_reset_keymap">Setha kabusha ukhiye wemephu</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Buka izinqamuleli zekhibhodi yesistimu</string>
-  <string name="keycombo_menu_choose_trigger_modifier">Khetha ukhiye weSandFly</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">Ukhiye weSandFly ushintshiwe waba yi-%1$s.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Khetha ukhiye weAccess Tech Screen Reader</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Ukhiye weAccess Tech Screen Reader ushintshiwe waba yi-%1$s.</string>
   <string name="keycombo_menu_announce_active_keymap">I-%1$s manje iyasebenza.</string>
   <string name="keycombo_menu_announce_reset_keymap">Imephu yokhiye isethwe kabusha.</string>
   <string name="keycombo_announce_shortcut_not_supported">Isinqamuleli asisekelwe</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">Vula noma vala ukuzijwayeza ikhibhodi</string>
     <string name="key_practice_on">Ukuzijwayeza ikhibhodi kuvuliwe</string>
     <string name="key_practice_off">Ukuzijwayeza ikhibhodi kuvaliwe</string>
-    <string name="key_practice_sandfly_key">Ukhiye weSandFly</string>
+    <string name="key_practice_sandfly_key">Ukhiye weAccess Tech Screen Reader</string>
     <string name="key_practice_title">Ukuzijwayeza ikhibhodi</string>
     <string name="key_practice_summary">Isho ukhiye ngamunye ocindezelwe nomyalo wawo esikhundleni sokuwusebenzisa. U-Emuva noma u-Escape uyakuvala.</string>
     <string name="keycombo_menu_touch_hold_focus">Bamba ukuthinta entweni egxilisiwe</string>

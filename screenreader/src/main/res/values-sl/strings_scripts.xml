@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Kopiranje vseh elementov na zaslonu kot besedilo za pisanje skriptov</string>
     <string name="script_inspect_clip_label">Podrobnosti elementa</string>
     <string name="summary_inspect_item_menu">Prikaz podrobnosti zadnjega izbranega elementa za pisanje skriptov in makrov</string>
-    <string name="script_keys_sandfly_modifier">Modifikatorska tipka SandFly</string>
+    <string name="script_keys_sandfly_modifier">Modifikatorska tipka Access Tech Screen Reader</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, nato <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Ukazi</string>
     <string name="script_commands_summary">Poteze in tipke zagnanega skripta imajo prednost pred potezami in tipkami Access Tech Screen Reader. Če želite ohraniti tiste iz Access Tech Screen Reader, jih izklopite v skriptu.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Obnovi privzete nastavitve</string>
     <string name="script_binding_restored">Privzete nastavitve obnovljene</string>
     <string name="script_binding_perform">Izvedite potezo ali pritisnite tipke</string>
-    <string name="script_binding_perform_summary">Dodelitev naslednje kretnje ali tipk, pritisnjenih z modifikatorsko tipko SandFly</string>
+    <string name="script_binding_perform_summary">Dodelitev naslednje kretnje ali tipk, pritisnjenih z modifikatorsko tipko Access Tech Screen Reader</string>
     <string name="script_binding_perform_message">Naredite potezo ali pritisnite tipke.</string>
     <string name="script_binding_assign_title">Dodeliti <xliff:g id="binding">%1$s</xliff:g> ukazu <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Dodeli</string>

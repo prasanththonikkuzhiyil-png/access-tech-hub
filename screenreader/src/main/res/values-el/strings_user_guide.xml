@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Κίνηση</string>
     <string name="user_guide_command">Εντολή</string>
     <string name="user_guide_keyboard_shortcut">Συντόμευση πληκτρολογίου</string>
-    <string name="user_guide_sandfly_key">Πλήκτρο SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Πλήκτρο Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Ο οδηγός χρήσης δεν μπορεί να ανοίξει σε αυτή τη συσκευή.</string>
 </resources>

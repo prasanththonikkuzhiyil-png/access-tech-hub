@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Δεν υπάρχει επόμενο αντικείμενο</string>
     <string name="object_navigation_no_previous">Δεν υπάρχει προηγούμενο αντικείμενο</string>
     <string name="no_focusable_item">Δεν υπάρχει εστιασμένο στοιχείο</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Μεταβίβαση πλήκτρων χωρίς πλήκτρο SandFly στην εφαρμογή</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Μεταβίβαση πλήκτρων χωρίς πλήκτρο Access Tech Screen Reader στην εφαρμογή</string>
     <string name="pass_keys_to_app_on">Μεταβίβαση πλήκτρων στο %1$s</string>
     <string name="pass_keys_to_app_off">Χωρίς μεταβίβαση πλήκτρων στο %1$s</string>
     <plurals name="object_navigation_group">

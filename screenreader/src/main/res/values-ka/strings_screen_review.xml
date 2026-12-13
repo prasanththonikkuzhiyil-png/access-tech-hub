@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">შემდეგი ობიექტი არ არის</string>
     <string name="object_navigation_no_previous">წინა ობიექტი არ არის</string>
     <string name="no_focusable_item">ფოკუსირებადი ერთეული არ არის</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly-ის კლავიშის გარეშე კლავიშების გადაცემა ამ აპისთვის</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader-ის კლავიშის გარეშე კლავიშების გადაცემა ამ აპისთვის</string>
     <string name="pass_keys_to_app_on">კლავიშები გადაეცემა: %1$s</string>
     <string name="pass_keys_to_app_off">კლავიშები აღარ გადაეცემა: %1$s</string>
     <plurals name="object_navigation_group">

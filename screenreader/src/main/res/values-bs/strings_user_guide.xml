@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Pokret</string>
     <string name="user_guide_command">Komanda</string>
     <string name="user_guide_keyboard_shortcut">Prečica na tastaturi</string>
-    <string name="user_guide_sandfly_key">SandFly tipka: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader tipka: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Korisnički vodič se ne može otvoriti na ovom uređaju.</string>
 </resources>

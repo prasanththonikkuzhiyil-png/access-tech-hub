@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">යතුරු සිතියමක් තෝරන්න</string>
   <string name="keycombo_menu_reset_keymap">මෙම යතුරු සිතියම නැවත සකසන්න</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">පද්ධති යතුරුපුවරු කෙටිමං බලන්න</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly යතුර තෝරා ගන්න</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly යතුර %1$s ලෙස වෙනස් කර ඇත.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader යතුර තෝරා ගන්න</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader යතුර %1$s ලෙස වෙනස් කර ඇත.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s දැන් ක්‍රියාකාරීය.</string>
   <string name="keycombo_menu_announce_reset_keymap">මෙම යතුරු සිතියම නැවත සකස් කර ඇත.</string>
   <string name="keycombo_announce_shortcut_not_supported">කෙටි මග සහාය නොදක්වයි</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">යතුරු පුවරු පුහුණුව ක්‍රියාත්මක හෝ ක්‍රියාවිරහිත කරන්න</string>
     <string name="key_practice_on">යතුරු පුවරු පුහුණුව ක්‍රියාත්මකයි</string>
     <string name="key_practice_off">යතුරු පුවරු පුහුණුව ක්‍රියාවිරහිතයි</string>
-    <string name="key_practice_sandfly_key">SandFly යතුර</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader යතුර</string>
     <string name="key_practice_title">යතුරු පුවරු පුහුණුව</string>
     <string name="key_practice_summary">ඔබන ලද සෑම යතුරක්ම සහ එහි විධානය, එය ක්‍රියාත්මක කරනවා වෙනුවට කියයි. ආපසු හෝ Escape එබීමෙන් එය ක්‍රියාවිරහිත වේ.</string>
     <string name="keycombo_menu_touch_hold_focus">ෆෝකස් කළ අයිතමය මත ස්පර්ශය අල්ලා සිටින්න</string>

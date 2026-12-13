@@ -7,7 +7,7 @@
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">本课完成。按<xliff:g id="keys" example="Action + Space">%1$s</xliff:g>即可完成教程。</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">网页</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">本教程讲解 SandFly 的键盘快捷键。大多数快捷键将 SandFly 键（<xliff:g id="key" example="Action">%1$s</xliff:g>）与其他按键组合使用。<xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g>按 Ctrl 键会停止语音。每节课会给出一条指示，等你按下其中所说的按键后，再给出下一条。指示是课程名称之后的第一项。“目录”列出所有课程，教程会在你上次所在的课程处重新打开。</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">本教程讲解 Access Tech Screen Reader 的键盘快捷键。大多数快捷键将 Access Tech Screen Reader 键（<xliff:g id="key" example="Action">%1$s</xliff:g>）与其他按键组合使用。<xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g>按 Ctrl 键会停止语音。每节课会给出一条指示，等你按下其中所说的按键后，再给出下一条。指示是课程名称之后的第一项。“目录”列出所有课程，教程会在你上次所在的课程处重新打开。</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Meta 键是 Windows 键，位于左侧 Alt 键旁边。在 Apple 键盘上，它是 Command 键，位于空格键旁边。</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">按<xliff:g id="keys" example="Action + Space">%1$s</xliff:g>即可开始。</string>
 

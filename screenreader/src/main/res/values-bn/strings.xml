@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">একটি কীম্যাপ বাছুন</string>
   <string name="keycombo_menu_reset_keymap">কীম্যাপ রিসেট করুন</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">সিস্টেম কীবোর্ড শর্টকাট দেখুন</string>
-  <string name="keycombo_menu_choose_trigger_modifier">\'SandFly কী\' বেছে নিন</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">\'SandFly কী\' পরিবর্তন করে %1$s করা হয়েছে।</string>
+  <string name="keycombo_menu_choose_trigger_modifier">\'Access Tech Screen Reader কী\' বেছে নিন</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">\'Access Tech Screen Reader কী\' পরিবর্তন করে %1$s করা হয়েছে।</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s এখন সক্রিয়।</string>
   <string name="keycombo_menu_announce_reset_keymap">কীম্যাপ রিসেট করা হয়েছে।</string>
   <string name="keycombo_announce_shortcut_not_supported">শর্টকাট সমর্থিত নয়</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">কীবোর্ড অনুশীলন চালু বা বন্ধ করুন</string>
     <string name="key_practice_on">কীবোর্ড অনুশীলন চালু</string>
     <string name="key_practice_off">কীবোর্ড অনুশীলন বন্ধ</string>
-    <string name="key_practice_sandfly_key">SandFly কী</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader কী</string>
     <string name="key_practice_title">কীবোর্ড অনুশীলন</string>
     <string name="key_practice_summary">প্রেস করা প্রতিটি কী ও তার কমান্ড চালানোর বদলে বলে। ফিরে আসুন বা Escape প্রেস করলে এটি বন্ধ হয়।</string>
     <string name="keycombo_menu_touch_hold_focus">ফোকাস করা আইটেমে টাচ ধরে রাখুন</string>

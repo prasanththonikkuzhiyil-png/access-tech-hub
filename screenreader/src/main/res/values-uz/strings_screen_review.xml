@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Keyingi obyekt yoʻq</string>
     <string name="object_navigation_no_previous">Avvalgi obyekt yoʻq</string>
     <string name="no_focusable_item">Fokuslanadigan element yoʻq</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">SandFly tugmasisiz bosilgan tugmalarni shu ilovaga uzatish</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Access Tech Screen Reader tugmasisiz bosilgan tugmalarni shu ilovaga uzatish</string>
     <string name="pass_keys_to_app_on">Tugmalar %1$s ilovasiga uzatilmoqda</string>
     <string name="pass_keys_to_app_off">Tugmalar %1$s ilovasiga uzatilmayapti</string>
     <plurals name="object_navigation_group">

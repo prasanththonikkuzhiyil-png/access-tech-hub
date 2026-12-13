@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">ඉංගිතය</string>
     <string name="user_guide_command">විධානය</string>
     <string name="user_guide_keyboard_shortcut">යතුරු පුවරු කෙටිමඟ</string>
-    <string name="user_guide_sandfly_key">SandFly යතුර: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader යතුර: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">පරිශීලක මාර්ගෝපදේශය මෙම උපාංගයේ විවෘත කළ නොහැක.</string>
 </resources>

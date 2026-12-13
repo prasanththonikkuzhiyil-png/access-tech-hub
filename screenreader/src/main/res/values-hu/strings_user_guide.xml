@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Kézmozdulat</string>
     <string name="user_guide_command">Parancs</string>
     <string name="user_guide_keyboard_shortcut">Billentyűparancs</string>
-    <string name="user_guide_sandfly_key">SandFly-billentyű: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-billentyű: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">A felhasználói útmutató nem nyitható meg ezen az eszközön.</string>
 </resources>

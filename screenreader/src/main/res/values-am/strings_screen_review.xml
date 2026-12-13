@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">ቀጣይ ነገር የለም</string>
     <string name="object_navigation_no_previous">ቀዳሚ ነገር የለም</string>
     <string name="no_focusable_item">ትኩረት ሊደረግበት የሚችል ንጥል የለም</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">ያለ SandFly ቁልፍ የተጫኑ ቁልፎችን ወደዚህ መተግበሪያ አሳልፍ</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">ያለ Access Tech Screen Reader ቁልፍ የተጫኑ ቁልፎችን ወደዚህ መተግበሪያ አሳልፍ</string>
     <string name="pass_keys_to_app_on">ቁልፎች ወደ %1$s እየተላለፉ ነው</string>
     <string name="pass_keys_to_app_off">ቁልፎች ወደ %1$s እየተላለፉ አይደለም</string>
     <plurals name="object_navigation_group">

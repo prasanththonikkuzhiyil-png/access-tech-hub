@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">સંકેત</string>
     <string name="user_guide_command">આદેશ</string>
     <string name="user_guide_keyboard_shortcut">કીબોર્ડ શૉર્ટકટ</string>
-    <string name="user_guide_sandfly_key">SandFly કી: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader કી: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">વપરાશકર્તા માર્ગદર્શિકા આ ઉપકરણ પર ખૂલી શકતી નથી.</string>
 </resources>

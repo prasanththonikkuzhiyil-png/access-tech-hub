@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">选择按键映射</string>
   <string name="keycombo_menu_reset_keymap">重置按键映射</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">查看系统键盘快捷键</string>
-  <string name="keycombo_menu_choose_trigger_modifier">选择 SandFly 键</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly 键已更改为%1$s键。</string>
+  <string name="keycombo_menu_choose_trigger_modifier">选择 Access Tech Screen Reader 键</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader 键已更改为%1$s键。</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s现已启用。</string>
   <string name="keycombo_menu_announce_reset_keymap">已重置按键映射。</string>
   <string name="keycombo_announce_shortcut_not_supported">不支持该快捷键</string>
@@ -3340,7 +3340,7 @@
     <string name="keycombo_menu_toggle_key_practice">开启或关闭键盘练习</string>
     <string name="key_practice_on">键盘练习已开启</string>
     <string name="key_practice_off">键盘练习已关闭</string>
-    <string name="key_practice_sandfly_key">SandFly 键</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader 键</string>
     <string name="key_practice_title">键盘练习</string>
     <string name="key_practice_summary">朗读按下的每个键及其命令，但不执行命令。按返回键或 Esc 键可关闭。</string>
     <string name="keycombo_menu_touch_hold_focus">在焦点项上保持触摸</string>

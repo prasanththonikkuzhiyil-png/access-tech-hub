@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">சைகை</string>
     <string name="user_guide_command">கட்டளை</string>
     <string name="user_guide_keyboard_shortcut">கீபோர்டு ஷார்ட்கட்</string>
-    <string name="user_guide_sandfly_key">SandFly விசை: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader விசை: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">இந்தச் சாதனத்தில் பயனர் வழிகாட்டியைத் திறக்க முடியாது.</string>
 </resources>

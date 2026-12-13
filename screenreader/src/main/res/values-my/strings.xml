@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">ကီးမြေပုံတစ်ခု ရွေးပါ</string>
   <string name="keycombo_menu_reset_keymap">ကီးမြေပုံကို ပြန်လည်သတ်မှတ်ပါ</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">စနစ် လက်ကွက်ဖြတ်လမ်းများ ကြည့်ရန်</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly ကီး ရွေးရန်</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly ကီးကို %1$s သို့ ပြောင်းလိုက်သည်။</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader ကီး ရွေးရန်</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader ကီးကို %1$s သို့ ပြောင်းလိုက်သည်။</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s ယခုပွင့်နေပါပြီ။</string>
   <string name="keycombo_menu_announce_reset_keymap">ခလုတ်မြေပုံကို ပြန်လည်သတ်မှတ်ပြီးပါပြီ။</string>
   <string name="keycombo_announce_shortcut_not_supported">ဖြတ်လမ်းကို ပံ့ပိုးမထားပါ</string>
@@ -2779,7 +2779,7 @@
     <string name="keycombo_menu_toggle_key_practice">ကီးဘုတ် လေ့ကျင့်ခြင်းကို ဖွင့်ရန် သို့မဟုတ် ပိတ်ရန်</string>
     <string name="key_practice_on">ကီးဘုတ် လေ့ကျင့်ခြင်း ဖွင့်ထားသည်</string>
     <string name="key_practice_off">ကီးဘုတ် လေ့ကျင့်ခြင်း ပိတ်ထားသည်</string>
-    <string name="key_practice_sandfly_key">SandFly ကီး</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader ကီး</string>
     <string name="key_practice_title">ကီးဘုတ် လေ့ကျင့်ခြင်း</string>
     <string name="key_practice_summary">နှိပ်သည့် ကီးတစ်ခုစီနှင့် ၎င်း၏ ကွန်မန်းကို လုပ်ဆောင်မည့်အစား ပြောသည်။ Back သို့မဟုတ် Escape ဖြင့် ပိတ်သည်။</string>
     <string name="keycombo_menu_touch_hold_focus">ဖိုကပ်စ်ရှိ အရာပေါ်တွင် ထိတွေ့မှုကို ဖိထားရန်</string>

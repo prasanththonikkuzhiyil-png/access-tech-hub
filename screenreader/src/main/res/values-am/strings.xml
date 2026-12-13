@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">የቁልፍ ካርታን ይምረጡ</string>
   <string name="keycombo_menu_reset_keymap">የቁልፍ ካርታን ዳግም ያስጀምሩት</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">የሥርዓት የቁልፍ ሰሌዳ አቋራጮችን አሳይ</string>
-  <string name="keycombo_menu_choose_trigger_modifier">የSandFly ቁልፍ ይምረጡ</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">የSandFly ቁልፍ ወደ %1$s ተለውጧል።</string>
+  <string name="keycombo_menu_choose_trigger_modifier">የAccess Tech Screen Reader ቁልፍ ይምረጡ</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">የAccess Tech Screen Reader ቁልፍ ወደ %1$s ተለውጧል።</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s አሁን ገቢር ነው።</string>
   <string name="keycombo_menu_announce_reset_keymap">የቁልፍ ካርታው ዳግም ተጀምሯል።</string>
   <string name="keycombo_announce_shortcut_not_supported">አቋራጭ አይደገፍም</string>
@@ -2786,7 +2786,7 @@
     <string name="keycombo_menu_toggle_key_practice">የቁልፍ ሰሌዳ ልምምድን ያብሩ ወይም ያጥፉ</string>
     <string name="key_practice_on">የቁልፍ ሰሌዳ ልምምድ በርቷል</string>
     <string name="key_practice_off">የቁልፍ ሰሌዳ ልምምድ ጠፍቷል</string>
-    <string name="key_practice_sandfly_key">የSandFly ቁልፍ</string>
+    <string name="key_practice_sandfly_key">የAccess Tech Screen Reader ቁልፍ</string>
     <string name="key_practice_title">የቁልፍ ሰሌዳ ልምምድ</string>
     <string name="key_practice_summary">እያንዳንዱን የተጫነ ቁልፍ እና ትዕዛዙን ከማስኬድ ይልቅ ይናገራል። Back ወይም Escape ያጠፋዋል።</string>
     <string name="keycombo_menu_touch_hold_focus">ትኩረት በተደረገበት ንጥል ላይ ንክኪን ይያዙ</string>

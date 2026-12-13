@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Enginn næsti hlutur</string>
     <string name="object_navigation_no_previous">Enginn fyrri hlutur</string>
     <string name="no_focusable_item">Ekkert atriði sem getur fengið fókus</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Senda lykla án SandFly-lykils til þessa forrits</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Senda lykla án Access Tech Screen Reader-lykils til þessa forrits</string>
     <string name="pass_keys_to_app_on">Sendir lykla til %1$s</string>
     <string name="pass_keys_to_app_off">Sendir ekki lykla til %1$s</string>
     <plurals name="object_navigation_group">

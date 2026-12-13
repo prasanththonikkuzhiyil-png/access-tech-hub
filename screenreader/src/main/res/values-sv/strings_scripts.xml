@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Kopiera alla objekt på skärmen som text, för att skriva skript</string>
     <string name="script_inspect_clip_label">Objektdetaljer</string>
     <string name="summary_inspect_item_menu">Visa information om objektet som senast var i fokus, för att skriva skript och makron</string>
-    <string name="script_keys_sandfly_modifier">SandFly-modifierartangent</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader-modifierartangent</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, sedan <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Kommandon</string>
     <string name="script_commands_summary">Rörelser och tangenter i ett skript som körs går före Access Tech Screen Readers. Stäng av skriptets för att behålla Access Tech Screen Readers.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Återställ standardinställningar</string>
     <string name="script_binding_restored">Standardvärden återställda</string>
     <string name="script_binding_perform">Utför en rörelse eller tryck på tangenter</string>
-    <string name="script_binding_perform_summary">Tilldela nästa rörelse eller tangenter som trycks med SandFly-modifierartangenten</string>
+    <string name="script_binding_perform_summary">Tilldela nästa rörelse eller tangenter som trycks med Access Tech Screen Reader-modifierartangenten</string>
     <string name="script_binding_perform_message">Gör rörelsen eller tryck på tangenterna.</string>
     <string name="script_binding_assign_title">Tilldela <xliff:g id="binding">%1$s</xliff:g> till <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Tilldela</string>

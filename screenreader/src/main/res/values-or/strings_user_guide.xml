@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">ଜେଶ୍ଚର</string>
     <string name="user_guide_command">କମାଣ୍ଡ</string>
     <string name="user_guide_keyboard_shortcut">କୀବୋର୍ଡ ସର୍ଟକଟ</string>
-    <string name="user_guide_sandfly_key">SandFly କୀ: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader କୀ: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">ଏହି ଡିଭାଇସରେ ବ୍ୟବହାରକାରୀ ଗାଇଡ ଖୋଲିପାରିବ ନାହିଁ।</string>
 </resources>

@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Geen volgende objek nie</string>
     <string name="object_navigation_no_previous">Geen vorige objek nie</string>
     <string name="no_focusable_item">Geen fokusbare item nie</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Stuur sleutels sonder die SandFly-sleutel na hierdie app</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Stuur sleutels sonder die Access Tech Screen Reader-sleutel na hierdie app</string>
     <string name="pass_keys_to_app_on">Sleutels gaan na %1$s</string>
     <string name="pass_keys_to_app_off">Sleutels gaan nie na %1$s nie</string>
     <plurals name="object_navigation_group">

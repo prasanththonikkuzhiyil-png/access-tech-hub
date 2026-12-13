@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">Een keymap kiezen</string>
   <string name="keycombo_menu_reset_keymap">De keymap resetten</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">Sneltoetsen van het systeem bekijken</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly-toets kiezen</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">De SandFly-toets is gewijzigd in %1$s.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader-toets kiezen</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">De Access Tech Screen Reader-toets is gewijzigd in %1$s.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s is nu actief.</string>
   <string name="keycombo_menu_announce_reset_keymap">De toetsenbordindeling is opnieuw ingesteld.</string>
   <string name="keycombo_announce_shortcut_not_supported">Sneltoets wordt niet ondersteund</string>
@@ -2787,7 +2787,7 @@
     <string name="keycombo_menu_toggle_key_practice">Toetsenbordoefening aan- of uitzetten</string>
     <string name="key_practice_on">Toetsenbordoefening aan</string>
     <string name="key_practice_off">Toetsenbordoefening uit</string>
-    <string name="key_practice_sandfly_key">SandFly-toets</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader-toets</string>
     <string name="key_practice_title">Toetsenbordoefening</string>
     <string name="key_practice_summary">Spreekt elke ingedrukte toets en de bijbehorende opdracht uit in plaats van die uit te voeren. Terug of Escape zet het uit.</string>
     <string name="keycombo_menu_touch_hold_focus">Aanraking op het gefocuste item vasthouden</string>

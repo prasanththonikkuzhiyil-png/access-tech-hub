@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Ishara</string>
     <string name="user_guide_command">Amri</string>
     <string name="user_guide_keyboard_shortcut">Mkato wa kibodi</string>
-    <string name="user_guide_sandfly_key">Kitufe cha SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Kitufe cha Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Mwongozo wa mtumiaji hauwezi kufunguka kwenye kifaa hiki.</string>
 </resources>

@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">ಜೆಸ್ಚರ್</string>
     <string name="user_guide_command">ಆಜ್ಞೆ</string>
     <string name="user_guide_keyboard_shortcut">ಕೀಬೋರ್ಡ್ ಶಾರ್ಟ್‌ಕಟ್</string>
-    <string name="user_guide_sandfly_key">SandFly ಕೀ: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader ಕೀ: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">ಈ ಸಾಧನದಲ್ಲಿ ಬಳಕೆದಾರ ಮಾರ್ಗದರ್ಶಿ ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
 </resources>

@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Xesto</string>
     <string name="user_guide_command">Comando</string>
     <string name="user_guide_keyboard_shortcut">Atallo de teclado</string>
-    <string name="user_guide_sandfly_key">Tecla SandFly: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Tecla Access Tech Screen Reader: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Non se pode abrir a guía do usuario neste dispositivo.</string>
 </resources>

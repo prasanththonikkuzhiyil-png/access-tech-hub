@@ -7,7 +7,7 @@
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">Lekcija je završena. <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> – završavanje vodiča.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">Veb-stranice</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">Ovaj vodič uči SandFly tasterske prečice. Većina njih koristi taster za SandFly, <xliff:g id="key" example="Action">%1$s</xliff:g>, sa drugim tasterima. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl zaustavlja govor. Svaka lekcija daje uputstvo, čeka da pritisnete tastere koje navodi, a zatim daje sledeće. Uputstvo je prva stavka posle naziva lekcije. „Sadržaj“ navodi sve lekcije, a vodič se ponovo otvara na lekciji na kojoj ste stali.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">Ovaj vodič uči Access Tech Screen Reader tasterske prečice. Većina njih koristi taster za Access Tech Screen Reader, <xliff:g id="key" example="Action">%1$s</xliff:g>, sa drugim tasterima. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl zaustavlja govor. Svaka lekcija daje uputstvo, čeka da pritisnete tastere koje navodi, a zatim daje sledeće. Uputstvo je prva stavka posle naziva lekcije. „Sadržaj“ navodi sve lekcije, a vodič se ponovo otvara na lekciji na kojoj ste stali.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Taster Meta je taster Windows, pored levog tastera Alt. Na Apple tastaturama to je taster Command, pored razmaknice.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start"><xliff:g id="keys" example="Action + Space">%1$s</xliff:g> – početak.</string>
 

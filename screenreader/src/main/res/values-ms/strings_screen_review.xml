@@ -45,7 +45,7 @@
     <string name="object_navigation_no_next">Tiada objek seterusnya</string>
     <string name="object_navigation_no_previous">Tiada objek sebelumnya</string>
     <string name="no_focusable_item">Tiada item boleh fokus</string>
-    <string name="keycombo_menu_toggle_pass_keys_to_app">Hantar kekunci tanpa kekunci SandFly kepada apl ini</string>
+    <string name="keycombo_menu_toggle_pass_keys_to_app">Hantar kekunci tanpa kekunci Access Tech Screen Reader kepada apl ini</string>
     <string name="pass_keys_to_app_on">Menghantar kekunci kepada %1$s</string>
     <string name="pass_keys_to_app_off">Tidak menghantar kekunci kepada %1$s</string>
     <plurals name="object_navigation_group">

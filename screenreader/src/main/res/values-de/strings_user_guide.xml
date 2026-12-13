@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Geste</string>
     <string name="user_guide_command">Befehl</string>
     <string name="user_guide_keyboard_shortcut">Tastenkombination</string>
-    <string name="user_guide_sandfly_key">SandFly-Taste: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Access Tech Screen Reader-Taste: <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Das Benutzerhandbuch kann auf diesem Gerät nicht geöffnet werden.</string>
 </resources>

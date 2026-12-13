@@ -21,17 +21,25 @@ import java.util.Locale
 
 /**
  * Keyboard shortcuts as text in files, the same in every language: modifiers and the key joined
- * with "+", such as "SandFly+Shift+Right" or "Ctrl+Alt+H". "SandFly" is the keymap's SandFly key. A
- * sequence has its first key, a comma and its second key, such as "SandFly+O, H". The SandFly key
- * pressed twice is "SandFly twice". Presses of the keyboard phone keymap end with words: modifier
- * keys on their own with "alone", such as "SandFly+Shift alone" or "Alt alone twice", any key pressed
+ * with "+", such as "Access Tech Screen Reader+Shift+Right" or "Ctrl+Alt+H". "Access Tech Screen
+ * Reader" is the keymap's modifier key. A sequence has its first key, a comma and its second key,
+ * such as "Access Tech Screen Reader+O, H". The key pressed twice is "Access Tech Screen Reader
+ * twice". Presses of the keyboard phone keymap end with words: modifier keys on their own with
+ * "alone", such as "Access Tech Screen Reader+Shift alone" or "Alt alone twice", any key pressed
  * twice with "twice", such as "Enter twice", and keys held down with "held", such as "Alt+Shift
  * held" or "K held". Shortcuts that work only while editing end with "while editing", and those
  * that work only in browse mode with "in browse mode", such as "B in browse mode".
+ *
+ * Files written before the app was renamed name that key "SandFly", so [parse] still reads that
+ * word: an item file exported then still imports.
  */
 object KeyText {
-  const val SANDFLY = "SandFly"
-  private const val TWICE = "SandFly twice"
+  /** The modifier key's name, which is the app's name. */
+  const val SANDFLY = "Access Tech Screen Reader"
+  /** The modifier key's name in files written before the app was renamed. */
+  private const val LEGACY_SANDFLY = "SandFly"
+  private const val TWICE = SANDFLY + " twice"
+  private const val LEGACY_TWICE = LEGACY_SANDFLY + " twice"
   private const val ALONE = " alone"
   private const val PRESSED_TWICE = " twice"
   private const val HELD = " held"
@@ -176,7 +184,9 @@ object KeyText {
       }
       return keys.withInBrowseMode(true)
     }
-    if (trimmed.equals(TWICE, ignoreCase = true)) return KeyCombo.sandFlyKeyPressedTwice()
+    if (trimmed.equals(TWICE, ignoreCase = true) || trimmed.equals(LEGACY_TWICE, ignoreCase = true)) {
+      return KeyCombo.sandFlyKeyPressedTwice()
+    }
     parsePress(trimmed)?.let {
       return it
     }
@@ -188,7 +198,7 @@ object KeyText {
     var trigger = false
     var modifiers = 0
     for (part in parts.dropLast(1)) {
-      if (part.equals(SANDFLY, ignoreCase = true)) {
+      if (part.equals(SANDFLY, ignoreCase = true) || part.equals(LEGACY_SANDFLY, ignoreCase = true)) {
         trigger = true
         continue
       }
@@ -228,12 +238,11 @@ object KeyText {
     var modifiers = 0
     // Held keys are modifier keys on their own, or a key with the modifiers before it.
     val lastIsModifier =
-      parts.last().equals(SANDFLY, ignoreCase = true) ||
-        MODIFIER_NAMES.containsKey(parts.last().lowercase(Locale.ROOT))
+      isTheKey(parts.last()) || MODIFIER_NAMES.containsKey(parts.last().lowercase(Locale.ROOT))
     val modifierKeys = alone || (pressType == KeyCombo.HELD_DOWN && lastIsModifier)
     val modifierParts = if (modifierKeys) parts else parts.dropLast(1)
     for (part in modifierParts) {
-      if (part.equals(SANDFLY, ignoreCase = true)) {
+      if (isTheKey(part)) {
         trigger = true
         continue
       }
@@ -247,6 +256,10 @@ object KeyText {
     val key = keyCode(parts.last()) ?: return null
     return KeyCombo(modifiers, key, trigger).withPressType(pressType)
   }
+
+  /** Whether [part] names the modifier key, as it is called now or as it was called before. */
+  private fun isTheKey(part: String): Boolean =
+    part.equals(SANDFLY, ignoreCase = true) || part.equals(LEGACY_SANDFLY, ignoreCase = true)
 
   /** The name of the key [keyCode]. */
   private fun keyName(keyCode: Int): String {

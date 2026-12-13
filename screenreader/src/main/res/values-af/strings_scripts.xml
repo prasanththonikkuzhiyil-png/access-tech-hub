@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Kopieer alle items op die skerm as teks, om skripte te skryf</string>
     <string name="script_inspect_clip_label">Itembesonderhede</string>
     <string name="summary_inspect_item_menu">Wys besonderhede van die item waarop jy was, om skripte en makro’s te skryf</string>
-    <string name="script_keys_sandfly_modifier">SandFly-wysigersleutel</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Reader-wysigersleutel</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, dan <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Opdragte</string>
     <string name="script_commands_summary">Gebare en sleutels van ’n skrip wat loop, kom voor Access Tech Screen Reader s’n. Skakel een af om Access Tech Screen Reader s’n te behou.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Stel verstekke terug</string>
     <string name="script_binding_restored">Verstekke teruggestel</string>
     <string name="script_binding_perform">Voer die gebaar uit of druk die sleutels</string>
-    <string name="script_binding_perform_summary">Wys die volgende gebaar toe, of sleutels wat met die SandFly-wysigersleutel gedruk word</string>
+    <string name="script_binding_perform_summary">Wys die volgende gebaar toe, of sleutels wat met die Access Tech Screen Reader-wysigersleutel gedruk word</string>
     <string name="script_binding_perform_message">Maak die gebaar of druk die sleutels.</string>
     <string name="script_binding_assign_title">Wys <xliff:g id="binding">%1$s</xliff:g> aan <xliff:g id="command">%2$s</xliff:g> toe?</string>
     <string name="script_binding_assign">Wys toe</string>

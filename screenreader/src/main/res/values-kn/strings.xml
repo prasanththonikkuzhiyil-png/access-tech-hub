@@ -129,8 +129,8 @@
   <string name="keycombo_menu_select_keymap">ಕೀಮ್ಯಾಪ್ ಆಯ್ಕೆಮಾಡಿ</string>
   <string name="keycombo_menu_reset_keymap">ಕೀಮ್ಯಾಪ್ ಮರುಹೊಂದಿಸಿ</string>
   <string name="keycombo_menu_view_system_keyboard_shortcuts">ಸಿಸ್ಟಂ ಕೀಬೋರ್ಡ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ವೀಕ್ಷಿಸಿ</string>
-  <string name="keycombo_menu_choose_trigger_modifier">SandFly ಕೀ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
-  <string name="keycombo_menu_announce_new_trigger_modifier">SandFly ಕೀಯನ್ನು %1$s ಗೆ ಬದಲಾಯಿಸಲಾಗಿದೆ.</string>
+  <string name="keycombo_menu_choose_trigger_modifier">Access Tech Screen Reader ಕೀ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+  <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader ಕೀಯನ್ನು %1$s ಗೆ ಬದಲಾಯಿಸಲಾಗಿದೆ.</string>
   <string name="keycombo_menu_announce_active_keymap">%1$s ಇದೀಗ ಸಕ್ರಿಯವಾಗಿದೆ.</string>
   <string name="keycombo_menu_announce_reset_keymap">ಕೀಮ್ಯಾಪ್ ಅನ್ನು ಮರುಹೊಂದಿಸಲಾಗಿದೆ.</string>
   <string name="keycombo_announce_shortcut_not_supported">ಶಾರ್ಟ್‌ಕಟ್ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
@@ -2787,7 +2787,7 @@
     <string name="keycombo_menu_toggle_key_practice">ಕೀಬೋರ್ಡ್ ಅಭ್ಯಾಸ ಆನ್ ಅಥವಾ ಆಫ್ ಮಾಡಿ</string>
     <string name="key_practice_on">ಕೀಬೋರ್ಡ್ ಅಭ್ಯಾಸ ಆನ್</string>
     <string name="key_practice_off">ಕೀಬೋರ್ಡ್ ಅಭ್ಯಾಸ ಆಫ್</string>
-    <string name="key_practice_sandfly_key">SandFly ಕೀ</string>
+    <string name="key_practice_sandfly_key">Access Tech Screen Reader ಕೀ</string>
     <string name="key_practice_title">ಕೀಬೋರ್ಡ್ ಅಭ್ಯಾಸ</string>
     <string name="key_practice_summary">ಒತ್ತಿದ ಪ್ರತಿ ಕೀ ಮತ್ತು ಅದರ ಕಮಾಂಡ್ ಅನ್ನು ರನ್ ಮಾಡುವ ಬದಲು ಹೇಳುತ್ತದೆ. Back ಅಥವಾ Escape ಇದನ್ನು ಆಫ್ ಮಾಡುತ್ತದೆ.</string>
     <string name="keycombo_menu_touch_hold_focus">ಫೋಕಸ್ ಮಾಡಿದ ಐಟಂ ಮೇಲೆ ಸ್ಪರ್ಶವನ್ನು ಹಿಡಿದಿಡಿ</string>

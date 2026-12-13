@@ -103,7 +103,7 @@
     <string name="summary_copy_screen_tree_menu">Kõigi ekraanil olevate üksuste kopeerimine tekstina skriptide kirjutamiseks</string>
     <string name="script_inspect_clip_label">Üksuse üksikasjad</string>
     <string name="summary_inspect_item_menu">Viimati fookuses olnud üksuse üksikasjade kuvamine skriptide ja makrode kirjutamiseks</string>
-    <string name="script_keys_sandfly_modifier">SandFlyi muuteklahv</string>
+    <string name="script_keys_sandfly_modifier">Access Tech Screen Readeri muuteklahv</string>
     <string name="script_keys_then"><xliff:g id="first">%1$s</xliff:g>, seejärel <xliff:g id="second">%2$s</xliff:g></string>
     <string name="script_commands_category">Käsud</string>
     <string name="script_commands_summary">Töötava skripti liigutused ja klahvid on Access Tech Screen Readeri omadest eespool. Access Tech Screen Readeri omade säilitamiseks lülitage vastav lüliti välja.</string>
@@ -117,7 +117,7 @@
     <string name="script_binding_restore">Taasta vaikeseaded</string>
     <string name="script_binding_restored">Vaikeseaded on taastatud</string>
     <string name="script_binding_perform">Tee liigutus või vajuta klahve</string>
-    <string name="script_binding_perform_summary">Järgmise liigutuse või SandFlyi muuteklahviga vajutatud klahvide määramine</string>
+    <string name="script_binding_perform_summary">Järgmise liigutuse või Access Tech Screen Readeri muuteklahviga vajutatud klahvide määramine</string>
     <string name="script_binding_perform_message">Tehke liigutus või vajutage klahve.</string>
     <string name="script_binding_assign_title">Kas määrata <xliff:g id="binding">%1$s</xliff:g> käsule <xliff:g id="command">%2$s</xliff:g>?</string>
     <string name="script_binding_assign">Määra</string>

@@ -8,6 +8,6 @@
     <string name="user_guide_gesture">Geste</string>
     <string name="user_guide_command">Commande</string>
     <string name="user_guide_keyboard_shortcut">Raccourci clavier</string>
-    <string name="user_guide_sandfly_key">Touche SandFly : <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
+    <string name="user_guide_sandfly_key">Touche Access Tech Screen Reader : <xliff:g id="key" example="Insert">%1$s</xliff:g></string>
     <string name="user_guide_unavailable">Impossible d\'ouvrir le guide de l\'utilisateur sur cet appareil.</string>
 </resources>
