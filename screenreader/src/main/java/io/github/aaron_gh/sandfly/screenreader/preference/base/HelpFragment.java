@@ -64,7 +64,15 @@ public class HelpFragment extends AdvancedSettingFragment {
       }
     }
     opensUrl(R.string.pref_version_history_key, R.string.version_history_url);
-    opensUrl(R.string.pref_privacy_policy_key, R.string.privacy_policy_url);
+    Preference privacyPolicy = findPreference(getString(R.string.pref_privacy_policy_key));
+    if (privacyPolicy != null) {
+      // The policy is in the app, so that it is read with no connection.
+      privacyPolicy.setOnPreferenceClickListener(
+          clicked -> {
+            PrivacyPolicy.show(requireActivity());
+            return true;
+          });
+    }
   }
 
   @Override

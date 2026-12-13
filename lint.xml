@@ -61,5 +61,7 @@
         <ignore regexp="title_licence_emoji_names" />
         <ignore regexp="title_licence_libkuraji" />
         <ignore regexp="licence_unavailable" />
+        <ignore regexp="privacy_policy_open_in_browser" />
+        <ignore regexp="privacy_policy_unavailable" />
     </issue>
 </lint>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Button in the privacy policy dialog that opens the published policy in a browser. [CHAR LIMIT=40] -->
+    <string name="privacy_policy_open_in_browser">Open in browser</string>
+    <!-- Shown in the privacy policy dialog when the text in the app cannot be read. [CHAR LIMIT=NONE] -->
+    <string name="privacy_policy_unavailable">The privacy policy could not be read. Open it in a browser instead.</string>
+</resources>
