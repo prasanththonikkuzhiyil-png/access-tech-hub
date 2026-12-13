@@ -46,7 +46,7 @@ The screen of a folder has:
 - **Delete folder**: deletes the folder, after you confirm. Its macros aren't deleted; they move out of the folder.
 - The macros in the folder.
 
-Folders are saved in item files, settings backups and Settings sync. A macro imported from a file without a folder stays in the folder of the macro it replaces. Uploads to the Access Tech Screen Reader directory don't include folders.
+Folders are saved in item files and settings backups. A macro imported from a file without a folder stays in the folder of the macro it replaces. Uploads to the Access Tech Screen Reader directory don't include folders.
 
 ### The macro screen {#macros-macro-screen}
 

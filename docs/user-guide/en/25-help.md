@@ -71,7 +71,7 @@ To report a problem soon after it happens, open **Send feedback** before you do 
 
 #### Report an AI response {#help-feedback-ai-response}
 
-The **Report AI response** command opens a new report with the last text that an AI model gave, such as an image or screen description, a live recognition result or the result of an agent task. Use it to report a response that is wrong or offensive. Access Tech Screen Reader keeps only the last response, until Access Tech Screen Reader stops. If there has been no AI response, Access Tech Screen Reader says so. Assign the command to a gesture or key in **Commands**. See [](#commands) and [](#descriptions).
+The **Report AI response** command opens a new report with the last text that an AI model gave, such as an image or screen description, or a live recognition result. Use it to report a response that is wrong or offensive. Access Tech Screen Reader keeps only the last response, until Access Tech Screen Reader stops. If there has been no AI response, Access Tech Screen Reader says so. Assign the command to a gesture or key in **Commands**. See [](#commands) and [](#descriptions).
 
 ### Version history and privacy policy {#help-version-history}
 

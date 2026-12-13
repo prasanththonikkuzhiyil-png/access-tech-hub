@@ -65,7 +65,7 @@ A script is identified by the `id` in its manifest. The first account to upload 
 
 Under **Uploads**, **Access Tech Screen Reader account** signs in, changes the name shown on uploads or signs out. **Your uploads** lists what you uploaded, with its downloads and rating; select one, then **Reviews** to read its reviews, or **Delete** to delete it from the directory. Installed copies stay installed. **Review notifications** lists the notifications of the account signed in; see [](#scripts-directory-reviews).
 
-Access Tech Screen Reader's developer can sign scripts in the directory, remove uploads and ban accounts from uploading. A banned account still works for Settings sync. A new version of a script is not signed until Access Tech Screen Reader's developer signs it. See [](#scripts-updates).
+Access Tech Screen Reader's developer can sign scripts in the directory, remove uploads and ban accounts from uploading. A new version of a script is not signed until Access Tech Screen Reader's developer signs it. See [](#scripts-updates).
 
 When Access Tech Screen Reader's developer deletes, restores, signs or unsigns your upload, you get an email at the address of your Access Tech Screen Reader account. **Your uploads** shows the reason for a deletion.
 
