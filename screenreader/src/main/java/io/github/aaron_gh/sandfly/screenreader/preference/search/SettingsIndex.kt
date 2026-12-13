@@ -34,6 +34,7 @@ import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceDataStore
 import androidx.preference.PreferenceGroup
 import androidx.preference.PreferenceManager
+import androidx.preference.PreferenceScreen
 import androidx.preference.TwoStatePreference
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService
@@ -245,7 +246,14 @@ object SettingsIndex {
           preferences.findPreference<TwoStatePreference>(key)?.isChecked == true
         }
       }
-      fun add(group: PreferenceGroup, path: List<String>) {
+      // The folder whose rows are read here, so that a row inside one is opened with the folder
+      // showing, and its title, which the folder screen shows in the app bar.
+      fun add(
+        group: PreferenceGroup,
+        path: List<String>,
+        rootKey: String? = null,
+        rootTitle: String? = null,
+      ) {
         for (i in 0 until group.preferenceCount) {
           val preference = group.getPreference(i)
           if (
@@ -256,16 +264,36 @@ object SettingsIndex {
           }
           val title = textOf(preference.title)
           if (preference is PreferenceCategory) {
-            add(preference, if (title == null) path else path + title)
+            add(preference, if (title == null) path else path + title, rootKey, rootTitle)
             continue
           }
           if (title == null || (!includeHidden && !preference.isSelectable)) {
             continue
           }
+          // A folder of this screen is a screen of its own: choosing it opens the folder, and
+          // choosing a row inside it opens the folder with the row focused.
+          val folder = preference is PreferenceScreen && preference.key != null
           entries +=
-            Entry(title, summaryOf(preference), path, screen.name, screen.args, preference.key, choicesOf(preference))
+            Entry(
+              title,
+              summaryOf(preference),
+              path,
+              screen.name,
+              argsIn(
+                screen.args,
+                if (folder) preference.key else rootKey,
+                if (folder) title else rootTitle,
+              ),
+              preference.key,
+              choicesOf(preference),
+            )
           if (preference is PreferenceGroup) {
-            add(preference, path + title)
+            add(
+              preference,
+              path + title,
+              if (folder) preference.key else rootKey,
+              if (folder) title else rootTitle,
+            )
           }
           val fragment = preference.fragment ?: continue
           if (!visited.add(fragment)) {
@@ -286,6 +314,19 @@ object SettingsIndex {
       }
     }
     return entries
+  }
+
+  /** The arguments of the screen [args], showing the folder [rootKey] when it is not null. */
+  private fun argsIn(args: Bundle, rootKey: String?, rootTitle: String?): Bundle {
+    if (rootKey == null) {
+      return args
+    }
+    return Bundle(args).apply {
+      putString(SandFlyBaseFragment.ARG_ROOT_KEY, rootKey)
+      if (rootTitle != null) {
+        putCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE, rootTitle)
+      }
+    }
   }
 
   /** The values of a list with their names, or null for other preferences. */

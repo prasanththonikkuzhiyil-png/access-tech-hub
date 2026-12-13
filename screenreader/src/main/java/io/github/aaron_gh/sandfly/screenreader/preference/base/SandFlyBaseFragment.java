@@ -22,7 +22,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.annotation.StringRes;
+import androidx.fragment.app.Fragment;
+import androidx.fragment.app.FragmentFactory;
 import androidx.preference.Preference;
+import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory;
@@ -34,8 +37,15 @@ import io.github.aaron_gh.sandfly.utils.preference.BasePreferencesFragment;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
 /** Panel holding a set of base fragment for preferences. */
-public abstract class SandFlyBaseFragment extends BasePreferencesFragment {
+public abstract class SandFlyBaseFragment extends BasePreferencesFragment
+    implements PreferenceFragmentCompat.OnPreferenceStartScreenCallback {
   private static final int INVALID_VALUE = -1;
+
+  /** Argument of a screen: the title the app bar shows for it, such as the name of its folder. */
+  public static final String ARG_SCREEN_TITLE = "settings_screen_title";
+
+  /** Argument of a screen: the key of the folder whose rows it shows, if it shows a folder. */
+  public static final String ARG_ROOT_KEY = PreferenceFragmentCompat.ARG_PREFERENCE_ROOT;
 
   private final int xmlResId;
 
@@ -79,6 +89,53 @@ public abstract class SandFlyBaseFragment extends BasePreferencesFragment {
       SandFlyPreferenceFilter sandFlyPreferenceFilter = new SandFlyPreferenceFilter(context);
       sandFlyPreferenceFilter.filterPreferences(getPreferenceScreen());
     }
+  }
+
+  /**
+   * Opens the rows of the folder [pref] as a screen of their own, in place of the screen that lists
+   * the folder. Back returns to the screen that listed it.
+   */
+  @Override
+  public boolean onPreferenceStartScreen(PreferenceFragmentCompat caller, PreferenceScreen pref) {
+    return showFolder(this, folderArgs(pref.getKey(), pref.getTitle(), null));
+  }
+
+  /** The arguments of a screen that shows the rows of the folder [key], titled [title]. */
+  public static Bundle folderArgs(
+      @Nullable String key, @Nullable CharSequence title, @Nullable String foundKey) {
+    Bundle args = new Bundle();
+    if (key != null) {
+      args.putString(ARG_ROOT_KEY, key);
+    }
+    if (title != null) {
+      args.putCharSequence(ARG_SCREEN_TITLE, title);
+    }
+    if (foundKey != null) {
+      args.putString(SettingsSearch.ARG_FOUND_KEY, foundKey);
+    }
+    return args;
+  }
+
+  /**
+   * Shows the screen that [args] describe, as a screen of the same kind in place of the screen of
+   * [caller]. Returns false when [args] name no folder.
+   */
+  public static boolean showFolder(PreferenceFragmentCompat caller, Bundle args) {
+    if (args.getString(ARG_ROOT_KEY) == null) {
+      return false;
+    }
+    FragmentFactory factory =
+        caller.requireActivity().getSupportFragmentManager().getFragmentFactory();
+    Fragment folder =
+        factory.instantiate(caller.requireContext().getClassLoader(), caller.getClass().getName());
+    folder.setArguments(args);
+    caller
+        .getParentFragmentManager()
+        .beginTransaction()
+        .replace(caller.getId(), folder)
+        .addToBackStack(/* name= */ null)
+        .commit();
+    return true;
   }
 
   /**

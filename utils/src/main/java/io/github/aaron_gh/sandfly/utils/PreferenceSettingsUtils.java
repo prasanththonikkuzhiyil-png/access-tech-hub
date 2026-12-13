@@ -130,6 +130,19 @@ public final class PreferenceSettingsUtils {
   }
 
   /**
+   * Inflates the given XML resource and shows the screen it holds under [rootKey], such as one
+   * folder of the settings, as the whole screen of [preferenceFragment].
+   */
+  public static void addPreferencesFromResource(
+      PreferenceFragmentCompat preferenceFragment,
+      @XmlRes int preferencesResId,
+      String rootKey) {
+    // Set preferences to use device-protected storage.
+    preferenceFragment.getPreferenceManager().setStorageDeviceProtected();
+    preferenceFragment.setPreferencesFromResource(preferencesResId, rootKey);
+  }
+
+  /**
    * Inflates the given XML resource and adds the preference hierarchy to the current preference
    * hierarchy. {@link PreferenceFragment#addPreferencesFromResource}
    */

@@ -65,5 +65,15 @@
         <ignore regexp="privacy_policy_unavailable" />
         <ignore regexp="summary_pref_volume_keys_speech_volume_while_speaking" />
         <ignore regexp="summary_pref_volume_change_silent_while_speaking" />
+        <!-- The twelve home page categories are new, so their titles are untranslated. -->
+        <ignore regexp="title_pref_category_speech_and_audio" />
+        <ignore regexp="title_pref_category_reading_and_verbosity" />
+        <ignore regexp="title_pref_category_navigation_and_gestures" />
+        <ignore regexp="title_pref_category_menus_and_controls" />
+        <ignore regexp="title_pref_category_keyboards_and_hardware_keys" />
+        <ignore regexp="title_pref_category_notifications_and_display" />
+        <ignore regexp="title_pref_category_ai_descriptions_and_translation" />
+        <ignore regexp="title_pref_category_automation_and_profiles" />
+        <ignore regexp="title_pref_category_system_backup_and_updates" />
     </issue>
 </lint>

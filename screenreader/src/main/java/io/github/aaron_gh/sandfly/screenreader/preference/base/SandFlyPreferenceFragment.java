@@ -17,6 +17,7 @@ package io.github.aaron_gh.sandfly.screenreader.preference.base;
 
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingUtils.GUP_SUPPORT_PORTAL_URL;
 
+import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -24,6 +25,8 @@ import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.Settings;
+import android.widget.Toast;
+import androidx.annotation.StringRes;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
@@ -53,6 +56,7 @@ import io.github.aaron_gh.sandfly.screenreader.training.TutorialInitiator;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingUtils;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.tv.TvTutorialInitiator;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.tv.VendorConfigReader;
+import io.github.aaron_gh.sandfly.screenreader.userguide.UserGuideActivity;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference;
 import io.github.aaron_gh.sandfly.utils.FeatureSupport;
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
@@ -68,6 +72,10 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
   /** The item that opens the Accessibility screen of the Android settings. */
   public static final String KEY_ANDROID_ACCESSIBILITY_SETTINGS =
       "pref_android_accessibility_settings";
+  /** The user guide, which the Help and feedback category of the home page holds. */
+  private static final String KEY_USER_GUIDE = "pref_user_guide";
+  /** Keyboard practice, which the Help and feedback category of the home page holds. */
+  private static final String KEY_PRACTICE = "pref_key_practice_help";
 
   private Context context;
   private SharedPreferences prefs;
@@ -81,7 +89,17 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
 
   @Override
   public CharSequence getTitle() {
-    return getText(R.string.sandfly_settings_title);
+    // A folder of the home page says its own name in the app bar, not the name of the settings.
+    Bundle args = getArguments();
+    CharSequence folderTitle =
+        args == null ? null : args.getCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE);
+    return folderTitle != null ? folderTitle : getText(R.string.sandfly_settings_title);
+  }
+
+  /** Whether this screen shows the rows of one folder of the home page. */
+  private boolean isFolderScreen() {
+    Bundle args = getArguments();
+    return args != null && args.getString(SandFlyBaseFragment.ARG_ROOT_KEY) != null;
   }
 
   /**
@@ -149,11 +167,76 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
       }
     }
     addSandflyAi();
+
+    // The Help and feedback screen is gone: its rows are on the home page now, so the home page
+    // sets up what that screen used to set up.
+    AdvancedSettingFragment.setUpHelp(this);
+    setUpHelpAndFeedback();
+  }
+
+  /**
+   * The rows of the Help and feedback category that need code behind them: the user guide,
+   * keyboard practice, the version history and the privacy policy.
+   */
+  private void setUpHelpAndFeedback() {
+    Preference userGuide = findPreference(KEY_USER_GUIDE);
+    if (userGuide != null) {
+      if (UserGuideActivity.isAvailable()) {
+        userGuide.setIntent(UserGuideActivity.intent(requireContext()));
+      } else {
+        userGuide.setVisible(false);
+      }
+    }
+    Preference keyPractice = findPreference(KEY_PRACTICE);
+    if (keyPractice != null) {
+      if (FormFactorUtils.isAndroidWear()) {
+        keyPractice.setVisible(false);
+      } else {
+        keyPractice.setOnPreferenceClickListener(
+            clicked -> {
+              SandFlyKeyboardShortcutPreferenceFragment.startKeyPractice();
+              return true;
+            });
+      }
+    }
+    opensUrl(R.string.pref_version_history_key, R.string.version_history_url);
+    Preference privacyPolicy = findPreference(getString(R.string.pref_privacy_policy_key));
+    if (privacyPolicy != null) {
+      // The policy is in the app, so that it is read with no connection.
+      privacyPolicy.setOnPreferenceClickListener(
+          clicked -> {
+            PrivacyPolicy.show(requireActivity());
+            return true;
+          });
+    }
+  }
+
+  /** Makes the preference with the key {@code keyRes} open the address {@code urlRes}. */
+  private void opensUrl(@StringRes int keyRes, @StringRes int urlRes) {
+    Preference preference = findPreference(getString(keyRes));
+    if (preference == null) {
+      return;
+    }
+    preference.setOnPreferenceClickListener(
+        clicked -> {
+          String url = getString(urlRes);
+          try {
+            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
+          } catch (ActivityNotFoundException e) {
+            // Watches often have no browser: show the address to open elsewhere.
+            Toast.makeText(getContext(), url, Toast.LENGTH_LONG).show();
+          }
+          return true;
+        });
   }
 
   /** Finds settings and commands on every settings screen. */
   @Override
   protected LiveSearch createLiveSearch() {
+    if (isFolderScreen()) {
+      // The search field stays on the home page, where it searches every folder.
+      return null;
+    }
     SettingsSearch.SettingsFinder finder = new SettingsSearch.SettingsFinder(this);
     LiveSearch search =
         new LiveSearch(
@@ -191,8 +274,15 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
     if (features == null) {
       return;
     }
-    PreferenceScreen screen = getPreferenceScreen();
     Preference aiServices = findPreference(getString(R.string.pref_ai_services_screen_key));
+    // The rows go beside AI services, in the folder that holds it, or on this screen.
+    PreferenceGroup screen =
+        aiServices != null && aiServices.getParent() != null
+            ? aiServices.getParent()
+            : getPreferenceScreen();
+    if (screen == null) {
+      return;
+    }
     int order = aiServices != null ? aiServices.getOrder() + 1 : Preference.DEFAULT_ORDER;
     for (int i = 0; i < screen.getPreferenceCount(); i++) {
       Preference preference = screen.getPreference(i);
@@ -234,6 +324,12 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
     super.onResume();
     updateSurveyOption();
     updateTtsOverlay();
+
+    // Keyboard practice runs in SandFly, so it can only turn on while SandFly is on.
+    Preference keyPractice = findPreference(KEY_PRACTICE);
+    if (keyPractice != null) {
+      keyPractice.setEnabled(SandFlyService.isServiceActive());
+    }
 
     // Disable watermark when user enters TalkBack settings.
     disableSandFlyExitWatermark();

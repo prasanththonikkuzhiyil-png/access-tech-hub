@@ -76,7 +76,12 @@ public abstract class BasePreferencesFragment extends PreferenceFragmentCompat {
 
   @Override
   public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
-    PreferenceSettingsUtils.addPreferencesFromResource(this, getXmlResId());
+    if (rootKey == null) {
+      PreferenceSettingsUtils.addPreferencesFromResource(this, getXmlResId());
+    } else {
+      // A folder of the screen: the fragment shows the rows inside it.
+      PreferenceSettingsUtils.addPreferencesFromResource(this, getXmlResId(), rootKey);
+    }
   }
 
   @Override

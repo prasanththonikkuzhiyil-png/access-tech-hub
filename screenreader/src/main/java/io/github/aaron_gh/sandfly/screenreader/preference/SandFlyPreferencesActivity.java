@@ -28,6 +28,7 @@ import androidx.lifecycle.ViewModel;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
+import androidx.preference.PreferenceScreen;
 import io.github.aaron_gh.sandfly.screenreader.HatsSurveyRequester;
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService;
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyPreferenceFragment;
@@ -50,6 +51,7 @@ import org.checkerframework.checker.nullness.qual.Nullable;
  */
 public class SandFlyPreferencesActivity extends PreferencesActivity
     implements PreferenceFragmentCompat.OnPreferenceStartFragmentCallback,
+        PreferenceFragmentCompat.OnPreferenceStartScreenCallback,
         FragmentOnAttachListener,
         FragmentManager.OnBackStackChangedListener {
 
@@ -131,6 +133,17 @@ public class SandFlyPreferencesActivity extends PreferencesActivity
   @Override
   public void onBackStackChanged() {
     backNoted = false;
+  }
+
+  /**
+   * Opens the rows of a folder of the home page as a screen of their own. The screen that lists the
+   * folder handles the click itself; this answers the framework when it asks the activity instead.
+   */
+  @Override
+  public boolean onPreferenceStartScreen(
+      PreferenceFragmentCompat caller, PreferenceScreen pref) {
+    return SandFlyBaseFragment.showFolder(
+        caller, SandFlyBaseFragment.folderArgs(pref.getKey(), pref.getTitle(), null));
   }
 
   @Override

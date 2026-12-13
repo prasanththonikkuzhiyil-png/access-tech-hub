@@ -32,6 +32,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 import io.github.aaron_gh.sandfly.screenreader.preference.SandFlyPreferencesActivity.SandFlySubSettings
+import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
 import io.github.aaron_gh.sandfly.utils.preference.BasePreferencesActivity.FRAGMENT_ARGS
 import io.github.aaron_gh.sandfly.utils.preference.BasePreferencesActivity.FRAGMENT_NAME
 import java.text.Normalizer
@@ -307,10 +308,25 @@ object SettingsSearch {
    * screen is focused in its list, after [search] is cleared to show the list.
    */
   private fun open(fragment: PreferenceFragmentCompat, entry: SettingsIndex.Entry, search: LiveSearch?) {
-    if (entry.screen == fragment.javaClass.name && entry.args.isEmpty && entry.key != null) {
-      search?.clear()
-      show(fragment, entry.key)
-      return
+    if (entry.screen == fragment.javaClass.name) {
+      val rootKey = entry.args.getString(SandFlyBaseFragment.ARG_ROOT_KEY)
+      if (rootKey != null) {
+        // A row inside a folder of this screen: open the folder, with the row focused in it.
+        val args =
+          SandFlyBaseFragment.folderArgs(
+            rootKey,
+            entry.args.getCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE),
+            entry.key,
+          )
+        search?.clear()
+        SandFlyBaseFragment.showFolder(fragment, args)
+        return
+      }
+      if (entry.args.isEmpty && entry.key != null) {
+        search?.clear()
+        show(fragment, entry.key)
+        return
+      }
     }
     val args = Bundle(entry.args)
     entry.key?.let { args.putString(ARG_FOUND_KEY, it) }

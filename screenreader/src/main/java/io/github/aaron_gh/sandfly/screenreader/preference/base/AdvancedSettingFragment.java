@@ -73,37 +73,43 @@ public class AdvancedSettingFragment extends SandFlyBaseFragment {
     }
     Distribution.setUpPreferences(this);
     SettingsBackup.setUpPreferences(this);
-    setUpHelp();
+    setUpHelp(this);
   }
 
-  /** The tutorial, or on a TV its help screen, and gesture practice. */
-  private void setUpHelp() {
-    Preference tutorial = findPreference(getString(R.string.pref_tutorial_and_help_key));
+  /**
+   * Sets up the tutorial, or on a TV its help screen, gesture practice and the gesture trainer,
+   * on whichever screen has them. They are on the home page now, so the home page calls this too.
+   */
+  static void setUpHelp(SandFlyBaseFragment fragment) {
+    Preference tutorial =
+        fragment.findPreference(fragment.getString(R.string.pref_tutorial_and_help_key));
     if (tutorial != null) {
       if (FormFactorUtils.isAndroidTv()) {
         tutorial.setTitle(
-            TvTutorialInitiator.shouldShowTraining(VendorConfigReader.retrieveConfig(getContext()))
+            TvTutorialInitiator.shouldShowTraining(
+                    VendorConfigReader.retrieveConfig(fragment.getContext()))
                 ? R.string.title_pref_category_tutorial
                 : R.string.title_pref_category_help_no_tutorial);
         tutorial.setFragment(TutorialAndHelpFragment.class.getName());
       } else {
-        tutorial.setIntent(TutorialInitiator.createTutorialIntent(getActivity()));
+        tutorial.setIntent(TutorialInitiator.createTutorialIntent(fragment.getActivity()));
       }
     }
-    Preference practice = findPreference("pref_practice_gestures_help");
+    Preference practice = fragment.findPreference("pref_practice_gestures_help");
     if (practice != null) {
       if (FormFactorUtils.isAndroidWear() || FormFactorUtils.isAndroidTv()) {
         practice.setVisible(false);
       } else {
-        practice.setIntent(TutorialInitiator.createPracticeGesturesIntent(getContext()));
+        practice.setIntent(TutorialInitiator.createPracticeGesturesIntent(fragment.getContext()));
       }
     }
-    Preference trainer = findPreference(getString(R.string.pref_gesture_trainer_entry_point_key));
+    Preference trainer =
+        fragment.findPreference(fragment.getString(R.string.pref_gesture_trainer_entry_point_key));
     if (trainer != null) {
       if (FormFactorUtils.isAndroidWear() || FormFactorUtils.isAndroidTv()) {
         trainer.setVisible(false);
       } else {
-        trainer.setIntent(GestureTrainerActivity.intent(getContext()));
+        trainer.setIntent(GestureTrainerActivity.intent(fragment.getContext()));
       }
     }
   }
