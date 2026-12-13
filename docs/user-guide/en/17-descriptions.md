@@ -25,10 +25,10 @@ The first time you run **Describe screen**, Access Tech Screen Reader shows the 
 
 - **Detailed image descriptions** (off by default): **Describe image** sends the focused image to the AI service for descriptions, or to the on-device model, for a full description.
 - **AI service for descriptions**: the AI service and model that describe images and screens, answer questions about them and describe the camera view in Live recognition. See [](#descriptions-service-per-use).
-- **Automatic descriptions for text in images**: Access Tech Screen Reader reads the text in an image when focus moves to it. Choose **All images**, **Unlabelled images only** (the default) or **Don't describe images**. Text is recognized on the phone.
+- **Automatic descriptions for text in images**: Access Tech Screen Reader reads the text in an image when focus moves to it. Choose **All images**, **Unlabeled images only** (the default) or **Don't describe images**. Text is recognized on the phone.
 - **Text recognition models**: downloads and deletes the text recognition models for languages written in Cyrillic, Arabic, Hebrew, Greek, Thai and other scripts. See [](#descriptions-text-models). Not on watches.
 - **Live recognition**: opens the Live recognition screen. See [](#descriptions-live-recognition). Only on devices with a camera.
-- **Take picture and describe** > **Framing guidance** (off by default) and **Turn on the torch when dark** (off by default): see [](#descriptions-take-picture-framing). Only on devices with a camera.
+- **Take picture and describe** > **Framing guidance** (off by default) and **Flashlight when dark** (off by default): see [](#descriptions-take-picture-framing). Only on devices with a camera.
 
 ### Text recognition models {#descriptions-text-models}
 
@@ -160,7 +160,7 @@ The **Framing guidance** check box, under the button on the Take picture and des
 
 The guidance uses the text that text recognition finds on the phone, a few frames each second; nothing is sent until the picture is described. It can't see the edges of a page, or text that is entirely out of view. When text recognition isn't available, Access Tech Screen Reader says "Hold the phone steady" and takes the picture as without guidance.
 
-**Turn on the torch when dark** works with **Framing guidance** on: when the light sensor reads less than 10 lux, Access Tech Screen Reader turns on the torch. The torch turns off when the picture is taken or the screen is left.
+**Flashlight when dark** works with **Framing guidance** on: when the light sensor reads less than 10 lux, Access Tech Screen Reader turns on the torch. The torch turns off when the picture is taken or the screen is left.
 
 ### AI services {#descriptions-ai-services}
 
@@ -310,7 +310,7 @@ Results are read with the Access Tech Screen Reader voice, also while other audi
 The Live recognition screen has two check boxes for the torch of the rear camera. They are only on devices with a camera flash.
 
 - **Torch**: turns the torch on or off while the camera is on. It can't be checked while the camera is off. The torch stays as set until the camera turns off, or until **Light level** or **Light level tone** is turned on.
-- **Turn on the torch when dark** (off by default): while the camera is on, Access Tech Screen Reader turns on the torch when the light sensor reads less than 10 lux, and turns it off when the reading reaches 50 lux. Access Tech Screen Reader says "Torch, on" or "Torch, off" when it does. Choosing **Torch** by hand stops this until the camera turns off. The torch doesn't turn on by itself while **Light level** or **Light level tone** is on, as the light of the torch changes what they measure, and turning on one of them turns the torch off.
+- **Flashlight when dark** (off by default): while the camera is on, Access Tech Screen Reader turns on the torch when the light sensor reads less than 10 lux, and turns it off when the reading reaches 50 lux. Access Tech Screen Reader says "Torch, on" or "Torch, off" when it does. Choosing **Torch** by hand stops this until the camera turns off. The torch doesn't turn on by itself while **Light level** or **Light level tone** is on, as the light of the torch changes what they measure, and turning on one of them turns the torch off.
 
 The torch turns off with the camera: when the screen is left, the phone is locked, Access Tech Screen Reader is paused or stops, or every mode that uses the camera is turned off.
 

@@ -461,7 +461,7 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
 
   /**
    * Shows the defaults that the settings of Keymap behavior take now, which Defaults for all keymaps
-   * changes, and whether arrow key navigation is on, which Keys without the SandFly key changes
+   * changes, and whether arrow key navigation is on, which Shortcuts without modifier key changes
    * where it wasn't turned on or off.
    */
   private void refreshKeymapBehavior() {
@@ -738,7 +738,7 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
   }
 
   /**
-   * Adds Choose SandFly key for the keymap in use, after Choose a keymap: each keymap has its own,
+   * Adds the screen reader modifier key for the keymap in use, after Choose a keymap: each keymap has its own,
    * offering the keys that keep all of its shortcuts, and a custom keymap any key.
    */
   private void addSandFlyKeyPreference() {

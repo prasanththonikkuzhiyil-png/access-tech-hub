@@ -51,10 +51,10 @@ Access Tech Screen Reader announces the keymap that is now active. Each keymap k
 #### Choose the Access Tech Screen Reader key {#keyboards-choose-sandfly-key}
 
 1. In Access Tech Screen Reader settings, open **Keyboard shortcuts**.
-2. Select **Choose Access Tech Screen Reader key**.
+2. Select **Screen reader modifier key**.
 3. Choose a key.
 
-**Choose Access Tech Screen Reader key** sets the Access Tech Screen Reader key of the keymap in use. It lists only the keys that keep every default shortcut of the keymap; a keymap that you make offers every Access Tech Screen Reader key. Each default shortcut keeps its keys, with the new Access Tech Screen Reader key in place of the old one. Shortcuts that you changed are kept separately for each Access Tech Screen Reader key of a keymap.
+**Screen reader modifier key** sets the Access Tech Screen Reader key of the keymap in use. It lists only the keys that keep every default shortcut of the keymap; a keymap that you make offers every Access Tech Screen Reader key. Each default shortcut keeps its keys, with the new Access Tech Screen Reader key in place of the old one. Shortcuts that you changed are kept separately for each Access Tech Screen Reader key of a keymap.
 
 #### Custom keymaps {#keyboards-custom-keymaps}
 
@@ -67,7 +67,7 @@ To make a keymap:
 3. Enter a name, or leave the field empty to use the name shown, such as "Copy of NVDA keymap".
 4. Select **OK**.
 
-The new keymap is then in use. In a keymap copied from the Access Tech Screen Reader or VoiceOver keymap, **Keys without the Access Tech Screen Reader key** is **Outside text fields being edited**: shortcuts without the Access Tech Screen Reader key work anywhere except in a text field being edited, where the keys go to the text field, and such shortcuts with Ctrl or Alt work in text fields too. Modifier keys pressed on their own go to the app, except Ctrl; see [](#keyboards-ctrl-in-apps).
+The new keymap is then in use. In a keymap copied from the Access Tech Screen Reader or VoiceOver keymap, **Shortcuts without modifier key** is **Outside text fields being edited**: shortcuts without the Access Tech Screen Reader key work anywhere except in a text field being edited, where the keys go to the text field, and such shortcuts with Ctrl or Alt work in text fields too. Modifier keys pressed on their own go to the app, except Ctrl; see [](#keyboards-ctrl-in-apps).
 
 While a keymap that you made is in use, **Keyboard shortcuts** also has:
 
@@ -92,7 +92,7 @@ These aren't available on watches. For uploads and installs, see [](#profiles-it
 **Keyboard shortcuts** in Access Tech Screen Reader settings has:
 
 - **Search**: a field that stays at the top while the list scrolls. As you type, it lists the commands and arrow keys that have each word you typed in their names or their keys, in place of the screen's list, and Access Tech Screen Reader says how many it found. Choosing one opens its shortcut. Clear the field to see the screen's list again. See [](#getting-started-search).
-- **Keymap**: **Choose a keymap**, **Choose Access Tech Screen Reader key**, **Reset the keymap**, **View system keyboard shortcuts**, **New keymap**, **Export to file**, **Upload to the Access Tech Screen Reader directory**, **Access Tech Screen Reader directory**, **Import from file**, and for keymaps that you made, **Rename keymap** and **Delete keymap**. **View system keyboard shortcuts** opens the list of the keyboard shortcuts of Android and the app in use.
+- **Keymap**: **Choose a keymap**, **Screen reader modifier key**, **Reset the keymap**, **View system keyboard shortcuts**, **New keymap**, **Export to file**, **Upload to the Access Tech Screen Reader directory**, **Access Tech Screen Reader directory**, **Import from file**, and for keymaps that you made, **Rename keymap** and **Delete keymap**. **View system keyboard shortcuts** opens the list of the keyboard shortcuts of Android and the app in use.
 - **Keyboard shortcuts in apps**: shortcuts that run other commands in one app. See [](#keyboards-app-shortcuts).
 - **Ctrl in apps**: the apps that get Ctrl. See [](#keyboards-ctrl-in-apps).
 - **Keyboard input to apps**: the apps that ask to take keys. See [](#keyboards-apps-take-keys).
@@ -111,7 +111,7 @@ You can also see and change the keyboard shortcut of a command on its screen in 
 Every keymap, built-in or one that you make, has the same settings in **Keyboard shortcuts** > **Keymap behavior**. They apply to the keymap in use:
 
 - **Start editing text fields**: when a text field that you reach with the keyboard takes typed text and the arrow keys. See [](#keyboards-text-field-editing).
-- **Keys without the Access Tech Screen Reader key**: where shortcuts pressed without the Access Tech Screen Reader key work.
+- **Shortcuts without modifier key**: where shortcuts pressed without the Access Tech Screen Reader key work.
   - **Only in browse mode**: as in the Access Tech Screen Reader and VoiceOver keymaps.
   - **Outside text fields being edited**: anywhere except in a text field being edited. Shortcuts with Ctrl or Alt work in text fields too. As in keymaps copied from the Access Tech Screen Reader and VoiceOver keymaps.
   - **Desktop navigation**: as in the NVDA, JAWS and Orca keymaps. See [](#keyboards-desktop).
@@ -122,7 +122,7 @@ Every keymap, built-in or one that you make, has the same settings in **Keyboard
 
 Each setting of a keymap is **Default** until you choose a value. **Default** takes the value chosen in **Defaults for all keymaps**. Where that is **Each keymap's default**, each keymap keeps the value it has without changes, shown after **Default**, such as "Default (On reaching)". For example, to make text fields start editing on activation in every keymap, set **Defaults for all keymaps** > **Start editing text fields** to **On activation**. A keymap whose own value you chose keeps it.
 
-In every keymap, a shortcut can be any keys, with or without the Access Tech Screen Reader key. **Keys without the Access Tech Screen Reader key** sets where shortcuts without the Access Tech Screen Reader key work.
+In every keymap, a shortcut can be any keys, with or without the Access Tech Screen Reader key. **Shortcuts without modifier key** sets where shortcuts without the Access Tech Screen Reader key work.
 
 #### Start editing text fields {#keyboards-text-field-editing}
 
@@ -173,7 +173,7 @@ Select **Only while editing** in the shortcut dialog for a shortcut that works o
 
 #### Shortcuts that work only in browse mode {#keyboards-in-browse-mode}
 
-In keymaps where **Keymap behavior** > **Keys without the Access Tech Screen Reader key** isn't **Only in browse mode**, select **Only in browse mode** in the shortcut dialog for a shortcut that works only in browse mode. Such a shortcut is a key pressed without the Access Tech Screen Reader key, once or held down. In browse mode, it comes before a shortcut of the same keys without **Only in browse mode**, which the Access Tech Screen Reader key with the keys then runs. Outside browse mode, the keys work as they would without the shortcut. The shortcut is shown with "in browse mode" after its keys, such as "B in browse mode" or "B held in browse mode".
+In keymaps where **Keymap behavior** > **Shortcuts without modifier key** isn't **Only in browse mode**, select **Only in browse mode** in the shortcut dialog for a shortcut that works only in browse mode. Such a shortcut is a key pressed without the Access Tech Screen Reader key, once or held down. In browse mode, it comes before a shortcut of the same keys without **Only in browse mode**, which the Access Tech Screen Reader key with the keys then runs. Outside browse mode, the keys work as they would without the shortcut. The shortcut is shown with "in browse mode" after its keys, such as "B in browse mode" or "B held in browse mode".
 
 #### Double presses and held keys {#keyboards-presses}
 
@@ -279,7 +279,7 @@ While arrow key navigation is on, the arrow keys run commands without the Access
 
 Down Arrow + Right Arrow, Down Arrow + Left Arrow, Ctrl + Left Arrow and Ctrl + Right Arrow have no command by default.
 
-To turn arrow key navigation on or off, press Left Arrow and Right Arrow together, or turn on or off **Keyboard shortcuts** > **Arrow key navigation** > **Arrow key navigation**. **Turn arrow key navigation on or off** is also a command that you can assign to a gesture. Arrow key navigation is off by default, except where **Keymap behavior** > **Keys without the Access Tech Screen Reader key** is **Keyboard phone keys**, as in the keyboard phone keymaps, where it is on for the arrow keys that a trackpad sends, such as the trackpad of the Zinwa Q25.
+To turn arrow key navigation on or off, press Left Arrow and Right Arrow together, or turn on or off **Keyboard shortcuts** > **Arrow key navigation** > **Arrow key navigation**. **Turn arrow key navigation on or off** is also a command that you can assign to a gesture. Arrow key navigation is off by default, except where **Keymap behavior** > **Shortcuts without modifier key** is **Keyboard phone keys**, as in the keyboard phone keymaps, where it is on for the arrow keys that a trackpad sends, such as the trackpad of the Zinwa Q25.
 
 To change the command of an arrow key:
 
@@ -295,7 +295,7 @@ Each keymap has its own arrow key commands and its own switch. In keymaps whose 
 
 ### Desktop navigation {#keyboards-desktop}
 
-In the NVDA, JAWS and Orca keymaps, in keymaps copied from them, and in keymaps whose **Keymap behavior** > **Keys without the Access Tech Screen Reader key** is **Desktop navigation**:
+In the NVDA, JAWS and Orca keymaps, in keymaps copied from them, and in keymaps whose **Keymap behavior** > **Shortcuts without modifier key** is **Desktop navigation**:
 
 - Down Arrow and Up Arrow move to the next and previous item. Left Arrow and Right Arrow move by character, and Ctrl with them by word. Ctrl + Home and Ctrl + End move to the first and last item. These shortcuts are the defaults of the NVDA, JAWS and Orca keymaps.
 - Tab and Shift + Tab go to the next or previous item that can take input focus. In web content, they start from Access Tech Screen Reader focus when it differs from input focus. When both are on the same web item, the page handles Tab and Shift + Tab in its own tab order. With **Start editing text fields** set to **On activation**, you can read past a text field and press Enter to edit it. See [](#keyboards-text-field-editing).
@@ -402,7 +402,7 @@ Keyboard phones are phones with a built-in keyboard that has letters, Shift, Alt
 - **Keyboard phone single-key keymap**: single keys run commands, such as Space for the next item and Shift + Space for the previous item, H for the next heading, and J, L, I and K for reading controls. Single keys work outside text fields being edited. The Access Tech Screen Reader key with any of these keys does the same anywhere, text fields too, so Access Tech Screen Reader key + Space moves out of a text field. Shift + Z locks or unlocks touch. The Access Tech Screen Reader key pressed twice turns browse mode on or off. In browse mode, letters move by element as in the Access Tech Screen Reader keymap, such as B to the next button and K to the next link, and the Access Tech Screen Reader key with a letter runs its shortcut outside browse mode, such as Access Tech Screen Reader key + T for the top of the screen. See [](#keyboards-browse-mode).
 - **Keyboard phone one-handed keymap**: for using the phone with one hand. Every shortcut is one key: pressed, pressed twice or held down for half a second, never two keys together. The keys are those of the keyboard phone single-key keymap, and a key held down does what Shift with the key does there, such as H for the next heading and H held for the previous heading, Del for Back and Del held for Home, and Enter held for a long press. Space moves to the next item. The Access Tech Screen Reader key pressed twice moves to the previous item anywhere, text fields too, so it moves out of a text field. With Alt as the Access Tech Screen Reader key, Space held moves to the previous item instead. The Access Tech Screen Reader key held turns browse mode on or off. Z held locks or unlocks touch. Only **Turn Access Tech Screen Reader keyboard input on or off**, Access Tech Screen Reader key + P, and the Access Tech Screen Reader keyboard commands in text fields need two keys. Single keys and keys held work outside text fields being edited.
 
-In all four keymaps, and in other keymaps whose **Keymap behavior** > **Keys without the Access Tech Screen Reader key** is **Keyboard phone keys**:
+In all four keymaps, and in other keymaps whose **Keymap behavior** > **Shortcuts without modifier key** is **Keyboard phone keys**:
 
 - Enter, pressed after Access Tech Screen Reader focus moved to an item, activates that item. After you type, Enter goes to the app, so that it sends a message. Where Access Tech Screen Reader focus is on the text field being edited, Enter goes to the app. On a text field that Access Tech Screen Reader focus moved to, Enter activates the field, even where it has input focus.
 - The commands that need browse mode in other keymaps work without it.
@@ -435,7 +435,7 @@ With Sym as the Access Tech Screen Reader key, the symbol layer of the keyboard 
 - **Access Tech Screen Reader keyboard**: opens the list of keyboards in Android settings, where you turn on the Access Tech Screen Reader keyboard. See [](#keyboards-sandfly-keyboard).
 - **Held keys type**: what a key held down types with the Access Tech Screen Reader keyboard.
 - **Double-press characters**: what a key pressed twice types with the Access Tech Screen Reader keyboard. See [](#keyboards-double-press).
-- **Double space types a period**: with the Access Tech Screen Reader keyboard, Space pressed twice after a word types a period and a space. Off by default.
+- **Double-space inserts a period**: with the Access Tech Screen Reader keyboard, Space pressed twice after a word types a period and a space. Off by default.
 - **Braille input**, **Braille key presses** and **Braille keys**: with the Access Tech Screen Reader keyboard, six keys type braille cells. **Braille input** is off by default. See [](#keyboards-braille-input).
 - **UEB contractions** and **Abbreviations**: with the Access Tech Screen Reader keyboard, Space or Enter after an abbreviation types the text it stands for, such as today for td. **UEB contractions** is off by default. See [](#keyboards-abbreviations).
 - **Auto-correct**, **Word suggestions**, **Next word suggestions**, **Speak suggestion**, **Enter types the spoken suggestion**, **Word list language** and **Delete learned words**: corrections and suggestions for the word being typed with the Access Tech Screen Reader keyboard, and the words likely to come next. **Auto-correct**, **Word suggestions** and **Next word suggestions** are off by default. See [](#keyboards-word-suggestions).
@@ -486,7 +486,7 @@ The key types its own character first; when Android starts to repeat it, the Acc
 
 The first press types the character of the key. A second press of the same key within 350 milliseconds, with no other key or cursor move between, puts the double-press characters in its place. After a capital, such as with Shift, the double press types the capital, such as Ğ. Keys not in the list type as usual.
 
-With **Double space types a period** on, Space pressed twice after a letter or digit puts a period and a space in place of the first space.
+With **Double-space inserts a period** on, Space pressed twice after a letter or digit puts a period and a space in place of the first space.
 
 Double presses don't apply in password fields.
 

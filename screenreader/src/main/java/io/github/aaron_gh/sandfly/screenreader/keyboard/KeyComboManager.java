@@ -2463,7 +2463,7 @@ public class KeyComboManager
         return false;
       }
     }
-    // Keys without the SandFly key in keymaps whose shortcuts without it work outside browse mode.
+    // Shortcuts without modifier key in keymaps whose shortcuts without it work outside browse mode.
     if (hasModifier
         && !pressedTriggerModifier
         && !startedSequenceKeyCombo
@@ -2479,7 +2479,7 @@ public class KeyComboManager
               && otherModifiers == KeyComboModel.NO_MODIFIER
               && event.getRepeatCount() == 0;
       // In a text field being edited, they are the text field's, except shortcuts with Ctrl or Alt
-      // where Keys without the SandFly key is Outside text fields being edited, such as Ctrl +
+      // where Shortcuts without modifier key is Outside text fields being edited, such as Ctrl +
       // Enter for Submit text, which aren't typing. Desktop navigation leaves text fields being
       // edited alone, as NVDA, JAWS and Orca do (Ctrl + Home moves the cursor). Only keys that are
       // shortcuts wait for the focus lookups, which ask the app, so typing doesn't.

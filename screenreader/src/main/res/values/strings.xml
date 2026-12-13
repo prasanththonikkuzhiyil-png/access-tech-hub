@@ -1693,8 +1693,8 @@
     <string name="keycombo_menu_reset_keymap">Reset the keymap</string>
     <!-- View system keyboard shortcuts [CHAR LIMIT=60] -->
     <string name="keycombo_menu_view_system_keyboard_shortcuts">View system keyboard shortcuts</string>
-    <!-- Setting that chooses the SandFly key, the key keyboard shortcuts are pressed with. [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_choose_trigger_modifier">Choose Access Tech Screen Reader key</string>
+    <!-- Setting that chooses the screen reader modifier key, the key keyboard shortcuts are pressed with. [CHAR LIMIT=40] -->
+    <string name="keycombo_menu_choose_trigger_modifier">Screen reader modifier key</string>
     <!-- Announce that modifier key is changed -->
     <string name="keycombo_menu_announce_new_trigger_modifier">Access Tech Screen Reader key has been changed to <xliff:g id="new_trigger_modifier" example="Insert">%1$s</xliff:g>.</string>
     <!-- Announce active keymap -->
@@ -1929,13 +1929,13 @@
     <string name="text_field_editing_on_tab_or_activation">On Tab or activation</string>
     <!-- Value of Start editing text fields: only activating a text field, such as with Enter, starts editing it. [CHAR LIMIT=40] -->
     <string name="text_field_editing_on_activation">On activation</string>
-    <!-- Setting of a keymap: where shortcuts pressed without the SandFly key work. [CHAR LIMIT=40] -->
-    <string name="title_pref_keys_without_sandfly_key">Keys without the Access Tech Screen Reader key</string>
-    <!-- Value of Keys without the SandFly key: such shortcuts work anywhere except in a text field being edited. [CHAR LIMIT=40] -->
+    <!-- Setting of a keymap: where shortcuts pressed without the modifier key work. [CHAR LIMIT=40] -->
+    <string name="title_pref_keys_without_sandfly_key">Shortcuts without modifier key</string>
+    <!-- Value of Shortcuts without modifier key: such shortcuts work anywhere except in a text field being edited. [CHAR LIMIT=40] -->
     <string name="keys_without_sandfly_key_outside_editing">Outside text fields being edited</string>
-    <!-- Value of Keys without the SandFly key: the arrow keys, Tab and Enter work as in NVDA, JAWS and Orca. [CHAR LIMIT=40] -->
+    <!-- Value of Shortcuts without modifier key: the arrow keys, Tab and Enter work as in NVDA, JAWS and Orca. [CHAR LIMIT=40] -->
     <string name="keys_without_sandfly_key_desktop">Desktop navigation</string>
-    <!-- Value of Keys without the SandFly key: as in the keymaps for phones with a built-in keyboard. [CHAR LIMIT=40] -->
+    <!-- Value of Shortcuts without modifier key: as in the keymaps for phones with a built-in keyboard. [CHAR LIMIT=40] -->
     <string name="keys_without_sandfly_key_keyboard_phone">Keyboard phone keys</string>
     <!-- Setting of a keymap: whether SandFly key + R or O starts a shortcut of two keys one after the other. [CHAR LIMIT=40] -->
     <string name="title_pref_key_sequences">Shortcuts of two keys in a row</string>
@@ -5218,7 +5218,7 @@
     <!-- Typing > Physical keyboard: screen listing keys and the characters that pressing the key twice types with the SandFly keyboard, in place of the character the first press typed. -->
     <string name="title_pref_sandfly_keyboard_double_press">Double-press characters</string>
     <!-- Typing > Physical keyboard: with the SandFly keyboard, Space pressed twice after a word types a period and a space. -->
-    <string name="title_pref_sandfly_keyboard_double_space_period">Double space inserts a period</string>
+    <string name="title_pref_sandfly_keyboard_double_space_period">Double-space inserts a period</string>
     <!-- Typing > Physical keyboard: with the SandFly keyboard, keys of the physical keyboard are the six braille keys and type braille cells, translated with the braille keyboard's braille table. -->
     <string name="title_pref_sandfly_keyboard_braille_input">Braille input</string>
     <!-- Typing > Physical keyboard: whether braille input types a cell when the braille keys pressed together are released, or builds a cell from keys pressed one at a time, which Space types. -->

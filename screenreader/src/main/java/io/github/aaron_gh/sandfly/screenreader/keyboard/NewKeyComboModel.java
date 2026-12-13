@@ -1420,7 +1420,7 @@ public class NewKeyComboModel implements KeyComboModel {
           && keyCombo.getPrefixKeyCode() == NO_PREFIX_KEY_CODE;
     }
 
-    // Any keys: keys without the SandFly key work where Keys without the SandFly key says.
+    // Any keys: keys without the modifier key work where Shortcuts without modifier key says.
     return true;
   }
 
