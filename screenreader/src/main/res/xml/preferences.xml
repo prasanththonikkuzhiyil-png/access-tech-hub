@@ -178,6 +178,10 @@
         android:key="@string/pref_category_developer_key"
         android:title="@string/title_pref_category_developer_settings" />
   </PreferenceScreen>
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="pref_android_accessibility_settings"
+      android:persistent="false"
+      android:title="@string/title_pref_android_accessibility_settings" />
   <PreferenceScreen
       android:key="pref_category_help_and_feedback"
       android:title="@string/title_pref_help_and_feedback">
@@ -220,8 +224,4 @@
         android:persistent="false"
         android:title="@string/title_pref_licences" />
   </PreferenceScreen>
-  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-      android:key="pref_android_accessibility_settings"
-      android:persistent="false"
-      android:title="@string/title_pref_android_accessibility_settings" />
 </PreferenceScreen>
