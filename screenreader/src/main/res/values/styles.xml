@@ -134,7 +134,7 @@
   </style>
 
   <!-- The theme applied to the training activity -->
-  <style name="TrainingActivityTheme" parent="Theme.AppCompat.NoActionBar"/>
+  <style name="TrainingActivityTheme" parent="Theme.AppCompat.DayNight.NoActionBar"/>
 
   <!-- Training action bar styles. -->
   <style name="TrainingActionBarTheme" parent="@style/Widget.AppCompat.ActionBar.Solid">
