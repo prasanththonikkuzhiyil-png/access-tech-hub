@@ -1378,7 +1378,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Το Access Tech Screen Reader σταματά να χειρίζεται τα μονά και διπλά πατήματα με δύο δάχτυλα, ώστε να τα χρησιμοποιεί το Samsung Vibration Watch. Ενεργοποιήστε το Vibration Watch στις ρυθμίσεις προσβασιμότητας του ρολογιού σας.</string>
     <string name="title_pref_speakerphone_away_from_ear">Ηχείο όταν το τηλέφωνο απομακρύνεται από το αυτί</string>
     <string name="summary_pref_speakerphone_away_from_ear">Κατά τη διάρκεια μιας κλήσης, γίνεται εναλλαγή στο ηχείο όταν απομακρύνετε το τηλέφωνο από το αυτί σας και ξανά στο ακουστικό όταν το φέρνετε πάλι στο αυτί.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Απαιτεί μια άδεια που το Android δεν παρέχει στους αναγνώστες οθόνης. Για να την παραχωρήσετε, εκτελέστε αυτή την εντολή με adb ή Shizuku και, στη συνέχεια, επιστρέψτε σε αυτή την οθόνη: %1$s</string>
     <string name="action_copy_command">Αντιγραφή εντολής</string>
     <string name="command_copied">Η εντολή αντιγράφηκε</string>
     <string name="title_pref_speech_control">Εκφώνηση από άλλες εφαρμογές</string>
@@ -1515,7 +1514,6 @@
     <string name="title_pref_wrap_around">Κυκλική πλοήγηση</string>
     <string name="summary_pref_wrap_around">Αν σύρετε μετά το τελευταίο στοιχείο, μεταβαίνετε στο πρώτο, και πριν από το πρώτο, στο τελευταίο. Όταν είναι ανενεργό, αναπαράγεται ένας ήχος στο τέλος.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Επιδιόρθωση κολλημένης εξερεύνησης μέσω αφής</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Χωρίς την άδεια DUMP, το Access Tech Screen Reader μπορεί μόνο να εκφωνήσει ότι η εξερεύνηση μέσω αφής μπορεί να έχει κολλήσει. Για να μπορεί να την επιδιορθώσει, εκτελέστε: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Επιδιόρθωση εξερεύνησης μέσω αφής</string>
     <string name="stuck_touch_exploration_fixed">Η εξερεύνηση μέσω αφής επιδιορθώθηκε</string>
     <string name="stuck_touch_exploration_not_fixed">Η εξερεύνηση μέσω αφής εξακολουθεί να έχει κολλήσει. Επανεκκινήστε το τηλέφωνο για επιδιόρθωση.</string>

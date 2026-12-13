@@ -1384,7 +1384,6 @@
   <string name="summary_pref_reserve_vibration_watch_gestures">‏Access Tech Screen Reader دیگر تک‌ضرب و دو تک‌ضرب دوانگشتی را مدیریت نمی‌کند تا Samsung Vibration Watch بتواند از آن‌ها استفاده کند. Vibration Watch را در تنظیمات دسترس‌پذیری ساعتتان فعال کنید.</string>
   <string name="title_pref_speakerphone_away_from_ear">بلندگو هنگام دور بودن از گوش</string>
   <string name="summary_pref_speakerphone_away_from_ear">درحین تماس، وقتی تلفن را از گوشتان دور می‌کنید به بلندگو می‌رود، و وقتی دوباره آن را بالا می‌آورید به گوشی برمی‌گردد.</string>
-  <string name="summary_pref_speakerphone_needs_permission">‏به اجازه‌ای نیاز دارد که Android به صفحه‌خوان‌ها نمی‌دهد. برای دادن آن، این فرمان را با adb یا Shizuku اجرا کنید و سپس به این صفحه برگردید: %1$s</string>
   <string name="action_copy_command">کپی کردن فرمان</string>
   <string name="command_copied">فرمان کپی شد</string>
   <string name="title_pref_speech_control">اجازه گفتار به برنامه‌های دیگر</string>
@@ -1524,7 +1523,6 @@
   <string name="title_pref_wrap_around">چرخش از انتها به ابتدا</string>
   <string name="summary_pref_wrap_around">تند کشیدن پس‌از آخرین مورد به اولین مورد می‌رود، و پیش‌از اولین مورد به آخرین مورد. وقتی خاموش باشد، به‌جای آن در انتها صدایی پخش می‌شود.</string>
   <string name="title_pref_fix_stuck_touch_exploration">رفع گیر کردن کاوش با لمس</string>
-  <string name="summary_pref_fix_stuck_touch_exploration_no_dump">‏بدون اجازه DUMP، Access Tech Screen Reader فقط می‌تواند بگوید که کاوش با لمس ممکن است گیر کرده باشد. برای اینکه بتواند آن را رفع کند، این فرمان را اجرا کنید: adb shell pm grant <ns0:g id="package" example="fyi.quin.backtalk">%1$s</ns0:g> android.permission.DUMP</string>
   <string name="stuck_touch_exploration_fixing">درحال رفع مشکل کاوش با لمس</string>
   <string name="stuck_touch_exploration_fixed">مشکل کاوش با لمس رفع شد</string>
   <string name="stuck_touch_exploration_not_fixed">کاوش با لمس همچنان گیر کرده است. برای رفع آن، تلفن را دوباره راه‌اندازی کنید.</string>

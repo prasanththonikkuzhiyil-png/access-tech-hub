@@ -1392,7 +1392,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader ඇඟිලි දෙකේ තනි සහ ද්විත්ව තට්ටු හැසිරවීම නවත්වයි, එවිට Samsung Vibration Watch හට ඒවා භාවිත කළ හැක. ඔබේ ඔරලෝසුවේ ප්‍රවේශ්‍යතා සැකසීම් තුළ Vibration Watch සබල කරන්න.</string>
     <string name="title_pref_speakerphone_away_from_ear">ඔබේ කනෙන් ඈත් වූ විට ස්පීකරය</string>
     <string name="summary_pref_speakerphone_away_from_ear">ඇමතුමක් අතරතුර, ඔබ දුරකථනය ඔබේ කනෙන් ඉවතට ගත් විට ස්පීකරයට මාරු වන අතර ඔබ එය නැවත ඔසවන විට ආපසු ඉයර්පීස් වෙත මාරු වේ.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Android තිර කියවනවලට ලබා නොදෙන අවසරයක් අවශ්‍යයි. එය ලබා දීමට adb හෝ Shizuku සමඟ මෙම විධානය ධාවනය කර, ඉන්පසු මෙම තිරයට ආපසු එන්න: %1$s</string>
     <string name="action_copy_command">විධානය පිටපත් කරන්න</string>
     <string name="command_copied">විධානය පිටපත් කර ඇත</string>
     <string name="title_pref_speech_control">වෙනත් යෙදුම්වලට කතා කිරීමට ඉඩ දෙන්න</string>
@@ -1692,7 +1691,6 @@
     <string name="title_pref_wrap_around">ආරම්භයට ආපසු යන්න</string>
     <string name="summary_pref_wrap_around">අවසාන අයිතමය පසුකර ස්වයිප් කිරීම පළමුවැන්නට යන අතර පළමුවැන්න පසුකර අන්තිමයට යයි. අක්‍රිය වූ විට, ඒ වෙනුවට ශබ්දයක් අවසානයේ වාදනය වේ.</string>
     <string name="title_pref_fix_stuck_touch_exploration">සිරවී ඇති ස්පර්ශ ගවේෂණය නිවැරදි කරන්න</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP අවසරයකින් තොරව, Access Tech Screen Reader හට පැවසිය හැක්කේ ස්පර්ශ ගවේෂණය ඇණහිටිය හැකි බව පමණි. එය නිවැරදි කිරීමට ඉඩ දීමට, ධාවනය කරන්න: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">ස්පර්ශ ගවේෂණය නිවැරදි කරමින්</string>
     <string name="stuck_touch_exploration_fixed">ස්පර්ශ ගවේෂණය නිවැරදි කළා</string>
     <string name="stuck_touch_exploration_not_fixed">ස්පර්ශ ගවේෂණය තවමත් හිර වී ඇත. එය නිවැරදි කිරීමට දුරකථනය නැවත ආරම්භ කරන්න.</string>

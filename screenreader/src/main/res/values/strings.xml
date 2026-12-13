@@ -867,8 +867,8 @@
     <string name="title_pref_speakerphone_away_from_ear">Switch to speaker away from ear</string>
     <!-- Summary of that setting. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_speakerphone_away_from_ear">During a call, switches to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up again.</string>
-    <!-- Summary of that setting when SandFly does not have the permission. The adb command is in the setup dialog. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_speakerphone_needs_permission">During a call, switches to the speaker when you take the phone away from your ear. Needs setup: select to see how.</string>
+    <!-- Summary of that setting when SandFly does not have the permission. The adb command is in the setup dialog. Not translated, so every language shows this English text. [CHAR LIMIT=NONE] -->
+    <string name="summary_pref_speakerphone_needs_permission" translatable="false">During a call, switches to the speaker when you take the phone away from your ear. Needs setup: select to see how.</string>
     <!-- Title of the setting that moves accessibility audio off the earpiece when Android leaves it there after a call. [CHAR LIMIT=NONE] -->
     <string name="title_pref_reset_accessibility_audio">Reset accessibility audio after calls</string>
     <!-- Summary of that setting when Shizuku does not allow SandFly. %1$s is the adb command that resets the output once. [CHAR LIMIT=NONE] -->
@@ -5064,8 +5064,8 @@
     <string name="title_pref_wrap_around_reading_controls">Wrap around in reading controls</string>
     <!-- Title of the setting that notices when touch exploration stops responding because of an Android bug, and fixes it. [CHAR LIMIT=NONE]-->
     <string name="title_pref_fix_stuck_touch_exploration">Fix stuck touch exploration</string>
-    <!-- Summary of the fix stuck touch exploration setting while SandFly doesn't have the DUMP permission. The adb command is in the setup dialog. [CHAR LIMIT=NONE]-->
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Stops touch exploration from getting stuck when an app stops responding. Needs setup: select to see how.</string>
+    <!-- Summary of the fix stuck touch exploration setting while SandFly doesn't have the DUMP permission. The adb command is in the setup dialog. Not translated, so every language shows this English text. [CHAR LIMIT=NONE]-->
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump" translatable="false">Stops touch exploration from getting stuck when an app stops responding. Needs setup: select to see how.</string>
     <!-- Spoken before SandFly briefly turns explore by touch off to fix stuck touch exploration. [CHAR LIMIT=NONE]-->
     <string name="stuck_touch_exploration_fixing">Fixing touch exploration</string>
     <!-- Spoken when SandFly has fixed stuck touch exploration. [CHAR LIMIT=NONE]-->

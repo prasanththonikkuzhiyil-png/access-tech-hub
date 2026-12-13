@@ -1368,7 +1368,6 @@
   <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader не будет обрабатывать одиночные и двойные нажатия двумя пальцами, чтобы их могла использовать функция Samsung Vibration Watch для определения времени вибрацией. Включите её в настройках специальных возможностей часов.</string>
   <string name="title_pref_speakerphone_away_from_ear">Громкая связь, когда телефон не у уха</string>
   <string name="summary_pref_speakerphone_away_from_ear">Во время звонка включает громкую связь, когда вы отводите телефон от уха, и возвращает звук в разговорный динамик, когда снова подносите телефон к уху.</string>
-  <string name="summary_pref_speakerphone_needs_permission">Требуется разрешение, которое Android не выдаёт программам чтения с экрана. Чтобы предоставить его, выполните эту команду через adb или Shizuku, затем вернитесь на этот экран: %1$s</string>
   <string name="title_pref_speech_control">Разрешить другим приложениям озвучивать текст</string>
     <string name="summary_pref_speech_control">Разрешённые приложения могут озвучивать текст голосом Access Tech Screen Reader. Пока устройство заблокировано, текст озвучивают только приложения, которым это разрешено и при блокировке.</string>
   <string name="title_pref_speech_control_sound">Воспроизводить звук перед озвучиванием из других приложений</string>
@@ -1735,7 +1734,6 @@
     <string name="value_distance_40mm">4 см</string>
     <string name="value_distance_50mm">5 см</string>
     <string name="title_pref_fix_stuck_touch_exploration">Исправление зависания сенсорного исследования</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Без разрешения DUMP Access Tech Screen Reader может только сказать, что сенсорное исследование может зависнуть. Чтобы это исправить, запустите: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Восстановление изучения касанием</string>
     <string name="stuck_touch_exploration_fixed">Изучение касанием восстановлено</string>
     <string name="stuck_touch_exploration_not_fixed">Сенсорное исследование по-прежнему зависло. Перезагрузите телефон, чтобы исправить это.</string>

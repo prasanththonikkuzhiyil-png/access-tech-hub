@@ -1393,7 +1393,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader ಎರಡು-ಬೆರಳಿನ ಸಿಂಗಲ್ ಮತ್ತು ಡಬಲ್ ಟ್ಯಾಪ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ ಆದ್ದರಿಂದ Samsung Vibration Watch ಅವುಗಳನ್ನು ಬಳಸಬಹುದು. ನಿಮ್ಮ ವಾಚ್‌ನ ಪ್ರವೇಶಿಸುವಿಕೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ Vibration Watch ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ.</string>
     <string name="title_pref_speakerphone_away_from_ear">ನಿಮ್ಮ ಕಿವಿಯಿಂದ ದೂರವಿರುವಾಗ ಸ್ಪೀಕರ್</string>
     <string name="summary_pref_speakerphone_away_from_ear">ಕರೆಯ ಸಮಯದಲ್ಲಿ, ನೀವು ಫೋನ್ ಅನ್ನು ನಿಮ್ಮ ಕಿವಿಯಿಂದ ತೆಗೆದುಕೊಂಡಾಗ ಸ್ಪೀಕರ್‌ಗೆ ಮತ್ತು ನೀವು ಅದನ್ನು ಮತ್ತೆ ಹಿಡಿದಿಟ್ಟುಕೊಂಡಾಗ ಇಯರ್‌ಪೀಸ್‌ಗೆ ಹಿಂತಿರುಗುತ್ತದೆ.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Android ಸ್ಕ್ರೀನ್ ರೀಡರ್‌ಗಳಿಗೆ ನೀಡದ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ. ಅದನ್ನು ನೀಡಲು, adb ಅಥವಾ Shizuku ಮೂಲಕ ಈ ಕಮಾಂಡ್ ರನ್ ಮಾಡಿ, ನಂತರ ಈ ಸ್ಕ್ರೀನ್‌ಗೆ ಹಿಂತಿರುಗಿ: %1$s</string>
     <string name="action_copy_command">ಆಜ್ಞೆಯನ್ನು ನಕಲಿಸಿ</string>
     <string name="command_copied">ಆಜ್ಞೆಯನ್ನು ನಕಲಿಸಲಾಗಿದೆ</string>
     <string name="title_pref_speech_control">ಇತರ ಆ್ಯಪ್‌ಗಳಿಗೆ ಮಾತನಾಡಲು ಅನುಮತಿಸಿ</string>
@@ -1693,7 +1692,6 @@
     <string name="title_pref_wrap_around">ಆರಂಭಕ್ಕೆ ಹಿಂತಿರುಗಿ</string>
     <string name="summary_pref_wrap_around">ಕೊನೆಯ ಐಟಂ ಅನ್ನು ದಾಟಿ ಸ್ವೈಪ್ ಮಾಡಿದರೆ ಮೊದಲನೆಯದಕ್ಕೆ, ಮೊದಲನೆಯದನ್ನು ದಾಟಿದರೆ ಕೊನೆಯದಕ್ಕೆ ಹೋಗುತ್ತದೆ. ಆಫ್ ಆಗಿದ್ದಾಗ, ಬದಲಿಗೆ ಕೊನೆಯಲ್ಲಿ ಧ್ವನಿ ಪ್ಲೇ ಆಗುತ್ತದೆ.</string>
     <string name="title_pref_fix_stuck_touch_exploration">ಸಿಲುಕಿದ ಸ್ಪರ್ಶ ಅನ್ವೇಷಣೆಯನ್ನು ಸರಿಪಡಿಸಿ</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP ಅನುಮತಿ ಇಲ್ಲದೆ, ಸ್ಪರ್ಶದ ಮೂಲಕ ಎಕ್ಸ್‌ಪ್ಲೋರ್ ಮಾಡುವುದು ಸಿಲುಕಿರಬಹುದು ಎಂದು ಮಾತ್ರ Access Tech Screen Reader ಹೇಳಬಹುದು. ಅದನ್ನು ಸರಿಪಡಿಸಲು Access Tech Screen Reader ಗೆ ಅನುಮತಿಸಲು, ರನ್ ಮಾಡಿ: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">ಸ್ಪರ್ಶ ಪರಿಶೋಧನೆಯನ್ನು ಸರಿಪಡಿಸುವುದು</string>
     <string name="stuck_touch_exploration_fixed">ಸ್ಪರ್ಶ ಪರಿಶೋಧನೆ ನಿವಾರಿಸಲಾಗಿದೆ</string>
     <string name="stuck_touch_exploration_not_fixed">ಸ್ಪರ್ಶ ಪರಿಶೋಧನೆ ಇನ್ನೂ ಅಂಟಿಕೊಂಡಿದೆ. ಅದನ್ನು ಸರಿಪಡಿಸಲು ಫೋನ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ.</string>

@@ -1304,7 +1304,6 @@
   <string name="close_string">关闭</string>
   <string name="sandfly_label">Access Tech Screen Reader</string>
 
-
     <!--The human-readable name of this service. Do not translate. -->
 
     <!--
@@ -1569,15 +1568,11 @@
     <!-- Summary of the Vibration Watch gesture switch. SandFly stops handling the two gestures; the user must separately enable Samsung's Vibration Watch feature in the watch's accessibility settings. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_reserve_vibration_watch_gestures">停止 Access Tech Screen Reader 处理双指单击和双击，以便三星 Vibration Watch 使用它们。请先在手表的无障碍设置中启用 Vibration Watch。</string>
 
-
     <!-- Title of the setting that moves calls to the speaker when the phone is away from the ear. [CHAR LIMIT=NONE] -->
     <string name="title_pref_speakerphone_away_from_ear">离开耳边时用扬声器</string>
 
     <!-- Summary of that setting. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_speakerphone_away_from_ear">通话期间，当你把手机拿离耳边时切换到扬声器，举回耳边时切回听筒。</string>
-
-    <!-- Summary of that setting when SandFly does not have the permission. %1$s is the adb command that grants it. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_speakerphone_needs_permission">需要一项 Android 不授予屏幕阅读器的权限。要授予它，请用 adb 或 Shizuku 运行以下命令，然后返回此屏幕：%1$s</string>
 
     <!-- Action on a setting that needs a permission granted with adb. Copies the adb command to the clipboard. [CHAR LIMIT=NONE] -->
     <string name="action_copy_command">复制命令</string>
@@ -1602,7 +1597,6 @@
 
     <!-- Title of the notification that asks whether an app may speak through SandFly. The app's name is filled in. [CHAR LIMIT=NONE] -->
     <string name="speech_control_ask_title">允许 <xliff:g id="app" example="Tasker">%1$s</xliff:g> 通过 Access Tech Screen Reader 朗读吗？</string>
-
 
     <!-- Button in that notification that lets the app speak. [CHAR LIMIT=30] -->
     <string name="speech_control_allow">允许</string>
@@ -1717,8 +1711,6 @@
 
     <string name="pref_table_speak_row_column_numbers_summary" tools:ignore="MissingTranslation">朗读表格单元格的行号和列号</string>
 
-
-
     <!--
       Source: Preference for speaking notifications as they arrive.
       Description: The user can turn this off to stop new notifications from being read aloud. [CHAR LIMIT=NONE]
@@ -1730,7 +1722,6 @@
       Description: Explains that new notifications are read aloud when they arrive. [CHAR LIMIT=NONE]
     -->
     <string name="summary_pref_speak_notifications">新通知到达时朗读。来电始终朗读。</string>
-
 
     <!-- Announce toggle sound feedback on or off -->
 
@@ -2286,7 +2277,6 @@
     <string name="value_distance_40mm">4厘米</string>
     <string name="value_distance_50mm">5厘米</string>
     <string name="title_pref_fix_stuck_touch_exploration">修复触摸浏览卡住的问题</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">如果没有 DUMP 权限，Access Tech Screen Reader 只能提示触摸浏览可能卡住了。要让 Access Tech Screen Reader 修复此问题，请运行：adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">修复触摸浏览</string>
     <string name="stuck_touch_exploration_fixed">触摸浏览已修复</string>
     <string name="stuck_touch_exploration_not_fixed">触摸浏览仍然卡住。请重启手机以修复。</string>

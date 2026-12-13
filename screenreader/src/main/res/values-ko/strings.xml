@@ -1392,7 +1392,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader가 두 손가락 한 번 탭과 두 번 탭을 처리하지 않도록 하여 Samsung Vibration Watch에서 사용할 수 있게 합니다. 시계의 접근성 설정에서 Vibration Watch를 사용 설정하세요.</string>
     <string name="title_pref_speakerphone_away_from_ear">귀에서 멀리 떨어져 있을 때 스피커</string>
     <string name="summary_pref_speakerphone_away_from_ear">통화 중에 휴대폰을 귀에서 떼면 스피커로 전환되고, 다시 들면 이어피스로 전환됩니다.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Android가 스크린 리더에 부여하지 않는 권한이 필요합니다. 권한을 부여하려면 adb 또는 Shizuku로 다음 명령어를 실행한 후 이 화면으로 돌아오세요. %1$s</string>
     <string name="action_copy_command">명령어 복사</string>
     <string name="command_copied">명령이 복사되었습니다.</string>
     <string name="title_pref_speech_control">다른 앱의 음성 출력 허용</string>
@@ -1692,7 +1691,6 @@
     <string name="title_pref_wrap_around">순환 탐색</string>
     <string name="summary_pref_wrap_around">마지막 항목을 지나 스와이프하면 첫 번째 항목으로, 첫 번째 항목을 지나면 마지막 항목으로 이동합니다. 사용 중지하면 대신 끝에서 소리가 재생됩니다.</string>
     <string name="title_pref_fix_stuck_touch_exploration">멈춘 터치하여 탐색 복구</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP 권한이 없으면 Access Tech Screen Reader는 터치하여 탐색이 멈췄을 수 있다고 알리기만 할 수 있습니다. Access Tech Screen Reader가 문제를 해결하도록 하려면 다음을 실행하세요: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">터치 탐색 수정 중</string>
     <string name="stuck_touch_exploration_fixed">터치 탐색이 수정되었습니다.</string>
     <string name="stuck_touch_exploration_not_fixed">터치하여 탐색이 여전히 멈춰 있습니다. 해결하려면 휴대전화를 다시 시작하세요.</string>

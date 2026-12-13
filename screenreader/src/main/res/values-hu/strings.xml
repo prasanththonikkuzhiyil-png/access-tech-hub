@@ -1392,7 +1392,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">A Access Tech Screen Reader nem kezeli a kétujjas koppintást és dupla koppintást, hogy a Samsung Vibration Watch használhassa őket. Kapcsolja be a Vibration Watch funkciót az óra kisegítő lehetőségeinek beállításaiban.</string>
     <string name="title_pref_speakerphone_away_from_ear">Kihangosító, ha nincs a füle mellett</string>
     <string name="summary_pref_speakerphone_away_from_ear">Hívás közben kihangosítóra vált, amikor eltávolítja a telefont a fülétől, és vissza a fülhallgatóra, amikor újra a füléhez emeli.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Olyan engedély szükséges hozzá, amelyet az Android nem ad meg a képernyőolvasóknak. A megadásához futtassa ezt a parancsot adb-vel vagy Shizukuval, majd térjen vissza erre a képernyőre: %1$s</string>
     <string name="action_copy_command">Parancs másolása</string>
     <string name="command_copied">Parancs másolva</string>
     <string name="title_pref_speech_control">Más alkalmazások beszédének engedélyezése</string>
@@ -1692,7 +1691,6 @@
     <string name="title_pref_wrap_around">Körbeérés</string>
     <string name="summary_pref_wrap_around">Az utolsó elemen túl csúsztatva az elsőre, az elsőn túl az utolsóra ugrik. Kikapcsolva helyette hang szól a végén.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Elakadt felfedezés érintéssel javítása</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">A DUMP engedély nélkül a Access Tech Screen Reader csak azt tudja jelezni, hogy a felfedezés érintéssel elakadhatott. Hogy a Access Tech Screen Reader kijavíthassa, futtassa a következőt: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Érintéses felfedezés javítása</string>
     <string name="stuck_touch_exploration_fixed">Az érintéses felfedezés javítva</string>
     <string name="stuck_touch_exploration_not_fixed">Az érintéssel történő felfedezés továbbra is elakadt. A javításhoz indítsa újra a telefont.</string>

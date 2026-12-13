@@ -140,7 +140,7 @@ public class SoundAndVibrationFragment extends SandFlyBaseFragment {
     pref.setSummary(
         granted
             ? getString(R.string.summary_pref_speakerphone_away_from_ear)
-            : getString(R.string.summary_pref_speakerphone_needs_permission, command));
+            : getString(R.string.summary_pref_speakerphone_needs_permission));
     if (pref instanceof CommandSwitchPreference) {
       CommandSwitchPreference commandPreference = (CommandSwitchPreference) pref;
       commandPreference.setCommand(granted ? null : command);

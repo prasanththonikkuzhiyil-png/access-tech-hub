@@ -1392,7 +1392,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader hættir að meðhöndla stakar og tvöfaldar snertingar með tveimur fingrum svo Samsung Vibration Watch geti notað þær. Kveiktu á Vibration Watch í aðgengisstillingum úrsins.</string>
     <string name="title_pref_speakerphone_away_from_ear">Hátalari þegar síminn er tekinn frá eyranu</string>
     <string name="summary_pref_speakerphone_away_from_ear">Í símtali er skipt yfir í hátalara þegar þú tekur símann frá eyranu og aftur í eyrnahátalarann þegar þú berð hann upp að eyranu.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Þarf heimild sem Android veitir ekki skjálesurum. Til að veita hana skaltu keyra þessa skipun með adb eða Shizuku og opna svo þennan skjá aftur: %1$s</string>
     <string name="action_copy_command">Afrita skipun</string>
     <string name="command_copied">Skipun afrituð</string>
     <string name="title_pref_speech_control">Leyfa öðrum forritum að tala</string>
@@ -1692,7 +1691,6 @@
     <string name="title_pref_wrap_around">Hringferð</string>
     <string name="summary_pref_wrap_around">Að strjúka framhjá síðasta hlutnum fer í það fyrsta og framhjá því fyrsta fer í það síðasta. Þegar slökkt er á því spilar hljóð í lokin í staðinn.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Laga fasta snertikönnun</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Án DUMP-heimildarinnar getur Access Tech Screen Reader aðeins sagt að snertikönnun gæti verið föst. Til að Access Tech Screen Reader geti lagað það skaltu keyra: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Lagar snertikönnun</string>
     <string name="stuck_touch_exploration_fixed">Snertakönnun lagfærð</string>
     <string name="stuck_touch_exploration_not_fixed">Snertakönnun er enn föst. Endurræstu símann til að laga það.</string>

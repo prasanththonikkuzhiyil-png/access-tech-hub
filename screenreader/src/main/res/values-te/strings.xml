@@ -1383,7 +1383,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader రెండు వేళ్లతో సింగిల్ మరియు డబుల్ ట్యాప్‌లను హ్యాండిల్ చేయడాన్ని ఆపివేస్తుంది కాబట్టి Samsung Vibration Watch వాటిని ఉపయోగించవచ్చు. మీ వాచ్ యాక్సెసిబిలిటీ సెట్టింగ్‌లలో Vibration Watchని ప్రారంభించండి.</string>
     <string name="title_pref_speakerphone_away_from_ear">మీ చెవి నుండి దూరంగా ఉన్నప్పుడు స్పీకర్</string>
     <string name="summary_pref_speakerphone_away_from_ear">కాల్ సమయంలో, మీరు ఫోన్‌ను మీ చెవి నుండి తీసివేసినప్పుడు స్పీకర్‌కి మరియు మీరు దాన్ని మళ్లీ పట్టుకున్నప్పుడు ఇయర్‌పీస్‌కి తిరిగి మారుతుంది.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Android స్క్రీన్ రీడర్‌లకు ఇవ్వని అనుమతి అవసరం. దాన్ని ఇవ్వడానికి adb లేదా Shizukuతో ఈ కమాండ్‌ను రన్ చేసి, ఆపై ఈ స్క్రీన్‌కు తిరిగి రండి: %1$s</string>
     <string name="action_copy_command">ఆదేశాన్ని కాపీ చేయండి</string>
     <string name="command_copied">కమాండ్ కాపీ చేయబడింది</string>
     <string name="title_pref_speech_control">ఇతర యాప్‌లను మాట్లాడనివ్వు</string>
@@ -1683,7 +1682,6 @@
     <string name="title_pref_wrap_around">ప్రారంభానికి తిరిగి వెళ్లు</string>
     <string name="summary_pref_wrap_around">చివరి ఐటెమ్ దాటి స్వైప్ చేస్తే మొదటిదానికి, మొదటిది దాటితే చివరిదానికి వెళుతుంది. ఆఫ్‌లో ఉంటే, బదులుగా చివరలో ఒక శబ్దం ప్లే అవుతుంది.</string>
     <string name="title_pref_fix_stuck_touch_exploration">నిలిచిపోయిన టచ్ ద్వారా అన్వేషణను పరిష్కరించు</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP అనుమతి లేకుండా, Access Tech Screen Reader స్పర్శ అన్వేషణ నిలిచిపోవచ్చని మాత్రమే చెప్పగలదు. దీన్ని పరిష్కరించడానికి అనుమతించడానికి, అమలు చేయండి: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">టచ్ అన్వేషణను పరిష్కరించడం</string>
     <string name="stuck_touch_exploration_fixed">టచ్ అన్వేషణ పరిష్కరించబడింది</string>
     <string name="stuck_touch_exploration_not_fixed">టచ్ అన్వేషణ ఇప్పటికీ నిలిచిపోయింది. దాన్ని పరిష్కరించడానికి ఫోన్‌ని రీస్టార్ట్ చేయండి.</string>

@@ -1378,7 +1378,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Hindi na pinapangasiwaan ng Access Tech Screen Reader ang single tap at double tap gamit ang dalawang daliri para magamit ng Samsung Vibration Watch ang mga ito. I-enable ang Vibration Watch sa mga setting ng accessibility ng iyong relo.</string>
     <string name="title_pref_speakerphone_away_from_ear">Speaker kapag malayo sa iyong tainga</string>
     <string name="summary_pref_speakerphone_away_from_ear">Habang may tawag, lumilipat sa speaker kapag inilayo mo ang telepono sa iyong tainga, at bumabalik sa earpiece kapag itinapat mo ulit ito.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Kailangan ng pahintulot na hindi ibinibigay ng Android sa mga screen reader. Para ibigay ito, patakbuhin ang command na ito gamit ang adb o Shizuku, pagkatapos ay bumalik sa screen na ito: %1$s</string>
     <string name="action_copy_command">Kopyahin ang command</string>
     <string name="command_copied">Nakopya ang command</string>
     <string name="title_pref_speech_control">Payagang magsalita ang ibang app</string>
@@ -1515,7 +1514,6 @@
     <string name="title_pref_wrap_around">Bumalik sa simula</string>
     <string name="summary_pref_wrap_around">Kapag nag-swipe lampas sa huling item, pupunta sa una, at kapag lampas sa una, pupunta sa huli. Kapag naka-off, may tunog na magpe-play sa dulo.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Ayusin ang na-stuck na pag-explore ng pagpindot</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Kung walang pahintulot na DUMP, masasabi lang ng Access Tech Screen Reader na posibleng na-stuck ang pag-explore ng pagpindot. Para maayos nito ito, patakbuhin ang: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Inaayos ang pag-explore ng pagpindot</string>
     <string name="stuck_touch_exploration_fixed">Naayos ang pag-explore ng pagpindot</string>
     <string name="stuck_touch_exploration_not_fixed">Na-stuck pa rin ang pag-explore ng pagpindot. I-restart ang telepono para maayos ito.</string>

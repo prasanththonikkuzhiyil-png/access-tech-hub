@@ -1378,7 +1378,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader deixa de xestionar os toques únicos e dobres con dous dedos para que Samsung Vibration Watch poida usalos. Activa Vibration Watch na configuración de accesibilidade do reloxo.</string>
     <string name="title_pref_speakerphone_away_from_ear">Altofalante ao afastar o teléfono da orella</string>
     <string name="summary_pref_speakerphone_away_from_ear">Durante unha chamada, cambia ao altofalante cando afastas o teléfono da orella e volve ao auricular cando o achegas de novo.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Necesita un permiso que Android non concede aos lectores de pantalla. Para concedelo, executa este comando con adb ou Shizuku e despois volve a esta pantalla: %1$s</string>
     <string name="action_copy_command">Copiar comando</string>
     <string name="command_copied">Copiouse o comando</string>
     <string name="title_pref_speech_control">Permitir que outras aplicacións falen</string>
@@ -1515,7 +1514,6 @@
     <string name="title_pref_wrap_around">Navegación circular</string>
     <string name="summary_pref_wrap_around">Ao pasar o dedo despois do último elemento vaise ao primeiro, e antes do primeiro vaise ao último. Se está desactivada, reprodúcese un son ao final.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Corrixir exploración táctil bloqueada</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Sen o permiso DUMP, Access Tech Screen Reader só pode avisar de que a exploración táctil pode estar bloqueada. Para que poida corrixila, executa: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Corrixindo a exploración táctil</string>
     <string name="stuck_touch_exploration_fixed">Corrixiuse a exploración táctil</string>
     <string name="stuck_touch_exploration_not_fixed">A exploración táctil segue bloqueada. Reinicia o teléfono para corrixila.</string>

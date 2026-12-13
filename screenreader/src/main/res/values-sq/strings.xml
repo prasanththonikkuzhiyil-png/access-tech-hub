@@ -1392,7 +1392,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader nuk i trajton më prekjet e njëfishta dhe të dyfishta me dy gishta, që t\'i përdorë Samsung Vibration Watch. Aktivizoni Vibration Watch te cilësimet e qasshmërisë së orës.</string>
     <string name="title_pref_speakerphone_away_from_ear">Altoparlanti kur është larg veshit tuaj</string>
     <string name="summary_pref_speakerphone_away_from_ear">Gjatë një telefonate, kalon në altoparlant kur e largoni telefonin nga veshi dhe kthehet te altoparlanti i veshit kur e afroni sërish te veshi.</string>
-    <string name="summary_pref_speakerphone_needs_permission">Kërkon një leje që Android nuk ua jep lexuesve të ekranit. Për ta dhënë, ekzekutoni këtë komandë me adb ose Shizuku, pastaj kthehuni në këtë ekran: %1$s</string>
     <string name="action_copy_command">Kopjo komandën</string>
     <string name="command_copied">Komanda u kopjua</string>
     <string name="title_pref_speech_control">Lejo aplikacionet e tjera të flasin</string>
@@ -1692,7 +1691,6 @@
     <string name="title_pref_wrap_around">Navigim rrethor</string>
     <string name="summary_pref_wrap_around">Rrëshqitja përtej artikullit të fundit shkon te i pari, dhe përtej të parit te i fundit. Kur është joaktive, në vend të kësaj luhet një tingull në fund.</string>
     <string name="title_pref_fix_stuck_touch_exploration">Rregullo eksplorimin me prekje të bllokuar</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Pa lejen DUMP, Access Tech Screen Reader mund të thotë vetëm se eksplorimi me prekje mund të jetë i bllokuar. Për ta rregulluar, ekzekutoni: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">Rregullimi i eksplorimit me prekje</string>
     <string name="stuck_touch_exploration_fixed">Eksplorimi me prekje u rregullua</string>
     <string name="stuck_touch_exploration_not_fixed">Eksplorimi me prekje është ende i bllokuar. Rinisni telefonin për ta rregulluar.</string>

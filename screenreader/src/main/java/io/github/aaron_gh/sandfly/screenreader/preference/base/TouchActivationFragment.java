@@ -56,13 +56,8 @@ public class TouchActivationFragment extends SandFlyLatencyReductionPreferenceFr
     }
     boolean canFix =
         context.checkSelfPermission(Manifest.permission.DUMP) == PackageManager.PERMISSION_GRANTED;
-    // The English text no longer names the command; other languages still do, so it is passed.
     preference.setSummary(
-        canFix
-            ? null
-            : getString(
-                R.string.summary_pref_fix_stuck_touch_exploration_no_dump,
-                context.getPackageName()));
+        canFix ? null : getString(R.string.summary_pref_fix_stuck_touch_exploration_no_dump));
     if (preference instanceof CommandSwitchPreference) {
       CommandSwitchPreference commandPreference = (CommandSwitchPreference) preference;
       commandPreference.setCommand(

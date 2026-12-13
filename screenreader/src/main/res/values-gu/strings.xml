@@ -1392,7 +1392,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader બે આંગળી વડે એક વાર અને બે વાર ટૅપ કરવાના સંકેતો હૅન્ડલ કરવાનું બંધ કરે છે, જેથી Samsung Vibration Watch તેનો ઉપયોગ કરી શકે. તમારી વૉચના ઍક્સેસિબિલિટી સેટિંગમાં Vibration Watch ચાલુ કરો.</string>
     <string name="title_pref_speakerphone_away_from_ear">કાનથી દૂર હોય ત્યારે સ્પીકર</string>
     <string name="summary_pref_speakerphone_away_from_ear">કૉલ દરમિયાન, તમે ફોનને કાનથી દૂર લઈ જાઓ ત્યારે સ્પીકર પર સ્વિચ કરે છે અને તમે તેને ફરી કાન પાસે લાવો ત્યારે ઇયરપીસ પર પાછું સ્વિચ કરે છે.</string>
-    <string name="summary_pref_speakerphone_needs_permission">એવી પરવાનગીની જરૂર છે જે Android સ્ક્રીન રીડરને આપતું નથી. તે આપવા માટે, adb અથવા Shizuku વડે આ આદેશ ચલાવો, પછી આ સ્ક્રીન પર પાછા આવો: %1$s</string>
     <string name="action_copy_command">આદેશ કૉપિ કરો</string>
     <string name="command_copied">આદેશ કૉપિ કર્યો</string>
     <string name="title_pref_speech_control">અન્ય ઍપને બોલવા દો</string>
@@ -1692,7 +1691,6 @@
     <string name="title_pref_wrap_around">શરૂઆતમાં પાછા જાઓ</string>
     <string name="summary_pref_wrap_around">છેલ્લી આઇટમથી આગળ સ્વાઇપ કરવાથી પહેલી પર જાય છે, અને પહેલીથી પાછળ સ્વાઇપ કરવાથી છેલ્લી પર જાય છે. બંધ હોય ત્યારે, તેના બદલે અંતે અવાજ વાગે છે.</string>
     <string name="title_pref_fix_stuck_touch_exploration">અટવાયેલા ટચ એક્સપ્લોરેશનને ઠીક કરો</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP પરવાનગી વિના, Access Tech Screen Reader માત્ર એટલું જ કહી શકે છે કે ટચ એક્સપ્લોરેશન અટકી શકે છે. તેને ઠીક કરવા દેવા માટે, ચલાવો: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">ટચ એક્સપ્લોરેશન ઠીક કરી રહ્યાં છીએ</string>
     <string name="stuck_touch_exploration_fixed">ટચ એક્સપ્લોરેશન ઠીક કર્યું</string>
     <string name="stuck_touch_exploration_not_fixed">સ્પર્શની શોધખોળ હજુ અટકેલી છે. તેને ઠીક કરવા માટે ફોનને રીસ્ટાર્ટ કરો.</string>

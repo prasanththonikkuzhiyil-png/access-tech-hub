@@ -1389,7 +1389,6 @@
     <string name="summary_pref_reserve_vibration_watch_gestures">Access Tech Screen Reader による 2 本指のシングルタップとダブルタップの処理を停止し、Samsung Vibration Watch が使用できるようにします。ウォッチのアクセシビリティ設定で Vibration Watch を有効にします。</string>
     <string name="title_pref_speakerphone_away_from_ear">耳から離したときにスピーカー</string>
     <string name="summary_pref_speakerphone_away_from_ear">通話中に電話機を耳から離すとスピーカーに切り替わり、再び持ち上げると受話口に戻ります。</string>
-    <string name="summary_pref_speakerphone_needs_permission">Android がスクリーン リーダーに付与しない権限が必要です。付与するには、adb または Shizuku で次のコマンドを実行してから、この画面に戻ってください: %1$s</string>
     <string name="action_copy_command">コマンドをコピー</string>
     <string name="command_copied">コマンドがコピーされました</string>
     <string name="title_pref_speech_control">他のアプリの読み上げを許可</string>
@@ -1689,7 +1688,6 @@
     <string name="title_pref_wrap_around">最初に戻る</string>
     <string name="summary_pref_wrap_around">最後の項目を越えてスワイプすると最初の項目に移動し、最初の項目を越えてスワイプすると最後の項目に移動します。オフにすると、代わりに最後にサウンドが再生されます。</string>
     <string name="title_pref_fix_stuck_touch_exploration">停止したタッチ操作ガイドを修正</string>
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">DUMP 権限がないと、Access Tech Screen Reader はタッチガイドが応答しなくなっている可能性を知らせることしかできません。Access Tech Screen Reader が修正できるようにするには、次のコマンドを実行してください: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
     <string name="stuck_touch_exploration_fixing">タッチ探索を修正しています</string>
     <string name="stuck_touch_exploration_fixed">タッチ探索が修正されました</string>
     <string name="stuck_touch_exploration_not_fixed">タッチガイドがまだ応答していません。修正するにはスマートフォンを再起動してください。</string>
