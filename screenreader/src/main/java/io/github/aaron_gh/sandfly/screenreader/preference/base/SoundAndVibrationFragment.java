@@ -121,8 +121,8 @@ public class SoundAndVibrationFragment extends SandFlyBaseFragment {
 
   /**
    * The speakerphone setting needs a permission that the user grants with adb, and Android only has
-   * it from Android 12. Until it is granted, the setting is off, says how to grant it and has an
-   * action that copies the command.
+   * it from Android 12. Until it is granted, the setting is off, says what it does, and opening it
+   * shows the setup dialog that grants the permission and copies the command.
    */
   private void updateSpeakerphonePreference() {
     Preference pref = findPreference(getString(R.string.pref_speakerphone_away_from_ear_key));
@@ -136,8 +136,7 @@ public class SoundAndVibrationFragment extends SandFlyBaseFragment {
     }
     boolean granted = SpeakerphoneSettings.INSTANCE.canControlCalls(getContext());
     String command = SpeakerphoneSettings.INSTANCE.grantCommand(getContext());
-    // With Shizuku running, turning the setting on grants the permission.
-    pref.setEnabled(granted || ShizukuGrants.INSTANCE.isReady());
+    // The row stays enabled without the permission, so that opening it shows how to grant it.
     pref.setSummary(
         granted
             ? getString(R.string.summary_pref_speakerphone_away_from_ear)
@@ -147,6 +146,7 @@ public class SoundAndVibrationFragment extends SandFlyBaseFragment {
       commandPreference.setCommand(granted ? null : command);
       commandPreference.setGrant(ShizukuGrants.Grant.MANAGE_ONGOING_CALLS);
       commandPreference.setNeedsGrant(true);
+      commandPreference.setSetupMessage(R.string.setup_command_speakerphone);
       commandPreference.setOnGrantFinished(
           () -> {
             if (isAdded()) {

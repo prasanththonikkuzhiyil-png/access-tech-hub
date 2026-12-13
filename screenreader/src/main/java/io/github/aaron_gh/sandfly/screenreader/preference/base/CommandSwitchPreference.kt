@@ -17,9 +17,8 @@
 package io.github.aaron_gh.sandfly.screenreader.preference.base
 
 import android.content.Context
-import android.os.Build
 import android.util.AttributeSet
-import android.widget.Toast
+import androidx.annotation.StringRes
 import androidx.core.util.Consumer
 import androidx.core.view.ViewCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
@@ -28,12 +27,12 @@ import androidx.preference.PreferenceViewHolder
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.shizuku.ShizukuGrants
-import io.github.aaron_gh.sandfly.screenreader.utils.ClipboardUtils
 
 /**
  * A switch for a setting that needs a permission granted with adb. While [command] is set, the
- * switch has a "Copy command" action that copies it to the clipboard. With [grant] set, turning the
- * switch on grants the permission through Shizuku when it is running.
+ * switch has a "Copy command" action that copies it to the clipboard. With [setupMessage] set, the
+ * setup dialog opens when the permission can't be granted. With [grant] set, turning the switch on
+ * grants the permission through Shizuku when it is running.
  */
 class CommandSwitchPreference
 @JvmOverloads
@@ -55,6 +54,9 @@ constructor(context: Context, attrs: AttributeSet? = null) :
   /** Whether the switch turns back off when the permission can't be granted. */
   var needsGrant = false
 
+  /** The explanation the setup dialog shows, or 0 when the setting has no setup dialog. */
+  @StringRes var setupMessage = 0
+
   /** Runs after a grant through Shizuku, whether or not it worked, to update the setting. */
   var onGrantFinished: Runnable? = null
 
@@ -73,14 +75,26 @@ constructor(context: Context, attrs: AttributeSet? = null) :
     super.onClick()
     onToggle?.let { toggle ->
       val wanted = isChecked
-      toggle.run(wanted, Consumer { worked -> if (!worked) isChecked = !wanted })
+      toggle.run(
+        wanted,
+        Consumer { worked ->
+          if (!worked) {
+            isChecked = !wanted
+            showSetupDialog()
+          }
+        },
+      )
       return
     }
     val grant = grant ?: return
     if (!isChecked || command == null) return
     ShizukuGrants.request(context, grant) { granted ->
-      if (!granted && needsGrant) {
-        isChecked = false
+      if (!granted) {
+        if (needsGrant) {
+          isChecked = false
+        }
+        // Without Shizuku there is nothing to grant the permission, so say what to do instead.
+        showSetupDialog()
       }
       onGrantFinished?.run()
     }
@@ -97,18 +111,19 @@ constructor(context: Context, attrs: AttributeSet? = null) :
       AccessibilityActionCompat(ACTION_COPY_COMMAND, label),
       label,
       AccessibilityViewCommand { _, _ ->
-        copy(text)
+        CommandSetupDialog.copyCommand(context, holder.itemView, text)
         true
       },
     )
   }
 
-  private fun copy(text: String) {
-    if (!ClipboardUtils.copyToClipboard(context, text)) return
-    // From Android 13 the system confirms copies itself.
-    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
-      Toast.makeText(context, R.string.command_copied, Toast.LENGTH_SHORT).show()
-    }
+  /** Shows the setup dialog for [command], if the setting has one and still needs it. */
+  private fun showSetupDialog() {
+    val text = command ?: return
+    val message = setupMessage
+    if (message == 0) return
+    val dialogTitle = title ?: return
+    CommandSetupDialog.show(context, dialogTitle, message, text)
   }
 
   private companion object {

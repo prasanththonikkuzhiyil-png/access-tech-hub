@@ -867,8 +867,8 @@
     <string name="title_pref_speakerphone_away_from_ear">Switch to speaker away from ear</string>
     <!-- Summary of that setting. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_speakerphone_away_from_ear">During a call, switches to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up again.</string>
-    <!-- Summary of that setting when SandFly does not have the permission. %1$s is the adb command that grants it. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_speakerphone_needs_permission">Needs a permission that Android does not give to screen readers. To grant it, run this command with adb or Shizuku, then come back to this screen: %1$s</string>
+    <!-- Summary of that setting when SandFly does not have the permission. The adb command is in the setup dialog. [CHAR LIMIT=NONE] -->
+    <string name="summary_pref_speakerphone_needs_permission">During a call, switches to the speaker when you take the phone away from your ear. Needs setup: select to see how.</string>
     <!-- Title of the setting that moves accessibility audio off the earpiece when Android leaves it there after a call. [CHAR LIMIT=NONE] -->
     <string name="title_pref_reset_accessibility_audio">Reset accessibility audio after calls</string>
     <!-- Summary of that setting when Shizuku does not allow SandFly. %1$s is the adb command that resets the output once. [CHAR LIMIT=NONE] -->
@@ -877,6 +877,12 @@
     <string name="action_copy_command">Copy command</string>
     <!-- Shown after the adb command was copied to the clipboard. [CHAR LIMIT=NONE] -->
     <string name="command_copied">Command copied</string>
+    <!-- Setup dialog for the Fix stuck touch exploration setting: why Android does not grant the DUMP permission on its own, and what to do. The command is shown under it. [CHAR LIMIT=NONE] -->
+    <string name="setup_command_touch">To fix touch exploration when it gets stuck, the app needs the DUMP permission, which Android restricts by default. Run this command on a computer with the phone connected by USB, then come back to this screen. Or start Shizuku and turn this setting on again.</string>
+    <!-- Setup dialog for the Switch to speaker away from ear setting: why Android does not grant the permission on its own, and what to do. The command is shown under it. [CHAR LIMIT=NONE] -->
+    <string name="setup_command_speakerphone">To switch to the speaker during a call, the app needs a permission that Android restricts by default. Run this command on a computer with the phone connected by USB, then come back to this screen. Or start Shizuku and turn this setting on again.</string>
+    <!-- Setup dialog for the Show sensitive notifications setting: why Android does not grant the permission on its own, and what to do. The command is shown under it. [CHAR LIMIT=NONE] -->
+    <string name="setup_command_notifications">To read notifications that Android hides, such as verification codes in messages, the app needs a permission that Android restricts by default. Run this command on a computer with the phone connected by USB, then come back to this screen. Or start Shizuku and turn this setting on again.</string>
     <!-- Title of the setting that lets other apps speak through SandFly. [CHAR LIMIT=NONE] -->
     <string name="title_pref_speech_control">Let other apps speak</string>
     <!-- Summary of that setting. [CHAR LIMIT=NONE] -->
@@ -1323,6 +1329,8 @@
     <string name="title_pref_notification_list_skip_media">Leave media players out of the notification list</string>
     <!-- Notifications setting: lets SandFly's notification list and notification reading get the text of notifications that Android 15 and later hide from apps with notification access, such as notifications with sign-in codes. [CHAR LIMIT=NONE] -->
     <string name="title_pref_notification_sensitive_content">Show sensitive notifications</string>
+    <!-- Summary of that switch while Android does not let SandFly's notification listener read sensitive notifications. The adb command is in the setup dialog. [CHAR LIMIT=NONE] -->
+    <string name="summary_pref_notification_sensitive">Reads notifications that Android hides, such as a code in a message. Needs setup: select to see how.</string>
     <!-- Title of the screen that chooses which parts of a notification SandFly's notification list speaks, and their order. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_notification_parts">Notification details</string>
     <!-- Title of the switch that makes Android record Google Play as having installed SandFly. [CHAR_LIMIT=NONE] -->
@@ -5056,8 +5064,8 @@
     <string name="title_pref_wrap_around_reading_controls">Wrap around in reading controls</string>
     <!-- Title of the setting that notices when touch exploration stops responding because of an Android bug, and fixes it. [CHAR LIMIT=NONE]-->
     <string name="title_pref_fix_stuck_touch_exploration">Fix stuck touch exploration</string>
-    <!-- Summary of the fix stuck touch exploration setting while SandFly doesn't have the DUMP permission. Leave "DUMP" and the command untranslated. [CHAR LIMIT=NONE]-->
-    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Without the DUMP permission, Access Tech Screen Reader can only say that touch exploration may be stuck. To let it fix it, run: adb shell pm grant <xliff:g id="package" example="fyi.quin.backtalk">%1$s</xliff:g> android.permission.DUMP</string>
+    <!-- Summary of the fix stuck touch exploration setting while SandFly doesn't have the DUMP permission. The adb command is in the setup dialog. [CHAR LIMIT=NONE]-->
+    <string name="summary_pref_fix_stuck_touch_exploration_no_dump">Stops touch exploration from getting stuck when an app stops responding. Needs setup: select to see how.</string>
     <!-- Spoken before SandFly briefly turns explore by touch off to fix stuck touch exploration. [CHAR LIMIT=NONE]-->
     <string name="stuck_touch_exploration_fixing">Fixing touch exploration</string>
     <!-- Spoken when SandFly has fixed stuck touch exploration. [CHAR LIMIT=NONE]-->

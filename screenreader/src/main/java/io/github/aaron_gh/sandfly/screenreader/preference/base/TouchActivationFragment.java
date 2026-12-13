@@ -44,7 +44,8 @@ public class TouchActivationFragment extends SandFlyLatencyReductionPreferenceFr
 
   /**
    * Without the DUMP permission, fixing stuck touch exploration can only warn, so the setting says
-   * how to grant it and has an action that copies the command.
+   * what it does, and opening it shows the setup dialog that grants the permission and copies the
+   * command.
    */
   private void updateStuckTouchPreference() {
     Context context = getContext();
@@ -55,6 +56,7 @@ public class TouchActivationFragment extends SandFlyLatencyReductionPreferenceFr
     }
     boolean canFix =
         context.checkSelfPermission(Manifest.permission.DUMP) == PackageManager.PERMISSION_GRANTED;
+    // The English text no longer names the command; other languages still do, so it is passed.
     preference.setSummary(
         canFix
             ? null
@@ -66,6 +68,8 @@ public class TouchActivationFragment extends SandFlyLatencyReductionPreferenceFr
       commandPreference.setCommand(
           canFix ? null : "adb shell pm grant " + context.getPackageName() + " android.permission.DUMP");
       commandPreference.setGrant(ShizukuGrants.Grant.DUMP);
+      commandPreference.setNeedsGrant(true);
+      commandPreference.setSetupMessage(R.string.setup_command_touch);
       commandPreference.setOnGrantFinished(
           () -> {
             if (isAdded()) {

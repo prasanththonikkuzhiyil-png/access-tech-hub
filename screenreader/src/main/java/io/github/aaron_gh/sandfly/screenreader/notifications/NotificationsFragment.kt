@@ -40,8 +40,9 @@ class NotificationsFragment : SandFlyBaseFragment(R.xml.notification_preferences
   /**
    * Show sensitive notification content is on while the app op lets SandFly's notification
    * listener get the text of sensitive notifications, which can't be turned off from SandFly.
-   * Turning it on allows the app op through Shizuku; without Shizuku, the summary has the adb
-   * command, which the actions menu copies. Not shown before Android 15, which hides nothing.
+   * Turning it on allows the app op through Shizuku; without Shizuku, opening the switch shows the
+   * setup dialog that grants the app op and copies the command. Not shown before Android 15, which
+   * hides nothing.
    */
   private fun updateSensitiveContent() {
     val pref = findPreference<CommandSwitchPreference>(PREF_SENSITIVE_CONTENT) ?: return
@@ -57,7 +58,8 @@ class NotificationsFragment : SandFlyBaseFragment(R.xml.notification_preferences
     pref.isChecked = allowed
     pref.isEnabled = !allowed
     pref.command = if (allowed) null else command
-    pref.summary = if (allowed) null else getString(R.string.summary_pref_speakerphone_needs_permission, command)
+    pref.summary = if (allowed) null else getString(R.string.summary_pref_notification_sensitive)
+    pref.setupMessage = R.string.setup_command_notifications
     pref.onToggle =
       CommandSwitchPreference.Toggle { checked, done ->
         if (!checked) {

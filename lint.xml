@@ -77,5 +77,10 @@
         <ignore regexp="title_pref_category_system_backup_and_updates" />
         <!-- The Help action's name is new, so it is untranslated. -->
         <ignore regexp="help_for_screen" />
+        <!-- The setup dialogs and the sensitive notifications summary are new, so they are untranslated. -->
+        <ignore regexp="setup_command_touch" />
+        <ignore regexp="setup_command_speakerphone" />
+        <ignore regexp="setup_command_notifications" />
+        <ignore regexp="summary_pref_notification_sensitive" />
     </issue>
 </lint>

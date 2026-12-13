@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textDirection="locale"
+    android:scrollbarStyle="outsideOverlay"
+    android:theme="@style/A11yAlertDialogCustomViewTheme"
+    android:gravity="top">
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:layout_marginTop="8dp"
+      android:layout_marginBottom="8dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginEnd="16dp">
+
+    <!-- Why the setting needs a command. Its own view, so that it can be read and left on its own. -->
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/command_setup_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:textAppearance="@style/A11yAlertDialogContentTextStyle"/>
+
+    <!-- The command itself, in a view of its own, so that Copy command is two swipes away. -->
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/command_setup_command"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:fontFamily="monospace"
+        android:textAppearance="@style/A11yAlertDialogContentTextStyle"/>
+  </LinearLayout>
+</ScrollView>
