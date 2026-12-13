@@ -17,8 +17,12 @@ package io.github.aaron_gh.sandfly.utils.preference;
 
 import android.app.ActionBar;
 import android.os.Bundle;
+import android.view.View;
+import androidx.annotation.NonNull;
 import androidx.fragment.app.FragmentActivity;
+import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
+import androidx.preference.PreferenceGroup;
 import io.github.aaron_gh.sandfly.utils.PreferenceSettingsUtils;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
@@ -52,6 +56,8 @@ public abstract class BasePreferencesFragment extends PreferenceFragmentCompat {
   public void onResume() {
     super.onResume();
 
+    allowTitlesToWrap(getPreferenceScreen());
+
     FragmentActivity activity = getActivity();
     activity.setTitle(getTitle());
 
@@ -67,5 +73,30 @@ public abstract class BasePreferencesFragment extends PreferenceFragmentCompat {
   @Override
   public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
     PreferenceSettingsUtils.addPreferencesFromResource(this, getXmlResId());
+  }
+
+  @Override
+  public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+    super.onViewCreated(view, savedInstanceState);
+    allowTitlesToWrap(getPreferenceScreen());
+  }
+
+  /**
+   * Lets the title of every setting on the screen take as many lines as it needs. A setting's title
+   * is one line by default, so a long one was cut to "Automatically check f.." and the rest of it
+   * could not be read, by eye or by screen reader. Screens that add settings as they go call this
+   * again when they are shown.
+   */
+  protected void allowTitlesToWrap(@Nullable PreferenceGroup group) {
+    if (group == null) {
+      return;
+    }
+    for (int i = 0; i < group.getPreferenceCount(); i++) {
+      Preference preference = group.getPreference(i);
+      preference.setSingleLineTitle(false);
+      if (preference instanceof PreferenceGroup) {
+        allowTitlesToWrap((PreferenceGroup) preference);
+      }
+    }
   }
 }

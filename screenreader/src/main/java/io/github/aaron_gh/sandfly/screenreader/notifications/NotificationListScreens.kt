@@ -162,6 +162,8 @@ abstract class NotificationCodeFragment(@StringRes private val title: Int) : San
     }
     note(fresh)
     sync(screen, fresh, enabled)
+    // Rows built here are new to the screen, so they have not had their titles opened to more lines.
+    allowTitlesToWrap(screen)
   }
 
   /** Makes [old] show the rows of [new]: rows of both are updated in place, others added or removed. */
