@@ -94,7 +94,7 @@ De opdracht **AI-antwoord melden** opent een nieuw rapport met de laatste tekst 
 
 ### Versiegeschiedenis en privacybeleid {#help-version-history}
 
-**Versiegeschiedenis** opent de [Access Tech Screen Reader-releasepagina](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) in de browser. Deze bevat de releasenotities van elke release. **Privacybeleid** opent het [privacybeleid van Access Tech Screen Reader](https://sandfly.dev/privacy). Op een horloge zonder browser toont Access Tech Screen Reader in plaats daarvan het adres.
+**Versiegeschiedenis** opent de [Access Tech Screen Reader-releasepagina](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) in de browser. Deze bevat de releasenotities van elke release. **Privacybeleid** opent het [privacybeleid van Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md). Op een horloge zonder browser toont Access Tech Screen Reader in plaats daarvan het adres.
 
 ### Ontwikkelaarsinstellingen {#help-developer}
 

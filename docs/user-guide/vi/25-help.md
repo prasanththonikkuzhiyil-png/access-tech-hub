@@ -94,7 +94,7 @@ Lệnh **Báo cáo câu trả lời của AI** mở một báo cáo mới kèm v
 
 ### Lịch sử phiên bản và chính sách quyền riêng tư {#help-version-history}
 
-**Lịch sử phiên bản** mở [trang phát hành Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) trong trình duyệt. Trang này có ghi chú phát hành của từng bản phát hành. **Chính sách quyền riêng tư** mở [chính sách quyền riêng tư của Access Tech Screen Reader](https://sandfly.dev/privacy). Trên đồng hồ không có trình duyệt, Access Tech Screen Reader hiển thị địa chỉ thay thế.
+**Lịch sử phiên bản** mở [trang phát hành Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) trong trình duyệt. Trang này có ghi chú phát hành của từng bản phát hành. **Chính sách quyền riêng tư** mở [chính sách quyền riêng tư của Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md). Trên đồng hồ không có trình duyệt, Access Tech Screen Reader hiển thị địa chỉ thay thế.
 
 ### Chế độ cài đặt cho nhà phát triển {#help-developer}
 

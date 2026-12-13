@@ -75,7 +75,7 @@ The **Report AI response** command opens a new report with the last text that an
 
 ### Version history and privacy policy {#help-version-history}
 
-**Version history** opens the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) in the browser. It has the release notes of each release. **Privacy policy** opens the [Access Tech Screen Reader privacy policy](https://sandfly.dev/privacy). On a watch without a browser, Access Tech Screen Reader shows the address instead.
+**Version history** opens the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) in the browser. It has the release notes of each release. **Privacy policy** opens the [Access Tech Screen Reader privacy policy](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md). On a watch without a browser, Access Tech Screen Reader shows the address instead.
 
 ### Developer settings {#help-developer}
 

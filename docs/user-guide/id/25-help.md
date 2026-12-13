@@ -94,7 +94,7 @@ Perintah **Laporkan respons AI** membuka laporan baru yang sudah terisi teks ter
 
 ### Riwayat versi dan kebijakan privasi {#help-version-history}
 
-**Riwayat versi** membuka [halaman rilis Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) di browser. Halaman ini memuat catatan rilis dari setiap rilis. **Kebijakan privasi** membuka [kebijakan privasi Access Tech Screen Reader](https://sandfly.dev/privacy). Di jam tangan tanpa browser, Access Tech Screen Reader menampilkan alamat situsnya.
+**Riwayat versi** membuka [halaman rilis Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) di browser. Halaman ini memuat catatan rilis dari setiap rilis. **Kebijakan privasi** membuka [kebijakan privasi Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md). Di jam tangan tanpa browser, Access Tech Screen Reader menampilkan alamat situsnya.
 
 ### Setelan developer {#help-developer}
 

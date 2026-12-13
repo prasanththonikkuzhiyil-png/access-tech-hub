@@ -94,7 +94,7 @@ Polecenie **Zgłoś odpowiedź AI** otwiera nowe zgłoszenie z ostatnim tekstem 
 
 ### Historia wersji i polityka prywatności {#help-version-history}
 
-**Historia wersji** otwiera w przeglądarce [stronę wydań Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) z opisem zmian w każdym wydaniu. **Polityka prywatności** otwiera [politykę prywatności Access Tech Screen Reader](https://sandfly.dev/privacy). Na zegarku bez przeglądarki Access Tech Screen Reader wyświetla sam adres.
+**Historia wersji** otwiera w przeglądarce [stronę wydań Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) z opisem zmian w każdym wydaniu. **Polityka prywatności** otwiera [politykę prywatności Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md). Na zegarku bez przeglądarki Access Tech Screen Reader wyświetla sam adres.
 
 ### Ustawienia programisty {#help-developer}
 
