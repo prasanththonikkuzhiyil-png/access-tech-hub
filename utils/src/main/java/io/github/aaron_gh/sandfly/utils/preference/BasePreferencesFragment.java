@@ -18,6 +18,7 @@ package io.github.aaron_gh.sandfly.utils.preference;
 import android.app.ActionBar;
 import android.os.Bundle;
 import android.view.View;
+import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -91,7 +92,8 @@ public abstract class BasePreferencesFragment extends PreferenceFragmentCompat {
    * padding is drawn over, so the last row can be scrolled clear of them.
    */
   private void keepLastRowAboveNavigationBar() {
-    View list = getListView();
+    // A view group, not a view: drawing over the padding is what a group does.
+    ViewGroup list = getListView();
     list.setClipToPadding(false);
     ViewCompat.setOnApplyWindowInsetsListener(
         list,

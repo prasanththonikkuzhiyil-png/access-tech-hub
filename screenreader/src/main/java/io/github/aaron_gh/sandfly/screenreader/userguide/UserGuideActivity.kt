@@ -92,9 +92,8 @@ class UserGuideActivity : AppCompatActivity() {
       }
     setContentView(web)
     // The app draws edge to edge, so the guide ran behind the navigation bar and its last lines
-    // could not be reached. The web view is padded by the bar instead, and the padding is drawn
-    // over, so the end of the guide scrolls clear of it.
-    web.clipToPadding = false
+    // could not be reached. The web view is padded by the bar instead, and its content stops at
+    // that padding, so the end of the guide scrolls clear of it.
     ViewCompat.setOnApplyWindowInsetsListener(web) { view, insets ->
       val bars =
         insets.getInsets(
