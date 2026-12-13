@@ -136,16 +136,6 @@ class SoundThemesFragment : SandFlyBaseFragment() {
         askForLink()
       }
     )
-    SoundThemeSourcesScreen.directory?.let { directory ->
-      install.addPreference(
-        AccessibilitySuitePreference(context).apply {
-          title = getString(R.string.sandfly_directory)
-          fragment = directory.name
-          isPersistent = false
-          isIconSpaceReserved = false
-        }
-      )
-    }
     SoundThemeSourcesScreen.screen?.let { sources ->
       install.addPreference(
         AccessibilitySuitePreference(context).apply {

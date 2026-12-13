@@ -55,11 +55,9 @@ Select a source to list its scripts. Select a script to download it and open the
 
 #### Access Tech Screen Reader directory {#scripts-directory}
 
-The Access Tech Screen Reader directory holds scripts, sound themes and Access Tech Screen Reader items such as macros that Access Tech Screen Reader users upload; for items, see [](#profiles-item-directory). This build of Access Tech Screen Reader doesn't list its scripts: **Sound and vibration** > **Sound themes** > **Install a theme** > **Access Tech Screen Reader directory** lists its sound themes, and works as described here and in [](#sound-themes-install).
+The Access Tech Screen Reader directory holds scripts, sound themes and Access Tech Screen Reader items such as macros that Access Tech Screen Reader users upload; for items, see [](#profiles-item-directory). This build of Access Tech Screen Reader doesn't list it: no row in the settings opens its lists. The uploads and the reviews described here still exist, and a theme or an item can still be uploaded from its own page.
 
-To upload a script, open its page under **Scripts** and select **Upload to the Access Tech Screen Reader directory**. Uploads need a Access Tech Screen Reader account; without one signed in, Access Tech Screen Reader asks you to sign in first.
 
-Before every upload, Access Tech Screen Reader shows a message about the right to distribute. Only upload content that you made, or that you have permission to share. To upload, select **Agree and upload**.
 
 A script is identified by the `id` in its manifest. The first account to upload an `id` owns it; only that account can upload newer versions. Each upload needs a higher `version` than the versions before it. Uploads that are the same as a script already in the directory are refused, even with another `id` or name.
 
