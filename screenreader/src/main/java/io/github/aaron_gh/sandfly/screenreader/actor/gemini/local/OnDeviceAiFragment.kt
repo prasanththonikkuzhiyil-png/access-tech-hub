@@ -25,7 +25,7 @@ import android.text.format.Formatter
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
-import androidx.preference.CheckBoxPreference
+import androidx.preference.SwitchPreferenceCompat
 import androidx.preference.Preference
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager.State
@@ -41,13 +41,13 @@ import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 class OnDeviceAiFragment : SandFlyBaseFragment() {
   private lateinit var prefs: SharedPreferences
   private lateinit var manager: LocalModelManager
-  private lateinit var enablePref: CheckBoxPreference
+  private lateinit var enablePref: SwitchPreferenceCompat
   private lateinit var modelPref: Preference
   private lateinit var statusPref: Preference
   private lateinit var managePref: Preference
   private lateinit var importPref: Preference
   private lateinit var timeoutPref: Preference
-  private lateinit var shortPromptsPref: CheckBoxPreference
+  private lateinit var shortPromptsPref: SwitchPreferenceCompat
   private lateinit var processorPref: Preference
 
   private var lastAnnounced = -1
@@ -376,7 +376,7 @@ class OnDeviceAiFragment : SandFlyBaseFragment() {
     title: Int,
     onChange: (Boolean) -> Boolean,
   ) =
-    CheckBoxPreference(context).apply {
+    SwitchPreferenceCompat(context).apply {
       this.key = key
       isPersistent = false
       layoutResource = R.layout.listitem_2texts

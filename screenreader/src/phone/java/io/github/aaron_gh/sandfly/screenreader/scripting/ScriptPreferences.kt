@@ -21,7 +21,7 @@ import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.Fragment
-import androidx.preference.CheckBoxPreference
+import androidx.preference.SwitchPreferenceCompat
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceGroup
@@ -145,8 +145,8 @@ fun PreferenceGroup.switch(
   summary: CharSequence?,
   checked: Boolean,
   onChange: (Boolean) -> Unit,
-): CheckBoxPreference =
-  item(CheckBoxPreference(context), title, summary) {
+): SwitchPreferenceCompat =
+  item(SwitchPreferenceCompat(context), title, summary) {
     isChecked = checked
     setOnPreferenceChangeListener { _, value ->
       onChange(value as Boolean)

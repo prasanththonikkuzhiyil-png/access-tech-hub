@@ -46,6 +46,8 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
 import androidx.fragment.app.Fragment
 import androidx.preference.CheckBoxPreference
+import androidx.preference.SwitchPreferenceCompat
+import androidx.preference.TwoStatePreference
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceGroup
@@ -68,7 +70,13 @@ import java.util.concurrent.Executors
  */
 /** The kinds of rows [NotificationCodeFragment.rebuild] updates in place. */
 private val PLAIN_ROWS: Set<Class<*>> =
-  setOf(Preference::class.java, ActionRow::class.java, CheckBoxPreference::class.java, PreferenceCategory::class.java)
+  setOf(
+    Preference::class.java,
+    ActionRow::class.java,
+    SwitchPreferenceCompat::class.java,
+    CheckBoxPreference::class.java,
+    PreferenceCategory::class.java,
+  )
 
 /** The accessibility action IDs of an [ActionRow]'s actions, in order. */
 private val ROW_ACTION_IDS =
@@ -220,7 +228,7 @@ abstract class NotificationCodeFragment(@StringRes private val title: Int) : San
     to.extras.clear()
     to.extras.putAll(from.extras)
     to.intent = from.intent
-    if (to is CheckBoxPreference && from is CheckBoxPreference) to.isChecked = from.isChecked
+    if (to is TwoStatePreference && from is TwoStatePreference) to.isChecked = from.isChecked
     if (to is ActionRow && from is ActionRow) to.actions = from.actions
     if (to is PreferenceGroup && from is PreferenceGroup) sync(to, from, enabled)
   }
@@ -275,8 +283,8 @@ abstract class NotificationCodeFragment(@StringRes private val title: Int) : San
     title: CharSequence,
     checked: Boolean,
     onChange: (Boolean) -> Unit,
-  ): CheckBoxPreference =
-    CheckBoxPreference(context).also {
+  ): SwitchPreferenceCompat =
+    SwitchPreferenceCompat(context).also {
       it.title = title
       it.isChecked = checked
       it.isPersistent = false

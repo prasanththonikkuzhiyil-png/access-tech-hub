@@ -20,7 +20,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.content.pm.PackageManager
 import android.os.Bundle
-import androidx.preference.CheckBoxPreference
+import androidx.preference.SwitchPreferenceCompat
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import io.github.aaron_gh.sandfly.screenreader.R
@@ -136,7 +136,7 @@ class SpeechControlFragment : SandFlyBaseFragment() {
     checked: Boolean,
     onChange: (Boolean) -> Unit,
   ) =
-    CheckBoxPreference(context).apply {
+    SwitchPreferenceCompat(context).apply {
       isPersistent = false
       layoutResource = R.layout.listitem_2texts
       this.title = title
