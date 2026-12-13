@@ -47,6 +47,7 @@ public final class PrivacyPolicy {
         .setMessage(text == null ? activity.getText(R.string.privacy_policy_unavailable) : text)
         .setPositiveButton(android.R.string.ok, null)
         .setNeutralButton(R.string.privacy_policy_open_in_browser, (dialog, which) -> openInBrowser(activity))
+        .create()
         .show();
   }
 

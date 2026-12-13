@@ -70,6 +70,7 @@ public class LicencesFragment extends SandFlyBaseFragment {
         .setTitle(getText(titleRes))
         .setMessage(text == null ? getText(R.string.licence_unavailable) : text)
         .setPositiveButton(android.R.string.ok, null)
+        .create()
         .show();
   }
 
