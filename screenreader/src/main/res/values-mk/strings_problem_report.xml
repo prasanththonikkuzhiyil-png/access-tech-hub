@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Испраќање</string>
     <string name="problem_report_missing_fields">Внесете наслов и опис.</string>
     <string name="problem_report_invalid_email">Внесете валидна адреса за е-пошта.</string>
-    <string name="problem_report_sent">Испратени се повратни информации.</string>
-    <string name="problem_report_rate_limited">Испратени се премногу повратни информации. Обидете се повторно подоцна.</string>
-    <string name="problem_report_no_connection">Повратните информации не се испратени. Проверете ја интернет-врската.</string>
     <string name="problem_report_not_sent">Повратните информации не се испратени. Обидете се повторно подоцна.</string>
     <string-array name="problem_report_type_entries">
         <item>Погрешно однесување</item>
@@ -43,43 +40,13 @@
         <item>Друго</item>
     </string-array>
     <string name="title_report_new">Нови повратни информации</string>
-    <string name="title_report_inbox">Примени</string>
     <string name="title_report_drafts">Нацртови</string>
-    <string name="report_inbox_empty">Нема испратени повратни информации</string>
     <string name="report_drafts_empty">Нема нацрти</string>
     <string name="report_just_now">пред малку</string>
     <string name="report_untitled">Без наслов</string>
     <string name="report_draft_summary">Променет <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">испратено <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> нов одговор</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> нови одговори</item>
-    </plurals>
-    <string name="report_status_changed">статусот се смени</string>
-    <string name="report_status_open">Отворено</string>
-    <string name="report_status_completed">Затворено, завршено</string>
-    <string name="report_status_not_planned">Затворено, не планирано</string>
-    <string name="report_status_duplicate">Затворено, дупликат</string>
-    <string name="report_status_unknown">Отстрането</string>
-    <string name="title_report_status">Статус</string>
-    <string name="title_report_your_report">Вашите повратни информации</string>
-    <string name="title_report_messages">Пораки</string>
-    <string name="report_message_from_developer">Програмер, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Вие, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Одговор</string>
-    <string name="title_report_reply_text">Вашиот одговор</string>
-    <string name="title_report_send_reply">Испрати одговор</string>
-    <string name="report_reply_sent">Одговорот е испратен.</string>
-    <string name="report_reply_not_sent">Одговорот не е испратен. Обидете се повторно подоцна.</string>
-    <string name="title_report_remove">Отстрани од примени</string>
-    <string name="dialog_title_report_remove">Да се отстрани овој повратен одговор од „Примени“?</string>
-    <string name="dialog_message_report_remove">Одговорите на него веќе нема да стигнуваат до овој телефон.</string>
     <string name="title_report_delete_draft">Избриши нацрт</string>
     <string name="dialog_title_report_delete_draft">Да се избрише овој нацрт?</string>
     <string name="button_report_delete">Избриши</string>
-    <string name="report_missing">Оваа повратна информација веќе не е во сандачето.</string>
-    <string name="notification_channel_problem_reports">Одговори на повратни информации</string>
-    <string name="report_notification_reply">Одговор на <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Политика за приватност</string>
 </resources>

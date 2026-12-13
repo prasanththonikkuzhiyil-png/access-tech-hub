@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Отправка</string>
     <string name="problem_report_missing_fields">Введите заголовок и описание.</string>
     <string name="problem_report_invalid_email">Введите действительный адрес электронной почты.</string>
-    <string name="problem_report_sent">Отзыв отправлен.</string>
-    <string name="problem_report_rate_limited">Отправлено слишком много отзывов. Повторите попытку позже.</string>
-    <string name="problem_report_no_connection">Отзыв не отправлен. Проверьте подключение к Интернету.</string>
     <string name="problem_report_not_sent">Отзыв не отправлен. Повторите попытку позже.</string>
     <string-array name="problem_report_type_entries">
         <item>Неправильная работа</item>
@@ -43,45 +40,13 @@
         <item>Другое</item>
     </string-array>
     <string name="title_report_new">Новый отзыв</string>
-    <string name="title_report_inbox">Входящие</string>
     <string name="title_report_drafts">Черновики</string>
-    <string name="report_inbox_empty">Отзывы не отправлялись</string>
     <string name="report_drafts_empty">Нет черновиков</string>
     <string name="report_just_now">только что</string>
     <string name="report_untitled">Без названия</string>
     <string name="report_draft_summary">Изменено <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">отправлено <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> новый ответ</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> новых ответа</item>
-        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> новых ответов</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> новых ответов</item>
-    </plurals>
-    <string name="report_status_changed">статус изменен</string>
-    <string name="report_status_open">Открыто</string>
-    <string name="report_status_completed">Закрыто, завершено</string>
-    <string name="report_status_not_planned">Закрыто, не планируется</string>
-    <string name="report_status_duplicate">Закрыто, дубликат</string>
-    <string name="report_status_unknown">Удалено</string>
-    <string name="title_report_status">Статус</string>
-    <string name="title_report_your_report">Ваш отзыв</string>
-    <string name="title_report_messages">Сообщения</string>
-    <string name="report_message_from_developer">Разработчик, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Вы, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Ответ</string>
-    <string name="title_report_reply_text">Ваш ответ</string>
-    <string name="title_report_send_reply">Отправить ответ</string>
-    <string name="report_reply_sent">Ответ отправлен.</string>
-    <string name="report_reply_not_sent">Ответ не отправлен. Повторите попытку позже.</string>
-    <string name="title_report_remove">Удалить из входящих</string>
-    <string name="dialog_title_report_remove">Удалить этот отзыв из папки «Входящие»?</string>
-    <string name="dialog_message_report_remove">Ответы на него больше не дойдут на этот телефон.</string>
     <string name="title_report_delete_draft">Удалить черновик</string>
     <string name="dialog_title_report_delete_draft">Удалить этот черновик?</string>
     <string name="button_report_delete">Удалить</string>
-    <string name="report_missing">Этот отзыв больше не находится во входящих.</string>
-    <string name="notification_channel_problem_reports">Ответы на отзывы</string>
-    <string name="report_notification_reply">Ответ на <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Политика конфиденциальности</string>
 </resources>

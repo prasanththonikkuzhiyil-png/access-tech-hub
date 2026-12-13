@@ -47,5 +47,8 @@
         <ignore regexp="phonetic_letters_mode_after_letter_no_delay" />
         <ignore regexp="phonetic_letters_mode_instead_of_letter" />
         <ignore regexp="perform_action_no_send_button" />
+        <!-- Problem reports go by email now, so these two are new and untranslated. -->
+        <ignore regexp="problem_report_mail_opened" />
+        <ignore regexp="problem_report_no_mail_app" />
     </issue>
 </lint>

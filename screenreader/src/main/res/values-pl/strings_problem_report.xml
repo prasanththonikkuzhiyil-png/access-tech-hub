@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Wysyłanie</string>
     <string name="problem_report_missing_fields">Wpisz tytuł i opis.</string>
     <string name="problem_report_invalid_email">Wpisz prawidłowy adres e-mail.</string>
-    <string name="problem_report_sent">Zgłoszenie zostało wysłane.</string>
-    <string name="problem_report_rate_limited">Wysłano zbyt wiele zgłoszeń. Spróbuj ponownie później.</string>
-    <string name="problem_report_no_connection">Zgłoszenie nie zostało wysłane. Sprawdź połączenie internetowe.</string>
     <string name="problem_report_not_sent">Zgłoszenie nie zostało wysłane. Spróbuj ponownie później.</string>
     <string-array name="problem_report_type_entries">
         <item>Nieprawidłowe działanie</item>
@@ -43,45 +40,13 @@
         <item>Inne</item>
     </string-array>
     <string name="title_report_new">Nowe zgłoszenie</string>
-    <string name="title_report_inbox">Skrzynka odbiorcza</string>
     <string name="title_report_drafts">Wersje robocze</string>
-    <string name="report_inbox_empty">Brak wysłanych zgłoszeń</string>
     <string name="report_drafts_empty">Brak wersji roboczych</string>
     <string name="report_just_now">właśnie teraz</string>
     <string name="report_untitled">Bez tytułu</string>
     <string name="report_draft_summary">Zmieniono <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">wysłano <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> nowa odpowiedź</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> nowe odpowiedzi</item>
-        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> nowych odpowiedzi</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> nowe odpowiedzi</item>
-    </plurals>
-    <string name="report_status_changed">zmieniono stan zgłoszenia</string>
-    <string name="report_status_open">Otwarte</string>
-    <string name="report_status_completed">Zamknięte: zrealizowane</string>
-    <string name="report_status_not_planned">Zamknięte: bez planów realizacji</string>
-    <string name="report_status_duplicate">Zamknięte, duplikat</string>
-    <string name="report_status_unknown">Usunięte</string>
-    <string name="title_report_status">Stan</string>
-    <string name="title_report_your_report">Twoje zgłoszenie</string>
-    <string name="title_report_messages">Wiadomości</string>
-    <string name="report_message_from_developer">Programista, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Ty, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Odpowiedź</string>
-    <string name="title_report_reply_text">Twoja odpowiedź</string>
-    <string name="title_report_send_reply">Wyślij odpowiedź</string>
-    <string name="report_reply_sent">Odpowiedź wysłana.</string>
-    <string name="report_reply_not_sent">Odpowiedź nie została wysłana. Spróbuj ponownie później.</string>
-    <string name="title_report_remove">Usuń ze skrzynki odbiorczej</string>
-    <string name="dialog_title_report_remove">Usunąć to zgłoszenie ze skrzynki odbiorczej?</string>
-    <string name="dialog_message_report_remove">Odpowiedzi na to zgłoszenie nie będą już docierać do tego telefonu.</string>
     <string name="title_report_delete_draft">Usuń wersję roboczą</string>
     <string name="dialog_title_report_delete_draft">Usunąć tę wersję roboczą?</string>
     <string name="button_report_delete">Usuń</string>
-    <string name="report_missing">Tego zgłoszenia nie ma już w skrzynce odbiorczej.</string>
-    <string name="notification_channel_problem_reports">Odpowiedzi na zgłoszenia</string>
-    <string name="report_notification_reply">Odpowiedź na zgłoszenie <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Polityka prywatności</string>
 </resources>

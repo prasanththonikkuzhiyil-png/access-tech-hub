@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">送信中</string>
     <string name="problem_report_missing_fields">タイトルと説明を入力してください。</string>
     <string name="problem_report_invalid_email">有効なメールアドレスを入力してください。</string>
-    <string name="problem_report_sent">フィードバックを送信しました。</string>
-    <string name="problem_report_rate_limited">送信されたフィードバックが多すぎます。後でもう一度試してください。</string>
-    <string name="problem_report_no_connection">フィードバックは送信されませんでした。インターネット接続を確認してください。</string>
     <string name="problem_report_not_sent">フィードバックは送信されませんでした。後でもう一度試してください。</string>
     <string-array name="problem_report_type_entries">
         <item>誤動作</item>
@@ -43,43 +40,13 @@
         <item>その他</item>
     </string-array>
     <string name="title_report_new">新しいフィードバック</string>
-    <string name="title_report_inbox">受信箱</string>
     <string name="title_report_drafts">下書き</string>
-    <string name="report_inbox_empty">送信したフィードバックはありません</string>
     <string name="report_drafts_empty">下書きなし</string>
     <string name="report_just_now">たった今</string>
     <string name="report_untitled">無題</string>
     <string name="report_draft_summary"><xliff:g id="when" example="5 minutes ago">%1$s</xliff:g>に変更</string>
-    <string name="report_sent_at"><xliff:g id="when" example="2 days ago">%1$s</xliff:g>に送信</string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> 件の新しい返信</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> 件の新しい返信</item>
-    </plurals>
-    <string name="report_status_changed">ステータス変更あり</string>
-    <string name="report_status_open">未解決</string>
-    <string name="report_status_completed">クローズ、完了</string>
-    <string name="report_status_not_planned">クローズ、予定なし</string>
-    <string name="report_status_duplicate">クローズ済み、重複</string>
-    <string name="report_status_unknown">削除済み</string>
-    <string name="title_report_status">ステータス</string>
-    <string name="title_report_your_report">送信したフィードバック</string>
-    <string name="title_report_messages">メッセージ</string>
-    <string name="report_message_from_developer">開発者、<xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">自分、<xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">返信</string>
-    <string name="title_report_reply_text">返信内容</string>
-    <string name="title_report_send_reply">返信を送信</string>
-    <string name="report_reply_sent">返信を送信しました。</string>
-    <string name="report_reply_not_sent">返信は送信されませんでした。後でもう一度試してください。</string>
-    <string name="title_report_remove">受信箱から削除</string>
-    <string name="dialog_title_report_remove">このフィードバックを受信箱から削除しますか?</string>
-    <string name="dialog_message_report_remove">このレポートへの返信は、今後このスマートフォンに届きません。</string>
     <string name="title_report_delete_draft">下書きの削除</string>
     <string name="dialog_title_report_delete_draft">この下書きを削除しますか?</string>
     <string name="button_report_delete">削除</string>
-    <string name="report_missing">このフィードバックは受信トレイにありません。</string>
-    <string name="notification_channel_problem_reports">フィードバックの返信</string>
-    <string name="report_notification_reply"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g> への返信</string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">プライバシー ポリシー</string>
 </resources>

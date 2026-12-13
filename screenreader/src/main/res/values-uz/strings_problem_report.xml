@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Yuborilmoqda</string>
     <string name="problem_report_missing_fields">Sarlavha va tavsifni kiriting.</string>
     <string name="problem_report_invalid_email">Yaroqli elektron pochta manzilini kiriting.</string>
-    <string name="problem_report_sent">Fikr-mulohaza yuborildi.</string>
-    <string name="problem_report_rate_limited">Juda koʻp fikr-mulohaza yuborildi. Keyinroq qayta urinib koʻring.</string>
-    <string name="problem_report_no_connection">Fikr-mulohaza yuborilmadi. Internetga ulanishni tekshiring.</string>
     <string name="problem_report_not_sent">Fikr-mulohaza yuborilmadi. Keyinroq qayta urinib koʻring.</string>
     <string-array name="problem_report_type_entries">
         <item>Notoʻgʻri ishlash</item>
@@ -43,43 +40,13 @@
         <item>Boshqa</item>
     </string-array>
     <string name="title_report_new">Yangi fikr-mulohaza</string>
-    <string name="title_report_inbox">Kiruvchi quti</string>
     <string name="title_report_drafts">Qoralamalar</string>
-    <string name="report_inbox_empty">Hech qanday fikr-mulohaza yuborilmadi</string>
     <string name="report_drafts_empty">Hech qanday qoralama yoʻq</string>
     <string name="report_just_now">hozirgina</string>
     <string name="report_untitled">Sarlavhasiz</string>
     <string name="report_draft_summary"><xliff:g id="when" example="5 minutes ago">%1$s</xliff:g> oʻzgartirildi</string>
-    <string name="report_sent_at"><xliff:g id="when" example="2 days ago">%1$s</xliff:g> yuborildi</string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ta yangi javob</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> ta yangi javob</item>
-    </plurals>
-    <string name="report_status_changed">holati oʻzgardi</string>
-    <string name="report_status_open">Ochiq</string>
-    <string name="report_status_completed">Yopiq, tugallangan</string>
-    <string name="report_status_not_planned">Yopiq, rejalashtirilmagan</string>
-    <string name="report_status_duplicate">Yopiq, dublikat</string>
-    <string name="report_status_unknown">Oʻchirildi</string>
-    <string name="title_report_status">Status</string>
-    <string name="title_report_your_report">Sizning fikringiz</string>
-    <string name="title_report_messages">Xabarlar</string>
-    <string name="report_message_from_developer">Dasturchi, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Siz, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Javob</string>
-    <string name="title_report_reply_text">Sizning javobingiz</string>
-    <string name="title_report_send_reply">Javob yuborish</string>
-    <string name="report_reply_sent">Javob yuborildi.</string>
-    <string name="report_reply_not_sent">Javob yuborilmadi. Keyinroq qayta urinib koʻring.</string>
-    <string name="title_report_remove">Kiruvchi qutidan olib tashlash</string>
-    <string name="dialog_title_report_remove">Ushbu fikr-mulohaza kirish qutisidan olib tashlansinmi?</string>
-    <string name="dialog_message_report_remove">Unga javoblar endi bu telefonga etib bormaydi.</string>
     <string name="title_report_delete_draft">Qoralamani oʻchirish</string>
     <string name="dialog_title_report_delete_draft">Bu qoralama oʻchirilsinmi?</string>
     <string name="button_report_delete">Oʻchirish</string>
-    <string name="report_missing">Bu fikr-mulohaza endi kiruvchi qutida yoʻq.</string>
-    <string name="notification_channel_problem_reports">Fikr-mulohaza javoblari</string>
-    <string name="report_notification_reply"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g> ga javob</string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Maxfiylik siyosati</string>
 </resources>

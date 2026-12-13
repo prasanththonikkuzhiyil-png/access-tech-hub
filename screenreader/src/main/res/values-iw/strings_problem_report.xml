@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">שולח</string>
     <string name="problem_report_missing_fields">הזן כותרת ותיאור.</string>
     <string name="problem_report_invalid_email">הזן כתובת אימייל חוקית.</string>
-    <string name="problem_report_sent">המשוב נשלח.</string>
-    <string name="problem_report_rate_limited">יותר מדי משוב נשלח. נסה שוב מאוחר יותר.</string>
-    <string name="problem_report_no_connection">משוב לא נשלח. בדוק את החיבור לאינטרנט.</string>
     <string name="problem_report_not_sent">משוב לא נשלח. נסה שוב מאוחר יותר.</string>
     <string-array name="problem_report_type_entries">
         <item>התנהגות שגויה</item>
@@ -43,44 +40,13 @@
         <item>אחר</item>
     </string-array>
     <string name="title_report_new">משוב חדש</string>
-    <string name="title_report_inbox">תיבת דואר נכנס</string>
     <string name="title_report_drafts">טיוטות</string>
-    <string name="report_inbox_empty">לא נשלח משוב</string>
     <string name="report_drafts_empty">אין טיוטות</string>
     <string name="report_just_now">רק עכשיו</string>
     <string name="report_untitled">ללא כותרת</string>
     <string name="report_draft_summary">השתנה <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">נשלח <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> תשובה חדשה</item>
-        <item quantity="two"><xliff:g id="count" example="2">%1$d</xliff:g> תשובות חדשות</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> תשובות חדשות</item>
-    </plurals>
-    <string name="report_status_changed">הסטטוס השתנה</string>
-    <string name="report_status_open">פתוח</string>
-    <string name="report_status_completed">סגור, הושלם</string>
-    <string name="report_status_not_planned">סגור, לא מתוכנן</string>
-    <string name="report_status_duplicate">סגור, שכפול</string>
-    <string name="report_status_unknown">הוסר</string>
-    <string name="title_report_status">סטטוס</string>
-    <string name="title_report_your_report">המשוב שלך</string>
-    <string name="title_report_messages">הודעות</string>
-    <string name="report_message_from_developer">מפתח, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">אתה, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">תשובה</string>
-    <string name="title_report_reply_text">תשובתך</string>
-    <string name="title_report_send_reply">שליחת תשובה</string>
-    <string name="report_reply_sent">התשובה נשלחה.</string>
-    <string name="report_reply_not_sent">תשובה לא נשלחה. נסה שוב מאוחר יותר.</string>
-    <string name="title_report_remove">הסרה מתיבת הדואר הנכנס</string>
-    <string name="dialog_title_report_remove">להסיר את המשוב הזה מתיבת הדואר הנכנס?</string>
-    <string name="dialog_message_report_remove">תשובות לדיווח הזה כבר לא יגיעו לטלפון הזה.</string>
     <string name="title_report_delete_draft">מחיקת טיוטה</string>
     <string name="dialog_title_report_delete_draft">למחוק את הטיוטה הזו?</string>
     <string name="button_report_delete">מחיקה</string>
-    <string name="report_missing">המשוב הזה כבר לא נמצא בתיבת הדואר הנכנס.</string>
-    <string name="notification_channel_problem_reports">תשובות למשוב</string>
-    <string name="report_notification_reply">תשובה ל-<xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">מדיניות הפרטיות</string>
 </resources>

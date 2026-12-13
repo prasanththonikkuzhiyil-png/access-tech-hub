@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Saatmine</string>
     <string name="problem_report_missing_fields">Sisestage pealkiri ja kirjeldus.</string>
     <string name="problem_report_invalid_email">Sisestage kehtiv e-posti aadress.</string>
-    <string name="problem_report_sent">Tagasiside saadetud.</string>
-    <string name="problem_report_rate_limited">Liiga palju tagasisidet saadetud. Proovige hiljem uuesti.</string>
-    <string name="problem_report_no_connection">Tagasisidet ei saadetud. Kontrollige Interneti-ühendust.</string>
     <string name="problem_report_not_sent">Tagasisidet ei saadetud. Proovige hiljem uuesti.</string>
     <string-array name="problem_report_type_entries">
         <item>Vale käitumine</item>
@@ -43,43 +40,13 @@
         <item>Muu</item>
     </string-array>
     <string name="title_report_new">Uus tagasiside</string>
-    <string name="title_report_inbox">Postkast</string>
     <string name="title_report_drafts">Mustandid</string>
-    <string name="report_inbox_empty">Tagasisidet pole saadetud</string>
     <string name="report_drafts_empty">Mustandeid pole</string>
     <string name="report_just_now">äsja</string>
     <string name="report_untitled">Pealkirjata</string>
     <string name="report_draft_summary">Muudetud <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">saadetud <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> uus vastus</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> uut vastust</item>
-    </plurals>
-    <string name="report_status_changed">olek muudetud</string>
-    <string name="report_status_open">Avatud</string>
-    <string name="report_status_completed">Suletud, lõpetatud</string>
-    <string name="report_status_not_planned">Suletud, planeerimata</string>
-    <string name="report_status_duplicate">Suletud, duplikaat</string>
-    <string name="report_status_unknown">Eemaldatud</string>
-    <string name="title_report_status">Olek</string>
-    <string name="title_report_your_report">Teie tagasiside</string>
-    <string name="title_report_messages">Sõnumid</string>
-    <string name="report_message_from_developer">Arendaja, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Sina, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Vastus</string>
-    <string name="title_report_reply_text">Teie vastus</string>
-    <string name="title_report_send_reply">Saada vastus</string>
-    <string name="report_reply_sent">Vastus saadetud.</string>
-    <string name="report_reply_not_sent">Vastust ei saadetud. Proovige hiljem uuesti.</string>
-    <string name="title_report_remove">Eemalda postkastist</string>
-    <string name="dialog_title_report_remove">Kas eemaldada see tagasiside postkastist?</string>
-    <string name="dialog_message_report_remove">Sellele telefonile ei jõua enam vastused.</string>
     <string name="title_report_delete_draft">Kustuta mustand</string>
     <string name="dialog_title_report_delete_draft">Kas kustutada see mustand?</string>
     <string name="button_report_delete">Kustuta</string>
-    <string name="report_missing">Seda tagasisidet pole enam postkastis.</string>
-    <string name="notification_channel_problem_reports">Tagasiside vastused</string>
-    <string name="report_notification_reply">Vastus: <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Privaatsuseeskirjad</string>
 </resources>

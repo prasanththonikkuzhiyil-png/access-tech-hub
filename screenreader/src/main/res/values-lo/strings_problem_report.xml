@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">ກຳລັງສົ່ງ</string>
     <string name="problem_report_missing_fields">ໃສ່ຊື່ ແລະຄຳອະທິບາຍ.</string>
     <string name="problem_report_invalid_email">ໃສ່ທີ່ຢູ່ອີເມວທີ່ຖືກຕ້ອງ.</string>
-    <string name="problem_report_sent">ສົ່ງຄຳຕິຊົມແລ້ວ.</string>
-    <string name="problem_report_rate_limited">ສົ່ງຄຳຕິຊົມຫຼາຍເກີນໄປ. ລອງໃໝ່ໃນພາຍຫຼັງ.</string>
-    <string name="problem_report_no_connection">ບໍ່ໄດ້ສົ່ງຄຳຕິຊົມ. ກວດເບິ່ງການເຊື່ອມຕໍ່ອິນເຕີເນັດ.</string>
     <string name="problem_report_not_sent">ບໍ່ໄດ້ສົ່ງຄຳຕິຊົມ. ລອງໃໝ່ໃນພາຍຫຼັງ.</string>
     <string-array name="problem_report_type_entries">
         <item>ເຮັດວຽກບໍ່ຖືກຕ້ອງ</item>
@@ -43,43 +40,13 @@
         <item>ອື່ນໆ</item>
     </string-array>
     <string name="title_report_new">ຄຳຕິຊົມໃໝ່</string>
-    <string name="title_report_inbox">ອິນບັອກ</string>
     <string name="title_report_drafts">ຮ່າງ</string>
-    <string name="report_inbox_empty">ບໍ່ມີການສົ່ງຄຳຕິຊົມ</string>
     <string name="report_drafts_empty">ບໍ່ມີສະບັບຮ່າງ</string>
     <string name="report_just_now">ຫາກໍ່</string>
     <string name="report_untitled">ບໍ່ມີຊື່</string>
     <string name="report_draft_summary">ປ່ຽນແລ້ວ <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">ສົ່ງແລ້ວ <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one">ການຕອບກັບໃໝ່ <xliff:g id="count" example="1">%1$d</xliff:g> ລາຍການ</item>
-        <item quantity="other">ການຕອບກັບໃໝ່ <xliff:g id="count" example="2">%1$d</xliff:g> ລາຍການ</item>
-    </plurals>
-    <string name="report_status_changed">ສະ​ຖາ​ນະ​ການ​ປ່ຽນ​ແປງ​</string>
-    <string name="report_status_open">ເປີດຢູ່</string>
-    <string name="report_status_completed">ປິດ, ສໍາເລັດ</string>
-    <string name="report_status_not_planned">ປິດ, ບໍ່ໄດ້ວາງແຜນໄວ້</string>
-    <string name="report_status_duplicate">ປິດ, ຊໍ້າກັນ</string>
-    <string name="report_status_unknown">ລຶບອອກແລ້ວ</string>
-    <string name="title_report_status">ສະຖານະ</string>
-    <string name="title_report_your_report">ຄໍາ​ຕິ​ຊົມ​ຂອງ​ທ່ານ​</string>
-    <string name="title_report_messages">ຂໍ້ຄວາມ</string>
-    <string name="report_message_from_developer">ນັກພັດທະນາ, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">ເຈົ້າ, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">ຄຳຕອບ</string>
-    <string name="title_report_reply_text">ຄໍາຕອບຂອງເຈົ້າ</string>
-    <string name="title_report_send_reply">ສົ່ງຄໍາຕອບ</string>
-    <string name="report_reply_sent">ສົ່ງຄຳຕອບແລ້ວ.</string>
-    <string name="report_reply_not_sent">ບໍ່ໄດ້ສົ່ງການຕອບກັບ. ລອງໃໝ່ພາຍຫຼັງ.</string>
-    <string name="title_report_remove">ເອົາອອກຈາກອິນບັອກ</string>
-    <string name="dialog_title_report_remove">ລຶບຄຳຕິຊົມນີ້ອອກຈາກອິນບັອກບໍ?</string>
-    <string name="dialog_message_report_remove">ການຕອບກັບຫາມັນຈະບໍ່ເຂົ້າເຖິງໂທລະສັບໜ່ວຍນີ້ອີກຕໍ່ໄປ.</string>
     <string name="title_report_delete_draft">ລຶບສະບັບຮ່າງ</string>
     <string name="dialog_title_report_delete_draft">ລຶບສະບັບຮ່າງນີ້ບໍ?</string>
     <string name="button_report_delete">ລຶບ</string>
-    <string name="report_missing">ຄຳຕິຊົມນີ້ບໍ່ໄດ້ຢູ່ໃນກ່ອງຈົດໝາຍອີກຕໍ່ໄປ.</string>
-    <string name="notification_channel_problem_reports">ການຕອບກັບຄຳຕິຊົມ</string>
-    <string name="report_notification_reply">ການຕອບກັບ <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">ນະໂບບາຍຄວາມເປັນສ່ວນຕົວ</string>
 </resources>

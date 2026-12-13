@@ -16,8 +16,8 @@
 
 package io.github.aaron_gh.sandfly.screenreader.report
 
-import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class ProblemReportTest {
@@ -30,33 +30,43 @@ class ProblemReportTest {
       description = "It skips.\n",
       steps = "1. Open\n2. Swipe",
       email = "",
-      version = "SandFly 0.1.2, build 790",
+      version = "Access Tech Screen Reader 1.1, build 790",
       device = listOf("Android 16 (API 36)"),
       log = null,
     )
 
   @Test
-  fun theJsonHasTheFilledFieldsTrimmed() {
-    val json = bug.toJson()
-    assertEquals(
-      setOf("type", "area", "title", "description", "steps", "version", "device"),
-      json.keys().asSequence().toSet(),
-    )
-    assertEquals("Focus skips a row", json.getString("title"))
-    assertEquals("It skips.", json.getString("description"))
-    assertEquals("Android 16 (API 36)", json.getJSONArray("device").getString(0))
+  fun theTextHasTheFilledFieldsAndLeavesTheEmptyOnesOut() {
+    val text = bug.toText()
+    assertTrue(text.contains("Type: Incorrect behavior"))
+    assertTrue(text.contains("Area: Speech"))
+    assertTrue(text.contains("Title: Focus skips a row\n"))
+    assertTrue(text.contains("Description:\nIt skips.\n"))
+    assertTrue(text.contains("Steps to reproduce:\n1. Open\n2. Swipe"))
+    assertTrue(text.contains("Version: Access Tech Screen Reader 1.1, build 790"))
+    assertTrue(text.contains("Device:\n- Android 16 (API 36)"))
+    // The app and the email address are empty, so they have no line of their own.
+    assertFalse(text.contains("App:"))
+    assertFalse(text.contains("Email:"))
   }
 
   @Test
   fun aSuggestionHasNoSteps() {
-    assertFalse(bug.copy(type = ProblemReport.SUGGESTION).toJson().has("steps"))
+    assertFalse(bug.copy(type = ProblemReport.SUGGESTION).toText().contains("Steps"))
+  }
+
+  @Test
+  fun aReportWithoutALogSaysSo() {
+    assertTrue(bug.toText().contains("Log: not included."))
   }
 
   @Test
   fun aLongLogKeepsItsEnd() {
     val log = "a".repeat(ProblemReport.MAX_LOG) + "end"
-    val sent = bug.copy(log = log).toJson().getString("log")
-    assertEquals(ProblemReport.MAX_LOG, sent.length)
-    assertEquals("end", sent.takeLast(3))
+    val text = bug.copy(log = log).toText()
+    assertTrue(text.endsWith("end\n"))
+    assertTrue(text.contains("Log:\n"))
+    // The end of the log, and not a character more than a report holds.
+    assertTrue(text.length < ProblemReport.MAX_LOG + 1_000)
   }
 }

@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">正在发送</string>
     <string name="problem_report_missing_fields">输入标题和说明。</string>
     <string name="problem_report_invalid_email">输入有效的电子邮件地址。</string>
-    <string name="problem_report_sent">反馈已发送。</string>
-    <string name="problem_report_rate_limited">发送的反馈太多。请稍后再试。</string>
-    <string name="problem_report_no_connection">反馈未发送。请检查互联网连接。</string>
     <string name="problem_report_not_sent">反馈未发送。请稍后再试。</string>
     <string-array name="problem_report_type_entries">
         <item>行为不正确</item>
@@ -43,43 +40,13 @@
         <item>其他</item>
     </string-array>
     <string name="title_report_new">新反馈</string>
-    <string name="title_report_inbox">收件箱</string>
     <string name="title_report_drafts">草稿</string>
-    <string name="report_inbox_empty">未发送反馈</string>
     <string name="report_drafts_empty">无草稿</string>
     <string name="report_just_now">刚才</string>
     <string name="report_untitled">无题</string>
     <string name="report_draft_summary"><xliff:g id="when" example="5 minutes ago">%1$s</xliff:g>更改</string>
-    <string name="report_sent_at"><xliff:g id="when" example="2 days ago">%1$s</xliff:g>发送</string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> 条新回复</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> 条新回复</item>
-    </plurals>
-    <string name="report_status_changed">状态改变</string>
-    <string name="report_status_open">未关闭</string>
-    <string name="report_status_completed">已关闭、已完成</string>
-    <string name="report_status_not_planned">已关闭，未计划</string>
-    <string name="report_status_duplicate">已关闭、重复</string>
-    <string name="report_status_unknown">已删除</string>
-    <string name="title_report_status">状态</string>
-    <string name="title_report_your_report">您的反馈</string>
-    <string name="title_report_messages">留言</string>
-    <string name="report_message_from_developer">开发者，<xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">您，<xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">回复</string>
-    <string name="title_report_reply_text">您的回复</string>
-    <string name="title_report_send_reply">发送回复</string>
-    <string name="report_reply_sent">回复已发送。</string>
-    <string name="report_reply_not_sent">回复未发送。请稍后再试。</string>
-    <string name="title_report_remove">从收件箱中删除</string>
-    <string name="dialog_title_report_remove">从收件箱中删除此反馈吗？</string>
-    <string name="dialog_message_report_remove">此报告的回复将不再发送到这部手机。</string>
     <string name="title_report_delete_draft">删除草稿</string>
     <string name="dialog_title_report_delete_draft">删除这个草稿吗？</string>
     <string name="button_report_delete">删除</string>
-    <string name="report_missing">此反馈不再出现在收件箱中。</string>
-    <string name="notification_channel_problem_reports">反馈回复</string>
-    <string name="report_notification_reply">对<xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>的回复</string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">隐私权政策</string>
 </resources>

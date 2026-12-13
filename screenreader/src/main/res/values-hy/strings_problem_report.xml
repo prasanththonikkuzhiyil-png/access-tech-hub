@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Ուղարկում</string>
     <string name="problem_report_missing_fields">Մուտքագրեք վերնագիր և նկարագրություն։</string>
     <string name="problem_report_invalid_email">Մուտքագրեք վավեր էլփոստի հասցե։</string>
-    <string name="problem_report_sent">Հետադարձ կապն ուղարկվեց։</string>
-    <string name="problem_report_rate_limited">Չափազանց շատ կարծիքներ են ուղարկվել։ Փորձեք ավելի ուշ։</string>
-    <string name="problem_report_no_connection">Կարծիքը չի ուղարկվել։ Ստուգեք ինտերնետ կապը։</string>
     <string name="problem_report_not_sent">Կարծիքը չի ուղարկվել։ Փորձեք ավելի ուշ։</string>
     <string-array name="problem_report_type_entries">
         <item>Սխալ աշխատանք</item>
@@ -43,43 +40,13 @@
         <item>Այլ</item>
     </string-array>
     <string name="title_report_new">Նոր կարծիք</string>
-    <string name="title_report_inbox">Մուտքի արկղ</string>
     <string name="title_report_drafts">Սևագրեր</string>
-    <string name="report_inbox_empty">Ոչ մի արձագանք չի ուղարկվել</string>
     <string name="report_drafts_empty">Սևագրեր չկան</string>
     <string name="report_just_now">հենց հիմա</string>
     <string name="report_untitled">Անվերնագիր</string>
     <string name="report_draft_summary">Փոխվել է <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">ուղարկված է <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> նոր պատասխան</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> նոր պատասխաններ</item>
-    </plurals>
-    <string name="report_status_changed">կարգավիճակը փոխվել է</string>
-    <string name="report_status_open">Բաց</string>
-    <string name="report_status_completed">Փակված, ավարտված</string>
-    <string name="report_status_not_planned">Փակ, պլանավորված չէ</string>
-    <string name="report_status_duplicate">Փակ, կրկնօրինակ</string>
-    <string name="report_status_unknown">Հեռացված է</string>
-    <string name="title_report_status">Կարգավիճակ</string>
-    <string name="title_report_your_report">Ձեր կարծիքը</string>
-    <string name="title_report_messages">Հաղորդագրություններ</string>
-    <string name="report_message_from_developer">Մշակող, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Դուք, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Պատասխան</string>
-    <string name="title_report_reply_text">Ձեր պատասխանը</string>
-    <string name="title_report_send_reply">Պատասխան ուղարկել</string>
-    <string name="report_reply_sent">Պատասխանն ուղարկվեց։</string>
-    <string name="report_reply_not_sent">Պատասխանը չի ուղարկվել։ Փորձեք ավելի ուշ։</string>
-    <string name="title_report_remove">Հեռացնել մուտքի արկղից</string>
-    <string name="dialog_title_report_remove">Հեռացնե՞լ այս կարծիքը մուտքի արկղից</string>
-    <string name="dialog_message_report_remove">Դրա պատասխաններն այլևս չեն հասնի այս հեռախոսին։</string>
     <string name="title_report_delete_draft">Ջնջել սևագիրը</string>
     <string name="dialog_title_report_delete_draft">Ջնջե՞լ այս սևագիրը</string>
     <string name="button_report_delete">Ջնջել</string>
-    <string name="report_missing">Այս կարծիքն այլևս մուտքի արկղում չէ։</string>
-    <string name="notification_channel_problem_reports">Հետադարձ կապի պատասխաններ</string>
-    <string name="report_notification_reply">Պատասխան <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>-ին</string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Գաղտնիության քաղաքականություն</string>
 </resources>

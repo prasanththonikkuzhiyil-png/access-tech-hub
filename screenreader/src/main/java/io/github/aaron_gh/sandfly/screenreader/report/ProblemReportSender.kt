@@ -18,7 +18,10 @@ package io.github.aaron_gh.sandfly.screenreader.report
 
 import android.app.Activity
 import android.app.ActivityManager
+import android.content.ActivityNotFoundException
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import android.os.Handler
 import android.os.Looper
 import android.os.PowerManager
@@ -30,44 +33,35 @@ import androidx.annotation.WorkerThread
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
-import io.github.aaron_gh.sandfly.screenreader.network.NetworkForeground
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import java.io.BufferedReader
 import java.io.File
 import java.io.IOException
-import java.net.HttpURLConnection
-import java.net.URL
-import org.json.JSONArray
-import org.json.JSONException
-import org.json.JSONObject
 import java.util.concurrent.Callable
 import java.util.concurrent.LinkedBlockingQueue
 import java.util.concurrent.ThreadPoolExecutor
 import java.util.concurrent.TimeUnit
 
 /**
- * Talks to the report server, which creates the GitHub issues: sends problem reports, reads the
- * status and replies of sent ones, and sends the reporter's replies.
+ * Sends problem reports to the developer: builds the report as the text of an email, and opens the
+ * reporter's own mail app with it, so that the report leaves the phone through their mail account
+ * rather than through a server of ours. The report can be read in the mail app before it is sent.
  */
 object ProblemReportSender {
   enum class Result {
-    SENT,
-    RATE_LIMITED,
-    NO_CONNECTION,
+    /** The mail app opened with the report in it. */
+    OPENED,
+    /** The device has no app that sends email. */
+    NO_MAIL_APP,
+    /** The report could not be built, such as when there was no memory for its log. */
     NOT_SENT,
   }
 
   private const val TAG = "ProblemReportSender"
-  // The Worker in tools/report-worker.
-  private const val SERVER = "https://sandfly-reports.aaron-graham-hewitt.workers.dev"
-  private const val REPORT_URL = "$SERVER/report"
-  private const val THREADS_URL = "$SERVER/threads"
-  private const val REPLY_URL = "$SERVER/reply"
-  /** The most tokens the server takes in one request for threads. */
-  private const val MAX_TOKENS = 20
-  private const val HTTP_OK = 200
-  private const val HTTP_CREATED = 201
-  private const val HTTP_TOO_MANY_REQUESTS = 429
+
+  /** The address that reports go to: the developer's. */
+  const val REPORT_ADDRESS = "accesstechhub@gmail.com"
+
   private const val LOG_LINES = 10_000
 
   /** The most lines and characters of the log of each of SandFly's other processes. */
@@ -88,8 +82,6 @@ object ProblemReportSender {
    * many a second while SandFly reads, and would leave room for only the last second or two.
    */
   internal const val MAIN_LOG_PRIORITY = "*:D"
-  private const val HTTP_BAD_REQUEST = 400
-  private const val HTTP_TOO_LARGE = 413
 
   /** The folder of the IDs of SandFly's other processes, by process name. */
   private const val PROCESS_IDS_DIR = "process-ids"
@@ -99,8 +91,8 @@ object ProblemReportSender {
   private val executor = ThreadPoolExecutor(0, 1, 30, TimeUnit.SECONDS, LinkedBlockingQueue())
   private val mainHandler = Handler(Looper.getMainLooper())
 
-  // One thread at most, which ends when idle. Not [executor], whose sends can take a minute and
-  // would delay a read that has to come before the report form's own output.
+  // One thread at most, which ends when idle. Not [executor], whose report can take a moment to
+  // build and would delay a read that has to come before the report form's own output.
   private val snapshotExecutor =
     ThreadPoolExecutor(0, 1, 30, TimeUnit.SECONDS, LinkedBlockingQueue())
   private val logSnapshot =
@@ -127,17 +119,14 @@ object ProblemReportSender {
 
       override fun onDestroy(owner: LifecycleOwner) {
         val activity = owner as? Activity ?: return
-        if (!activity.isChangingConfigurations) logSnapshot.endVisit(System.identityHashCode(owner))
+        if (!activity.isChangingConfigurations) logSnapshot.endVisit(System.identityHashCode(activity))
       }
     }
 
-  /** True from [send] until its result is delivered. */
+  /** True from [send] until the mail app opens or the report fails to be built. */
   @Volatile
   var isSending = false
     private set
-
-  /** The status and messages of a sent report, as the report server has them. */
-  data class ReportThread(val token: String, val status: String, val messages: List<ReportMessage>)
 
   /**
    * Call when a report screen is shown in [activity]. Starts a visit to the report screens, with a
@@ -171,11 +160,11 @@ object ProblemReportSender {
   }
 
   /**
-   * Sends the [report], with SandFly's log if [withLog], and calls [done] on the main thread with
-   * the result and, once sent, the token the server knows the report by. The logcat text is the
-   * snapshot read when the report screens opened, or the log at the time of sending if there is
-   * none or [inMultiWindow], where the reporter can reproduce a problem in the other pane. The
-   * head sections are always read at the time of sending.
+   * Builds the [report] as an email, with SandFly's log if [withLog], and opens the mail app with
+   * it, addressed to [REPORT_ADDRESS]. Calls [done] on the main thread with the result. The logcat
+   * text is the snapshot read when the report screens opened, or the log at the time of sending if
+   * there is none or [inMultiWindow], where the reporter can reproduce a problem in the other pane.
+   * The head sections are always read at the time of sending.
    */
   @MainThread
   fun send(
@@ -183,200 +172,65 @@ object ProblemReportSender {
     report: ProblemReport,
     withLog: Boolean,
     inMultiWindow: Boolean,
-    done: (Result, String?) -> Unit,
+    done: (Result) -> Unit,
   ) {
     isSending = true
     val appContext = context.applicationContext
     if (!withLog || inMultiWindow) logSnapshot.discard()
     val snapshot = logSnapshot.current()
     executor.execute {
-      val (result, answer) =
+      val text =
         try {
-          sendReport(
-            appContext,
+          val withLogcat =
             if (withLog) report.copy(log = logWithCrash(appContext, logSnapshot.await(snapshot)))
-            else report,
-          )
+            else report
+          withLogcat.toText()
         } catch (e: Throwable) {
-          // Building the log copies up to 400,000 characters several times, which can run out of
+          // Building the log copies up to 100,000 characters several times, which can run out of
           // memory on a watch.
-          LogUtils.e(TAG, "Report not sent: %s", e)
-          Result.NOT_SENT to null
+          LogUtils.e(TAG, "Report not built: %s", e)
+          null
         }
-      if (withLog && result == Result.SENT) {
-        CrashLog.clear(appContext)
-        TurnOffLog.clear(appContext)
-        StallLog.clear(appContext)
-      }
-      val token = answer?.optString("token")?.takeIf { it.isNotEmpty() }
       mainHandler.post {
         isSending = false
-        // A report that was not sent can be sent again, with the same log.
-        if (result == Result.SENT) logSnapshot.clearSent(snapshot)
-        done(result, token)
+        if (text == null) {
+          done(Result.NOT_SENT)
+          return@post
+        }
+        val result = openMailApp(appContext, emailSubject(report), text)
+        if (result == Result.OPENED) logSnapshot.clearSent(snapshot)
+        done(result)
       }
     }
   }
 
-  /** Sends a reply to the report with [token], and calls [done] on the main thread. */
+  /**
+   * Opens the mail app on an email to [REPORT_ADDRESS], with [subject] and [body]. The reporter
+   * sends it from the mail app, so the report never leaves the phone without them seeing it.
+   */
   @MainThread
-  fun reply(context: Context, token: String, body: String, done: (Result, ReportMessage?) -> Unit) {
-    val appContext = context.applicationContext
-    executor.execute {
-      val (result, answer) =
-        try {
-          post(appContext, REPLY_URL, JSONObject().put("token", token).put("body", body))
-        } catch (e: Throwable) {
-          LogUtils.e(TAG, "Reply not sent: %s", e)
-          Result.NOT_SENT to null
-        }
-      val message =
-        answer?.let {
-          ReportMessage(it.optLong("id"), fromDeveloper = false, body = body, at = it.optString("at"))
-        }
-      mainHandler.post { done(result, message) }
-    }
-  }
-
-  /** Reads the threads of the reports with [tokens], or returns null if they can't be read. */
-  @WorkerThread
-  fun threads(context: Context, tokens: List<String>): List<ReportThread>? {
-    val threads = mutableListOf<ReportThread>()
-    for (chunk in tokens.chunked(MAX_TOKENS)) {
-      val (result, answer) =
-        post(context, THREADS_URL, JSONObject().put("tokens", JSONArray(chunk)), HTTP_OK)
-      if (result != Result.SENT || answer == null) return null
-      try {
-        threads += parseThreads(answer)
-      } catch (e: JSONException) {
-        LogUtils.w(TAG, "Cannot read the threads: %s", e)
-        return null
-      }
-    }
-    return threads
-  }
-
-  @VisibleForTesting
-  fun parseThreads(answer: JSONObject): List<ReportThread> {
-    val array = answer.getJSONArray("threads")
-    return (0 until array.length()).map { index ->
-      val thread = array.getJSONObject(index)
-      val messages = thread.optJSONArray("messages") ?: JSONArray()
-      ReportThread(
-        token = thread.getString("token"),
-        status = thread.optString("status", SentReport.STATUS_OPEN),
-        messages =
-          (0 until messages.length()).map {
-            val message = messages.getJSONObject(it)
-            ReportMessage(
-              id = message.getLong("id"),
-              fromDeveloper = message.optString("from") == "developer",
-              body = message.optString("body"),
-              at = message.optString("at"),
-            )
-          },
-      )
-    }
-  }
-
-  /**
-   * Sends [report]. A server from before longer logs turns a long one down, so then it is sent
-   * again with the end of the log that such a server takes.
-   */
-  @WorkerThread
-  private fun sendReport(context: Context, report: ProblemReport): Pair<Result, JSONObject?> {
-    val log = report.log
-    if (log == null || log.length <= ProblemReport.OLD_MAX_LOG) {
-      return post(context, REPORT_URL, report.toJson())
-    }
-    var turnedDown = false
-    val sent = post(context, REPORT_URL, report.toJson(), onBadRequest = { turnedDown = true })
-    if (!turnedDown) return sent
-    LogUtils.w(TAG, "The report server turned the long log down; sending a shorter one")
-    val shorter = log.takeLast(ProblemReport.OLD_MAX_LOG).substringAfter('\n')
-    return post(context, REPORT_URL, report.copy(log = shorter).toJson())
-  }
-
-  /**
-   * Posts [json] to [url], and returns the result and the server's answer. [onBadRequest] runs when
-   * the server turns the request down as wrong or too large.
-   */
-  @WorkerThread
-  private fun post(
-    context: Context,
-    url: String,
-    json: JSONObject,
-    success: Int = HTTP_CREATED,
-    onBadRequest: () -> Unit = {},
-  ): Pair<Result, JSONObject?> =
-    NetworkForeground.run { postNow(context, url, json, success, onBadRequest) }
-
-  @WorkerThread
-  private fun postNow(
-    context: Context,
-    url: String,
-    json: JSONObject,
-    success: Int,
-    onBadRequest: () -> Unit,
-  ): Pair<Result, JSONObject?> {
-    val connection: HttpURLConnection =
-      try {
-        openConnection(context, url)
-      } catch (e: IOException) {
-        return Result.NO_CONNECTION to null
-      }
+  private fun openMailApp(context: Context, subject: String, body: String): Result {
+    val intent =
+      Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$REPORT_ADDRESS"))
+        .putExtra(Intent.EXTRA_SUBJECT, subject)
+        .putExtra(Intent.EXTRA_TEXT, body)
+        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     return try {
-      connection.requestMethod = "POST"
-      connection.doOutput = true
-      connection.setRequestProperty("Content-Type", "application/json; charset=utf-8")
-      val body = json.toString().toByteArray(Charsets.UTF_8)
-      connection.setFixedLengthStreamingMode(body.size)
-      connection.outputStream.use { it.write(body) }
-      when (val code = connection.responseCode) {
-        success -> Result.SENT to readAnswer(connection)
-        HTTP_TOO_MANY_REQUESTS -> Result.RATE_LIMITED to null
-        else -> {
-          if (code == HTTP_BAD_REQUEST || code == HTTP_TOO_LARGE) onBadRequest()
-          LogUtils.w(TAG, "Report server returned %d", code)
-          Result.NOT_SENT to null
-        }
-      }
-    } catch (e: IOException) {
-      LogUtils.w(TAG, "Report server not reached: %s", e)
-      Result.NO_CONNECTION to null
-    } finally {
-      connection.disconnect()
+      context.startActivity(intent)
+      Result.OPENED
+    } catch (e: ActivityNotFoundException) {
+      LogUtils.w(TAG, "No mail app to send the report: %s", e)
+      Result.NO_MAIL_APP
+    } catch (e: RuntimeException) {
+      LogUtils.w(TAG, "The mail app did not open: %s", e)
+      Result.NOT_SENT
     }
   }
 
-  /** The server's JSON answer, or null if it can't be read or is too long. */
-  private fun readAnswer(connection: HttpURLConnection): JSONObject? =
-    try {
-      val text =
-        connection.inputStream.use { input ->
-          val output = java.io.ByteArrayOutputStream()
-          val buffer = ByteArray(BUFFER_BYTES)
-          while (true) {
-            val count = input.read(buffer)
-            if (count < 0) break
-            output.write(buffer, 0, count)
-            if (output.size() > MAX_ANSWER_BYTES) throw IOException("The answer is too long")
-          }
-          output.toByteArray().decodeToString()
-        }
-      JSONObject(text)
-    } catch (e: IOException) {
-      LogUtils.w(TAG, "Cannot read the report server's answer: %s", e)
-      null
-    } catch (e: JSONException) {
-      LogUtils.w(TAG, "Cannot read the report server's answer: %s", e)
-      null
-    }
-
-  private const val BUFFER_BYTES = 8192
-
-  /** The most of an answer that is read: 20 threads of up to 100 messages. */
-  private const val MAX_ANSWER_BYTES = 4 * 1024 * 1024
+  /** The subject of the report's email: its type and its title. */
+  @VisibleForTesting
+  internal fun emailSubject(report: ProblemReport): String =
+    "Access Tech Screen Reader report: ${report.type} - ${report.oneLineTitle}"
 
   /**
    * The log, after SandFly's last crash, last turn-off and main thread stalls if there were any,
@@ -668,21 +522,4 @@ object ProblemReportSender {
   private const val PIPELINE_MARKER = " Pipeline: execute() "
   private const val ACTORS_MARKER = " Actors: act() "
   private const val MAX_PIPELINE_LINE = 300
-
-  private const val CONNECTION_TIMEOUT_MS = 30_000
-
-  /** Opens a connection to [url] with SandFly's timeouts and user agent. */
-  private fun openConnection(context: Context, url: String): HttpURLConnection {
-    val connection = URL(url).openConnection() as HttpURLConnection
-    connection.connectTimeout = CONNECTION_TIMEOUT_MS
-    connection.readTimeout = CONNECTION_TIMEOUT_MS
-    val version =
-      try {
-        context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: ""
-      } catch (e: Exception) {
-        ""
-      }
-    connection.setRequestProperty("User-Agent", "SandFly/$version")
-    return connection
-  }
 }

@@ -17,7 +17,6 @@
 package io.github.aaron_gh.sandfly.screenreader.report
 
 import android.content.Context
-import androidx.annotation.VisibleForTesting
 import io.github.aaron_gh.sandfly.screenreader.utils.FileReplace
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import java.io.File
@@ -27,7 +26,7 @@ import org.json.JSONArray
 import org.json.JSONException
 import org.json.JSONObject
 
-/** A report being written, kept until it is sent or deleted. */
+/** A report being written, kept until it goes to the mail app or is deleted. */
 data class ReportDraft(
   val id: String = UUID.randomUUID().toString(),
   val type: String = ProblemReport.DEFAULT_TYPE,
@@ -42,65 +41,12 @@ data class ReportDraft(
     get() = title.isBlank() && app.isBlank() && description.isBlank() && steps.isBlank()
 }
 
-/** A message about a sent report, from the developer or from the reporter. */
-data class ReportMessage(val id: Long, val fromDeveloper: Boolean, val body: String, val at: String)
-
-/** A sent report, with the conversation about it. */
-data class SentReport(
-  val id: String,
-  /** The secret the report server knows the report by. */
-  val token: String,
-  val type: String,
-  val title: String,
-  val description: String,
-  val sentAt: Long,
-  val status: String = STATUS_OPEN,
-  val messages: List<ReportMessage> = emptyList(),
-  /** When the status last changed, or the report was sent. */
-  val statusChangedAt: Long = sentAt,
-  /** The newest developer message that the reporter has opened. */
-  val readMessageId: Long = 0,
-  /** The status that the reporter has opened. */
-  val readStatus: String = STATUS_OPEN,
-  /** The newest developer message and the status that a notification was posted for. */
-  val notifiedMessageId: Long = 0,
-  val notifiedStatus: String = STATUS_OPEN,
-  /** A reply being written. */
-  val replyDraft: String = "",
-) {
-  val unreadMessages: Int
-    get() = messages.count { it.fromDeveloper && it.id > readMessageId }
-
-  val statusUnread: Boolean
-    get() = status != readStatus
-
-  val isClosed: Boolean
-    get() = status != STATUS_OPEN && status != STATUS_UNKNOWN
-
-  /** Whether replies and status changes are still checked for. */
-  fun isFollowed(now: Long): Boolean =
-    status != STATUS_UNKNOWN && (!isClosed || now - statusChangedAt < FOLLOW_CLOSED_MS)
-
-  companion object {
-    const val STATUS_OPEN = "open"
-    const val STATUS_COMPLETED = "completed"
-    const val STATUS_NOT_PLANNED = "not_planned"
-    const val STATUS_DUPLICATE = "duplicate"
-    /** The report server no longer knows the report. */
-    const val STATUS_UNKNOWN = "unknown"
-
-    /** How long a closed report is still checked, in case it is reopened or answered. */
-    const val FOLLOW_CLOSED_MS = 30L * 24 * 60 * 60 * 1000
-  }
-}
-
 /**
- * Keeps drafts and sent reports in a file in device-protected storage, so that the service can
- * check for replies before the phone is first unlocked.
+ * Keeps drafts in a file in device-protected storage, so that a draft can be written before the
+ * phone is first unlocked. A report that is sent is kept by the reporter's mail app, not here.
  */
 class ReportStore private constructor(private val file: File) {
   private var drafts = mutableListOf<ReportDraft>()
-  private var sent = mutableListOf<SentReport>()
   private val listeners = mutableListOf<() -> Unit>()
 
   init {
@@ -114,30 +60,12 @@ class ReportStore private constructor(private val file: File) {
 
   @Synchronized fun draft(id: String): ReportDraft? = drafts.firstOrNull { it.id == id }
 
-  @Synchronized fun sentReports(): List<SentReport> = sent.sortedByDescending { it.sentAt }
-
-  @Synchronized fun sentReport(id: String): SentReport? = sent.firstOrNull { it.id == id }
-
   fun putDraft(draft: ReportDraft) = change {
     drafts.removeAll { it.id == draft.id }
     drafts += draft.copy(updatedAt = System.currentTimeMillis())
   }
 
   fun deleteDraft(id: String) = change { drafts.removeAll { it.id == id } }
-
-  /** Moves the draft with [draftId] to the sent reports as [report]. */
-  fun markSent(draftId: String, report: SentReport) = change {
-    drafts.removeAll { it.id == draftId }
-    sent += report
-  }
-
-  /** Changes the sent report with [id] with [update], if it is there. */
-  fun updateSent(id: String, update: (SentReport) -> SentReport) = change {
-    val index = sent.indexOfFirst { it.id == id }
-    if (index >= 0) sent[index] = update(sent[index])
-  }
-
-  fun deleteSent(id: String) = change { sent.removeAll { it.id == id } }
 
   /** Calls [listener] on the thread that changed the store, after each change. */
   @Synchronized fun addListener(listener: () -> Unit) {
@@ -163,7 +91,6 @@ class ReportStore private constructor(private val file: File) {
     try {
       val root = JSONObject(file.readText())
       drafts = parseDrafts(root.optJSONArray("drafts")).toMutableList()
-      sent = parseSent(root.optJSONArray("sent")).toMutableList()
     } catch (e: IOException) {
       LogUtils.e(TAG, "Cannot read the reports: %s", e)
     } catch (e: JSONException) {
@@ -172,7 +99,7 @@ class ReportStore private constructor(private val file: File) {
   }
 
   private fun save() {
-    val root = JSONObject().put("drafts", draftsJson(drafts)).put("sent", sentJson(sent))
+    val root = JSONObject().put("drafts", draftsJson(drafts))
     val temporary = File(file.parentFile, "${file.name}.tmp")
     try {
       temporary.writeText(root.toString())
@@ -198,8 +125,6 @@ class ReportStore private constructor(private val file: File) {
               )
               .also { instance = it }
         }
-
-    @VisibleForTesting fun forFile(file: File): ReportStore = ReportStore(file)
 
     private fun draftsJson(drafts: List<ReportDraft>) =
       JSONArray(
@@ -227,66 +152,6 @@ class ReportStore private constructor(private val file: File) {
           description = it.optString("description"),
           steps = it.optString("steps"),
           updatedAt = it.optLong("updatedAt"),
-        )
-      }
-
-    private fun sentJson(reports: List<SentReport>) =
-      JSONArray(
-        reports.map { report ->
-          JSONObject()
-            .put("id", report.id)
-            .put("token", report.token)
-            .put("type", report.type)
-            .put("title", report.title)
-            .put("description", report.description)
-            .put("sentAt", report.sentAt)
-            .put("status", report.status)
-            .put("statusChangedAt", report.statusChangedAt)
-            .put("readMessageId", report.readMessageId)
-            .put("readStatus", report.readStatus)
-            .put("notifiedMessageId", report.notifiedMessageId)
-            .put("notifiedStatus", report.notifiedStatus)
-            .put("replyDraft", report.replyDraft)
-            .put(
-              "messages",
-              JSONArray(
-                report.messages.map {
-                  JSONObject()
-                    .put("id", it.id)
-                    .put("fromDeveloper", it.fromDeveloper)
-                    .put("body", it.body)
-                    .put("at", it.at)
-                }
-              ),
-            )
-        }
-      )
-
-    private fun parseSent(array: JSONArray?): List<SentReport> =
-      objects(array).map {
-        SentReport(
-          id = it.getString("id"),
-          token = it.getString("token"),
-          type = it.optString("type"),
-          title = it.optString("title"),
-          description = it.optString("description"),
-          sentAt = it.optLong("sentAt"),
-          status = it.optString("status", SentReport.STATUS_OPEN),
-          statusChangedAt = it.optLong("statusChangedAt"),
-          readMessageId = it.optLong("readMessageId"),
-          readStatus = it.optString("readStatus", SentReport.STATUS_OPEN),
-          notifiedMessageId = it.optLong("notifiedMessageId"),
-          notifiedStatus = it.optString("notifiedStatus", SentReport.STATUS_OPEN),
-          replyDraft = it.optString("replyDraft"),
-          messages =
-            objects(it.optJSONArray("messages")).map { message ->
-              ReportMessage(
-                id = message.getLong("id"),
-                fromDeveloper = message.getBoolean("fromDeveloper"),
-                body = message.optString("body"),
-                at = message.optString("at"),
-              )
-            },
         )
       }
 

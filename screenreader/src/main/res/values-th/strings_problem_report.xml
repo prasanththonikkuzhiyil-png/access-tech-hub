@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">กำลังส่ง</string>
     <string name="problem_report_missing_fields">ป้อนชื่อและคำอธิบาย</string>
     <string name="problem_report_invalid_email">ป้อนที่อยู่อีเมลที่ถูกต้อง</string>
-    <string name="problem_report_sent">ส่งคำติชมแล้ว</string>
-    <string name="problem_report_rate_limited">ส่งความคิดเห็นมากเกินไป ลองอีกครั้งในภายหลัง</string>
-    <string name="problem_report_no_connection">ไม่ได้ส่งความคิดเห็น ตรวจสอบการเชื่อมต่ออินเทอร์เน็ต</string>
     <string name="problem_report_not_sent">ไม่ได้ส่งความคิดเห็น ลองอีกครั้งในภายหลัง</string>
     <string-array name="problem_report_type_entries">
         <item>ทำงานไม่ถูกต้อง</item>
@@ -43,43 +40,13 @@
         <item>อื่นๆ</item>
     </string-array>
     <string name="title_report_new">ความคิดเห็นใหม่</string>
-    <string name="title_report_inbox">กล่องจดหมาย</string>
     <string name="title_report_drafts">ฉบับร่าง</string>
-    <string name="report_inbox_empty">ไม่มีการส่งข้อเสนอแนะ</string>
     <string name="report_drafts_empty">ไม่มีฉบับร่าง</string>
     <string name="report_just_now">เมื่อสักครู่</string>
     <string name="report_untitled">ไม่มีชื่อ</string>
     <string name="report_draft_summary">เปลี่ยนแล้ว <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">ส่งแล้ว <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one">การตอบกลับใหม่ <xliff:g id="count" example="1">%1$d</xliff:g> รายการ</item>
-        <item quantity="other">การตอบกลับใหม่ <xliff:g id="count" example="2">%1$d</xliff:g> รายการ</item>
-    </plurals>
-    <string name="report_status_changed">สถานะเปลี่ยนไป</string>
-    <string name="report_status_open">เปิดอยู่</string>
-    <string name="report_status_completed">ปิดแล้ว เสร็จเรียบร้อย</string>
-    <string name="report_status_not_planned">ปิดแล้ว ไม่มีแผน</string>
-    <string name="report_status_duplicate">ปิดแล้ว ซ้ำ</string>
-    <string name="report_status_unknown">นำออกแล้ว</string>
-    <string name="title_report_status">สถานะ</string>
-    <string name="title_report_your_report">ความคิดเห็นของคุณ</string>
-    <string name="title_report_messages">ข้อความ</string>
-    <string name="report_message_from_developer">นักพัฒนา <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">คุณ <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">คำตอบ</string>
-    <string name="title_report_reply_text">คำตอบของคุณ</string>
-    <string name="title_report_send_reply">ส่งคำตอบ</string>
-    <string name="report_reply_sent">ส่งคำตอบแล้ว</string>
-    <string name="report_reply_not_sent">ไม่ได้ส่งคำตอบ ลองอีกครั้งในภายหลัง</string>
-    <string name="title_report_remove">ลบออกจากกล่องจดหมาย</string>
-    <string name="dialog_title_report_remove">ลบความคิดเห็นนี้ออกจากกล่องจดหมายใช่ไหม</string>
-    <string name="dialog_message_report_remove">การตอบกลับจะไม่ส่งถึงโทรศัพท์เครื่องนี้อีกต่อไป</string>
     <string name="title_report_delete_draft">ลบฉบับร่าง</string>
     <string name="dialog_title_report_delete_draft">ลบฉบับร่างนี้ใช่ไหม</string>
     <string name="button_report_delete">ลบ</string>
-    <string name="report_missing">ความคิดเห็นนี้ไม่ได้อยู่ในกล่องจดหมายอีกต่อไป</string>
-    <string name="notification_channel_problem_reports">ตอบกลับข้อเสนอแนะ</string>
-    <string name="report_notification_reply">การตอบกลับ <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">นโยบายความเป็นส่วนตัว</string>
 </resources>

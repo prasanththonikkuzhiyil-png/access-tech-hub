@@ -16,12 +16,9 @@
 
 package io.github.aaron_gh.sandfly.screenreader.report
 
-import org.json.JSONArray
-import org.json.JSONObject
-
 /**
- * A problem report, sent as JSON to the report server in tools/report-worker. The limits match
- * the server's, which refuses longer fields.
+ * A problem report, which goes to the developer as the text of an email that the reporter's own
+ * mail app sends.
  */
 data class ProblemReport(
   val type: String,
@@ -38,26 +35,55 @@ data class ProblemReport(
   val isSuggestion: Boolean
     get() = type == SUGGESTION
 
-  /** The title on one line, as the report server takes it: pasted or dictated text can break it. */
+  /** The title on one line: pasted or dictated text can break it. */
   val oneLineTitle: String
     get() = title.replace(Regex("\\s+"), " ").trim()
 
-  fun toJson(): JSONObject =
-    JSONObject().apply {
-      put("type", type)
-      putIfFilled("area", area)
-      put("title", oneLineTitle)
-      putIfFilled("app", app)
-      put("description", description.trim())
-      if (!isSuggestion) putIfFilled("steps", steps)
-      putIfFilled("email", email)
-      put("version", version)
-      put("device", JSONArray(device))
-      log?.takeIf { it.isNotEmpty() }?.let { put("log", it.takeLast(MAX_LOG)) }
+  /**
+   * The report as the body of the email: the fields that were filled in, the version, the device,
+   * and the end of the log, or a line saying that no log is included.
+   */
+  fun toText(): String =
+    buildString {
+      appendLine("Access Tech Screen Reader problem report")
+      appendLine()
+      appendLine("Type: $type")
+      appendField("Area", area)
+      appendLine("Title: $oneLineTitle")
+      appendField("App", app)
+      appendLine()
+      appendLine("Description:")
+      appendLine(description.trim())
+      if (!isSuggestion) {
+        val steps = steps?.trim().orEmpty()
+        if (steps.isNotEmpty()) {
+          appendLine()
+          appendLine("Steps to reproduce:")
+          appendLine(steps)
+        }
+      }
+      appendField("Email", email, before = true)
+      appendLine()
+      appendLine("Version: $version")
+      if (device.isNotEmpty()) {
+        appendLine("Device:")
+        device.forEach { appendLine("- $it") }
+      }
+      appendLine()
+      val log = log?.takeLast(MAX_LOG).orEmpty()
+      if (log.isEmpty()) {
+        appendLine("Log: not included.")
+      } else {
+        appendLine("Log:")
+        appendLine(log)
+      }
     }
 
-  private fun JSONObject.putIfFilled(name: String, value: String?) {
-    value?.trim()?.takeIf { it.isNotEmpty() }?.let { put(name, it) }
+  private fun StringBuilder.appendField(name: String, value: String?, before: Boolean = false) {
+    val text = value?.trim().orEmpty()
+    if (text.isEmpty()) return
+    if (before) appendLine()
+    appendLine("$name: $text")
   }
 
   companion object {
@@ -67,9 +93,12 @@ data class ProblemReport(
     const val MAX_APP = 100
     const val MAX_TEXT = 10_000
     const val MAX_EMAIL = 254
-    // The server takes 400,000 characters; the rest of the log is cut from the start.
-    const val MAX_LOG = 400_000
-    // What a server from before that took.
-    const val OLD_MAX_LOG = 50_000
+
+    /**
+     * The most of the log that a report holds: 100,000 characters, about 1,500 lines. An email
+     * intent can carry about 1 MB, and a character takes two bytes of that, so a longer log would
+     * fail to reach the mail app.
+     */
+    const val MAX_LOG = 100_000
   }
 }

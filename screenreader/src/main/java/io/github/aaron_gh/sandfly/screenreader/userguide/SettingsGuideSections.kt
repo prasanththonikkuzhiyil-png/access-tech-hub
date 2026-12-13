@@ -232,8 +232,7 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.preference.base.HelpFragment" to "help",
       "$SANDFLY.preference.base.TutorialAndHelpFragment" to "help-tutorial",
       "$SANDFLY.report.ProblemReportFragment" to "help-feedback-send",
-      "$SANDFLY.report.ReportsFragment" to "help-feedback-inbox",
-      "$SANDFLY.report.ReportThreadFragment" to "help-feedback-inbox",
+      "$SANDFLY.report.ReportsFragment" to "help-feedback",
       "$SANDFLY.preference.base.DeveloperPrefFragment" to "help-developer",
       "$SANDFLY.preference.base.SandFlyDumpAccessibilityEventFragment" to "help-developer",
     )

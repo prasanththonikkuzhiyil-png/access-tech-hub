@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Жіберілуде</string>
     <string name="problem_report_missing_fields">Тақырып пен сипаттаманы енгізіңіз.</string>
     <string name="problem_report_invalid_email">Жарамды электрондық пошта мекенжайын енгізіңіз.</string>
-    <string name="problem_report_sent">Кері байланыс жіберілді.</string>
-    <string name="problem_report_rate_limited">Тым көп пікір жіберілді. Әрекетті кейінірек қайталаңыз.</string>
-    <string name="problem_report_no_connection">Пікір жіберілмеді. Интернет байланысын тексеріңіз.</string>
     <string name="problem_report_not_sent">Пікір жіберілмеді. Әрекетті кейінірек қайталаңыз.</string>
     <string-array name="problem_report_type_entries">
         <item>Қате жұмыс</item>
@@ -43,43 +40,13 @@
         <item>Басқа</item>
     </string-array>
     <string name="title_report_new">Жаңа пікір</string>
-    <string name="title_report_inbox">Кіріс жәшігі</string>
     <string name="title_report_drafts">Черновиктер</string>
-    <string name="report_inbox_empty">Пікір жіберілмеді</string>
     <string name="report_drafts_empty">Черновиктер жоқ</string>
     <string name="report_just_now">дәл қазір</string>
     <string name="report_untitled">Атаусыз</string>
     <string name="report_draft_summary"><xliff:g id="when" example="5 minutes ago">%1$s</xliff:g> өзгертілді</string>
-    <string name="report_sent_at"><xliff:g id="when" example="2 days ago">%1$s</xliff:g> жіберілді</string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> жаңа жауап</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> жаңа жауап</item>
-    </plurals>
-    <string name="report_status_changed">күй өзгерді</string>
-    <string name="report_status_open">Ашық</string>
-    <string name="report_status_completed">Жабық, аяқталды</string>
-    <string name="report_status_not_planned">Жабық, жоспарланбаған</string>
-    <string name="report_status_duplicate">Жабық, көшірме</string>
-    <string name="report_status_unknown">Жойылған</string>
-    <string name="title_report_status">Күй</string>
-    <string name="title_report_your_report">Сіздің пікіріңіз</string>
-    <string name="title_report_messages">Хабарламалар</string>
-    <string name="report_message_from_developer">Әзірлеуші, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Сіз, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Жауап</string>
-    <string name="title_report_reply_text">Сіздің жауабыңыз</string>
-    <string name="title_report_send_reply">Жауап жіберу</string>
-    <string name="report_reply_sent">Жауап жіберілді.</string>
-    <string name="report_reply_not_sent">Жауап жіберілмеді. Әрекетті кейінірек қайталаңыз.</string>
-    <string name="title_report_remove">Кіріс жәшігінен жою</string>
-    <string name="dialog_title_report_remove">Бұл пікірді кіріс жәшігінен жою керек пе?</string>
-    <string name="dialog_message_report_remove">Оған жауаптар енді бұл телефонға жетпейді.</string>
     <string name="title_report_delete_draft">Черновикті жою</string>
     <string name="dialog_title_report_delete_draft">Бұл черновикті жою керек пе?</string>
     <string name="button_report_delete">Жою</string>
-    <string name="report_missing">Бұл пікір енді кіріс жәшігінде жоқ.</string>
-    <string name="notification_channel_problem_reports">Кері байланыс жауаптары</string>
-    <string name="report_notification_reply"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g> жауабы</string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Құпиялық саясаты</string>
 </resources>

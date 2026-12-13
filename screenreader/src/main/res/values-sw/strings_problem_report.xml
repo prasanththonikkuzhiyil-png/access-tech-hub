@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Inatuma</string>
     <string name="problem_report_missing_fields">Weka kichwa na maelezo.</string>
     <string name="problem_report_invalid_email">Weka anwani sahihi ya barua pepe.</string>
-    <string name="problem_report_sent">Maoni yametumwa.</string>
-    <string name="problem_report_rate_limited">Maoni mengi sana yametumwa. Jaribu tena baadaye.</string>
-    <string name="problem_report_no_connection">Maoni hayajatumwa. Angalia muunganisho wa intaneti.</string>
     <string name="problem_report_not_sent">Maoni hayajatumwa. Jaribu tena baadaye.</string>
     <string-array name="problem_report_type_entries">
         <item>Tabia isiyo sahihi</item>
@@ -43,43 +40,13 @@
         <item>Nyingine</item>
     </string-array>
     <string name="title_report_new">Maoni mapya</string>
-    <string name="title_report_inbox">Kikasha</string>
     <string name="title_report_drafts">Rasimu</string>
-    <string name="report_inbox_empty">Hakuna maoni yaliyotumwa</string>
     <string name="report_drafts_empty">Hakuna rasimu</string>
     <string name="report_just_now">sasa hivi</string>
     <string name="report_untitled">Haina jina</string>
     <string name="report_draft_summary">Imebadilishwa <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">imetumwa <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one">Jibu <xliff:g id="count" example="1">%1$d</xliff:g> jipya</item>
-        <item quantity="other">Majibu <xliff:g id="count" example="2">%1$d</xliff:g> mapya</item>
-    </plurals>
-    <string name="report_status_changed">hali imebadilika</string>
-    <string name="report_status_open">Wazi</string>
-    <string name="report_status_completed">Imefungwa, imekamilika</string>
-    <string name="report_status_not_planned">Imefungwa, haijapangwa</string>
-    <string name="report_status_duplicate">Imefungwa, nakala</string>
-    <string name="report_status_unknown">Imeondolewa</string>
-    <string name="title_report_status">Hali</string>
-    <string name="title_report_your_report">Maoni yako</string>
-    <string name="title_report_messages">Ujumbe</string>
-    <string name="report_message_from_developer">Msanidi, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Wewe, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Jibu</string>
-    <string name="title_report_reply_text">Jibu lako</string>
-    <string name="title_report_send_reply">Tuma jibu</string>
-    <string name="report_reply_sent">Jibu limetumwa.</string>
-    <string name="report_reply_not_sent">Jibu halijatumwa. Jaribu tena baadaye.</string>
-    <string name="title_report_remove">Ondoa kwenye kikasha</string>
-    <string name="dialog_title_report_remove">Je, ungependa kuondoa maoni haya kwenye kikasha?</string>
-    <string name="dialog_message_report_remove">Majibu yake hayatafikia tena simu hii.</string>
     <string name="title_report_delete_draft">Futa rasimu</string>
     <string name="dialog_title_report_delete_draft">Ungependa kufuta rasimu hii?</string>
     <string name="button_report_delete">Futa</string>
-    <string name="report_missing">Maoni haya hayapo tena kwenye kikasha.</string>
-    <string name="notification_channel_problem_reports">Majibu ya maoni</string>
-    <string name="report_notification_reply">Jibu kwa <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Sera ya faragha</string>
 </resources>

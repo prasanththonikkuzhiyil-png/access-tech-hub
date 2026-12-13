@@ -344,7 +344,6 @@ import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TutorialShortcuts;
 import io.github.aaron_gh.sandfly.screenreader.tutorial.TutorialHooks;
 import io.github.aaron_gh.sandfly.screenreader.report.PreferenceChangeLog;
 import io.github.aaron_gh.sandfly.screenreader.report.ProblemReportSender;
-import io.github.aaron_gh.sandfly.screenreader.report.ReportInbox;
 import io.github.aaron_gh.sandfly.screenreader.report.ReportNotes;
 import io.github.aaron_gh.sandfly.screenreader.report.StallLog;
 import io.github.aaron_gh.sandfly.screenreader.report.TextMoveNotes;
@@ -1340,7 +1339,6 @@ public class SandFlyService extends AccessibilityServiceCompat
     }
 
     Distribution.onServiceDestroyed();
-    ReportInbox.stopFollowing();
     DirectoryInbox.stopFollowing();
     ExitAfterTurnOff.schedule(getApplication());
     ShizukuGrants.onServiceDestroyed();
@@ -3204,7 +3202,6 @@ public class SandFlyService extends AccessibilityServiceCompat
     // Handle any update actions.
     new SandFlyUpdateHelper(this).checkUpdate();
     Distribution.onServiceConnected(this);
-    ReportInbox.startFollowing(this);
     DirectoryInbox.startFollowing(this);
     ShizukuGrants.onServiceConnected(this);
     ScreenElements.attach(this, () -> pipeline == null ? null : pipeline.getFeedbackReturner());

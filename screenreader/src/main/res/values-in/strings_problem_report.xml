@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Mengirim</string>
     <string name="problem_report_missing_fields">Masukkan judul dan deskripsi.</string>
     <string name="problem_report_invalid_email">Masukkan alamat email yang valid.</string>
-    <string name="problem_report_sent">Masukan terkirim.</string>
-    <string name="problem_report_rate_limited">Terlalu banyak masukan yang dikirim. Coba lagi nanti.</string>
-    <string name="problem_report_no_connection">Masukan tidak terkirim. Periksa koneksi internet.</string>
     <string name="problem_report_not_sent">Masukan tidak terkirim. Coba lagi nanti.</string>
     <string-array name="problem_report_type_entries">
         <item>Perilaku salah</item>
@@ -43,43 +40,13 @@
         <item>Lainnya</item>
     </string-array>
     <string name="title_report_new">Masukan baru</string>
-    <string name="title_report_inbox">Kotak masuk</string>
     <string name="title_report_drafts">Draf</string>
-    <string name="report_inbox_empty">Belum ada masukan yang dikirim</string>
     <string name="report_drafts_empty">Tidak ada draf</string>
     <string name="report_just_now">baru saja</string>
     <string name="report_untitled">Tanpa judul</string>
     <string name="report_draft_summary">Diubah <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">terkirim <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> balasan baru</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> balasan baru</item>
-    </plurals>
-    <string name="report_status_changed">status berubah</string>
-    <string name="report_status_open">Terbuka</string>
-    <string name="report_status_completed">Ditutup, selesai</string>
-    <string name="report_status_not_planned">Ditutup, tidak direncanakan</string>
-    <string name="report_status_duplicate">Ditutup, duplikat</string>
-    <string name="report_status_unknown">Dihapus</string>
-    <string name="title_report_status">Status</string>
-    <string name="title_report_your_report">Masukan Anda</string>
-    <string name="title_report_messages">Pesan</string>
-    <string name="report_message_from_developer">Pengembang, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Anda, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Balasan</string>
-    <string name="title_report_reply_text">Balasan Anda</string>
-    <string name="title_report_send_reply">Kirim balasan</string>
-    <string name="report_reply_sent">Balasan terkirim.</string>
-    <string name="report_reply_not_sent">Balasan tidak terkirim. Coba lagi nanti.</string>
-    <string name="title_report_remove">Hapus dari kotak masuk</string>
-    <string name="dialog_title_report_remove">Hapus masukan ini dari kotak masuk?</string>
-    <string name="dialog_message_report_remove">Balasannya tidak akan lagi sampai ke ponsel ini.</string>
     <string name="title_report_delete_draft">Hapus draf</string>
     <string name="dialog_title_report_delete_draft">Hapus draf ini?</string>
     <string name="button_report_delete">Hapus</string>
-    <string name="report_missing">Masukan ini tidak lagi ada di kotak masuk.</string>
-    <string name="notification_channel_problem_reports">Balasan masukan</string>
-    <string name="report_notification_reply">Balasan untuk <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Kebijakan privasi</string>
 </resources>

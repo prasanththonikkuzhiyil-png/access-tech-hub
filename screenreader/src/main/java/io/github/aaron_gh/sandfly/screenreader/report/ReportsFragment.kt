@@ -25,14 +25,13 @@ import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
 
 /**
- * Settings > Send feedback: a new report, the inbox of sent reports with their status and
- * replies, and the drafts.
+ * Settings > Send feedback: a new report, which the mail app sends, and the drafts.
  */
 class ReportsFragment : SandFlyBaseFragment() {
   private val store by lazy { ReportStore.get(requireContext()) }
   private val onChange: () -> Unit = { view?.post { if (isAdded) refresh() } }
-  // The reports and drafts on screen, so that a change to them updates the rows in place, which
-  // keeps the screen reader's focus where it is.
+  // The drafts on screen, so that a change to them updates the rows in place, which keeps the
+  // screen reader's focus where it is.
   private var shownIds = emptyList<String>()
   private val rows = mutableMapOf<String, Preference>()
 
@@ -49,7 +48,6 @@ class ReportsFragment : SandFlyBaseFragment() {
     ProblemReportSender.reportScreenShown(requireActivity())
     store.addListener(onChange)
     refresh()
-    ReportInbox.checkNow(requireContext())
   }
 
   override fun onPause() {
@@ -62,19 +60,12 @@ class ReportsFragment : SandFlyBaseFragment() {
     super.onDestroy()
   }
 
-  /** Updates the rows in place, or builds the screen again if reports or drafts came or went. */
+  /** Updates the rows in place, or builds the screen again if drafts came or went. */
   private fun refresh() {
-    val sent = store.sentReports()
     val drafts = store.drafts().filterNot { it.isEmpty }
-    if (sent.map { it.id } + drafts.map { it.id } != shownIds) {
+    if (drafts.map { it.id } != shownIds) {
       build()
       return
-    }
-    for (report in sent) {
-      rows[report.id]?.apply {
-        title = report.title
-        summary = inboxSummary(report)
-      }
     }
     for (draft in drafts) {
       rows[draft.id]?.apply {
@@ -85,7 +76,7 @@ class ReportsFragment : SandFlyBaseFragment() {
   }
 
   private fun draftSummary(draft: ReportDraft): String =
-    getString(R.string.report_draft_summary, ReportInbox.timeAgo(requireContext(), draft.updatedAt))
+    getString(R.string.report_draft_summary, ReportTimes.timeAgo(requireContext(), draft.updatedAt))
 
   private fun build() {
     val context = requireContext()
@@ -96,21 +87,6 @@ class ReportsFragment : SandFlyBaseFragment() {
         putString(ProblemReportFragment.ARG_DRAFT_ID, store.newDraftId())
       }
     )
-
-    val inbox = category(R.string.title_report_inbox)
-    screen.addPreference(inbox)
-    val sent = store.sentReports()
-    if (sent.isEmpty()) {
-      inbox.addPreference(note(getString(R.string.report_inbox_empty)))
-    }
-    for (report in sent) {
-      val row =
-        link(report.title, inboxSummary(report), ReportThreadFragment::class.java.name) {
-          putString(ReportThreadFragment.ARG_REPORT_ID, report.id)
-        }
-      rows[report.id] = row
-      inbox.addPreference(row)
-    }
 
     val drafts = category(R.string.title_report_drafts)
     screen.addPreference(drafts)
@@ -130,27 +106,8 @@ class ReportsFragment : SandFlyBaseFragment() {
       rows[draft.id] = row
       drafts.addPreference(row)
     }
-    shownIds = sent.map { it.id } + saved.map { it.id }
+    shownIds = saved.map { it.id }
     preferenceScreen = screen
-  }
-
-  /** The status of [report], what is new in it, and when it was sent. */
-  private fun inboxSummary(report: SentReport): String {
-    val parts = mutableListOf<String>()
-    parts += getString(ReportInbox.statusName(report.status))
-    if (report.unreadMessages > 0) {
-      parts +=
-        resources.getQuantityString(
-          R.plurals.report_new_replies,
-          report.unreadMessages,
-          report.unreadMessages,
-        )
-    } else if (report.statusUnread) {
-      parts += getString(R.string.report_status_changed)
-    }
-    parts +=
-      getString(R.string.report_sent_at, ReportInbox.timeAgo(requireContext(), report.sentAt))
-    return parts.joinToString(", ")
   }
 
   private fun category(title: Int): PreferenceCategory =

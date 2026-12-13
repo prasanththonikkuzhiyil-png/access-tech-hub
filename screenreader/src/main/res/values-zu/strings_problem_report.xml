@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Iyathumela</string>
     <string name="problem_report_missing_fields">Faka isihloko nencazelo.</string>
     <string name="problem_report_invalid_email">Faka ikheli le-imeyili elivumelekile.</string>
-    <string name="problem_report_sent">Impendulo ithunyelwe.</string>
-    <string name="problem_report_rate_limited">Kuthunyelwe impendulo eminingi. Zama futhi emuva kwesikhathi.</string>
-    <string name="problem_report_no_connection">Impendulo ayithunyelwanga. Hlola ukuxhumeka kwe-inthanethi.</string>
     <string name="problem_report_not_sent">Impendulo ayithunyelwanga. Zama futhi emuva kwesikhathi.</string>
     <string-array name="problem_report_type_entries">
         <item>Ukuziphatha okungalungile</item>
@@ -43,43 +40,13 @@
         <item>Okunye</item>
     </string-array>
     <string name="title_report_new">Impendulo entsha</string>
-    <string name="title_report_inbox">Ibhokisi lokungenayo</string>
     <string name="title_report_drafts">Okusalungiswa</string>
-    <string name="report_inbox_empty">Ayikho impendulo ethunyelwe</string>
     <string name="report_drafts_empty">Akukho okusalungiswa</string>
     <string name="report_just_now">manje nje</string>
     <string name="report_untitled">Ayinasihloko</string>
     <string name="report_draft_summary">Kushintshiwe <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">ithunyelwe <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> impendulo entsha</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> izimpendulo ezintsha</item>
-    </plurals>
-    <string name="report_status_changed">isimo sishintshile</string>
-    <string name="report_status_open">Kuvuliwe</string>
-    <string name="report_status_completed">Kuvaliwe, kuqediwe</string>
-    <string name="report_status_not_planned">Kuvaliwe, akuhleliwe</string>
-    <string name="report_status_duplicate">Ivaliwe, impinda</string>
-    <string name="report_status_unknown">Kususiwe</string>
-    <string name="title_report_status">Isimo</string>
-    <string name="title_report_your_report">Impendulo yakho</string>
-    <string name="title_report_messages">Imilayezo</string>
-    <string name="report_message_from_developer">Unjiniyela, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Wena, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Impendulo</string>
-    <string name="title_report_reply_text">Impendulo yakho</string>
-    <string name="title_report_send_reply">Thumela impendulo</string>
-    <string name="report_reply_sent">Impendulo ithunyelwe.</string>
-    <string name="report_reply_not_sent">Impendulo ayithunyelwanga. Zama futhi emuva kwesikhathi.</string>
-    <string name="title_report_remove">Susa ebhokisini lokungenayo</string>
-    <string name="dialog_title_report_remove">Susa le mpendulo ebhokisini lokungenayo?</string>
-    <string name="dialog_message_report_remove">Izimpendulo kuyo ngeke zisafinyelela kule foni.</string>
     <string name="title_report_delete_draft">Susa okusalungiswa</string>
     <string name="dialog_title_report_delete_draft">Susa lokhu okusalungiswa?</string>
     <string name="button_report_delete">Susa</string>
-    <string name="report_missing">Le mpendulo ayisekho ebhokisini lokungenayo.</string>
-    <string name="notification_channel_problem_reports">Izimpendulo zempendulo</string>
-    <string name="report_notification_reply">Impendulo ku-<xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Inqubomgomo yobumfihlo</string>
 </resources>

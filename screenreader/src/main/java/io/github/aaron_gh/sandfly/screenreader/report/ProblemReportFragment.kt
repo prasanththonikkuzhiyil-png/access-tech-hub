@@ -40,8 +40,8 @@ import io.github.aaron_gh.sandfly.utils.material.A11yAlertDialogWrapper
 
 /**
  * A problem report being written, opened from Settings > Send feedback. What is typed is kept
- * in a draft, until the report is sent or the draft deleted, so a report can be finished later. The
- * email address and the two switches are kept for every report.
+ * in a draft, until the report is handed to the mail app or the draft deleted, so a report can be
+ * finished later. The email address and the two switches are kept for every report.
  */
 class ProblemReportFragment : SandFlyBaseFragment(R.xml.problem_report_preferences) {
   private lateinit var type: ListPreference
@@ -174,29 +174,13 @@ class ProblemReportFragment : SandFlyBaseFragment(R.xml.problem_report_preferenc
     val appContext = context.applicationContext
     val id = draftId
     val inMultiWindow = requireActivity().isInMultiWindowMode
-    ProblemReportSender.send(appContext, report, log.isChecked, inMultiWindow) { result, token ->
+    ProblemReportSender.send(appContext, report, log.isChecked, inMultiWindow) { result ->
       toast(appContext, messageFor(result))
-      if (result == Result.SENT) {
-        val sentStore = ReportStore.get(appContext)
-        if (token != null) {
-          sentStore.markSent(
-            id,
-            SentReport(
-              id = id,
-              token = token,
-              type = report.type,
-              title = report.oneLineTitle,
-              description = report.description.trim(),
-              sentAt = System.currentTimeMillis(),
-            ),
-          )
-        } else {
-          sentStore.deleteDraft(id)
-        }
-      }
+      // The report is in the mail app, which sends it: the draft has done its work.
+      if (result == Result.OPENED) store.deleteDraft(id)
       shown?.apply {
         showSending()
-        if (result == Result.SENT && draftId == id) close()
+        if (result == Result.OPENED && draftId == id) close()
       }
     }
     showSending()
@@ -325,9 +309,8 @@ class ProblemReportFragment : SandFlyBaseFragment(R.xml.problem_report_preferenc
     @StringRes
     private fun messageFor(result: Result): Int =
       when (result) {
-        Result.SENT -> R.string.problem_report_sent
-        Result.RATE_LIMITED -> R.string.problem_report_rate_limited
-        Result.NO_CONNECTION -> R.string.problem_report_no_connection
+        Result.OPENED -> R.string.problem_report_mail_opened
+        Result.NO_MAIL_APP -> R.string.problem_report_no_mail_app
         Result.NOT_SENT -> R.string.problem_report_not_sent
       }
 

@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Sendir</string>
     <string name="problem_report_missing_fields">Sláðu inn titil og lýsingu.</string>
     <string name="problem_report_invalid_email">Sláðu inn gilt netfang.</string>
-    <string name="problem_report_sent">Viðbrögð send.</string>
-    <string name="problem_report_rate_limited">Of margar ábendingar sendar. Reyndu aftur síðar.</string>
-    <string name="problem_report_no_connection">Viðbrögð ekki send. Athugaðu nettenginguna.</string>
     <string name="problem_report_not_sent">Viðbrögð ekki send. Reyndu aftur síðar.</string>
     <string-array name="problem_report_type_entries">
         <item>Röng hegðun</item>
@@ -43,43 +40,13 @@
         <item>Annað</item>
     </string-array>
     <string name="title_report_new">Ný ábending</string>
-    <string name="title_report_inbox">Innhólf</string>
     <string name="title_report_drafts">Drög</string>
-    <string name="report_inbox_empty">Engin athugasemd send</string>
     <string name="report_drafts_empty">Engin drög</string>
     <string name="report_just_now">bara núna</string>
     <string name="report_untitled">Án titils</string>
     <string name="report_draft_summary">Breytt <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">sent <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> nýtt svar</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> ný svör</item>
-    </plurals>
-    <string name="report_status_changed">staða breytt</string>
-    <string name="report_status_open">Opið</string>
-    <string name="report_status_completed">Lokað, lokið</string>
-    <string name="report_status_not_planned">Lokað, ekki skipulagt</string>
-    <string name="report_status_duplicate">Lokað, afrit</string>
-    <string name="report_status_unknown">Fjarlægt</string>
-    <string name="title_report_status">Staða</string>
-    <string name="title_report_your_report">Álit þitt</string>
-    <string name="title_report_messages">Skilaboð</string>
-    <string name="report_message_from_developer">Hönnuður, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Þú, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Svar</string>
-    <string name="title_report_reply_text">Svarið þitt</string>
-    <string name="title_report_send_reply">Senda svar</string>
-    <string name="report_reply_sent">Svar sent.</string>
-    <string name="report_reply_not_sent">Svar ekki sent. Reyndu aftur síðar.</string>
-    <string name="title_report_remove">Fjarlægja úr pósthólfinu</string>
-    <string name="dialog_title_report_remove">Fjarlægja þessa ábendingu úr pósthólfinu?</string>
-    <string name="dialog_message_report_remove">Svör við því munu ekki lengur ná í þennan síma.</string>
     <string name="title_report_delete_draft">Eyða drögum</string>
     <string name="dialog_title_report_delete_draft">Eyða þessum drögum?</string>
     <string name="button_report_delete">Eyða</string>
-    <string name="report_missing">Þessi endurgjöf er ekki lengur í pósthólfinu.</string>
-    <string name="notification_channel_problem_reports">Svör við ábendingum</string>
-    <string name="report_notification_reply">Svar við <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Persónuverndarstefna</string>
 </resources>

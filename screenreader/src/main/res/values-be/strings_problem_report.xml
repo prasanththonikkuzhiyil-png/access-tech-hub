@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Адпраўка</string>
     <string name="problem_report_missing_fields">Увядзіце назву і апісанне.</string>
     <string name="problem_report_invalid_email">Увядзіце сапраўдны адрас электроннай пошты.</string>
-    <string name="problem_report_sent">Водгук адпраўлены.</string>
-    <string name="problem_report_rate_limited">Адпраўлена занадта шмат водгукаў. Паўтарыце спробу пазней.</string>
-    <string name="problem_report_no_connection">Водгук не адпраўлены. Праверце інтэрнэт-злучэнне.</string>
     <string name="problem_report_not_sent">Водгук не адпраўлены. Паўтарыце спробу пазней.</string>
     <string-array name="problem_report_type_entries">
         <item>Няправільныя паводзіны</item>
@@ -43,45 +40,13 @@
         <item>Іншае</item>
     </string-array>
     <string name="title_report_new">Новы водгук</string>
-    <string name="title_report_inbox">Уваходныя</string>
     <string name="title_report_drafts">Чарнавікі</string>
-    <string name="report_inbox_empty">Водгукаў не адпраўлена</string>
     <string name="report_drafts_empty">Няма чарнавікоў</string>
     <string name="report_just_now">толькі што</string>
     <string name="report_untitled">Без назвы</string>
     <string name="report_draft_summary">Зменена <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">адпраўлена <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> новы адказ</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> новыя адказы</item>
-        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> новых адказаў</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> новага адказу</item>
-    </plurals>
-    <string name="report_status_changed">статус зменены</string>
-    <string name="report_status_open">Адкрыта</string>
-    <string name="report_status_completed">Закрыты, завершаны</string>
-    <string name="report_status_not_planned">Закрыты, не плануецца</string>
-    <string name="report_status_duplicate">Закрыты, дублікат</string>
-    <string name="report_status_unknown">Выдалены</string>
-    <string name="title_report_status">Статус</string>
-    <string name="title_report_your_report">Ваш водгук</string>
-    <string name="title_report_messages">Паведамленні</string>
-    <string name="report_message_from_developer">Распрацоўшчык, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Вы, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Адказ</string>
-    <string name="title_report_reply_text">Ваш адказ</string>
-    <string name="title_report_send_reply">Адправіць адказ</string>
-    <string name="report_reply_sent">Адказ адпраўлены.</string>
-    <string name="report_reply_not_sent">Адказ не адпраўлены. Паўтарыце спробу пазней.</string>
-    <string name="title_report_remove">Выдаліць з уваходных</string>
-    <string name="dialog_title_report_remove">Выдаліць гэты водгук з папкі «Уваходныя»?</string>
-    <string name="dialog_message_report_remove">Адказы на яго больш не будуць даходзіць на гэты тэлефон.</string>
     <string name="title_report_delete_draft">Выдаліць чарнавік</string>
     <string name="dialog_title_report_delete_draft">Выдаліць гэты чарнавік?</string>
     <string name="button_report_delete">Выдаліць</string>
-    <string name="report_missing">Гэтага водгуку больш няма ў папцы «Уваходныя».</string>
-    <string name="notification_channel_problem_reports">Адказы на зваротную сувязь</string>
-    <string name="report_notification_reply">Адказ на <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Палітыка прыватнасці</string>
 </resources>

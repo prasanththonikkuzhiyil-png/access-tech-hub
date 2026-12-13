@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Відправка</string>
     <string name="problem_report_missing_fields">Введіть назву та опис.</string>
     <string name="problem_report_invalid_email">Введіть дійсну адресу електронної пошти.</string>
-    <string name="problem_report_sent">Відгук надіслано.</string>
-    <string name="problem_report_rate_limited">Надіслано забагато відгуків. Повторіть спробу пізніше.</string>
-    <string name="problem_report_no_connection">Відгук не надіслано. Перевірте підключення до Інтернету.</string>
     <string name="problem_report_not_sent">Відгук не надіслано. Повторіть спробу пізніше.</string>
     <string-array name="problem_report_type_entries">
         <item>Неправильна поведінка</item>
@@ -43,45 +40,13 @@
         <item>Інше</item>
     </string-array>
     <string name="title_report_new">Новий відгук</string>
-    <string name="title_report_inbox">Вхідні</string>
     <string name="title_report_drafts">Чернетки</string>
-    <string name="report_inbox_empty">Відгуків не надіслано</string>
     <string name="report_drafts_empty">Немає чернеток</string>
     <string name="report_just_now">щойно</string>
     <string name="report_untitled">Без назви</string>
     <string name="report_draft_summary">Змінено <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">надіслано <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> нова відповідь</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> нові відповіді</item>
-        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> нових відповідей</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> нової відповіді</item>
-    </plurals>
-    <string name="report_status_changed">статус змінено</string>
-    <string name="report_status_open">Відкрито</string>
-    <string name="report_status_completed">Закрито, завершено</string>
-    <string name="report_status_not_planned">Закрито, не планується</string>
-    <string name="report_status_duplicate">Закрито, дублікат</string>
-    <string name="report_status_unknown">Видалено</string>
-    <string name="title_report_status">Статус</string>
-    <string name="title_report_your_report">Ваш відгук</string>
-    <string name="title_report_messages">Повідомлення</string>
-    <string name="report_message_from_developer">Розробник, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Ви, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Відповідь</string>
-    <string name="title_report_reply_text">Ваша відповідь</string>
-    <string name="title_report_send_reply">Надіслати відповідь</string>
-    <string name="report_reply_sent">Відповідь надіслано.</string>
-    <string name="report_reply_not_sent">Відповідь не надіслано. Повторіть спробу пізніше.</string>
-    <string name="title_report_remove">Видалити з вхідних</string>
-    <string name="dialog_title_report_remove">Видалити цей відгук із папки «Вхідні»?</string>
-    <string name="dialog_message_report_remove">Відповіді на нього більше не надходитимуть на цей телефон.</string>
     <string name="title_report_delete_draft">Видалити чернетку</string>
     <string name="dialog_title_report_delete_draft">Видалити цю чернетку?</string>
     <string name="button_report_delete">Видалити</string>
-    <string name="report_missing">Цього відгуку більше немає у вхідних.</string>
-    <string name="notification_channel_problem_reports">Відповіді на відгуки</string>
-    <string name="report_notification_reply">Відповідь на <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Політика конфіденційності</string>
 </resources>

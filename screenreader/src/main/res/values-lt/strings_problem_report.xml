@@ -16,9 +16,6 @@
     <string name="summary_pref_problem_report_sending">Siuntimas</string>
     <string name="problem_report_missing_fields">Įveskite pavadinimą ir aprašymą.</string>
     <string name="problem_report_invalid_email">Įveskite galiojantį el. pašto adresą.</string>
-    <string name="problem_report_sent">Atsiliepimai išsiųsti.</string>
-    <string name="problem_report_rate_limited">Išsiųsta per daug atsiliepimų. Vėliau bandykite dar kartą.</string>
-    <string name="problem_report_no_connection">Atsiliepimas neišsiųstas. Patikrinkite interneto ryšį.</string>
     <string name="problem_report_not_sent">Atsiliepimas neišsiųstas. Vėliau bandykite dar kartą.</string>
     <string-array name="problem_report_type_entries">
         <item>Netinkamas veikimas</item>
@@ -43,45 +40,13 @@
         <item>Kita</item>
     </string-array>
     <string name="title_report_new">Naujas atsiliepimas</string>
-    <string name="title_report_inbox">Gautieji</string>
     <string name="title_report_drafts">Juodraščiai</string>
-    <string name="report_inbox_empty">Atsiliepimų neišsiųsta</string>
     <string name="report_drafts_empty">Juodraščių nėra</string>
     <string name="report_just_now">ką tik</string>
     <string name="report_untitled">Be pavadinimo</string>
     <string name="report_draft_summary">Pakeistas <xliff:g id="when" example="5 minutes ago">%1$s</xliff:g></string>
-    <string name="report_sent_at">išsiųsta <xliff:g id="when" example="2 days ago">%1$s</xliff:g></string>
-    <plurals name="report_new_replies">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> naujas atsakymas</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> nauji atsakymai</item>
-        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> naujo atsakymo</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> naujų atsakymų</item>
-    </plurals>
-    <string name="report_status_changed">statusas pakeistas</string>
-    <string name="report_status_open">Atvira</string>
-    <string name="report_status_completed">Uždaryta, baigta</string>
-    <string name="report_status_not_planned">Uždaryta, neplanuota</string>
-    <string name="report_status_duplicate">Uždaryta, dublikatas</string>
-    <string name="report_status_unknown">Pašalinta</string>
-    <string name="title_report_status">Būsena</string>
-    <string name="title_report_your_report">Jūsų atsiliepimai</string>
-    <string name="title_report_messages">Žinutės</string>
-    <string name="report_message_from_developer">Kūrėjas, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="report_message_from_you">Tu, <xliff:g id="when" example="2 hours ago">%1$s</xliff:g></string>
-    <string name="title_report_reply">Atsakymas</string>
-    <string name="title_report_reply_text">Jūsų atsakymas</string>
-    <string name="title_report_send_reply">Siųsti atsakymą</string>
-    <string name="report_reply_sent">Atsakymas išsiųstas.</string>
-    <string name="report_reply_not_sent">Atsakymas neišsiųstas. Vėliau bandykite dar kartą.</string>
-    <string name="title_report_remove">Pašalinti iš gautųjų</string>
-    <string name="dialog_title_report_remove">Pašalinti šį atsiliepimą iš gautųjų?</string>
-    <string name="dialog_message_report_remove">Atsakymai į jį nebepasieks šio telefono.</string>
     <string name="title_report_delete_draft">Ištrinti juodraštį</string>
     <string name="dialog_title_report_delete_draft">Ištrinti šį juodraštį?</string>
     <string name="button_report_delete">Ištrinti</string>
-    <string name="report_missing">Šio atsiliepimo gautuosiuose nebėra.</string>
-    <string name="notification_channel_problem_reports">Atsakymai į atsiliepimus</string>
-    <string name="report_notification_reply">Atsakymas į <xliff:g id="title" example="Focus skips a row">%1$s</xliff:g></string>
-    <string name="report_notification_status"><xliff:g id="title" example="Focus skips a row">%1$s</xliff:g>: <xliff:g id="status" example="Closed, completed">%2$s</xliff:g></string>
     <string name="title_pref_privacy_policy">Privatumo politika</string>
 </resources>
