@@ -2673,7 +2673,7 @@
     Source: Option text for for "Describe images" and "Describe text in images" settings.
     Description: Explain that the feature is enabled for unlabeled views only. [CHAR_LIMIT=NONE]
   -->
-  <string name="title_pref_enable_auto_image_caption_unlabeled_only">Unlabeled images only</string>
+  <string name="title_pref_enable_auto_image_caption_unlabelled_only">Unlabeled images only</string>
 
   <!--
     Source: Option text for for "Describe images" and "Describe text in images" settings.
@@ -2691,7 +2691,7 @@
     Source: Option text for "Describe icon" settings.
     Description: Explain that the feature is enabled for unlabeled views only. [CHAR_LIMIT=NONE]
   -->
-  <string name="title_pref_enable_auto_icon_detection_unlabeled_only">Unlabeled icons only</string>
+  <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Unlabeled icons only</string>
 
   <!--
     Source: Option text for "Describe icon" settings.
