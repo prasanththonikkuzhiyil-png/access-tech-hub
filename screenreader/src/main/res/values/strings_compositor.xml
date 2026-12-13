@@ -210,7 +210,7 @@
   <!-- Spoken description of a image. -->
   <string name="value_image">Image</string>
   <!-- Spoken description of the state of an item that has no text label. -->
-  <string name="value_unlabelled">Unlabelled</string>
+  <string name="value_unlabelled">Unlabeled</string>
   <!-- Spoken description of a view pager (view with multiple pages that can be swiped between). -->
   <string name="value_pager">Multi-page view</string>
   <!-- Spoken description for a single page in a view pager. -->

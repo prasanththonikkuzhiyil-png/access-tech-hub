@@ -130,11 +130,11 @@
     <!-- Title of the settings screen for SandFly's quick settings panel. [CHAR LIMIT=40] -->
     <string name="title_pref_quick_settings_screen">Quick settings</string>
     <!-- Title of the settings screen of SandFly's own overview, the list of recent apps. [CHAR_LIMIT=NONE] -->
-    <string name="title_pref_overview_screen">Overview</string>
+    <string name="title_pref_overview_screen">Recent apps (Overview)</string>
     <!-- Title of the settings screen for when SandFly resumes after a pause and how it is turned off. [CHAR LIMIT=40] -->
     <string name="title_pref_pause">Pause and turn off</string>
     <!-- Title of the settings screen with Export settings and Import settings. [CHAR LIMIT=40] -->
-    <string name="title_pref_backup">Back up and restore</string>
+    <string name="title_pref_backup">Backup and restore</string>
     <!-- Title of the settings screen for checking for SandFly updates and how SandFly appears installed. [CHAR LIMIT=40] -->
     <string name="title_pref_updates">Updates and installation</string>
     <!-- Title of the settings screen for how SandFly runs the commands that need Shizuku or root. "Shizuku" is an app's name. [CHAR LIMIT=40] -->

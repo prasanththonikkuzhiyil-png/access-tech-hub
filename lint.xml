@@ -63,5 +63,7 @@
         <ignore regexp="licence_unavailable" />
         <ignore regexp="privacy_policy_open_in_browser" />
         <ignore regexp="privacy_policy_unavailable" />
+        <ignore regexp="summary_pref_volume_keys_speech_volume_while_speaking" />
+        <ignore regexp="summary_pref_volume_change_silent_while_speaking" />
     </issue>
 </lint>

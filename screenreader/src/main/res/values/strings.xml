@@ -8,7 +8,7 @@
          the notifications. -->
     <string name="app_label" translatable="false">Access Tech Screen Reader</string>
     <!-- Title of the setting that opens Android's screen for setting SandFly as the live wallpaper, which keeps SandFly running on phones whose battery savers stop background apps. [CHAR_LIMIT=60] -->
-    <string name="title_pref_sandfly_wallpaper">Use Access Tech Screen Reader as the wallpaper</string>
+    <string name="title_pref_sandfly_wallpaper">Live wallpaper mode</string>
     <!-- Shown under the setting while SandFly is the wallpaper. [CHAR_LIMIT=60] -->
     <string name="summary_pref_sandfly_wallpaper_set">Access Tech Screen Reader is the wallpaper</string>
     <!-- Title of the setting that chooses the image SandFly's wallpaper shows. [CHAR_LIMIT=40] -->
@@ -864,7 +864,7 @@
     <!-- Explanation shown instead of a gesture's assigned action when the Vibration Watch switch in Gestures settings makes its two-finger single or double tap unavailable to SandFly. [CHAR LIMIT=NONE] -->
     <string name="shortcut_reserved_for_vibration_watch">Reserved for Vibration Watch under Gestures</string>
     <!-- Title of the setting that moves calls to the speaker when the phone is away from the ear. [CHAR LIMIT=NONE] -->
-    <string name="title_pref_speakerphone_away_from_ear">Speaker when away from your ear</string>
+    <string name="title_pref_speakerphone_away_from_ear">Switch to speaker away from ear</string>
     <!-- Summary of that setting. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_speakerphone_away_from_ear">During a call, switches to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up again.</string>
     <!-- Summary of that setting when SandFly does not have the permission. %1$s is the adb command that grants it. [CHAR LIMIT=NONE] -->
@@ -1253,9 +1253,9 @@
     <!-- Label for the PreferenceScreen used to manage TalkBack's gesture mapping. [CHAR LIMIT=40] -->
     <string name="title_pref_category_manage_gestures">Gestures</string>
     <!-- Label for the button to launch an activity for managing TalkBack's custom view labels. [CHAR LIMIT=70] -->
-    <string name="title_pref_manage_labels">Custom labels</string>
+    <string name="title_pref_manage_labels">Manage custom labels</string>
     <!-- Label for the button to launch an activity for managing TalkBack's custom menus. [CHAR LIMIT=100] -->
-    <string name="title_pref_category_context_menu">Access Tech Screen Reader menu</string>
+    <string name="title_pref_category_context_menu">Screen reader menu</string>
     <!-- Label for the button to launch an activity for managing TalkBack's custom menus. [CHAR LIMIT=100] -->
     <string name="title_pref_category_selector_menu">Reading controls</string>
     <!-- Label for the button to launch an activity for managing TalkBack's navigation options menus. [CHAR LIMIT=100] -->
@@ -1264,7 +1264,7 @@
     <!-- Label for the button to export custom labels data as a file. [CHAR LIMIT=40] -->
     <string name="title_pref_export_custom_labels">Export custom labels</string>
     <!-- Item on the main SandFly settings screen that opens the Accessibility screen of the Android settings. [CHAR LIMIT=60] -->
-    <string name="title_pref_android_accessibility_settings">Android accessibility settings</string>
+    <string name="title_pref_android_accessibility_settings">Accessibility settings</string>
     <!-- The preference title of Help & feedback [CHAR_LIMIT=NONE]-->
     <string name="title_pref_help_and_feedback">Help &#38; feedback</string>
     <!-- Help & feedback item that opens the list of SandFly releases and their changes in the browser. [CHAR LIMIT=40] -->
@@ -1282,7 +1282,7 @@
     <!-- Category for assigning a command to shaking the device, detected with the accelerometer. [CHAR LIMIT=40] -->
     <string name="title_pref_category_shake">Shake</string>
     <!-- Category for tutorial, the tutorial page contains help and feedback. [CHAR LIMIT=60] -->
-    <string name="title_pref_category_tutorial">Access Tech Screen Reader tutorial</string>
+    <string name="title_pref_category_tutorial">Tutorial</string>
     <!-- Category for helping page or feedback. [CHAR LIMIT=60] -->
     <string name="title_pref_category_help_no_tutorial">Help</string>
     <!-- Category for advanced settings. [CHAR LIMIT=60] -->
@@ -1291,24 +1291,24 @@
       Source: Preference for showing mis-trigger prevention watermark on screen.
       Description: The user can check or not check this. [CHAR LIMIT=120]
     -->
-    <string name="title_pref_show_exit_watermark">Show instructions for turning off Access Tech Screen Reader</string>
+    <string name="title_pref_show_exit_watermark">Show turn-off reminder</string>
     <!--
       Source: Summary subtext for showing mis-trigger prevention watermark on screen.
       Description: Explains whether to show the banner. [CHAR LIMIT=NONE]
     -->
     <string name="summary_pref_show_exit_watermark">When Access Tech Screen Reader turns on, show how to turn it off</string>
     <!-- Title of the switch that makes the Notifications action open SandFly's own list of notifications instead of the system's notification shade. [CHAR_LIMIT=NONE] -->
-    <string name="title_pref_notification_list">Use Access Tech Screen Reader\'s notification list</string>
+    <string name="title_pref_notification_list">Custom notification panel</string>
     <!-- Title of the switch that makes SandFly's notification list show every notification on its own, newest first, as "App, time, title, text", instead of in groups in the system's order. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_notification_list_by_time" tools:ignore="MissingTranslation">List notifications newest first, without groups</string>
     <!-- Title of the switch that leaves media players' notifications out of SandFly's notification list. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_notification_list_skip_media">Leave media players out of the notification list</string>
     <!-- Notifications setting: lets SandFly's notification list and notification reading get the text of notifications that Android 15 and later hide from apps with notification access, such as notifications with sign-in codes. [CHAR LIMIT=NONE] -->
-    <string name="title_pref_notification_sensitive_content">Show sensitive notification content</string>
+    <string name="title_pref_notification_sensitive_content">Show sensitive notifications</string>
     <!-- Title of the screen that chooses which parts of a notification SandFly's notification list speaks, and their order. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_notification_parts">Notification details</string>
     <!-- Title of the switch that makes Android record Google Play as having installed SandFly. [CHAR_LIMIT=NONE] -->
-    <string name="title_pref_play_installer">Appear installed from Google Play</string>
+    <string name="title_pref_play_installer">Simulate Google Play install</string>
     <!-- Summary of that switch. [CHAR_LIMIT=NONE] -->
     <string name="summary_pref_play_installer">Tell other apps that Google Play installed Access Tech Screen Reader. Some apps, such as some banking apps, turn off accessibility services that were installed from anywhere else. Needs Shizuku, and changes only what apps are told about where Access Tech Screen Reader came from.</string>
     <!-- Summary of that switch when it is on but Android doesn't record Google Play yet, because Shizuku isn't available. [CHAR_LIMIT=NONE] -->
@@ -1363,11 +1363,11 @@
         <item quantity="other">%d notifications</item>
     </plurals>
     <!-- Title of the switch that makes the Quick settings action open SandFly's own quick settings panel instead of the system's quick settings. [CHAR_LIMIT=NONE] -->
-    <string name="title_pref_quick_settings">Use Access Tech Screen Reader\'s quick settings</string>
+    <string name="title_pref_quick_settings">Custom quick settings</string>
     <!-- Title of the screen that chooses the controls and app tiles in SandFly's quick settings panel, and their order. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_quick_settings_items">Quick settings panel</string>
     <!-- Title of the switch that makes the Overview action and Alt+Tab use SandFly's own overview instead of the system's. [CHAR_LIMIT=NONE] -->
-    <string name="title_pref_overview">Use Access Tech Screen Reader\'s overview</string>
+    <string name="title_pref_overview">Custom recent apps view</string>
     <!-- Title of the switch that lists the most recent app last in SandFly's overview, which opens scrolled to the end of the list. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_overview_newest_last">Most recent app at the bottom</string>
     <!-- Title of the setting for the number of columns of apps in SandFly's overview: 1 is a list, more is a grid. [CHAR_LIMIT=NONE] -->
@@ -2481,7 +2481,7 @@
       Source: Preference title.
       Description: This preference allows the user to print node trees to LogCat using gestures.
     -->
-    <string name="title_pref_tree_debug">Enable node tree debugging</string>
+    <string name="title_pref_tree_debug">Node tree debugging</string>
     <!--
       Source: Preference description.
       Description: On Android TV, the search key will invoke node tree debugging instead of search.
@@ -2491,12 +2491,12 @@
       Source: Preference title.
       Description: This preference allows the user to print performance statistics to LogCat using gestures.
     -->
-    <string name="title_pref_performance_stats">Enable performance statistics</string>
+    <string name="title_pref_performance_stats">Performance stats</string>
     <!--
       Source: Preference title.
       Description: This preference allows the user to look at logs on device thru semi-transparent overlay. [CHAR_LIMIT=NONE]
     -->
-    <string name="title_pref_log_overlay">Enable debug log overlay</string>
+    <string name="title_pref_log_overlay">Debug log overlay</string>
     <!--
       Source: Preference title.
       Description: This preference that shows current supported typing confirmation type. [CHAR_LIMIT=60]
@@ -2671,9 +2671,9 @@
 
   <!--
     Source: Option text for for "Describe images" and "Describe text in images" settings.
-    Description: Explain that the feature is enabled for unlabelled views only. [CHAR_LIMIT=NONE]
+    Description: Explain that the feature is enabled for unlabeled views only. [CHAR_LIMIT=NONE]
   -->
-  <string name="title_pref_enable_auto_image_caption_unlabelled_only">Unlabelled images only</string>
+  <string name="title_pref_enable_auto_image_caption_unlabeled_only">Unlabeled images only</string>
 
   <!--
     Source: Option text for for "Describe images" and "Describe text in images" settings.
@@ -2689,9 +2689,9 @@
 
   <!--
     Source: Option text for "Describe icon" settings.
-    Description: Explain that the feature is enabled for unlabelled views only. [CHAR_LIMIT=NONE]
+    Description: Explain that the feature is enabled for unlabeled views only. [CHAR_LIMIT=NONE]
   -->
-  <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Unlabelled icons only</string>
+  <string name="title_pref_enable_auto_icon_detection_unlabeled_only">Unlabeled icons only</string>
 
   <!--
     Source: Option text for "Describe icon" settings.
@@ -5091,11 +5091,11 @@
     <!-- Text of the Enter value window of a slider: the lowest and highest values that can be typed, such as "From 0 to 100". [CHAR LIMIT=NONE] -->
     <string name="slider_value_range">From <xliff:g id="min" example="0">%1$s</xliff:g> to <xliff:g id="max" example="100">%2$s</xliff:g></string>
     <!-- Title of the switch that makes the volume keys adjust the focused slider instead of the volume. [CHAR LIMIT=NONE] -->
-    <string name="title_pref_volume_keys_adjust_sliders">Volume keys adjust sliders</string>
+    <string name="title_pref_volume_keys_adjust_sliders">Adjust sliders</string>
     <!-- Summary of the switch that makes the volume keys adjust the focused slider instead of the volume. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_volume_keys_adjust_sliders">When a slider has focus, volume up and down change its value instead of the volume</string>
     <!-- Title of the switch that makes the volume keys move the cursor a character in the focused text field instead of changing the volume. [CHAR LIMIT=NONE] -->
-    <string name="title_pref_volume_keys_move_cursor">Volume keys move the cursor</string>
+    <string name="title_pref_volume_keys_move_cursor">Move cursor</string>
     <!-- Summary of the switch that makes the volume keys move the cursor in the focused text field. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_volume_keys_move_cursor">When a text field has focus, volume up moves the cursor back a character and volume down moves it on</string>
     <!-- Title of the setting that chooses the feedback given when the volume changes: nothing, a short tone, an announcement of the new volume, or both. [CHAR LIMIT=NONE] -->
@@ -5121,9 +5121,11 @@
     <!-- Title of the switch that makes the spoken announcement of the new volume stop the speech already playing instead of waiting for it to end. [CHAR LIMIT=NONE] -->
     <string name="title_pref_volume_change_interrupts_speech">Interrupt speech to announce the volume</string>
     <!-- Title of the switch that leaves out the spoken announcement of the new speech volume when the volume keys change it while SandFly is speaking, so speech continues at the new volume. The tone still plays if chosen. [CHAR LIMIT=NONE] -->
-    <string name="title_pref_volume_change_silent_while_speaking">Change speech volume silently while speaking</string>
+    <string name="title_pref_volume_change_silent_while_speaking">Change speech volume silently</string>
+  <string name="summary_pref_volume_change_silent_while_speaking">Without a tone or an announcement</string>
     <!-- Title of the switch that makes the volume keys change the speech volume while SandFly is speaking, instead of the media or ring volume. [CHAR LIMIT=NONE] -->
-    <string name="title_pref_volume_keys_speech_volume_while_speaking">Volume keys change speech volume while speaking</string>
+    <string name="title_pref_volume_keys_speech_volume_while_speaking">Volume keys change speech volume</string>
+  <string name="summary_pref_volume_keys_speech_volume_while_speaking">Only while speech is playing</string>
     <!-- Title of the switch that keeps every press of the hardware volume keys from Android while the screen is on: presses with an assigned SandFly command run it, and other presses do nothing instead of changing the volume. Calls, pressing both volume keys and touching the screen are excepted. [CHAR LIMIT=NONE] -->
     <string name="title_pref_volume_keys_take_all">Access Tech Screen Reader handles every volume key press</string>
     <!-- Title of the switch that makes the hardware volume keys change the volume without showing Android's volume panel (the on-screen volume slider). [CHAR LIMIT=NONE] -->
@@ -5198,7 +5200,7 @@
     <!-- Typing > Physical keyboard: screen listing keys and the characters that pressing the key twice types with the SandFly keyboard, in place of the character the first press typed. -->
     <string name="title_pref_sandfly_keyboard_double_press">Double-press characters</string>
     <!-- Typing > Physical keyboard: with the SandFly keyboard, Space pressed twice after a word types a period and a space. -->
-    <string name="title_pref_sandfly_keyboard_double_space_period">Double space types a period</string>
+    <string name="title_pref_sandfly_keyboard_double_space_period">Double space inserts a period</string>
     <!-- Typing > Physical keyboard: with the SandFly keyboard, keys of the physical keyboard are the six braille keys and type braille cells, translated with the braille keyboard's braille table. -->
     <string name="title_pref_sandfly_keyboard_braille_input">Braille input</string>
     <!-- Typing > Physical keyboard: whether braille input types a cell when the braille keys pressed together are released, or builds a cell from keys pressed one at a time, which Space types. -->
@@ -6024,7 +6026,7 @@
 
   <!-- For on-boarding. -->
   <!-- A item in settings page to introduce TalkBack new features. [CHAR_LIMIT=NONE]-->
-  <string name="new_feature_in_sandfly_title">New features in Access Tech Screen Reader</string>
+  <string name="new_feature_in_sandfly_title">New features</string>
   <!-- The title of a dialog that is shown when exiting the tutorial. [CHAR_LIMIT=45]-->
   <string name="exit_tutorial_title">Finished reviewing?</string>
   <!-- The content of the exit tutorial page dialog. [CHAR_LIMIT=NONE]-->
