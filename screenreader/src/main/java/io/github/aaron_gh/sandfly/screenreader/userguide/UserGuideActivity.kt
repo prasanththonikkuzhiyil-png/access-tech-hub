@@ -31,6 +31,7 @@ import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService
 import io.github.aaron_gh.sandfly.screenreader.keyboard.KeyComboManager
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils
+import io.github.aaron_gh.sandfly.utils.WindowAppearance
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 
 /**
@@ -43,6 +44,7 @@ class UserGuideActivity : AppCompatActivity() {
 
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
+    WindowAppearance.applyStatusBarIconColor(this)
     setTitle(R.string.title_pref_user_guide)
     supportActionBar?.setDisplayHomeAsUpEnabled(true)
     val web =

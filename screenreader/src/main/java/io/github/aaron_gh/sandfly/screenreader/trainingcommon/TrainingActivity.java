@@ -83,6 +83,7 @@ import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingActivityIn
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingConfig.TrainingId;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingIpcClient.IpcServerStateListener;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.content.TutorialGestureUses;
+import io.github.aaron_gh.sandfly.utils.WindowAppearance;
 import io.github.aaron_gh.sandfly.utils.AccessibilityServiceCompatUtils;
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
 import io.github.aaron_gh.sandfly.utils.SettingsUtils;
@@ -441,6 +442,7 @@ public class TrainingActivity extends FragmentActivity
   @Override
   protected void onCreate(@Nullable Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
+    WindowAppearance.applyStatusBarIconColor(this);
 
     prepareAnalytics();
     if (savedInstanceState == null) {
