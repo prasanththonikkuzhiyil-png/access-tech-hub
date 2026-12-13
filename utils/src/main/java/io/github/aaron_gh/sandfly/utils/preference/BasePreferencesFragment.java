@@ -19,6 +19,9 @@ import android.app.ActionBar;
 import android.os.Bundle;
 import android.view.View;
 import androidx.annotation.NonNull;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.FragmentActivity;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
@@ -79,6 +82,28 @@ public abstract class BasePreferencesFragment extends PreferenceFragmentCompat {
   public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
     super.onViewCreated(view, savedInstanceState);
     allowTitlesToWrap(getPreferenceScreen());
+    keepLastRowAboveNavigationBar();
+  }
+
+  /**
+   * The app draws edge to edge, so the list runs to the bottom of the screen and its last row was
+   * behind the navigation bar. The list is padded by the height of the bars instead, and the
+   * padding is drawn over, so the last row can be scrolled clear of them.
+   */
+  private void keepLastRowAboveNavigationBar() {
+    View list = getListView();
+    list.setClipToPadding(false);
+    ViewCompat.setOnApplyWindowInsetsListener(
+        list,
+        (view, insets) -> {
+          Insets bars =
+              insets.getInsets(
+                  WindowInsetsCompat.Type.systemBars()
+                      | WindowInsetsCompat.Type.displayCutout());
+          view.setPadding(
+              view.getPaddingLeft(), view.getPaddingTop(), view.getPaddingRight(), bars.bottom);
+          return insets;
+        });
   }
 
   /**

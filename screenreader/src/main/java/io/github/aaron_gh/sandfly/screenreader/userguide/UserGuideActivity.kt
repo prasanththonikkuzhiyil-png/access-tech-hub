@@ -27,6 +27,8 @@ import android.webkit.WebViewClient
 import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService
 import io.github.aaron_gh.sandfly.screenreader.keyboard.KeyComboManager
@@ -89,6 +91,18 @@ class UserGuideActivity : AppCompatActivity() {
         }
       }
     setContentView(web)
+    // The app draws edge to edge, so the guide ran behind the navigation bar and its last lines
+    // could not be reached. The web view is padded by the bar instead, and the padding is drawn
+    // over, so the end of the guide scrolls clear of it.
+    web.clipToPadding = false
+    ViewCompat.setOnApplyWindowInsetsListener(web) { view, insets ->
+      val bars =
+        insets.getInsets(
+          WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout()
+        )
+      view.setPadding(view.paddingLeft, view.paddingTop, view.paddingRight, bars.bottom)
+      insets
+    }
     onBackPressedDispatcher.addCallback(
       this,
       object : OnBackPressedCallback(true) {
