@@ -133,9 +133,12 @@ class SettingsIndexTest {
   }
 
   @Test
-  fun mainScreenEntriesHaveNoPath() {
+  fun speechIsFoundInsideItsFolder() {
     val speech = entries.first { it.key == context.getString(R.string.pref_tts_settings_key) }
-    assertEquals(emptyList<String>(), speech.path)
+    assertEquals(
+      listOf(context.getString(R.string.title_pref_category_speech_and_audio)),
+      speech.path,
+    )
     assertEquals(SandFlyPreferenceFragment::class.java.name, speech.screen)
   }
 
