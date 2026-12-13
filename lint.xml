@@ -82,5 +82,7 @@
         <ignore regexp="setup_command_speakerphone" />
         <ignore regexp="setup_command_notifications" />
         <ignore regexp="summary_pref_notification_sensitive" />
+        <!-- The About folder's title is new, so it is untranslated. -->
+        <ignore regexp="title_pref_category_about" />
     </issue>
 </lint>

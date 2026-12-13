@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Title of the settings screen that shows the licences of the app and of what it was built from, and of the Help & feedback item that opens it. [CHAR LIMIT=40] -->
-    <string name="title_pref_licences">Licences and credits</string>
+    <string name="title_pref_licences">Licenses and credits</string>
     <!-- Item in the licences screen that shows the Apache License 2.0. [CHAR LIMIT=40] -->
     <string name="title_licence_apache">Apache License 2.0</string>
     <!-- Summary of the Apache License 2.0 item: what the licence covers. [CHAR LIMIT=NONE] -->

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Twelve folders, in the order the owner chose: ten that open a screen of their own, and
+<!-- Thirteen rows, in the order the owner chose: eleven that open a screen of their own, and
      Braille and Accessibility settings, which open their screens directly. -->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
   <PreferenceScreen
@@ -212,16 +212,22 @@
         android:fragment="io.github.aaron_gh.sandfly.screenreader.report.ReportsFragment"
         android:key="@string/pref_problem_report_key"
         android:title="@string/title_pref_problem_report" />
+  </PreferenceScreen>
+  <!-- About: the app's name, version and device details, and the version history, the licences and
+       the privacy policy, which used to be in Help and feedback. -->
+  <PreferenceScreen
+      android:key="pref_category_about"
+      android:title="@string/title_pref_category_about">
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
         android:key="@string/pref_version_history_key"
         android:title="@string/title_pref_version_history" />
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-        android:key="@string/pref_privacy_policy_key"
-        android:title="@string/title_pref_privacy_policy" />
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
         android:fragment="io.github.aaron_gh.sandfly.screenreader.preference.base.LicencesFragment"
         android:key="pref_licences"
         android:persistent="false"
         android:title="@string/title_pref_licences" />
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:key="@string/pref_privacy_policy_key"
+        android:title="@string/title_pref_privacy_policy" />
   </PreferenceScreen>
 </PreferenceScreen>
