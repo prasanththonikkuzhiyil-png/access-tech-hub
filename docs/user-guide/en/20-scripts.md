@@ -24,7 +24,6 @@ The **Scripts** screen also has:
 - **New script from code**: installs a script that you enter as code. See [](#scripts-code).
 - **Build a script with SandFly Pro**: SandFly Pro writes a script from your description. See [](#scripts-builder-pro).
 - **Import script**: installs a script file. See [](#scripts-install).
-- **Access Tech Screen Reader directory**: scripts that Access Tech Screen Reader users uploaded. See [](#scripts-directory).
 - **Script sources**: lists the places to find scripts. See [](#scripts-sources).
 - **Update scripts automatically** and **Check for updates**. See [](#scripts-updates).
 - **Add the example script**: installs a script that says the name of each app you switch to, as a script to start from. It is shown until you install it.
@@ -57,13 +56,7 @@ Select a source to list its scripts. Select a script to download it and open the
 
 #### Access Tech Screen Reader directory {#scripts-directory}
 
-The Access Tech Screen Reader directory holds scripts, sound themes and Access Tech Screen Reader items such as macros that Access Tech Screen Reader users upload; for items, see [](#profiles-item-directory). **Scripts** > **Access Tech Screen Reader directory** lists its scripts by name, with their version, whether Access Tech Screen Reader signed them, who uploaded them, their rating and their description. **Search** finds scripts by name, author, uploader or description; **Show more** loads the next 50.
-
-Select a script, then:
-
-- **Install**: downloads the script and opens the install dialog.
-- **Reviews**: lists its reviews; see [](#scripts-directory-reviews).
-- **Report**: sends a reason to Access Tech Screen Reader's developer, such as malware or content that doesn't belong in the directory.
+The Access Tech Screen Reader directory holds scripts, sound themes and Access Tech Screen Reader items such as macros that Access Tech Screen Reader users upload; for items, see [](#profiles-item-directory). This build of Access Tech Screen Reader doesn't list its scripts: **Sound and vibration** > **Sound themes** > **Install a theme** > **Access Tech Screen Reader directory** lists its sound themes, and works as described here and in [](#sound-themes-install).
 
 To upload a script, open its page under **Scripts** and select **Upload to the Access Tech Screen Reader directory**. Uploads need a Access Tech Screen Reader account; without one signed in, Access Tech Screen Reader asks you to sign in first. See [](#sandfly-account).
 

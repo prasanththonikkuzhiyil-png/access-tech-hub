@@ -77,9 +77,6 @@ class ScriptsFragment : ScriptInstallFragment() {
     screen.action(getString(R.string.script_import), getString(R.string.script_import_summary)) {
       openScript.launch(arrayOf("*/*"))
     }
-    screen.item(Preference(requireContext()), getString(R.string.sandfly_directory)) {
-      fragment = ScriptDirectoryFragment::class.java.name
-    }
     screen.item(Preference(requireContext()), getString(R.string.script_sources)) {
       fragment = ScriptSourcesFragment::class.java.name
     }
