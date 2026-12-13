@@ -10,7 +10,6 @@ Access Tech Screen Reader werkt op:
 - Wear OS-horloges. Zie [](#devices-watch).
 - Android TV en Google TV. Zie [](#devices-tv).
 
-Sommige functies hebben een nieuwere versie van Android nodig, en sommige hebben Shizuku of root nodig, waarmee Access Tech Screen Reader rechten krijgt die Android alleen via adb verleent. De secties die deze functies beschrijven, vermelden dit. Zie [](#updates-shizuku). SandFly Pro is een abonnement dat AI-functies toevoegt. Zie [](#pro).
 
 ### Access Tech Screen Reader installeren {#getting-started-install}
 
@@ -126,7 +125,6 @@ Om de instellingen voor Access Tech Screen Reader te openen, doe een van de volg
 - Kies **Instellingen voor Access Tech Screen Reader** in het Access Tech Screen Reader-menu.
 - Ga in de Android-instellingen naar **Toegankelijkheid** > **Access Tech Screen Reader** > **Instellingen**.
 
-Het hoofdscherm van de instellingen vermeldt de instellingenschermen: Spraak, Uitgebreidheidsniveau, Geluid en trillen, Audio-uitvoer, Aanraking, Gebaren, Sneltoetsen, Volumetoetsen, Commando's, Leesinstellingen, Access Tech Screen Reader-menu, Aangepaste menu's, Macro's, Spraakopdrachten, Navigatie, Typen, Braille, Weergave, Meldingen, Vertaling, Afbeeldings- en schermbeschrijvingen, AI-diensten, SandFly Pro, Scripts, Aangepaste labels, Snelle instellingen, Overzicht, Pauzeren en uitzetten, Instellingenprofielen, Back-up en herstel, Updates en installatie, Shizuku en root, Hulp en feedback en Ontwikkelaarsinstellingen. Sommige schermen worden niet getoond op horloges en tv's, of op apparaten die de hardware voor een functie missen.
 
 #### De instellingen doorzoeken {#getting-started-search}
 

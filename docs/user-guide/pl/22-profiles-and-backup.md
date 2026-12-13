@@ -13,7 +13,6 @@ Profilu możesz używać na dwa sposoby.
 - **Włącz profil ręcznie** włącza profil we wszystkich aplikacjach aż do jego wyłączenia. W ten sposób można używać tylko jednego profilu naraz. Zobacz [](#profiles-use).
 - Opcje **Używaj automatycznie** i **Aplikacje** pozwalają włączyć profil podczas przeglądania treści internetowych, czytania ciągłego lub edycji tekstu, a także po otwarciu wybranej aplikacji lub klawiatury. Zobacz [](#profiles-automatic).
 
-Profil może zawierać ustawienia główne Access Tech Screen Reader oraz ustawienia klawiatury brajlowskiej i monitora brajlowskiego. Możesz w nim zapisać także gesty, skróty klawiszowe, profile gestów i wybór aktywnego profilu gestów. Poza profilem pozostają klucze API, licencja SandFly Pro, czas ostatniego sprawdzenia dostępności aktualizacji, zainstalowane skrypty i ich ustawienia oraz szkice tematów dźwiękowych. Profil nie przechowuje też informacji związanych z konkretnym telefonem, na przykład o wyświetlonych samouczkach i oknach dialogowych.
 
 ### Tryb BlackBerry {#profiles-blackberry-mode}
 
@@ -108,7 +107,6 @@ Archiwum ZIP zawiera wszystkie ustawienia Access Tech Screen Reader oraz dodatko
 Poniższe dane pozostają na urządzeniu.
 
 - Klucze API, dzięki czemu możesz udostępniać lub synchronizować plik kopii zapasowej.
-- Licencja SandFly Pro. Aby korzystać z niej na drugim telefonie, aktywuj SandFly Pro na nim jako na osobnym urządzeniu. Zobacz [](#pro).
 - Czas ostatniego sprawdzenia dostępności aktualizacji.
 - Pobrane modele AI i rozpoznawania mowy, dzienniki oraz zgłoszenia problemów.
 - Szkice tematów dźwiękowych.

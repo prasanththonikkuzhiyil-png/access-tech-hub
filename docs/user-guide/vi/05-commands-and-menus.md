@@ -30,10 +30,8 @@ Danh sách chỉ chứa các lệnh mà thiết bị hỗ trợ. Ví dụ: các 
 - **Thao tác trên hệ thống**: **Màn hình chính**, **Quay lại**, **Tổng quan**, ứng dụng trước, cũ hơn và mới hơn, **Chụp ảnh màn hình**, **Trả lời cuộc gọi**, **Kết thúc cuộc gọi**, **Chia đôi màn hình**, thông báo, Cài đặt nhanh, **Khoá màn hình**, **Trình đơn nguồn**, **Khởi động lại điện thoại**, **Tắt điện thoại**, **Tất cả ứng dụng**, phím tắt hỗ trợ tiếp cận, phóng to, đảo màu, **Viết tên ứng dụng để mở ứng dụng đó**, **Nhập tên ứng dụng bằng chữ nổi để mở ứng dụng đó** và **Bắt đầu lệnh thoại**.
 - **Nội dung nghe nhìn và âm lượng**: phát hoặc tạm dừng, bản nhạc tiếp theo và trước, tua lại, tua đi và âm lượng.
 - **Thông báo**: đọc thông báo, đọc lại thông báo gần đây nhất, dừng đọc, và bật hoặc tắt tính năng đọc thông báo và thông báo giờ. Xem [](#notifications).
-- **Mô tả hình ảnh và màn hình**: **Chụp ảnh và mô tả**, **Mô tả hình ảnh**, **Mô tả nội dung trên màn hình**, các phiên bản đọc và hỏi của các lệnh này, **Chia sẻ hình ảnh của mục được đặt tiêu điểm**, **Chia sẻ ảnh chụp màn hình** và **Báo cáo câu trả lời của AI**. Với SandFly Pro, danh mục này còn có các lệnh nhận dạng màn hình. Xem [](#descriptions).
 - **Nhận dạng trực tiếp**: một lệnh cho mỗi chế độ Nhận dạng trực tiếp, và **Dừng nhận dạng trực tiếp**.
 - **Chữ nổi**: **Chuyển sang bàn phím chữ nổi**, **Lệnh chữ nổi**, **Tìm văn bản**, hồ sơ lệnh chữ nổi và các lệnh của màn hình chữ nổi. Xem [](#braille).
-- **Access Tech Screen Reader**: **Tạm dừng Access Tech Screen Reader**, **Ẩn hoặc hiện màn hình**, **Keep screen on or allow screen timeout**, **Hiện chỉ báo lấy tiêu điểm**, **Tìm kiếm trên màn hình**, hồ sơ cử chỉ và hồ sơ cài đặt, **Cử chỉ cho ứng dụng này**, **List gestures**, **List gestures in this app**, **Tác vụ nhanh**, **Bật hoặc tắt chế độ BlackBerry**, **Bật hoặc tắt điều hướng bằng phím mũi tên**, **Khoá hoặc mở khoá cảm ứng**, **Turn explore by touch on or off**, **Bật hoặc tắt tất cả tập lệnh**, **Lệnh tập lệnh**, **Độ chi tiết**, **Tắt Access Tech Screen Reader**, **Mở hướng dẫn**, **Thực hành cử chỉ** và **Bật hoặc tắt thực hành bàn phím**. Với SandFly Pro, danh mục này còn có **Start or stop AI agent task**.
 - **Chế độ cài đặt cho nhà phát triển**: **Kiểm tra mục đang có tiêu điểm**, **Sao chép chi tiết mục** và **Sao chép cây màn hình**. Xem [](#macros-inspect).
 - **Giá trị cài đặt**: một lệnh giá trị tiếp theo và một lệnh giá trị trước cho mỗi chế độ điều khiển chức năng đọc thay đổi một chế độ cài đặt, chẳng hạn như **Dấu câu: giá trị tiếp theo**, và các lệnh bật hoặc tắt chế độ cài đặt như **Quay vòng**.
 
@@ -157,7 +155,6 @@ Một số mục có tuỳ chọn. Các tuỳ chọn này nằm sau mục trong 
 
 #### Mục mặc định {#commands-menu-defaults}
 
-Theo mặc định, Trình đơn Access Tech Screen Reader có **Gợi ý về chính tả/ngữ pháp**, mục của tập lệnh, **Mô tả hình ảnh**, **Mô tả nội dung trên màn hình**, **Đọc từ mục được đặt tiêu điểm**, **Hồ sơ cử chỉ**, **Cử chỉ cho ứng dụng này**, **Ẩn hoặc hiện màn hình**, **Tạm dừng Access Tech Screen Reader**, **Tắt Access Tech Screen Reader**, **Cài đặt Access Tech Screen Reader**, **Gửi phản hồi**, **Chuyển văn bản sang lời nói** và **Chia đôi màn hình**. Với SandFly Pro, trình đơn còn có các mục nhận dạng màn hình. Các mục như **Thao tác**, **Tìm kiếm trên màn hình**, **Cách di chuyển**, **Đọc từ trên cùng**, **Sao chép cụm từ được nói gần đây nhất**, **Lệnh thoại**, **Độ chi tiết**, **Ngôn ngữ nói**, **Kiểm tra mục đang có tiêu điểm** và **Sao chép chi tiết mục** tắt theo mặc định; thêm các mục này bằng **Thêm lệnh**.
 
 Trên đồng hồ, phần cài đặt Trình đơn Access Tech Screen Reader là danh sách các nút chuyển theo thứ tự cố định. Xem [](#devices).
 
@@ -252,6 +249,4 @@ Mỗi danh sách thêm hai lệnh vào danh mục **Danh sách chế độ đi�
 
 #### Thao tác AI {#commands-ai-actions}
 
-Chế độ điều khiển chức năng đọc **Thao tác AI** chứa các lệnh AI: **Mô tả nội dung trên màn hình**, **Đọc nội dung mô tả màn hình**, **Hỏi về màn hình**, **Mô tả hình ảnh**, **Đọc nội dung mô tả hình ảnh**, **Hỏi về hình ảnh**, **Chia sẻ hình ảnh của mục được đặt tiêu điểm** và **Chia sẻ ảnh chụp màn hình**, và với SandFly Pro, **Start or stop AI agent task** và **Type AI agent task**. Vuốt lên hoặc xuống để chọn một lệnh, sau đó nhấn đúp để chạy lệnh. Chế độ điều khiển chỉ cung cấp các lệnh mà thiết bị và phần cài đặt dịch vụ AI hỗ trợ, và không hiển thị khi không có lệnh nào.
 
-**Các thao tác AI cần đưa vào**, sau **Thao tác AI** trong **Hiện tại**, chọn các lệnh mà chế độ điều khiển cung cấp. Tất cả các lệnh được đưa vào cho đến khi bạn thay đổi. Để biết về các lệnh, xem [](#descriptions) và [](#pro).

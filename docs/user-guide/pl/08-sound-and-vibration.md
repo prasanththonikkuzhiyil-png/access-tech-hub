@@ -54,7 +54,6 @@ Poniższe nazwy znajdziesz w ustawieniach **Poszczególne dźwięki i wibracje**
 | **Gest krawędziowy: początek**, **Gest krawędziowy: pierwsze kliknięcie** i **Gest krawędziowy: drugie kliknięcie** | Kolejne etapy gestu krawędziowego. Niedostępne na zegarkach. |
 | **Przesunięcie kursora tekstowego** | Nawigacja po znakach, słowach, wierszach lub akapitach przesuwa kursor w edytowanym polu. |
 | **Przejście do następnego wiersza** i **Przejście do poprzedniego wiersza** | Przesunięcie palca przenosi fokus do wiersza niżej lub wyżej. |
-| **Rozpoczęcie zadania agenta**, **Ukończenie zadania agenta**, **Pytanie agenta**, **Zatrzymanie agenta przed wrażliwym działaniem** i **Niepowodzenie zadania agenta** | Zdarzenia agenta w kompilacjach z SandFly Pro. Zobacz [](#pro). |
 | **Błąd pisowni** | W tekście jest źle napisane słowo. |
 | **Link** | W tekście jest link. |
 | **Sformatowany tekst** | Tekst ma formatowanie, np. pogrubienie. |

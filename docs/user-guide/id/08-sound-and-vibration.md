@@ -54,7 +54,6 @@ Berikut daftar suara sesuai nama yang ditampilkan di **Suara dan getaran satu pe
 | **Gerakan tepi bawah**, **Gerakan tepi tengah**, dan **Gerakan tepi atas** | Tahap-tahap gerakan tepi. Tidak tersedia di jam tangan. |
 | **Kursor dipindahkan** | Berpindah per karakter, kata, baris, atau paragraf memindahkan kursor di kolom teks yang sedang Anda edit. |
 | **Pindah ke baris berikutnya** dan **Pindah ke baris sebelumnya** | Geseran memindahkan fokus ke item di baris bawah atau atasnya. |
-| **Tugas agen dimulai**, **Tugas agen selesai**, **Pertanyaan agen**, **Agen berhenti pada tindakan sensitif**, dan **Tugas agen gagal** | Agen SandFly Pro. Hanya di versi dengan SandFly Pro. Lihat [](#pro). |
 | **Salah eja** | Kata yang salah eja. |
 | **Tautan** | Tautan di dalam teks. |
 | **Teks berformat** | Teks berformat, seperti tebal. |

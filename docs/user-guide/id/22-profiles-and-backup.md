@@ -13,7 +13,6 @@ Profil dapat digunakan dengan dua cara:
 - **Gunakan sekarang** menggunakan profil di semua tempat, sampai Anda menghentikannya. Hanya satu profil dalam satu waktu yang digunakan dengan cara ini. Lihat [](#profiles-use).
 - **Gunakan otomatis** dan **Aplikasi** menggunakan profil di konten web, selama pembacaan berkelanjutan, saat mengedit teks, di aplikasi yang Anda pilih, atau saat keyboard yang Anda pilih ditampilkan. Lihat [](#profiles-automatic).
 
-Profil dapat menyimpan setelan utama Access Tech Screen Reader, setelan keyboard braille, dan setelan penampil braille, termasuk gerakan, pintasan keyboard, profil gerakan, dan profil gerakan yang sedang digunakan. Profil tidak menyimpan kunci API, lisensi SandFly Pro, waktu pemeriksaan pembaruan terakhir, skrip yang terinstal beserta setelannya, draf tema suara, atau status ponsel ini, seperti tutorial dan dialog mana saja yang sudah pernah ditampilkan.
 
 ### Mode BlackBerry {#profiles-blackberry-mode}
 
@@ -108,7 +107,6 @@ File .zip tersebut menyimpan setiap setelan Access Tech Screen Reader, serta:
 File ini tidak menyertakan:
 
 - Kunci API, agar Anda dapat membagikan atau menyinkronkan file tersebut.
-- Lisensi SandFly Pro. Di ponsel lain, aktifkan SandFly Pro sebagai perangkat tersendiri. Lihat [](#pro).
 - Waktu pemeriksaan pembaruan terakhir.
 - Model AI dan pengenalan ucapan yang diunduh, log, dan laporan masalah.
 - Draf tema suara.
@@ -168,7 +166,6 @@ Setelah impor selesai, Access Tech Screen Reader mencantumkan apa yang dilewati,
 
 #### Membagikan item di direktori Access Tech Screen Reader {#profiles-item-directory}
 
-Makro, profil gerakan, peta tombol, serta gerakan dan pintasan keyboard sebuah aplikasi dapat diunggah ke direktori Access Tech Screen Reader, tempat pengguna Access Tech Screen Reader lain menemukan dan menginstalnya. Unggahan memerlukan akun Access Tech Screen Reader; lihat [](#sandfly-account).
 
 Untuk mengunggah item:
 

@@ -54,7 +54,6 @@ De geluiden, bij de namen die worden getoond in **Afzonderlijke geluiden en tril
 | **Randgebaar onderaan**, **Randgebaar midden** en **Randgebaar bovenaan** | De fasen van een randgebaar. Niet op horloges. |
 | **Invoegpunt verplaatst** | Verplaatsen per teken, woord, regel of alinea verplaatst de cursor in een tekstveld dat je bewerkt. |
 | **Naar volgende rij** en **Naar vorige rij** | Een swipe verplaatst focus naar een item op een rij onder of boven de huidige. |
-| **Agenttaak gestart**, **Agenttaak voltooid**, **Vraag van agent**, **Agent gestopt bij gevoelige actie** en **Agenttaak mislukt** | De SandFly Pro-agent. Alleen in builds met SandFly Pro. Zie [](#pro). |
 | **Spelfout** | Een verkeerd gespeld woord. |
 | **Link** | Een link in tekst. |
 | **Opgemaakte tekst** | Opgemaakte tekst, zoals vet. |

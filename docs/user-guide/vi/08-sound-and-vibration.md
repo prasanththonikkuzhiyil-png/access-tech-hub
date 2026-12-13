@@ -54,7 +54,6 @@ Các âm thanh, theo tên hiển thị trong **Âm thanh và rung riêng lẻ** 
 | **Cử chỉ ở cạnh: điểm bắt đầu**, **Cử chỉ ở cạnh: giai đoạn thứ nhất** và **Cử chỉ ở cạnh: giai đoạn thứ hai** | Các giai đoạn của cử chỉ ở cạnh. Không có trên đồng hồ. |
 | **Đã di chuyển điểm chèn** | Di chuyển theo ký tự, từ, dòng hoặc đoạn làm di chuyển con trỏ trong trường văn bản mà bạn chỉnh sửa. |
 | **Chuyển sang hàng tiếp theo** và **Quay lại hàng trước** | Một lần vuốt di chuyển tiêu điểm đến một mục trên hàng bên dưới hoặc bên trên. |
-| **Tác nhân đã bắt đầu tác vụ**, **Tác nhân đã hoàn tất tác vụ**, **Câu hỏi của tác nhân**, **Tác nhân dừng ở một thao tác nhạy cảm** và **Tác vụ của tác nhân thất bại** | Tác nhân SandFly Pro. Chỉ có trong các bản dựng có SandFly Pro. Xem [](#pro). |
 | **Lỗi chính tả** | Một từ viết sai chính tả. |
 | **Đường liên kết** | Một đường liên kết trong văn bản. |
 | **Văn bản được định dạng** | Văn bản được định dạng, chẳng hạn như in đậm. |

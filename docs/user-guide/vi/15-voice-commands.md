@@ -116,7 +116,6 @@ Lời nói bị tắt tiếng trong khi Access Tech Screen Reader ghi âm, để
 
 **Lệnh thoại** > **Hiểu lệnh thoại bằng AI** gửi lệnh thoại mà Access Tech Screen Reader không hiểu, hoặc chuỗi lệnh không được hiểu hoàn toàn, tới dịch vụ AI đang dùng. Dịch vụ AI chuyển nội dung đó thành các lệnh. Access Tech Screen Reader gửi những gì bạn nói, tên các lệnh và văn bản của các mục trên màn hình. Tắt theo mặc định.
 
-Nút chuyển này cần một dịch vụ AI được thiết lập trong **Dịch vụ AI**: AI trên thiết bị, SandFly Pro hoặc một dịch vụ khác có khoá. Xem [](#descriptions) và [](#pro). Câu trả lời của AI có thể chạy lệnh, kích hoạt mục, mở ứng dụng, nhập văn bản, chờ, gọi điện, gửi tin nhắn, mô tả màn hình hoặc hình ảnh, sao chép hoặc đọc một câu trả lời ngắn.
 
 ### Lệnh thoại tuỳ chỉnh {#voice-commands-custom}
 

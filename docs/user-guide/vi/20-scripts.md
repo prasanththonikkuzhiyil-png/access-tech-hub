@@ -22,7 +22,6 @@ Màn hình **Tập lệnh** còn có:
 - **Tắt tất cả tập lệnh**: dừng mọi tập lệnh. Các tập lệnh vẫn được cài đặt và giữ nút chuyển riêng.
 - **Tập lệnh mới**: tạo tập lệnh trong trình tạo tập lệnh. Xem [](#scripts-builder).
 - **Tập lệnh mới từ mã**: cài đặt tập lệnh mà bạn nhập dưới dạng mã. Xem [](#scripts-code).
-- **Tạo tập lệnh bằng SandFly Pro**: SandFly Pro viết tập lệnh theo nội dung bạn mô tả. Xem [](#scripts-builder-pro).
 - **Nhập tập lệnh**: cài đặt một tệp tập lệnh. Xem [](#scripts-install).
 - **Access Tech Screen Reader directory**: các tập lệnh do người dùng Access Tech Screen Reader tải lên. Xem [](#scripts-directory).
 - **Nguồn tập lệnh**: liệt kê các nơi tìm tập lệnh. Xem [](#scripts-sources).
@@ -65,7 +64,6 @@ Chọn một tập lệnh, rồi chọn:
 - **Reviews**: liệt kê các bài đánh giá của tập lệnh; xem [](#scripts-directory-reviews).
 - **Report**: gửi lý do đến nhà phát triển Access Tech Screen Reader, chẳng hạn như phần mềm độc hại hoặc nội dung không phù hợp với thư mục.
 
-Để tải một tập lệnh lên, mở trang của tập lệnh trong **Tập lệnh** và chọn **Upload to the Access Tech Screen Reader directory**. Việc tải lên cần có tài khoản Access Tech Screen Reader; nếu chưa đăng nhập, Access Tech Screen Reader yêu cầu bạn đăng nhập trước. Xem [](#sandfly-account).
 
 Tập lệnh được xác định bằng `id` trong tệp kê khai. Tài khoản đầu tiên tải lên một `id` sở hữu `id` đó; chỉ tài khoản đó mới có thể tải lên phiên bản mới hơn. Mỗi lần tải lên cần có `version` cao hơn các phiên bản trước. Nội dung tải lên giống với một tập lệnh đã có trong thư mục sẽ bị từ chối, ngay cả khi có `id` hoặc tên khác.
 
@@ -125,7 +123,6 @@ Chuyển đến **Tập lệnh** và chọn tập lệnh. Trang của tập lệ
 - **Xem mã**: hiển thị tệp `main.lua` của tập lệnh, kèm tệp kê khai. Xem [](#scripts-code).
 - **Chỉnh sửa mã**: thay đổi mã của tập lệnh. Không hiển thị với các tập lệnh tạo trong trình tạo tập lệnh. Xem [](#scripts-code).
 - **Chỉnh sửa trong trình tạo tập lệnh**, cho tập lệnh tạo trong trình tạo tập lệnh, hoặc **Sao chép vào trình tạo tập lệnh** cho các tập lệnh khác. Xem [](#scripts-builder-manage).
-- **Thay đổi bằng SandFly Pro**: hiển thị cho tập lệnh tạo trong trình tạo tập lệnh, khi có SandFly Pro. Xem [](#scripts-builder-pro).
 - **Khả năng tương thích**: hiển thị khi tập lệnh được tạo cho một phiên bản Access Tech Screen Reader khác.
 - **Mở trang chủ**: mở trang web của tập lệnh, sau khi bạn xác nhận địa chỉ.
 - **Cài đặt**: các chế độ cài đặt của tập lệnh, nếu có. Chế độ cài đặt dạng lệnh mở danh sách các lệnh dùng cho cử chỉ, có chức năng tìm kiếm, với các lựa chọn riêng của tập lệnh ở đầu.
@@ -293,11 +290,8 @@ Trình kích hoạt theo thời gian chỉ chạy khi tập lệnh đang chạy.
 - **Sao chép vào trình tạo tập lệnh**, trên trang của một tập lệnh không tạo trong trình tạo tập lệnh, tạo một bản sao mà bạn có thể thay đổi trong trình tạo tập lệnh.
 - **Chỉnh sửa trong trình tạo tập lệnh**, trên trang của một tập lệnh đã tạo, mở tập lệnh trong trình tạo tập lệnh.
 
-#### Tạo tập lệnh bằng SandFly Pro {#scripts-builder-pro}
 
-Khi có SandFly Pro, **Tạo tập lệnh bằng SandFly Pro**, trên màn hình **Tập lệnh**, viết tập lệnh theo nội dung bạn mô tả về chức năng của tập lệnh. **Thay đổi bằng SandFly Pro**, trên trang của một tập lệnh đã tạo và trong trình tạo tập lệnh, thay đổi tập lệnh. SandFly Pro đọc màn hình đang hiển thị và kiểm thử tập lệnh. Trong thông báo của mình, SandFly Pro hiển thị yêu cầu mở màn hình khác hoặc thử các phần của tập lệnh; chọn **Xong** hoặc **Trả lời** tại đó khi bạn đã thực hiện.
 
-Sau đó, tập lệnh mở trong trình tạo tập lệnh trong **Do SandFly Pro viết**, kèm bản tóm tắt, **Chấp nhận**, **Yêu cầu thay đổi** và **Huỷ**. Cho đến khi bạn chấp nhận, tập lệnh chạy mà không có quyền Internet và quyền mã Java. Tạo tập lệnh dùng nhiều hạn mức sử dụng hằng tháng của SandFly Pro hơn nhiều so với các tác vụ khác. Xem [](#pro-scripts).
 
 ### Kiểm tra mục {#scripts-inspect}
 

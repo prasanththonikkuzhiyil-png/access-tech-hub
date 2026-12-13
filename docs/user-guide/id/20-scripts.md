@@ -22,7 +22,6 @@ Layar **Skrip** juga memiliki:
 - **Nonaktifkan semua skrip**: menghentikan semua skrip. Skrip tetap terinstal dan mempertahankan tombol beralih masing-masing.
 - **Skrip baru**: membuat skrip di pembuat skrip. Lihat [](#scripts-builder).
 - **Skrip baru dari kode**: menginstal skrip yang Anda masukkan sebagai kode. Lihat [](#scripts-code).
-- **Buat skrip dengan SandFly Pro**: SandFly Pro menulis skrip berdasarkan deskripsi Anda. Lihat [](#scripts-builder-pro).
 - **Impor skrip**: menginstal file skrip. Lihat [](#scripts-install).
 - **Sumber skrip**: menampilkan daftar tempat untuk menemukan skrip. Lihat [](#scripts-sources).
 - **Perbarui skrip secara otomatis** dan **Periksa pembaruan**. Lihat [](#scripts-updates).
@@ -64,7 +63,6 @@ Pilih sebuah skrip, lalu:
 - **Ulasan**: mencantumkan ulasannya; lihat [](#scripts-directory-reviews).
 - **Laporkan**: mengirim alasan ke developer Access Tech Screen Reader, seperti malware atau konten yang tidak pantas ada di direktori.
 
-Untuk mengunggah skrip, buka halamannya di **Skrip** lalu pilih **Unggah ke direktori Access Tech Screen Reader**. Unggahan memerlukan akun Access Tech Screen Reader; jika belum ada akun yang masuk, Access Tech Screen Reader meminta Anda masuk lebih dulu. Lihat [](#sandfly-account).
 
 Skrip dikenali dari `id` di manifesnya. Akun pertama yang mengunggah sebuah `id` menjadi pemiliknya; hanya akun itu yang dapat mengunggah versi yang lebih baru. Setiap unggahan memerlukan `version` yang lebih tinggi dari versi-versi sebelumnya. Unggahan yang sama dengan skrip yang sudah ada di direktori ditolak, walaupun dengan `id` atau nama yang berbeda.
 
@@ -122,7 +120,6 @@ Buka **Skrip** lalu pilih skripnya. Halamannya berisi:
 - **Lihat kode**: menampilkan file `main.lua` skrip, beserta manifesnya. Lihat [](#scripts-code).
 - **Edit kode**: mengubah kode skrip. Tidak ditampilkan untuk skrip yang dibuat di pembuat skrip. Lihat [](#scripts-code).
 - **Edit di pembuat skrip**, untuk skrip yang dibuat di pembuat skrip, atau **Salin ke pembuat skrip** untuk skrip lain. Lihat [](#scripts-builder-manage).
-- **Ubah dengan SandFly Pro**: ditampilkan untuk skrip yang dibuat di pembuat skrip, dengan SandFly Pro. Lihat [](#scripts-builder-pro).
 - **Kompatibilitas**: ditampilkan jika skrip dibuat untuk versi Access Tech Screen Reader yang berbeda.
 - **Buka halaman beranda**: membuka halaman web skrip setelah Anda mengonfirmasi alamatnya.
 - **Setelan**: setelan milik skrip, jika ada.
@@ -297,11 +294,8 @@ Pemicu tidak berjalan selama makro berjalan, seperti perintah yang langkah perta
 - **Salin ke pembuat skrip**, di halaman skrip yang tidak dibuat di pembuat skrip, membuat salinan yang dapat Anda ubah di pembuat skrip.
 - **Edit di pembuat skrip**, di halaman skrip buatan pembuat skrip, membukanya kembali di pembuat skrip.
 
-#### Membuat skrip dengan SandFly Pro {#scripts-builder-pro}
 
-Dengan SandFly Pro, **Buat skrip dengan SandFly Pro** di layar **Skrip** menulis skrip berdasarkan deskripsi Anda mengenai apa yang harus dilakukannya. **Ubah dengan SandFly Pro**, di halaman skrip buatan dan di pembuat skrip, mengubah skrip yang sudah ada. SandFly Pro membaca layar yang sedang tampil dan menguji skrip tersebut. Di notifikasinya, SandFly Pro menampilkan permintaan untuk membuka layar lain atau mencoba bagian skrip. Setelah Anda melakukannya, pilih **Selesai** atau **Balas** di notifikasi itu.
 
-Skrip kemudian terbuka di pembuat skrip di bawah **Ditulis oleh SandFly Pro**, beserta ringkasan, **Terima**, **Minta perubahan**, dan **Buang**. Sebelum Anda menerimanya, skrip berjalan tanpa izin internet, penyimpanan bersama, dan kode Java. Membuat skrip memakai batas penggunaan bulanan SandFly Pro jauh lebih banyak dibandingkan tugas lainnya. Lihat [](#pro-scripts).
 
 ### Memeriksa item {#scripts-inspect}
 

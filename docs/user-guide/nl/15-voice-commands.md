@@ -116,7 +116,6 @@ Spraak is stil terwijl Access Tech Screen Reader opneemt, zodat de spraak niet w
 
 **Spraakopdrachten** > **Spraakopdrachten begrijpen met AI** stuurt een spraakopdracht die Access Tech Screen Reader niet begrijpt, of een keten die niet volledig wordt begrepen, naar de AI-service die in gebruik is, die deze omzet in opdrachten. Access Tech Screen Reader stuurt wat je hebt gezegd, de namen van de opdrachten en de teksten van de items op het scherm. Standaard uit.
 
-De schakelaar vereist een AI-service die is ingesteld in **AI-diensten**: AI op het apparaat, SandFly Pro, of een andere service met een sleutel. Zie [](#descriptions) en [](#pro). Het antwoord van de AI kan opdrachten uitvoeren, items activeren, apps openen, tekst typen, wachten, bellen, berichten versturen, het scherm of een afbeelding beschrijven, kopiëren, of een kort antwoord uitspreken.
 
 ### Aangepaste spraakopdrachten {#voice-commands-custom}
 

@@ -8,7 +8,6 @@ Access Tech Screen Reader to czytnik ekranu dla Androida. Za pomocą syntezy mow
 - Na zegarkach działa z systemem [Wear OS](#devices-watch).
 - Na telewizorach obsługuje [Android TV i Google TV](#devices-tv).
 
-Niektóre funkcje wymagają nowszego Androida albo dostępu przez [Shizuku lub root](#updates-shizuku). Shizuku i root udostępniają uprawnienia, które Android przyznaje tylko przez adb. Wymagania znajdziesz przy opisie danej funkcji. [SandFly Pro](#pro) to subskrypcja, która udostępnia dodatkowe funkcje AI.
 
 ### Zainstaluj Access Tech Screen Reader {#getting-started-install}
 
@@ -122,7 +121,6 @@ Więcej sposobów nawigacji znajdziesz w rozdziałach o [czytaniu ekranu](#readi
 
 Na głównym ekranie są osobne strony dla ustawień mowy, szczegółowości, dźwięku i wibracji oraz wyjścia audio. Znajdziesz tam też dotyk, gesty, skróty klawiszowe, klawisze głośności, polecenia, sterowanie czytaniem, menu Access Tech Screen Reader i własne menu.
 
-Dalej możesz ustawić makra, polecenia głosowe, nawigację, pisanie, brajl, wyświetlanie, powiadomienia, tłumaczenie, opisy obrazów i ekranu, usługi AI, SandFly Pro, skrypty, etykiety niestandardowe, szybkie ustawienia oraz przegląd.
 
 Na tym samym ekranie znajdziesz też wstrzymywanie i wyłączanie, profile ustawień, kopię zapasową i przywracanie, aktualizacje i instalację, Shizuku i root, pomoc oraz ustawienia programisty. Na zegarkach, telewizorach i urządzeniach bez wymaganego sprzętu część stron jest ukryta.
 

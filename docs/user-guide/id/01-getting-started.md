@@ -10,7 +10,6 @@ Access Tech Screen Reader berjalan di:
 - Jam tangan Wear OS. Lihat [](#devices-watch).
 - Android TV dan Google TV. Lihat [](#devices-tv).
 
-Beberapa fitur memerlukan versi Android yang lebih baru, dan beberapa memerlukan Shizuku atau root, yang memberi Access Tech Screen Reader izin yang hanya diberikan Android melalui adb. Bagian yang menjelaskan fitur tersebut akan menyebutkannya. Lihat [](#updates-shizuku). SandFly Pro adalah langganan yang menambahkan fitur AI. Lihat [](#pro).
 
 ### Menginstal Access Tech Screen Reader {#getting-started-install}
 
@@ -126,7 +125,6 @@ Untuk membuka setelan Access Tech Screen Reader, lakukan salah satu langkah beri
 - Pilih **Setelan Access Tech Screen Reader** di menu Access Tech Screen Reader.
 - Di setelan Android, buka **Aksesibilitas** > **Access Tech Screen Reader** > **Setelan**.
 
-Layar setelan utama mencantumkan layar setelan berikut: Ucapan, Panjang respons, Suara dan getaran, Output audio, Sentuhan, Gerakan, Pintasan keyboard, Tombol volume, Perintah, Kontrol pembacaan, Menu Access Tech Screen Reader, Menu kustom, Makro, Perintah suara, Navigasi, Mengetik, Braille, Tampilan, Notifikasi, Terjemahan, Deskripsi gambar dan layar, Layanan AI, SandFly Pro, Skrip, Label khusus, Setelan cepat, Ringkasan, Jeda dan nonaktifkan, Profil setelan, Cadangkan dan pulihkan, Update dan penginstalan, Shizuku dan root, Bantuan & masukan, dan Setelan developer. Beberapa layar tidak ditampilkan di jam tangan dan TV, atau di perangkat yang tidak memiliki perangkat keras yang diperlukan fitur tersebut.
 
 **Setelan aksesibilitas Android**, setelah **Shizuku dan root**, membuka **Aksesibilitas** di setelan Android. Kembali akan membawa Anda ke setelan Access Tech Screen Reader.
 

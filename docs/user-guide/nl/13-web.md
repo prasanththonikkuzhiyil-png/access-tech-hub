@@ -82,7 +82,6 @@ Als het volgende element buiten beeld is, scrollt Access Tech Screen Reader de l
 
 **Leesinstellingen** > **Links en Bedieningselementen alleen in webinhoud**, standaard uit, laat de leesinstellingen **Links** en **Bedieningselementen** buiten webinhoud weg uit de lijst. De gebaren en sneltoetsen werken nog steeds overal.
 
-Als SandFly Pro-schermherkenning de elementen toevoegt van een app die ze niet doorgeeft, worden die elementen voorgelezen, met aanraking gevonden en genavigeerd zoals de items van de app. Zie [](#pro).
 
 ### Tabellen op webpagina's {#web-tables}
 

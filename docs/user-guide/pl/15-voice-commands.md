@@ -116,7 +116,6 @@ Podczas nagrywania mowa Access Tech Screen Reader jest wyciszona, aby nie trafi�
 
 Opcja **Polecenia głosowe** > **Używaj AI do interpretacji poleceń głosowych** przekazuje do bieżącej usługi AI wypowiedzi, których Access Tech Screen Reader nie rozpoznał, w tym sekwencje rozpoznane tylko częściowo. Usługa zamienia je na polecenia. Access Tech Screen Reader wysyła treść wypowiedzi, nazwy poleceń i teksty elementów widocznych na ekranie. Domyślnie opcja jest wyłączona.
 
-Najpierw skonfiguruj usługę na ekranie **Usługi AI**. Może to być AI na urządzeniu, SandFly Pro lub inna usługa z kluczem. Zobacz [](#descriptions) i [](#pro). Odpowiedź AI może uruchomić polecenia, aktywować elementy, otworzyć aplikacje, wpisać tekst, poczekać, wykonać połączenie, wysłać wiadomość, opisać ekran lub obraz, skopiować tekst albo odczytać krótką odpowiedź.
 
 ### Własne polecenia głosowe {#voice-commands-custom}
 

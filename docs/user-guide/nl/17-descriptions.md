@@ -3,7 +3,6 @@
 Access Tech Screen Reader kan de gefocuste afbeelding, het hele scherm en het beeld van de camera aan de achterkant beschrijven, en vragen daarover beantwoorden. Beschrijvingen komen van een van deze:
 
 - Een AI-service, zoals Gemini, Claude of OpenAI, met je eigen API-sleutel. Zie [](#descriptions-ai-services).
-- SandFly Pro, zonder API-sleutel. Zie [](#pro).
 - Een model dat op de telefoon werkt, zonder dat er iets over het netwerk wordt verstuurd. Zie [](#descriptions-on-device).
 
 Tekst in afbeeldingen wordt op de telefoon herkend en heeft niets van dit alles nodig.
@@ -12,9 +11,8 @@ Instellingen voor beschrijvingen staan op twee schermen: **Afbeeldings- en scher
 
 ### Stel afbeeldings- en schermbeschrijvingen in {#descriptions-set-up}
 
-1. Stel een AI-service, SandFly Pro of AI op het apparaat in. Zie [](#descriptions-set-up-service), [](#pro) of [](#descriptions-on-device-download).
-2. Ga naar **Afbeeldings- en schermbeschrijvingen** en zet **Gedetailleerde afbeeldingsbeschrijvingen** aan.
-3. Lees het dialoogvenster over wat wordt verstuurd en naar wie, en kies dan **Aanzetten**.
+1. Ga naar **Afbeeldings- en schermbeschrijvingen** en zet **Gedetailleerde afbeeldingsbeschrijvingen** aan.
+2. Lees het dialoogvenster over wat wordt verstuurd en naar wie, en kies dan **Aanzetten**.
 
 Als je **Afbeelding beschrijven** uitvoert terwijl **Gedetailleerde afbeeldingsbeschrijvingen** uit staat, toont Access Tech Screen Reader het dialoogvenster **Gedetailleerde afbeeldingsbeschrijvingen ophalen?**. **Aanzetten** zet de instelling aan en beschrijft de afbeelding; **Nee, bedankt** laat hem uit staan, en Access Tech Screen Reader leest alleen de tekst in de afbeelding voor.
 
@@ -88,7 +86,6 @@ Deze opdrachten staan in de categorie **Afbeeldings- en schermbeschrijvingen** i
 - **Afbeelding van gefocust item delen** en **Screenshot delen**: maken een schermafbeelding van het gefocuste item of het hele scherm en openen daarmee het deelvenster van Android, om deze naar een andere app te sturen. Vereist Android 11 of hoger. Beveiligde vensters zijn zwart op de schermafbeelding.
 - **AI-antwoord melden**: opent een probleemrapport met de laatste tekst die een AI-model gaf, zoals een beschrijving of een antwoord. Zie [](#help).
 
-Met SandFly Pro heeft de categorie ook de opdrachten voor schermherkenning. Zie [](#pro-screen-recognition).
 
 De categorie **Live herkenning** heeft een opdracht voor elke modus van Live herkenning, zoals **Live herkenning: Scènes**, en **Live herkenning stoppen**. Zie [](#descriptions-live-recognition).
 
@@ -96,7 +93,6 @@ Voor standaardgebaren en sneltoetsen, zie [](#appendix-gestures) en [](#appendix
 
 #### Leesinstelling AI-acties {#descriptions-ai-actions}
 
-De leesinstelling **AI-acties** voert **Scherm beschrijven**, **Schermbeschrijving uitspreken**, **Vragen over scherm**, **Afbeelding beschrijven**, **Afbeeldingsbeschrijving uitspreken**, **Vragen over afbeelding**, **Afbeelding van gefocust item delen** en **Screenshot delen** uit, en met SandFly Pro ook **AI-agenttaak starten of stoppen** en **AI-agenttaak typen**. Dit vereist Android 11 of hoger.
 
 1. Kies de leesinstelling **AI-acties**.
 2. Swipe omhoog of omlaag om een actie te kiezen.
@@ -121,7 +117,6 @@ Access Tech Screen Reader vraagt de eerste keer om de cameratoestemming.
 Het scherm heeft deze items:
 
 - **AI-service**: de service in gebruik. Dit toont alleen de services die zijn ingesteld, en **Geen**.
-- Een instellingenitem voor elke service: **Instellingen voor SandFly Pro**, **Gemini-instellingen**, **Instellingen voor Claude**, **Instellingen voor OpenAI (ChatGPT)**, **Instellingen voor Mistral**, **Instellingen voor Groq**, **Instellingen voor OpenRouter**, **Instellingen voor Ollama Cloud**, **Instellingen voor Qwen**, **Instellingen voor Zhipu GLM**, **Instellingen voor Baichuan**, **Instellingen voor DeepSeek**, **Instellingen voor Kimi**, **Instellingen voor Hunyuan**, **Instellingen voor SiliconFlow** en **Instellingen voor Andere dienst**. Het item van de service in gebruik toont **In gebruik**; het item van een service die niet is ingesteld, toont **Niet ingesteld**. **Instellingen voor SandFly Pro** zit in builds met SandFly Pro en opent het scherm SandFly Pro. Zie [](#pro).
 - **AI op het apparaat**: zie [](#descriptions-on-device).
 - **Herkenningsmodellen geladen houden** en **Downloadserver voor modellen**: zie [](#descriptions-model-settings).
 
@@ -143,7 +138,6 @@ API-sleutels blijven op de telefoon: geëxporteerde instellingen bevatten ze nie
 
 Als geen service is ingesteld, zegt Access Tech Screen Reader "Er is geen AI-service ingesteld. Stel er een in via de onderstaande instellingen."
 
-De leesinstelling **AI-service**, standaard uit, wijzigt dezelfde instelling. Swipe omhoog of omlaag om te wisselen tussen de services die zijn ingesteld; Access Tech Screen Reader zegt de naam van de service. **Geen** en SandFly Pro zonder licentie staan er niet in. Met minder dan twee ingestelde services zegt Access Tech Screen Reader "Maar één AI-service ingesteld" of "Geen AI-service ingesteld" en blijft de instelling ongewijzigd. Voeg de leesinstelling toe bij **Leesinstellingen**; zie [](#commands). De opdrachten **AI-service: volgende waarde** en **AI-service: vorige waarde**, in **Instellingswaarden**, doen hetzelfde zonder de leesinstelling te selecteren.
 
 #### Gemini-instellingen {#descriptions-gemini}
 
@@ -240,7 +234,6 @@ Resultaten worden voorgelezen met de stem van Access Tech Screen Reader, ook ter
 **Scènes**, **Aanwijzen en voorlezen**, **Personen herkennen** en **Deuren herkennen** gebruiken hetzelfde als **Afbeelding beschrijven**:
 
 - Met **AI op het apparaat gebruiken** aan, het model op de telefoon. Er verlaat niets de telefoon.
-- Anders de AI-service in gebruik, zoals SandFly Pro of Claude, die elke paar seconden een camerabeeld krijgt.
 - Met Gemini als AI-service, de Gemini Live API, die elke paar seconden een camerabeeld krijgt. Access Tech Screen Reader leest de tekst van het antwoord voor.
 
 Voordat het eerste camerabeeld naar een service gaat, toont Access Tech Screen Reader het dialoogvenster **Camerabeelden naar Gemini sturen?**, of voor andere services hetzelfde dialoogvenster met het adres van de service in plaats van Gemini, zoals api.anthropic.com. Kies **Beelden sturen**. Een afgewezen API-sleutel, een opgebruikte gebruikslimiet of herhaalde mislukkingen zetten de modi die AI gebruiken uit, en Access Tech Screen Reader zegt dat.

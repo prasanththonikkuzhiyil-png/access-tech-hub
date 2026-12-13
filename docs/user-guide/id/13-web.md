@@ -82,7 +82,6 @@ Jika elemen berikutnya berada di luar layar, Access Tech Screen Reader menggulir
 
 **Kontrol pembacaan** > **Tautan dan Kontrol hanya di konten web**, yang nonaktif secara default, menghapus kontrol pembacaan **Tautan** dan **Kontrol** dari daftar saat Anda berada di luar konten web. Gerakan dan pintasan keyboard tetap berfungsi di mana saja.
 
-Beberapa aplikasi tidak melaporkan elemennya. Jika pengenalan layar SandFly Pro menambahkan elemen tersebut, Access Tech Screen Reader membacanya, menemukannya lewat sentuhan, dan menavigasinya seperti item aplikasi lainnya. Lihat [](#pro).
 
 ### Tabel di halaman web {#web-tables}
 

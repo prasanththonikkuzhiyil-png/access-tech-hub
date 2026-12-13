@@ -41,7 +41,6 @@ Teks yang lebih dari 5.000 karakter tidak diterjemahkan; pilih sebagian saja. Ji
 Layanan yang tersedia adalah:
 
 - **Di perangkat**: menerjemahkan di ponsel menggunakan bahasa yang telah diunduh. Default di ponsel. Tidak tersedia di jam tangan. Lihat [](#translation-on-device).
-- **Layanan AI**: menggunakan model AI di perangkat jika **Gunakan AI di perangkat** aktif. Jika tidak, layanan di **Layanan AI untuk terjemahan**, di bawah **Layanan terjemahan**: **Sama dengan Layanan AI** (default) menggunakan layanan AI yang sedang dipakai di **Layanan AI**, seperti SandFly Pro, Gemini, atau Claude; atau pilih layanan lain yang sudah disiapkan, beserta modelnya. Default di jam tangan. Lihat [](#descriptions-service-per-use).
 - **Google Cloud Translation**, **DeepL**, dan **Microsoft Translator**: memerlukan kunci API Anda sendiri dari masing-masing layanan.
 - **LibreTranslate**: memerlukan alamat server LibreTranslate, seperti `https://libretranslate.com` atau server Anda sendiri, serta kunci API jika server membutuhkannya.
 

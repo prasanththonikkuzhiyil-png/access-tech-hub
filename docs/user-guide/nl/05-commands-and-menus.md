@@ -29,10 +29,8 @@ De lijst bevat alleen de opdrachten die het apparaat ondersteunt. Opdrachten die
 - **Systeemacties**: **Home**, **Terug**, **Overzicht**, vorige, oudere en nieuwere app, **Schermafbeelding maken**, **Gesprek beantwoorden**, **Gesprek beëindigen**, **Gesplitst scherm**, meldingen, Snelle instellingen, **Vergrendel het apparaatscherm**, **Aan/uit-menu**, **Alle apps**, de snelkoppeling voor toegankelijkheid, vergroting, kleurinversie, **Schrijf de naam van een app om deze te openen**, **Typ de naam van een app in braille om deze te openen**, en **Spraakopdracht starten**.
 - **Media en volume**: afspelen of pauzeren, volgend en vorig nummer, terugspoelen, vooruitspoelen, en volume.
 - **Meldingen**: meldingen lezen, de laatste melding opnieuw lezen, stoppen met lezen, en meldingsspraak en tijdsaankondigingen aan- of uitzetten. Zie [](#notifications).
-- **Afbeeldings- en schermbeschrijvingen**: **Foto maken en beschrijven**, **Afbeelding beschrijven**, **Scherm beschrijven**, hun versies **Uitspreken** en **Vragen over**, **Afbeelding van gefocust item delen**, **Screenshot delen** en **AI-antwoord melden**. Met SandFly Pro ook de opdrachten voor schermherkenning. Zie [](#descriptions).
 - **Live herkenning**: een opdracht voor elke modus van Live herkenning, en **Live herkenning stoppen**.
 - **Braille**: **Overschakelen naar brailletoetsenbord**, **Braillecommando's**, **Tekst zoeken**, braillecommandoprofielen, en opdrachten voor de brailleleesregel. Zie [](#braille).
-- **Access Tech Screen Reader**: **Access Tech Screen Reader pauzeren**, **Scherm verbergen of tonen**, **Focusindicator tonen**, **Schermzoeken**, gebaren- en instellingenprofielen, **Gebaren voor deze app**, **Snelle taken**, **BlackBerry-modus aan- of uitzetten**, **Navigatie met pijltoetsen aan- of uitzetten**, **Aanraking vergrendelen of ontgrendelen**, **Alle scripts in- of uitschakelen**, **Scriptcommando's**, **Uitgebreidheidsniveau**, **Access Tech Screen Reader uitzetten**, **Tutorial openen**, **Gebaren oefenen** en **Toetsenbordoefening aan- of uitzetten**. Met SandFly Pro ook **AI-agenttaak starten of stoppen**.
 - **Ontwikkelaarsinstellingen**: **Gefocust item inspecteren**, **Itemdetails kopiëren** en **Schermboom kopiëren**. Zie [](#macros-inspect).
 - **Instellingswaarden**: een opdracht voor de volgende en vorige waarde voor elke leesinstelling die een instelling verandert, zoals **Interpunctie: volgende waarde**, en opdrachten die instellingen zoals **Rondgaan** aan- of uitzetten.
 
@@ -155,7 +153,6 @@ Sommige items hebben opties, die na het item in **Huidig** staan en verborgen zi
 
 #### Standaarditems {#commands-menu-defaults}
 
-Standaard heeft het Access Tech Screen Reader-menu **Spelling-/grammaticasuggesties**, scriptitems, **Afbeelding beschrijven**, **Scherm beschrijven**, **Lezen vanaf item waarop is gefocust**, **Gebarenprofiel**, **Gebaren voor deze app**, **Scherm verbergen of tonen**, **Access Tech Screen Reader pauzeren**, **Access Tech Screen Reader uitzetten**, **Instellingen voor Access Tech Screen Reader**, **Feedback sturen**, **Tekst-naar-spraak** en **Gesplitst scherm**. Met SandFly Pro heeft het ook de items voor schermherkenning. Items zoals **Acties**, **Schermzoeken**, **Navigatie**, **Lezen vanaf het begin**, **Laatst uitgesproken woordgroep kopiëren**, **Spraakopdrachten**, **Uitgebreidheidsniveau**, **Gesproken taal**, **Gefocust item inspecteren** en **Itemdetails kopiëren** staan standaard uit; voeg ze toe met **Commando toevoegen**.
 
 Op horloges zijn de instellingen van het Access Tech Screen Reader-menu een lijst met schakelaars in een vaste volgorde. Zie [](#devices).
 
@@ -250,6 +247,4 @@ Elke lijst voegt twee opdrachten toe aan de categorie **Lijsten met leesinstelli
 
 #### AI-acties {#commands-ai-actions}
 
-De leesinstelling **AI-acties** bevat de AI-opdrachten: **Scherm beschrijven**, **Schermbeschrijving uitspreken**, **Vragen over scherm**, **Afbeelding beschrijven**, **Afbeeldingsbeschrijving uitspreken**, **Vragen over afbeelding**, **Afbeelding van gefocust item delen** en **Screenshot delen**, en met SandFly Pro ook **AI-agenttaak starten of stoppen** en **AI-agenttaak typen**. Swipe omhoog of omlaag om een opdracht te kiezen, en dubbeltik dan om deze uit te voeren. De instelling biedt alleen de opdrachten aan die het apparaat en de instellingen voor AI-diensten ondersteunen, en wordt niet getoond wanneer er geen zijn.
 
-**Op te nemen AI-acties**, na **AI-acties** in **Huidig**, kiest welke opdrachten de instelling aanbiedt. Standaard zijn ze allemaal opgenomen tot je dit verandert. Voor de opdrachten, zie [](#descriptions) en [](#pro).

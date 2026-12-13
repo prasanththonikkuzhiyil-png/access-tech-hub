@@ -104,7 +104,6 @@ Untuk melihat isi setiap kolom suatu item dan jenis item yang dimilikinya, gunak
 - **Setel nilai**: menyimpan teks sebagai nilai dengan sebuah nama.
 - **Ambil isi tautan**: mengambil teks dari alamat https dan menyimpannya sebagai nilai.
 - **Terjemahkan teks**: menerjemahkan teks ke bahasa perangkat dan menyimpannya sebagai nilai. Lihat [](#translation).
-- **Tanya AI**: mengirim teks, seperti `Ringkas ini: {clipboard}`, ke layanan AI yang sedang digunakan dan menyimpan jawabannya sebagai nilai. Hanya teks, tanpa tangkapan layar. Dengan SandFly Pro, permintaan ini dihitung ke jatah bulanan. Jika tidak ada layanan AI atau permintaan gagal, makro berhenti. Lihat [](#descriptions-ai-services).
 
 Nama nilai menggunakan huruf, angka, titik, tanda hubung, dan garis bawah. Nilai tetap tersimpan dari satu kali jalan ke kali berikutnya, dan dipakai bersama oleh semua makro Anda.
 

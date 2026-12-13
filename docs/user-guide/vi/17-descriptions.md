@@ -3,7 +3,6 @@
 Access Tech Screen Reader có thể mô tả hình ảnh đang được lấy tiêu điểm, toàn bộ màn hình và khung cảnh của camera sau, đồng thời trả lời câu hỏi về các nội dung đó. Nội dung mô tả đến từ một trong các nguồn sau:
 
 - Một dịch vụ AI, chẳng hạn như Gemini, Claude hoặc OpenAI, với khoá API của riêng bạn. Xem [](#descriptions-ai-services).
-- SandFly Pro, không cần khoá API. Xem [](#pro).
 - Một mô hình chạy trên điện thoại, không gửi gì qua mạng. Xem [](#descriptions-on-device).
 
 Văn bản trong hình ảnh được nhận dạng trên điện thoại và không cần đến các nguồn trên.
@@ -12,9 +11,8 @@ Cài đặt cho nội dung mô tả nằm trên hai màn hình: **Mô tả hình
 
 ### Thiết lập tính năng mô tả hình ảnh và màn hình {#descriptions-set-up}
 
-1. Thiết lập một dịch vụ AI, SandFly Pro hoặc AI trên thiết bị. Xem [](#descriptions-set-up-service), [](#pro) hoặc [](#descriptions-on-device-download).
-2. Chuyển đến **Mô tả hình ảnh và màn hình** rồi bật **Mô tả chi tiết về hình ảnh**.
-3. Đọc hộp thoại về nội dung được gửi và nơi nhận, rồi chọn **Bật**.
+1. Chuyển đến **Mô tả hình ảnh và màn hình** rồi bật **Mô tả chi tiết về hình ảnh**.
+2. Đọc hộp thoại về nội dung được gửi và nơi nhận, rồi chọn **Bật**.
 
 Nếu bạn chạy **Mô tả hình ảnh** khi **Mô tả chi tiết về hình ảnh** đang tắt, Access Tech Screen Reader hiện hộp thoại **Dùng thử tính năng Mô tả chi tiết về hình ảnh?**. **Bật** bật chế độ cài đặt này và mô tả hình ảnh; **Không, cảm ơn** giữ chế độ này ở trạng thái tắt, và Access Tech Screen Reader chỉ đọc văn bản trong hình ảnh.
 
@@ -90,7 +88,6 @@ Các lệnh sau có trong danh mục **Mô tả hình ảnh và màn hình** c�
 - **Chia sẻ hình ảnh của mục được đặt tiêu điểm** và **Chia sẻ ảnh chụp màn hình**: chụp ảnh mục đang được lấy tiêu điểm hoặc toàn bộ màn hình, rồi mở bảng chia sẻ của Android với ảnh đó để gửi sang ứng dụng khác. Cần Android 11 trở lên. Cửa sổ bảo mật có màu đen trong ảnh chụp.
 - **Báo cáo câu trả lời của AI**: mở một báo cáo sự cố với văn bản gần nhất mà mô hình AI đưa ra, chẳng hạn như một nội dung mô tả hoặc một câu trả lời. Xem [](#help).
 
-Với SandFly Pro, danh mục này còn có các lệnh nhận dạng màn hình. Xem [](#pro-screen-recognition).
 
 Danh mục **Nhận dạng trực tiếp** có một lệnh cho mỗi chế độ Nhận dạng trực tiếp, chẳng hạn như **Nhận dạng trực tiếp: Cảnh**, và lệnh **Dừng nhận dạng trực tiếp**. Xem [](#descriptions-live-recognition).
 
@@ -98,7 +95,6 @@ Về cử chỉ và phím tắt mặc định, xem [](#appendix-gestures) và []
 
 #### Chế độ điều khiển chức năng đọc Thao tác AI {#descriptions-ai-actions}
 
-Chế độ điều khiển chức năng đọc **Thao tác AI** chạy **Mô tả nội dung trên màn hình**, **Đọc nội dung mô tả màn hình**, **Hỏi về màn hình**, **Mô tả hình ảnh**, **Đọc nội dung mô tả hình ảnh**, **Hỏi về hình ảnh**, **Chia sẻ hình ảnh của mục được đặt tiêu điểm** và **Chia sẻ ảnh chụp màn hình**, và với SandFly Pro, **Bắt đầu hoặc dừng tác vụ của tác nhân AI** và **Nhập tác vụ cho tác nhân AI**. Chế độ này cần Android 11 trở lên.
 
 1. Chọn chế độ điều khiển chức năng đọc **Thao tác AI**.
 2. Vuốt lên hoặc xuống để chọn một thao tác.
@@ -139,7 +135,6 @@ Phần hướng dẫn dùng văn bản mà tính năng nhận dạng văn bản 
 Màn hình này có các mục sau:
 
 - **Dịch vụ AI**: dịch vụ đang dùng. Danh sách chỉ gồm các dịch vụ đã thiết lập, và **Không có**.
-- Một mục cài đặt cho mỗi dịch vụ: **Cài đặt SandFly Pro**, **Cài đặt Gemini**, **Cài đặt Claude**, **Cài đặt OpenAI (ChatGPT)**, **Cài đặt Mistral**, **Cài đặt Groq**, **Cài đặt OpenRouter**, **Cài đặt Ollama Cloud**, **Cài đặt Qwen**, **Cài đặt Zhipu GLM**, **Cài đặt Baichuan**, **Cài đặt DeepSeek**, **Cài đặt Kimi**, **Cài đặt Hunyuan**, **Cài đặt SiliconFlow** và **Cài đặt Dịch vụ khác**. Mục của dịch vụ đang dùng hiển thị **Đang sử dụng**; mục của dịch vụ chưa thiết lập hiển thị **Chưa thiết lập**. **Cài đặt SandFly Pro** có trong các bản dựng có SandFly Pro và mở màn hình SandFly Pro. Xem [](#pro).
 - **AI trên thiết bị**: xem [](#descriptions-on-device).
 - **Giữ mô hình nhận dạng trong bộ nhớ** và **Máy chủ tải mô hình xuống**: xem [](#descriptions-model-settings).
 
@@ -163,7 +158,6 @@ Khoá API chỉ lưu trên điện thoại: chế độ cài đặt được xu�
 
 Khi chưa thiết lập dịch vụ nào, Access Tech Screen Reader đọc “Chưa thiết lập dịch vụ AI nào. Hãy thiết lập một dịch vụ trong phần cài đặt bên dưới.”
 
-Chế độ điều khiển chức năng đọc **Dịch vụ AI**, mặc định tắt, thay đổi cùng chế độ cài đặt này. Vuốt lên hoặc xuống để chuyển giữa các dịch vụ đã thiết lập; Access Tech Screen Reader đọc tên dịch vụ. **Không có** và SandFly Pro khi chưa có giấy phép không có trong chế độ điều khiển này. Khi có ít hơn hai dịch vụ được thiết lập, Access Tech Screen Reader đọc “Chỉ thiết lập một dịch vụ AI” hoặc “Chưa thiết lập dịch vụ AI nào” và chế độ cài đặt giữ nguyên. Thêm chế độ điều khiển này trong **Chế độ điều khiển chức năng đọc**; xem [](#commands). Các lệnh **Dịch vụ AI: giá trị tiếp theo** và **Dịch vụ AI: giá trị trước**, trong **Giá trị cài đặt**, làm việc tương tự mà không cần chọn chế độ điều khiển chức năng đọc.
 
 #### Dịch vụ AI cho tính năng mô tả và dịch {#descriptions-service-per-use}
 
@@ -171,7 +165,6 @@ Tính năng mô tả và tính năng dịch có thể dùng một dịch vụ kh
 
 1. Chuyển đến **Mô tả hình ảnh và màn hình** > **AI service for descriptions**, hoặc **Dịch** > **AI service for translation**. Chế độ cài đặt cho tính năng dịch hiển thị khi **Dịch vụ dịch** là **Dịch vụ AI**.
 2. Chọn **Giống như Dịch vụ AI** (mặc định), hoặc một dịch vụ đã thiết lập.
-3. Với một dịch vụ, chọn mô hình: **Model in** _dịch vụ_ **settings**, một mô hình trong danh sách của dịch vụ, hoặc **Nhập tên mô hình**. SandFly Pro không có lựa chọn mô hình.
 
 Khi dịch vụ đã chọn không còn được thiết lập, chế độ cài đặt hiển thị “not set up”, và dịch vụ trong **Dịch vụ AI** được dùng. Khi **Dùng AI trên thiết bị** đang bật, mô hình trên thiết bị được dùng cho cả hai. Các tính năng khác, chẳng hạn như lệnh thoại dùng AI, dùng dịch vụ trong **Dịch vụ AI**. Chế độ điều khiển chức năng đọc **Dịch vụ AI** chỉ thay đổi dịch vụ trong **Dịch vụ AI**.
 
@@ -295,7 +288,6 @@ Khi **Hỏi** được bật, Access Tech Screen Reader đọc câu hỏi, hoặ
 **Cảnh**, **Chỉ và đọc**, **Phát hiện người**, **Phát hiện cửa** và **Hỏi** dùng cùng nguồn với **Mô tả hình ảnh**:
 
 - Khi **Dùng AI trên thiết bị** đang bật, mô hình trên điện thoại. Không có gì rời khỏi điện thoại.
-- Nếu không, dịch vụ AI đang dùng, chẳng hạn như SandFly Pro hoặc Claude, nhận một hình ảnh camera vài giây một lần.
 - Khi Gemini là dịch vụ AI, Gemini Live API nhận một hình ảnh camera vài giây một lần. Access Tech Screen Reader đọc văn bản của câu trả lời.
 
 Trước khi hình ảnh camera đầu tiên được gửi tới một dịch vụ, Access Tech Screen Reader hiện hộp thoại **Gửi hình ảnh camera tới Gemini?**, hoặc với các dịch vụ khác là **Gửi hình ảnh camera tới** kèm địa chỉ của dịch vụ, chẳng hạn như api.anthropic.com. Chọn **Gửi hình ảnh**. Khi khoá API bị từ chối, giới hạn sử dụng đã hết hoặc lỗi lặp lại nhiều lần, các chế độ dùng AI sẽ tắt và Access Tech Screen Reader thông báo điều đó.

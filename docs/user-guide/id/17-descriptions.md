@@ -3,7 +3,6 @@
 Access Tech Screen Reader dapat mendeskripsikan gambar yang difokuskan, seluruh layar, dan apa yang terlihat oleh kamera belakang. Access Tech Screen Reader juga dapat menjawab pertanyaan tentang semua itu. Deskripsi berasal dari salah satu sumber berikut:
 
 - Layanan AI, seperti Gemini, Claude, atau OpenAI, dengan kunci API Anda sendiri. Lihat [](#descriptions-ai-services).
-- SandFly Pro, tanpa kunci API. Lihat [](#pro).
 - Model yang berjalan di ponsel, tanpa mengirim data apa pun melalui jaringan. Lihat [](#descriptions-on-device).
 
 Teks dalam gambar dikenali langsung di ponsel dan tidak memerlukan sumber mana pun di atas.
@@ -12,9 +11,8 @@ Setelan untuk deskripsi berada di dua layar. **Deskripsi gambar dan layar** meng
 
 ### Menyiapkan deskripsi gambar dan layar {#descriptions-set-up}
 
-1. Siapkan layanan AI, SandFly Pro, atau AI di perangkat. Lihat [](#descriptions-set-up-service), [](#pro), atau [](#descriptions-on-device-download).
-2. Buka **Deskripsi gambar dan layar** lalu aktifkan **Deskripsi gambar mendetail**.
-3. Baca dialog tentang data yang dikirim dan tujuannya, lalu pilih **Aktifkan**.
+1. Buka **Deskripsi gambar dan layar** lalu aktifkan **Deskripsi gambar mendetail**.
+2. Baca dialog tentang data yang dikirim dan tujuannya, lalu pilih **Aktifkan**.
 
 Jika Anda menjalankan **Deskripsikan gambar** saat **Deskripsi gambar mendetail** nonaktif, Access Tech Screen Reader menampilkan dialog **Dapatkan deskripsi gambar mendetail?**. **Aktifkan** mengaktifkan setelan tersebut lalu mendeskripsikan gambar. **Lain kali** membiarkan setelan tetap nonaktif, dan Access Tech Screen Reader hanya membacakan teks dalam gambar.
 
@@ -89,7 +87,6 @@ Perintah berikut berada dalam kategori **Deskripsi gambar dan layar** di **Perin
 - **Bagikan gambar item yang difokuskan** dan **Bagikan screenshot**: mengambil screenshot item yang difokuskan atau seluruh layar, lalu membuka sheet berbagi Android agar screenshot itu dapat dikirim ke aplikasi lain. Memerlukan Android 11 atau yang lebih baru. Jendela aman tampil hitam di screenshot.
 - **Laporkan respons AI**: membuka laporan masalah berisi teks terakhir yang diberikan model AI, seperti deskripsi atau jawaban. Lihat [](#help).
 
-Dengan SandFly Pro, kategori ini juga memuat perintah pengenalan layar. Lihat [](#pro-screen-recognition).
 
 Kategori **Pengenalan langsung** memiliki perintah untuk setiap mode Pengenalan langsung, seperti **Pengenalan langsung: Pemandangan**, serta **Hentikan Pengenalan langsung**. Lihat [](#descriptions-live-recognition).
 
@@ -97,7 +94,6 @@ Untuk gerakan dan pintasan keyboard default, lihat [](#appendix-gestures) dan []
 
 #### Kontrol pembacaan Tindakan AI {#descriptions-ai-actions}
 
-Kontrol pembacaan **Tindakan AI** menjalankan **Deskripsikan layar**, **Ucapkan deskripsi layar**, **Tanyakan tentang layar**, **Deskripsikan gambar**, **Ucapkan deskripsi gambar**, **Tanyakan tentang gambar**, **Bagikan gambar item yang difokuskan**, dan **Bagikan screenshot**. Dengan SandFly Pro, kontrol ini juga menjalankan **Mulai atau hentikan tugas agen AI** dan **Ketik tugas agen AI**. Fitur ini memerlukan Android 11 atau versi lebih baru.
 
 1. Pilih kontrol pembacaan **Tindakan AI**.
 2. Geser ke atas atau ke bawah untuk memilih tindakan.
@@ -138,8 +134,6 @@ Panduan ini memakai teks yang ditemukan pengenalan teks di ponsel, beberapa bing
 Layar ini memiliki item berikut:
 
 - **Layanan AI**: layanan yang sedang digunakan. Daftar ini hanya menampilkan layanan yang sudah diatur, serta **Tidak ada**.
-- Item setelan untuk setiap layanan: **Setelan SandFly Pro**, **Setelan Gemini**, **Setelan Claude**, **Setelan OpenAI (ChatGPT)**, **Setelan Mistral**, **Setelan Groq**, **Setelan OpenRouter**, **Setelan Ollama Cloud**, **Setelan Qwen**, **Setelan Zhipu GLM**, **Setelan Baichuan**, **Setelan DeepSeek**, **Setelan Kimi**, **Setelan Hunyuan**, **Setelan SiliconFlow**, dan **Setelan Layanan lainnya**. Item untuk layanan yang sedang dipakai bertuliskan **Sedang digunakan**, sedangkan item untuk layanan yang belum diatur bertuliskan **Belum disiapkan**. **Setelan SandFly Pro** tersedia pada build dengan SandFly Pro dan membuka layar SandFly Pro. Lihat [](#pro).
-- **Bahasa jawaban AI**: bahasa deskripsi, jawaban pertanyaan, hasil Pengenalan langsung, balasan perintah suara, dan pesan agen SandFly Pro. **Bahasa perangkat** (default); **Bahasa pertanyaan atau teks**, yaitu bahasa pertanyaan, atau untuk deskripsi tanpa pertanyaan, bahasa teks di layar atau di gambar, dan bahasa perangkat jika tidak ada teks; atau sebuah bahasa dari daftar. Model di perangkat yang tidak mendukung bahasa itu menjawab dalam bahasa Inggris, lalu diterjemahkan di ponsel. Terjemahan memakai bahasa targetnya sendiri; lihat [](#translation).
 - **AI di perangkat**: lihat [](#descriptions-on-device).
 - **Biarkan model pengenalan tetap dimuat** dan **Server unduhan model**: lihat [](#descriptions-model-settings).
 
@@ -163,7 +157,6 @@ Kunci API hanya tersimpan di ponsel. Setelan yang diekspor tidak menyertakannya.
 
 Jika belum ada layanan yang diatur, Access Tech Screen Reader mengucapkan "Tidak ada layanan AI yang disiapkan. Atur satu dalam setelannya di bawah."
 
-Kontrol pembacaan **Layanan AI**, yang nonaktif secara default, mengubah setelan yang sama. Geser ke atas atau ke bawah untuk beralih di antara layanan yang sudah disiapkan. Access Tech Screen Reader mengucapkan nama layanannya. **Tidak ada** dan SandFly Pro tanpa lisensi tidak termasuk dalam pilihan ini. Jika layanan yang disiapkan kurang dari dua, Access Tech Screen Reader mengucapkan "Hanya satu layanan AI yang disiapkan" atau "Tidak ada layanan AI yang disiapkan", dan setelannya tidak berubah. Tambahkan kontrol ini di **Kontrol pembacaan**. Lihat [](#commands). Perintah **Layanan AI: nilai berikutnya** dan **Layanan AI: nilai sebelumnya**, di **Nilai setelan**, melakukan hal yang sama tanpa memilih kontrol pembacaan.
 
 #### Layanan AI untuk deskripsi dan terjemahan {#descriptions-service-per-use}
 
@@ -171,7 +164,6 @@ Deskripsi dan terjemahan masing-masing dapat memakai layanan selain layanan di *
 
 1. Buka **Deskripsi gambar dan layar** > **Layanan AI untuk deskripsi**, atau **Terjemahan** > **Layanan AI untuk terjemahan**. Setelan terjemahan ditampilkan saat **Layanan terjemahan** disetel ke **Layanan AI**.
 2. Pilih **Sama dengan Layanan AI** (default), atau layanan yang sudah disiapkan.
-3. Untuk sebuah layanan, pilih modelnya: **Model di setelan** _layanan_, model dari daftar layanan itu, atau **Masukkan nama model**. SandFly Pro tidak memiliki pilihan model.
 
 Jika layanan yang dipilih tidak lagi disiapkan, setelan ini menampilkan "belum disiapkan", dan layanan di **Layanan AI** yang digunakan. Selama **Gunakan AI di perangkat** aktif, model di perangkat digunakan untuk keduanya. Fitur lain, seperti perintah suara dengan AI, memakai layanan di **Layanan AI**. Kontrol pembacaan **Layanan AI** hanya mengubah layanan di **Layanan AI**.
 
@@ -290,7 +282,6 @@ Saat **Tanyakan** diaktifkan, Access Tech Screen Reader mengucapkan pertanyaanny
 **Pemandangan**, **Tunjuk dan Baca**, **Deteksi orang**, dan **Deteksi pintu** menggunakan sumber yang sama dengan **Deskripsikan gambar**:
 
 - Jika **Gunakan AI di perangkat** aktif, Access Tech Screen Reader memakai model di ponsel. Tidak ada data yang keluar dari ponsel.
-- Jika tidak, Access Tech Screen Reader memakai layanan AI yang sedang digunakan, seperti SandFly Pro atau Claude. Layanan ini menerima gambar kamera setiap beberapa detik.
 - Jika Gemini menjadi layanan AI, Access Tech Screen Reader memakai Gemini Live API, yang menerima gambar kamera setiap beberapa detik. Access Tech Screen Reader membacakan teks jawabannya.
 
 Sebelum gambar kamera pertama dikirim ke suatu layanan, Access Tech Screen Reader menampilkan dialog **Kirim gambar kamera ke Gemini?**, atau untuk layanan lain **Kirim gambar kamera ke** diikuti alamat layanan tersebut, seperti api.anthropic.com. Pilih **Kirim gambar**. Jika kunci API ditolak, batas penggunaan habis, atau terjadi kegagalan berulang, mode yang menggunakan AI dinonaktifkan, dan Access Tech Screen Reader memberi tahu Anda.

@@ -10,7 +10,6 @@ Access Tech Screen Reader chạy trên:
 - Đồng hồ Wear OS. Xem [](#devices-watch).
 - Android TV và Google TV. Xem [](#devices-tv).
 
-Một số tính năng cần phiên bản Android mới hơn, và một số cần Shizuku hoặc root. Shizuku và root cấp cho Access Tech Screen Reader các quyền mà Android chỉ cấp qua adb. Các mục mô tả những tính năng đó có ghi rõ điều này. Xem [](#updates-shizuku). SandFly Pro là gói thuê bao bổ sung các tính năng AI. Xem [](#pro).
 
 ### Cài đặt Access Tech Screen Reader {#getting-started-install}
 
@@ -126,7 +125,6 @@ Sau một bản cập nhật có thêm tính năng, Access Tech Screen Reader m�
 - Chọn **Cài đặt Access Tech Screen Reader** trong Trình đơn Access Tech Screen Reader.
 - Trong phần cài đặt Android, chuyển đến **Hỗ trợ tiếp cận** > **Access Tech Screen Reader** > **Cài đặt**.
 
-Màn hình cài đặt chính liệt kê các màn hình cài đặt: Lời nói, Độ chi tiết, Âm thanh và kiểu rung, Đầu ra âm thanh, Chạm, Cử chỉ, Phím tắt, Phím âm lượng, Lệnh, Chế độ điều khiển chức năng đọc, Trình đơn Access Tech Screen Reader, Trình đơn tuỳ chỉnh, Macro, Lệnh thoại, Điều hướng, Nhập, Chữ nổi, Hiển thị, Thông báo, Dịch, Mô tả hình ảnh và màn hình, Dịch vụ AI, SandFly Pro, Tập lệnh, Nhãn tùy chỉnh, Cài đặt nhanh, Tổng quan, Tạm dừng và tắt, Hồ sơ cài đặt, Sao lưu và khôi phục, Cập nhật và cài đặt, Shizuku và root, Trợ giúp và phản hồi và Chế độ cài đặt cho nhà phát triển. Một số màn hình không xuất hiện trên đồng hồ và TV, hoặc trên thiết bị thiếu phần cứng mà tính năng cần.
 
 #### Tìm kiếm trong phần cài đặt {#getting-started-search}
 

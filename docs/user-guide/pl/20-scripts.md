@@ -22,7 +22,6 @@ Na ekranie **Skrypty** znajdziesz także te opcje.
 - **Wyłącz wszystkie skrypty** zatrzymuje wszystkie skrypty. Zachowuje zainstalowane skrypty i ustawienia ich przełączników.
 - **Nowy skrypt** otwiera kreator skryptów. Zobacz [](#scripts-builder).
 - **Nowy skrypt z kodu** instaluje skrypt wpisany jako kod. Zobacz [](#scripts-code).
-- **Utwórz skrypt za pomocą SandFly Pro** tworzy skrypt na podstawie Twojego opisu. Zobacz [](#scripts-builder-pro).
 - **Importuj skrypt** pozwala zainstalować skrypt z pliku. Zobacz [](#scripts-install).
 - **Źródła skryptów** pokazują miejsca, w których możesz znaleźć skrypty. Zobacz [](#scripts-sources).
 - **Aktualizuj skrypty automatycznie** i **Sprawdź aktualizacje** służą do aktualizacji skryptów. Zobacz [](#scripts-updates).
@@ -81,7 +80,6 @@ Otwórz **Skrypty** i wybierz skrypt. Na jego ekranie znajdziesz poniższe opcje
 - **Wyświetl kod** pokazuje plik `main.lua` skryptu razem z manifestem. Zobacz [](#scripts-code).
 - **Edytuj kod** zmienia kod skryptu. Opcja nie jest widoczna w skryptach utworzonych w kreatorze. Zobacz [](#scripts-code).
 - **Edytuj w kreatorze skryptów** dla skryptów utworzonych w kreatorze albo **Kopiuj do kreatora skryptów** dla pozostałych. Zobacz [](#scripts-builder-manage).
-- **Zmień za pomocą SandFly Pro** jest widoczne dla skryptu utworzonego w kreatorze, gdy masz SandFly Pro. Zobacz [](#scripts-builder-pro).
 - **Zgodność** jest widoczna, gdy skrypt napisano dla innej wersji Access Tech Screen Reader.
 - **Otwórz stronę domową** otwiera stronę skryptu po potwierdzeniu adresu.
 - **Ustawienia** otwierają ustawienia skryptu, jeśli je udostępnia.
@@ -249,11 +247,8 @@ W sekcji **Edycje** zmiany wykonują się w kolejności na liście. Dostępne s�
 - **Kopiuj do kreatora skryptów** na ekranie skryptu, który powstał poza kreatorem, tworzy kopię do edycji w kreatorze.
 - **Edytuj w kreatorze skryptów** na ekranie skryptu utworzonego w kreatorze otwiera go do edycji.
 
-#### Utwórz skrypt za pomocą SandFly Pro {#scripts-builder-pro}
 
-Jeśli korzystasz z SandFly Pro, wybierz **Utwórz skrypt za pomocą SandFly Pro** na ekranie **Skrypty** i opisz, co skrypt ma robić. Opcja **Zmień za pomocą SandFly Pro** na ekranie gotowego skryptu i w kreatorze pozwala zmienić istniejący skrypt. SandFly Pro odczytuje bieżący ekran i testuje skrypt. W powiadomieniu mogą się pojawić instrukcje otwarcia kolejnych ekranów lub wypróbowania części skryptu. Po wykonaniu instrukcji wybierz **Ukończono** lub **Odpowiedz** w powiadomieniu.
 
-Skrypt otworzy się w kreatorze w sekcji **Napisany przez SandFly Pro**. Zobaczysz podsumowanie i przyciski **Akceptuj**, **Poproś o zmiany** i **Odrzuć**. Do chwili akceptacji skrypt działa bez uprawnień do korzystania z internetu i uruchamiania kodu Java. Utworzenie skryptu zużywa znacznie więcej miesięcznego limitu SandFly Pro niż pozostałe zadania. Zobacz [](#pro-scripts).
 
 ### Sprawdź elementy ekranu {#scripts-inspect}
 

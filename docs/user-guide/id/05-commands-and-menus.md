@@ -32,10 +32,8 @@ Perintah dan item Menu Access Tech Screen Reader yang membuka layar setelan, sep
 - **Tindakan sistem**: **Layar utama**, **Kembali**, **Ringkasan**, aplikasi sebelumnya dan berikutnya, **Buka aplikasi terakhir**, **Ambil screenshot**, **Jawab panggilan**, **Akhiri panggilan**, **Layar terpisah**, notifikasi, Setelan Cepat, **Kunci layar perangkat**, **Menu daya**, **Semua aplikasi**, pintasan aksesibilitas, pembesaran, inversi warna, **Tulis nama aplikasi untuk membukanya**, **Ketik nama aplikasi dalam braille untuk membukanya**, dan **Mulai perintah suara**.
 - **Media dan volume**: putar atau jeda, trek berikutnya dan sebelumnya, mundur cepat, maju cepat, dan volume.
 - **Notifikasi**: membaca notifikasi, membaca lagi notifikasi terakhir, berhenti membaca, serta mengaktifkan atau menonaktifkan ucapan notifikasi dan pengumuman waktu. Lihat [](#notifications).
-- **Deskripsi gambar dan layar**: **Ambil foto dan deskripsikan**, **Deskripsikan gambar**, **Deskripsikan layar**, versi **Ucapkan** dan **Tanyakan tentang** masing-masing perintah, **Bagikan gambar item yang difokuskan**, **Bagikan screenshot**, serta **Laporkan respons AI**. Dengan SandFly Pro, tersedia juga perintah pengenalan layar. Lihat [](#descriptions).
 - **Pengenalan langsung**: satu perintah untuk setiap mode Pengenalan langsung, dan **Hentikan Pengenalan langsung**.
 - **Braille**: **Ganti ke keyboard braille**, **Perintah braille**, **Temukan teks**, profil perintah braille, dan perintah penampil braille. Lihat [](#braille).
-- **Access Tech Screen Reader**: **Jeda Access Tech Screen Reader**, **Sembunyikan atau tampilkan layar**, **Biarkan layar menyala atau izinkan waktu tunggu layar**, **Tampilkan indikator fokus**, **Penelusuran layar**, profil gerakan dan profil setelan, **Atur gerakan aplikasi saat ini**, **Tugas Cepat**, **Aktifkan atau nonaktifkan mode BlackBerry**, **Aktifkan atau nonaktifkan navigasi tombol panah**, **Kunci atau buka kunci sentuhan**, **Aktifkan atau nonaktifkan semua skrip**, **Perintah skrip**, **Panjang respons**, **Nonaktifkan Access Tech Screen Reader**, **Buka tutorial**, **Berlatih gerakan**, dan **Aktifkan atau nonaktifkan latihan keyboard**. Dengan SandFly Pro, tersedia juga **Mulai atau hentikan tugas agen AI**.
 - **Setelan developer**: **Periksa item yang difokuskan**, **Salin detail item**, dan **Salin hierarki layar**. Lihat [](#macros-inspect).
 - **Nilai setelan**: perintah nilai berikutnya dan nilai sebelumnya untuk setiap kontrol pembacaan yang mengubah setelan, seperti **Tanda baca: nilai berikutnya**, serta perintah yang mengaktifkan atau menonaktifkan setelan seperti **Lanjutkan dari ujung lain**.
 
@@ -160,7 +158,6 @@ Beberapa item memiliki opsi, yang muncul setelah item tersebut di **Saat ini** d
 
 #### Item default {#commands-menu-defaults}
 
-Secara default, menu Access Tech Screen Reader berisi **Saran ejaan/tata bahasa**, item skrip, **Deskripsikan gambar**, **Deskripsikan layar**, **Baca dari item yang difokuskan**, **Profil gerakan**, **Atur gerakan aplikasi saat ini**, **Sembunyikan atau tampilkan layar**, **Jeda Access Tech Screen Reader**, **Nonaktifkan Access Tech Screen Reader**, **Setelan Access Tech Screen Reader**, **Kirim masukan**, **Text-to-speech**, dan **Layar terpisah**. Dengan SandFly Pro, menu ini juga berisi item pengenalan layar. Item seperti **Tindakan**, **Penelusuran layar**, **Navigasi**, **Baca dari atas**, **Salin frasa yang terakhir diucapkan**, **Perintah suara**, **Panjang respons**, **Bahasa lisan**, **Periksa item yang difokuskan**, dan **Salin detail item** tidak ada di menu secara default. Tambahkan item tersebut melalui **Tambahkan perintah**.
 
 Pada jam tangan, setelan menu Access Tech Screen Reader berupa daftar tombol beralih dalam urutan tetap. Lihat [](#devices).
 
@@ -256,6 +253,4 @@ Setiap daftar menambahkan dua perintah ke kategori **Daftar kontrol pembacaan**:
 
 #### Tindakan AI {#commands-ai-actions}
 
-Kontrol pembacaan **Tindakan AI** memuat perintah AI: **Deskripsikan layar**, **Ucapkan deskripsi layar**, **Tanyakan tentang layar**, **Deskripsikan gambar**, **Ucapkan deskripsi gambar**, **Tanyakan tentang gambar**, **Bagikan gambar item yang difokuskan**, dan **Bagikan screenshot**, serta dengan SandFly Pro, **Mulai atau hentikan tugas agen AI** dan **Ketik tugas agen AI**. Geser ke atas atau ke bawah untuk memilih perintah, lalu ketuk dua kali untuk menjalankannya. Kontrol ini hanya menawarkan perintah yang didukung oleh perangkat dan setelan layanan AI, dan tidak ditampilkan jika tidak ada yang didukung.
 
-**Tindakan AI yang disertakan**, setelah **Tindakan AI** di **Saat ini**, memilih perintah mana saja yang ditawarkan kontrol ini. Semuanya disertakan sampai Anda mengubahnya. Untuk detail perintah-perintah tersebut, lihat [](#descriptions) dan [](#pro).

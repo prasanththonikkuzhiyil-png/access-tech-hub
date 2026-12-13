@@ -25,7 +25,6 @@ Bản dịch được thêm vào lịch sử lời nói, nên các lệnh đọc
 Các dịch vụ:
 
 - **Trên thiết bị**: dịch trên điện thoại bằng các ngôn ngữ đã tải xuống. Là mặc định trên điện thoại. Không có trên đồng hồ. Xem [](#translation-on-device).
-- **Dịch vụ AI**: mô hình AI trên thiết bị khi **Dùng AI trên thiết bị** đang bật, nếu không thì dịch vụ trong **AI service for translation**, bên dưới **Dịch vụ dịch**: **Giống như Dịch vụ AI** (mặc định) dùng dịch vụ AI đang dùng trong **Dịch vụ AI**, chẳng hạn như SandFly Pro, Gemini hoặc Claude; hoặc chọn một dịch vụ khác đã thiết lập và mô hình của dịch vụ đó. Là mặc định trên đồng hồ. Xem [](#descriptions-service-per-use).
 - **Google Cloud Translation**, **DeepL** và **Microsoft Translator**: cần khoá API của bạn từ dịch vụ.
 - **LibreTranslate**: cần địa chỉ của một máy chủ LibreTranslate, chẳng hạn như `https://libretranslate.com` hoặc máy chủ của riêng bạn, và một khoá API nếu máy chủ yêu cầu.
 

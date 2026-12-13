@@ -82,7 +82,6 @@ Gdy kolejny element jest poza ekranem, Access Tech Screen Reader przewija listę
 
 Opcja **Sterowanie czytaniem** > **Linki i kontrolki tylko w treściach internetowych** ukrywa pozycje **Linki** i **Kontrolki** poza treścią internetową. Domyślnie jest wyłączona. Powiązane gesty i skróty klawiaturowe nadal działają wszędzie.
 
-Jeśli aplikacja nie udostępnia elementów, rozpoznawanie ekranu w SandFly Pro może je dodać. Możesz je wtedy odczytać, znaleźć dotykiem i przechodzić między nimi tak samo jak między zwykłymi elementami aplikacji. Zobacz [](#pro).
 
 ### Tabele na stronach internetowych {#web-tables}
 

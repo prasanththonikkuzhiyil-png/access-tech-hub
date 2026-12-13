@@ -13,7 +13,6 @@ Een profiel kan op twee manieren worden gebruikt:
 - **Nu gebruiken** gebruikt het profiel overal, tot je het stopt. Op deze manier wordt steeds één profiel gebruikt. Zie [](#profiles-use).
 - **Automatisch gebruiken** en **Apps** gebruiken het profiel in webcontent, tijdens doorlopend lezen, tijdens het bewerken van tekst, in de apps die je kiest, of terwijl een toetsenbord dat je kiest wordt getoond. Zie [](#profiles-automatic).
 
-Een profiel kan de belangrijkste Access Tech Screen Reader-instellingen bevatten, de instellingen van het brailletoetsenbord en de instellingen van de brailleleesregel, inclusief gebaren, sneltoetsen, gebarenprofielen en het gebarenprofiel dat in gebruik is. Een profiel bevat geen API-sleutels, de licentie voor SandFly Pro, het tijdstip van de laatste updatecontrole, geïnstalleerde scripts en hun instellingen, concepten van geluidsthema's, of de status van deze telefoon, zoals welke tutorials en dialoogvensters al zijn getoond.
 
 ### BlackBerry-modus {#profiles-blackberry-mode}
 
@@ -108,7 +107,6 @@ Het .zip-bestand bevat elke Access Tech Screen Reader-instelling, en:
 Het laat weg:
 
 - API-sleutels, zodat je het bestand kunt delen of synchroniseren.
-- De licentie voor SandFly Pro. Activeer SandFly Pro op een andere telefoon als een apart apparaat. Zie [](#pro).
 - Het tijdstip van de laatste updatecontrole.
 - Gedownloade AI- en spraakherkenningsmodellen, logboeken en probleemrapporten.
 - Concepten van geluidsthema's.

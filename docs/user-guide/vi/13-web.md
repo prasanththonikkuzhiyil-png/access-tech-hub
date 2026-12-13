@@ -82,7 +82,6 @@ Khi phần tử tiếp theo nằm ngoài màn hình, Access Tech Screen Reader c
 
 **Chế độ điều khiển chức năng đọc** > **Chỉ dùng Đường liên kết và Chế độ điều khiển trong nội dung web**, tắt theo mặc định, bỏ chế độ điều khiển chức năng đọc **Đường liên kết** và **Các thành phần điều khiển** khỏi danh sách khi bạn ở ngoài nội dung web. Cử chỉ và phím tắt vẫn hoạt động ở mọi nơi.
 
-Khi tính năng nhận dạng màn hình của SandFly Pro thêm phần tử cho một ứng dụng không báo các phần tử đó, các phần tử đó được đọc, tìm thấy bằng cách chạm và di chuyển đến như các mục của ứng dụng. Xem [](#pro).
 
 ### Bảng trên trang web {#web-tables}
 

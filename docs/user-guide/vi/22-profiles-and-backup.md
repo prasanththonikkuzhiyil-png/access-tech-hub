@@ -13,7 +13,6 @@ Có hai cách dùng một hồ sơ:
 - **Dùng ngay** dùng hồ sơ ở mọi nơi cho đến khi bạn dừng. Mỗi lần chỉ có một hồ sơ được dùng theo cách này. Xem [](#profiles-use).
 - **Tự động dùng** và **Ứng dụng** dùng hồ sơ trong nội dung web, khi đọc liên tục, khi chỉnh sửa văn bản, trong các ứng dụng bạn chọn hoặc khi một bàn phím bạn chọn đang hiển thị. Xem [](#profiles-automatic).
 
-Hồ sơ có thể chứa chế độ cài đặt chính của Access Tech Screen Reader, chế độ cài đặt bàn phím chữ nổi và chế độ cài đặt màn hình chữ nổi, bao gồm cử chỉ, phím tắt, hồ sơ cử chỉ và hồ sơ cử chỉ đang dùng. Hồ sơ không chứa khoá API, giấy phép SandFly Pro, thời điểm kiểm tra bản cập nhật gần nhất, các tập lệnh đã cài đặt cùng chế độ cài đặt của chúng, bản nháp chủ đề âm thanh, hoặc trạng thái của điện thoại này, chẳng hạn như những hướng dẫn và hộp thoại đã hiển thị.
 
 ### Chế độ BlackBerry {#profiles-blackberry-mode}
 
@@ -108,7 +107,6 @@ Tệp .zip chứa mọi chế độ cài đặt Access Tech Screen Reader, cùng
 Tệp không chứa:
 
 - Khoá API, để bạn có thể chia sẻ hoặc đồng bộ hoá tệp.
-- Giấy phép SandFly Pro. Trên điện thoại khác, hãy kích hoạt SandFly Pro như một thiết bị riêng. Xem [](#pro).
 - Thời điểm kiểm tra bản cập nhật gần nhất.
 - Các mô hình AI và mô hình nhận dạng giọng nói đã tải xuống, nhật ký và báo cáo sự cố.
 - Bản nháp chủ đề âm thanh.
@@ -169,7 +167,6 @@ Sau khi nhập, Access Tech Screen Reader liệt kê những gì bị bỏ qua, 
 
 #### Chia sẻ mục trong thư mục Access Tech Screen Reader {#profiles-item-directory}
 
-Bạn có thể tải macro, hồ sơ cử chỉ, sơ đồ bàn phím, và cử chỉ cùng phím tắt của một ứng dụng lên thư mục Access Tech Screen Reader, nơi những người dùng Access Tech Screen Reader khác tìm và cài đặt chúng. Để tải lên, bạn cần có tài khoản Access Tech Screen Reader; xem [](#sandfly-account).
 
 Để tải một mục lên:
 

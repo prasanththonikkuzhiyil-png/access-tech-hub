@@ -116,7 +116,6 @@ Ucapan Access Tech Screen Reader dibisukan selama perekaman, agar tidak ikut ter
 
 **Perintah suara** > **Gunakan AI untuk memahami perintah suara** mengirimkan perintah suara yang tidak dipahami Access Tech Screen Reader, atau rangkaian yang tidak sepenuhnya dipahami, ke layanan AI yang sedang digunakan. Layanan AI mengubahnya menjadi perintah. Access Tech Screen Reader mengirimkan ucapan Anda, nama-nama perintah, dan teks item di layar. Nonaktif secara default.
 
-Setelan ini memerlukan layanan AI yang diatur di **Layanan AI**: AI di perangkat, SandFly Pro, atau layanan lain dengan kunci API. Lihat [](#descriptions) dan [](#pro). Jawaban AI dapat menjalankan perintah, mengaktifkan item, membuka aplikasi, mengetik teks, menunggu, menelepon, mengirim pesan, mendeskripsikan layar atau gambar, menyalin, atau mengucapkan jawaban singkat.
 
 ### Perintah suara kustom {#voice-commands-custom}
 

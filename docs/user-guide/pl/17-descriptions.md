@@ -3,7 +3,6 @@
 Access Tech Screen Reader może opisać obraz, na którym jest fokus, cały ekran albo widok z tylnego aparatu. Może też odpowiadać na pytania o to, co jest na obrazie. Masz do wyboru trzy źródła opisów.
 
 - Usługa AI, taka jak Gemini, Claude lub OpenAI, z własnym kluczem API. Zobacz [](#descriptions-ai-services).
-- SandFly Pro, bez własnego klucza API. Zobacz [](#pro).
 - Model uruchamiany w telefonie, który nie przesyła materiałów przez sieć. Zobacz [](#descriptions-on-device).
 
 Tekst z obrazów jest rozpoznawany na telefonie niezależnie od źródła opisów.
@@ -12,9 +11,8 @@ Na ekranie **Opisy obrazów i ekranu** możesz włączyć szczegółowe opisy i 
 
 ### Włącz opisy obrazów i ekranu {#descriptions-set-up}
 
-1. Skonfiguruj usługę AI, SandFly Pro lub model na urządzeniu. Zobacz [](#descriptions-set-up-service), [](#pro) lub [](#descriptions-on-device-download).
-2. Otwórz **Opisy obrazów i ekranu** i włącz **Szczegółowe opisy obrazów**.
-3. Przeczytaj informację o tym, jakie dane i do kogo trafią. Wybierz **Włącz**.
+1. Otwórz **Opisy obrazów i ekranu** i włącz **Szczegółowe opisy obrazów**.
+2. Przeczytaj informację o tym, jakie dane i do kogo trafią. Wybierz **Włącz**.
 
 Jeśli użyjesz **Opisz obraz** przy wyłączonej opcji **Szczegółowe opisy obrazów**, pojawi się okno **Włączyć szczegółowe opisy obrazów?**. Wybierz **Włącz**, żeby włączyć ustawienie i opisać obraz. Jeśli wybierzesz **Nie, dziękuję**, Access Tech Screen Reader odczyta tylko rozpoznany tekst, a ustawienie pozostanie wyłączone.
 
@@ -82,7 +80,6 @@ W ustawieniach **Polecenia** otwórz kategorię **Opisy obrazów i ekranu**. Mo�
 - **Udostępnij obraz zaznaczonego elementu** i **Udostępnij zrzut ekranu** robią zrzut elementu lub całego ekranu i otwierają ekran udostępniania Androida. W ten sposób możesz wysłać zrzut do innej aplikacji. Polecenia wymagają Androida 11 lub nowszego. Zabezpieczone okna na zrzucie są czarne.
 - **Zgłoś odpowiedź AI** otwiera zgłoszenie problemu z ostatnim tekstem zwróconym przez model, na przykład opisem lub odpowiedzią. Zobacz [](#help).
 
-Jeśli masz SandFly Pro, w tej kategorii pojawiają się też polecenia rozpoznawania ekranu. Zobacz [](#pro-screen-recognition).
 
 Kategoria **Rozpoznawanie na żywo** ma polecenie dla każdego trybu, na przykład **Rozpoznawanie na żywo: Sceny**, oraz polecenie **Zatrzymaj rozpoznawanie na żywo**. Zobacz [](#descriptions-live-recognition).
 
@@ -90,7 +87,6 @@ Domyślne gesty i skróty znajdziesz w [](#appendix-gestures) i [](#appendix-key
 
 #### Czynności AI podczas czytania {#descriptions-ai-actions}
 
-Opcja **Czynności AI** pozwala wybrać polecenie bez otwierania menu. Wymaga Androida 11 lub nowszego. Obejmuje **Opisz ekran**, **Odczytaj opis ekranu**, **Zapytaj o ekran**, **Opisz obraz**, **Odczytaj opis obrazu**, **Zapytaj o obraz**, **Udostępnij obraz zaznaczonego elementu** i **Udostępnij zrzut ekranu**. W SandFly Pro dostępne są też **Uruchom lub zatrzymaj zadanie agenta AI** i **Wpisz zadanie dla agenta AI**.
 
 1. Wybierz **Czynności AI** w sterowaniu czytaniem.
 2. Przesuń palcem w górę lub w dół, żeby wybrać czynność.
@@ -113,7 +109,6 @@ Przy pierwszym użyciu pojawi się systemowa prośba o dostęp do aparatu.
 Na głównym ekranie ustawień otwórz **Usługi AI**. Tu wybierasz źródło opisów obrazów i ekranów oraz odpowiedzi na pytania o nie. Ta sama usługa obsługuje rozpoznawanie na żywo, tłumaczenia w trybie **Usługa AI** i inne funkcje korzystające z AI.
 
 - **Usługa AI** pokazuje używaną usługę. Możesz wybrać jedną ze skonfigurowanych usług albo **Brak**.
-- Każda usługa ma własny ekran. Są to **Ustawienia Gemini**, **Ustawienia Claude**, **Ustawienia OpenAI (ChatGPT)**, **Ustawienia Mistral**, **Ustawienia Groq**, **Ustawienia OpenRouter**, **Ustawienia Ollama Cloud**, **Ustawienia Qwen**, **Ustawienia Zhipu GLM**, **Ustawienia Baichuan**, **Ustawienia DeepSeek**, **Ustawienia Kimi**, **Ustawienia Hunyuan**, **Ustawienia SiliconFlow** i **Ustawienia Inna usługa**. Pozycja aktywnej usługi ma opis **W użyciu**, a pozycja bez konfiguracji **Nie skonfigurowano**. W wydaniach z SandFly Pro pozycja **Ustawienia SandFly Pro** otwiera główny ekran Pro. Zobacz [](#pro).
 - W **AI na urządzeniu** możesz pobrać i skonfigurować model na telefonie. Zobacz [](#descriptions-on-device).
 - **Utrzymuj modele rozpoznawania w pamięci** i **Serwer pobierania modeli** dotyczą lokalnych modeli. Zobacz [](#descriptions-model-settings).
 
@@ -230,7 +225,6 @@ Access Tech Screen Reader odczytuje wyniki własnym głosem, również podczas o
 **Sceny**, **Wskaż i czytaj**, **Wykrywanie osób** i **Wykrywanie drzwi** korzystają z tego samego źródła opisów co **Opisz obraz**.
 
 - Przy włączonej opcji **Używaj AI na urządzeniu** kadry przetwarza model w telefonie. Dane nie opuszczają telefonu.
-- W pozostałych przypadkach bieżąca usługa AI, na przykład SandFly Pro lub Claude, otrzymuje obraz z aparatu co kilka sekund.
 - Jeśli wybraną usługą jest Gemini, obrazy trafiają co kilka sekund do Gemini Live API. Access Tech Screen Reader odczytuje otrzymany tekst.
 
 Przed wysłaniem pierwszego obrazu pojawi się okno **Wysyłać obrazy z aparatu do Gemini?**. Przy innej usłudze okno pokaże jej adres, na przykład api.anthropic.com. Żeby wyrazić zgodę, wybierz **Wysyłaj obrazy**. Jeśli usługa odrzuci klucz API, skończy się limit lub błędy się powtarzają, tryby korzystające z AI zostaną wyłączone. Access Tech Screen Reader poinformuje o tym głosem.
