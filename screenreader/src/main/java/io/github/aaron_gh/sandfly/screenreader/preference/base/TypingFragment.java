@@ -203,7 +203,7 @@ public class TypingFragment extends SandFlyLatencyReductionPreferenceFragment {
     Preference download =
         findPreferenceByResId(R.string.pref_sandfly_keyboard_download_dictionary_key);
     if (download != null) {
-      download.setVisible(dictionary && !downloaded);
+      download.setVisible(dictionary && !downloaded && SpellDictionaries.hasDictionary(language));
       download.setEnabled(!downloading);
       download.setTitle(
           downloading

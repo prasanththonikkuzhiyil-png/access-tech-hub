@@ -233,8 +233,14 @@ class WordList private constructor() {
     fun isListWord(word: String): Boolean =
       word.isNotEmpty() && word[0].isLetter() && word.all { isWordCharacter(it) }
 
-    /** Letters, combining marks and the apostrophe make up words. */
+    /**
+     * Letters, combining marks and the apostrophe make up words. Indic vowel signs are combining
+     * spacing marks, so a word is left out without them.
+     */
     fun isWordCharacter(c: Char): Boolean =
-      c.isLetter() || c == '\'' || Character.getType(c) == Character.NON_SPACING_MARK.toInt()
+      c.isLetter() ||
+        c == '\'' ||
+        Character.getType(c) == Character.NON_SPACING_MARK.toInt() ||
+        Character.getType(c) == Character.COMBINING_SPACING_MARK.toInt()
   }
 }

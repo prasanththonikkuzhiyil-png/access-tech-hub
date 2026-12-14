@@ -348,6 +348,11 @@
         <item>ru</item>
         <item>uk</item>
         <item>ar</item>
+        <item>bn</item>
+        <item>hi</item>
+        <item>ml</item>
+        <item>ta</item>
+        <item>te</item>
     </string-array>
     <string-array name="pref_sandfly_keyboard_spell_language_entries" translatable="false">
         <item>@string/value_spell_language_word_list</item>
@@ -363,6 +368,11 @@
         <item>@string/word_language_ru</item>
         <item>@string/word_language_uk</item>
         <item>@string/word_language_ar</item>
+        <item>@string/word_language_bn</item>
+        <item>@string/word_language_hi</item>
+        <item>@string/word_language_ml</item>
+        <item>@string/word_language_ta</item>
+        <item>@string/word_language_te</item>
     </string-array>
     <string name="pref_sandfly_keyboard_download_dictionary_key" translatable="false">pref_sandfly_keyboard_download_dictionary</string>
     <string name="pref_sandfly_keyboard_delete_dictionary_key" translatable="false">pref_sandfly_keyboard_delete_dictionary</string>
@@ -381,6 +391,11 @@
         <item>ru</item>
         <item>uk</item>
         <item>ar</item>
+        <item>bn</item>
+        <item>hi</item>
+        <item>ml</item>
+        <item>ta</item>
+        <item>te</item>
     </string-array>
     <!-- Each language's name in that language; the first entry is in strings.xml. -->
     <string name="word_language_en_us" translatable="false">English (US)</string>
@@ -395,6 +410,11 @@
     <string name="word_language_ru" translatable="false">Русский</string>
     <string name="word_language_uk" translatable="false">Українська</string>
     <string name="word_language_ar" translatable="false">العربية</string>
+    <string name="word_language_bn" translatable="false">বাংলা</string>
+    <string name="word_language_hi" translatable="false">हिन्दी</string>
+    <string name="word_language_ml" translatable="false">മലയാളം</string>
+    <string name="word_language_ta" translatable="false">தமிழ்</string>
+    <string name="word_language_te" translatable="false">తెలుగు</string>
     <string-array name="pref_sandfly_keyboard_word_language_entries" translatable="false">
         <item>@string/value_word_language_system</item>
         <item>@string/word_language_en_us</item>
@@ -409,6 +429,11 @@
         <item>@string/word_language_ru</item>
         <item>@string/word_language_uk</item>
         <item>@string/word_language_ar</item>
+        <item>@string/word_language_bn</item>
+        <item>@string/word_language_hi</item>
+        <item>@string/word_language_ml</item>
+        <item>@string/word_language_ta</item>
+        <item>@string/word_language_te</item>
     </string-array>
     <!-- Keyboard languages: the word list languages, without the system language. -->
     <string-array name="pref_sandfly_keyboard_languages_values" translatable="false">
@@ -424,6 +449,11 @@
         <item>ru</item>
         <item>uk</item>
         <item>ar</item>
+        <item>bn</item>
+        <item>hi</item>
+        <item>ml</item>
+        <item>ta</item>
+        <item>te</item>
     </string-array>
     <string-array name="pref_sandfly_keyboard_languages_entries" translatable="false">
         <item>@string/word_language_en_us</item>
@@ -438,6 +468,11 @@
         <item>@string/word_language_ru</item>
         <item>@string/word_language_uk</item>
         <item>@string/word_language_ar</item>
+        <item>@string/word_language_bn</item>
+        <item>@string/word_language_hi</item>
+        <item>@string/word_language_ml</item>
+        <item>@string/word_language_ta</item>
+        <item>@string/word_language_te</item>
     </string-array>
     <!-- BrailleTyping.PRESSES_TOGETHER and PRESSES_ONE_AT_A_TIME. -->
     <string-array name="pref_sandfly_keyboard_braille_presses_values" translatable="false">

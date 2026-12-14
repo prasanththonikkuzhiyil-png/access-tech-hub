@@ -8,7 +8,7 @@ en_us.txt, en_gb.txt
   from the Google Web Trillion Word Corpus, with contractions and informal
   words added.
 
-de.txt, es.txt, fr.txt, pt_br.txt, pt_pt.txt, hu.txt, tr.txt, ru.txt, uk.txt, ar.txt
+de.txt, es.txt, fr.txt, pt_br.txt, pt_pt.txt, hu.txt, tr.txt, ru.txt, uk.txt, ar.txt, bn.txt, hi.txt, ml.txt, ta.txt, te.txt
   FrequencyWords by Hermit Dave (https://github.com/hermitdave/FrequencyWords),
   word counts of OpenSubtitles 2018, under the Creative Commons
   Attribution-ShareAlike 4.0 International License

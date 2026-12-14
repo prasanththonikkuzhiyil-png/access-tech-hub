@@ -18,9 +18,9 @@ package io.github.aaron_gh.sandfly.screenreader.keyboard.words
 import java.util.Locale
 
 /**
- * The languages of the SandFly keyboard's word lists, from TapType: the word list file in
- * `assets/word_lists`, letters typed for others that the keyboard may lack, and words always
- * written with a capital.
+ * The languages of the SandFly keyboard's word lists, from TapType and FrequencyWords: the
+ * word list file in `assets/word_lists`, letters typed for others that the keyboard may lack,
+ * and words always written with a capital.
  */
 enum class WordLanguage(
   /** Stable identifier, stored in settings and the name of the word list file. */
@@ -127,7 +127,12 @@ enum class WordLanguage(
         'ى' to listOf('ي'),
         'و' to listOf('ؤ'),
       ),
-  );
+  ),
+  BN("bn", "bn-IN", "বাংলা", KeyLayout.QWERTY),
+  HI("hi", "hi-IN", "हिन्दी", KeyLayout.QWERTY),
+  ML("ml", "ml-IN", "മലയാളം", KeyLayout.QWERTY),
+  TA("ta", "ta-IN", "தமிழ்", KeyLayout.QWERTY),
+  TE("te", "te-IN", "తెలుగు", KeyLayout.QWERTY);
 
   val locale: Locale
     get() = Locale.forLanguageTag(localeTag)

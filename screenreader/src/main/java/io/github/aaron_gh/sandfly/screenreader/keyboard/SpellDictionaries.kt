@@ -226,6 +226,9 @@ object SpellDictionaries {
     isDownloaded(context, language) &&
       (language !in contextModels || contextFile(context, language).isFile)
 
+  /** Whether [language] has a dictionary to download. */
+  @JvmStatic fun hasDictionary(language: WordLanguage): Boolean = language in dictionaries
+
   /** Whether the dictionary of [language] is in the app's files. */
   @JvmStatic
   fun isDownloaded(context: Context, language: WordLanguage): Boolean =
