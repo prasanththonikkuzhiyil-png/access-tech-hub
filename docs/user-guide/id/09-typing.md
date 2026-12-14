@@ -2,7 +2,7 @@
 
 Access Tech Screen Reader membacakan keyboard di layar saat Anda menjelajahinya, mengetikkan tombol di bawah jari Anda, dan membacakan apa yang Anda ketik. Anda juga dapat mendikte teks, menulisnya dengan tangan di layar, atau mengetik dalam braille. Bab ini menjelaskan setelan **Mengetik**, mengetik di keyboard di layar, memindahkan kursor, memilih dan menyalin teks, histori papan klip, pengeditan terperinci, dikte, dan keyboard tulisan tangan.
 
-Keyboard braille dijelaskan di [](#braille), sedangkan keyboard fisik dan metode input Keyboard Access Tech Screen Reader dijelaskan di [](#keyboards).
+Keyboard braille dijelaskan di [](#braille), sedangkan keyboard fisik dan metode input Keyboard Access Tech dijelaskan di [](#keyboards).
 
 ### Setelan mengetik {#typing-settings}
 
@@ -146,7 +146,7 @@ Grup **Pengeditan teks** pada **Perintah** juga memiliki:
 - **Dikte**: lihat [](#typing-dictate).
 - **Mulai pengeditan suara**: merekam perintah suara untuk kolom teks satu per satu. Lihat [](#voice-commands-editing).
 - **Ganti keyboard**: beralih ke keyboard berikutnya. Tersedia di Android 11 dan yang lebih baru.
-- **Telusuri emoji**, **Pilih simbol**, **Aktifkan atau nonaktifkan mode pengeditan**, **Eja kolom sandi**, **Saran kata berikutnya**, **Saran kata sebelumnya**, dan **Ketik saran kata**: perintah dari Keyboard Access Tech Screen Reader. Lihat [](#keyboards).
+- **Telusuri emoji**, **Pilih simbol**, **Aktifkan atau nonaktifkan mode pengeditan**, **Eja kolom sandi**, **Saran kata berikutnya**, **Saran kata sebelumnya**, dan **Ketik saran kata**: perintah dari Keyboard Access Tech. Lihat [](#keyboards).
 
 Tidak satu pun perintah ini memiliki gerakan secara default. Untuk menetapkan gerakan, lihat [](#commands).
 
@@ -335,6 +335,6 @@ Tutorial mengajarkan gerakan default. Di kolom teks Access Tech Screen Reader, h
 
 ### Keyboard fisik {#typing-physical-keyboard}
 
-Saat keyboard fisik terhubung, grup **Keyboard fisik** di **Mengetik** berisi **Tombol huruf menekan tombol keypad**, **Enter mengirim pesan**, **Keyboard Access Tech Screen Reader**, **Ketikan tombol yang ditahan**, **Karakter saat tombol ditekan dua kali**, **Spasi dua kali mengetikkan titik**, **Input braille**, **Penekanan tombol braille**, **Tombol braille**, **Kontraksi UEB**, **Singkatan**, **Koreksi otomatis**, **Saran kata**, **Ucapkan saran**, **Enter mengetik saran yang diucapkan**, **Bahasa daftar kata**, **Hapus kata yang dipelajari**, **Ucapkan karakter sandi**, dan **Setelan keyboard fisik Android**. Setelan-setelan ini dijelaskan di [](#keyboards).
+Saat keyboard fisik terhubung, grup **Keyboard fisik** di **Mengetik** berisi **Tombol huruf menekan tombol keypad**, **Enter mengirim pesan**, **Keyboard Access Tech**, **Ketikan tombol yang ditahan**, **Karakter saat tombol ditekan dua kali**, **Spasi dua kali mengetikkan titik**, **Input braille**, **Penekanan tombol braille**, **Tombol braille**, **Kontraksi UEB**, **Singkatan**, **Koreksi otomatis**, **Saran kata**, **Ucapkan saran**, **Enter mengetik saran yang diucapkan**, **Bahasa daftar kata**, **Hapus kata yang dipelajari**, **Ucapkan karakter sandi**, dan **Setelan keyboard fisik Android**. Setelan-setelan ini dijelaskan di [](#keyboards).
 
-Grup **Ejaan** di **Mengetik** berisi **Pemeriksa ejaan**, **Bahasa pemeriksa ejaan**, dan **Unduh kamus**, untuk keyboard Access Tech Screen Reader, pemeriksaan tata bahasa, keyboard braille, dan keyboard tulisan tangan, dengan atau tanpa keyboard fisik. Setelan ini dijelaskan di [](#keyboards-word-suggestions).
+Grup **Ejaan** di **Mengetik** berisi **Pemeriksa ejaan**, **Bahasa pemeriksa ejaan**, dan **Unduh kamus**, untuk keyboard Access Tech, pemeriksaan tata bahasa, keyboard braille, dan keyboard tulisan tangan, dengan atau tanpa keyboard fisik. Setelan ini dijelaskan di [](#keyboards-word-suggestions).

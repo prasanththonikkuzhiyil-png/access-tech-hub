@@ -2,7 +2,7 @@
 
 Access Tech Screen Reader leest het schermtoetsenbord voor terwijl je het verkent, typt de toets onder je vinger, en leest wat je typt. Je kunt tekst ook dicteren, met de hand op het scherm schrijven, of in braille typen. Dit hoofdstuk beschrijft de instellingen van **Typen**, typen op het schermtoetsenbord, de cursor verplaatsen, tekst selecteren en kopiëren, de klembordgeschiedenis, gedetailleerd bewerken, dicteren en het handschrifttoetsenbord.
 
-Het brailletoetsenbord wordt beschreven in [](#braille), en fysieke toetsenborden en de Access Tech Screen Reader-toetsenbordinvoermethode in [](#keyboards).
+Het brailletoetsenbord wordt beschreven in [](#braille), en fysieke toetsenborden en de Access Tech-toetsenbordinvoermethode in [](#keyboards).
 
 ### Typinstellingen {#typing-settings}
 
@@ -143,7 +143,7 @@ De groep **Tekstverwerking** van **Commando's** heeft ook:
 - **Dicteren**: zie [](#typing-dictate).
 - **Spraakbewerking starten**: neemt spraakopdrachten voor het tekstveld na elkaar op. Zie [](#voice-commands-editing).
 - **Toetsenbord wisselen**: verandert naar het volgende toetsenbord. Beschikbaar op Android 11 en later.
-- **Emoji zoeken**, **Symbool kiezen**, **Bewerkingsmodus aan- of uitzetten**, **Wachtwoordveld spellen**, **Volgende woordsuggestie**, **Vorige woordsuggestie** en **Woordsuggestie typen**: opdrachten van het Access Tech Screen Reader-toetsenbord. Zie [](#keyboards).
+- **Emoji zoeken**, **Symbool kiezen**, **Bewerkingsmodus aan- of uitzetten**, **Wachtwoordveld spellen**, **Volgende woordsuggestie**, **Vorige woordsuggestie** en **Woordsuggestie typen**: opdrachten van het Access Tech-toetsenbord. Zie [](#keyboards).
 
 Geen van deze opdrachten heeft standaard een gebaar. Om er een gebaar aan te geven, zie [](#commands).
 
@@ -305,6 +305,6 @@ Cursorbewegingen lezen het teken, woord, de zin of alinea voor die is gepasseerd
 
 ### Fysieke toetsenborden {#typing-physical-keyboard}
 
-Terwijl een fysiek toetsenbord is verbonden, heeft de groep **Fysiek toetsenbord** van **Typen** **Lettertoetsen drukken op knoppen van het numerieke toetsenblok**, **Enter verstuurt berichten**, **Access Tech Screen Reader-toetsenbord**, **Invoer bij ingedrukte toets**, **Tekens bij twee keer drukken**, **Twee keer spatie typt een punt**, **Braille input**, **Braille key presses**, **Braille keys**, **UEB contractions**, **Abbreviations**, **Autocorrectie**, **Woordsuggesties**, **Suggestie uitspreken**, **Enter typt de uitgesproken suggestie**, **Taal van de woordenlijst**, **Geleerde woorden verwijderen**, **Wachtwoordtekens uitspreken** en **Android-instellingen voor fysiek toetsenbord**. Deze instellingen worden beschreven in [](#keyboards).
+Terwijl een fysiek toetsenbord is verbonden, heeft de groep **Fysiek toetsenbord** van **Typen** **Lettertoetsen drukken op knoppen van het numerieke toetsenblok**, **Enter verstuurt berichten**, **Access Tech-toetsenbord**, **Invoer bij ingedrukte toets**, **Tekens bij twee keer drukken**, **Twee keer spatie typt een punt**, **Braille input**, **Braille key presses**, **Braille keys**, **UEB contractions**, **Abbreviations**, **Autocorrectie**, **Woordsuggesties**, **Suggestie uitspreken**, **Enter typt de uitgesproken suggestie**, **Taal van de woordenlijst**, **Geleerde woorden verwijderen**, **Wachtwoordtekens uitspreken** en **Android-instellingen voor fysiek toetsenbord**. Deze instellingen worden beschreven in [](#keyboards).
 
-De groep **Spelling** van **Typen** heeft **Spell checker**, **Spell checker language** en **Download dictionary**, voor het Access Tech Screen Reader-toetsenbord, proeflezen, het braille-toetsenbord en het handschrifttoetsenbord, met of zonder fysiek toetsenbord. Ze worden beschreven in [](#keyboards-word-suggestions).
+De groep **Spelling** van **Typen** heeft **Spell checker**, **Spell checker language** en **Download dictionary**, voor het Access Tech-toetsenbord, proeflezen, het braille-toetsenbord en het handschrifttoetsenbord, met of zonder fysiek toetsenbord. Ze worden beschreven in [](#keyboards-word-suggestions).

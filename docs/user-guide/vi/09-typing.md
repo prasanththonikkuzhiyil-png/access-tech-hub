@@ -2,7 +2,7 @@
 
 Access Tech Screen Reader đọc bàn phím ảo khi bạn khám phá bàn phím, nhập phím dưới ngón tay và đọc nội dung bạn nhập. Bạn cũng có thể nhập văn bản bằng giọng nói, viết tay trên màn hình hoặc nhập bằng chữ nổi. Chương này mô tả chế độ cài đặt **Nhập**, cách nhập trên bàn phím ảo, di chuyển con trỏ, chọn và sao chép văn bản, nhật ký khay nhớ tạm, chỉnh sửa từng phần, nhập bằng giọng nói và bàn phím viết tay.
 
-Bàn phím chữ nổi được mô tả trong [](#braille), còn bàn phím vật lý và phương thức nhập Bàn phím Access Tech Screen Reader được mô tả trong [](#keyboards).
+Bàn phím chữ nổi được mô tả trong [](#braille), còn bàn phím vật lý và phương thức nhập Bàn phím Access Tech được mô tả trong [](#keyboards).
 
 ### Chế độ cài đặt nhập {#typing-settings}
 
@@ -150,7 +150,7 @@ Nhóm **Chỉnh sửa văn bản** của **Lệnh** còn có:
 - **Bắt đầu chỉnh sửa bằng giọng nói**: ghi âm lần lượt các lệnh thoại cho trường văn bản. Xem [](#voice-commands-editing).
 - **Chuyển bàn phím**: chuyển sang bàn phím tiếp theo. Các phương thức nhập bằng giọng nói, chẳng hạn như Nhập bằng giọng nói của Google, bị bỏ qua. Có sẵn trên Android 11 trở lên.
 - **Bàn phím trước**: chuyển sang bàn phím trước bàn phím hiện tại, theo chiều ngược với **Chuyển bàn phím**. Có sẵn trên Android 11 trở lên.
-- **Tìm biểu tượng cảm xúc**, **Chọn ký hiệu**, **Bật hoặc tắt chế độ chỉnh sửa**, **Đánh vần trường mật khẩu**, **Gợi ý từ tiếp theo**, **Gợi ý từ trước** và **Nhập gợi ý từ**: các lệnh của Bàn phím Access Tech Screen Reader. Xem [](#keyboards).
+- **Tìm biểu tượng cảm xúc**, **Chọn ký hiệu**, **Bật hoặc tắt chế độ chỉnh sửa**, **Đánh vần trường mật khẩu**, **Gợi ý từ tiếp theo**, **Gợi ý từ trước** và **Nhập gợi ý từ**: các lệnh của Bàn phím Access Tech. Xem [](#keyboards).
 
 Theo mặc định, không lệnh nào trong số này có cử chỉ. Để gán cử chỉ cho một lệnh, xem [](#commands).
 
@@ -331,6 +331,6 @@ Khi di chuyển con trỏ, Access Tech Screen Reader đọc ký tự, từ, câu
 
 ### Bàn phím vật lý {#typing-physical-keyboard}
 
-Khi bàn phím vật lý đang kết nối, nhóm **Bàn phím thực** của **Nhập** có **Phím chữ nhấn các nút trên bàn phím số**, **Enter gửi tin nhắn**, **Bàn phím Access Tech Screen Reader**, **Nhập khi giữ phím**, **Ký tự khi nhấn hai lần**, **Nhấn dấu cách hai lần để nhập dấu chấm**, **Braille input**, **Braille key presses**, **Braille keys**, **UEB contractions**, **Abbreviations**, **Tự động sửa**, **Gợi ý từ**, **Đọc gợi ý**, **Enter nhập gợi ý đã đọc**, **Ngôn ngữ danh sách từ**, **Xoá các từ đã học**, **Đọc ký tự mật khẩu** và **Cài đặt bàn phím thực của Android**. Các chế độ cài đặt này được mô tả trong [](#keyboards).
+Khi bàn phím vật lý đang kết nối, nhóm **Bàn phím thực** của **Nhập** có **Phím chữ nhấn các nút trên bàn phím số**, **Enter gửi tin nhắn**, **Bàn phím Access Tech**, **Nhập khi giữ phím**, **Ký tự khi nhấn hai lần**, **Nhấn dấu cách hai lần để nhập dấu chấm**, **Braille input**, **Braille key presses**, **Braille keys**, **UEB contractions**, **Abbreviations**, **Tự động sửa**, **Gợi ý từ**, **Đọc gợi ý**, **Enter nhập gợi ý đã đọc**, **Ngôn ngữ danh sách từ**, **Xoá các từ đã học**, **Đọc ký tự mật khẩu** và **Cài đặt bàn phím thực của Android**. Các chế độ cài đặt này được mô tả trong [](#keyboards).
 
-Nhóm **Spelling** của **Nhập** có **Spell checker**, **Spell checker language** và **Download dictionary**, dành cho Bàn phím Access Tech Screen Reader, tính năng hiệu đính, bàn phím chữ nổi và bàn phím viết tay, dù có hay không có bàn phím vật lý. Các chế độ cài đặt này được mô tả trong [](#keyboards-word-suggestions).
+Nhóm **Spelling** của **Nhập** có **Spell checker**, **Spell checker language** và **Download dictionary**, dành cho Bàn phím Access Tech, tính năng hiệu đính, bàn phím chữ nổi và bàn phím viết tay, dù có hay không có bàn phím vật lý. Các chế độ cài đặt này được mô tả trong [](#keyboards-word-suggestions).

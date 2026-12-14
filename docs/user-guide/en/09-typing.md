@@ -2,7 +2,7 @@
 
 Access Tech Screen Reader reads the on-screen keyboard as you explore it, types the key under your finger, and reads what you type. You can also dictate text, write it by hand on the screen, or type in braille. This chapter describes the **Typing** settings, typing on the on-screen keyboard, moving the cursor, selecting and copying text, the clipboard history, granular editing, dictation and the handwriting keyboard.
 
-The braille keyboard is described in [](#braille), and physical keyboards and the Access Tech Screen Reader keyboard input method in [](#keyboards).
+The braille keyboard is described in [](#braille), and physical keyboards and the Access Tech keyboard input method in [](#keyboards).
 
 ### Typing settings {#typing-settings}
 
@@ -161,7 +161,7 @@ The **Text editing** group of **Commands** also has:
 - **Start voice editing**: records voice commands for the text field one after another. See [](#voice-commands-editing).
 - **Switch keyboard**: changes to the next keyboard. Voice typing input methods, such as Google voice typing, are skipped. Available on Android 11 and later.
 - **Previous keyboard**: changes to the keyboard before the current one, the other way through the keyboards from **Switch keyboard**. Available on Android 11 and later.
-- **Search emoji**, **Choose a symbol**, **Turn editing mode on or off**, **Spell the password field**, **Next word suggestion**, **Previous word suggestion**, **Type word suggestion**, **Next keyboard language** and **Previous keyboard language**: commands of the Access Tech Screen Reader keyboard. See [](#keyboards).
+- **Search emoji**, **Choose a symbol**, **Turn editing mode on or off**, **Spell the password field**, **Next word suggestion**, **Previous word suggestion**, **Type word suggestion**, **Next keyboard language** and **Previous keyboard language**: commands of the Access Tech keyboard. See [](#keyboards).
 
 None of these commands has a gesture by default. To give one a gesture, see [](#commands).
 
@@ -364,6 +364,6 @@ The tutorial teaches the default gestures. In text fields of Access Tech Screen 
 
 ### Physical keyboards {#typing-physical-keyboard}
 
-While a physical keyboard is connected, the **Physical keyboard** group of **Typing** has **Letter keys press keypad buttons**, **Enter sends messages**, **Access Tech Screen Reader keyboard**, **Held keys type**, **Double-press characters**, **Double-space inserts a period**, **Braille input**, **Braille key presses**, **Braille keys**, **UEB contractions**, **Abbreviations**, **Auto-correct**, **Word suggestions**, **Next word suggestions**, **Speak suggestion**, **Enter types the spoken suggestion**, **Word list language**, **Delete learned words**, **Speak password characters** and **Android physical keyboard settings**. These settings are described in [](#keyboards).
+While a physical keyboard is connected, the **Physical keyboard** group of **Typing** has **Letter keys press keypad buttons**, **Enter sends messages**, **Access Tech keyboard**, **Held keys type**, **Double-press characters**, **Double-space inserts a period**, **Braille input**, **Braille key presses**, **Braille keys**, **UEB contractions**, **Abbreviations**, **Auto-correct**, **Word suggestions**, **Next word suggestions**, **Speak suggestion**, **Enter types the spoken suggestion**, **Word list language**, **Delete learned words**, **Speak password characters** and **Android physical keyboard settings**. These settings are described in [](#keyboards).
 
-The **Spelling** group of **Typing** has **Spell checker**, **Spell checker language** and **Download dictionary**, for the Access Tech Screen Reader keyboard, proofreading, the braille keyboard and the handwriting keyboard, with or without a physical keyboard. They are described in [](#keyboards-word-suggestions).
+The **Spelling** group of **Typing** has **Spell checker**, **Spell checker language** and **Download dictionary**, for the Access Tech keyboard, proofreading, the braille keyboard and the handwriting keyboard, with or without a physical keyboard. They are described in [](#keyboards-word-suggestions).

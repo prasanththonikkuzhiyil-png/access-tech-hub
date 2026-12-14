@@ -2,7 +2,7 @@
 
 Access Tech Screen Reader odczytuje klawisze ekranowe pod palcem oraz tekst, który wpisujesz. Możesz też dyktować, pisać odręcznie na ekranie lub wprowadzać tekst brajlem. Ten rozdział opisuje ekran **Pisanie**, klawiaturę ekranową, przesuwanie kursora, zaznaczanie i kopiowanie, historię schowka, szczegółową edycję, dyktowanie i klawiaturę pisma ręcznego.
 
-Klawiaturę brajlowską opisuje [](#braille), a klawiatury fizyczne i metodę wprowadzania tekstu Klawiatura Access Tech Screen Reader opisuje [](#keyboards).
+Klawiaturę brajlowską opisuje [](#braille), a klawiatury fizyczne i metodę wprowadzania tekstu Klawiatura Access Tech opisuje [](#keyboards).
 
 ### Ustawienia pisania {#typing-settings}
 
@@ -52,7 +52,7 @@ Starsze wersje Gboarda i Pixelboarda odtwarzają sygnały tylko wtedy, gdy klawi
 
 #### Zmień opóźnienie fokusu podczas pisania {#typing-focus-delay}
 
-W menu **Pisanie** > **Opóźnienie fokusu podczas pisania** wybierzesz, po jakim czasie od dotknięcia klawiatury Access Tech Screen Reader odczytuje klawisz. Możesz ustawić 0,15, 0,2, 0,25 lub 0,3 sekundy. Domyślnie ustawiono 0,3 sekundy. Krótszy czas przyspiesza odczyt. Opcja działa od Androida 13.
+W menu **Pisanie** > **Opóźnienie fokusu podczas pisania** wybierzesz, po jakim czasie od dotknięcia klawiatury Access Tech odczytuje klawisz. Możesz ustawić 0,15, 0,2, 0,25 lub 0,3 sekundy. Domyślnie ustawiono 0,3 sekundy. Krótszy czas przyspiesza odczyt. Opcja działa od Androida 13.
 
 Opóźnienie możesz zmieniać także w trakcie pisania. Dodaj **Opóźnienie fokusu podczas pisania** z grupy **Dotyk** na ekranie **Sterowanie czytaniem**. Zobacz [](#commands).
 
@@ -137,7 +137,7 @@ W grupie **Edytowanie tekstu** na ekranie **Polecenia** znajdziesz też poniższ
 - **Podpowiedzi ortograficzne/gramatyczne** otwierają sugestie dla błędu w miejscu kursora. Pozycja **Korekta** w sterowaniu czytaniem przechodzi między błędami.
 - Działanie **Dyktuj** opisuje [](#typing-dictate).
 - **Przełącz klawiaturę** przełącza na następną klawiaturę. Polecenie jest dostępne od Androida 11.
-- **Wyszukaj emoji**, **Wybierz symbol** i **Włącz lub wyłącz tryb edycji** to polecenia klawiatury Access Tech Screen Reader. Zobacz [](#keyboards).
+- **Wyszukaj emoji**, **Wybierz symbol** i **Włącz lub wyłącz tryb edycji** to polecenia klawiatury Access Tech. Zobacz [](#keyboards).
 
 Domyślnie polecenia z tej listy nie mają gestów. O przypisywaniu przeczytasz w [](#commands).
 
@@ -297,6 +297,6 @@ Przy ruchach kursora Access Tech Screen Reader odczytuje pominięty znak, słowo
 
 ### Klawiatury fizyczne {#typing-physical-keyboard}
 
-Przy podłączonej klawiaturze fizycznej w menu **Pisanie** > **Klawiatura fizyczna** znajdziesz **Klawisze liter naciskają przyciski klawiatury numerycznej**, **Enter wysyła wiadomości**, **Klawiatura Access Tech Screen Reader**, **Wpisywanie po przytrzymaniu klawisza**, **Znaki wpisywane dwukrotnym naciśnięciem**, **Podwójna spacja wstawia kropkę**, **Braille input**, **Braille key presses**, **Braille keys**, **UEB contractions**, **Abbreviations**, **Autokorekta**, **Podpowiedzi słów**, **Wypowiadaj podpowiedź**, **Enter wpisuje wypowiedzianą podpowiedź**, **Język listy słów**, **Usuń zapamiętane słowa**, **Odczytuj znaki hasła** i **Ustawienia klawiatury fizycznej Androida**. Wszystkie opisuje [](#keyboards).
+Przy podłączonej klawiaturze fizycznej w menu **Pisanie** > **Klawiatura fizyczna** znajdziesz **Klawisze liter naciskają przyciski klawiatury numerycznej**, **Enter wysyła wiadomości**, **Klawiatura Access Tech**, **Wpisywanie po przytrzymaniu klawisza**, **Znaki wpisywane dwukrotnym naciśnięciem**, **Podwójna spacja wstawia kropkę**, **Braille input**, **Braille key presses**, **Braille keys**, **UEB contractions**, **Abbreviations**, **Autokorekta**, **Podpowiedzi słów**, **Wypowiadaj podpowiedź**, **Enter wpisuje wypowiedzianą podpowiedź**, **Język listy słów**, **Usuń zapamiętane słowa**, **Odczytuj znaki hasła** i **Ustawienia klawiatury fizycznej Androida**. Wszystkie opisuje [](#keyboards).
 
-Grupa **Pisownia** w menu **Pisanie** zawiera **Sprawdzanie pisowni**, **Język sprawdzania pisowni** i **Pobierz słownik** dla klawiatury Access Tech Screen Reader, korekty, klawiatury brajlowskiej i klawiatury pisma odręcznego, z klawiaturą fizyczną lub bez niej. Opisano je w sekcji [](#keyboards-word-suggestions).
+Grupa **Pisownia** w menu **Pisanie** zawiera **Sprawdzanie pisowni**, **Język sprawdzania pisowni** i **Pobierz słownik** dla klawiatury Access Tech, korekty, klawiatury brajlowskiej i klawiatury pisma odręcznego, z klawiaturą fizyczną lub bez niej. Opisano je w sekcji [](#keyboards-word-suggestions).
