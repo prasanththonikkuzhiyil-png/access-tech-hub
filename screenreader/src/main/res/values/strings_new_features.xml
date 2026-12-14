@@ -129,6 +129,4 @@
     <string name="new_features_1_28_arrow_keys_heading">Arrow key navigation</string>
     <!-- Update note about the arrow key navigation switch. "Arrow key navigation" is the name of a group on the Keyboard shortcuts screen. [CHAR_LIMIT=NONE] -->
     <string name="new_features_1_28_arrow_keys">On Keyboard shortcuts, the switch that turns arrow key navigation on and off is named Turn arrow key navigation on or off, instead of repeating the name of the group it is in.</string>
-    <!-- Update note about the guide and the Help action. "About", "Help and feedback" and "Updates and installation" are names of screens in Settings. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_27_guide">The user guide names every setting as the screen names it now, including About, the Advanced heading of Updates and installation, and the adb commands. The About screen has Help in its app bar, which opens the part of the guide about it.</string>
 </resources>
