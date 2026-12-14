@@ -116,10 +116,4 @@ class AiUseTest {
     assertEquals(GeminiModel.chain(prefs), AiUse.TRANSLATION.geminiChain(prefs))
   }
 
-  @Test
-  fun sandflyProKeepsItsOwnModel() {
-    val prefs = withClaudeAndOpenAi()
-    AiUse.TRANSLATION.setChoice(prefs, AiProvider.SANDFLY_PRO, "other-model")
-    assertEquals("", AiUse.TRANSLATION.chosenModel(prefs))
-  }
 }

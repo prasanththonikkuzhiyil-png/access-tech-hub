@@ -89,7 +89,7 @@ object AiUsePreference {
     val chosen = use.chosenService(prefs)
     val services: List<AiProvider?> =
       listOf<AiProvider?>(null) +
-        AiProvider.entries.filter { it != AiProvider.NONE && it.isOffered && it.isReady(prefs) }
+        AiProvider.entries.filter { it != AiProvider.NONE && it.isReady(prefs) }
     val labels =
       services.map { service ->
         if (service == null) context.getString(R.string.dictation_ai_same)
@@ -100,7 +100,7 @@ object AiUsePreference {
       .setSingleChoiceItems(labels.toTypedArray(), services.indexOf(chosen)) { dialog, which ->
         dialog.dismiss()
         val service = services[which]
-        if (service == null || service == AiProvider.SANDFLY_PRO) {
+        if (service == null) {
           use.setChoice(prefs, service)
           refresh(preference, use)
         } else {

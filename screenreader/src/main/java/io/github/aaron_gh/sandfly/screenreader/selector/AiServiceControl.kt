@@ -30,13 +30,11 @@ internal object AiServiceControl {
 
   /**
    * The services the reading control goes through: those set up, in the order of AI services,
-   * without None. SandFly Pro only with a licence, which SandFly Pro saves as its API key.
+   * without None.
    */
   @JvmStatic
   fun services(prefs: SharedPreferences): List<AiProvider> =
-    AiProvider.choices(prefs).filter {
-      it != AiProvider.NONE && (it != AiProvider.SANDFLY_PRO || it.apiKey(prefs).isNotEmpty())
-    }
+    AiProvider.choices(prefs).filter { it != AiProvider.NONE }
 
   /**
    * The service after, or before, [current] in [services], as [ValueSteps] goes, or null with

@@ -26,8 +26,6 @@ import com.android.volley.RequestQueue
 import com.android.volley.VolleyError
 import com.android.volley.toolbox.JsonObjectRequest
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiRestRequestPerformer.GeminiRestResponseCallback
-import io.github.aaron_gh.sandfly.screenreader.sandflyai.SandflyAi
-import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import java.util.concurrent.atomic.AtomicLong
 import org.json.JSONException
@@ -78,14 +76,6 @@ constructor(
       failLater(callback, GeminiFailure.other("The AI service address must start with https"), gen)
       return
     }
-    val prefs = SharedPreferencesUtils.getSharedPreferences(appContext)
-    val sandflyPro = use.provider(prefs) == AiProvider.SANDFLY_PRO
-    if (sandflyPro) {
-      SandflyAi.features?.aiServiceUnavailable(appContext)?.let {
-        failLater(callback, GeminiFailure.spoken(it), gen)
-        return
-      }
-    }
     val chatRequest =
       try {
         AiService.toChatRequest(geminiRequest, model)
@@ -100,7 +90,6 @@ constructor(
       apiKey,
       chatRequest,
       wantsJson,
-      sandflyPro,
       callback,
       0,
       SystemClock.uptimeMillis(),
@@ -115,7 +104,6 @@ constructor(
     apiKey: String,
     chatRequest: JSONObject,
     wantsJson: Boolean,
-    sandflyPro: Boolean,
     callback: GeminiRestResponseCallback,
     round: Int,
     firstAt: Long,
@@ -140,7 +128,7 @@ constructor(
           },
           { error ->
             if (gen == cancelGeneration.get()) {
-              val failure = failure(error, sandflyPro)
+              val failure = failure(error)
               val headers = error.networkResponse?.headers
               val now = SystemClock.uptimeMillis()
               val elapsedMs = maxOf(0L, now - firstAt)
@@ -155,7 +143,6 @@ constructor(
               if (
                 retryWhenBusy &&
                   retryGen == retryGeneration.get() &&
-                  !sandflyPro &&
                   isRetryable(failure.statusCode, headers) &&
                   round < BUSY_RETRY_DELAYS_MS.size &&
                   nextStartElapsedMs <= RETRY_WINDOW_MS &&
@@ -227,22 +214,12 @@ constructor(
     return GeminiFailure.hasRetryAfter(headers) && (statusCode == 429 || statusCode >= 500)
   }
 
-  /**
-   * The failure of a request. SandFly Pro's refusals (HTTP 402) carry a message written for the user,
-   * such as that the code ended, and make the module check the licence again.
-   */
-  private fun failure(error: VolleyError, sandflyPro: Boolean): GeminiFailure {
-    val failure = GeminiFailure.fromVolleyError(error).fromAiService()
-    if (!sandflyPro || failure.statusCode != HTTP_PAYMENT_REQUIRED || failure.message.isEmpty()) {
-      return failure
-    }
-    SandflyAi.features?.onAiServiceRefused(appContext)
-    return GeminiFailure.spoken(failure.message, failure.statusCode)
-  }
+  /** The failure of a request. */
+  private fun failure(error: VolleyError): GeminiFailure =
+    GeminiFailure.fromVolleyError(error).fromAiService()
 
   private companion object {
     const val TAG = "AiServiceRequest"
-    const val HTTP_PAYMENT_REQUIRED = 402
     // Services that run large models on demand can take longer than Gemini to answer.
     const val TIMEOUT_MS = 60_000
     const val MAX_RETRY_TOTAL_MS = 35_000L

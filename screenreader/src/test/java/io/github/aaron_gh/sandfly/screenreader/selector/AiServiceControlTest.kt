@@ -21,7 +21,6 @@ import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiProvider
 import io.github.aaron_gh.sandfly.screenreader.directtouch.FakeSharedPreferences
 import io.github.aaron_gh.sandfly.utils.ValueSteps
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -86,12 +85,6 @@ class AiServiceControlTest {
     setUp(AiProvider.CLAUDE)
     AiProvider.MISTRAL.setApiKey(prefs, "key")
     assertEquals(listOf(AiProvider.CLAUDE, AiProvider.DEEPSEEK), AiServiceControl.services(prefs))
-  }
-
-  @Test
-  fun services_leaveOutSandflyProWithoutALicence() {
-    setUp(AiProvider.CLAUDE)
-    assertFalse(AiProvider.SANDFLY_PRO in AiServiceControl.services(prefs))
   }
 
   @Test

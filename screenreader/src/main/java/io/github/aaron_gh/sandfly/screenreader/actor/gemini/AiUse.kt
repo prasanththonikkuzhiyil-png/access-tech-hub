@@ -36,7 +36,7 @@ enum class AiUse(private val servicePref: String?, private val modelPref: String
   fun chosenService(prefs: SharedPreferences): AiProvider? =
     servicePref
       ?.let { AiProvider.of(prefs.getString(it, null)) }
-      ?.takeIf { it != AiProvider.NONE && it.isOffered }
+      ?.takeIf { it != AiProvider.NONE }
 
   /** The model chosen with [chosenService], or empty for the model in the service's settings. */
   fun chosenModel(prefs: SharedPreferences): String =
@@ -56,7 +56,7 @@ enum class AiUse(private val servicePref: String?, private val modelPref: String
       } else {
         putString(servicePref, service.id)
         val trimmed = model.trim()
-        if (trimmed.isEmpty() || service == AiProvider.SANDFLY_PRO) remove(modelPref)
+        if (trimmed.isEmpty()) remove(modelPref)
         else putString(modelPref, trimmed)
       }
     }
@@ -89,10 +89,9 @@ enum class AiUse(private val servicePref: String?, private val modelPref: String
     else listOf(own, GeminiModel.FALLBACK).distinct()
   }
 
-  // The chosen model, while [provider] is the chosen service and in use. SandFly Pro's server
-  // chooses its model.
+  // The chosen model, while [provider] is the chosen service and in use.
   private fun ownModel(prefs: SharedPreferences, provider: AiProvider): String {
     val used = provider == provider(prefs) && provider == chosenService(prefs)
-    return if (used && provider != AiProvider.SANDFLY_PRO) chosenModel(prefs) else ""
+    return if (used) chosenModel(prefs) else ""
   }
 }

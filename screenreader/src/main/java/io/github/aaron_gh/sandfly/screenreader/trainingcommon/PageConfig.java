@@ -35,7 +35,6 @@ import androidx.annotation.DrawableRes;
 import androidx.annotation.IntDef;
 import androidx.annotation.Nullable;
 import androidx.annotation.StringRes;
-import io.github.aaron_gh.sandfly.screenreader.sandflyai.SandflyAi;
 import io.github.aaron_gh.sandfly.screenreader.preference.SandFlyPreferencesActivity;
 import io.github.aaron_gh.sandfly.screenreader.flags.FeatureFlagReader;
 import io.github.aaron_gh.sandfly.screenreader.preference.base.NavigationPrefFragment;
@@ -145,7 +144,6 @@ public abstract class PageConfig {
         (data) -> SandFlyFeatureSupport.supportSandFlyExitBanner(data.getContext())),
     SUPPORT_GOOGLE_PLAY((data) -> PackageManagerUtils.hasGmsCorePackage(data.getContext())),
     SUPPORT_SPLIT_TAP_EVERYWHERE((data) -> FeatureSupport.supportSplitTapEverywhere()),
-    SANDFLY_PRO((data) -> SandflyAi.isAvailable()),
     SUPPORT_KEYBOARD_ENHANCED_KEYMAP(
         (data) -> FeatureFlagReader.enableNewKeymap(data.getContext())),
     SUPPORT_KEYBOARD_TUTORIAL(
