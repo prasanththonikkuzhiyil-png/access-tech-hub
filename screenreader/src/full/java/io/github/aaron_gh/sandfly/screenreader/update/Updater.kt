@@ -172,7 +172,10 @@ object Updater {
       R.bool.pref_auto_update_check_default,
     )
 
-  /** Returns true if the automatic check runs once an hour instead of once a day. */
+  /**
+   * Whether development builds are offered, which also makes the automatic check run once an hour
+   * instead of once a day.
+   */
   @JvmStatic
   fun isDevBuildsEnabled(context: Context): Boolean =
     SharedPreferencesUtils.getBooleanPref(

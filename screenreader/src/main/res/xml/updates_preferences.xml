@@ -11,6 +11,7 @@
   <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
       android:defaultValue="@bool/pref_dev_builds_default"
       android:key="@string/pref_dev_builds_key"
+      android:summary="@string/summary_pref_dev_builds"
       android:title="@string/title_pref_dev_builds" />
   <io.github.aaron_gh.sandfly.screenreader.preference.base.CommandSwitchPreference
       android:defaultValue="false"

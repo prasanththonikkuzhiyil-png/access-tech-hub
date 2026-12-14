@@ -54,16 +54,17 @@ data class UpdateInfo(
 /**
  * Checks GitHub for a newer release of Access Tech Screen Reader.
  *
- * There is one place to look, our latest release. We publish no development pre-release, so
- * [Updater.isDevBuildsEnabled] only makes the automatic check run once an hour instead of once a
- * day: it never changes which release is offered. Backtalk Aaron first checks our latest release,
- * and offers it as a move whenever there is one.
+ * Our latest release is always looked at. With [Updater.isDevBuildsEnabled] on, the rolling
+ * development build is looked at as well, and whichever of the two has the higher build number is
+ * offered. The development build is a pre-release, which GitHub never returns as the latest
+ * release, so a phone with the switch off is never offered one. Backtalk Aaron first checks our
+ * latest release, and offers it as a move whenever there is one.
  *
  * CI writes the release notes as a line "build: <build number>". A release's notes go on with its
- * written notes: "## " headings and "* " items, and a pre-release, which we do not publish yet,
- * with one line per commit as "- <7-character hash> <subject>", newest first. A release is newer
- * only when its build number is higher, so a local build of a newer commit is never offered an
- * older build.
+ * written notes: "## " headings and "* " items, and a development build with one line per commit as
+ * "- <7-character hash> <subject>", newest first. A release is newer only when its build number is
+ * higher, so a local build of a newer commit is never offered an older build, and a phone on a
+ * development build is offered the next stable release when it is published.
  */
 object UpdateChecker {
   private const val TAG = "UpdateChecker"
@@ -72,6 +73,12 @@ object UpdateChecker {
 
   /** Our latest release. */
   private const val STABLE_RELEASE_URL = RELEASES_URL + "latest"
+
+  /**
+   * The rolling development build, which CI replaces on every push to the main branch. It is a
+   * pre-release, so GitHub's latest release never returns it.
+   */
+  private const val DEV_BUILD_URL = RELEASES_URL + "tags/dev"
 
   /** Our latest release, which Backtalk Aaron moves to. */
   private const val MOVE_RELEASE_URL = STABLE_RELEASE_URL
@@ -102,9 +109,11 @@ object UpdateChecker {
         return it
       }
     }
-    // Our latest release is the only place to look: we publish no development pre-release, so
-    // the Development builds switch only shortens the automatic check.
-    val urls = listOf(STABLE_RELEASE_URL)
+    // Our latest release, and with Development builds on the development build as well, so that a
+    // phone that wants test builds is offered whichever of the two is newer.
+    val urls =
+      if (Updater.isDevBuildsEnabled(context)) listOf(STABLE_RELEASE_URL, DEV_BUILD_URL)
+      else listOf(STABLE_RELEASE_URL)
     var attempt = 0
     while (true) {
       val releases = urls.mapNotNull { fetchRelease(context, it) }

@@ -103,5 +103,7 @@
         <ignore regexp="community_facebook" />
         <ignore regexp="community_instagram" />
         <ignore regexp="help_link_unavailable" />
+        <!-- The Development builds summary is new, so it is untranslated. -->
+        <ignore regexp="summary_pref_dev_builds" />
     </issue>
 </lint>
