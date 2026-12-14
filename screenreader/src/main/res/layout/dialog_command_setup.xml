@@ -27,16 +27,13 @@
         android:paddingEnd="8dp"
         android:textAppearance="@style/A11yAlertDialogContentTextStyle"/>
 
-    <!-- The command itself, in a view of its own, so that Copy command is two swipes away. -->
-    <androidx.appcompat.widget.AppCompatTextView
-        android:id="@+id/command_setup_command"
+    <!-- One block for each command: the name of the setting, the command, and a button that copies
+         it. The blocks are added in code, so that a device without a permission is not offered its
+         command. -->
+    <LinearLayout
+        android:id="@+id/command_setup_entries"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:paddingTop="8dp"
-        android:paddingBottom="8dp"
-        android:paddingStart="8dp"
-        android:paddingEnd="8dp"
-        android:fontFamily="monospace"
-        android:textAppearance="@style/A11yAlertDialogContentTextStyle"/>
+        android:orientation="vertical"/>
   </LinearLayout>
 </ScrollView>

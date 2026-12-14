@@ -21,6 +21,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.os.Build
 import android.os.Process
+import androidx.annotation.ChecksSdkIntAtLeast
 
 /**
  * Settings for switching calls to the speaker when the phone is away from the user's ear. This
@@ -39,12 +40,16 @@ object SpeakerphoneSettings {
   fun grantCommand(context: Context): String =
     "adb shell appops set ${context.packageName} MANAGE_ONGOING_CALLS allow"
 
+  /** Whether this Android has the permission at all: Android 12 and later. */
+  @ChecksSdkIntAtLeast(api = Build.VERSION_CODES.S)
+  fun applies(): Boolean = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+
   /**
    * Whether Android lets Backtalk change where call audio goes. The permission exists from Android
    * 12, and Android only binds [SpeakerphoneInCallService] while it is granted.
    */
   fun canControlCalls(context: Context): Boolean {
-    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return false
+    if (!applies()) return false
     val appOps = context.getSystemService(AppOpsManager::class.java) ?: return false
     return try {
       appOps.unsafeCheckOpNoThrow(

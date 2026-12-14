@@ -129,7 +129,7 @@ public class SoundAndVibrationFragment extends SandFlyBaseFragment {
     if (pref == null) {
       return;
     }
-    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) {
+    if (!SpeakerphoneSettings.INSTANCE.applies()) {
       PreferenceSettingsUtils.hidePreference(
           getContext(), getPreferenceScreen(), R.string.pref_speakerphone_away_from_ear_key);
       return;

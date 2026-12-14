@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One command of the setup dialog: the name of the setting it is for, the command itself, and the
+     button that copies the command, named after the setting so that a screen reader tells the
+     buttons of the dialog apart. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+  <!-- The name of the setting, in a view of its own, so that the command is a swipe away. -->
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@+id/command_setup_entry_label"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:paddingStart="8dp"
+      android:paddingEnd="8dp"
+      android:paddingTop="4dp"
+      android:paddingBottom="4dp"
+      android:textAppearance="@style/A11yAlertDialogContentTextStyle"/>
+
+  <!-- The command itself, in a view of its own, so that the button is a swipe away. -->
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@+id/command_setup_entry_command"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:paddingStart="8dp"
+      android:paddingEnd="8dp"
+      android:paddingBottom="4dp"
+      android:fontFamily="monospace"
+      android:textAppearance="@style/A11yAlertDialogContentTextStyle"/>
+
+  <Button
+      android:id="@+id/command_setup_entry_copy"
+      style="?android:attr/borderlessButtonStyle"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="end"/>
+</LinearLayout>

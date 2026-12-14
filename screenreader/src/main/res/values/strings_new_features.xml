@@ -120,9 +120,9 @@
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
     <string name="new_features_0_8_0_cyrillic">Text recognition reads Russian, Ukrainian and other languages written in Cyrillic, with a model that you download. Go to Settings, Image and screen descriptions, Cyrillic text recognition.</string>
     <!-- Page title of this build's update notes, the page the New features row in Help and feedback opens. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_25_title">What changed in this update</string>
-    <!-- Heading of the update note about switches on the watch. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_25_switches_heading">Switches on the watch</string>
-    <!-- Update note about switches on the watch. "Reading controls", "Screen reader menu" and "Edit navigation options" are names of screens in Settings, and the watch runs Access Tech Screen Reader for Wear. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_25_switches">The rows that turn a reading control, a menu item or an edit navigation option on are switches on the watch too, on the Reading controls, Screen reader menu and Edit navigation options screens, the way they became on the phone in the update before.</string>
+    <string name="new_features_1_26_title">What changed in this update</string>
+    <!-- Heading of the update note about the adb setup dialog. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_26_adb_heading">The adb commands in one dialog</string>
+    <!-- Update note about the adb setup dialog. "Touch", "Audio output" and "Notifications" are names of screens in Settings, and adb is the Android Debug Bridge. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_26_adb">A setting that needs a permission Android gives only through adb opens a dialog that lists the commands for Touch, Audio output and Notifications, each with its own Copy button, so that all of them can be copied in one visit. The command for the setting itself is still in its actions menu as well.</string>
 </resources>

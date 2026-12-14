@@ -110,24 +110,32 @@ When Access Tech Screen Reader starts with Shizuku or root allowed, it grants it
 
 Without Shizuku, a setting that needs an adb permission shows the adb command in its description, and its **Copy command** action copies the command to the clipboard. Run the command from a computer with adb, with the device connected and USB debugging or wireless debugging on, then go back to the setting.
 
+Opening a setting whose permission is missing shows the setup dialog, which lists the commands for **Touch**, **Audio output** and **Notifications**, each with a **Copy** button, so that the commands can be copied in one visit. A command is listed only on a version of Android that has the permission it grants.
+
 The commands are:
 
 - For **Fix stuck touch exploration**:
 
   ```
-  adb shell pm grant io.github.aaron_gh.sandfly android.permission.DUMP
+  adb shell pm grant com.accesstechhub.screenreader android.permission.DUMP
   ```
 
 - For **Speaker when away from your ear**:
 
   ```
-  adb shell appops set io.github.aaron_gh.sandfly MANAGE_ONGOING_CALLS allow
+  adb shell appops set com.accesstechhub.screenreader MANAGE_ONGOING_CALLS allow
+  ```
+
+- For **Show sensitive notifications**, on Android 15 and later:
+
+  ```
+  adb shell appops set com.accesstechhub.screenreader RECEIVE_SENSITIVE_NOTIFICATIONS allow
   ```
 
 - For moving accessibility shortcuts from Backtalk Aaron. See [](#getting-started-backtalk).
 
   ```
-  adb shell pm grant io.github.aaron_gh.sandfly android.permission.WRITE_SECURE_SETTINGS
+  adb shell pm grant com.accesstechhub.screenreader android.permission.WRITE_SECURE_SETTINGS
   ```
 
 **Reset accessibility audio after calls** has no permission that adb can grant. Without Shizuku, the setting shows an adb command that resets the accessibility audio output once, for when speech plays on the earpiece after a call. The command names the installed APK, so copy it again after Access Tech Screen Reader updates.

@@ -117,13 +117,16 @@ constructor(context: Context, attrs: AttributeSet? = null) :
     )
   }
 
-  /** Shows the setup dialog for [command], if the setting has one and still needs it. */
+  /**
+   * Shows the setup dialog, if the setting has one and still needs it. The dialog lists every
+   * command that grants a permission adb gives, not only this setting's, so that one visit to it
+   * sets up the rest as well.
+   */
   private fun showSetupDialog() {
-    val text = command ?: return
+    if (command == null) return
     val message = setupMessage
     if (message == 0) return
-    val dialogTitle = title ?: return
-    CommandSetupDialog.show(context, dialogTitle, message, text)
+    CommandSetupDialog.showCommands(context, message, AdbSetupCommands.all(context))
   }
 
   private companion object {

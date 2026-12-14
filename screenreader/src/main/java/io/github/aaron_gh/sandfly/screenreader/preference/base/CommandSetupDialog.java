@@ -18,11 +18,11 @@ package io.github.aaron_gh.sandfly.screenreader.preference.base;
 
 import android.app.Activity;
 import android.content.Context;
-import android.content.DialogInterface;
 import android.os.Build;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.Button;
+import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 import androidx.annotation.NonNull;
@@ -32,25 +32,27 @@ import androidx.fragment.app.FragmentManager;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.utils.ClipboardUtils;
 import io.github.aaron_gh.sandfly.utils.material.A11yAlertDialogWrapper;
+import java.util.List;
 
 /**
  * The setup a setting needs when Android only grants its permission with adb: why the permission is
- * needed, the command itself, and a button that copies it.
+ * needed, and every command that grants one, each under the name of the setting it is for, with a
+ * button that copies it.
  */
 public final class CommandSetupDialog {
 
   private CommandSetupDialog() {}
 
   /**
-   * Shows the setup for the setting titled {@code title}, explained by the string {@code message},
-   * with {@code command} under the explanation and a button that copies it. The explanation and the
-   * command are separate views, so that the command can be skipped on the way to the button.
+   * Shows the setup explained by the string {@code message}, and under it one block for each of
+   * {@code commands}: the name of the setting, the command itself, and a button that copies the
+   * command. The blocks are separate views, so that a screen reader can move past a command it does
+   * not need straight to the button of the one it does.
    */
-  public static void show(
+  public static void showCommands(
       @NonNull Context context,
-      @NonNull CharSequence title,
       @StringRes int message,
-      @NonNull String command) {
+      @NonNull List<AdbSetupCommands.Command> commands) {
     if (context instanceof Activity) {
       Activity activity = (Activity) context;
       // The screen can be gone by the time a grant fails.
@@ -75,21 +77,44 @@ public final class CommandSetupDialog {
         LayoutInflater.from(context).inflate(R.layout.dialog_command_setup, /* root= */ null);
     TextView messageView = content.findViewById(R.id.command_setup_message);
     messageView.setText(message);
-    TextView commandView = content.findViewById(R.id.command_setup_command);
-    commandView.setText(command);
-    A11yAlertDialogWrapper dialog =
-        builder
-            .setTitle(title)
-            .setView(content)
-            .setNegativeButton(R.string.close_string, null)
-            .setPositiveButton(R.string.action_copy_command, null)
-            .create();
-    dialog.show();
-    Button copy = dialog.getButton(DialogInterface.BUTTON_POSITIVE);
-    if (copy != null) {
-      // Copying leaves the dialog open, so that the confirmation comes from a view still on screen.
-      copy.setOnClickListener(view -> copyCommand(context, view, command));
+    LinearLayout entries = content.findViewById(R.id.command_setup_entries);
+    for (AdbSetupCommands.Command command : commands) {
+      entries.addView(commandView(context, entries, command));
     }
+    builder
+        .setTitle(R.string.adb_setup_title)
+        .setView(content)
+        .setNegativeButton(R.string.close_string, null)
+        .create()
+        .show();
+  }
+
+  /**
+   * One command of the dialog: the name of the setting it is for, the command, and a button that
+   * copies it, named after the setting so that the buttons of the dialog are told apart.
+   */
+  private static View commandView(
+      Context context, LinearLayout entries, AdbSetupCommands.Command command) {
+    View entry =
+        LayoutInflater.from(context)
+            .inflate(R.layout.dialog_command_setup_entry, entries, /* attachToRoot= */ false);
+    String label = context.getString(command.getLabel());
+    TextView labelView = entry.findViewById(R.id.command_setup_entry_label);
+    labelView.setText(label);
+    TextView commandText = entry.findViewById(R.id.command_setup_entry_command);
+    commandText.setText(command.getCommand());
+    Button copy = entry.findViewById(R.id.command_setup_entry_copy);
+    copy.setText(context.getString(R.string.action_copy_named_command, label));
+    // Copying leaves the dialog open, so that the confirmation comes from a view still on screen,
+    // and so that the next command can be copied from the same dialog.
+    copy.setOnClickListener(
+        view ->
+            copyCommand(
+                context,
+                view,
+                command.getCommand(),
+                context.getString(R.string.command_copied_named, label)));
+    return entry;
   }
 
   /**
@@ -98,15 +123,24 @@ public final class CommandSetupDialog {
    */
   static void copyCommand(
       @NonNull Context context, @NonNull View source, @NonNull String command) {
+    copyCommand(context, source, command, context.getString(R.string.command_copied));
+  }
+
+  /** As {@link #copyCommand(Context, View, String)}, saying {@code announcement} instead. */
+  static void copyCommand(
+      @NonNull Context context,
+      @NonNull View source,
+      @NonNull String command,
+      @NonNull CharSequence announcement) {
     if (!ClipboardUtils.copyToClipboard(context, command)) {
       return;
     }
     if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
       // Older Android shows nothing of its own, and a screen reader reads the toast.
-      Toast.makeText(context, R.string.command_copied, Toast.LENGTH_SHORT).show();
+      Toast.makeText(context, announcement, Toast.LENGTH_SHORT).show();
       return;
     }
     // From Android 13 the system's own confirmation does not say what was copied.
-    source.announceForAccessibility(context.getString(R.string.command_copied));
+    source.announceForAccessibility(announcement);
   }
 }

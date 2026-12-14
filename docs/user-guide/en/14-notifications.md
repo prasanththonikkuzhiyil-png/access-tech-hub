@@ -289,7 +289,7 @@ From Android 15, Android hides the text of notifications that it finds sensitive
 
 Access Tech Screen Reader lists the whole text of these notifications from what Android tells screen readers when a notification arrives. That doesn't work for a notification that arrived while the phone was locked, or while Access Tech Screen Reader was off.
 
-**Notifications** > **Show sensitive notification content** lets Access Tech Screen Reader receive the whole text of every notification. Turning it on allows the app op through Shizuku; see [](#updates-shizuku). Without Shizuku, run the command that the setting shows with adb, then open the **Notifications** settings again; the actions menu of the setting has **Copy command**. The setting is on while Android allows it, and can't be turned off in Access Tech Screen Reader. It isn't shown before Android 15.
+**Notifications** > **Show sensitive notifications** lets Access Tech Screen Reader receive the whole text of every notification. Turning it on allows the app op through Shizuku; see [](#updates-shizuku). Without Shizuku, run the command that the setting shows with adb, then open the **Notifications** settings again; the actions menu of the setting has **Copy command**. The setting is on while Android allows it, and can't be turned off in Access Tech Screen Reader. It isn't shown before Android 15.
 
 ### Notifications Android doesn't announce {#notifications-not-announced}
 

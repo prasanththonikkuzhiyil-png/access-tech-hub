@@ -61,7 +61,7 @@ public class TouchActivationFragment extends SandFlyLatencyReductionPreferenceFr
     if (preference instanceof CommandSwitchPreference) {
       CommandSwitchPreference commandPreference = (CommandSwitchPreference) preference;
       commandPreference.setCommand(
-          canFix ? null : "adb shell pm grant " + context.getPackageName() + " android.permission.DUMP");
+          canFix ? null : AdbSetupCommands.touchGrantCommand(context));
       commandPreference.setGrant(ShizukuGrants.Grant.DUMP);
       commandPreference.setNeedsGrant(true);
       commandPreference.setSetupMessage(R.string.setup_command_touch);

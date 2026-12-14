@@ -165,7 +165,7 @@ On-device AI models aren't copied. Download them again in Access Tech Screen Rea
 If you use an accessibility shortcut, grant Access Tech Screen Reader permission to change secure settings before you turn it on. Access Tech Screen Reader then moves the accessibility shortcuts, and the braille keyboard, from Backtalk Aaron to itself. From a computer, run:
 
 ```
-adb shell pm grant io.github.aaron_gh.sandfly android.permission.WRITE_SECURE_SETTINGS
+adb shell pm grant com.accesstechhub.screenreader android.permission.WRITE_SECURE_SETTINGS
 ```
 
 Without this permission, set the shortcut again for Access Tech Screen Reader in the Android accessibility settings.

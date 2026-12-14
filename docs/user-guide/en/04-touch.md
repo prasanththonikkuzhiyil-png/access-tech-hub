@@ -181,7 +181,7 @@ On some phones, after a touch with several fingers, Android can stop touch explo
 - Without Shizuku, grant it once with adb. While the permission is missing, the setting shows the command, and its **Copy command** action copies it:
 
 ```
-adb shell pm grant io.github.aaron_gh.sandfly android.permission.DUMP
+adb shell pm grant com.accesstechhub.screenreader android.permission.DUMP
 ```
 
 With the permission, Access Tech Screen Reader says "Fixing touch exploration", ends the touches that Android left down, and says "Touch exploration fixed". A touch during the fix goes straight to the app. This works on phones that list these touches in `dumpsys input`, such as Samsung phones.
