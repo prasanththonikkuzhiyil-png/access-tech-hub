@@ -158,7 +158,6 @@ constructor(
                         apiKey,
                         chatRequest,
                         wantsJson,
-                        false,
                         callback,
                         round + 1,
                         firstAt,
