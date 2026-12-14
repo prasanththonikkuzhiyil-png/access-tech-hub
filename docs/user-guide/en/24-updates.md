@@ -13,7 +13,7 @@ Access Tech Screen Reader is published in two kinds of builds:
 
 Each build has a build number, which goes up with each change. **Updates and installation** > **Check for updates** shows the version and build number of the installed Access Tech Screen Reader, such as "Version 0.6.1, build 1234".
 
-By default, Access Tech Screen Reader offers only stable releases. To get development builds too, turn on **Updates and installation** > **Development builds**. Access Tech Screen Reader then offers whichever build is newer, a development build or a stable release, and checks for updates about once an hour instead of once a day.
+By default, Access Tech Screen Reader offers only stable releases. To get development builds too, turn on **Updates and installation** > **Advanced** > **Development builds**. **Development builds** and **Simulate Google Play install** are under the **Advanced** heading at the end of **Updates and installation**, after **Check for updates** and **Auto-check for updates**. Access Tech Screen Reader then offers whichever build is newer, a development build or a stable release, and checks for updates about once an hour instead of once a day.
 
 ### Check for updates {#updates-check}
 
@@ -30,11 +30,11 @@ While a new development build is being published, the check waits for it and tri
 
 ### Automatic update checks {#updates-automatic}
 
-**Updates and installation** > **Automatically check for updates** is on by default. While Access Tech Screen Reader is on, it checks for a new build 30 seconds after it starts and then once a day, or once an hour with **Development builds** on. When a new build is available, Access Tech Screen Reader shows the notification **Access Tech Screen Reader update available**, with the changes. Each build is announced once.
+**Updates and installation** > **Auto-check for updates** is on by default. While Access Tech Screen Reader is on, it checks for a new build 30 seconds after it starts and then once a day, or once an hour with **Development builds** on. When a new build is available, Access Tech Screen Reader shows the notification **Access Tech Screen Reader update available**, with the changes. Each build is announced once.
 
 The notification needs permission for Access Tech Screen Reader to show notifications. If notifications are off for Access Tech Screen Reader, the build is announced when they are turned on.
 
-Turn off **Automatically check for updates** to check only with **Check for updates**.
+Turn off **Auto-check for updates** to check only with **Check for updates**.
 
 ### Install an update {#updates-install}
 
@@ -51,9 +51,9 @@ A build of Access Tech Screen Reader that you build yourself is signed with anot
 
 On a watch, see [](#devices-watch-updates).
 
-### Appear installed from Google Play {#updates-play-installer}
+### Simulate Google Play install {#updates-play-installer}
 
-Some apps, such as some banking apps, turn off accessibility services that Android records as installed from anywhere other than Google Play. **Updates and installation** > **Appear installed from Google Play** makes Android record Google Play as the installer of Access Tech Screen Reader, so that those apps keep Access Tech Screen Reader on. The setting is off by default and needs Shizuku or root.
+Some apps, such as some banking apps, turn off accessibility services that Android records as installed from anywhere other than Google Play. **Updates and installation** > **Advanced** > **Simulate Google Play install** makes Android record Google Play as the installer of Access Tech Screen Reader, so that those apps keep Access Tech Screen Reader on. The setting is off by default and needs Shizuku or root.
 
 When you turn on the setting, Access Tech Screen Reader installs its own APK again through Shizuku, naming Google Play as the installer. Access Tech Screen Reader restarts during the install, so speech stops for a moment. The app and its settings stay the same. Only what other apps are told about the installer changes. An app can still find out in other ways that Access Tech Screen Reader wasn't installed from Google Play.
 
@@ -67,10 +67,10 @@ Turning the setting off records the installer that Access Tech Screen Reader had
 Without Shizuku, the setting can't change the installer. Its **Copy command** action copies an adb command that does the same from a computer, in the folder that has `AccessTechScreenReader.apk`:
 
 ```
-adb install -r -i com.android.vending sandfly.apk
+adb install -r -i com.android.vending AccessTechScreenReader.apk
 ```
 
-To record the installer as a normal install again, run `adb install -r sandfly.apk`.
+To record the installer as a normal install again, run `adb install -r AccessTechScreenReader.apk`.
 
 ### Shizuku {#updates-shizuku}
 
@@ -91,10 +91,10 @@ Shizuku started with wireless debugging or adb stops when the device restarts. S
 Without Shizuku or root, these features are unavailable or work in a limited way, as described in their chapters:
 
 - **Touch** > **Fix stuck touch exploration**, on by default, needs the DUMP permission to fix touch exploration when Android leaves a touch down. Without it, Access Tech Screen Reader says only that touch exploration may be stuck. See [](#touch).
-- **Audio output** > **Speaker when away from your ear** needs permission to manage calls. Requires Android 12 or later. See [](#sound).
+- **Audio output** > **Switch to speaker away from ear** needs permission to manage calls. Requires Android 12 or later. See [](#sound).
 - **Audio output** > **Reset accessibility audio after calls** works only through Shizuku or root. Requires Android 13 or later. See [](#sound).
 - **Volume keys** > **Volume key shortcuts with the screen off** works only through Shizuku, not root. See [](#buttons).
-- **Overview** > **Use Access Tech Screen Reader's overview** reads the recent apps of the system, and closes apps, through Shizuku or root. Without them, the Access Tech Screen Reader overview, **Previous app** and **Next app** use the apps that came to the front since Access Tech Screen Reader started. Alt+Tab and opening apps in split screen also need Shizuku or root. See [](#display).
+- **Overview** > **Custom recent apps view** reads the recent apps of the system, and closes apps, through Shizuku or root. Without them, the Access Tech Screen Reader overview, **Previous app** and **Next app** use the apps that came to the front since Access Tech Screen Reader started. Alt+Tab and opening apps in split screen also need Shizuku or root. See [](#display).
 - The switches of the Access Tech Screen Reader quick settings panel, such as Wi-Fi, Bluetooth, mobile data and airplane mode, and its brightness, auto-rotate, night light, extra dim, color and display size controls. Without Shizuku or root, some switches open the settings of the system instead. See [](#display).
 - The clipboard history adds text copied in other apps only through Shizuku or root, with **Add copies from other apps** in **Settings** of the history. See [](#typing).
 - Gboard plays its own key feedback, such as **Vibrate on keypress**, while you explore its keys only through Shizuku or root. See [](#typing).
@@ -102,13 +102,13 @@ Without Shizuku or root, these features are unavailable or work in a limited way
 - The **App tiles** and **System tiles** commands, and **Add system tile** in the quick settings panel settings. Without Shizuku or root, a tile works only if it is in the system quick settings, and **Add system tile** looks through the system quick settings to find the tiles. See [](#commands-categories) and [](#display-quick-settings).
 - App shortcuts that an app adds while it runs, and shortcuts that only the home screen app may open, are listed only through Shizuku or root. See [](#gestures-app-shortcuts).
 - Scripts and macros that press keys, or type text where there is no text field, and macro steps that change the quick settings controls listed above. See [](#scripts) and [](#macros).
-- **Updates and installation** > **Appear installed from Google Play**. See [](#updates-play-installer).
+- **Updates and installation** > **Advanced** > **Simulate Google Play install**. See [](#updates-play-installer).
 
 When Access Tech Screen Reader starts with Shizuku or root allowed, it grants itself the permissions that the features you have turned on need.
 
 #### Grant permissions with adb {#updates-adb}
 
-Without Shizuku, a setting that needs an adb permission shows the adb command in its description, and its **Copy command** action copies the command to the clipboard. Run the command from a computer with adb, with the device connected and USB debugging or wireless debugging on, then go back to the setting.
+Without Shizuku, a setting that needs an adb permission has the command in its setup dialog, and its **Copy command** action copies the command to the clipboard. Run the command from a computer with adb, with the device connected and USB debugging or wireless debugging on, then go back to the setting.
 
 Opening a setting whose permission is missing shows the setup dialog, which lists the commands for **Touch**, **Audio output** and **Notifications**, each with a **Copy** button, so that the commands can be copied in one visit. A command is listed only on a version of Android that has the permission it grants.
 
@@ -120,7 +120,7 @@ The commands are:
   adb shell pm grant com.accesstechhub.screenreader android.permission.DUMP
   ```
 
-- For **Speaker when away from your ear**:
+- For **Switch to speaker away from ear**:
 
   ```
   adb shell appops set com.accesstechhub.screenreader MANAGE_ONGOING_CALLS allow

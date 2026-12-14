@@ -328,7 +328,7 @@ To label items from the Access Tech Screen Reader menu, turn on **Add or edit la
 
 #### Export and import custom labels {#scripts-labels-export}
 
-**Back up and restore** > **Export settings** includes custom labels. See [](#profiles-export). To share only the labels, export them to a file.
+**Backup and restore** > **Export settings** includes custom labels. See [](#profiles-export). To share only the labels, export them to a file.
 
 - **Export custom labels**: saves all custom labels to a file and opens the Android share sheet, where you choose where to send or save it. Access Tech Screen Reader says "Nothing to export. You have not added any labels" when there are none.
 - **Import custom labels**: reads a labels file. In the **Import custom labels to Access Tech Screen Reader** dialog, choose **Override** to replace your labels with those in the file when both label the same item, or **Skip** to keep yours.

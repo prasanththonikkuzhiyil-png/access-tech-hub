@@ -96,4 +96,4 @@ These features use the sensors of the phone. Each is set on the screen named her
 - **Cover proximity sensor to stop speech**: covering the proximity sensor stops speech. Off by default. **Speech** > **Cover proximity sensor to stop speech**; see [](#speech-stop).
 - **Lock touch automatically** > **While the proximity sensor is covered**: touch is locked while something covers the proximity sensor. See [](#touch-lock).
 - **Shake to stop** and **Wave to stop**: shaking the phone, or moving a hand over the proximity sensor, stops the reading of a notification. **Notifications** > **Stop reading**; see [](#notifications-stop).
-- **Speaker when away from your ear**: a call moves to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up. **Audio output** > **Speaker when away from your ear**. It needs Android 12 or later. See [](#sound-calls).
+- **Switch to speaker away from ear**: a call moves to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up. It needs Android 12 or later. See [](#sound-calls).

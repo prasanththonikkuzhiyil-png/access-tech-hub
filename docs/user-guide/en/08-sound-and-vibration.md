@@ -259,7 +259,7 @@ Control sounds play from the position of the control on the screen: from the lef
 - **Audio output device**: where speech and sounds play. See [](#sound-output-device).
 - **Change output with these devices**: outputs that move Access Tech Screen Reader audio to another output while connected. See [](#sound-speaker-devices).
 - **Output with these devices**: where Access Tech Screen Reader audio plays while one of those outputs is connected. See [](#sound-speaker-devices).
-- **Speaker when away from your ear**: switches calls between the earpiece and the speaker. See [](#sound-calls).
+- **Switch to speaker away from ear**: switches calls between the earpiece and the speaker. See [](#sound-calls).
 - **Keep speech on the phone while casting**: see [](#sound-casting).
 - **Reset accessibility audio after calls**: see [](#sound-calls).
 - **Volume control for speech**: the volume that speech and sounds use. See [](#sound-speech-volume).
@@ -331,12 +331,12 @@ The **Speech on earpiece** command, in the **Speech** category of commands, swit
 
 **Audio output** has two settings for calls.
 
-**Speaker when away from your ear** switches a call to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up again. It's off by default and requires Android 12 or later. It works only while Access Tech Screen Reader is on and not paused, and only moves the call between the earpiece and the speaker: Bluetooth and wired headsets stay in use. A call that starts with the phone away from your ear goes to the speaker.
+**Switch to speaker away from ear** switches a call to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up again. It's off by default and requires Android 12 or later. It works only while Access Tech Screen Reader is on and not paused, and only moves the call between the earpiece and the speaker: Bluetooth and wired headsets stay in use. A call that starts with the phone away from your ear goes to the speaker.
 
-The setting needs a permission that Android doesn't give to screen readers. Until the permission is granted, the summary shows the command that grants it. To grant it, do one of these:
+The setting needs a permission that Android doesn't give to screen readers. Until the permission is granted, opening the setting shows the setup dialog, which lists the commands, each with a **Copy** button. To grant it, do one of these:
 
 - With Shizuku running, turn on the setting. Access Tech Screen Reader grants the permission through Shizuku. See [](#updates).
-- Run the command with adb. To copy the command, open the actions menu on the setting and choose **Copy command**. Then return to **Audio output**. Without Shizuku, the switch is unavailable until the permission is granted.
+- Run the command with adb. To copy the command, open the actions menu on the setting and choose **Copy command**. Then return to **Audio output**. Without Shizuku, turning the switch on shows the setup dialog, and the switch turns back off until the permission is granted.
 
 Access Tech Screen Reader uses the proximity sensor to detect the phone at your ear.
 

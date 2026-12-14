@@ -46,13 +46,13 @@ On watches:
 
 - The reading controls include **Scroll** and **Accessibility volume** by default. See [](#reading).
 - The Access Tech Screen Reader menu scrolls, so that every item can be reached. **Describe screen** isn't in the menu by default. The item that turns off Access Tech Screen Reader is named **Turn off**. See [](#commands).
-- **New features in Access Tech Screen Reader** is named **What's new**.
-- Pause Access Tech Screen Reader isn't available, and **Resume Access Tech Screen Reader** isn't shown. See [](#pause).
-- **Practice gestures** isn't in **Help & feedback**. Use **Practice gestures** at the top of **Gestures**, which opens the gesture practice of the watch tutorial.
-- **Gesture trainer** and **Keyboard practice** aren't in **Help & feedback**.
+- **New features** is named **What's new** on the watch.
+- Pause Access Tech Screen Reader isn't available, and **Resume automatically** isn't shown. See [](#pause).
+- **Practice gestures** isn't in **Help and feedback**. Use **Practice gestures** at the top of **Gestures**, which opens the gesture practice of the watch tutorial.
+- **Gesture trainer** and **Keyboard practice** aren't in **Help and feedback**.
 - **Version history** and **Privacy policy** show the address of the page when the watch has no browser.
 
-These features aren't available on watches, and their settings aren't shown: scripts, macros, custom menus, custom reading controls, voice commands, direct touch, back tap, shake, edge and corner gesture settings, the braille keyboard, the handwriting keyboard, the Access Tech Screen Reader keyboard, on-device AI, **Use Access Tech Screen Reader as the wallpaper**, **Speaker when away from your ear**, **Reset accessibility audio after calls**, **Volume key shortcuts with the screen off**, and **Show instructions for turning off Access Tech Screen Reader**.
+These features aren't available on watches, and their settings aren't shown: scripts, macros, custom menus, custom reading controls, voice commands, direct touch, back tap, shake, edge and corner gesture settings, the braille keyboard, the handwriting keyboard, the Access Tech keyboard, on-device AI, **Live wallpaper mode**, **Switch to speaker away from ear**, **Reset accessibility audio after calls**, **Volume key shortcuts with the screen off**, and **Show turn-off reminder**.
 
 For notifications on Samsung watches, see [](#notifications).
 
@@ -71,7 +71,7 @@ The same `AccessTechScreenReader.apk` as for phones installs on Android TV and G
 3. Download `AccessTechScreenReader.apk` from the [latest release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/latest) and run:
 
    ```
-   adb install sandfly.apk
+   adb install AccessTechScreenReader.apk
    ```
 
 4. On the TV, turn on Access Tech Screen Reader in the accessibility settings. On most TVs, they are in **Settings** > **Device Preferences** > **Accessibility**.
@@ -88,7 +88,7 @@ On a TV, the remote moves focus:
 - Select activates the focused item. When the focused item can't be activated, select goes to the app.
 - Press and hold select to touch and hold the focused item.
 - On a slider, select starts slider mode, and Access Tech Screen Reader says "Slider mode started". The arrow buttons then change the value. Press select again to end slider mode.
-- With **Developer settings** > **Enable node tree debugging** on, the search button writes the tree of items on the screen to the system log. See [](#help-developer).
+- With **Developer settings** > **Node tree debugging** on, the search button writes the tree of items on the screen to the system log. See [](#help-developer).
 
 Access Tech Screen Reader doesn't handle the arrow and select buttons while the on-screen keyboard is shown. For physical keyboards, see [](#keyboards).
 
@@ -96,7 +96,7 @@ Access Tech Screen Reader doesn't handle the arrow and select buttons while the 
 
 On TVs:
 
-- Settings for features that need a touch screen or a phone aren't shown, such as **Gestures**, **Gesture trainer**, **Direct touch**, **Status readout**, **Use Access Tech Screen Reader's overview**, **Use Access Tech Screen Reader's notification list**, **Speaker when away from your ear** and **Image and screen descriptions**. The **Access Tech Screen Reader menu** and **Reading controls** settings screens aren't shown either.
-- Pause Access Tech Screen Reader isn't available, and **Resume Access Tech Screen Reader** isn't shown. See [](#pause).
-- The first item in **Help & feedback** opens the TV tutorial where the TV has one. Otherwise it is named **Help**.
+- Settings for features that need a touch screen or a phone aren't shown, such as **Gestures**, **Gesture trainer**, **Direct touch**, **Status readout**, **Custom recent apps view**, **Custom notification panel**, **Switch to speaker away from ear** and **Image and screen descriptions**. The **Screen reader menu** and **Reading controls** settings screens aren't shown either.
+- Pause Access Tech Screen Reader isn't available, and **Resume automatically** isn't shown. See [](#pause).
+- The first item in **Help and feedback** opens the TV tutorial where the TV has one. Otherwise it is named **Help**.
 - TVs often don't show notifications, so the update notification may not appear. To update, go to **Updates and installation** > **Check for updates**. See [](#updates-check).

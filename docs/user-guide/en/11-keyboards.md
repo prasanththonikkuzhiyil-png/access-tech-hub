@@ -219,7 +219,7 @@ Keys are named in the language of Access Tech Screen Reader, such as Space, Sear
 - While arrow key navigation is on, the arrow keys are said with their arrow key navigation commands.
 - A key held down is said once.
 
-To turn keyboard practice on, select **Keyboard shortcuts** > **Keyboard practice** or **Help & feedback** > **Keyboard practice**, or press the shortcut of **Turn keyboard practice on or off**: Access Tech Screen Reader key + K in the VoiceOver keymap, Access Tech Screen Reader key + 1 in the NVDA and JAWS keymaps, Access Tech Screen Reader key + H in the Orca keymap, and Access Tech Screen Reader key + Shift + K in the keyboard phone keymaps. The Access Tech Screen Reader keymap has no default shortcut. Access Tech Screen Reader says "Keyboard practice on".
+To turn keyboard practice on, select **Keyboard shortcuts** > **Keyboard practice** or **Help and feedback** > **Keyboard practice**, or press the shortcut of **Turn keyboard practice on or off**: Access Tech Screen Reader key + K in the VoiceOver keymap, Access Tech Screen Reader key + 1 in the NVDA and JAWS keymaps, Access Tech Screen Reader key + H in the Orca keymap, and Access Tech Screen Reader key + Shift + K in the keyboard phone keymaps. The Access Tech Screen Reader keymap has no default shortcut. Access Tech Screen Reader says "Keyboard practice on".
 
 To turn it off, press the shortcut again, Back or Escape. Access Tech Screen Reader says "Keyboard practice off". Keyboard practice also turns off when Access Tech Screen Reader restarts or is suspended.
 

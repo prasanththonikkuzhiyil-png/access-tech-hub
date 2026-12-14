@@ -127,7 +127,7 @@ Some items appear only when they apply to the focused item or the screen:
 
 #### Circle menu {#commands-circle-menu}
 
-**Access Tech Screen Reader menu** > **Circle menu** shows the Access Tech Screen Reader menu as a circle. Each item is a slice of the screen around the middle of the circle. Slide your finger to an item and lift it to choose the item, or lift in the middle of the circle to close the menu. An item that opens more items shows them in a new circle at the same place. Off by default.
+**Screen reader menu** > **Circle menu** shows the Access Tech Screen Reader menu as a circle. Each item is a slice of the screen around the middle of the circle. Slide your finger to an item and lift it to choose the item, or lift in the middle of the circle to close the menu. An item that opens more items shows them in a new circle at the same place. Off by default.
 
 The middle of the circle is where the gesture that opened the menu ended; for a gesture with more than one finger, the point between the fingers. Near an edge of the screen, the circle moves only as far as needed to stay clear of the status bar, the navigation bar and the camera cutout. A menu opened with a keyboard, a braille display or a voice command, or on Android 12 and earlier, opens in the middle of the screen.
 
@@ -137,7 +137,7 @@ If you open the menu with a gesture that ends with your fingers on the screen, s
 
 The Access Tech Screen Reader menu is a list of commands and submenus. Any command can be in it.
 
-1. In Access Tech Screen Reader settings, choose **Access Tech Screen Reader menu**.
+1. In Access Tech Screen Reader settings, choose **Screen reader menu**.
 2. Choose **Add command**. The commands are listed by category. Categories are collapsed; double-tap a category to expand it. To find a command by name, type in the **Search** field at the top.
 3. Double-tap a command. Access Tech Screen Reader adds it at the end of the menu and announces "added". The command leaves the list, and focus stays in the category, or, among the commands that **Search** found, moves to the next one.
 

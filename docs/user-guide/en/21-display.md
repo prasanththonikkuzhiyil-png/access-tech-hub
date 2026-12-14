@@ -56,11 +56,11 @@ The **Brightness** reading control changes the system screen brightness, even wh
 
 Each step changes the brightness by 10 percent of the system brightness slider, and Access Tech Screen Reader says the new level, such as "Brightness 40 percent." Access Tech Screen Reader needs the **Modify system settings** permission to change the brightness, and opens the Android screen to allow it the first time. While adaptive brightness is on, Access Tech Screen Reader says "Turn off adaptive brightness to change brightness."
 
-### Use Access Tech Screen Reader as the wallpaper {#display-wallpaper}
+### Live wallpaper mode {#display-wallpaper}
 
 Some phones, such as Vivo phones, stop Access Tech Screen Reader in the background even when it is exempt from battery optimization. Android keeps the current wallpaper running, and restarts it if it stops. Access Tech Screen Reader has a live wallpaper that runs in Access Tech Screen Reader itself, so on these phones Access Tech Screen Reader keeps running while it is the wallpaper.
 
-1. Go to **Display** > **Use Access Tech Screen Reader as the wallpaper**.
+1. Go to **Display** > **Live wallpaper mode**.
 2. On the Android wallpaper screen that opens, set the wallpaper.
 
 While Access Tech Screen Reader is the wallpaper, the setting says "Access Tech Screen Reader is the wallpaper". The wallpaper is black. To show an image instead, go to **Display** > **Wallpaper image** and choose an image. Access Tech Screen Reader says "Wallpaper image set", or "Can't use this image".
@@ -69,7 +69,7 @@ These settings are on phones and tablets only.
 
 ### The Access Tech Screen Reader overview {#display-overview}
 
-The Access Tech Screen Reader overview lists the recent apps in a column or grid that Access Tech Screen Reader reads in order. It opens in place of the system overview when you turn on **Overview** > **Use Access Tech Screen Reader's overview**. The setting is off by default.
+The Access Tech Screen Reader overview lists the recent apps in a column or grid that Access Tech Screen Reader reads in order. It opens in place of the system overview when you turn on **Overview** > **Custom recent apps view**. The setting is off by default.
 
 With Shizuku or root, the Access Tech Screen Reader overview lists the recent apps of the system. See [](#updates). Without them, it lists the last 20 apps that came to the front since Access Tech Screen Reader started, and opens the app you choose. Apps that have no icon on the home screen aren't in this list, and an app in the work profile opens in the personal profile. Access Tech Screen Reader keeps the list on the device, in memory only, and clears it when you turn off Access Tech Screen Reader. While there are fewer than two apps in the list, the system overview opens, and Access Tech Screen Reader says "Shizuku not running" or "Shizuku doesn't allow Access Tech Screen Reader". On the lock screen, the system overview opens.
 
@@ -82,7 +82,7 @@ These settings aren't on TVs.
 
 #### Use the overview {#display-overview-use}
 
-With **Use Access Tech Screen Reader's overview** on, the **Overview** command, in **System actions**, opens the Access Tech Screen Reader overview instead of the system overview. The Access Tech Screen Reader overview also opens over the system overview when you open the system overview with the navigation gesture or the Recents button.
+With **Custom recent apps view** on, the **Overview** command, in **System actions**, opens the Access Tech Screen Reader overview instead of the system overview. The Access Tech Screen Reader overview also opens over the system overview when you open the system overview with the navigation gesture or the Recents button.
 
 In the overview:
 
@@ -94,7 +94,7 @@ In the overview:
 
 **Close**, **Split screen**, the Delete key and **Close all** need Shizuku or root.
 
-Run the **Overview** command again while the overview is open to switch to the previous app. The **System overview** command opens the system overview even when **Use Access Tech Screen Reader's overview** is on.
+Run the **Overview** command again while the overview is open to switch to the previous app. The **System overview** command opens the system overview even when **Custom recent apps view** is on.
 
 #### Switch between recent apps {#display-switch-apps}
 
@@ -110,7 +110,7 @@ Without Shizuku or root, the commands use the list of apps described in [](#disp
 
 **Previous app** was named **Older app** in some versions, and **Next app** was named **Newer app**. Gestures, keyboard shortcuts and voice commands that use these names still work.
 
-With **Use Access Tech Screen Reader's overview** on and Shizuku running, Alt+Tab on a physical keyboard switches apps without opening a window:
+With **Custom recent apps view** on and Shizuku running, Alt+Tab on a physical keyboard switches apps without opening a window:
 
 1. Hold Alt and press Tab. Access Tech Screen Reader says the name of the app before the current one.
 2. Press Tab again to move to older apps, or Shift+Tab to move back.
@@ -128,7 +128,7 @@ While split screen is shown, the Access Tech Screen Reader menu has a **Split sc
 
 ### The Access Tech Screen Reader quick settings panel {#display-quick-settings}
 
-The Access Tech Screen Reader quick settings panel is a grid of switches, sliders and buttons that you choose and arrange. It opens in place of the system quick settings when you turn on **Quick settings** > **Use Access Tech Screen Reader's quick settings**. The setting is off by default.
+The Access Tech Screen Reader quick settings panel is a grid of switches, sliders and buttons that you choose and arrange. It opens in place of the system quick settings when you turn on **Quick settings** > **Custom quick settings**. The setting is off by default.
 
 #### Use the quick settings panel {#display-quick-settings-use}
 
@@ -143,7 +143,7 @@ In the panel:
 - **Edit** opens the screen that chooses the items. See [](#display-quick-settings-edit).
 - **System quick settings** opens the system quick settings.
 
-The **System quick settings** command opens the system quick settings even when **Use Access Tech Screen Reader's quick settings** is on.
+The **System quick settings** command opens the system quick settings even when **Custom quick settings** is on.
 
 Android lets only the system and the shell change some settings. With Shizuku running, Access Tech Screen Reader turns Wi-Fi, Bluetooth, mobile data, the hotspot, airplane mode, location, NFC, battery saver, dark theme, data saver, and microphone and camera access on and off itself, and gives itself the permissions it needs for the other controls. Without Shizuku, these switches open the Android settings for them. See [](#updates).
 

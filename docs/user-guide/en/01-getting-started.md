@@ -67,7 +67,7 @@ To change the layout later, go to **Gestures** > **Gesture layout**. See [](#ges
 
 #### The Access Tech Screen Reader tutorial {#getting-started-tutorial}
 
-The Access Tech Screen Reader tutorial teaches the basic gestures with lessons that you practice on the screen. It opens the first time Access Tech Screen Reader is turned on. To open it later, go to **Help & feedback** > **Access Tech Screen Reader tutorial**, or use the **Open tutorial** command.
+The Access Tech Screen Reader tutorial teaches the basic gestures with lessons that you practice on the screen. It opens the first time Access Tech Screen Reader is turned on. To open it later, go to **Help and feedback** > **Tutorial**, or use the **Open tutorial** command.
 
 The tutorial has 16 lessons in five chapters:
 
@@ -85,7 +85,7 @@ In a lesson, gestures that would leave the tutorial, such as Back, Home, recent 
 
 The tutorial opens by itself only the first time Access Tech Screen Reader starts. Opened again, it starts at the lesson you were on, or at the next lesson if that one is done.
 
-In **Gesture practice**, each gesture says its name and the command assigned to it, without running the command. Moving to the next and previous item and activating still work, so that you can reach **End practice**. To open this lesson directly, use **Help & feedback** > **Practice gestures**, or **Practice gestures** at the top of the **Gestures** screen.
+In **Gesture practice**, each gesture says its name and the command assigned to it, without running the command. Moving to the next and previous item and activating still work, so that you can reach **End practice**. To open this lesson directly, use **Help and feedback** > **Practice gestures**, or **Practice gestures** at the top of the **Gestures** screen.
 
 Note: The tutorial only takes gestures that Access Tech Screen Reader recognizes. If **Handle gestures in Access Tech Screen Reader** is off in **Developer settings**, Android recognizes the gestures, and the navigation gestures of Android can leave the tutorial. The lessons on sliders and actions need **Reading controls** > **Change reading control automatically**, which is on by default.
 
@@ -97,7 +97,7 @@ Watches and TVs have tutorials of their own. See [](#devices).
 
 #### New features pages {#getting-started-new-features}
 
-After an update that adds features, Access Tech Screen Reader opens pages that describe them the next time it starts. To read them again, choose **New features in Access Tech Screen Reader** at the top of the main Access Tech Screen Reader settings screen.
+After an update that adds features, Access Tech Screen Reader opens pages that describe them the next time it starts. To read them again, choose **Help and feedback** > **New features**.
 
 ### Basic gestures {#getting-started-basics}
 
@@ -126,7 +126,7 @@ To open the Access Tech Screen Reader settings, do one of the following:
 - Choose **Access Tech Screen Reader settings** in the Access Tech Screen Reader menu.
 - In the Android settings, go to **Accessibility** > **Access Tech Screen Reader** > **Settings**.
 
-The main settings screen has thirteen rows, in this order: **Speech and audio**, **Reading and verbosity**, **Navigation and gestures**, **Menus and controls**, **Keyboards and hardware keys**, **Notifications and display**, **AI descriptions and translation**, **Braille**, **Automation and profiles**, **System backup and updates**, **Android accessibility settings**, **Help and feedback** and **About**. Each of them opens a screen of its own settings, except **Braille**, which opens the braille settings directly, and **About**, which opens the version of Access Tech Screen Reader, its version history, its privacy policy and its licences. Some settings are not shown on watches and TVs, or on devices that lack the hardware a feature needs.
+The main settings screen has thirteen rows, in this order: **Speech and audio**, **Reading and verbosity**, **Navigation and gestures**, **Menus and controls**, **Keyboards and hardware keys**, **Notifications and display**, **AI descriptions and translation**, **Braille**, **Automation and profiles**, **System backup and updates**, **Accessibility settings**, **Help and feedback** and **About**. Each of them opens a screen of its own settings, except **Braille**, which opens the braille settings directly, and **About**, which opens the version of Access Tech Screen Reader, its version history, its privacy policy and its licences. Some settings are not shown on watches and TVs, or on devices that lack the hardware a feature needs.
 
 **Accessibility settings**, the row before **Help and feedback**, opens **Accessibility** in the Android settings. Back returns to the Access Tech Screen Reader settings.
 
@@ -145,7 +145,7 @@ A result has every word you typed in its title or description, also inside a wor
 
 ### The user guide {#getting-started-user-guide}
 
-This guide opens from **Help & feedback** > **User guide** in the Access Tech Screen Reader settings. It starts with a table of contents, and links in the text go to the sections they name. The guide is in English, like the rest of Access Tech Screen Reader.
+This guide opens from **Help and feedback** > **User guide** in the Access Tech Screen Reader settings. It starts with a table of contents, and links in the text go to the sections they name. The guide is in English, like the rest of Access Tech Screen Reader.
 
 Most Access Tech Screen Reader settings screens have **Help** in the app bar, after the screen title. **Help** opens the section of this guide about that screen. Links in the section to other sections open those sections, and **Back to contents** opens the whole guide.
 

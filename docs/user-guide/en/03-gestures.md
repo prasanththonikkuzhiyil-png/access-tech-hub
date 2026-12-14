@@ -386,7 +386,7 @@ The shortcut is added to the list, where you can rename or delete it. See [](#co
 
 ### Gesture trainer {#gestures-trainer}
 
-**Gestures** > **Gesture trainer** and **Help & feedback** > **Gesture trainer** measure gestures against the limits Access Tech Screen Reader uses with your settings. It needs Android 13 or later, and isn't on watches or TVs.
+**Gestures** > **Gesture trainer** and **Help and feedback** > **Gesture trainer** measure gestures against the limits Access Tech Screen Reader uses with your settings. It needs Android 13 or later, and isn't on watches or TVs.
 
 1. Choose a group, such as **One finger**, **Edge menus** or **Back tap**.
 2. Read the description of the gesture, and choose **Start**.

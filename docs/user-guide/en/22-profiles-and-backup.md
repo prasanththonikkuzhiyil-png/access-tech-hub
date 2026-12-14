@@ -1,6 +1,6 @@
 ## Settings profiles and backups {#profiles}
 
-A settings profile is a named set of settings that Access Tech Screen Reader uses in place of your settings while the profile is in use, everywhere or only in some apps and situations. **Back up and restore** saves all Access Tech Screen Reader settings to a file and restores them from one. Item files hold single kinds of items, such as macros or gesture profiles, to share them or move them to another phone.
+A settings profile is a named set of settings that Access Tech Screen Reader uses in place of your settings while the profile is in use, everywhere or only in some apps and situations. **Backup and restore** saves all Access Tech Screen Reader settings to a file and restores them from one. Item files hold single kinds of items, such as macros or gesture profiles, to share them or move them to another phone.
 
 For gesture profiles, which change only gestures, see [](#gestures). For voice profiles, see [](#speech).
 
@@ -87,13 +87,13 @@ The screen of a profile also has:
 - **Export to file**: saves the profile to an item file. See [](#profiles-item-files).
 - **Delete**: deletes the profile, after you confirm.
 
-### Back up and restore settings {#profiles-backup}
+### Backup and restore settings {#profiles-backup}
 
-**Back up and restore** saves all Access Tech Screen Reader settings and your own content to a file and replaces them with those in a file, such as to set up another phone the same way. These settings aren't on watches.
+**Backup and restore** saves all Access Tech Screen Reader settings and your own content to a file and replaces them with those in a file, such as to set up another phone the same way. These settings aren't on watches.
 
 #### Export settings {#profiles-export}
 
-1. Go to **Back up and restore** > **Export settings**.
+1. Go to **Backup and restore** > **Export settings**.
 2. Choose where to save the file. The suggested name is `sandfly-settings.zip`.
 
 Access Tech Screen Reader says "Settings exported. API keys are not included".
@@ -115,7 +115,7 @@ It leaves out:
 
 #### Import settings {#profiles-import}
 
-1. Go to **Back up and restore** > **Import settings**.
+1. Go to **Backup and restore** > **Import settings**.
 2. Choose the settings file.
 
 The settings in the file replace your settings, and Access Tech Screen Reader says "Settings imported". Settings that the file doesn't hold, and the API keys on this phone, stay as they are. The settings profiles in use are applied again over the imported settings.
@@ -188,6 +188,6 @@ Items installed from the directory, and items you uploaded, show their version i
 
 #### Write an item file {#profiles-item-reference}
 
-**Back up and restore** > **Export file format reference** saves a document, `sandfly-file-format.md`, that describes item files, followed by the gestures, commands and settings of this phone, with the value each setting has now. To have an AI chat write items for you, give it this file with a description of the items, save the reply as a file, and import it with **Import from file**.
+**Backup and restore** > **Export file format reference** saves a document, `sandfly-file-format.md`, that describes item files, followed by the gestures, commands and settings of this phone, with the value each setting has now. To have an AI chat write items for you, give it this file with a description of the items, save the reply as a file, and import it with **Import from file**.
 
 The format is described in [](#api-item-files).

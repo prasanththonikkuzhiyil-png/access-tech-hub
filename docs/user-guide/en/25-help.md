@@ -1,29 +1,34 @@
 ## Help and feedback {#help}
 
-**Help & feedback** in the Access Tech Screen Reader settings has:
+**Help and feedback** in the Access Tech Screen Reader settings has:
 
-- **User guide**: this guide. See [](#getting-started-user-guide).
-- **Access Tech Screen Reader tutorial**: the interactive tutorial. See [](#help-tutorial).
+- **Tutorial**: the interactive tutorial. See [](#help-tutorial).
+- **Welcome screen**: the welcome screen of a fresh install, shown again. Not shown where the build has no such screen.
 - **Practice gestures**: the gesture practice lesson of the tutorial. See [](#help-tutorial).
-- **Keyboard practice**: turns on keyboard practice. Access Tech Screen Reader says each key pressed and its command, and runs nothing. Available while Access Tech Screen Reader is on; not shown on watches. See [](#keyboards-practice).
 - **Gesture trainer**: exercises that measure gestures against the limits Access Tech Screen Reader uses. Not shown on watches and TVs. See [](#gestures-trainer).
+- **Keyboard practice**: turns on keyboard practice. Access Tech Screen Reader says each key pressed and its command, and runs nothing. Available while Access Tech Screen Reader is on; not shown on watches. See [](#keyboards-practice).
+- **User guide**: this guide. See [](#getting-started-user-guide).
+- **New features**: the pages that describe what an update changed, which also open by themselves after an update.
+- **Contact**: **Call, WhatsApp, or Telegram**.
+- **Community**: **Social media and groups**.
+- **Share your feedback**: a survey about Access Tech Screen Reader, shown when one is available.
 - **Send feedback**: problem reports and suggestions to the Access Tech Screen Reader developer, which your email app sends. See [](#help-feedback).
 
-**About**, the last row of the main settings screen, has the version of Access Tech Screen Reader and **Copy version details**, then **Version history**: the release notes of every Access Tech Screen Reader release. See [](#help-version-history). It also has the **Privacy policy** and **Licences and credits**: the licence of Access Tech Screen Reader, the projects it was built from, and the libraries it ships with. See [](#help-licences).
+**About**, the last row of the main settings screen, opens a screen of its own. It has **Version**, then **Copy version details**, then **Version history**: the release notes of every Access Tech Screen Reader release. See [](#help-version-history). After them are **Licenses and credits**: the licence of Access Tech Screen Reader, the projects it was built from, and the libraries it ships with, and the **Privacy policy**. See [](#help-licences).
 
 The settings for developers and for finding problems are in **Developer settings**. See [](#help-developer).
 
 ### Tutorial and gesture practice {#help-tutorial}
 
-**Help & feedback** > **Access Tech Screen Reader tutorial** opens the Access Tech Screen Reader tutorial at the lesson you were on. On a device with a touch screen and a physical keyboard, it first offers **Touch tutorial** and **Keyboard tutorial**. For the lessons and how the tutorial works, see [](#getting-started-tutorial).
+**Help and feedback** > **Tutorial** opens the Access Tech Screen Reader tutorial at the lesson you were on. On a device with a touch screen and a physical keyboard, it first offers **Touch tutorial** and **Keyboard tutorial**. For the lessons and how the tutorial works, see [](#getting-started-tutorial).
 
-**Help & feedback** > **Practice gestures** opens **Gesture practice**, where each gesture says its name and the command assigned to it without running the command. To leave it, move to **End practice** and activate it.
+**Help and feedback** > **Practice gestures** opens **Gesture practice**, where each gesture says its name and the command assigned to it without running the command. To leave it, move to **End practice** and activate it.
 
 The **Open tutorial** and **Practice gestures** commands open the same lessons. **Practice gestures** isn't shown on watches and TVs, which have tutorials of their own. On a TV without a tutorial, **Access Tech Screen Reader tutorial** is named **Help**. See [](#devices).
 
 ### Send feedback {#help-feedback}
 
-**Send feedback** sends a problem report or a suggestion to the Access Tech Screen Reader developer, without an account. The report goes as an email from your own email app, so it leaves your phone only when you send that email, and the developer replies to the address that you send it from. To open it, go to **Help & feedback** > **Send feedback**, or choose **Send feedback** in the Access Tech Screen Reader menu.
+**Send feedback** sends a problem report or a suggestion to the Access Tech Screen Reader developer, without an account. The report goes as an email from your own email app, so it leaves your phone only when you send that email, and the developer replies to the address that you send it from. To open it, go to **Help and feedback** > **Send feedback**, or choose **Send feedback** in the Access Tech Screen Reader menu.
 
 The **Send feedback** screen has:
 
@@ -32,7 +37,7 @@ The **Send feedback** screen has:
 
 #### Send a report {#help-feedback-send}
 
-1. Go to **Help & feedback** > **Send feedback**.
+1. Go to **Help and feedback** > **Send feedback**.
 2. Choose **New feedback**.
 3. Fill in the form:
    - **Type of feedback**: **Incorrect behavior**, **Crash**, **Slow or unresponsive**, or **Suggestion**. The default is **Incorrect behavior**.
@@ -77,9 +82,9 @@ The **Report AI response** command opens a new report with the last text that an
 
 **Version history** opens the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) in the browser. It has the release notes of each release. **Privacy policy** opens the Access Tech Screen Reader privacy policy in the app, so that it is read with no connection. The dialog has **Open in browser** for the published policy at https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md, and on a watch without a browser Access Tech Screen Reader shows that address instead.
 
-### Licences and credits {#help-licences}
+### Licenses and credits {#help-licences}
 
-**Help & feedback** > **Licences and credits** has:
+**About** > **Licenses and credits** has:
 
 - **Apache License 2.0**: the licence of Access Tech Screen Reader and of the projects it was built from.
 - **Attribution**: SandFly, Backtalk and TalkBack, with the copyright of each and the address of each project.
@@ -92,15 +97,15 @@ Choose one to read its text. Each opens in a dialog that Access Tech Screen Read
 **Developer settings** has settings for finding problems and for development. Some of them write the content of the screen to the system log, which other apps with log access can read. Leave them off unless you need them.
 
 - **Version code**: the version of Access Tech Screen Reader and its version code. On Android 11 and earlier, the version is shown under the title of the screen instead.
-- **Diagnosis mode**: off by default. A four-finger tap writes the screen contents to the system log. While the mode is on, **Display speech output**, **Echo recognized speech**, **Enable node tree debugging** and **Enable debug log overlay** work as if they are on, and they and **Log output level** can't be changed. Access Tech Screen Reader shows a confirmation dialog.
+- **Diagnosis mode**: off by default. A four-finger tap writes the screen contents to the system log. While the mode is on, **Display speech output**, **Echo recognized speech**, **Node tree debugging** and **Debug log overlay** work as if they are on, and they and **Log output level** can't be changed. Access Tech Screen Reader shows a confirmation dialog.
 - **Display speech output**: off by default. Shows the text that Access Tech Screen Reader speaks on the screen.
 - **Handle gestures in Access Tech Screen Reader**: on by default. Access Tech Screen Reader recognizes gestures itself instead of leaving it to Android. Many Access Tech Screen Reader gesture features need it. Turn Access Tech Screen Reader off and on again after you change it. Not shown on TVs.
 - **Ignore on-device AI memory limits**: off by default. Lists every on-device AI model, also models that need more memory than the device has, and loads a model without checking for free memory. See [](#descriptions).
 - **Echo recognized speech**: off by default. Access Tech Screen Reader speaks the text that it recognized from a voice command. See [](#voice-commands).
-- **Enable performance statistics**: off by default. Access Tech Screen Reader collects timing statistics, which the **Print performance statistics** command writes to the system log. Uses more memory and power. Access Tech Screen Reader shows a confirmation dialog.
+- **Performance stats**: off by default. Access Tech Screen Reader collects timing statistics, which the **Print performance statistics** command writes to the system log. Uses more memory and power. Access Tech Screen Reader shows a confirmation dialog.
 - **Explore by touch**: on by default. Turning it off makes Access Tech Screen Reader stop reading items you touch and stop handling gestures. Access Tech Screen Reader shows a confirmation dialog. Not shown on TVs.
-- **Enable node tree debugging**: off by default. The **Print node tree** command writes the tree of items on the screen to the system log. When you turn it on, a dialog offers to assign **Print node tree** to a four-finger triple-tap. On a TV, the search button of the remote prints the tree.
-- **Enable debug log overlay**: off by default. Shows the log of Access Tech Screen Reader on the screen.
+- **Node tree debugging**: off by default. The **Print node tree** command writes the tree of items on the screen to the system log. When you turn it on, a dialog offers to assign **Print node tree** to a four-finger triple-tap. On a TV, the search button of the remote prints the tree.
+- **Debug log overlay**: off by default. Shows the log of Access Tech Screen Reader on the screen.
 - **Log output level**: how much Access Tech Screen Reader writes to the system log, from **NONE** to **VERBOSE**. The default is **ERROR**. Verbose logging, which can put personal information in the log, needs confirmation.
 - **Filter accessibility event logging**: the types of accessibility events that Access Tech Screen Reader writes to the system log.
 

@@ -178,7 +178,7 @@ On some phones, after a touch with several fingers, Android can stop touch explo
 **Touch** > **Fix stuck touch exploration**, on by default, detects this from exploring touches that find no item. To fix it, Access Tech Screen Reader needs the DUMP permission:
 
 - With Shizuku running, Access Tech Screen Reader grants the permission when it starts, and when you turn the setting on; the first time, Shizuku shows a request to allow Access Tech Screen Reader. See [](#updates).
-- Without Shizuku, grant it once with adb. While the permission is missing, the setting shows the command, and its **Copy command** action copies it:
+- Without Shizuku, grant it once with adb. While the permission is missing, opening the setting shows the setup dialog, which lists the commands, each with a **Copy** button, and the **Copy command** action of the setting copies its own:
 
 ```
 adb shell pm grant com.accesstechhub.screenreader android.permission.DUMP
