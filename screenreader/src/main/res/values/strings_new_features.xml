@@ -120,9 +120,13 @@
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
     <string name="new_features_0_8_0_cyrillic">Text recognition reads Russian, Ukrainian and other languages written in Cyrillic, with a model that you download. Go to Settings, Image and screen descriptions, Cyrillic text recognition.</string>
     <!-- Page title of this build's update notes, the page the New features row in Help and feedback opens. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_21_title">What changed in this update</string>
-    <!-- Heading of the update note about the settings sections. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_21_sections_heading">Settings sections</string>
-    <!-- Update note about the settings sections being headings. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_21_sections">Every section of a settings screen is a heading now, so a screen reader can jump from one section to the next instead of swiping through every row in between. On a phone whose screen reader has no headings, nothing changes.</string>
+    <string name="new_features_1_22_title">What changed in this update</string>
+    <!-- Heading of the update note about the language of the app. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_22_language_heading">English only</string>
+    <!-- Update note about the language of the app. "Access Tech Screen Reader" is the app's name. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_22_language">Access Tech Screen Reader is in English now, whatever language the phone is set to. The other languages are no longer in the app, which makes it smaller. The user guide is in English too.</string>
+    <!-- Heading of the update note about the tutorial's text. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_22_tutorial_heading">Tutorial text</string>
+    <!-- Update note about the tutorial's text. "Pausing speech" is the name of a tutorial lesson. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_22_tutorial">The text that the Pausing speech lesson reads aloud describes what Access Tech Screen Reader does, instead of sandflies.</string>
 </resources>

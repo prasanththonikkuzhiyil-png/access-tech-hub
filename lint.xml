@@ -108,9 +108,11 @@
         <ignore regexp="search_clear" />
         <ignore regexp="search_cleared" />
         <!-- The update notes of a build are new, so their text is untranslated. -->
-        <ignore regexp="new_features_1_21_title" />
-        <ignore regexp="new_features_1_21_sections_heading" />
-        <ignore regexp="new_features_1_21_sections" />
+        <ignore regexp="new_features_1_22_title" />
+        <ignore regexp="new_features_1_22_language_heading" />
+        <ignore regexp="new_features_1_22_language" />
+        <ignore regexp="new_features_1_22_tutorial_heading" />
+        <ignore regexp="new_features_1_22_tutorial" />
         <!-- The welcome screen is new, so its text is untranslated. -->
         <ignore regexp="welcome_headline" />
         <ignore regexp="welcome_subtitle" />
