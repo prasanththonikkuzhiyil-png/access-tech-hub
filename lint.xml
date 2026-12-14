@@ -107,8 +107,5 @@
         <ignore regexp="summary_pref_dev_builds" />
         <ignore regexp="search_clear" />
         <ignore regexp="search_cleared" />
-        <ignore regexp="title_pref_advanced" />
-        <ignore regexp="title_pref_record_problems" />
-        <ignore regexp="summary_pref_record_problems" />
     </issue>
 </lint>

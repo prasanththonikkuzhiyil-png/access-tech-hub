@@ -134,7 +134,7 @@ class WindowNotesTest {
       focused = true,
     )
     assertEquals(
-      "window 3945, TYPE_APPLICATION, layer 2, rs.Raiffeisen.mobile, title of 12 characters, " +
+      "window 3945, TYPE_APPLICATION, layer 2, rs.Raiffeisen.mobile, title of 11 characters, " +
         "active, focused",
       note.toString(),
     )

@@ -14,13 +14,6 @@
     <!-- Summary of the Development builds switch: what it offers, and what else it changes. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_dev_builds">Also offers test builds that are still being worked on. Automatic checks then run once an hour instead of once a day.</string>
 
-    <!-- Title of the section of Updates and installation for the settings that need care. [CHAR LIMIT=40] -->
-    <string name="title_pref_advanced">Advanced</string>
-    <!-- Title of the switch that keeps the last problems SandFly had, for a report. [CHAR LIMIT=40] -->
-    <string name="title_pref_record_problems">Record problems</string>
-    <!-- Summary of the Record problems switch: what it keeps, and how much. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_record_problems">Keeps the last 20 problems, so a report can include them</string>
-
     <!-- Title of the notification that says a new build is available. [CHAR LIMIT=NONE] -->
     <string name="update_notification_title">Access Tech Screen Reader update available</string>
     <!-- Text of the update notification when it has no list of changes. [CHAR LIMIT=NONE] -->
