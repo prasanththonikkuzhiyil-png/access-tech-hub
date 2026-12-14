@@ -21,6 +21,7 @@ import android.content.Context
 import io.github.aaron_gh.sandfly.screenreader.keyboard.KeyComboManager
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils
 import java.io.File
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -63,56 +64,40 @@ class UserGuideTest {
     assertTrue(html.contains("href=\"?section=contents\""))
   }
 
-  /** Under Indonesian locale, the guide loads docs/user-guide/id/ with Indonesian headings and lists. */
+  /** Only the English chapters and the appendix are packaged; the other languages stay in the repo. */
   @Test
-  @Config(sdk = [35], qualifiers = "in-rID")
-  fun buildsTheIndonesianGuideWithItsGeneratedLists() {
+  fun packagesOnlyTheEnglishGuide() {
     val context = RuntimeEnvironment.getApplication() as Context
-    FormFactorUtils.initialize(context)
-    val html = UserGuide.build(context, KeyComboManager.create(context))
-    val diag =
-      "locale=${context.resources.configuration.locales[0]} assets=${context.assets.list("user-guide")?.toList()} head=${html.take(250)}"
-    assertTrue(diag, html.contains("<html lang=\"id\""))
-    assertTrue(diag, html.contains("<title>Panduan Pengguna Access Tech Screen Reader</title>"))
-    assertTrue(diag, html.contains("<h2 id=\"getting-started\">1 "))
-    assertTrue(diag, html.contains("<h2 id=\"appendix-gestures\">Lampiran A:"))
-    assertTrue(diag, html.contains("<h3 id=\"appendix-gestures-sandfly\">A.1 "))
-    assertTrue(diag, html.contains("<p class=\"note\">Catatan:"))
-    assertTrue(Regex("<td>[^<]+</td><td>[^<]+</td>").findAll(html).count() > 200)
+    assertEquals(setOf("api", "en"), context.assets.list("user-guide")!!.toSet())
   }
 
-  /** Under Dutch locale, the guide loads docs/user-guide/nl/ with Dutch headings and lists. */
+  /**
+   * The guide is English only, so a phone whose language had a guide of its own gets the English
+   * one. These three languages used to have their chapters packaged.
+   */
+  @Test
+  @Config(sdk = [35], qualifiers = "in-rID")
+  fun buildsTheEnglishGuideOnAnIndonesianPhone() = assertTheEnglishGuide()
+
   @Test
   @Config(sdk = [35], qualifiers = "nl-rNL")
-  fun buildsTheDutchGuideWithItsGeneratedLists() {
-    val context = RuntimeEnvironment.getApplication() as Context
-    FormFactorUtils.initialize(context)
-    val html = UserGuide.build(context, KeyComboManager.create(context))
-    val diag =
-      "locale=${context.resources.configuration.locales[0]} assets=${context.assets.list("user-guide")?.toList()} head=${html.take(250)}"
-    assertTrue(diag, html.contains("<html lang=\"nl\""))
-    assertTrue(diag, html.contains("<title>Access Tech Screen Reader-gebruikershandleiding</title>"))
-    assertTrue(diag, html.contains("<h2 id=\"getting-started\">1 "))
-    assertTrue(diag, html.contains("<h2 id=\"appendix-gestures\">Bijlage A:"))
-    assertTrue(diag, html.contains("<h3 id=\"appendix-gestures-sandfly\">A.1 "))
-    assertTrue(diag, html.contains("<p class=\"note\">Opmerking:"))
-    assertTrue(Regex("<td>[^<]+</td><td>[^<]+</td>").findAll(html).count() > 200)
-  }
+  fun buildsTheEnglishGuideOnADutchPhone() = assertTheEnglishGuide()
 
   @Test
   @Config(sdk = [35], qualifiers = "pl-rPL")
-  fun buildsThePolishGuideWithItsGeneratedListsAndTranslatedReferences() {
+  fun buildsTheEnglishGuideOnAPolishPhone() = assertTheEnglishGuide()
+
+  /** The English chapters, whatever language the phone is set to, and none of the translated ones. */
+  private fun assertTheEnglishGuide() {
     val context = RuntimeEnvironment.getApplication() as Context
     FormFactorUtils.initialize(context)
     val html = UserGuide.build(context, KeyComboManager.create(context))
-    assertTrue(html.contains("<html lang=\"pl\""))
-    assertTrue(html.contains("<title>Podręcznik użytkownika Access Tech Screen Reader</title>"))
-    assertTrue(html.contains("<h2 id=\"getting-started\">1 Pierwsze kroki</h2>"))
-    assertTrue(html.contains("<h3 id=\"appendix-gestures-sandfly\">A.1 "))
-    assertTrue(html.contains("<h3 id=\"appendix-keyboard-shortcuts-sandfly\">B.1 "))
-    assertTrue(html.contains("<h3 id=\"scripting-rules\">D.5 Reguły</h3>"))
-    assertTrue(html.contains("href=\"#item-files-macros\""))
-    assertTrue(html.contains("<p class=\"note\">Uwaga:"))
-    assertTrue(Regex("<td>[^<]+</td><td>[^<]+</td>").findAll(html).count() > 200)
+    val diag =
+      "locale=${context.resources.configuration.locales[0]} assets=${context.assets.list("user-guide")?.toList()} head=${html.take(250)}"
+    assertTrue(diag, html.contains("<html lang=\"en\""))
+    assertTrue(diag, html.contains("<h2 id=\"getting-started\">1 Get started</h2>"))
+    assertFalse(diag, html.contains("Pierwsze kroki"))
+    assertFalse(diag, html.contains("Aan de slag"))
+    assertFalse(diag, html.contains("Memulai"))
   }
 }
