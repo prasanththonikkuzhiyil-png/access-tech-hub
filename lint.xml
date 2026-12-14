@@ -105,5 +105,7 @@
         <ignore regexp="help_link_unavailable" />
         <!-- The Development builds summary is new, so it is untranslated. -->
         <ignore regexp="summary_pref_dev_builds" />
+        <ignore regexp="search_clear" />
+        <ignore regexp="search_cleared" />
     </issue>
 </lint>

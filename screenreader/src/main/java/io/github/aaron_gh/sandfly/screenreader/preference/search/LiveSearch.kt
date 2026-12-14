@@ -21,6 +21,8 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.text.InputType
+import android.util.TypedValue
+import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
 import android.view.ViewTreeObserver
@@ -32,6 +34,7 @@ import android.widget.FrameLayout
 import android.widget.LinearLayout
 import androidx.annotation.PluralsRes
 import androidx.annotation.VisibleForTesting
+import androidx.appcompat.widget.AppCompatImageButton
 import androidx.core.widget.doAfterTextChanged
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
@@ -57,6 +60,11 @@ import io.github.aaron_gh.sandfly.utils.widget.KeyboardSafeEditText
  *
  * The field takes input focus only once it is clicked, so that a screen opened out of touch mode
  * doesn't give it input focus.
+ *
+ * The field is at least [MINIMUM_TOUCH_TARGET_DP] dp tall, and the Clear button beside it, which
+ * empties the field, gives the field input focus again and says [R.string.search_cleared] once. The
+ * button is hidden while the field is empty, without giving up its place, so that the field keeps
+ * its width while it is typed in.
  *
  * Choosing a result runs [Result.open], or opens [Result.fragment]. When the screen resumes, or its
  * window gets focus back after a dialog, the results are found again: rows still found are updated
@@ -118,6 +126,7 @@ class LiveSearch(
   private var chosenIndex = -1
 
   private var field: EditText? = null
+  private var clearButton: AppCompatImageButton? = null
   private var screenList: View? = null
   private var resultsList: RecyclerView? = null
 
@@ -171,6 +180,7 @@ class LiveSearch(
     val context = fragment.requireContext()
     val padding = (16 * context.resources.displayMetrics.density).toInt()
     val edit = createField(context)
+    val clear = createClearButton(context, edit)
     val frame = FrameLayout(context)
     frame.addView(
       screenView,
@@ -188,16 +198,28 @@ class LiveSearch(
       FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT),
     )
     field = edit
+    clearButton = clear
     screenList = screenView
     resultsList = list
     // The results of a search made before the view was made again, such as on return from a
     // screen that a result opened, are kept.
     show(announce = false, force = true)
-    // Outside the lists, so that it stays at the top while they scroll.
+    // Outside the lists, so that the field and its Clear button stay at the top while they scroll.
     return LinearLayout(context).apply {
       orientation = LinearLayout.VERTICAL
       addView(
-        edit,
+        LinearLayout(context).apply {
+          orientation = LinearLayout.HORIZONTAL
+          gravity = Gravity.CENTER_VERTICAL
+          addView(edit, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+          addView(
+            clear,
+            LinearLayout.LayoutParams(
+              ViewGroup.LayoutParams.WRAP_CONTENT,
+              ViewGroup.LayoutParams.WRAP_CONTENT,
+            ),
+          )
+        },
         LinearLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
             ViewGroup.LayoutParams.WRAP_CONTENT,
@@ -211,6 +233,9 @@ class LiveSearch(
   private fun createField(context: Context): EditText =
     KeyboardSafeEditText(context).apply {
       hint = this@LiveSearch.hint
+      // The smallest touch target Android recommends, with the text in the middle of it.
+      minHeight = dp(context, MINIMUM_TOUCH_TARGET_DP)
+      gravity = Gravity.CENTER_VERTICAL or Gravity.START
       inputType = InputType.TYPE_CLASS_TEXT
       imeOptions = EditorInfo.IME_ACTION_SEARCH
       isSingleLine = true
@@ -237,6 +262,8 @@ class LiveSearch(
           text?.let { BaseInputConnection.getComposingSpanEnd(it) } ?: -1,
         )
         query = changed
+        // Hidden rather than gone: the field keeps its width while it is typed in.
+        clearButton?.visibility = if (changed.isEmpty()) View.INVISIBLE else View.VISIBLE
         handler.removeCallbacks(update)
         handler.postDelayed(update, UPDATE_DELAY_MS)
       }
@@ -267,6 +294,40 @@ class LiveSearch(
       )
     }
 
+  /**
+   * Returns the button that empties the field. It keeps its place in the row while the field is
+   * empty, so that the field doesn't change width as it is typed in, and it says what it does, so
+   * that it is found and named like any other button.
+   */
+  private fun createClearButton(context: Context, edit: EditText): AppCompatImageButton {
+    val padding = dp(context, CLEAR_BUTTON_PADDING_DP)
+    val background = TypedValue()
+    context.theme.resolveAttribute(
+      android.R.attr.selectableItemBackgroundBorderless,
+      background,
+      true,
+    )
+    return AppCompatImageButton(context).apply {
+      setImageResource(R.drawable.ic_clear)
+      contentDescription = context.getString(R.string.search_clear)
+      setBackgroundResource(background.resourceId)
+      setPadding(padding, padding, padding, padding)
+      minimumWidth = dp(context, MINIMUM_TOUCH_TARGET_DP)
+      minimumHeight = dp(context, MINIMUM_TOUCH_TARGET_DP)
+      visibility = View.INVISIBLE
+      setOnClickListener {
+        LogUtils.d(TAG, "Clear")
+        clear()
+        // Back in the field, so that typing can go on, and said once that it is empty.
+        takeInputFocus(edit)
+        PreferencesActivityUtils.announceText(context.getString(R.string.search_cleared), context)
+      }
+    }
+  }
+
+  private fun dp(context: Context, dp: Int): Int =
+    (dp * context.resources.displayMetrics.density).toInt()
+
   private fun takeInputFocus(edit: EditText) {
     if (!edit.isFocusable) {
       edit.isFocusable = true
@@ -289,6 +350,7 @@ class LiveSearch(
   fun destroyView() {
     handler.removeCallbacks(update)
     field = null
+    clearButton = null
     screenList = null
     resultsList = null
   }
@@ -432,6 +494,12 @@ class LiveSearch(
 
     /** How long after the last change to the field its results are listed. */
     const val UPDATE_DELAY_MS = 400L
+
+    /** The smallest touch target Android recommends, in dp, for the field and its Clear button. */
+    private const val MINIMUM_TOUCH_TARGET_DP = 48
+
+    /** Padding around the Clear button's icon, in dp, which makes it a touch target of its own. */
+    private const val CLEAR_BUTTON_PADDING_DP = 6
 
     /**
      * Returns the place in [ids] of the result [chosen], which was at [chosenIndex], or, when it is

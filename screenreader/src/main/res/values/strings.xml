@@ -3617,6 +3617,10 @@
         <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> result</item>
         <item quantity="other"><xliff:g id="count" example="12">%d</xliff:g> results</item>
     </plurals>
+    <!-- Description of the button beside the search field of a settings screen, which empties it. [CHAR_LIMIT=30] -->
+    <string name="search_clear">Clear</string>
+    <!-- Said once when the search field of a settings screen is emptied with its Clear button. [CHAR_LIMIT=30] -->
+    <string name="search_cleared">Cleared</string>
     <!-- Title of the screen and command listing the texts SandFly spoke lately, newest first. [CHAR_LIMIT=40] -->
     <string name="title_speech_history">Speech history</string>
     <!-- Shown in the speech history when it has no texts. [CHAR_LIMIT=NONE] -->
