@@ -126,7 +126,7 @@ To open the Access Tech Screen Reader settings, do one of the following:
 - Choose **Access Tech Screen Reader settings** in the Access Tech Screen Reader menu.
 - In the Android settings, go to **Accessibility** > **Access Tech Screen Reader** > **Settings**.
 
-The main settings screen has twelve folders, in this order: **Speech and audio**, **Reading and verbosity**, **Navigation and gestures**, **Menus and controls**, **Keyboards and hardware keys**, **Notifications and display**, **AI descriptions and translation**, **Braille**, **Automation and profiles**, **System backup and updates** and **Help and feedback**. Each of them opens a screen of its own settings, except **Braille**, which opens the braille settings directly. Some settings are not shown on watches and TVs, or on devices that lack the hardware a feature needs.
+The main settings screen has thirteen rows, in this order: **Speech and audio**, **Reading and verbosity**, **Navigation and gestures**, **Menus and controls**, **Keyboards and hardware keys**, **Notifications and display**, **AI descriptions and translation**, **Braille**, **Automation and profiles**, **System backup and updates**, **Android accessibility settings**, **Help and feedback** and **About**. Each of them opens a screen of its own settings, except **Braille**, which opens the braille settings directly, and **About**, which opens the version of Access Tech Screen Reader, its version history, its privacy policy and its licences. Some settings are not shown on watches and TVs, or on devices that lack the hardware a feature needs.
 
 **Accessibility settings**, the row before **Help and feedback**, opens **Accessibility** in the Android settings. Back returns to the Access Tech Screen Reader settings.
 

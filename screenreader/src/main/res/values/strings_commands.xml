@@ -137,6 +137,8 @@
     <string name="title_pref_backup">Backup and restore</string>
     <!-- Title of the settings screen for checking for SandFly updates and how SandFly appears installed. [CHAR LIMIT=40] -->
     <string name="title_pref_updates">Updates and installation</string>
+    <!-- Title of the group of settings on the Updates and installation screen that most people never change. [CHAR LIMIT=40] -->
+    <string name="title_pref_updates_advanced">Advanced</string>
     <!-- Title of the settings screen for how SandFly runs the commands that need Shizuku or root. "Shizuku" is an app's name. [CHAR LIMIT=40] -->
     <string name="title_pref_shizuku_root_screen">Shizuku and root</string>
     <!-- Switch: SandFly runs the commands that need Shizuku through su (Magisk, KernelSU, APatch) instead. [CHAR LIMIT=60] -->

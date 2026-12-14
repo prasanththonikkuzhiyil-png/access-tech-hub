@@ -120,13 +120,13 @@
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
     <string name="new_features_0_8_0_cyrillic">Text recognition reads Russian, Ukrainian and other languages written in Cyrillic, with a model that you download. Go to Settings, Image and screen descriptions, Cyrillic text recognition.</string>
     <!-- Page title of this build's update notes, the page the New features row in Help and feedback opens. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_22_title">What changed in this update</string>
-    <!-- Heading of the update note about the language of the app. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_22_language_heading">English only</string>
-    <!-- Update note about the language of the app. "Access Tech Screen Reader" is the app's name. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_22_language">Access Tech Screen Reader is in English now, whatever language the phone is set to. The other languages are no longer in the app, which makes it smaller. The user guide is in English too.</string>
-    <!-- Heading of the update note about the tutorial's text. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_22_tutorial_heading">Tutorial text</string>
-    <!-- Update note about the tutorial's text. "Pausing speech" is the name of a tutorial lesson. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_22_tutorial">The text that the Pausing speech lesson reads aloud describes what Access Tech Screen Reader does, instead of sandflies.</string>
+    <string name="new_features_1_23_title">What changed in this update</string>
+    <!-- Heading of the update note about the About row. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_23_about_heading">About</string>
+    <!-- Update note about the About row. "About" and "Help and feedback" are names of rows of the settings screen. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_23_about">About is the last row of the main settings screen now, and opens a screen of its own, with the version of Access Tech Screen Reader, the version history, the privacy policy and the licences. It used to open inside the settings screen instead of on a screen of its own.</string>
+    <!-- Heading of the update note about the Advanced section. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_23_advanced_heading">Advanced settings</string>
+    <!-- Update note about the Advanced section. "Updates and installation" and "Development builds" are names in Settings. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_23_advanced">On Settings, Updates and installation, Development builds and the Play installer are under an Advanced heading now, so that a screen reader can jump straight to them.</string>
 </resources>

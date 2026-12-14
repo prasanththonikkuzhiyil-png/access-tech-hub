@@ -8,9 +8,8 @@
 - **Keyboard practice**: turns on keyboard practice. Access Tech Screen Reader says each key pressed and its command, and runs nothing. Available while Access Tech Screen Reader is on; not shown on watches. See [](#keyboards-practice).
 - **Gesture trainer**: exercises that measure gestures against the limits Access Tech Screen Reader uses. Not shown on watches and TVs. See [](#gestures-trainer).
 - **Send feedback**: problem reports and suggestions to the Access Tech Screen Reader developer, which your email app sends. See [](#help-feedback).
-- **Version history**: the release notes of every Access Tech Screen Reader release. See [](#help-version-history).
-- **Privacy policy**: the Access Tech Screen Reader privacy policy. See [](#help-version-history).
-- **Licences and credits**: the licence of Access Tech Screen Reader, the projects it was built from, and the libraries it ships with. See [](#help-licences).
+
+**About**, the last row of the main settings screen, has the version of Access Tech Screen Reader and **Copy version details**, then **Version history**: the release notes of every Access Tech Screen Reader release. See [](#help-version-history). It also has the **Privacy policy** and **Licences and credits**: the licence of Access Tech Screen Reader, the projects it was built from, and the libraries it ships with. See [](#help-licences).
 
 The settings for developers and for finding problems are in **Developer settings**. See [](#help-developer).
 

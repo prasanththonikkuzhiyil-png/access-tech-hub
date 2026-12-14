@@ -231,35 +231,11 @@
         android:title="@string/title_pref_problem_report" />
   </PreferenceScreen>
   <!-- About: the app's name, version and device details, and the version history, the licences and
-       the privacy policy, which used to be in Help and feedback. -->
-  <PreferenceScreen
+       the privacy policy, which used to be in Help and feedback. The row opens a screen of its own,
+       so that every row of the main settings screen opens a screen. -->
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:fragment="io.github.aaron_gh.sandfly.screenreader.preference.base.AboutFragment"
       android:key="pref_category_about"
-      android:title="@string/title_pref_category_about">
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-        android:key="pref_about_heading"
-        android:layout="@layout/preference_about_heading"
-        android:persistent="false"
-        android:selectable="false"
-        android:title="@string/app_label" />
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-        android:key="pref_about_version"
-        android:persistent="false"
-        android:selectable="false"
-        android:title="@string/title_pref_about_version" />
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-        android:key="pref_about_copy_version"
-        android:persistent="false"
-        android:title="@string/title_pref_about_copy_version" />
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-        android:key="@string/pref_version_history_key"
-        android:title="@string/title_pref_version_history" />
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-        android:fragment="io.github.aaron_gh.sandfly.screenreader.preference.base.LicencesFragment"
-        android:key="pref_licences"
-        android:persistent="false"
-        android:title="@string/title_pref_licences" />
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-        android:key="@string/pref_privacy_policy_key"
-        android:title="@string/title_pref_privacy_policy" />
-  </PreferenceScreen>
+      android:persistent="false"
+      android:title="@string/title_pref_category_about" />
 </PreferenceScreen>
