@@ -1343,6 +1343,8 @@
     <string name="title_pref_category_shake">Shake</string>
     <!-- Category for tutorial, the tutorial page contains help and feedback. [CHAR LIMIT=60] -->
     <string name="title_pref_category_tutorial">Tutorial</string>
+    <!-- The Help and feedback row that shows the welcome screen of a fresh install again. [CHAR LIMIT=40] -->
+    <string name="title_pref_welcome_screen">Welcome screen</string>
     <!-- Category for helping page or feedback. [CHAR LIMIT=60] -->
     <string name="title_pref_category_help_no_tutorial">Help</string>
     <!-- Category for advanced settings. [CHAR LIMIT=60] -->
