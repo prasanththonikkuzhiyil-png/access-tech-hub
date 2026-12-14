@@ -17,6 +17,7 @@ package io.github.aaron_gh.sandfly.screenreader.welcome
 
 import android.animation.ValueAnimator
 import android.content.Intent
+import android.content.res.Configuration
 import android.os.Bundle
 import android.view.View
 import android.view.ViewGroup
@@ -45,6 +46,19 @@ class WelcomeActivity : AppCompatActivity() {
     super.onCreate(savedInstanceState)
     WindowCompat.setDecorFitsSystemWindows(window, false)
     setContentView(R.layout.activity_welcome)
+
+    // The navigation bar is transparent over this screen, so its icons have to follow the palette.
+    // The window attribute for that is API 27, while the flag behind it is API 26 and this app runs
+    // on 26, so WindowCompat sets the flag and the icons read correctly on every version the app
+    // supports.
+    val lightNavigationBarIcons =
+      (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) !=
+        Configuration.UI_MODE_NIGHT_YES
+    WindowCompat.getInsetsController(window, window.decorView)
+      .isAppearanceLightNavigationBars = lightNavigationBarIcons
+
+    // The headline is a heading to a screen reader on Android 9 and later, where headings exist.
+    ViewCompat.setAccessibilityHeading(findViewById<View>(R.id.welcome_headline), true)
 
     val root = findViewById<View>(R.id.welcome_root)
     ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->

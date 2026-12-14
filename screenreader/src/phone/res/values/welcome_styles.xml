@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The welcome screen's theme: Material 3, no action bar, the palette's background behind it, and
-     the status and navigation bar icons dark so that they stay readable over that background. -->
+     the status bar icons dark so that they stay readable over that background. The navigation bar
+     icons are set in WelcomeActivity, because the window flag they need exists on Android 8 while
+     the theme attribute for them needs Android 8.1. -->
 <resources>
     <style name="WelcomeTheme" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="android:windowBackground">@color/welcome_background</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">true</item>
-        <item name="android:windowLightNavigationBar">true</item>
         <item name="colorPrimary">@color/welcome_button</item>
         <item name="colorOnPrimary">@color/welcome_button_text</item>
         <item name="colorSurface">@color/welcome_card</item>

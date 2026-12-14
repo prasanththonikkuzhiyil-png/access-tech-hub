@@ -40,7 +40,6 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="28dp"
-                android:accessibilityHeading="true"
                 android:gravity="center"
                 android:text="@string/welcome_headline"
                 android:textAppearance="?attr/textAppearanceHeadlineMedium"
@@ -83,7 +82,7 @@
                             android:layout_gravity="center"
                             android:importantForAccessibility="no"
                             android:src="@drawable/ic_welcome_voice"
-                            android:tint="@color/welcome_icon_tint" />
+                            app:tint="@color/welcome_icon_tint" />
                     </FrameLayout>
 
                     <LinearLayout
@@ -139,7 +138,7 @@
                             android:layout_gravity="center"
                             android:importantForAccessibility="no"
                             android:src="@drawable/ic_welcome_private"
-                            android:tint="@color/welcome_icon_tint" />
+                            app:tint="@color/welcome_icon_tint" />
                     </FrameLayout>
 
                     <LinearLayout
@@ -195,7 +194,7 @@
                             android:layout_gravity="center"
                             android:importantForAccessibility="no"
                             android:src="@drawable/ic_welcome_get_started"
-                            android:tint="@color/welcome_icon_tint" />
+                            app:tint="@color/welcome_icon_tint" />
                     </FrameLayout>
 
                     <LinearLayout
@@ -251,7 +250,7 @@
                             android:layout_gravity="center"
                             android:importantForAccessibility="no"
                             android:src="@drawable/ic_welcome_gestures"
-                            android:tint="@color/welcome_icon_tint" />
+                            app:tint="@color/welcome_icon_tint" />
                     </FrameLayout>
 
                     <LinearLayout
