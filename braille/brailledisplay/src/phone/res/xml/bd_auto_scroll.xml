@@ -12,10 +12,10 @@
   <io.github.aaron_gh.sandfly.braille.brailledisplay.settings.AutoScrollDurationPreference
       app:key="@string/pref_key_bd_auto_scroll_duration"
       app:title="@string/bd_auto_scroll_duration_title" />
-  <PreferenceCategory
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory
       app:icon="@drawable/gs_info_vd_theme_24">
     <Preference
         android:selectable="false"
         app:summary="@string/bd_auto_scroll_tips" />
-  </PreferenceCategory>
+  </io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory>
 </PreferenceScreen>

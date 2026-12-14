@@ -180,6 +180,13 @@ public class AccessibilitySuitePreferenceCategory extends PreferenceCategory {
   @Override
   public void onBindViewHolder(PreferenceViewHolder holder) {
     super.onBindViewHolder(holder);
+    // The title of a category is a heading, so that a screen reader can move from one section of a
+    // settings screen to the next, as it can on the watch, whose Compose category is a heading.
+    // Headings exist from Android 9; before that this does nothing.
+    View title = holder.findViewById(android.R.id.title);
+    if (title != null) {
+      ViewCompat.setAccessibilityHeading(title, true);
+    }
     View view = holder.itemView;
     if (!collapsible) {
       return;

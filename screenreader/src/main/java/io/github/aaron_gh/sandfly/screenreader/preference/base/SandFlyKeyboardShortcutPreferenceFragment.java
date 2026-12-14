@@ -410,7 +410,7 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
       behaviorLists = Collections.emptyMap();
       return;
     }
-    PreferenceCategory category = new PreferenceCategory(context);
+    PreferenceCategory category = new AccessibilitySuitePreferenceCategory(context);
     category.setKey("pref_keymap_behavior_category");
     category.setTitle(R.string.title_pref_category_keymap_behavior);
     category.setIconSpaceReserved(false);
@@ -495,7 +495,7 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
     }
     ArrowKeyNav.migrate(context);
     KeyComboManager keyComboManager = getKeyComboManager();
-    PreferenceCategory category = new PreferenceCategory(context);
+    PreferenceCategory category = new AccessibilitySuitePreferenceCategory(context);
     category.setKey("pref_arrow_key_nav_category");
     category.setTitle(R.string.keycombo_menu_category_arrow_key_nav);
     category.setIconSpaceReserved(false);
@@ -532,7 +532,7 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
         keyComboManager.getKeyComboModel() instanceof NewKeyComboModel model
             ? model.getSandFlyKey()
             : null;
-    PreferenceCategory category = new PreferenceCategory(context);
+    PreferenceCategory category = new AccessibilitySuitePreferenceCategory(context);
     category.setKey("pref_fast_search_category");
     category.setTitle(R.string.title_pref_category_fast_search);
     category.setIconSpaceReserved(false);

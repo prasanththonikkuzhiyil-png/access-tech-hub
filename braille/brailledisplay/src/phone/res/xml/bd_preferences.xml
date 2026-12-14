@@ -23,7 +23,7 @@
       app:key="@string/pref_key_bd_rescan"
       app:title="@string/bd_preference_scan_inactivated_title" />
 
-  <PreferenceCategory
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory
       app:title="@string/bd_preference_languages_and_commands_category_title">
 
     <Preference
@@ -67,9 +67,9 @@
         android:summary="@string/bd_preference_key_learning_mode_summary_inactive">
     </Preference>
 
-  </PreferenceCategory>
+  </io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory>
 
-  <PreferenceCategory
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory
       android:title="@string/bd_preference_general_category_title">
 
     <SwitchPreference
@@ -105,7 +105,7 @@
         app:key="@string/pref_key_bd_advanced"
         app:title="@string/bd_preference_key_advanced_settings_title"/>
 
-  </PreferenceCategory>
+  </io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory>
 
 </PreferenceScreen>
 <!-- LINT.ThenChange(//depot/google3/java/io/github/aaron_gh/sandfly/braille/brailledisplay/impl/res/xml/bd_preferences.xml:braille_display_settings_preferences) -->

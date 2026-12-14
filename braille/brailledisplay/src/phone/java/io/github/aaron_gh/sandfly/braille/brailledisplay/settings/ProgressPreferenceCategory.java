@@ -23,6 +23,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import androidx.core.os.BuildCompat;
 import androidx.preference.PreferenceCategory;
+import androidx.core.view.ViewCompat;
 import androidx.preference.PreferenceViewHolder;
 import io.github.aaron_gh.sandfly.braille.brailledisplay.R;
 
@@ -54,6 +55,12 @@ public class ProgressPreferenceCategory extends PreferenceCategory {
   @Override
   public void onBindViewHolder(PreferenceViewHolder view) {
     super.onBindViewHolder(view);
+    // The title of a category is a heading, so that a screen reader can move from one section of a
+    // settings screen to the next. Headings exist from Android 9; before that this does nothing.
+    View title = view.findViewById(android.R.id.title);
+    if (title != null) {
+      ViewCompat.setAccessibilityHeading(title, true);
+    }
     final View progressBar = view.findViewById(R.id.scanning_progress);
     // Material design, start from Android S, generally does not have icon for preference. Default
     // hide it.

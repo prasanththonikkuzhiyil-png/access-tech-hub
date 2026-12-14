@@ -40,6 +40,7 @@ import androidx.preference.PreferenceViewHolder;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySeekBarPreference;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteListPreference;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference;
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
@@ -270,7 +271,7 @@ public class SpeechEqualizerFragment extends SandFlyBaseFragment {
       outputEffects.add(list);
     }
 
-    PreferenceCategory bandsCategory = new PreferenceCategory(context);
+    PreferenceCategory bandsCategory = new AccessibilitySuitePreferenceCategory(context);
     bandsCategory.setKey("speech_equalizer_bands");
     bandsCategory.setTitle(R.string.title_pref_speech_equalizer_bands);
     bandsCategory.setIconSpaceReserved(false);

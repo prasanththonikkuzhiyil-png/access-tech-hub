@@ -7,7 +7,7 @@
   <CheckBoxPreference
       android:key="@string/pref_key_braille_grade_uncontracted"
       android:title="@string/bd_preference_braille_uncontracted" />
-  <PreferenceCategory
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory
       android:key="@string/pref_key_braille_grade_tips"
       app:icon="@drawable/gs_info_vd_theme_24"/>
 </PreferenceScreen>

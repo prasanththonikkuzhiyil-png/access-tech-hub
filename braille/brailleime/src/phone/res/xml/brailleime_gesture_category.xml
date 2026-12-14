@@ -2,7 +2,7 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-  <PreferenceCategory android:key="@string/pref_brailleime_gesture_category">
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory android:key="@string/pref_brailleime_gesture_category">
 
     <Preference
         app:key="@string/pref_key_brailleime_basic_controls"
@@ -42,6 +42,6 @@
         app:layout="@layout/braille_common_button">
     </Preference>
 
-  </PreferenceCategory>
+  </io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory>
 
 </PreferenceScreen>

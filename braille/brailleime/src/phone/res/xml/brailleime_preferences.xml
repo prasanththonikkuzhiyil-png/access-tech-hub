@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 
-  <PreferenceCategory android:key="@string/pref_brailleime_preferences_category">
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory android:key="@string/pref_brailleime_preferences_category">
 
     <Preference
         android:key="@string/pref_brailleime_turn_on_braille_keyboard"
@@ -119,9 +119,9 @@
         android:key="@string/pref_brailleime_capitalize_sentences"
         android:title="@string/title_pref_capitalize_sentences" />
 
-  </PreferenceCategory>
+  </io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory>
 
-  <PreferenceCategory android:title="@string/title_pref_ignored_edges">
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory android:title="@string/title_pref_ignored_edges">
 
     <ListPreference
         android:defaultValue="0"
@@ -143,6 +143,6 @@
         android:key="@string/pref_brailleime_ignored_edge_right"
         android:title="@string/title_pref_ignored_edge_right" />
 
-  </PreferenceCategory>
+  </io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory>
 
 </PreferenceScreen>

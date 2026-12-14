@@ -5,7 +5,7 @@
   <Preference
       android:selectable="false"
       app:summary="@string/bd_braille_elements_instructions" />
-  <PreferenceCategory app:title="@string/bd_braille_elements_category_interacting_with_screen">
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory app:title="@string/bd_braille_elements_category_interacting_with_screen">
     <Preference
         android:selectable="false"
         app:title="@string/bd_braille_elements_clickable" />
@@ -39,8 +39,8 @@
     <Preference
         android:selectable="false"
         app:title="@string/bd_braille_elements_in_progress" />
-  </PreferenceCategory>
-  <PreferenceCategory app:title="@string/bd_braille_elements_category_reading">
+  </io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory>
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory app:title="@string/bd_braille_elements_category_reading">
     <Preference
         android:selectable="false"
         app:title="@string/bd_braille_elements_gra" />
@@ -69,8 +69,8 @@
     <Preference
         android:key="@string/pref_key_bd_braille_elements_expanded"
         android:selectable="false" />
-  </PreferenceCategory>
-  <PreferenceCategory app:title="@string/bd_braille_elements_category_tables">
+  </io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory>
+  <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory app:title="@string/bd_braille_elements_category_tables">
     <Preference
         android:selectable="false"
         app:title="@string/bd_braille_elements_tbl" />
@@ -89,5 +89,5 @@
     <Preference
         android:selectable="false"
         app:title="@string/bd_braille_elements_row_column_and_row_column_count" />
-  </PreferenceCategory>
+  </io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory>
 </PreferenceScreen>

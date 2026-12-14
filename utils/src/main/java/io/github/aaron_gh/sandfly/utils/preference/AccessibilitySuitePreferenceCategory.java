@@ -17,7 +17,10 @@ package io.github.aaron_gh.sandfly.utils.preference;
 
 import android.content.Context;
 import android.util.AttributeSet;
+import android.view.View;
+import androidx.core.view.ViewCompat;
 import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceViewHolder;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
 /** The class is used to inherit the {@link PreferenceCategory} for the phone platform. */
@@ -28,5 +31,16 @@ public class AccessibilitySuitePreferenceCategory extends PreferenceCategory {
 
   public AccessibilitySuitePreferenceCategory(Context context, @Nullable AttributeSet attrs) {
     super(context, attrs);
+  }
+
+  @Override
+  public void onBindViewHolder(PreferenceViewHolder holder) {
+    super.onBindViewHolder(holder);
+    // The title of a category is a heading, so that a screen reader can move from one section of a
+    // settings screen to the next. Headings exist from Android 9; before that this does nothing.
+    View title = holder.findViewById(android.R.id.title);
+    if (title != null) {
+      ViewCompat.setAccessibilityHeading(title, true);
+    }
   }
 }
