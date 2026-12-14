@@ -156,7 +156,7 @@ Access Tech Screen Reader replaces Backtalk Aaron, which gets no more updates. T
 1. In Backtalk Aaron, tap the update notification, or choose **Check for updates**, then **Install**.
 2. Access Tech Screen Reader installs next to Backtalk Aaron, and the Android accessibility settings open.
 3. Turn on Access Tech Screen Reader. Access Tech Screen Reader copies the settings and custom labels of Backtalk Aaron, and Backtalk Aaron turns itself off.
-4. Tap the notification **Settings copied from Backtalk Aaron** to uninstall Backtalk Aaron.
+4. Tap the notification **Settings copied from the old screen reader** to uninstall Backtalk Aaron.
 
 Access Tech Screen Reader gets stable releases. To get development builds as well, turn on **Updates and installation** > **Development builds**. See [](#updates-channels).
 

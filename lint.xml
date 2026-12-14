@@ -108,11 +108,11 @@
         <ignore regexp="search_clear" />
         <ignore regexp="search_cleared" />
         <!-- The update notes of a build are new, so their text is untranslated. -->
-        <ignore regexp="new_features_1_19_title" />
-        <ignore regexp="new_features_1_19_welcome_heading" />
-        <ignore regexp="new_features_1_19_welcome" />
-        <ignore regexp="new_features_1_19_tutorial_heading" />
-        <ignore regexp="new_features_1_19_tutorial" />
+        <ignore regexp="new_features_1_20_title" />
+        <ignore regexp="new_features_1_20_keyboard_heading" />
+        <ignore regexp="new_features_1_20_keyboard" />
+        <ignore regexp="new_features_1_20_names_heading" />
+        <ignore regexp="new_features_1_20_names" />
         <!-- The welcome screen is new, so its text is untranslated. -->
         <ignore regexp="welcome_headline" />
         <ignore regexp="welcome_subtitle" />

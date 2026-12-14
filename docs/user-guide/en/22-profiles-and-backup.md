@@ -124,7 +124,7 @@ Custom labels, settings profiles, scripts and sound themes in the file are added
 
 **Import settings** also reads a settings file with the .json extension, exported by an earlier version of Access Tech Screen Reader, and a settings file exported from Backtalk. A Backtalk file's settings replace those of Access Tech Screen Reader, and settings that only Access Tech Screen Reader has stay as they are.
 
-If Access Tech Screen Reader says "This file is not a Access Tech Screen Reader or Backtalk settings file, or could not be read", the file isn't a settings file or is damaged, a .json file is larger than 5 MB, or a .zip file is larger than 300 MB unpacked. Nothing is changed.
+If Access Tech Screen Reader says "This file is not an Access Tech Screen Reader settings file, or could not be read", the file isn't a settings file or is damaged, a .json file is larger than 5 MB, or a .zip file is larger than 300 MB unpacked. Nothing is changed.
 
 ### Item files {#profiles-item-files}
 

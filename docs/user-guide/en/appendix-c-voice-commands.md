@@ -105,7 +105,7 @@ These phrases act on the text of the text field with input focus. UNITS is a num
 
 | Say | What happens |
 | --- | --- |
-| "Access Tech Screen Reader settings", or "Access Tech Screen Reader setting", "TalkBack settings" or "TalkBack setting" | Opens Access Tech Screen Reader settings. |
+| "Access Tech Screen Reader settings", or "Access Tech Screen Reader setting", "Access Tech settings" or "Access Tech setting" | Opens Access Tech Screen Reader settings. |
 | "Hide screen", or a phrase with "dim" or "darken" | Hides the screen. |
 | "Show screen", or "brighten screen", "restore screen" or "cancel hide screen" | Shows the screen again. |
 | "Label TEXT" | Gives the focused item the custom label. Access Tech Screen Reader says "Label saved". |

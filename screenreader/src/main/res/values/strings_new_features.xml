@@ -120,13 +120,13 @@
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
     <string name="new_features_0_8_0_cyrillic">Text recognition reads Russian, Ukrainian and other languages written in Cyrillic, with a model that you download. Go to Settings, Image and screen descriptions, Cyrillic text recognition.</string>
     <!-- Page title of this build's update notes, the page the New features row in Help and feedback opens. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_19_title">What changed in this update</string>
-    <!-- Heading of the update note about the welcome screen. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_19_welcome_heading">Welcome screen</string>
-    <!-- Update note about the welcome screen of a fresh install. "Start", "Back", "Help &amp; feedback" and "Welcome screen" are names. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_19_welcome">A fresh install opens a welcome screen once, the first time the app starts, before the settings screen. Start goes on to the settings screen, and Back leaves the app. An update does not show it. To read it again, go to Settings, Help &amp; feedback, Welcome screen.</string>
-    <!-- Heading of the update note about the tutorial. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_19_tutorial_heading">Tutorial</string>
-    <!-- Update note about the tutorial not opening by itself. "Help &amp; feedback", "Tutorial" and "Gesture layout" are names. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_19_tutorial">The tutorial no longer opens by itself when the app starts. Go to Settings, Help &amp; feedback, Tutorial to open it, or to Settings, Gestures, Gesture layout to choose the gestures it teaches.</string>
+    <string name="new_features_1_20_title">What changed in this update</string>
+    <!-- Heading of the update note about the keyboard's name. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_20_keyboard_heading">Keyboard name</string>
+    <!-- Update note about the keyboard's name. "Access Tech keyboard", "Typing" and "Physical keyboard" are names. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_20_keyboard">The keyboard built into Access Tech Screen Reader is called Access Tech keyboard in Android\'s keyboard list now, and on the Typing, Physical keyboard setting that opens that list. What the keyboard does is the same.</string>
+    <!-- Heading of the update note about the names on the screens. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_20_names_heading">Names on the screens</string>
+    <!-- Update note about the old names. "About" and "Licenses and credits" are names of screens in Settings. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_20_names">Screens that named the apps this one came from say Access Tech Screen Reader now, or say nothing where a name would not help. Their names are still in Settings, About, Licenses and credits.</string>
 </resources>
