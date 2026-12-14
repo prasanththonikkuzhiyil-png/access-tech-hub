@@ -90,10 +90,10 @@
     <!-- Lesson: Pausing speech. [CHAR LIMIT=NONE] -->
     <string name="sandfly_tutorial_pause_title">Pausing speech</string>
     <string name="sandfly_tutorial_pause_intro">Speech can be paused in the middle of an item, and resumed where it stopped.</string>
-    <string name="sandfly_tutorial_pause_pause">Move to the story below. <xliff:g id="gesture" example="Tap with 2 fingers">%1$s</xliff:g> while it is read to pause speech, and again to resume.</string>
+    <string name="sandfly_tutorial_pause_pause">Move to the text below. <xliff:g id="gesture" example="Tap with 2 fingers">%1$s</xliff:g> while it is read to pause speech, and again to resume.</string>
     <string name="sandfly_tutorial_pause_resume"><xliff:g id="gesture" example="Tap with 2 fingers">%1$s</xliff:g> again to resume speech.</string>
     <!-- Text read in the Pausing speech lesson. [CHAR LIMIT=NONE] -->
-    <string name="sandfly_tutorial_story">Sandflies are small flies that live on beaches, on riverbanks and in forests. They are most active at dawn and dusk, when the air is still. Only the females bite, because they need blood to produce their eggs. The bites itch for days, so people who visit sandfly country carry insect repellent. Sandflies are weak fliers, and even a light breeze keeps them away.</string>
+    <string name="sandfly_tutorial_story">Access Tech Screen Reader reads what is on your screen aloud. Move a finger around the screen and it tells you what is under it. Swipe right or left to move to the next or previous item, and double-tap to open it. You can change the speed, the voice and the language at any time. Everything stays on your phone, and nothing is sent anywhere unless you turn on an online feature.</string>
 
     <!-- Lesson: Reading controls. [CHAR LIMIT=NONE] -->
     <string name="sandfly_tutorial_reading_controls_title">Reading controls</string>
