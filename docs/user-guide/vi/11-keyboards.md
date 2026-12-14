@@ -38,7 +38,7 @@ Sơ đồ bàn phím là một bộ phím tắt. Access Tech Screen Reader có c
 
 Trong sơ đồ bàn phím NVDA, JAWS và Orca, các phím mũi tên và Tab di chuyển mà không cần phím Access Tech Screen Reader, như trên máy tính. Xem [](#keyboards-desktop).
 
-Trên điện thoại có bàn phím, sơ đồ điện thoại có bàn phím là sơ đồ bàn phím mặc định. Access Tech Screen Reader chuyển điện thoại có bàn phím từ sơ đồ bàn phím Access Tech Screen Reader sang sơ đồ điện thoại có bàn phím một lần, vào lần đầu tiên Access Tech Screen Reader khởi động trên điện thoại đó.
+Trên điện thoại có bàn phím, sơ đồ điện thoại có bàn phím là sơ đồ bàn phím mặc định. Access Tech Screen Reader chuyển điện thoại có bàn phím từ sơ đồ bàn phím Access Tech sang sơ đồ điện thoại có bàn phím một lần, vào lần đầu tiên Access Tech Screen Reader khởi động trên điện thoại đó.
 
 #### Chọn sơ đồ bàn phím {#keyboards-choose-keymap}
 
@@ -67,7 +67,7 @@ Bạn có thể tự tạo sơ đồ bàn phím. Sơ đồ bàn phím mới bắ
 3. Nhập tên, hoặc để trống trường để dùng tên đang hiển thị, chẳng hạn như "Bản sao của Sơ đồ bàn phím NVDA".
 4. Chọn **OK**.
 
-Sau đó, sơ đồ bàn phím mới được dùng. Trong sơ đồ bàn phím bạn tạo, phím tắt có thể dùng bất kỳ phím nào, có hoặc không có phím Access Tech Screen Reader. Phím tắt không có phím Access Tech Screen Reader hoạt động ở mọi nơi, trừ trong trường văn bản đang được chỉnh sửa, nơi các phím được chuyển đến trường văn bản. Trong sơ đồ bàn phím được sao chép từ sơ đồ bàn phím Access Tech Screen Reader hoặc VoiceOver, các phím tắt như vậy có Ctrl hoặc Alt cũng hoạt động trong trường văn bản. Phím bổ trợ được nhấn riêng lẻ luôn được chuyển đến ứng dụng.
+Sau đó, sơ đồ bàn phím mới được dùng. Trong sơ đồ bàn phím bạn tạo, phím tắt có thể dùng bất kỳ phím nào, có hoặc không có phím Access Tech Screen Reader. Phím tắt không có phím Access Tech Screen Reader hoạt động ở mọi nơi, trừ trong trường văn bản đang được chỉnh sửa, nơi các phím được chuyển đến trường văn bản. Trong sơ đồ bàn phím được sao chép từ sơ đồ bàn phím Access Tech hoặc VoiceOver, các phím tắt như vậy có Ctrl hoặc Alt cũng hoạt động trong trường văn bản. Phím bổ trợ được nhấn riêng lẻ luôn được chuyển đến ứng dụng.
 
 Khi sơ đồ bàn phím bạn tạo đang được dùng, **Phím tắt** còn có:
 
@@ -114,7 +114,7 @@ Bạn cũng có thể xem và thay đổi phím tắt của một lệnh trên m
 Trong hộp thoại:
 
 - Backspace xoá phím tắt, nên lệnh không có phím tắt. **Xoá** cũng làm như vậy.
-- Ctrl + Backspace đặt lại phím tắt mặc định, trong sơ đồ bàn phím Access Tech Screen Reader và VoiceOver và trong các sơ đồ bàn phím được sao chép từ hai sơ đồ này.
+- Ctrl + Backspace đặt lại phím tắt mặc định, trong sơ đồ bàn phím Access Tech và VoiceOver và trong các sơ đồ bàn phím được sao chép từ hai sơ đồ này.
 - Esc, hoặc **Huỷ**, đóng hộp thoại mà không thay đổi.
 - **Ghi phím Enter, Backspace và Esc**, tắt mỗi khi hộp thoại mở: khi tùy chọn này bật, các phím này được ghi thành một phần của phím tắt, riêng lẻ hoặc cùng phím khác, chẳng hạn như chỉ Enter trong sơ đồ bàn phím bạn tạo, hoặc Ctrl + Backspace. Khi đó, chọn **Lưu**, **Xoá** hoặc **Huỷ**, hoặc nhấn Quay lại để đóng hộp thoại.
 
@@ -124,7 +124,7 @@ Phím tắt cho **Bật hoặc tắt chế độ duyệt web** cũng có thể l
 
 #### Phím tắt gồm hai phím liên tiếp {#keyboards-sequences}
 
-Trong sơ đồ bàn phím Access Tech Screen Reader và sơ đồ bàn phím VoiceOver, và trong các sơ đồ bàn phím được sao chép từ hai sơ đồ này, phím tắt có thể là phím Access Tech Screen Reader + R hoặc phím Access Tech Screen Reader + O, theo sau là một phím thứ ba, chẳng hạn như phím Access Tech Screen Reader + O, rồi H. Nhấn phím thứ ba trong vòng 3 giây, có hoặc không có phím Access Tech Screen Reader. Phím thứ ba không thể là Esc, Backspace, Enter hoặc phím bổ trợ.
+Trong sơ đồ bàn phím Access Tech và sơ đồ bàn phím VoiceOver, và trong các sơ đồ bàn phím được sao chép từ hai sơ đồ này, phím tắt có thể là phím Access Tech Screen Reader + R hoặc phím Access Tech Screen Reader + O, theo sau là một phím thứ ba, chẳng hạn như phím Access Tech Screen Reader + O, rồi H. Nhấn phím thứ ba trong vòng 3 giây, có hoặc không có phím Access Tech Screen Reader. Phím thứ ba không thể là Esc, Backspace, Enter hoặc phím bổ trợ.
 
 Để ghi phím tắt như vậy, nhấn phím Access Tech Screen Reader + R hoặc phím Access Tech Screen Reader + O, rồi nhấn phím thứ ba.
 
@@ -164,7 +164,7 @@ Cùng màn hình này có các cử chỉ của từng ứng dụng. Để biế
 
 ### Tìm phím tắt {#keyboards-shortcut-list}
 
-**Hiện danh sách phím tắt** mở danh sách mọi lệnh và phím tắt của lệnh, bạn có thể tìm kiếm trong danh sách này. Phím tắt mặc định của lệnh là phím Access Tech Screen Reader + Shift + / trong sơ đồ bàn phím Access Tech Screen Reader, VoiceOver, NVDA, JAWS và Orca, phím Access Tech Screen Reader + Q trong sơ đồ điện thoại có bàn phím và sơ đồ BlackBerry, và Q trong sơ đồ phím đơn và sơ đồ phím một tay cho điện thoại bàn phím.
+**Hiện danh sách phím tắt** mở danh sách mọi lệnh và phím tắt của lệnh, bạn có thể tìm kiếm trong danh sách này. Phím tắt mặc định của lệnh là phím Access Tech Screen Reader + Shift + / trong sơ đồ bàn phím Access Tech, VoiceOver, NVDA, JAWS và Orca, phím Access Tech Screen Reader + Q trong sơ đồ điện thoại có bàn phím và sơ đồ BlackBerry, và Q trong sơ đồ phím đơn và sơ đồ phím một tay cho điện thoại bàn phím.
 
 **Phím tắt** > **Tìm kiếm** tìm một lệnh theo tên hoặc phím trong phần cài đặt. Để xem phím tắt mặc định của mọi sơ đồ bàn phím, xem [](#appendix-keyboard-shortcuts).
 
@@ -184,11 +184,11 @@ Các phím được đọc tên bằng ngôn ngữ của Access Tech Screen Read
 
 Để tắt, nhấn lại phím tắt, Quay lại hoặc Esc. Access Tech Screen Reader đọc "Đã tắt thực hành bàn phím". Thực hành bàn phím cũng tắt khi Access Tech Screen Reader khởi động lại hoặc bị tạm ngưng.
 
-**Bật hoặc tắt thực hành bàn phím** nằm trong danh mục **Access Tech Screen Reader**, nên bạn cũng có thể gán lệnh này cho một cử chỉ hoặc thêm vào Trình đơn Access Tech Screen Reader. Các phím âm lượng được nhấn không kèm phím Access Tech Screen Reader thay đổi âm lượng như thường lệ. Bài học **Thực hành bàn phím** của phần hướng dẫn dùng bàn phím thì khác: bài học này chỉ đọc phím tắt, trên màn hình hướng dẫn. Để mở bài học này, chọn **Mục lục** trong phần hướng dẫn dùng bàn phím, hoặc chạy **Thực hành sử dụng các phím tắt**, phím Access Tech Screen Reader + 0 trong sơ đồ bàn phím Access Tech Screen Reader.
+**Bật hoặc tắt thực hành bàn phím** nằm trong danh mục **Access Tech Screen Reader**, nên bạn cũng có thể gán lệnh này cho một cử chỉ hoặc thêm vào Trình đơn Access Tech Screen Reader. Các phím âm lượng được nhấn không kèm phím Access Tech Screen Reader thay đổi âm lượng như thường lệ. Bài học **Thực hành bàn phím** của phần hướng dẫn dùng bàn phím thì khác: bài học này chỉ đọc phím tắt, trên màn hình hướng dẫn. Để mở bài học này, chọn **Mục lục** trong phần hướng dẫn dùng bàn phím, hoặc chạy **Thực hành sử dụng các phím tắt**, phím Access Tech Screen Reader + 0 trong sơ đồ bàn phím Access Tech.
 
 ### Chế độ duyệt web {#keyboards-browse-mode}
 
-Trong chế độ duyệt web, các phím đơn không kèm phím Access Tech Screen Reader di chuyển tiêu điểm Access Tech Screen Reader, như trong trình đọc màn hình trên máy tính: trong sơ đồ bàn phím Access Tech Screen Reader, H di chuyển đến tiêu đề tiếp theo, K đến đường liên kết tiếp theo, B đến nút tiếp theo, D đến mốc tiếp theo và F đến thành phần điều khiển tiếp theo, và Shift cùng phím đó di chuyển ngược lại. Các phím mũi tên di chuyển theo dòng và ký tự, và Ctrl cùng Mũi tên trái hoặc Mũi tên phải di chuyển theo từ. Chế độ duyệt web hoạt động trong nội dung web và trong ứng dụng.
+Trong chế độ duyệt web, các phím đơn không kèm phím Access Tech Screen Reader di chuyển tiêu điểm Access Tech Screen Reader, như trong trình đọc màn hình trên máy tính: trong sơ đồ bàn phím Access Tech, H di chuyển đến tiêu đề tiếp theo, K đến đường liên kết tiếp theo, B đến nút tiếp theo, D đến mốc tiếp theo và F đến thành phần điều khiển tiếp theo, và Shift cùng phím đó di chuyển ngược lại. Các phím mũi tên di chuyển theo dòng và ký tự, và Ctrl cùng Mũi tên trái hoặc Mũi tên phải di chuyển theo từ. Chế độ duyệt web hoạt động trong nội dung web và trong ứng dụng.
 
 Phím tắt mặc định của **Bật hoặc tắt chế độ duyệt web** là:
 
@@ -204,7 +204,7 @@ Phím tắt mặc định của **Bật hoặc tắt chế độ duyệt web** l
 
 Access Tech Screen Reader phát âm thanh hoặc đọc "Chế độ duyệt web đang bật" hoặc "Chế độ duyệt web đang tắt".
 
-Trong các sơ đồ cho điện thoại có bàn phím, những lệnh cần chế độ duyệt web trong các sơ đồ bàn phím khác hoạt động mà không cần chế độ này. Trong sơ đồ phím đơn cho điện thoại bàn phím, chế độ duyệt web thay đổi chức năng của các chữ cái: B, C, D, I, K, L, R, T, U, V, X và các phím số từ 1 đến 6 di chuyển như trong chế độ duyệt web của sơ đồ bàn phím Access Tech Screen Reader, còn H, F, E và G di chuyển theo tiêu đề, thành phần điều khiển, trường chỉnh sửa và hình ảnh cả trong và ngoài chế độ duyệt web. Phím Access Tech Screen Reader cùng một trong các chữ cái này chạy phím tắt của chữ cái đó bên ngoài chế độ duyệt web, chẳng hạn như phím Access Tech Screen Reader + B để đến cuối màn hình và phím Access Tech Screen Reader + K để di chuyển theo chế độ điều khiển chức năng đọc. K và Shift + K trong chế độ duyệt web là **Chuyển đến liên kết tiếp theo, phím thứ hai** và **Chuyển về liên kết trước, phím thứ hai** trong **Phím tắt**. Sơ đồ phím một tay cho điện thoại bàn phím có cùng các chữ cái, được giữ thay vì Shift + chữ cái để di chuyển ngược lại, chẳng hạn như giữ B để đến nút trước; để chạy phím tắt của một chữ cái bên ngoài chế độ duyệt web, hãy tắt chế độ duyệt web. Xem [](#keyboards-phones).
+Trong các sơ đồ cho điện thoại có bàn phím, những lệnh cần chế độ duyệt web trong các sơ đồ bàn phím khác hoạt động mà không cần chế độ này. Trong sơ đồ phím đơn cho điện thoại bàn phím, chế độ duyệt web thay đổi chức năng của các chữ cái: B, C, D, I, K, L, R, T, U, V, X và các phím số từ 1 đến 6 di chuyển như trong chế độ duyệt web của sơ đồ bàn phím Access Tech, còn H, F, E và G di chuyển theo tiêu đề, thành phần điều khiển, trường chỉnh sửa và hình ảnh cả trong và ngoài chế độ duyệt web. Phím Access Tech Screen Reader cùng một trong các chữ cái này chạy phím tắt của chữ cái đó bên ngoài chế độ duyệt web, chẳng hạn như phím Access Tech Screen Reader + B để đến cuối màn hình và phím Access Tech Screen Reader + K để di chuyển theo chế độ điều khiển chức năng đọc. K và Shift + K trong chế độ duyệt web là **Chuyển đến liên kết tiếp theo, phím thứ hai** và **Chuyển về liên kết trước, phím thứ hai** trong **Phím tắt**. Sơ đồ phím một tay cho điện thoại bàn phím có cùng các chữ cái, được giữ thay vì Shift + chữ cái để di chuyển ngược lại, chẳng hạn như giữ B để đến nút trước; để chạy phím tắt của một chữ cái bên ngoài chế độ duyệt web, hãy tắt chế độ duyệt web. Xem [](#keyboards-phones).
 
 Hai chế độ cài đặt trong **Điều hướng** thay đổi thời điểm bật chế độ duyệt web:
 
@@ -343,8 +343,8 @@ Lệnh này nằm trong danh mục **Kích hoạt**, nên bạn cũng có thể 
 
 - **Sơ đồ điện thoại có bàn phím**: các phím tắt dùng nhiều nhất là những lần nhấn phím mà việc nhập không dùng đến, và hoạt động ở mọi nơi, kể cả trong trường văn bản. Phím Access Tech Screen Reader được nhấn riêng lẻ di chuyển đến mục tiếp theo, và Shift + phím Access Tech Screen Reader di chuyển đến mục trước. Enter kích hoạt mục mà tiêu điểm Access Tech Screen Reader đã di chuyển đến. Nhấn Alt hai lần để phát hoặc tạm dừng nội dung đa phương tiện và trả lời cuộc gọi. Giữ Alt + Shift để chọn chế độ điều khiển chức năng đọc tiếp theo. Các phím tắt khác là phím Access Tech Screen Reader cùng một chữ cái, chẳng hạn như phím Access Tech Screen Reader + J, I và K cho chế độ điều khiển chức năng đọc, và T và B cho đầu và cuối màn hình.
 - **Sơ đồ bàn phím BlackBerry**: sơ đồ điện thoại có bàn phím với các phím tương tự BlackBerry 10 Screen Reader dành cho bàn phím ngoài, với phím Access Tech Screen Reader thay cho Ctrl. Phím Access Tech Screen Reader + A đọc từ trên cùng, và phím Access Tech Screen Reader + Shift + A đọc từ mục được đặt tiêu điểm. Phím Access Tech Screen Reader + Enter đọc mục được đặt tiêu điểm. Phím Access Tech Screen Reader + S tạm dừng lời nói, và phím Access Tech Screen Reader + Shift + S ẩn hoặc hiện màn hình. Phím Access Tech Screen Reader + . đọc tiêu đề màn hình. Phím Access Tech Screen Reader + Shift + T khởi động Quick Tasks; xem [](#gestures-quick-tasks). Các phím mũi tên, chẳng hạn như phím của bàn di chuột Zinwa Q25, di chuyển theo chế độ điều hướng bằng Phải và Trái, và chọn chế độ điều hướng tiếp theo và trước bằng Lên và Xuống. Các phím tắt của sơ đồ điện thoại có bàn phím trên các phím đó được chuyển đi: nhấn và giữ sang phím Access Tech Screen Reader + Shift + Enter, **Tìm kiếm trên màn hình** sang phím Access Tech Screen Reader + Shift + Phím cách, **Mở phần cài đặt Access Tech Screen Reader** sang phím Access Tech Screen Reader + Shift + O, và **Mô tả hình ảnh** sang phím Access Tech Screen Reader + Z.
-- **Sơ đồ phím đơn cho điện thoại bàn phím**: các phím đơn chạy lệnh, chẳng hạn như Phím cách để đến mục tiếp theo và Shift + Phím cách để đến mục trước, H để đến tiêu đề tiếp theo, và J, L, I và K cho chế độ điều khiển chức năng đọc. Các phím đơn hoạt động bên ngoài trường văn bản đang được chỉnh sửa. Phím Access Tech Screen Reader cùng bất kỳ phím nào trong số này làm cùng việc ở mọi nơi, kể cả trong trường văn bản, nên phím Access Tech Screen Reader + Phím cách di chuyển ra khỏi trường văn bản. Shift + Z khóa hoặc mở khóa thao tác chạm. Nhấn phím Access Tech Screen Reader hai lần để bật hoặc tắt chế độ duyệt web. Trong chế độ duyệt web, các chữ cái di chuyển theo thành phần như trong sơ đồ bàn phím Access Tech Screen Reader, chẳng hạn như B đến nút tiếp theo và K đến đường liên kết tiếp theo, và phím Access Tech Screen Reader cùng một chữ cái chạy phím tắt của chữ cái đó bên ngoài chế độ duyệt web, chẳng hạn như phím Access Tech Screen Reader + T để đến đầu màn hình. Xem [](#keyboards-browse-mode).
-- **Sơ đồ phím một tay cho điện thoại bàn phím**: để dùng điện thoại bằng một tay. Mọi phím tắt là một phím: nhấn, nhấn hai lần hoặc giữ trong nửa giây, không bao giờ là hai phím cùng lúc. Các phím giống với sơ đồ phím đơn cho điện thoại bàn phím, và một phím được giữ làm việc mà Shift cùng phím đó làm trong sơ đồ kia, chẳng hạn như H để đến tiêu đề tiếp theo và giữ H để đến tiêu đề trước, Del cho Quay lại và giữ Del cho Màn hình chính, và giữ Enter để nhấn và giữ. Phím cách di chuyển đến mục tiếp theo. Nhấn phím Access Tech Screen Reader hai lần để di chuyển đến mục trước ở mọi nơi, kể cả trong trường văn bản, nên thao tác này di chuyển ra khỏi trường văn bản. Khi Alt là phím Access Tech Screen Reader, giữ Phím cách sẽ di chuyển đến mục trước. Giữ phím Access Tech Screen Reader để bật hoặc tắt chế độ duyệt web. Giữ Z để khóa hoặc mở khóa thao tác chạm. Chỉ **Bật hoặc tắt tính năng nhập bằng bàn phím Access Tech Screen Reader**, phím Access Tech Screen Reader + P, và các lệnh của bàn phím Access Tech Screen Reader trong trường văn bản cần hai phím. Các phím đơn và phím được giữ hoạt động bên ngoài trường văn bản đang được chỉnh sửa.
+- **Sơ đồ phím đơn cho điện thoại bàn phím**: các phím đơn chạy lệnh, chẳng hạn như Phím cách để đến mục tiếp theo và Shift + Phím cách để đến mục trước, H để đến tiêu đề tiếp theo, và J, L, I và K cho chế độ điều khiển chức năng đọc. Các phím đơn hoạt động bên ngoài trường văn bản đang được chỉnh sửa. Phím Access Tech Screen Reader cùng bất kỳ phím nào trong số này làm cùng việc ở mọi nơi, kể cả trong trường văn bản, nên phím Access Tech Screen Reader + Phím cách di chuyển ra khỏi trường văn bản. Shift + Z khóa hoặc mở khóa thao tác chạm. Nhấn phím Access Tech Screen Reader hai lần để bật hoặc tắt chế độ duyệt web. Trong chế độ duyệt web, các chữ cái di chuyển theo thành phần như trong sơ đồ bàn phím Access Tech, chẳng hạn như B đến nút tiếp theo và K đến đường liên kết tiếp theo, và phím Access Tech Screen Reader cùng một chữ cái chạy phím tắt của chữ cái đó bên ngoài chế độ duyệt web, chẳng hạn như phím Access Tech Screen Reader + T để đến đầu màn hình. Xem [](#keyboards-browse-mode).
+- **Sơ đồ phím một tay cho điện thoại bàn phím**: để dùng điện thoại bằng một tay. Mọi phím tắt là một phím: nhấn, nhấn hai lần hoặc giữ trong nửa giây, không bao giờ là hai phím cùng lúc. Các phím giống với sơ đồ phím đơn cho điện thoại bàn phím, và một phím được giữ làm việc mà Shift cùng phím đó làm trong sơ đồ kia, chẳng hạn như H để đến tiêu đề tiếp theo và giữ H để đến tiêu đề trước, Del cho Quay lại và giữ Del cho Màn hình chính, và giữ Enter để nhấn và giữ. Phím cách di chuyển đến mục tiếp theo. Nhấn phím Access Tech Screen Reader hai lần để di chuyển đến mục trước ở mọi nơi, kể cả trong trường văn bản, nên thao tác này di chuyển ra khỏi trường văn bản. Khi Alt là phím Access Tech Screen Reader, giữ Phím cách sẽ di chuyển đến mục trước. Giữ phím Access Tech Screen Reader để bật hoặc tắt chế độ duyệt web. Giữ Z để khóa hoặc mở khóa thao tác chạm. Chỉ **Bật hoặc tắt tính năng nhập bằng bàn phím Access Tech Screen Reader**, phím Access Tech Screen Reader + P, và các lệnh của bàn phím Access Tech trong trường văn bản cần hai phím. Các phím đơn và phím được giữ hoạt động bên ngoài trường văn bản đang được chỉnh sửa.
 
 Trong cả bốn sơ đồ bàn phím:
 
@@ -376,19 +376,19 @@ Khi Sym là phím Access Tech Screen Reader, không thể mở lớp ký hiệu 
 
 - **Phím chữ nhấn các nút trên bàn phím số**: trên các bàn phím có chữ cái mang số, như trên điện thoại BlackBerry, Unihertz và Zinwa nơi W, E và R là 1, 2 và 3, các phím chữ nhấn các nút của bàn phím mã PIN trên màn hình khóa, bàn phím số của cuộc gọi, nơi các phím phát âm bàn phím số, và máy tính, nơi các ký tự Alt của chữ cái, chẳng hạn như + và -, nhấn các nút toán tử. Trên màn hình khóa, các phím chữ số cũng nhấn các nút của bàn phím mã PIN, còn Enter và Backspace nhấn nút Enter và nút Xoá của bàn phím đó. Một chữ cái hoặc chữ số được nhấn trước khi bàn phím mã PIN hiển thị sẽ mở bàn phím đó và nhập chữ số, hoặc mở khóa thiết bị khi không cần mã PIN, chẳng hạn như khi Extend Unlock giữ thiết bị ở trạng thái mở khóa. Các phím có phím bổ trợ, các phím chữ số bên ngoài màn hình khóa, và các phím được nhập vào trường văn bản, chẳng hạn như trường mật khẩu trên màn hình khóa, không bị lấy. Tùy chọn này bật theo mặc định và chỉ hiển thị cho các bàn phím như vậy.
 - **Enter gửi tin nhắn**: trong trường tin nhắn của ứng dụng nhắn tin, chẳng hạn như Tin nhắn, WhatsApp, Telegram, Signal hoặc Slack, khi trường có văn bản, Enter nhấn nút Gửi của ứng dụng. Shift + Enter và Alt + Enter được chuyển đến ứng dụng, ứng dụng sẽ nhập một dòng mới. Khi điều hướng bằng phím mũi tên đang bật, và trong các sơ đồ cho điện thoại có bàn phím, Enter trên trường tin nhắn mà tiêu điểm Access Tech Screen Reader đã di chuyển đến không gửi cho đến khi trường được kích hoạt hoặc được nhập vào. Tùy chọn này hoạt động với mọi bàn phím thực và tắt theo mặc định. Phím Gửi của điện thoại có bàn phím, chẳng hạn như phím gọi màu xanh lục của Zinwa Q25, nhấn nút Gửi trong cùng các trường tin nhắn đó dù tùy chọn này bật hay tắt. Trong các ứng dụng đó, phím này cũng nhấn nút Gửi hiển thị bên ngoài trường, chẳng hạn như nút dành cho tin nhắn thoại đang được ghi; ở nơi khác, phím được chuyển đến điện thoại như thường lệ.
-- **Bàn phím Access Tech Screen Reader**: mở danh sách bàn phím trong phần cài đặt Android, nơi bạn bật bàn phím Access Tech Screen Reader. Xem [](#keyboards-sandfly-keyboard).
-- **Nhập khi giữ phím**: nội dung mà một phím được giữ nhập khi dùng bàn phím Access Tech Screen Reader.
-- **Ký tự khi nhấn hai lần**: nội dung mà một phím được nhấn hai lần nhập khi dùng bàn phím Access Tech Screen Reader. Xem [](#keyboards-double-press).
-- **Nhấn dấu cách hai lần để nhập dấu chấm**: với bàn phím Access Tech Screen Reader, nhấn Phím cách hai lần sau một từ sẽ nhập dấu chấm và dấu cách. Tắt theo mặc định.
-- **Braille input**, **Braille key presses** và **Braille keys**: với bàn phím Access Tech Screen Reader, sáu phím nhập ô chữ nổi. **Braille input** tắt theo mặc định. Xem [](#keyboards-braille-input).
-- **UEB contractions** và **Abbreviations**: với bàn phím Access Tech Screen Reader, Phím cách hoặc Enter sau một chữ viết tắt sẽ nhập văn bản mà chữ viết tắt đại diện, chẳng hạn như today cho td. **UEB contractions** tắt theo mặc định. Xem [](#keyboards-abbreviations).
-- **Tự động sửa**, **Gợi ý từ**, **Đọc gợi ý**, **Enter nhập gợi ý đã đọc**, **Ngôn ngữ danh sách từ** và **Xoá các từ đã học**: sửa lỗi và gợi ý cho từ đang được nhập bằng bàn phím Access Tech Screen Reader. **Tự động sửa** và **Gợi ý từ** tắt theo mặc định. Xem [](#keyboards-word-suggestions).
-- **Đọc ký tự mật khẩu**: với bàn phím Access Tech Screen Reader, trong trường mật khẩu, Access Tech Screen Reader đọc từng ký tự được nhập, xoá hoặc đi qua thay vì "dấu đầu dòng". Tắt theo mặc định. Xem [](#keyboards-passwords).
+- **Bàn phím Access Tech**: mở danh sách bàn phím trong phần cài đặt Android, nơi bạn bật bàn phím Access Tech. Xem [](#keyboards-sandfly-keyboard).
+- **Nhập khi giữ phím**: nội dung mà một phím được giữ nhập khi dùng bàn phím Access Tech.
+- **Ký tự khi nhấn hai lần**: nội dung mà một phím được nhấn hai lần nhập khi dùng bàn phím Access Tech. Xem [](#keyboards-double-press).
+- **Nhấn dấu cách hai lần để nhập dấu chấm**: với bàn phím Access Tech, nhấn Phím cách hai lần sau một từ sẽ nhập dấu chấm và dấu cách. Tắt theo mặc định.
+- **Braille input**, **Braille key presses** và **Braille keys**: với bàn phím Access Tech, sáu phím nhập ô chữ nổi. **Braille input** tắt theo mặc định. Xem [](#keyboards-braille-input).
+- **UEB contractions** và **Abbreviations**: với bàn phím Access Tech, Phím cách hoặc Enter sau một chữ viết tắt sẽ nhập văn bản mà chữ viết tắt đại diện, chẳng hạn như today cho td. **UEB contractions** tắt theo mặc định. Xem [](#keyboards-abbreviations).
+- **Tự động sửa**, **Gợi ý từ**, **Đọc gợi ý**, **Enter nhập gợi ý đã đọc**, **Ngôn ngữ danh sách từ** và **Xoá các từ đã học**: sửa lỗi và gợi ý cho từ đang được nhập bằng bàn phím Access Tech. **Tự động sửa** và **Gợi ý từ** tắt theo mặc định. Xem [](#keyboards-word-suggestions).
+- **Đọc ký tự mật khẩu**: với bàn phím Access Tech, trong trường mật khẩu, Access Tech Screen Reader đọc từng ký tự được nhập, xoá hoặc đi qua thay vì "dấu đầu dòng". Tắt theo mặc định. Xem [](#keyboards-passwords).
 - **Cài đặt bàn phím thực của Android**: mở phần cài đặt bàn phím thực của Android, chẳng hạn như bố cục bàn phím.
 
-### Bàn phím Access Tech Screen Reader {#keyboards-sandfly-keyboard}
+### Bàn phím Access Tech {#keyboards-sandfly-keyboard}
 
-Bàn phím Access Tech Screen Reader là phương thức nhập dành cho bàn phím thực. Bàn phím này không hiển thị phím nào trên màn hình. Các phím nhập như khi không có bàn phím Access Tech Screen Reader; bàn phím Access Tech Screen Reader bổ sung:
+Bàn phím Access Tech là phương thức nhập dành cho bàn phím thực. Bàn phím này không hiển thị phím nào trên màn hình. Các phím nhập như khi không có bàn phím Access Tech; bàn phím Access Tech bổ sung:
 
 - Thông tin chính xác về việc trường văn bản có nhận nội dung bạn nhập hay không, để phím tắt phím đơn và Enter trong các sơ đồ cho điện thoại có bàn phím hoạt động đúng chỗ.
 - Phím được giữ nhập ký tự Alt của phím hoặc chữ hoa của phím.
@@ -401,30 +401,30 @@ Bàn phím Access Tech Screen Reader là phương thức nhập dành cho bàn p
 - Tự động sửa và gợi ý từ.
 - Các ký tự của trường mật khẩu, mà Android chỉ cung cấp cho trình đọc màn hình dưới dạng dấu đầu dòng.
 
-Bàn phím Access Tech Screen Reader không có trên đồng hồ và TV.
+Bàn phím Access Tech không có trên đồng hồ và TV.
 
-#### Bật bàn phím Access Tech Screen Reader {#keyboards-turn-on-sandfly-keyboard}
+#### Bật bàn phím Access Tech {#keyboards-turn-on-sandfly-keyboard}
 
 1. Kết nối bàn phím, hoặc dùng bàn phím tích hợp của điện thoại có bàn phím.
-2. Trong phần cài đặt Access Tech Screen Reader, mở **Nhập** > **Bàn phím thực** > **Bàn phím Access Tech Screen Reader**.
-3. Bật **Bàn phím Access Tech Screen Reader** trong danh sách bàn phím.
-4. Trong một trường văn bản, chuyển sang bàn phím Access Tech Screen Reader bằng trình chuyển bàn phím của Android, hoặc bằng lệnh **Chuyển bàn phím**, lệnh này chuyển sang bàn phím tiếp theo đang bật. **Chuyển bàn phím** cần Android 11 trở lên.
+2. Trong phần cài đặt Access Tech Screen Reader, mở **Nhập** > **Bàn phím thực** > **Bàn phím Access Tech**.
+3. Bật **Bàn phím Access Tech** trong danh sách bàn phím.
+4. Trong một trường văn bản, chuyển sang bàn phím Access Tech bằng trình chuyển bàn phím của Android, hoặc bằng lệnh **Chuyển bàn phím**, lệnh này chuyển sang bàn phím tiếp theo đang bật. **Chuyển bàn phím** cần Android 11 trở lên.
 
-Khi bàn phím Access Tech Screen Reader đang được dùng, không có bàn phím trên màn hình nào hiển thị.
+Khi bàn phím Access Tech đang được dùng, không có bàn phím trên màn hình nào hiển thị.
 
 #### Phím được giữ {#keyboards-held-keys}
 
-**Nhập** > **Bàn phím thực** > **Nhập khi giữ phím** đặt nội dung mà một phím ký tự được giữ nhập khi dùng bàn phím Access Tech Screen Reader:
+**Nhập** > **Bàn phím thực** > **Nhập khi giữ phím** đặt nội dung mà một phím ký tự được giữ nhập khi dùng bàn phím Access Tech:
 
 - **Ký tự Alt**: ký tự Alt của phím, như trên bàn phím BlackBerry, hoặc chữ hoa của phím khi phím không có ký tự Alt. Đây là chế độ mặc định.
 - **Chữ cái viết hoa**: chữ hoa của phím.
-- **Ký tự lặp lại**: ký tự được lặp lại, như khi không có bàn phím Access Tech Screen Reader.
+- **Ký tự lặp lại**: ký tự được lặp lại, như khi không có bàn phím Access Tech.
 
-Phím nhập ký tự của chính nó trước; khi Android bắt đầu lặp lại ký tự, bàn phím Access Tech Screen Reader đặt ký tự khi giữ vào vị trí đó.
+Phím nhập ký tự của chính nó trước; khi Android bắt đầu lặp lại ký tự, bàn phím Access Tech đặt ký tự khi giữ vào vị trí đó.
 
 #### Nhấn hai lần {#keyboards-double-press}
 
-**Nhập** > **Bàn phím thực** > **Ký tự khi nhấn hai lần** liệt kê các phím và nội dung mà mỗi phím nhập khi được nhấn hai lần với bàn phím Access Tech Screen Reader, chẳng hạn như ğ cho G, ö cho O hoặc ä cho E. **Thêm phím** thêm một phím: nhập ký tự của phím trong **Phím**, và từ 1 đến 16 ký tự trong **Nhấn hai lần sẽ nhập**. Chọn một phím để dùng **Chỉnh sửa** hoặc **Xoá**. Danh sách trống theo mặc định.
+**Nhập** > **Bàn phím thực** > **Ký tự khi nhấn hai lần** liệt kê các phím và nội dung mà mỗi phím nhập khi được nhấn hai lần với bàn phím Access Tech, chẳng hạn như ğ cho G, ö cho O hoặc ä cho E. **Thêm phím** thêm một phím: nhập ký tự của phím trong **Phím**, và từ 1 đến 16 ký tự trong **Nhấn hai lần sẽ nhập**. Chọn một phím để dùng **Chỉnh sửa** hoặc **Xoá**. Danh sách trống theo mặc định.
 
 Lần nhấn đầu tiên nhập ký tự của phím. Lần nhấn thứ hai của cùng phím trong vòng 350 mili giây, không có phím khác hoặc di chuyển con trỏ ở giữa, sẽ đặt các ký tự khi nhấn hai lần vào vị trí đó. Sau một chữ hoa, chẳng hạn như với Shift, lần nhấn hai lần nhập chữ hoa, chẳng hạn như Ğ. Các phím không có trong danh sách nhập như thường lệ.
 
@@ -434,7 +434,7 @@ Nhấn hai lần không áp dụng trong trường mật khẩu.
 
 #### Nhập chữ nổi {#keyboards-braille-input}
 
-Khi **Nhập** > **Bàn phím thực** > **Braille input** bật, sáu phím của bàn phím thực là phím chữ nổi, và bàn phím Access Tech Screen Reader nhập chữ nổi bằng các phím đó. Các ô đi qua bảng chữ nổi và lớp chữ nổi của bàn phím chữ nổi, nên chữ nổi rút gọn hoạt động như trên màn hình. Xem [](#braille-keyboard-languages). Tính năng nhập chữ nổi tắt theo mặc định.
+Khi **Nhập** > **Bàn phím thực** > **Braille input** bật, sáu phím của bàn phím thực là phím chữ nổi, và bàn phím Access Tech nhập chữ nổi bằng các phím đó. Các ô đi qua bảng chữ nổi và lớp chữ nổi của bàn phím chữ nổi, nên chữ nổi rút gọn hoạt động như trên màn hình. Xem [](#braille-keyboard-languages). Tính năng nhập chữ nổi tắt theo mặc định.
 
 **Braille keys** đặt các phím làm chấm:
 
@@ -457,7 +457,7 @@ Các ô và từ được đọc theo cài đặt trong **Đọc phím trên bà
 
 #### Chữ viết tắt {#keyboards-abbreviations}
 
-Với bàn phím Access Tech Screen Reader, Phím cách hoặc Enter sau một chữ viết tắt sẽ đặt văn bản mà chữ viết tắt đại diện vào vị trí đó, và Access Tech Screen Reader đọc văn bản. Dấu câu có thể nằm ở giữa: td. theo sau là Phím cách sẽ nhập "today. ".
+Với bàn phím Access Tech, Phím cách hoặc Enter sau một chữ viết tắt sẽ đặt văn bản mà chữ viết tắt đại diện vào vị trí đó, và Access Tech Screen Reader đọc văn bản. Dấu câu có thể nằm ở giữa: td. theo sau là Phím cách sẽ nhập "today. ".
 
 - **Nhập** > **Bàn phím thực** > **UEB contractions**, tắt theo mặc định: các dạng rút gọn của Unified English Braille, được nhập bằng các chữ cái của ô. Đó là các ký hiệu từ chữ cái, chẳng hạn như b cho but, c cho can và x cho it; ch cho child, sh cho shall, th cho this, wh cho which, ou cho out, st cho still và en cho enough; và các dạng viết tắt, chẳng hạn như td cho today, abv cho above và brl cho braille. Một ô rút gọn trong dạng viết tắt được nhập bằng các chữ cái của nó: sch cho such, shd cho should, themvs cho themselves. Không thể nhập các dạng rút gọn có ô không phải chữ cái, chẳng hạn như chấm 5-6 + n cho -ation. Các dạng viết tắt bet, ben và alt bị loại bỏ vì chúng là những từ riêng.
 - **Nhập** > **Bàn phím thực** > **Abbreviations** liệt kê các chữ viết tắt bạn thêm. **Add an abbreviation** thêm một chữ viết tắt: nhập từ 1 đến 32 chữ cái trong **Abbreviation**, và tối đa 500 ký tự trên một dòng trong **Text**. Chọn một chữ viết tắt để dùng **Chỉnh sửa** hoặc **Xoá**. Chữ viết tắt của bạn được ưu tiên hơn các dạng rút gọn UEB. Để một dạng rút gọn không được mở rộng, hãy thêm dạng đó với văn bản là chính nó, chẳng hạn như st cho st.
@@ -477,7 +477,7 @@ Khi **Đọc gợi ý** bật, bàn phím đọc văn bản của chữ viết t
 3. Nhấn các phím mũi tên, hoặc Tab và Shift + Tab, để di chuyển qua các kết quả khớp. Access Tech Screen Reader đọc từng kết quả cùng vị trí, chẳng hạn như "1 trên 5".
 4. Nhấn Enter để nhập ký tự.
 
-Alt + Phím cách chuyển giữa tìm biểu tượng cảm xúc và danh sách ký hiệu. Backspace xoá chữ cái được nhập cuối cùng, và đóng danh sách khi chưa nhập gì. Quay lại hoặc Esc đóng danh sách. Nếu bàn phím Access Tech Screen Reader không được dùng trong trường văn bản, các lệnh đọc "Cần có bàn phím Access Tech Screen Reader trong trường văn bản".
+Alt + Phím cách chuyển giữa tìm biểu tượng cảm xúc và danh sách ký hiệu. Backspace xoá chữ cái được nhập cuối cùng, và đóng danh sách khi chưa nhập gì. Quay lại hoặc Esc đóng danh sách. Nếu bàn phím Access Tech không được dùng trong trường văn bản, các lệnh đọc "Cần có bàn phím Access Tech trong trường văn bản".
 
 Trong các sơ đồ cho điện thoại có bàn phím, **Tìm biểu tượng cảm xúc** là phím Access Tech Screen Reader + O, và **Chọn ký hiệu** là Alt + Phím cách khi chỉnh sửa. Trên Zinwa Q25, Alt + Phím cách cũng mở danh sách ký hiệu. Khi phím Access Tech Screen Reader là Alt, phím Access Tech Screen Reader + O nhập một ký tự trong trường văn bản; hãy nhấn Alt + Phím cách, rồi nhấn Alt + Phím cách lần nữa để tìm biểu tượng cảm xúc. Trong các sơ đồ bàn phím khác, bạn có thể gán các lệnh này trong **Phím tắt**, trong danh mục **Chỉnh sửa văn bản**.
 
@@ -498,11 +498,11 @@ Trong các sơ đồ cho điện thoại có bàn phím, **Tìm biểu tượng 
 - Các phím xoá sẽ xoá.
 - Enter, Esc hoặc Quay lại tắt chế độ chỉnh sửa.
 
-Các phím nhập khác không làm gì trong chế độ chỉnh sửa. Trong trường mật khẩu, R đọc "Không đọc trong trường mật khẩu", và C sao chép mà không đọc văn bản. Chế độ chỉnh sửa cần bàn phím Access Tech Screen Reader. Trong các sơ đồ cho điện thoại có bàn phím, phím tắt của chế độ này là phím Access Tech Screen Reader + C, hoặc phím Access Tech Screen Reader + Shift + Enter khi Alt là phím Access Tech Screen Reader.
+Các phím nhập khác không làm gì trong chế độ chỉnh sửa. Trong trường mật khẩu, R đọc "Không đọc trong trường mật khẩu", và C sao chép mà không đọc văn bản. Chế độ chỉnh sửa cần bàn phím Access Tech. Trong các sơ đồ cho điện thoại có bàn phím, phím tắt của chế độ này là phím Access Tech Screen Reader + C, hoặc phím Access Tech Screen Reader + Shift + Enter khi Alt là phím Access Tech Screen Reader.
 
 #### Tự động sửa và gợi ý từ {#keyboards-word-suggestions}
 
-Bàn phím Access Tech Screen Reader có thể sửa từ bạn nhập và gợi ý từ cho từ đó. Cả hai tính năng đều tắt theo mặc định, trong **Nhập** > **Bàn phím thực**:
+Bàn phím Access Tech có thể sửa từ bạn nhập và gợi ý từ cho từ đó. Cả hai tính năng đều tắt theo mặc định, trong **Nhập** > **Bàn phím thực**:
 
 - **Tự động sửa**: khi bạn nhập Phím cách, dấu câu hoặc Enter sau một từ sai chính tả, từ sửa lỗi được đặt vào vị trí đó, và Access Tech Screen Reader đọc từ sửa lỗi, chẳng hạn như "receive, đã sửa". Các từ bắt đầu bằng chữ hoa ở giữa câu, các từ có chữ hoa sau chữ cái đầu tiên và các từ được nhập toàn bộ bằng chữ hoa được giữ nguyên như khi nhập. Các từ đúng chính tả, chẳng hạn như gestures và swipes, được giữ nguyên như khi nhập. Trong tiếng Anh, i, im và dont trở thành I, I'm và don't.
 - **Gợi ý từ**: khi bạn nhập một từ, Mũi tên lên và Mũi tên xuống đi qua các từ sửa lỗi và các từ dài hơn bắt đầu bằng phần bạn đã nhập, chẳng hạn như "keyboard, 1 trên 8" cho "keyb". Trên Zinwa Q25, bàn di chuột gửi các phím này. Enter, hoặc nhấp bàn di chuột, nhập gợi ý cùng dấu cách; Phím cách hoặc dấu câu nhập gợi ý theo sau là ký tự đó. Quay lại hoặc Esc đóng danh sách và giữ nguyên từ như khi nhập. Mọi phím khác đóng danh sách và thực hiện chức năng của nó, nên Backspace xoá một chữ cái và một chữ cái được nhập. Khi không có từ nào đang được nhập, sau Phím cách, dấu câu hoặc di chuyển con trỏ, Mũi tên lên và Mũi tên xuống di chuyển trong văn bản như trước.
@@ -525,7 +525,7 @@ Các từ bạn nhập và chọn được xếp hạng cao hơn trong gợi ý.
 
 **Ngôn ngữ danh sách từ** đặt ngôn ngữ của các từ: **Ngôn ngữ hệ thống**, mặc định, hoặc một trong các ngôn ngữ English (US), English (UK), tiếng Đức, tiếng Tây Ban Nha, tiếng Pháp, tiếng Bồ Đào Nha (Brazil), tiếng Bồ Đào Nha (Bồ Đào Nha), tiếng Hungary, tiếng Thổ Nhĩ Kỳ, tiếng Nga, tiếng Ukraina và tiếng Ả Rập, mỗi ngôn ngữ được liệt kê bằng tên riêng của nó, chẳng hạn như Deutsch. Khi không có danh sách từ cho ngôn ngữ hệ thống, không có gì được sửa hoặc gợi ý cho đến khi bạn chọn một ngôn ngữ. Việc sửa lỗi có tính đến các phím trong bố cục bàn phím của bạn: chữ cái được nhập nhầm sang phím bên cạnh được sửa trước. Chữ cái được nhập thiếu dấu, chẳng hạn như fur cho für, cũng được sửa.
 
-**Nhập** > **Spelling** có phần cài đặt trình kiểm tra chính tả, áp dụng cho bàn phím Access Tech Screen Reader, hiệu đính, bàn phím chữ nổi và bàn phím viết tay, có hoặc không có bàn phím thực. **Spell checker** đặt yếu tố quyết định một từ có đúng chính tả hay không: **Android spell checker**, mặc định, là trình kiểm tra chính tả được chọn trong phần cài đặt Android, chẳng hạn như trình kiểm tra của Gboard; **Downloaded dictionary**, từ điển Hunspell dung lượng từ 0,5 đến 9 MB mà bạn tải xuống trong Access Tech Screen Reader; hoặc **Off**, khi đó chỉ danh sách từ quyết định. Hầu hết trình kiểm tra chính tả của Android chấp nhận mọi từ được nhập bằng bàn phím khác: trình kiểm tra của Gboard chỉ kiểm tra khi Gboard là bàn phím hiện tại, và trình kiểm tra của Samsung chấp nhận mọi từ. Access Tech Screen Reader kiểm tra điều này bằng một từ không có thật và không dùng trình kiểm tra như vậy; khi đó danh sách từ quyết định. **Spell checker language** đặt ngôn ngữ được kiểm tra: **Word list language**, mặc định, hoặc một trong các ngôn ngữ của danh sách từ, chẳng hạn như English (UK) trên điện thoại đặt là English (US). Với **Downloaded dictionary**, chọn **Download dictionary**, mục này hiển thị ngôn ngữ và dung lượng trước khi tải xuống; trước khi tải, chính tả không được kiểm tra. Đi kèm từ điển là một mô hình ngữ cảnh của ngôn ngữ, dung lượng từ 1 đến 2 MB, xếp hạng các từ sửa lỗi theo từ đứng trước, bất kể trình kiểm tra chính tả nào được chọn. **Delete dictionary** xoá cả hai. Với **Downloaded dictionary**, từ điển cũng tìm các từ sai chính tả cho chế độ điều khiển chức năng đọc **Hiệu đính**, gợi ý lỗi chính tả và trình đơn gợi ý, kể cả trên bàn phím chữ nổi, và bàn phím viết tay đặt từ đúng chính tả lên đầu trong các cách đọc của nó; nếu không, các tính năng này dùng trình kiểm tra chính tả của Android hoặc không dùng trình kiểm tra nào, như trước. Ngoài ra không có gì được tải xuống.
+**Nhập** > **Spelling** có phần cài đặt trình kiểm tra chính tả, áp dụng cho bàn phím Access Tech, hiệu đính, bàn phím chữ nổi và bàn phím viết tay, có hoặc không có bàn phím thực. **Spell checker** đặt yếu tố quyết định một từ có đúng chính tả hay không: **Android spell checker**, mặc định, là trình kiểm tra chính tả được chọn trong phần cài đặt Android, chẳng hạn như trình kiểm tra của Gboard; **Downloaded dictionary**, từ điển Hunspell dung lượng từ 0,5 đến 9 MB mà bạn tải xuống trong Access Tech Screen Reader; hoặc **Off**, khi đó chỉ danh sách từ quyết định. Hầu hết trình kiểm tra chính tả của Android chấp nhận mọi từ được nhập bằng bàn phím khác: trình kiểm tra của Gboard chỉ kiểm tra khi Gboard là bàn phím hiện tại, và trình kiểm tra của Samsung chấp nhận mọi từ. Access Tech Screen Reader kiểm tra điều này bằng một từ không có thật và không dùng trình kiểm tra như vậy; khi đó danh sách từ quyết định. **Spell checker language** đặt ngôn ngữ được kiểm tra: **Word list language**, mặc định, hoặc một trong các ngôn ngữ của danh sách từ, chẳng hạn như English (UK) trên điện thoại đặt là English (US). Với **Downloaded dictionary**, chọn **Download dictionary**, mục này hiển thị ngôn ngữ và dung lượng trước khi tải xuống; trước khi tải, chính tả không được kiểm tra. Đi kèm từ điển là một mô hình ngữ cảnh của ngôn ngữ, dung lượng từ 1 đến 2 MB, xếp hạng các từ sửa lỗi theo từ đứng trước, bất kể trình kiểm tra chính tả nào được chọn. **Delete dictionary** xoá cả hai. Với **Downloaded dictionary**, từ điển cũng tìm các từ sai chính tả cho chế độ điều khiển chức năng đọc **Hiệu đính**, gợi ý lỗi chính tả và trình đơn gợi ý, kể cả trên bàn phím chữ nổi, và bàn phím viết tay đặt từ đúng chính tả lên đầu trong các cách đọc của nó; nếu không, các tính năng này dùng trình kiểm tra chính tả của Android hoặc không dùng trình kiểm tra nào, như trước. Ngoài ra không có gì được tải xuống.
 
 Tự động sửa và gợi ý từ không được dùng trong trường mật khẩu, địa chỉ email, địa chỉ web và số, cũng như trong các trường được đánh dấu không gợi ý.
 
@@ -533,9 +533,9 @@ Khi không có phím mũi tên, dùng các lệnh **Gợi ý từ tiếp theo**,
 
 #### Trường mật khẩu {#keyboards-passwords}
 
-Android chỉ cung cấp cho trình đọc màn hình các dấu đầu dòng cho văn bản của trường mật khẩu, nên Access Tech Screen Reader đọc "dấu đầu dòng" cho mỗi ký tự. Bàn phím Access Tech Screen Reader đọc văn bản của trường mà nó nhập vào, và Access Tech Screen Reader có thể đọc các ký tự theo hai cách.
+Android chỉ cung cấp cho trình đọc màn hình các dấu đầu dòng cho văn bản của trường mật khẩu, nên Access Tech Screen Reader đọc "dấu đầu dòng" cho mỗi ký tự. Bàn phím Access Tech đọc văn bản của trường mà nó nhập vào, và Access Tech Screen Reader có thể đọc các ký tự theo hai cách.
 
-**Nhập** > **Bàn phím thực** > **Đọc ký tự mật khẩu**, tắt theo mặc định: trong trường mật khẩu đang được chỉnh sửa bằng bàn phím Access Tech Screen Reader, Access Tech Screen Reader đọc:
+**Nhập** > **Bàn phím thực** > **Đọc ký tự mật khẩu**, tắt theo mặc định: trong trường mật khẩu đang được chỉnh sửa bằng bàn phím Access Tech, Access Tech Screen Reader đọc:
 
 - Từng ký tự được nhập, chẳng hạn như "chữ hoa P", "a còng" hoặc "1". Các ký tự được đọc tên như trong các trường văn bản khác, và chữ hoa tuân theo **Độ chi tiết** > **Chữ cái viết hoa**.
 - Từng ký tự bị xoá bằng Backspace hoặc Delete, chẳng hạn như "Đã xóa a".
@@ -544,11 +544,11 @@ Android chỉ cung cấp cho trình đọc màn hình các dấu đầu dòng ch
 
 Văn bản được dán hoặc tự động điền, trường bị xoá trống, phần được chọn và các thao tác di chuyển qua nhiều ký tự được đọc như trước, với dấu đầu dòng.
 
-**Đánh vần trường mật khẩu**, trong danh mục lệnh **Chỉnh sửa văn bản**, đánh vần toàn bộ văn bản của trường mật khẩu đang được chỉnh sửa, mỗi ký tự cùng vị trí của nó, chẳng hạn như "1 chữ hoa P, 2 a, 3 a còng, 4 1". Chữ hoa luôn được đọc là "chữ hoa". Lệnh này hoạt động dù **Đọc ký tự mật khẩu** bật hay tắt. Trong trường văn bản không phải trường mật khẩu, lệnh đọc "Không phải trường mật khẩu"; khi không có bàn phím Access Tech Screen Reader trong trường văn bản, lệnh đọc "Cần có bàn phím Access Tech Screen Reader trong trường văn bản". Trong các sơ đồ cho điện thoại có bàn phím, phím tắt của lệnh là phím Access Tech Screen Reader + Y, hoặc phím Access Tech Screen Reader + Shift + Phím cách khi Alt là phím Access Tech Screen Reader. Trong các sơ đồ bàn phím khác, hãy gán phím tắt trong **Phím tắt**. Bạn cũng có thể gán lệnh cho một cử chỉ hoặc thêm vào Trình đơn Access Tech Screen Reader.
+**Đánh vần trường mật khẩu**, trong danh mục lệnh **Chỉnh sửa văn bản**, đánh vần toàn bộ văn bản của trường mật khẩu đang được chỉnh sửa, mỗi ký tự cùng vị trí của nó, chẳng hạn như "1 chữ hoa P, 2 a, 3 a còng, 4 1". Chữ hoa luôn được đọc là "chữ hoa". Lệnh này hoạt động dù **Đọc ký tự mật khẩu** bật hay tắt. Trong trường văn bản không phải trường mật khẩu, lệnh đọc "Không phải trường mật khẩu"; khi không có bàn phím Access Tech trong trường văn bản, lệnh đọc "Cần có bàn phím Access Tech trong trường văn bản". Trong các sơ đồ cho điện thoại có bàn phím, phím tắt của lệnh là phím Access Tech Screen Reader + Y, hoặc phím Access Tech Screen Reader + Shift + Phím cách khi Alt là phím Access Tech Screen Reader. Trong các sơ đồ bàn phím khác, hãy gán phím tắt trong **Phím tắt**. Bạn cũng có thể gán lệnh cho một cử chỉ hoặc thêm vào Trình đơn Access Tech Screen Reader.
 
 Các ký tự mật khẩu chỉ được đọc theo hai cách này. Các ký tự này không được giữ cho **Nhắc lại cụm từ được nói gần đây nhất**, **Đánh vần cụm từ được nói gần đây nhất**, **Sao chép cụm từ được nói gần đây nhất** hoặc **Nhật ký lời nói**, và Access Tech Screen Reader chỉ ghi nhật ký số ký tự của một trường.
 
-Các trường văn bản tiêu chuẩn của Android cung cấp văn bản của chúng cho bàn phím Access Tech Screen Reader, và hầu hết ứng dụng cũng vậy. Khi một ứng dụng không cung cấp, Access Tech Screen Reader đọc "dấu đầu dòng" như trước, và **Đánh vần trường mật khẩu** đọc "Không lấy được văn bản trường mật khẩu".
+Các trường văn bản tiêu chuẩn của Android cung cấp văn bản của chúng cho bàn phím Access Tech, và hầu hết ứng dụng cũng vậy. Khi một ứng dụng không cung cấp, Access Tech Screen Reader đọc "dấu đầu dòng" như trước, và **Đánh vần trường mật khẩu** đọc "Không lấy được văn bản trường mật khẩu".
 
 ### Các chế độ cài đặt bàn phím khác {#keyboards-other-settings}
 

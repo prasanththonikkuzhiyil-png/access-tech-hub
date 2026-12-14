@@ -422,19 +422,19 @@ Jika Sym menjadi tombol Access Tech Screen Reader, lapisan simbol keyboard tidak
 
 - **Tombol huruf menekan tombol keypad**: berlaku untuk keyboard yang tombol hurufnya juga memuat angka. Contohnya ponsel BlackBerry, Unihertz, dan Zinwa, yang tombol W, E, dan R-nya juga berarti 1, 2, dan 3. Tombol huruf menekan tombol di pad PIN layar kunci, keypad panggilan, dan kalkulator. Di keypad panggilan, nada keypad ikut diputar. Di kalkulator, karakter Alt dari huruf, seperti + dan -, menekan tombol operator. Di layar kunci, tombol angka juga menekan tombol pad PIN, sedangkan Enter dan Backspace menekan tombol Enter dan Hapus di pad tersebut. Huruf atau angka yang ditekan sebelum pad PIN tampil akan membuka pad PIN dan mengetikkan angkanya, atau membuka kunci perangkat jika PIN tidak diperlukan, seperti saat Extend Unlock membuat perangkat tetap tidak terkunci. Tombol dengan pengubah, tombol angka di luar layar kunci, dan tombol yang diketik ke kolom teks, seperti kolom sandi layar kunci, tidak diambil. Setelan ini aktif secara default, dan hanya ditampilkan untuk keyboard semacam itu.
 - **Enter mengirim pesan**: di kolom pesan pada aplikasi perpesanan, seperti Messages, WhatsApp, Telegram, Signal, atau Slack, saat ada teks di dalamnya, Enter menekan tombol Kirim milik aplikasi. Shift + Enter dan Alt + Enter diteruskan ke aplikasi, yang mengetikkan baris baru. Jika **Mulai mengedit kolom teks** disetel ke **Saat Tab atau diaktifkan** atau **Saat diaktifkan**, dan saat navigasi tombol panah aktif, Enter pada kolom pesan yang baru dituju fokus Access Tech Screen Reader mengaktifkan kolom itu, alih-alih mengirim. Setelan ini bekerja dengan keyboard fisik apa saja, dan nonaktif secara default. Tombol Kirim pada ponsel berkeyboard, seperti tombol panggil hijau pada Zinwa Q25, menekan tombol Kirim di kolom pesan yang sama, baik setelan ini aktif maupun nonaktif. Di aplikasi tersebut, tombol ini juga menekan tombol Kirim yang ditampilkan di luar kolom, seperti tombol untuk pesan suara yang sedang direkam. Di tempat lain, tombol ini diteruskan ke ponsel seperti biasa.
-- **Keyboard Access Tech Screen Reader**: membuka daftar keyboard di setelan Android, tempat Anda mengaktifkan Keyboard Access Tech Screen Reader. Lihat [](#keyboards-sandfly-keyboard).
-- **Ketikan tombol yang ditahan**: karakter yang diketik saat tombol ditahan dengan Keyboard Access Tech Screen Reader.
-- **Karakter saat tombol ditekan dua kali**: karakter yang diketik saat tombol ditekan dua kali dengan Keyboard Access Tech Screen Reader. Lihat [](#keyboards-double-press).
-- **Spasi dua kali mengetikkan titik**: dengan Keyboard Access Tech Screen Reader, Spasi yang ditekan dua kali setelah sebuah kata mengetikkan titik dan spasi. Nonaktif secara default.
-- **Input braille**, **Penekanan tombol braille**, dan **Tombol braille**: dengan Keyboard Access Tech Screen Reader, enam tombol mengetikkan sel braille. **Input braille** nonaktif secara default. Lihat [](#keyboards-braille-input).
-- **Kontraksi UEB** dan **Singkatan**: dengan Keyboard Access Tech Screen Reader, Spasi atau Enter setelah singkatan mengetikkan teks yang diwakilinya, seperti today untuk td. **Kontraksi UEB** nonaktif secara default. Lihat [](#keyboards-abbreviations).
-- **Koreksi otomatis**, **Saran kata**, **Ucapkan saran**, **Enter mengetik saran yang diucapkan**, **Bahasa daftar kata**, dan **Hapus kata yang dipelajari**: koreksi dan saran untuk kata yang sedang diketik dengan Keyboard Access Tech Screen Reader. **Koreksi otomatis** dan **Saran kata** nonaktif secara default. Lihat [](#keyboards-word-suggestions).
-- **Ucapkan karakter sandi**: dengan Keyboard Access Tech Screen Reader, di kolom sandi, Access Tech Screen Reader mengucapkan setiap karakter yang diketik, dihapus, atau dilewati, alih-alih "butir". Nonaktif secara default. Lihat [](#keyboards-passwords).
+- **Keyboard Access Tech**: membuka daftar keyboard di setelan Android, tempat Anda mengaktifkan Keyboard Access Tech. Lihat [](#keyboards-sandfly-keyboard).
+- **Ketikan tombol yang ditahan**: karakter yang diketik saat tombol ditahan dengan Keyboard Access Tech.
+- **Karakter saat tombol ditekan dua kali**: karakter yang diketik saat tombol ditekan dua kali dengan Keyboard Access Tech. Lihat [](#keyboards-double-press).
+- **Spasi dua kali mengetikkan titik**: dengan Keyboard Access Tech, Spasi yang ditekan dua kali setelah sebuah kata mengetikkan titik dan spasi. Nonaktif secara default.
+- **Input braille**, **Penekanan tombol braille**, dan **Tombol braille**: dengan Keyboard Access Tech, enam tombol mengetikkan sel braille. **Input braille** nonaktif secara default. Lihat [](#keyboards-braille-input).
+- **Kontraksi UEB** dan **Singkatan**: dengan Keyboard Access Tech, Spasi atau Enter setelah singkatan mengetikkan teks yang diwakilinya, seperti today untuk td. **Kontraksi UEB** nonaktif secara default. Lihat [](#keyboards-abbreviations).
+- **Koreksi otomatis**, **Saran kata**, **Ucapkan saran**, **Enter mengetik saran yang diucapkan**, **Bahasa daftar kata**, dan **Hapus kata yang dipelajari**: koreksi dan saran untuk kata yang sedang diketik dengan Keyboard Access Tech. **Koreksi otomatis** dan **Saran kata** nonaktif secara default. Lihat [](#keyboards-word-suggestions).
+- **Ucapkan karakter sandi**: dengan Keyboard Access Tech, di kolom sandi, Access Tech Screen Reader mengucapkan setiap karakter yang diketik, dihapus, atau dilewati, alih-alih "butir". Nonaktif secara default. Lihat [](#keyboards-passwords).
 - **Setelan keyboard fisik Android**: membuka setelan keyboard fisik Android, seperti tata letak keyboard.
 
-### Keyboard Access Tech Screen Reader {#keyboards-sandfly-keyboard}
+### Keyboard Access Tech {#keyboards-sandfly-keyboard}
 
-Keyboard Access Tech Screen Reader adalah metode input untuk keyboard fisik. Keyboard ini tidak menampilkan tombol apa pun di layar. Tombol tetap mengetik seperti tanpa keyboard ini. Keyboard Access Tech Screen Reader menambahkan:
+Keyboard Access Tech adalah metode input untuk keyboard fisik. Keyboard ini tidak menampilkan tombol apa pun di layar. Tombol tetap mengetik seperti tanpa keyboard ini. Keyboard Access Tech menambahkan:
 
 - Informasi pasti tentang apakah sebuah kolom teks menerima ketikan Anda. Dengan begitu, pintasan satu tombol dan Enter pada peta tombol ponsel berkeyboard bekerja di tempat yang tepat.
 - Tombol yang ditahan untuk mengetikkan karakter Alt tombol tersebut atau huruf kapitalnya.
@@ -447,30 +447,30 @@ Keyboard Access Tech Screen Reader adalah metode input untuk keyboard fisik. Key
 - Koreksi otomatis dan saran kata.
 - Karakter di kolom sandi, yang oleh Android hanya diberikan kepada pembaca layar sebagai butir.
 
-Keyboard Access Tech Screen Reader tidak tersedia di jam tangan dan TV.
+Keyboard Access Tech tidak tersedia di jam tangan dan TV.
 
-#### Mengaktifkan Keyboard Access Tech Screen Reader {#keyboards-turn-on-sandfly-keyboard}
+#### Mengaktifkan Keyboard Access Tech {#keyboards-turn-on-sandfly-keyboard}
 
 1. Hubungkan keyboard, atau gunakan keyboard bawaan ponsel berkeyboard.
-2. Di setelan Access Tech Screen Reader, buka **Mengetik** > **Keyboard fisik** > **Keyboard Access Tech Screen Reader**.
-3. Aktifkan **Keyboard Access Tech Screen Reader** di daftar keyboard.
-4. Di kolom teks, beralih ke Keyboard Access Tech Screen Reader dengan pengalih keyboard Android, atau dengan perintah **Ganti keyboard**. Perintah ini beralih ke keyboard aktif berikutnya. **Ganti keyboard** memerlukan Android 11 atau yang lebih baru.
+2. Di setelan Access Tech Screen Reader, buka **Mengetik** > **Keyboard fisik** > **Keyboard Access Tech**.
+3. Aktifkan **Keyboard Access Tech** di daftar keyboard.
+4. Di kolom teks, beralih ke Keyboard Access Tech dengan pengalih keyboard Android, atau dengan perintah **Ganti keyboard**. Perintah ini beralih ke keyboard aktif berikutnya. **Ganti keyboard** memerlukan Android 11 atau yang lebih baru.
 
-Saat Keyboard Access Tech Screen Reader digunakan, keyboard di layar tidak tampil.
+Saat Keyboard Access Tech digunakan, keyboard di layar tidak tampil.
 
 #### Tombol yang ditahan {#keyboards-held-keys}
 
-**Mengetik** > **Keyboard fisik** > **Ketikan tombol yang ditahan** mengatur karakter yang diketik saat Anda menahan tombol karakter dengan Keyboard Access Tech Screen Reader:
+**Mengetik** > **Keyboard fisik** > **Ketikan tombol yang ditahan** mengatur karakter yang diketik saat Anda menahan tombol karakter dengan Keyboard Access Tech:
 
 - **Karakter Alt**: karakter Alt dari tombol tersebut, seperti di keyboard BlackBerry, atau huruf kapitalnya jika tombol itu tidak memiliki karakter Alt. Ini adalah default.
 - **Huruf kapital**: huruf kapitalnya.
-- **Karakter berulang**: karakter tersebut diulang, seperti tanpa Keyboard Access Tech Screen Reader.
+- **Karakter berulang**: karakter tersebut diulang, seperti tanpa Keyboard Access Tech.
 
-Tombol mengetikkan karakternya sendiri terlebih dahulu. Saat Android mulai mengulang karakter itu, Keyboard Access Tech Screen Reader menggantinya dengan karakter untuk tombol yang ditahan.
+Tombol mengetikkan karakternya sendiri terlebih dahulu. Saat Android mulai mengulang karakter itu, Keyboard Access Tech menggantinya dengan karakter untuk tombol yang ditahan.
 
 #### Penekanan dua kali {#keyboards-double-press}
 
-**Mengetik** > **Keyboard fisik** > **Karakter saat tombol ditekan dua kali** mencantumkan tombol dan karakter yang diketik saat tombol itu ditekan dua kali dengan Keyboard Access Tech Screen Reader, seperti ğ untuk G, ö untuk O, atau ä untuk E. **Tambahkan tombol** menambahkan entri baru: masukkan karakter tombol di **Tombol**, dan 1 hingga 16 karakter di **Karakter saat ditekan dua kali**. Pilih tombol untuk **Edit** atau **Hapus**. Daftar ini kosong secara default.
+**Mengetik** > **Keyboard fisik** > **Karakter saat tombol ditekan dua kali** mencantumkan tombol dan karakter yang diketik saat tombol itu ditekan dua kali dengan Keyboard Access Tech, seperti ğ untuk G, ö untuk O, atau ä untuk E. **Tambahkan tombol** menambahkan entri baru: masukkan karakter tombol di **Tombol**, dan 1 hingga 16 karakter di **Karakter saat ditekan dua kali**. Pilih tombol untuk **Edit** atau **Hapus**. Daftar ini kosong secara default.
 
 Tekanan pertama mengetikkan karakter tombol tersebut. Jika Anda menekan tombol yang sama lagi dalam 350 milidetik, tanpa tombol lain atau perpindahan kursor di antaranya, karakter itu diganti dengan karakter tekan dua kali. Setelah huruf kapital, seperti dengan Shift, penekanan dua kali mengetikkan huruf kapitalnya, seperti Ğ. Tombol yang tidak ada di daftar mengetik seperti biasa.
 
@@ -480,7 +480,7 @@ Penekanan dua kali tidak berlaku di kolom sandi.
 
 #### Input braille {#keyboards-braille-input}
 
-Dengan **Mengetik** > **Keyboard fisik** > **Input braille** aktif, enam tombol keyboard fisik menjadi tombol braille, dan Keyboard Access Tech Screen Reader mengetikkan braille dengannya. Sel-selnya melalui tabel braille dan tingkat braille keyboard braille, sehingga braille kontraksi berfungsi seperti di layar. Lihat [](#braille-keyboard-languages). Braille input nonaktif secara default.
+Dengan **Mengetik** > **Keyboard fisik** > **Input braille** aktif, enam tombol keyboard fisik menjadi tombol braille, dan Keyboard Access Tech mengetikkan braille dengannya. Sel-selnya melalui tabel braille dan tingkat braille keyboard braille, sehingga braille kontraksi berfungsi seperti di layar. Lihat [](#braille-keyboard-languages). Braille input nonaktif secara default.
 
 **Tombol braille** menentukan tombol mana yang menjadi titik:
 
@@ -503,7 +503,7 @@ Sel dan kata diucapkan sesuai setelan **Gema keyboard braille**. Lihat [](#typin
 
 #### Singkatan {#keyboards-abbreviations}
 
-Dengan Keyboard Access Tech Screen Reader, Spasi atau Enter setelah singkatan menggantinya dengan teks yang diwakilinya, dan Access Tech Screen Reader mengucapkan teks itu. Tanda baca boleh ada di antaranya: td. lalu Spasi mengetikkan "today. ".
+Dengan Keyboard Access Tech, Spasi atau Enter setelah singkatan menggantinya dengan teks yang diwakilinya, dan Access Tech Screen Reader mengucapkan teks itu. Tanda baca boleh ada di antaranya: td. lalu Spasi mengetikkan "today. ".
 
 - **Mengetik** > **Keyboard fisik** > **Kontraksi UEB**, nonaktif secara default: kontraksi Unified English Braille, diketik dengan huruf sel-selnya. Ini mencakup wordsign alfabet, seperti b untuk but, c untuk can, dan x untuk it; ch untuk child, sh untuk shall, th untuk this, wh untuk which, ou untuk out, st untuk still, dan en untuk enough; serta shortform, seperti td untuk today, abv untuk above, dan brl untuk braille. Sel kontraksi di dalam shortform diketik sebagai hurufnya: sch untuk such, shd untuk should, themvs untuk themselves. Kontraksi dengan sel yang bukan huruf, seperti titik 5-6 + n untuk -ation, tidak dapat diketik. Shortform bet, ben, dan alt tidak disertakan karena merupakan kata tersendiri.
 - **Mengetik** > **Keyboard fisik** > **Singkatan** mencantumkan singkatan yang Anda tambahkan. **Tambahkan singkatan** menambahkan satu: masukkan 1 hingga 32 huruf di **Singkatan**, dan hingga 500 karakter dalam satu baris di **Teks**. Pilih singkatan untuk **Edit** atau **Hapus**. Singkatan Anda didahulukan dari UEB contractions. Agar sebuah kontraksi tidak diperluas, tambahkan kontraksi itu dengan dirinya sendiri sebagai teks, seperti st untuk st.
@@ -523,7 +523,7 @@ Dengan **Ucapkan saran** aktif, keyboard mengucapkan teks singkatan saat Anda me
 3. Tekan tombol panah, atau Tab dan Shift + Tab, untuk berpindah melalui hasil yang cocok. Access Tech Screen Reader membacakan setiap hasil beserta posisinya, seperti "1 dari 5".
 4. Tekan Enter untuk mengetikkan karakter tersebut.
 
-Alt + Spasi beralih antara penelusuran emoji dan daftar simbol. Backspace menghapus huruf terakhir yang diketik, dan menutup daftar jika belum ada yang diketik. Kembali atau Escape menutup daftar. Jika Keyboard Access Tech Screen Reader tidak sedang digunakan di kolom teks, perintah ini mengucapkan "Memerlukan Keyboard Access Tech Screen Reader di kolom teks".
+Alt + Spasi beralih antara penelusuran emoji dan daftar simbol. Backspace menghapus huruf terakhir yang diketik, dan menutup daftar jika belum ada yang diketik. Kembali atau Escape menutup daftar. Jika Keyboard Access Tech tidak sedang digunakan di kolom teks, perintah ini mengucapkan "Memerlukan Keyboard Access Tech di kolom teks".
 
 Pada peta tombol ponsel berkeyboard, **Telusuri emoji** adalah Tombol Access Tech Screen Reader + O, dan **Pilih simbol** adalah Alt + Spasi saat mengedit. Pada Zinwa Q25, Alt + Spasi juga membuka daftar simbol. Jika Tombol Access Tech Screen Reader adalah Alt, Tombol Access Tech Screen Reader + O mengetik karakter di kolom teks; tekan Alt + Spasi, lalu Alt + Spasi lagi untuk penelusuran emoji. Di peta tombol lain, Anda dapat menetapkannya di **Pintasan keyboard**, pada kategori **Pengeditan teks**.
 
@@ -544,11 +544,11 @@ Pada peta tombol ponsel berkeyboard, **Telusuri emoji** adalah Tombol Access Tec
 - Tombol Delete menghapus.
 - Enter, Escape, atau Kembali menonaktifkan mode pengeditan.
 
-Tombol ketik lainnya tidak melakukan apa pun dalam mode pengeditan. Di kolom sandi, R mengucapkan "Tidak dibacakan di kolom sandi", dan C menyalin tanpa mengucapkan teksnya. Mode pengeditan memerlukan Keyboard Access Tech Screen Reader. Pada peta tombol ponsel berkeyboard, pintasannya adalah Tombol Access Tech Screen Reader + C, atau Tombol Access Tech Screen Reader + Shift + Enter jika Alt adalah Tombol Access Tech Screen Reader.
+Tombol ketik lainnya tidak melakukan apa pun dalam mode pengeditan. Di kolom sandi, R mengucapkan "Tidak dibacakan di kolom sandi", dan C menyalin tanpa mengucapkan teksnya. Mode pengeditan memerlukan Keyboard Access Tech. Pada peta tombol ponsel berkeyboard, pintasannya adalah Tombol Access Tech Screen Reader + C, atau Tombol Access Tech Screen Reader + Shift + Enter jika Alt adalah Tombol Access Tech Screen Reader.
 
 #### Koreksi otomatis dan saran kata {#keyboards-word-suggestions}
 
-Keyboard Access Tech Screen Reader dapat mengoreksi kata yang Anda ketik dan menyarankan kata untuknya. Keduanya nonaktif secara default, di **Mengetik** > **Keyboard fisik**:
+Keyboard Access Tech dapat mengoreksi kata yang Anda ketik dan menyarankan kata untuknya. Keduanya nonaktif secara default, di **Mengetik** > **Keyboard fisik**:
 
 - **Koreksi otomatis**: saat Anda mengetik Spasi, tanda baca, atau Enter setelah kata yang salah eja, koreksinya menggantikan kata tersebut, dan Access Tech Screen Reader mengucapkannya, seperti "receive, dikoreksi". Kata yang diawali huruf kapital di tengah kalimat, kata dengan huruf kapital setelah huruf pertama, dan kata yang diketik seluruhnya dengan huruf kapital dibiarkan seperti yang diketik. Kata yang ejaannya benar, seperti gestures dan swipes, dibiarkan seperti yang diketik. Dalam bahasa Inggris, i, im, dan dont menjadi I, I'm, dan don't.
 - **Saran kata**: saat Anda mengetik kata, Panah Atas dan Panah Bawah berpindah di antara koreksi dan kata yang lebih panjang yang diawali teks yang Anda ketik, seperti "keyboard, 1 dari 8" untuk "keyb". Di Zinwa Q25, trackpad mengirim tombol-tombol ini. Enter, atau klik trackpad, mengetikkan saran disertai spasi; Spasi atau tanda baca mengetikkannya diikuti karakter tersebut. Kembali atau Escape menutup daftar dan mempertahankan kata seperti yang diketik. Tombol lain menutup daftar dan menjalankan fungsinya, sehingga Backspace menghapus huruf dan huruf diketik. Saat tidak ada kata yang sedang diketik, setelah Spasi, tanda baca, atau perpindahan kursor, Panah Atas dan Panah Bawah berpindah di dalam teks seperti sebelumnya.
@@ -571,7 +571,7 @@ Kata yang Anda ketik dan pilih mendapat peringkat lebih tinggi dalam saran. Kata
 
 **Bahasa daftar kata** mengatur bahasa kata: **Bahasa sistem** (default), atau salah satu dari bahasa Inggris (AS), Inggris (Inggris Raya), Jerman, Spanyol, Prancis, Portugis (Brasil), Portugis (Portugal), Hungaria, Turki, Rusia, Ukraina, dan Arab, masing-masing dicantumkan dengan namanya sendiri, seperti Deutsch. Tanpa daftar kata untuk bahasa sistem, tidak ada yang dikoreksi atau disarankan hingga Anda memilih salah satunya. Koreksi memperhitungkan tombol tata letak keyboard Anda: huruf yang diketik untuk tombol di sebelahnya dikoreksi lebih dulu. Huruf yang diketik tanpa aksennya, seperti fur untuk für, juga dikoreksi.
 
-**Mengetik** > **Ejaan** berisi setelan pemeriksa ejaan, yang berlaku untuk keyboard Access Tech Screen Reader, pemeriksaan tata bahasa, keyboard braille, dan keyboard tulisan tangan, dengan atau tanpa keyboard fisik. **Pemeriksa ejaan** mengatur apa yang menentukan apakah ejaan kata benar: **Pemeriksa ejaan Android** (default), yaitu pemeriksa ejaan yang dipilih di setelan Android, seperti milik Gboard; **Kamus yang diunduh**, kamus Hunspell 0,5 hingga 9 MB yang Anda unduh di Access Tech Screen Reader; atau **Nonaktif**, sehingga hanya daftar kata yang menentukan. Sebagian besar pemeriksa ejaan Android menerima setiap kata yang diketik dengan keyboard lain: milik Gboard hanya memeriksa saat Gboard menjadi keyboard saat ini, dan milik Samsung menerima setiap kata. Access Tech Screen Reader memeriksanya dengan kata buatan dan tidak menggunakan pemeriksa seperti itu; daftar kata yang menentukan. **Bahasa pemeriksa ejaan** mengatur bahasa yang diperiksa: **Bahasa daftar kata** (default), atau salah satu bahasa daftar kata, seperti English (UK) di ponsel yang disetel ke English (US). Dengan **Kamus yang diunduh**, pilih **Unduh kamus**, yang menampilkan bahasa dan ukurannya sebelum diunduh; sebelum itu, ejaan tidak diperiksa. Bersama kamus, diunduh juga model konteks bahasa tersebut, 1 hingga 2 MB, yang mengurutkan koreksi berdasarkan kata sebelumnya, apa pun pemeriksa ejaan yang dipilih. **Hapus kamus** menghapus keduanya. Dengan **Kamus yang diunduh**, kamus juga menemukan kata yang salah eja untuk kontrol baca **Periksa tata bahasa**, petunjuk salah ketik, dan menu saran, juga di keyboard braille, dan keyboard tulisan tangan menempatkan kata yang ejaannya benar di urutan pertama di antara hasil bacaannya; jika tidak, semuanya menggunakan pemeriksa ejaan Android atau tidak ada, seperti sebelumnya. Selain itu, tidak ada yang diunduh.
+**Mengetik** > **Ejaan** berisi setelan pemeriksa ejaan, yang berlaku untuk keyboard Access Tech, pemeriksaan tata bahasa, keyboard braille, dan keyboard tulisan tangan, dengan atau tanpa keyboard fisik. **Pemeriksa ejaan** mengatur apa yang menentukan apakah ejaan kata benar: **Pemeriksa ejaan Android** (default), yaitu pemeriksa ejaan yang dipilih di setelan Android, seperti milik Gboard; **Kamus yang diunduh**, kamus Hunspell 0,5 hingga 9 MB yang Anda unduh di Access Tech Screen Reader; atau **Nonaktif**, sehingga hanya daftar kata yang menentukan. Sebagian besar pemeriksa ejaan Android menerima setiap kata yang diketik dengan keyboard lain: milik Gboard hanya memeriksa saat Gboard menjadi keyboard saat ini, dan milik Samsung menerima setiap kata. Access Tech Screen Reader memeriksanya dengan kata buatan dan tidak menggunakan pemeriksa seperti itu; daftar kata yang menentukan. **Bahasa pemeriksa ejaan** mengatur bahasa yang diperiksa: **Bahasa daftar kata** (default), atau salah satu bahasa daftar kata, seperti English (UK) di ponsel yang disetel ke English (US). Dengan **Kamus yang diunduh**, pilih **Unduh kamus**, yang menampilkan bahasa dan ukurannya sebelum diunduh; sebelum itu, ejaan tidak diperiksa. Bersama kamus, diunduh juga model konteks bahasa tersebut, 1 hingga 2 MB, yang mengurutkan koreksi berdasarkan kata sebelumnya, apa pun pemeriksa ejaan yang dipilih. **Hapus kamus** menghapus keduanya. Dengan **Kamus yang diunduh**, kamus juga menemukan kata yang salah eja untuk kontrol baca **Periksa tata bahasa**, petunjuk salah ketik, dan menu saran, juga di keyboard braille, dan keyboard tulisan tangan menempatkan kata yang ejaannya benar di urutan pertama di antara hasil bacaannya; jika tidak, semuanya menggunakan pemeriksa ejaan Android atau tidak ada, seperti sebelumnya. Selain itu, tidak ada yang diunduh.
 
 Koreksi otomatis dan saran kata tidak digunakan di kolom sandi, alamat email, alamat web, dan angka, maupun di kolom yang ditandai tanpa saran.
 
@@ -579,9 +579,9 @@ Tanpa tombol panah, gunakan perintah **Saran kata berikutnya**, **Saran kata seb
 
 #### Kolom sandi {#keyboards-passwords}
 
-Untuk teks di kolom sandi, Android hanya memberikan butir kepada pembaca layar, sehingga Access Tech Screen Reader mengucapkan "butir" untuk setiap karakter. Keyboard Access Tech Screen Reader dapat membaca teks dari kolom tempatnya mengetik, sehingga Access Tech Screen Reader dapat mengucapkan karakternya dengan dua cara.
+Untuk teks di kolom sandi, Android hanya memberikan butir kepada pembaca layar, sehingga Access Tech Screen Reader mengucapkan "butir" untuk setiap karakter. Keyboard Access Tech dapat membaca teks dari kolom tempatnya mengetik, sehingga Access Tech Screen Reader dapat mengucapkan karakternya dengan dua cara.
 
-**Mengetik** > **Keyboard fisik** > **Ucapkan karakter sandi**, nonaktif secara default: di kolom sandi yang sedang diedit dengan Keyboard Access Tech Screen Reader, Access Tech Screen Reader mengucapkan:
+**Mengetik** > **Keyboard fisik** > **Ucapkan karakter sandi**, nonaktif secara default: di kolom sandi yang sedang diedit dengan Keyboard Access Tech, Access Tech Screen Reader mengucapkan:
 
 - Setiap karakter yang diketik, seperti "huruf kapital P", "di", atau "1". Karakter dinamai seperti di kolom teks lain, dan huruf kapital mengikuti **Panjang respons** > **Huruf kapital**.
 - Setiap karakter yang dihapus dengan Backspace atau Delete, seperti "a dihapus".
@@ -590,11 +590,11 @@ Untuk teks di kolom sandi, Android hanya memberikan butir kepada pembaca layar, 
 
 Teks yang ditempel atau diisi otomatis, kolom yang dikosongkan, pilihan, dan perpindahan melewati lebih dari satu karakter diucapkan seperti sebelumnya, dengan butir.
 
-**Eja kolom sandi**, di kategori perintah **Pengeditan teks**, mengeja seluruh teks kolom sandi yang sedang diedit, setiap karakter beserta posisinya, seperti "1 huruf kapital P, 2 a, 3 di, 4 1". Huruf kapital selalu diucapkan sebagai "huruf kapital". Perintah ini bekerja baik **Ucapkan karakter sandi** aktif maupun nonaktif. Di kolom teks yang bukan kolom sandi, perintah ini mengucapkan "Bukan kolom sandi". Jika Keyboard Access Tech Screen Reader tidak digunakan di kolom teks, perintah ini mengucapkan "Memerlukan keyboard Access Tech Screen Reader di kolom teks". Pada peta tombol ponsel berkeyboard, pintasannya adalah Tombol Access Tech Screen Reader + Y, atau Tombol Access Tech Screen Reader + Shift + Spasi jika Alt adalah Tombol Access Tech Screen Reader. Di peta tombol lain, tetapkan di **Pintasan keyboard**. Anda juga dapat menetapkannya ke gerakan atau menambahkannya ke menu Access Tech Screen Reader.
+**Eja kolom sandi**, di kategori perintah **Pengeditan teks**, mengeja seluruh teks kolom sandi yang sedang diedit, setiap karakter beserta posisinya, seperti "1 huruf kapital P, 2 a, 3 di, 4 1". Huruf kapital selalu diucapkan sebagai "huruf kapital". Perintah ini bekerja baik **Ucapkan karakter sandi** aktif maupun nonaktif. Di kolom teks yang bukan kolom sandi, perintah ini mengucapkan "Bukan kolom sandi". Jika Keyboard Access Tech tidak digunakan di kolom teks, perintah ini mengucapkan "Memerlukan keyboard Access Tech di kolom teks". Pada peta tombol ponsel berkeyboard, pintasannya adalah Tombol Access Tech Screen Reader + Y, atau Tombol Access Tech Screen Reader + Shift + Spasi jika Alt adalah Tombol Access Tech Screen Reader. Di peta tombol lain, tetapkan di **Pintasan keyboard**. Anda juga dapat menetapkannya ke gerakan atau menambahkannya ke menu Access Tech Screen Reader.
 
 Karakter sandi hanya diucapkan dengan dua cara ini. Karakter tersebut tidak disimpan untuk **Ulangi frasa yang terakhir diucapkan**, **Eja frasa yang terakhir diucapkan**, **Salin frasa yang terakhir diucapkan**, atau **Histori ucapan**, dan log Access Tech Screen Reader hanya mencatat jumlah karakter di dalam kolom.
 
-Kolom teks bawaan Android memberikan teksnya kepada Keyboard Access Tech Screen Reader, demikian pula sebagian besar aplikasi. Jika aplikasi tidak memberikannya, Access Tech Screen Reader mengucapkan "butir" seperti sebelumnya, dan **Eja kolom sandi** mengucapkan "Teks kolom sandi tidak tersedia".
+Kolom teks bawaan Android memberikan teksnya kepada Keyboard Access Tech, demikian pula sebagian besar aplikasi. Jika aplikasi tidak memberikannya, Access Tech Screen Reader mengucapkan "butir" seperti sebelumnya, dan **Eja kolom sandi** mengucapkan "Teks kolom sandi tidak tersedia".
 
 ### Setelan keyboard lainnya {#keyboards-other-settings}
 

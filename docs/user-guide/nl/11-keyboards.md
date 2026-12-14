@@ -366,19 +366,19 @@ Met Sym als Access Tech Screen Reader-toets is de symboollaag van het toetsenbor
 
 - **Lettertoetsen drukken op knoppen van het numerieke toetsenblok**: op toetsenborden waarvan de letters cijfers bevatten, zoals op BlackBerry-, Unihertz- en Zinwa-telefoons waar W, E en R 1, 2 en 3 zijn, drukken lettertoetsen op de knoppen van het pincodescherm van het vergrendelscherm, het beltoetsenblok, waar ze de toetsenbloktonen afspelen, en rekenmachines, waar de Alt-tekens van letters, zoals + en -, op de rekenknoppen drukken. Op het vergrendelscherm drukken ook cijfertoetsen op de knoppen van het pincodescherm, en drukken Enter en Backspace op de knoppen Enter en Verwijderen ervan. Een letter of cijfer die wordt ingedrukt voordat het pincodescherm wordt getoond, opent dit scherm en typt het cijfer, of ontgrendelt het apparaat waar geen pincode nodig is, zoals terwijl Extend Unlock het ontgrendeld houdt. Toetsen met een aanpassingstoets, cijfertoetsen buiten het vergrendelscherm en toetsen die in een tekstveld worden getypt, zoals een wachtwoordveld op het vergrendelscherm, worden niet overgenomen. Standaard aan, en alleen getoond voor zulke toetsenborden.
 - **Enter verstuurt berichten**: in het berichtenveld van een berichten-app, zoals Messages, WhatsApp, Telegram, Signal of Slack, met tekst erin, drukt Enter op de knop Verzenden van de app. Shift + Enter en Alt + Enter gaan naar de app, die een nieuwe regel typt. Terwijl navigatie met pijltoetsen aanstaat, en in de toetsenbordtelefoon-keymaps, verstuurt Enter op een berichtenveld waar de Access Tech Screen Reader-focus naartoe is gegaan pas iets als het veld is geactiveerd of als erin is getypt. Dit werkt met elk fysiek toetsenbord, en staat standaard uit. De verzendtoets van een toetsenbordtelefoon, zoals de groene beltoets van de Zinwa Q25, drukt in dezelfde berichtenvelden op de knop Verzenden, of deze instelling nu aan of uit staat. In die apps drukt de verzendtoets ook op een knop Verzenden die buiten het veld wordt getoond, zoals die voor een spraakbericht dat wordt opgenomen; elders gaat de toets zoals gewoonlijk naar de telefoon.
-- **Access Tech Screen Reader-toetsenbord**: opent de lijst met toetsenborden in de Android-instellingen, waar je het Access Tech Screen Reader-toetsenbord aanzet. Zie [](#keyboards-sandfly-keyboard).
-- **Invoer bij ingedrukte toets**: wat een vastgehouden toets typt met het Access Tech Screen Reader-toetsenbord.
-- **Tekens bij twee keer drukken**: wat een twee keer ingedrukte toets typt met het Access Tech Screen Reader-toetsenbord. Zie [](#keyboards-double-press).
-- **Twee keer spatie typt een punt**: met het Access Tech Screen Reader-toetsenbord typt spatie die twee keer na een woord wordt ingedrukt een punt en een spatie. Standaard uit.
-- **Braille input**, **Braille key presses** en **Braille keys**: met het Access Tech Screen Reader-toetsenbord typen zes toetsen braillecellen. **Braille input** staat standaard uit. Zie [](#keyboards-braille-input).
-- **UEB contractions** en **Abbreviations**: met het Access Tech Screen Reader-toetsenbord typt spatie of Enter na een afkorting de tekst waarvoor die staat, zoals today voor td. **UEB contractions** staat standaard uit. Zie [](#keyboards-abbreviations).
-- **Autocorrectie**, **Woordsuggesties**, **Suggestie uitspreken**, **Enter typt de uitgesproken suggestie**, **Taal van de woordenlijst** en **Geleerde woorden verwijderen**: correcties en suggesties voor het woord dat met het Access Tech Screen Reader-toetsenbord wordt getypt. **Autocorrectie** en **Woordsuggesties** staan standaard uit. Zie [](#keyboards-word-suggestions).
-- **Wachtwoordtekens uitspreken**: met het Access Tech Screen Reader-toetsenbord zegt Access Tech Screen Reader in wachtwoordvelden elk getypt, verwijderd of gepasseerd teken in plaats van "opsommingsteken". Standaard uit. Zie [](#keyboards-passwords).
+- **Access Tech-toetsenbord**: opent de lijst met toetsenborden in de Android-instellingen, waar je het Access Tech-toetsenbord aanzet. Zie [](#keyboards-sandfly-keyboard).
+- **Invoer bij ingedrukte toets**: wat een vastgehouden toets typt met het Access Tech-toetsenbord.
+- **Tekens bij twee keer drukken**: wat een twee keer ingedrukte toets typt met het Access Tech-toetsenbord. Zie [](#keyboards-double-press).
+- **Twee keer spatie typt een punt**: met het Access Tech-toetsenbord typt spatie die twee keer na een woord wordt ingedrukt een punt en een spatie. Standaard uit.
+- **Braille input**, **Braille key presses** en **Braille keys**: met het Access Tech-toetsenbord typen zes toetsen braillecellen. **Braille input** staat standaard uit. Zie [](#keyboards-braille-input).
+- **UEB contractions** en **Abbreviations**: met het Access Tech-toetsenbord typt spatie of Enter na een afkorting de tekst waarvoor die staat, zoals today voor td. **UEB contractions** staat standaard uit. Zie [](#keyboards-abbreviations).
+- **Autocorrectie**, **Woordsuggesties**, **Suggestie uitspreken**, **Enter typt de uitgesproken suggestie**, **Taal van de woordenlijst** en **Geleerde woorden verwijderen**: correcties en suggesties voor het woord dat met het Access Tech-toetsenbord wordt getypt. **Autocorrectie** en **Woordsuggesties** staan standaard uit. Zie [](#keyboards-word-suggestions).
+- **Wachtwoordtekens uitspreken**: met het Access Tech-toetsenbord zegt Access Tech Screen Reader in wachtwoordvelden elk getypt, verwijderd of gepasseerd teken in plaats van "opsommingsteken". Standaard uit. Zie [](#keyboards-passwords).
 - **Android-instellingen voor fysiek toetsenbord**: opent de instellingen voor het fysieke toetsenbord van Android, zoals de toetsenbordindeling.
 
-### Het Access Tech Screen Reader-toetsenbord {#keyboards-sandfly-keyboard}
+### Het Access Tech-toetsenbord {#keyboards-sandfly-keyboard}
 
-Het Access Tech Screen Reader-toetsenbord is een invoermethode voor fysieke toetsenborden. Het toont geen toetsen op het scherm. Toetsen typen zoals ze dat zonder het Access Tech Screen Reader-toetsenbord doen; het Access Tech Screen Reader-toetsenbord voegt toe:
+Het Access Tech-toetsenbord is een invoermethode voor fysieke toetsenborden. Het toont geen toetsen op het scherm. Toetsen typen zoals ze dat zonder het Access Tech-toetsenbord doen; het Access Tech-toetsenbord voegt toe:
 
 - Precieze informatie over of een tekstveld overneemt wat je typt, zodat sneltoetsen met losse toetsen en Enter in de toetsenbordtelefoon-keymaps op de juiste plekken werken.
 - Vastgehouden toetsen die het Alt-teken van de toets typen, of de hoofdletter ervan.
@@ -391,30 +391,30 @@ Het Access Tech Screen Reader-toetsenbord is een invoermethode voor fysieke toet
 - Autocorrectie en woordsuggesties.
 - De tekens van wachtwoordvelden, die Android aan schermlezers alleen als opsommingstekens geeft.
 
-Het Access Tech Screen Reader-toetsenbord is niet beschikbaar op smartwatches en tv's.
+Het Access Tech-toetsenbord is niet beschikbaar op smartwatches en tv's.
 
-#### Het Access Tech Screen Reader-toetsenbord aanzetten {#keyboards-turn-on-sandfly-keyboard}
+#### Het Access Tech-toetsenbord aanzetten {#keyboards-turn-on-sandfly-keyboard}
 
 1. Sluit het toetsenbord aan, of gebruik het ingebouwde toetsenbord van een toetsenbordtelefoon.
-2. Open **Typen** > **Fysiek toetsenbord** > **Access Tech Screen Reader-toetsenbord** in Instellingen voor Access Tech Screen Reader.
-3. Zet **Access Tech Screen Reader-toetsenbord** aan in de lijst met toetsenborden.
-4. Schakel in een tekstveld over naar het Access Tech Screen Reader-toetsenbord met de toetsenbordschakelaar van Android, of met de opdracht **Toetsenbord wisselen**, die overschakelt naar het volgende toetsenbord dat aanstaat. **Toetsenbord wisselen** vereist Android 11 of hoger.
+2. Open **Typen** > **Fysiek toetsenbord** > **Access Tech-toetsenbord** in Instellingen voor Access Tech Screen Reader.
+3. Zet **Access Tech-toetsenbord** aan in de lijst met toetsenborden.
+4. Schakel in een tekstveld over naar het Access Tech-toetsenbord met de toetsenbordschakelaar van Android, of met de opdracht **Toetsenbord wisselen**, die overschakelt naar het volgende toetsenbord dat aanstaat. **Toetsenbord wisselen** vereist Android 11 of hoger.
 
-Terwijl het Access Tech Screen Reader-toetsenbord in gebruik is, wordt er geen schermtoetsenbord getoond.
+Terwijl het Access Tech-toetsenbord in gebruik is, wordt er geen schermtoetsenbord getoond.
 
 #### Vastgehouden toetsen {#keyboards-held-keys}
 
-**Typen** > **Fysiek toetsenbord** > **Invoer bij ingedrukte toets** stelt in wat een vastgehouden teken-toets typt met het Access Tech Screen Reader-toetsenbord:
+**Typen** > **Fysiek toetsenbord** > **Invoer bij ingedrukte toets** stelt in wat een vastgehouden teken-toets typt met het Access Tech-toetsenbord:
 
 - **Alt-teken**: het Alt-teken van de toets, zoals op BlackBerry-toetsenborden, of de hoofdletter ervan als die er geen heeft. Dit is de standaardinstelling.
 - **Hoofdletter**: de hoofdletter ervan.
-- **Herhaald teken**: het teken, herhaald, zoals zonder het Access Tech Screen Reader-toetsenbord.
+- **Herhaald teken**: het teken, herhaald, zoals zonder het Access Tech-toetsenbord.
 
-De toets typt eerst zijn eigen teken; als Android het begint te herhalen, zet het Access Tech Screen Reader-toetsenbord het teken voor vasthouden in de plaats.
+De toets typt eerst zijn eigen teken; als Android het begint te herhalen, zet het Access Tech-toetsenbord het teken voor vasthouden in de plaats.
 
 #### Twee keer indrukken {#keyboards-double-press}
 
-**Typen** > **Fysiek toetsenbord** > **Tekens bij twee keer drukken** toont toetsen en wat elke toets typt als die twee keer wordt ingedrukt met het Access Tech Screen Reader-toetsenbord, zoals ğ voor G, ö voor O of ä voor E. **Een toets toevoegen** voegt er een toe: voer het teken van de toets in bij **Toets**, en 1 tot 16 tekens bij **Twee keer drukken typt**. Selecteer een toets voor **Bewerken** of **Verwijderen**. De lijst is standaard leeg.
+**Typen** > **Fysiek toetsenbord** > **Tekens bij twee keer drukken** toont toetsen en wat elke toets typt als die twee keer wordt ingedrukt met het Access Tech-toetsenbord, zoals ğ voor G, ö voor O of ä voor E. **Een toets toevoegen** voegt er een toe: voer het teken van de toets in bij **Toets**, en 1 tot 16 tekens bij **Twee keer drukken typt**. Selecteer een toets voor **Bewerken** of **Verwijderen**. De lijst is standaard leeg.
 
 De eerste druk typt het teken van de toets. Een tweede druk op dezelfde toets binnen 350 milliseconden, zonder dat er een andere toets of cursorbeweging tussen zit, zet de tekens voor twee keer indrukken in de plaats. Na een hoofdletter, zoals met Shift, typt de tweede druk de hoofdletterversie, zoals Ğ. Toetsen die niet in de lijst staan, typen zoals gewoonlijk.
 
@@ -424,7 +424,7 @@ Twee keer indrukken werkt niet in wachtwoordvelden.
 
 #### Braille-invoer {#keyboards-braille-input}
 
-Met **Typen** > **Fysiek toetsenbord** > **Braille input** aan zijn zes toetsen van het fysieke toetsenbord brailletoetsen, en typt het Access Tech Screen Reader-toetsenbord er braille mee. De cellen gaan door de brailletabel en het braillegraad van het brailletoetsenbord, dus kortschrift werkt zoals op het scherm. Zie [](#braille-keyboard-languages). Braille-invoer staat standaard uit.
+Met **Typen** > **Fysiek toetsenbord** > **Braille input** aan zijn zes toetsen van het fysieke toetsenbord brailletoetsen, en typt het Access Tech-toetsenbord er braille mee. De cellen gaan door de brailletabel en het braillegraad van het brailletoetsenbord, dus kortschrift werkt zoals op het scherm. Zie [](#braille-keyboard-languages). Braille-invoer staat standaard uit.
 
 **Braille keys** bepaalt welke toetsen de punten zijn:
 
@@ -447,7 +447,7 @@ Cellen en woorden worden uitgesproken zoals **Echo van brailletoetsenbord** aang
 
 #### Afkortingen {#keyboards-abbreviations}
 
-Met het Access Tech Screen Reader-toetsenbord zet spatie of Enter na een afkorting de tekst waarvoor die staat ervoor in de plaats, en Access Tech Screen Reader spreekt die tekst uit. Er mag leesteken tussen staan: td. gevolgd door spatie typt "today. ".
+Met het Access Tech-toetsenbord zet spatie of Enter na een afkorting de tekst waarvoor die staat ervoor in de plaats, en Access Tech Screen Reader spreekt die tekst uit. Er mag leesteken tussen staan: td. gevolgd door spatie typt "today. ".
 
 - **Typen** > **Fysiek toetsenbord** > **UEB contractions**, standaard uit: de contracties van Unified English Braille, getypt met de letters van hun cellen. Dit zijn de alfabetische woordtekens, zoals b voor but, c voor can en x voor it; ch voor child, sh voor shall, th voor this, wh voor which, ou voor out, st voor still en en voor enough; en de shortforms, zoals td voor today, abv voor above en brl voor braille. Een contractiecel in een shortform wordt als zijn letters getypt: sch voor such, shd voor should, themvs voor themselves. Contracties met cellen die geen letters zijn, zoals punten 5-6 + n voor -ation, kunnen niet worden getypt. De shortforms bet, ben en alt zijn weggelaten, omdat het eigen woorden zijn.
 - **Typen** > **Fysiek toetsenbord** > **Abbreviations** toont de afkortingen die je toevoegt. **Add an abbreviation** voegt er een toe: voer 1 tot 32 letters in bij **Abbreviation**, en maximaal 500 tekens op één regel bij **Text**. Selecteer een afkorting voor **Bewerken** of **Verwijderen**. Je eigen afkortingen gaan voor de UEB contractions. Voeg een contractie toe met zichzelf als tekst, zoals st voor st, om te voorkomen dat die wordt uitgeschreven.
@@ -467,7 +467,7 @@ Met **Suggestie uitspreken** aan spreekt het toetsenbord de tekst van een afkort
 3. Druk op de pijltoetsen, of op Tab en Shift + Tab, om door de overeenkomsten te bewegen. Access Tech Screen Reader leest elke overeenkomst voor met zijn positie, zoals "1 van 5".
 4. Druk op Enter om het teken te typen.
 
-Alt + spatie wisselt tussen emoji zoeken en de symbolenlijst. Backspace verwijdert de laatst getypte letter, en sluit de lijst als er niets is getypt. Terug of Escape sluit de lijst. Als het Access Tech Screen Reader-toetsenbord niet in gebruik is in een tekstveld, zeggen de opdrachten "Vereist het Access Tech Screen Reader-toetsenbord in een tekstveld".
+Alt + spatie wisselt tussen emoji zoeken en de symbolenlijst. Backspace verwijdert de laatst getypte letter, en sluit de lijst als er niets is getypt. Terug of Escape sluit de lijst. Als het Access Tech-toetsenbord niet in gebruik is in een tekstveld, zeggen de opdrachten "Vereist het Access Tech-toetsenbord in een tekstveld".
 
 In de toetsenbordtelefoon-keymaps is **Emoji zoeken** Access Tech Screen Reader-toets + O, en is **Symbool kiezen** Alt + spatie tijdens bewerken. Op de Zinwa Q25 opent Alt + spatie ook de symbolenlijst. Als de Access Tech Screen Reader-toets Alt is, typt Access Tech Screen Reader-toets + O een teken in een tekstveld; druk op Alt + spatie en nogmaals op Alt + spatie voor emoji zoeken. In andere keymaps kun je ze toewijzen in **Sneltoetsen**, in de categorie **Tekstverwerking**.
 
@@ -488,11 +488,11 @@ In de toetsenbordtelefoon-keymaps is **Emoji zoeken** Access Tech Screen Reader-
 - Verwijdertoetsen verwijderen.
 - Enter, Escape of Terug zet de bewerkingsmodus uit.
 
-Andere toetsen die typen doen niets in de bewerkingsmodus. In een wachtwoordveld zegt R "Wordt niet voorgelezen in wachtwoordvelden", en kopieert C zonder de tekst uit te spreken. De bewerkingsmodus vereist het Access Tech Screen Reader-toetsenbord. In de toetsenbordtelefoon-keymaps is de sneltoets Access Tech Screen Reader-toets + C, of Access Tech Screen Reader-toets + Shift + Enter als Alt de Access Tech Screen Reader-toets is.
+Andere toetsen die typen doen niets in de bewerkingsmodus. In een wachtwoordveld zegt R "Wordt niet voorgelezen in wachtwoordvelden", en kopieert C zonder de tekst uit te spreken. De bewerkingsmodus vereist het Access Tech-toetsenbord. In de toetsenbordtelefoon-keymaps is de sneltoets Access Tech Screen Reader-toets + C, of Access Tech Screen Reader-toets + Shift + Enter als Alt de Access Tech Screen Reader-toets is.
 
 #### Autocorrectie en woordsuggesties {#keyboards-word-suggestions}
 
-Het Access Tech Screen Reader-toetsenbord kan het woord dat je typt corrigeren en er woorden voor voorstellen. Beide staan standaard uit, in **Typen** > **Fysiek toetsenbord**:
+Het Access Tech-toetsenbord kan het woord dat je typt corrigeren en er woorden voor voorstellen. Beide staan standaard uit, in **Typen** > **Fysiek toetsenbord**:
 
 - **Autocorrectie**: als je na een verkeerd gespeld woord spatie, een leesteken of Enter typt, komt de correctie in de plaats van het woord, en zegt Access Tech Screen Reader de correctie, zoals "receive, gecorrigeerd". Woorden die midden in een zin met een hoofdletter beginnen, woorden met hoofdletters na de eerste letter en woorden die in hoofdletters zijn getypt, blijven zoals getypt. Goed gespelde woorden, zoals gestures en swipes, blijven zoals getypt. Engelse i, im en dont worden I, I'm en don't.
 - **Woordsuggesties**: terwijl je een woord typt, gaan Pijl-omhoog en Pijl-omlaag door correcties en langere woorden die beginnen met wat je hebt getypt, zoals "keyboard, 1 van 8" voor "keyb". Op de Zinwa Q25 verstuurt de trackpad deze toetsen. Enter, of een klik op de trackpad, typt de suggestie met een spatie; spatie of een leesteken typt de suggestie gevolgd door dat teken. Terug of Escape sluit de lijst en behoudt het woord zoals getypt. Elke andere toets sluit de lijst en doet wat die toets doet, zodat Backspace een letter verwijdert en een letter wordt getypt. Terwijl er geen woord wordt getypt, na spatie, een leesteken of een cursorbeweging, bewegen Pijl-omhoog en Pijl-omlaag zoals eerder in de tekst.
@@ -515,7 +515,7 @@ Woorden die je typt en kiest, komen hoger in de suggesties. Deze geleerde woorde
 
 **Taal van de woordenlijst** stelt de taal van de woorden in: **Systeemtaal**, de standaardwaarde, of een van Engels (VS), Engels (VK), Duits, Spaans, Frans, Portugees (Brazilië), Portugees (Portugal), Hongaars, Turks, Russisch, Oekraïens en Arabisch, elk vermeld met de naam in die taal, zoals Deutsch. Zonder woordenlijst voor de systeemtaal wordt er niets gecorrigeerd of voorgesteld tot je een taal kiest. Correcties houden rekening met de toetsen van je toetsenbordindeling: een letter die is getypt voor de toets ernaast, wordt als eerste gecorrigeerd. Een letter die zonder accent is getypt, zoals fur voor für, wordt ook gecorrigeerd.
 
-**Typen** > **Spelling** bevat de instellingen van de spellingcontrole, die gelden voor het Access Tech Screen Reader-toetsenbord, proeflezen, het braille-toetsenbord en het handschrifttoetsenbord, met of zonder fysiek toetsenbord. **Spell checker** stelt in wat bepaalt of een woord goed gespeld is: **Android spell checker**, de standaardwaarde, de spellingcontrole die in de instellingen van Android is gekozen, zoals die van Gboard; **Downloaded dictionary**, een Hunspell-woordenboek van 0,5 tot 9 MB dat je in Access Tech Screen Reader downloadt; of **Off**, waarbij alleen de woordenlijst beslist. De meeste spellingcontroles van Android accepteren elk woord dat met een ander toetsenbord is getypt: die van Gboard controleert alleen als Gboard het huidige toetsenbord is, en die van Samsung accepteert elk woord. Access Tech Screen Reader controleert dit met een verzonnen woord en gebruikt zo'n spellingcontrole niet; dan beslist de woordenlijst. **Spell checker language** stelt de gecontroleerde taal in: **Word list language**, de standaardwaarde, of een van de talen van de woordenlijst, zoals English (UK) op een telefoon die op English (US) staat. Kies bij **Downloaded dictionary** **Download dictionary**, dat de taal en de grootte toont voordat het downloadt; tot dan wordt de spelling niet gecontroleerd. Met het woordenboek komt een contextmodel van de taal, 1 tot 2 MB, dat correcties rangschikt op het woord ervoor, welke spellingcontrole ook gekozen is. **Delete dictionary** verwijdert beide. Met **Downloaded dictionary** vindt het woordenboek ook verkeerd gespelde woorden voor de leesbesturing **Proofread**, typfouthints en het suggestiemenu, ook in het braille-toetsenbord, en zet het handschrifttoetsenbord een goed gespeld woord vooraan bij zijn lezingen; anders gebruiken ze de spellingcontrole van Android of geen, zoals voorheen. Verder wordt er niets gedownload.
+**Typen** > **Spelling** bevat de instellingen van de spellingcontrole, die gelden voor het Access Tech-toetsenbord, proeflezen, het braille-toetsenbord en het handschrifttoetsenbord, met of zonder fysiek toetsenbord. **Spell checker** stelt in wat bepaalt of een woord goed gespeld is: **Android spell checker**, de standaardwaarde, de spellingcontrole die in de instellingen van Android is gekozen, zoals die van Gboard; **Downloaded dictionary**, een Hunspell-woordenboek van 0,5 tot 9 MB dat je in Access Tech Screen Reader downloadt; of **Off**, waarbij alleen de woordenlijst beslist. De meeste spellingcontroles van Android accepteren elk woord dat met een ander toetsenbord is getypt: die van Gboard controleert alleen als Gboard het huidige toetsenbord is, en die van Samsung accepteert elk woord. Access Tech Screen Reader controleert dit met een verzonnen woord en gebruikt zo'n spellingcontrole niet; dan beslist de woordenlijst. **Spell checker language** stelt de gecontroleerde taal in: **Word list language**, de standaardwaarde, of een van de talen van de woordenlijst, zoals English (UK) op een telefoon die op English (US) staat. Kies bij **Downloaded dictionary** **Download dictionary**, dat de taal en de grootte toont voordat het downloadt; tot dan wordt de spelling niet gecontroleerd. Met het woordenboek komt een contextmodel van de taal, 1 tot 2 MB, dat correcties rangschikt op het woord ervoor, welke spellingcontrole ook gekozen is. **Delete dictionary** verwijdert beide. Met **Downloaded dictionary** vindt het woordenboek ook verkeerd gespelde woorden voor de leesbesturing **Proofread**, typfouthints en het suggestiemenu, ook in het braille-toetsenbord, en zet het handschrifttoetsenbord een goed gespeld woord vooraan bij zijn lezingen; anders gebruiken ze de spellingcontrole van Android of geen, zoals voorheen. Verder wordt er niets gedownload.
 
 Autocorrectie en woordsuggesties worden niet gebruikt in velden voor wachtwoorden, e-mailadressen, webadressen en getallen, en ook niet in velden die zijn gemarkeerd voor geen suggesties.
 
@@ -523,9 +523,9 @@ Zonder pijltoetsen gebruik je de opdrachten **Volgende woordsuggestie**, **Vorig
 
 #### Wachtwoordvelden {#keyboards-passwords}
 
-Android geeft schermlezers voor de tekst van een wachtwoordveld alleen opsommingstekens, dus Access Tech Screen Reader zegt "opsommingsteken" voor elk teken. Het Access Tech Screen Reader-toetsenbord leest de tekst van het veld waarin het typt, en Access Tech Screen Reader kan de tekens op twee manieren uitspreken.
+Android geeft schermlezers voor de tekst van een wachtwoordveld alleen opsommingstekens, dus Access Tech Screen Reader zegt "opsommingsteken" voor elk teken. Het Access Tech-toetsenbord leest de tekst van het veld waarin het typt, en Access Tech Screen Reader kan de tekens op twee manieren uitspreken.
 
-**Typen** > **Fysiek toetsenbord** > **Wachtwoordtekens uitspreken**, standaard uit: in een wachtwoordveld dat met het Access Tech Screen Reader-toetsenbord wordt bewerkt, zegt Access Tech Screen Reader:
+**Typen** > **Fysiek toetsenbord** > **Wachtwoordtekens uitspreken**, standaard uit: in een wachtwoordveld dat met het Access Tech-toetsenbord wordt bewerkt, zegt Access Tech Screen Reader:
 
 - Elk getypt teken, zoals "hoofdletter P", "apenstaartje" of "1". Tekens worden benoemd zoals in andere tekstvelden, en hoofdletters volgen **Uitgebreidheidsniveau** > **Hoofdletters**.
 - Elk teken dat met Backspace of Delete wordt verwijderd, zoals "a verwijderd".
@@ -534,11 +534,11 @@ Android geeft schermlezers voor de tekst van een wachtwoordveld alleen opsomming
 
 Geplakte of ingevulde tekst, een gewist veld, een selectie en bewegingen over meer dan één teken worden zoals eerder uitgesproken, met opsommingstekens.
 
-**Wachtwoordveld spellen**, in de categorie **Tekstverwerking** van de opdrachten, spelt de hele tekst van het wachtwoordveld dat wordt bewerkt, elk teken met de positie, zoals "1 hoofdletter P, 2 a, 3 apenstaartje, 4 1". Hoofdletters worden altijd uitgesproken als "hoofdletter". Dit werkt of **Wachtwoordtekens uitspreken** nu aan of uit staat. In een tekstveld dat geen wachtwoordveld is, zegt Access Tech Screen Reader "Geen wachtwoordveld"; zonder het Access Tech Screen Reader-toetsenbord in een tekstveld "Vereist het Access Tech Screen Reader-toetsenbord in een tekstveld". In de toetsenbordtelefoon-keymaps is de sneltoets Access Tech Screen Reader-toets + Y, of Access Tech Screen Reader-toets + Shift + spatie als Alt de Access Tech Screen Reader-toets is. In andere keymaps wijs je de opdracht toe in **Sneltoetsen**. Je kunt de opdracht ook aan een gebaar toewijzen of aan het Access Tech Screen Reader-menu toevoegen.
+**Wachtwoordveld spellen**, in de categorie **Tekstverwerking** van de opdrachten, spelt de hele tekst van het wachtwoordveld dat wordt bewerkt, elk teken met de positie, zoals "1 hoofdletter P, 2 a, 3 apenstaartje, 4 1". Hoofdletters worden altijd uitgesproken als "hoofdletter". Dit werkt of **Wachtwoordtekens uitspreken** nu aan of uit staat. In een tekstveld dat geen wachtwoordveld is, zegt Access Tech Screen Reader "Geen wachtwoordveld"; zonder het Access Tech-toetsenbord in een tekstveld "Vereist het Access Tech-toetsenbord in een tekstveld". In de toetsenbordtelefoon-keymaps is de sneltoets Access Tech Screen Reader-toets + Y, of Access Tech Screen Reader-toets + Shift + spatie als Alt de Access Tech Screen Reader-toets is. In andere keymaps wijs je de opdracht toe in **Sneltoetsen**. Je kunt de opdracht ook aan een gebaar toewijzen of aan het Access Tech Screen Reader-menu toevoegen.
 
 Wachtwoordtekens worden alleen op deze twee manieren uitgesproken. Ze worden niet bewaard voor **Laatst uitgesproken woordgroep herhalen**, **Laatst uitgesproken woordgroep spellen**, **Laatst uitgesproken woordgroep kopiëren** of **Spraakgeschiedenis**, en Access Tech Screen Reader logt alleen hoeveel tekens een veld heeft.
 
-Standaard Android-tekstvelden geven het Access Tech Screen Reader-toetsenbord de tekst, en de meeste apps ook. Waar een app geen tekst geeft, zegt Access Tech Screen Reader zoals eerder "opsommingsteken", en zegt **Wachtwoordveld spellen** "Tekst van wachtwoordveld niet beschikbaar".
+Standaard Android-tekstvelden geven het Access Tech-toetsenbord de tekst, en de meeste apps ook. Waar een app geen tekst geeft, zegt Access Tech Screen Reader zoals eerder "opsommingsteken", en zegt **Wachtwoordveld spellen** "Tekst van wachtwoordveld niet beschikbaar".
 
 ### Overige toetsenbordinstellingen {#keyboards-other-settings}
 

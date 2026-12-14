@@ -370,19 +370,19 @@ Menu **Pisanie** > **Klawiatura fizyczna** pojawia się po podłączeniu klawiat
 
 - **Klawisze liter naciskają przyciski klawiatury numerycznej** działa z klawiaturami, których litery mają również cyfry, np. w BlackBerry, Unihertz i Zinwa, gdzie W, E i R oznaczają 1, 2 i 3. Litery naciskają przyciski klawiatury PIN na ekranie blokady oraz klawiatury połączeń, która odtwarza przypisane tony. W kalkulatorach znaki dostępne z Alt, takie jak + i −, naciskają przyciski operatorów. Na ekranie blokady klawisze cyfr również naciskają przyciski klawiatury PIN, a Enter i Backspace naciskają jej przyciski Enter i Usuń. Gdy klawiatura PIN jest jeszcze ukryta, naciśnięcie litery lub cyfry otwiera ją i wpisuje cyfrę. Opcja pomija klawisze z modyfikatorem, klawisze cyfr poza ekranem blokady oraz znaki wpisywane do pola tekstowego, na przykład do pola hasła na ekranie blokady. Na obsługiwanych klawiaturach jest widoczna i domyślnie włączona.
 - **Enter wysyła wiadomości** naciska przycisk wysyłania, gdy w polu wiadomości jest tekst. Działa m.in. w aplikacjach Wiadomości, WhatsApp, Telegram, Signal i Slack. Shift + Enter i Alt + Enter trafiają do aplikacji, aby wstawić nowy wiersz. Opcja działa z każdą klawiaturą fizyczną. Domyślnie jest wyłączona.
-- **Klawiatura Access Tech Screen Reader** otwiera ustawienia klawiatur Androida, w których ją włączysz. Zobacz [](#keyboards-sandfly-keyboard).
-- **Wpisywanie po przytrzymaniu klawisza** określa, jaki znak klawiatura Access Tech Screen Reader wpisuje po przytrzymaniu klawisza.
-- **Znaki wpisywane dwukrotnym naciśnięciem** określają, co klawiatura Access Tech Screen Reader wpisuje po naciśnięciu klawisza dwa razy. Zobacz [](#keyboards-double-press).
-- **Podwójna spacja wstawia kropkę** sprawia, że dwukrotna spacja po słowie wpisuje kropkę i spację. Działa z klawiaturą Access Tech Screen Reader i domyślnie jest wyłączona.
-- **Braille input**, **Braille key presses** i **Braille keys** sprawiają, że sześć klawiszy wpisuje komórki brajlowskie klawiaturą Access Tech Screen Reader. **Braille input** jest domyślnie wyłączone. Zobacz [](#keyboards-braille-input).
-- **UEB contractions** i **Abbreviations** sprawiają, że spacja lub Enter po skrócie wpisuje tekst, który skrót oznacza, np. today zamiast td. Działa z klawiaturą Access Tech Screen Reader. **UEB contractions** jest domyślnie wyłączone. Zobacz [](#keyboards-abbreviations).
-- **Autokorekta**, **Podpowiedzi słów**, **Wypowiadaj podpowiedź**, **Enter wpisuje wypowiedzianą podpowiedź**, **Język listy słów** i **Usuń zapamiętane słowa** dotyczą poprawek i podpowiedzi dla słowa wpisywanego klawiaturą Access Tech Screen Reader. **Autokorekta** i **Podpowiedzi słów** są domyślnie wyłączone. Zobacz [](#keyboards-word-suggestions).
-- **Odczytuj znaki hasła** sprawia, że Access Tech Screen Reader w polach haseł z klawiaturą Access Tech Screen Reader odczytuje każdy wpisany, usunięty lub mijany znak zamiast „punktor”. Domyślnie opcja jest wyłączona. Zobacz [](#keyboards-passwords).
+- **Klawiatura Access Tech** otwiera ustawienia klawiatur Androida, w których ją włączysz. Zobacz [](#keyboards-sandfly-keyboard).
+- **Wpisywanie po przytrzymaniu klawisza** określa, jaki znak klawiatura Access Tech wpisuje po przytrzymaniu klawisza.
+- **Znaki wpisywane dwukrotnym naciśnięciem** określają, co klawiatura Access Tech wpisuje po naciśnięciu klawisza dwa razy. Zobacz [](#keyboards-double-press).
+- **Podwójna spacja wstawia kropkę** sprawia, że dwukrotna spacja po słowie wpisuje kropkę i spację. Działa z klawiaturą Access Tech i domyślnie jest wyłączona.
+- **Braille input**, **Braille key presses** i **Braille keys** sprawiają, że sześć klawiszy wpisuje komórki brajlowskie klawiaturą Access Tech. **Braille input** jest domyślnie wyłączone. Zobacz [](#keyboards-braille-input).
+- **UEB contractions** i **Abbreviations** sprawiają, że spacja lub Enter po skrócie wpisuje tekst, który skrót oznacza, np. today zamiast td. Działa z klawiaturą Access Tech. **UEB contractions** jest domyślnie wyłączone. Zobacz [](#keyboards-abbreviations).
+- **Autokorekta**, **Podpowiedzi słów**, **Wypowiadaj podpowiedź**, **Enter wpisuje wypowiedzianą podpowiedź**, **Język listy słów** i **Usuń zapamiętane słowa** dotyczą poprawek i podpowiedzi dla słowa wpisywanego klawiaturą Access Tech. **Autokorekta** i **Podpowiedzi słów** są domyślnie wyłączone. Zobacz [](#keyboards-word-suggestions).
+- **Odczytuj znaki hasła** sprawia, że Access Tech Screen Reader w polach haseł z klawiaturą Access Tech odczytuje każdy wpisany, usunięty lub mijany znak zamiast „punktor”. Domyślnie opcja jest wyłączona. Zobacz [](#keyboards-passwords).
 - **Ustawienia klawiatury fizycznej Androida** otwierają systemowe ustawienia klawiatury, np. wybór układu.
 
-### Klawiatura Access Tech Screen Reader {#keyboards-sandfly-keyboard}
+### Klawiatura Access Tech {#keyboards-sandfly-keyboard}
 
-Klawiatura Access Tech Screen Reader to metoda wprowadzania tekstu dla klawiatur fizycznych. Nie wyświetla klawiszy na ekranie. Fizyczne klawisze wpisują tekst jak wcześniej, a klawiatura Access Tech Screen Reader dodaje poniższe możliwości.
+Klawiatura Access Tech to metoda wprowadzania tekstu dla klawiatur fizycznych. Nie wyświetla klawiszy na ekranie. Fizyczne klawisze wpisują tekst jak wcześniej, a klawiatura Access Tech dodaje poniższe możliwości.
 
 - Dokładna informacja o tym, czy pole tekstowe przyjmuje wpisywany tekst. Dzięki niej pojedyncze skróty i Enter w mapach telefonów z klawiaturą działają we właściwych miejscach.
 - Wpisywanie znaku Alt lub wielkiej litery po przytrzymaniu klawisza.
@@ -393,16 +393,16 @@ Klawiatura Access Tech Screen Reader to metoda wprowadzania tekstu dla klawiatur
 - Wyszukiwanie emoji i listę symboli.
 - Tryb edycji, w którym pojedyncze klawisze przesuwają kursor, zaznaczają, kopiują, wycinają i wklejają.
 
-Klawiatura Access Tech Screen Reader jest dostępna na telefonach i tabletach. Jest niedostępna na zegarkach i telewizorach.
+Klawiatura Access Tech jest dostępna na telefonach i tabletach. Jest niedostępna na zegarkach i telewizorach.
 
-#### Włącz klawiaturę Access Tech Screen Reader {#keyboards-turn-on-sandfly-keyboard}
+#### Włącz klawiaturę Access Tech {#keyboards-turn-on-sandfly-keyboard}
 
 1. Podłącz klawiaturę lub użyj klawiatury wbudowanej w telefon.
-2. W ustawieniach Access Tech Screen Reader otwórz **Pisanie** > **Klawiatura fizyczna** > **Klawiatura Access Tech Screen Reader**.
-3. Na liście klawiatur włącz **Klawiatura Access Tech Screen Reader**.
-4. Przejdź do pola tekstowego i wybierz klawiaturę Access Tech Screen Reader w systemowym przełączniku klawiatur. Możesz też użyć polecenia **Przełącz klawiaturę**, które przechodzi do następnej włączonej klawiatury. To polecenie wymaga Androida 11 lub nowszego.
+2. W ustawieniach Access Tech Screen Reader otwórz **Pisanie** > **Klawiatura fizyczna** > **Klawiatura Access Tech**.
+3. Na liście klawiatur włącz **Klawiatura Access Tech**.
+4. Przejdź do pola tekstowego i wybierz klawiaturę Access Tech w systemowym przełączniku klawiatur. Możesz też użyć polecenia **Przełącz klawiaturę**, które przechodzi do następnej włączonej klawiatury. To polecenie wymaga Androida 11 lub nowszego.
 
-Gdy używasz klawiatury Access Tech Screen Reader, klawiatura ekranowa się nie pojawia.
+Gdy używasz klawiatury Access Tech, klawiatura ekranowa się nie pojawia.
 
 #### Wpisuj po przytrzymaniu klawisza {#keyboards-held-keys}
 
@@ -410,9 +410,9 @@ W menu **Pisanie** > **Klawiatura fizyczna** > **Wpisywanie po przytrzymaniu kla
 
 - **Znak uzyskiwany z Altem** wpisuje znak przypisany do klawisza z Alt, jak na klawiaturach BlackBerry. Jeśli klawisz go nie ma, wpisuje wielką literę. To ustawienie domyślne.
 - **Wielka litera** wpisuje wielką literę.
-- **Powtarzanie znaku** powtarza zwykły znak, tak jak bez klawiatury Access Tech Screen Reader.
+- **Powtarzanie znaku** powtarza zwykły znak, tak jak bez klawiatury Access Tech.
 
-Z początku klawisz wpisuje zwykły znak. Gdy Android zaczyna go powtarzać, klawiatura Access Tech Screen Reader zastępuje go znakiem przypisanym do przytrzymania.
+Z początku klawisz wpisuje zwykły znak. Gdy Android zaczyna go powtarzać, klawiatura Access Tech zastępuje go znakiem przypisanym do przytrzymania.
 
 #### Dwa naciśnięcia klawisza {#keyboards-double-press}
 
@@ -426,7 +426,7 @@ Ta funkcja jest pomijana w polach haseł.
 
 #### Wpisywanie brajlem {#keyboards-braille-input}
 
-Gdy **Pisanie** > **Klawiatura fizyczna** > **Braille input** jest włączone, sześć klawiszy klawiatury fizycznej to klawisze brajlowskie, a klawiatura Access Tech Screen Reader wpisuje nimi brajl. Komórki przechodzą przez tablicę brajlowską i stopień brajla klawiatury brajlowskiej, więc brajl skrótowy działa jak na ekranie. Zobacz [](#braille-keyboard-languages). Domyślnie wpisywanie brajlem jest wyłączone.
+Gdy **Pisanie** > **Klawiatura fizyczna** > **Braille input** jest włączone, sześć klawiszy klawiatury fizycznej to klawisze brajlowskie, a klawiatura Access Tech wpisuje nimi brajl. Komórki przechodzą przez tablicę brajlowską i stopień brajla klawiatury brajlowskiej, więc brajl skrótowy działa jak na ekranie. Zobacz [](#braille-keyboard-languages). Domyślnie wpisywanie brajlem jest wyłączone.
 
 **Braille keys** określa, które klawisze są punktami:
 
@@ -449,7 +449,7 @@ Komórki i słowa są wypowiadane zgodnie z ustawieniem **Echo klawiatury brajlo
 
 #### Skróty {#keyboards-abbreviations}
 
-Z klawiaturą Access Tech Screen Reader spacja lub Enter po skrócie zastępuje go tekstem, który oznacza, a Access Tech Screen Reader wypowiada ten tekst. Między nimi może być znak interpunkcyjny: td. i spacja wpisują „today. ”.
+Z klawiaturą Access Tech spacja lub Enter po skrócie zastępuje go tekstem, który oznacza, a Access Tech Screen Reader wypowiada ten tekst. Między nimi może być znak interpunkcyjny: td. i spacja wpisują „today. ”.
 
 - **Pisanie** > **Klawiatura fizyczna** > **UEB contractions**, domyślnie wyłączone: skróty brajla Unified English Braille, wpisywane literami ich komórek. Są to alfabetyczne skróty wyrazowe, np. b dla but, c dla can i x dla it; ch dla child, sh dla shall, th dla this, wh dla which, ou dla out, st dla still i en dla enough; oraz skróty typu shortform, np. td dla today, abv dla above i brl dla braille. Komórkę skrótu wewnątrz shortformu wpisuje się jej literami: sch dla such, shd dla should, themvs dla themselves. Skrótów z komórkami, które nie są literami, np. punkty 5-6 + n dla -ation, nie da się wpisać. Pominięto shortformy bet, ben i alt, bo są osobnymi słowami.
 - **Pisanie** > **Klawiatura fizyczna** > **Abbreviations** pokazuje dodane przez Ciebie skróty. Wybierz **Add an abbreviation**. W polu **Abbreviation** wpisz od 1 do 32 liter, a w polu **Text** do 500 znaków w jednym wierszu. Wybierz zapisany skrót, aby użyć **Edytuj** lub **Usuń**. Twoje skróty mają pierwszeństwo przed UEB contractions. Aby skrót UEB nie był rozwijany, dodaj go z nim samym jako tekstem, np. st dla st.
@@ -469,7 +469,7 @@ Polecenia **Wyszukaj emoji** i **Wybierz symbol** otwierają listę w edytowanym
 3. Przechodź po wynikach strzałkami albo klawiszami Tab i Shift + Tab. Access Tech Screen Reader podaje wynik i pozycję, np. „1 z 5”.
 4. Naciśnij Enter, aby wpisać znak.
 
-Alt + spacja przełącza między wyszukiwaniem emoji a listą symboli. Backspace usuwa ostatnią literę zapytania. Przy pustym zapytaniu zamyka listę. Wstecz lub Escape również zamyka listę. Jeśli w polu tekstowym nie działa klawiatura Access Tech Screen Reader, usłyszysz „Wymaga klawiatury Access Tech Screen Reader w polu tekstowym”.
+Alt + spacja przełącza między wyszukiwaniem emoji a listą symboli. Backspace usuwa ostatnią literę zapytania. Przy pustym zapytaniu zamyka listę. Wstecz lub Escape również zamyka listę. Jeśli w polu tekstowym nie działa klawiatura Access Tech, usłyszysz „Wymaga klawiatury Access Tech w polu tekstowym”.
 
 W mapach telefonu z klawiaturą skrót **Wyszukaj emoji** to klawisz Access Tech Screen Reader + O, a skrót **Wybierz symbol** to Alt + spacja podczas edycji. W Zinwa Q25 Alt + spacja też otwiera listę symboli. Jeśli klawiszem Access Tech Screen Reader jest Alt, klawisz Access Tech Screen Reader + O wpisuje znak w polu tekstowym; naciśnij Alt + spacja, a potem jeszcze raz Alt + spacja, aby wyszukać emoji. W innych mapach przypiszesz je na ekranie **Skróty klawiszowe** w grupie **Edytowanie tekstu**.
 
@@ -490,11 +490,11 @@ Polecenie **Włącz lub wyłącz tryb edycji** włącza tryb edycji w bieżącym
 - Klawisze usuwania kasują tekst.
 - Enter, Escape lub Wstecz wyłącza tryb edycji.
 
-Pozostałe klawisze wpisujące znaki są w tym trybie nieaktywne. W polu hasła R odczytuje „Nie jest odczytywane w polach haseł”, a C kopiuje bez odczytywania tekstu. Tryb wymaga klawiatury Access Tech Screen Reader. W mapach telefonu z klawiaturą jego skrót to klawisz Access Tech Screen Reader + C, a jeśli klawiszem Access Tech Screen Reader jest Alt, klawisz Access Tech Screen Reader + Shift + Enter.
+Pozostałe klawisze wpisujące znaki są w tym trybie nieaktywne. W polu hasła R odczytuje „Nie jest odczytywane w polach haseł”, a C kopiuje bez odczytywania tekstu. Tryb wymaga klawiatury Access Tech. W mapach telefonu z klawiaturą jego skrót to klawisz Access Tech Screen Reader + C, a jeśli klawiszem Access Tech Screen Reader jest Alt, klawisz Access Tech Screen Reader + Shift + Enter.
 
 #### Autokorekta i podpowiedzi słów {#keyboards-word-suggestions}
 
-Klawiatura Access Tech Screen Reader może poprawiać wpisywane słowo i podpowiadać słowa. Obie funkcje są domyślnie wyłączone. Znajdziesz je w **Pisanie** > **Klawiatura fizyczna**.
+Klawiatura Access Tech może poprawiać wpisywane słowo i podpowiadać słowa. Obie funkcje są domyślnie wyłączone. Znajdziesz je w **Pisanie** > **Klawiatura fizyczna**.
 
 - **Autokorekta**: gdy po błędnie napisanym słowie wpiszesz spację, znak interpunkcyjny lub Enter, poprawka zastępuje słowo, a Access Tech Screen Reader ją odczytuje, np. „receive, poprawiono”. Słowa zaczynające się wielką literą w środku zdania, słowa z wielkimi literami po pierwszej literze i słowa pisane wielkimi literami pozostają bez zmian. Słowa napisane poprawnie, takie jak gestures i swipes, pozostają bez zmian. Angielskie i, im i dont zmieniają się w I, I'm i don't.
 - **Podpowiedzi słów**: podczas wpisywania słowa strzałki w górę i w dół przechodzą przez poprawki i dłuższe słowa zaczynające się od wpisanego tekstu, np. „keyboard, 1 z 8” dla „keyb”. W Zinwa Q25 te klawisze wysyła gładzik. Enter lub kliknięcie gładzika wpisuje podpowiedź ze spacją. Spacja lub znak interpunkcyjny wpisuje ją razem z tym znakiem. Wstecz lub Escape zamyka listę i zostawia słowo we wpisanej postaci. Każdy inny klawisz zamyka listę i działa jak zwykle, więc Backspace usuwa literę, a litera ją wpisuje. Gdy żadne słowo nie jest wpisywane, czyli po spacji, znaku interpunkcyjnym lub przesunięciu kursora, strzałki w górę i w dół poruszają się w tekście jak wcześniej.
@@ -517,7 +517,7 @@ Słowa, które wpisujesz i wybierasz, zajmują wyższe miejsca w podpowiedziach.
 
 **Język listy słów** ustawia język słów: **Język systemu** (domyślnie) albo angielski (USA), angielski (Wielka Brytania), niemiecki, hiszpański, francuski, portugalski (Brazylia), portugalski (Portugalia), węgierski, turecki, rosyjski, ukraiński lub arabski. Każdy język jest na liście pod własną nazwą, np. Deutsch. Bez listy słów dla języka systemu nic nie jest poprawiane ani podpowiadane, dopóki nie wybierzesz języka. Poprawki uwzględniają klawisze układu klawiatury: litera wpisana zamiast sąsiedniego klawisza jest poprawiana w pierwszej kolejności. Poprawiana jest też litera wpisana bez znaku diakrytycznego, np. fur zamiast für.
 
-**Pisanie** > **Pisownia** zawiera ustawienia sprawdzania pisowni, które dotyczą klawiatury Access Tech Screen Reader, korekty, klawiatury brajlowskiej i klawiatury pisma odręcznego, z klawiaturą fizyczną lub bez niej. **Sprawdzanie pisowni** ustawia, co decyduje, czy słowo jest napisane poprawnie: **Sprawdzanie pisowni w Androidzie** (domyślnie), czyli sprawdzanie pisowni wybrane w ustawieniach Androida, np. Gboard; **Pobrany słownik**, słownik Hunspell (od 0,5 do 9 MB) pobierany w Access Tech Screen Reader; albo **Wyłączone**, gdy decyduje tylko lista słów. Większość sprawdzań pisowni Androida akceptuje każde słowo wpisane inną klawiaturą: Gboard sprawdza pisownię tylko wtedy, gdy jest bieżącą klawiaturą, a Samsung akceptuje każde słowo. Access Tech Screen Reader sprawdza to zmyślonym słowem i nie używa takiego sprawdzania; wtedy decyduje lista słów. **Język sprawdzania pisowni** ustawia sprawdzany język: **Taki sam jak język listy słów** (domyślnie) albo jeden z języków list słów, np. English (UK) na telefonie ustawionym na English (US). Przy **Pobrany słownik** wybierz **Pobierz słownik**, które przed pobraniem podaje język i rozmiar; do tego czasu pisownia nie jest sprawdzana. Razem ze słownikiem pobierany jest model kontekstu języka (od 1 do 2 MB), który ustala kolejność poprawek według poprzedniego słowa, niezależnie od wybranego sprawdzania pisowni. **Usuń słownik** usuwa oba. Przy **Pobrany słownik** słownik znajduje też błędnie napisane słowa dla elementu sterowania czytaniem **Proofread**, podpowiedzi o literówkach i menu sugestii, także w klawiaturze brajlowskiej, a klawiatura pisma odręcznego stawia na pierwszym miejscu słowo napisane poprawnie; w przeciwnym razie używają sprawdzania pisowni Androida albo żadnego, jak dotąd. Poza tym nic nie jest pobierane.
+**Pisanie** > **Pisownia** zawiera ustawienia sprawdzania pisowni, które dotyczą klawiatury Access Tech, korekty, klawiatury brajlowskiej i klawiatury pisma odręcznego, z klawiaturą fizyczną lub bez niej. **Sprawdzanie pisowni** ustawia, co decyduje, czy słowo jest napisane poprawnie: **Sprawdzanie pisowni w Androidzie** (domyślnie), czyli sprawdzanie pisowni wybrane w ustawieniach Androida, np. Gboard; **Pobrany słownik**, słownik Hunspell (od 0,5 do 9 MB) pobierany w Access Tech Screen Reader; albo **Wyłączone**, gdy decyduje tylko lista słów. Większość sprawdzań pisowni Androida akceptuje każde słowo wpisane inną klawiaturą: Gboard sprawdza pisownię tylko wtedy, gdy jest bieżącą klawiaturą, a Samsung akceptuje każde słowo. Access Tech Screen Reader sprawdza to zmyślonym słowem i nie używa takiego sprawdzania; wtedy decyduje lista słów. **Język sprawdzania pisowni** ustawia sprawdzany język: **Taki sam jak język listy słów** (domyślnie) albo jeden z języków list słów, np. English (UK) na telefonie ustawionym na English (US). Przy **Pobrany słownik** wybierz **Pobierz słownik**, które przed pobraniem podaje język i rozmiar; do tego czasu pisownia nie jest sprawdzana. Razem ze słownikiem pobierany jest model kontekstu języka (od 1 do 2 MB), który ustala kolejność poprawek według poprzedniego słowa, niezależnie od wybranego sprawdzania pisowni. **Usuń słownik** usuwa oba. Przy **Pobrany słownik** słownik znajduje też błędnie napisane słowa dla elementu sterowania czytaniem **Proofread**, podpowiedzi o literówkach i menu sugestii, także w klawiaturze brajlowskiej, a klawiatura pisma odręcznego stawia na pierwszym miejscu słowo napisane poprawnie; w przeciwnym razie używają sprawdzania pisowni Androida albo żadnego, jak dotąd. Poza tym nic nie jest pobierane.
 
 Autokorekta i podpowiedzi słów nie działają w polach haseł, adresów e-mail, adresów stron i liczb ani w polach oznaczonych jako bez podpowiedzi.
 
@@ -525,9 +525,9 @@ Bez strzałek użyj poleceń **Następna podpowiedź słowa**, **Poprzednia podp
 
 #### Pola haseł {#keyboards-passwords}
 
-Android przekazuje czytnikom ekranu zamiast tekstu pola hasła tylko punktory, więc Access Tech Screen Reader odczytuje „punktor” dla każdego znaku. Klawiatura Access Tech Screen Reader odczytuje tekst pola, do którego wpisuje, a Access Tech Screen Reader może odczytywać znaki na dwa sposoby.
+Android przekazuje czytnikom ekranu zamiast tekstu pola hasła tylko punktory, więc Access Tech Screen Reader odczytuje „punktor” dla każdego znaku. Klawiatura Access Tech odczytuje tekst pola, do którego wpisuje, a Access Tech Screen Reader może odczytywać znaki na dwa sposoby.
 
-**Pisanie** > **Klawiatura fizyczna** > **Odczytuj znaki hasła**, domyślnie wyłączone: Access Tech Screen Reader w polu hasła edytowanym klawiaturą Access Tech Screen Reader odczytuje:
+**Pisanie** > **Klawiatura fizyczna** > **Odczytuj znaki hasła**, domyślnie wyłączone: Access Tech Screen Reader w polu hasła edytowanym klawiaturą Access Tech odczytuje:
 
 - Każdy wpisany znak, np. „wielka litera P”, „małpa” lub „1”. Znaki mają takie same nazwy jak w innych polach tekstowych, a wielkie litery są odczytywane zgodnie z ustawieniem **Szczegółowość** > **Wielkie litery**.
 - Każdy znak usunięty klawiszem Backspace lub Delete, np. „Usunięto a”.
@@ -536,11 +536,11 @@ Android przekazuje czytnikom ekranu zamiast tekstu pola hasła tylko punktory, w
 
 Wklejony lub wypełniony tekst, wyczyszczone pole, zaznaczenie i przejścia o więcej niż jeden znak są odczytywane jak wcześniej, jako punktory.
 
-Polecenie **Przeliteruj zawartość pola hasła** z grupy **Edytowanie tekstu** literuje cały tekst edytowanego pola hasła, każdy znak z jego pozycją, np. „1 wielka litera P, 2 a, 3 małpa, 4 1”. Wielkie litery są zawsze odczytywane jako „wielka litera”. Polecenie działa niezależnie od ustawienia **Odczytuj znaki hasła**. W polu tekstowym, które nie jest polem hasła, Access Tech Screen Reader odczytuje „To nie jest pole hasła”, a bez klawiatury Access Tech Screen Reader w polu tekstowym „Wymaga klawiatury Access Tech Screen Reader w polu tekstowym”. W mapach telefonu z klawiaturą skrót polecenia to klawisz Access Tech Screen Reader + Y, a jeśli klawiszem Access Tech Screen Reader jest Alt, klawisz Access Tech Screen Reader + Shift + spacja. W innych mapach przypisz go na ekranie **Skróty klawiszowe**. Możesz też przypisać polecenie do gestu lub dodać je do menu Access Tech Screen Reader.
+Polecenie **Przeliteruj zawartość pola hasła** z grupy **Edytowanie tekstu** literuje cały tekst edytowanego pola hasła, każdy znak z jego pozycją, np. „1 wielka litera P, 2 a, 3 małpa, 4 1”. Wielkie litery są zawsze odczytywane jako „wielka litera”. Polecenie działa niezależnie od ustawienia **Odczytuj znaki hasła**. W polu tekstowym, które nie jest polem hasła, Access Tech Screen Reader odczytuje „To nie jest pole hasła”, a bez klawiatury Access Tech w polu tekstowym „Wymaga klawiatury Access Tech w polu tekstowym”. W mapach telefonu z klawiaturą skrót polecenia to klawisz Access Tech Screen Reader + Y, a jeśli klawiszem Access Tech Screen Reader jest Alt, klawisz Access Tech Screen Reader + Shift + spacja. W innych mapach przypisz go na ekranie **Skróty klawiszowe**. Możesz też przypisać polecenie do gestu lub dodać je do menu Access Tech Screen Reader.
 
 Znaki hasła są odczytywane tylko na te dwa sposoby. Nie są zachowywane dla poleceń **Powtórz ostatnią wypowiedź**, **Przeliteruj ostatnią wypowiedź**, **Skopiuj ostatnią wypowiedź** ani **Historia mowy**, a Access Tech Screen Reader zapisuje w dzienniku tylko liczbę znaków w polu.
 
-Standardowe pola tekstowe Androida przekazują klawiaturze Access Tech Screen Reader swój tekst, podobnie jak większość aplikacji. Gdy aplikacja go nie przekazuje, Access Tech Screen Reader odczytuje „punktor” jak wcześniej, a **Przeliteruj zawartość pola hasła** odczytuje „Tekst pola hasła niedostępny”.
+Standardowe pola tekstowe Androida przekazują klawiaturze Access Tech swój tekst, podobnie jak większość aplikacji. Gdy aplikacja go nie przekazuje, Access Tech Screen Reader odczytuje „punktor” jak wcześniej, a **Przeliteruj zawartość pola hasła** odczytuje „Tekst pola hasła niedostępny”.
 
 ### Pozostałe ustawienia klawiatury {#keyboards-other-settings}
 

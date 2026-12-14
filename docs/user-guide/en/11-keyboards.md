@@ -400,7 +400,7 @@ Keyboard phones are phones with a built-in keyboard that has letters, Shift, Alt
 - **Keyboard phone keymap**: the most used shortcuts are presses of keys that typing doesn't use, and work anywhere, text fields too. The Access Tech Screen Reader key pressed alone moves to the next item, and Shift + the Access Tech Screen Reader key to the previous item. Enter activates the item that Access Tech Screen Reader focus moved to. Alt pressed twice plays or pauses media and answers calls. Alt + Shift held selects the next reading control. The other shortcuts are the Access Tech Screen Reader key with a letter, such as Access Tech Screen Reader key + J, I and K for reading controls, and T and B for the top and bottom of the screen.
 - **BlackBerry keymap**: the keyboard phone keymap with keys similar to those of the BlackBerry 10 Screen Reader for an external keyboard, with the Access Tech Screen Reader key in place of Ctrl. Access Tech Screen Reader key + A reads from the top, and Access Tech Screen Reader key + Shift + A from the focused item. Access Tech Screen Reader key + Enter speaks the focused item. Access Tech Screen Reader key + S pauses speech, and Access Tech Screen Reader key + Shift + S hides or shows the screen. Access Tech Screen Reader key + . says the title of the screen. Access Tech Screen Reader key + Shift + T starts Quick Tasks; see [](#gestures-quick-tasks). The arrow keys, such as those of the Zinwa Q25 trackpad, move by the navigation setting with Right and Left, and choose the next and previous navigation setting with Up and Down. Shortcuts of the keyboard phone keymap on those keys move: long press to Access Tech Screen Reader key + Shift + Enter, **Search on screen** to Access Tech Screen Reader key + Shift + Space, **Open Access Tech Screen Reader settings** to Access Tech Screen Reader key + Shift + O, and **Describe image** to Access Tech Screen Reader key + Z.
 - **Keyboard phone single-key keymap**: single keys run commands, such as Space for the next item and Shift + Space for the previous item, H for the next heading, and J, L, I and K for reading controls. Single keys work outside text fields being edited. The Access Tech Screen Reader key with any of these keys does the same anywhere, text fields too, so Access Tech Screen Reader key + Space moves out of a text field. Shift + Z locks or unlocks touch. The Access Tech Screen Reader key pressed twice turns browse mode on or off. In browse mode, letters move by element as in the Access Tech Screen Reader keymap, such as B to the next button and K to the next link, and the Access Tech Screen Reader key with a letter runs its shortcut outside browse mode, such as Access Tech Screen Reader key + T for the top of the screen. See [](#keyboards-browse-mode).
-- **Keyboard phone one-handed keymap**: for using the phone with one hand. Every shortcut is one key: pressed, pressed twice or held down for half a second, never two keys together. The keys are those of the keyboard phone single-key keymap, and a key held down does what Shift with the key does there, such as H for the next heading and H held for the previous heading, Del for Back and Del held for Home, and Enter held for a long press. Space moves to the next item. The Access Tech Screen Reader key pressed twice moves to the previous item anywhere, text fields too, so it moves out of a text field. With Alt as the Access Tech Screen Reader key, Space held moves to the previous item instead. The Access Tech Screen Reader key held turns browse mode on or off. Z held locks or unlocks touch. Only **Turn Access Tech Screen Reader keyboard input on or off**, Access Tech Screen Reader key + P, and the Access Tech Screen Reader keyboard commands in text fields need two keys. Single keys and keys held work outside text fields being edited.
+- **Keyboard phone one-handed keymap**: for using the phone with one hand. Every shortcut is one key: pressed, pressed twice or held down for half a second, never two keys together. The keys are those of the keyboard phone single-key keymap, and a key held down does what Shift with the key does there, such as H for the next heading and H held for the previous heading, Del for Back and Del held for Home, and Enter held for a long press. Space moves to the next item. The Access Tech Screen Reader key pressed twice moves to the previous item anywhere, text fields too, so it moves out of a text field. With Alt as the Access Tech Screen Reader key, Space held moves to the previous item instead. The Access Tech Screen Reader key held turns browse mode on or off. Z held locks or unlocks touch. Only **Turn Access Tech Screen Reader keyboard input on or off**, Access Tech Screen Reader key + P, and the Access Tech keyboard commands in text fields need two keys. Single keys and keys held work outside text fields being edited.
 
 In all four keymaps, and in other keymaps whose **Keymap behavior** > **Shortcuts without modifier key** is **Keyboard phone keys**:
 
@@ -432,20 +432,20 @@ With Sym as the Access Tech Screen Reader key, the symbol layer of the keyboard 
 
 - **Letter keys press keypad buttons**: on keyboards whose letters carry numbers, as on BlackBerry, Unihertz and Zinwa phones where W, E and R are 1, 2 and 3, letter keys press the buttons of the lock screen PIN pad, the call keypad, where they play the keypad tones, and calculators, where the Alt characters of letters, such as + and -, press the operator buttons. On the lock screen, digit keys also press the PIN pad buttons, and Enter and Backspace press its Enter and Delete buttons. A letter or digit pressed before the PIN pad shows opens it and types the digit, or unlocks the device where no PIN is needed, as while Extend Unlock keeps it unlocked. Keys with a modifier, digit keys outside the lock screen, and keys typed into a text field, such as a lock screen password field, aren't taken. It's on by default, and shown only for such keyboards.
 - **Enter sends messages**: in the message field of a messaging app, such as Messages, WhatsApp, Telegram, Signal or Slack, with text in it, Enter presses the Send button of the app. Shift + Enter and Alt + Enter go to the app, which types a new line. Where **Start editing text fields** is **On Tab or activation** or **On activation**, and while arrow key navigation is on, Enter on a message field that Access Tech Screen Reader focus moved to activates the field instead of sending. It works with any physical keyboard, and is off by default. The Send key of a keyboard phone, such as the green call key of the Zinwa Q25, presses the Send button in the same message fields whether this setting is on or off. In those apps it also presses a Send button shown outside the field, such as the one for a voice message being recorded; elsewhere it goes to the phone as usual.
-- **Access Tech Screen Reader keyboard**: opens the list of keyboards in Android settings, where you turn on the Access Tech Screen Reader keyboard. See [](#keyboards-sandfly-keyboard).
-- **Held keys type**: what a key held down types with the Access Tech Screen Reader keyboard.
-- **Double-press characters**: what a key pressed twice types with the Access Tech Screen Reader keyboard. See [](#keyboards-double-press).
-- **Double-space inserts a period**: with the Access Tech Screen Reader keyboard, Space pressed twice after a word types a period and a space. Off by default.
-- **Braille input**, **Braille key presses** and **Braille keys**: with the Access Tech Screen Reader keyboard, six keys type braille cells. **Braille input** is off by default. See [](#keyboards-braille-input).
-- **UEB contractions** and **Abbreviations**: with the Access Tech Screen Reader keyboard, Space or Enter after an abbreviation types the text it stands for, such as today for td. **UEB contractions** is off by default. See [](#keyboards-abbreviations).
-- **Auto-correct**, **Word suggestions**, **Next word suggestions**, **Speak suggestion**, **Enter types the spoken suggestion**, **Word list language** and **Delete learned words**: corrections and suggestions for the word being typed with the Access Tech Screen Reader keyboard, and the words likely to come next. **Auto-correct**, **Word suggestions** and **Next word suggestions** are off by default. See [](#keyboards-word-suggestions).
-- **Keyboard languages**: the languages that Ctrl + Space switches between with the Access Tech Screen Reader keyboard. None by default. See [](#keyboards-languages).
-- **Speak password characters**: with the Access Tech Screen Reader keyboard, in password fields, Access Tech Screen Reader says each character typed, deleted or passed over instead of "bullet". Off by default. See [](#keyboards-passwords).
+- **Access Tech keyboard**: opens the list of keyboards in Android settings, where you turn on the Access Tech keyboard. See [](#keyboards-sandfly-keyboard).
+- **Held keys type**: what a key held down types with the Access Tech keyboard.
+- **Double-press characters**: what a key pressed twice types with the Access Tech keyboard. See [](#keyboards-double-press).
+- **Double-space inserts a period**: with the Access Tech keyboard, Space pressed twice after a word types a period and a space. Off by default.
+- **Braille input**, **Braille key presses** and **Braille keys**: with the Access Tech keyboard, six keys type braille cells. **Braille input** is off by default. See [](#keyboards-braille-input).
+- **UEB contractions** and **Abbreviations**: with the Access Tech keyboard, Space or Enter after an abbreviation types the text it stands for, such as today for td. **UEB contractions** is off by default. See [](#keyboards-abbreviations).
+- **Auto-correct**, **Word suggestions**, **Next word suggestions**, **Speak suggestion**, **Enter types the spoken suggestion**, **Word list language** and **Delete learned words**: corrections and suggestions for the word being typed with the Access Tech keyboard, and the words likely to come next. **Auto-correct**, **Word suggestions** and **Next word suggestions** are off by default. See [](#keyboards-word-suggestions).
+- **Keyboard languages**: the languages that Ctrl + Space switches between with the Access Tech keyboard. None by default. See [](#keyboards-languages).
+- **Speak password characters**: with the Access Tech keyboard, in password fields, Access Tech Screen Reader says each character typed, deleted or passed over instead of "bullet". Off by default. See [](#keyboards-passwords).
 - **Android physical keyboard settings**: opens the physical keyboard settings of Android, such as the keyboard layout.
 
-### The Access Tech Screen Reader keyboard {#keyboards-sandfly-keyboard}
+### The Access Tech keyboard {#keyboards-sandfly-keyboard}
 
-The Access Tech Screen Reader keyboard is an input method for physical keyboards. It shows no keys on the screen. Keys type as they do without it; the Access Tech Screen Reader keyboard adds:
+The Access Tech keyboard is an input method for physical keyboards. It shows no keys on the screen. Keys type as they do without it; the Access Tech keyboard adds:
 
 - Exact information about whether a text field takes what you type, so that single-key shortcuts and Enter in the keyboard phone keymaps work in the right places.
 - Held keys that type the Alt character of the key or its capital letter.
@@ -459,30 +459,30 @@ The Access Tech Screen Reader keyboard is an input method for physical keyboards
 - Several languages, which Ctrl + Space switches between.
 - The characters of password fields, which Android gives screen readers only as bullets.
 
-The Access Tech Screen Reader keyboard isn't available on watches and TVs.
+The Access Tech keyboard isn't available on watches and TVs.
 
-#### Turn on the Access Tech Screen Reader keyboard {#keyboards-turn-on-sandfly-keyboard}
+#### Turn on the Access Tech keyboard {#keyboards-turn-on-sandfly-keyboard}
 
 1. Connect the keyboard, or use the built-in keyboard of a keyboard phone.
-2. In Access Tech Screen Reader settings, open **Typing** > **Physical keyboard** > **Access Tech Screen Reader keyboard**.
-3. Turn on **Access Tech Screen Reader keyboard** in the list of keyboards.
-4. In a text field, switch to the Access Tech Screen Reader keyboard with the keyboard switcher of Android, or with the **Switch keyboard** command, which switches to the next keyboard that is turned on. **Switch keyboard** needs Android 11 or later.
+2. In Access Tech Screen Reader settings, open **Typing** > **Physical keyboard** > **Access Tech keyboard**.
+3. Turn on **Access Tech keyboard** in the list of keyboards.
+4. In a text field, switch to the Access Tech keyboard with the keyboard switcher of Android, or with the **Switch keyboard** command, which switches to the next keyboard that is turned on. **Switch keyboard** needs Android 11 or later.
 
-While the Access Tech Screen Reader keyboard is in use, no on-screen keyboard shows.
+While the Access Tech keyboard is in use, no on-screen keyboard shows.
 
 #### Held keys {#keyboards-held-keys}
 
-**Typing** > **Physical keyboard** > **Held keys type** sets what a printing key held down types with the Access Tech Screen Reader keyboard:
+**Typing** > **Physical keyboard** > **Held keys type** sets what a printing key held down types with the Access Tech keyboard:
 
 - **Alt character**: the Alt character of the key, as on BlackBerry keyboards, or its capital letter where it has none. This is the default.
 - **Capital letter**: its capital letter.
-- **Repeated character**: the character, repeated, as without the Access Tech Screen Reader keyboard.
+- **Repeated character**: the character, repeated, as without the Access Tech keyboard.
 
-The key types its own character first; when Android starts to repeat it, the Access Tech Screen Reader keyboard puts the held character in its place.
+The key types its own character first; when Android starts to repeat it, the Access Tech keyboard puts the held character in its place.
 
 #### Double presses {#keyboards-double-press}
 
-**Typing** > **Physical keyboard** > **Double-press characters** lists keys and what each types when pressed twice with the Access Tech Screen Reader keyboard, such as ğ for G, ö for O or ä for E. **Add a key** adds one: enter the character of the key in **Key**, and 1 to 16 characters in **Double press types**. Select a key for **Edit** or **Remove**. The list is empty by default.
+**Typing** > **Physical keyboard** > **Double-press characters** lists keys and what each types when pressed twice with the Access Tech keyboard, such as ğ for G, ö for O or ä for E. **Add a key** adds one: enter the character of the key in **Key**, and 1 to 16 characters in **Double press types**. Select a key for **Edit** or **Remove**. The list is empty by default.
 
 The first press types the character of the key. A second press of the same key within 350 milliseconds, with no other key or cursor move between, puts the double-press characters in its place. After a capital, such as with Shift, the double press types the capital, such as Ğ. Keys not in the list type as usual.
 
@@ -492,7 +492,7 @@ Double presses don't apply in password fields.
 
 #### Braille input {#keyboards-braille-input}
 
-With **Typing** > **Physical keyboard** > **Braille input** on, six keys of the physical keyboard are braille keys, and the Access Tech Screen Reader keyboard types braille with them. The cells go through the braille table and grade of the braille keyboard, so contracted braille works as on the screen. See [](#braille-keyboard-languages). Braille input is off by default.
+With **Typing** > **Physical keyboard** > **Braille input** on, six keys of the physical keyboard are braille keys, and the Access Tech keyboard types braille with them. The cells go through the braille table and grade of the braille keyboard, so contracted braille works as on the screen. See [](#braille-keyboard-languages). Braille input is off by default.
 
 **Braille keys** sets which keys are the dots:
 
@@ -515,7 +515,7 @@ Cells and words are spoken as **Braille keyboard echo** sets. See [](#typing-key
 
 #### Abbreviations {#keyboards-abbreviations}
 
-With the Access Tech Screen Reader keyboard, Space or Enter after an abbreviation puts the text it stands for in its place, and Access Tech Screen Reader says the text. Punctuation can come between: td. followed by Space types "today. ".
+With the Access Tech keyboard, Space or Enter after an abbreviation puts the text it stands for in its place, and Access Tech Screen Reader says the text. Punctuation can come between: td. followed by Space types "today. ".
 
 - **Typing** > **Physical keyboard** > **UEB contractions**, off by default: the Unified English Braille contractions, typed with the letters of their cells. These are the alphabetic wordsigns, such as b for but, c for can and x for it; ch for child, sh for shall, th for this, wh for which, ou for out, st for still and en for enough; and the shortforms, such as td for today, abv for above and brl for braille. A contraction cell within a shortform is typed as its letters: sch for such, shd for should, themvs for themselves. Contractions with cells that aren't letters, such as dots 5-6 + n for -ation, can't be typed. The shortforms bet, ben and alt are left out, as they are words of their own.
 - **Typing** > **Physical keyboard** > **Abbreviations** lists abbreviations you add. **Add an abbreviation** adds one: enter 1 to 32 letters in **Abbreviation**, and up to 500 characters on one line in **Text**. Select one for **Edit** or **Remove**. Your abbreviations come before the UEB contractions. To keep a contraction from expanding, add it with itself as its text, such as st for st.
@@ -535,7 +535,7 @@ With **Speak suggestion** on, the keyboard says the text of an abbreviation whil
 3. Press the arrow keys, or Tab and Shift + Tab, to move through the matches. Access Tech Screen Reader reads each match with its position, such as "1 of 5".
 4. Press Enter to type the character.
 
-Alt + Space switches between emoji search and the symbol list. Backspace deletes the last letter typed, and closes the list when nothing is typed. Back or Escape closes the list. If the Access Tech Screen Reader keyboard isn't in use in a text field, the commands say "Needs the Access Tech Screen Reader keyboard in a text field".
+Alt + Space switches between emoji search and the symbol list. Backspace deletes the last letter typed, and closes the list when nothing is typed. Back or Escape closes the list. If the Access Tech keyboard isn't in use in a text field, the commands say "Needs the Access Tech keyboard in a text field".
 
 In the keyboard phone keymaps, **Search emoji** is Access Tech Screen Reader key + O, and **Choose a symbol** is Alt + Space while editing. On the Zinwa Q25, Alt + Space opens the symbol list too. Where the Access Tech Screen Reader key is Alt, Access Tech Screen Reader key + O types a character in a text field; press Alt + Space, then Alt + Space again for emoji search. In other keymaps, you can assign them in **Keyboard shortcuts**, in the **Text editing** category.
 
@@ -556,11 +556,11 @@ In the keyboard phone keymaps, **Search emoji** is Access Tech Screen Reader key
 - Delete keys delete.
 - Enter, Escape or Back turns editing mode off.
 
-Other keys that type do nothing in editing mode. In a password field, R says "Not read in password fields", and C copies without saying the text. Editing mode needs the Access Tech Screen Reader keyboard. In the keyboard phone keymaps, its shortcut is Access Tech Screen Reader key + C, or Access Tech Screen Reader key + Shift + Enter with Alt as the Access Tech Screen Reader key.
+Other keys that type do nothing in editing mode. In a password field, R says "Not read in password fields", and C copies without saying the text. Editing mode needs the Access Tech keyboard. In the keyboard phone keymaps, its shortcut is Access Tech Screen Reader key + C, or Access Tech Screen Reader key + Shift + Enter with Alt as the Access Tech Screen Reader key.
 
 #### Auto-correct and word suggestions {#keyboards-word-suggestions}
 
-The Access Tech Screen Reader keyboard can correct the word you type and suggest words for it. Both are off by default, in **Typing** > **Physical keyboard**:
+The Access Tech keyboard can correct the word you type and suggest words for it. Both are off by default, in **Typing** > **Physical keyboard**:
 
 - **Auto-correct**: when you type Space, punctuation or Enter after a misspelled word, the correction goes in its place, and Access Tech Screen Reader says it, such as "receive, corrected". Words that start with a capital in the middle of a sentence, words with capitals after the first letter, and words typed in capitals are left as typed. Words spelled right, such as gestures and swipes, are left as typed. English i, im and dont become I, I'm and don't.
 - **Word suggestions**: while you type a word, Up Arrow and Down Arrow go through corrections and longer words that start with what you typed, such as "keyboard, 1 of 8" for "keyb". On the Zinwa Q25, the trackpad sends these keys. Enter, or a trackpad click, types the suggestion with a space; Space or punctuation types it followed by that character. Back or Escape closes the list and keeps the word as typed. Any other key closes the list and does what it does, so Backspace deletes a letter and a letter types. While no word is being typed, after Space, punctuation or a cursor move, Up Arrow and Down Arrow move in the text as before.
@@ -584,7 +584,7 @@ Words you type and choose rank higher in suggestions. These learned words, and t
 
 **Word list language** sets the language of the words: **System language**, the default, or one of English (US), English (UK), German, Spanish, French, Portuguese (Brazil), Portuguese (Portugal), Hungarian, Turkish, Russian, Ukrainian and Arabic, each listed by its own name, such as Deutsch. Without a word list for the system language, nothing is corrected or suggested until you choose one. Corrections take the keys of your keyboard layout into account: a letter typed for the key next to it is corrected first. A letter typed without its accent, such as fur for für, is corrected too.
 
-**Typing** > **Spelling** has the spell checker settings, which apply to the Access Tech Screen Reader keyboard, proofreading, the braille keyboard and the handwriting keyboard, with or without a physical keyboard. **Spell checker** sets what decides whether a word is spelled right: **Android spell checker**, the default, which is the spell checker chosen in Android's settings, such as Gboard's; **Downloaded dictionary**, a Hunspell dictionary of 0.5 to 9 MB that you download in Access Tech Screen Reader; or **Off**, where only the word list decides. Most Android spell checkers accept every word typed with another keyboard: Gboard's checks only while Gboard is the current keyboard, and Samsung's accepts every word. Access Tech Screen Reader checks this with a made-up word and doesn't use such a checker; the word list decides instead. **Spell checker language** sets the language checked: **Word list language**, the default, or one of the word list languages, such as English (UK) on a phone set to English (US). With **Downloaded dictionary**, choose **Download dictionary**, which shows the language and size before it downloads; until then, spelling isn't checked. With the dictionary comes a context model of the language, 1 to 2 MB, which ranks corrections by the word before them, whichever spell checker is chosen. **Delete dictionary** deletes both. With **Downloaded dictionary**, the dictionary also finds misspelled words for the **Proofread** reading control, typo hints and the suggestions menu, also in the braille keyboard, and the handwriting keyboard puts a word spelled right first among its readings; otherwise they use Android's spell checker or none, as before. Nothing is downloaded otherwise.
+**Typing** > **Spelling** has the spell checker settings, which apply to the Access Tech keyboard, proofreading, the braille keyboard and the handwriting keyboard, with or without a physical keyboard. **Spell checker** sets what decides whether a word is spelled right: **Android spell checker**, the default, which is the spell checker chosen in Android's settings, such as Gboard's; **Downloaded dictionary**, a Hunspell dictionary of 0.5 to 9 MB that you download in Access Tech Screen Reader; or **Off**, where only the word list decides. Most Android spell checkers accept every word typed with another keyboard: Gboard's checks only while Gboard is the current keyboard, and Samsung's accepts every word. Access Tech Screen Reader checks this with a made-up word and doesn't use such a checker; the word list decides instead. **Spell checker language** sets the language checked: **Word list language**, the default, or one of the word list languages, such as English (UK) on a phone set to English (US). With **Downloaded dictionary**, choose **Download dictionary**, which shows the language and size before it downloads; until then, spelling isn't checked. With the dictionary comes a context model of the language, 1 to 2 MB, which ranks corrections by the word before them, whichever spell checker is chosen. **Delete dictionary** deletes both. With **Downloaded dictionary**, the dictionary also finds misspelled words for the **Proofread** reading control, typo hints and the suggestions menu, also in the braille keyboard, and the handwriting keyboard puts a word spelled right first among its readings; otherwise they use Android's spell checker or none, as before. Nothing is downloaded otherwise.
 
 Auto-correct and word suggestions aren't used in password, email address, web address and number fields, nor in fields marked for no suggestions.
 
@@ -594,19 +594,19 @@ Without arrow keys, use the commands **Next word suggestion**, **Previous word s
 
 #### Keyboard languages {#keyboards-languages}
 
-To type in more than one language with the Access Tech Screen Reader keyboard, check two or more languages in **Typing** > **Physical keyboard** > **Keyboard languages**. The languages are those of the word lists.
+To type in more than one language with the Access Tech keyboard, check two or more languages in **Typing** > **Physical keyboard** > **Keyboard languages**. The languages are those of the word lists.
 
-While the Access Tech Screen Reader keyboard types in a text field, Ctrl + Space switches to the next of these languages, and Ctrl + Shift + Space to the previous one. Access Tech Screen Reader says the name of the language, such as "Español". The language becomes the **Word list language**, so auto-correct and word suggestions use its words, and so does the spell checker while **Spell checker language** is **Word list language**.
+While the Access Tech keyboard types in a text field, Ctrl + Space switches to the next of these languages, and Ctrl + Shift + Space to the previous one. Access Tech Screen Reader says the name of the language, such as "Español". The language becomes the **Word list language**, so auto-correct and word suggestions use its words, and so does the spell checker while **Spell checker language** is **Word list language**.
 
-On Android 14 and later, the Access Tech Screen Reader keyboard has one entry for each of these languages in the keyboard switcher of Android, and the physical keyboard layout changes with the language. A **Word list language** that isn't checked changes to the first language checked. For a keyboard without a layout of its own, Android chooses the layout of the language, such as Spanish for Español. To choose another, open **Typing** > **Physical keyboard** > **Android physical keyboard settings**, select the keyboard, and choose a layout for each language of the Access Tech Screen Reader keyboard. Choosing a language of the Access Tech Screen Reader keyboard in the keyboard switcher of Android changes the language too. On earlier versions of Android, the layout set in Android settings stays the same for every language.
+On Android 14 and later, the Access Tech keyboard has one entry for each of these languages in the keyboard switcher of Android, and the physical keyboard layout changes with the language. A **Word list language** that isn't checked changes to the first language checked. For a keyboard without a layout of its own, Android chooses the layout of the language, such as Spanish for Español. To choose another, open **Typing** > **Physical keyboard** > **Android physical keyboard settings**, select the keyboard, and choose a layout for each language of the Access Tech keyboard. Choosing a language of the Access Tech keyboard in the keyboard switcher of Android changes the language too. On earlier versions of Android, the layout set in Android settings stays the same for every language.
 
-With fewer than two languages checked, with another keyboard in use, and in the apps in **Keyboard shortcuts** > **Ctrl in apps**, Ctrl + Space goes to the app and Android as before. A shortcut of Ctrl + Space in your keymap comes first, and where Ctrl is the Access Tech Screen Reader key, Ctrl + Space is a Access Tech Screen Reader key shortcut. The commands **Next keyboard language** and **Previous keyboard language**, in the **Text editing** category, do the same as Ctrl + Space and Ctrl + Shift + Space. They have no default shortcuts: assign them in **Keyboard shortcuts**, or assign them to gestures. They work while the Access Tech Screen Reader keyboard is the keyboard in use, also outside text fields.
+With fewer than two languages checked, with another keyboard in use, and in the apps in **Keyboard shortcuts** > **Ctrl in apps**, Ctrl + Space goes to the app and Android as before. A shortcut of Ctrl + Space in your keymap comes first, and where Ctrl is the Access Tech Screen Reader key, Ctrl + Space is a Access Tech Screen Reader key shortcut. The commands **Next keyboard language** and **Previous keyboard language**, in the **Text editing** category, do the same as Ctrl + Space and Ctrl + Shift + Space. They have no default shortcuts: assign them in **Keyboard shortcuts**, or assign them to gestures. They work while the Access Tech keyboard is the keyboard in use, also outside text fields.
 
 #### Password fields {#keyboards-passwords}
 
-Android gives screen readers only bullets for the text of a password field, so Access Tech Screen Reader says "bullet" for each character. The Access Tech Screen Reader keyboard reads the text of the field it types into, and Access Tech Screen Reader can say the characters in two ways.
+Android gives screen readers only bullets for the text of a password field, so Access Tech Screen Reader says "bullet" for each character. The Access Tech keyboard reads the text of the field it types into, and Access Tech Screen Reader can say the characters in two ways.
 
-**Typing** > **Physical keyboard** > **Speak password characters**, off by default: in a password field being edited with the Access Tech Screen Reader keyboard, Access Tech Screen Reader says:
+**Typing** > **Physical keyboard** > **Speak password characters**, off by default: in a password field being edited with the Access Tech keyboard, Access Tech Screen Reader says:
 
 - Each character typed, such as "capital P", "at" or "1". Characters are named as in other text fields, and capital letters follow **Verbosity** > **Capital letters**.
 - Each character deleted with Backspace or Delete, such as "a deleted".
@@ -615,11 +615,11 @@ Android gives screen readers only bullets for the text of a password field, so A
 
 Text pasted or filled in, a cleared field, a selection and moves over more than one character are spoken as before, with bullets.
 
-**Spell the password field**, in the **Text editing** category of commands, spells the whole text of the password field being edited, each character with its position, such as "1 capital P, 2 a, 3 at, 4 1". Capital letters are always said as "capital". It works whether **Speak password characters** is on or off. In a text field that isn't a password field, it says "Not a password field"; without the Access Tech Screen Reader keyboard in a text field, "Needs the Access Tech Screen Reader keyboard in a text field". In the keyboard phone keymaps, its shortcut is Access Tech Screen Reader key + Y, or Access Tech Screen Reader key + Shift + Space with Alt as the Access Tech Screen Reader key. In other keymaps, assign it in **Keyboard shortcuts**. You can also assign it to a gesture or add it to the Access Tech Screen Reader menu.
+**Spell the password field**, in the **Text editing** category of commands, spells the whole text of the password field being edited, each character with its position, such as "1 capital P, 2 a, 3 at, 4 1". Capital letters are always said as "capital". It works whether **Speak password characters** is on or off. In a text field that isn't a password field, it says "Not a password field"; without the Access Tech keyboard in a text field, "Needs the Access Tech keyboard in a text field". In the keyboard phone keymaps, its shortcut is Access Tech Screen Reader key + Y, or Access Tech Screen Reader key + Shift + Space with Alt as the Access Tech Screen Reader key. In other keymaps, assign it in **Keyboard shortcuts**. You can also assign it to a gesture or add it to the Access Tech Screen Reader menu.
 
 Password characters are spoken only in these two ways. They aren't kept for **Repeat last spoken phrase**, **Spell last spoken phrase**, **Copy last spoken phrase** or **Speech history**, and Access Tech Screen Reader logs only how many characters a field has.
 
-Standard Android text fields give the Access Tech Screen Reader keyboard their text, and so do most apps. Where an app gives none, Access Tech Screen Reader says "bullet" as before, and **Spell the password field** says "Password field text not available".
+Standard Android text fields give the Access Tech keyboard their text, and so do most apps. Where an app gives none, Access Tech Screen Reader says "bullet" as before, and **Spell the password field** says "Password field text not available".
 
 ### Other keyboard settings {#keyboards-other-settings}
 
