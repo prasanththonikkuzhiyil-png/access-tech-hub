@@ -68,7 +68,13 @@ class UserGuideTest {
   @Test
   fun packagesOnlyTheEnglishGuide() {
     val context = RuntimeEnvironment.getApplication() as Context
-    assertEquals(setOf("api", "en"), context.assets.list("user-guide")!!.toSet())
+    // A folder is listed as "name/", which is why UserGuide.languageFolders strips it too.
+    val listed = context.assets.list("user-guide")!!
+    assertEquals(
+      "assets=${listed.toList()}",
+      setOf("api", "en"),
+      listed.map { it.substringBefore('/') }.toSet(),
+    )
   }
 
   /**
