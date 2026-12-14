@@ -102,20 +102,18 @@ final class OnboardingConfigs {
           .captureGesture(
               AccessibilityService.GESTURE_2_FINGER_DOUBLE_TAP_AND_HOLD,
               R.string.new_shortcut_gesture_selection_mode_on_announcement);
-  // SandFly 0.8.0: a page for each area, with a heading for each feature. Each release replaces
-  // these pages and raises NEW_FEATURE_SHOWN_KEY in OnboardingInitiator, so that they show once
-  // after the update. SandFly Pro features go on the first page, shown only with
-  // SandflyAi.isAvailable().
-  static final PageConfig.Builder sandflyGestures =
-      PageConfig.builder(PAGE_ID_SANDFLY_GESTURES, R.string.new_features_0_8_0_gestures_title)
-          .addHeading(R.string.new_features_0_8_0_gesture_trainer_heading)
-          .addText(R.string.new_features_0_8_0_gesture_trainer)
-          .addHeading(R.string.new_features_0_8_0_taps_heading)
-          .addText(R.string.new_features_0_8_0_taps)
-          .addHeading(R.string.new_features_0_8_0_hold_touch_heading)
-          .addText(R.string.new_features_0_8_0_hold_touch)
-          .addHeading(R.string.new_features_0_8_0_blackberry_heading)
-          .addText(R.string.new_features_0_8_0_blackberry);
+  // The update notes of this build: one page, with a heading for each change. Each release rewrites
+  // this page, and the New features row in Help and feedback opens it. It keeps the id of the page
+  // the row opened before. The 0.8.0 pages below are no longer part of the flow, but
+  // PageConfigMapperImpl still builds them for their ids.
+  static final PageConfig.Builder updateNotes =
+      PageConfig.builder(PAGE_ID_SANDFLY_GESTURES, R.string.new_features_1_18_title)
+          .addHeading(R.string.new_features_1_18_dictionaries_heading)
+          .addText(R.string.new_features_1_18_dictionaries)
+          .addHeading(R.string.new_features_1_18_languages_heading)
+          .addText(R.string.new_features_1_18_languages)
+          .addHeading(R.string.new_features_1_18_settings_title_heading)
+          .addText(R.string.new_features_1_18_settings_title);
 
   static final PageConfig.Builder sandflyKeyboards =
       PageConfig.builder(PAGE_ID_SANDFLY_COMMANDS, R.string.new_features_0_8_0_keyboards_title)
@@ -265,9 +263,7 @@ final class OnboardingConfigs {
 
   private static TrainingConfig.Builder constructOnBoardingConfigBuilder() {
     return TrainingConfig.builder(R.string.new_feature_in_sandfly_title)
-        .setPages(
-            ImmutableList.of(sandflyGestures, sandflyKeyboards, sandflyVoice, sandflyCommands))
-        .addPageEndOfSection(sandflySpeech)
+        .setPages(ImmutableList.of(updateNotes))
         .setButtons(DEFAULT_BUTTONS);
   }
 }

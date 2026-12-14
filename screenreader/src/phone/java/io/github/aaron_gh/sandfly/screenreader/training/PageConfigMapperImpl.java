@@ -117,7 +117,7 @@ public final class PageConfigMapperImpl implements PageConfigMapper {
       case PAGE_ID_VOICE_COMMAND_MORE:
         return VoiceCommandAndHelpConfigs.VoiceCommandMore.build();
       case PAGE_ID_SANDFLY_GESTURES:
-        return OnboardingConfigs.sandflyGestures.build();
+        return OnboardingConfigs.updateNotes.build();
       case PAGE_ID_SANDFLY_OTHER:
         return OnboardingConfigs.sandflyVoice.build();
       case PAGE_ID_SANDFLY_SPEECH:

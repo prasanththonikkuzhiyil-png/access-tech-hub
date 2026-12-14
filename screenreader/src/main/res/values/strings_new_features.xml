@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The pages about SandFly's new features, shown once after an update and from "New features in
-     SandFly" at the top of the settings. Rewrite them, and raise the "shown" key, for each release.
-     Each page has a title, then a heading and text for each feature. In the text, names after
-     "Settings," are a path of setting names, and other capitalized names are commands and settings;
-     translate them as they are named in SandFly. -->
+<!-- The pages about what changed in a build. The New features row in Help and feedback opens them;
+     they no longer open by themselves after an update. Rewrite them for each release. Each page has
+     a title, then a heading and text for each change. In the text, names after "Settings," are a
+     path of setting names, and other capitalized names are commands and settings; translate them as
+     they are named in the app. -->
 <resources>
     <!-- Page title. [CHAR_LIMIT=60] -->
     <string name="new_features_0_8_0_gestures_title">Gestures and touch</string>
@@ -119,4 +119,18 @@
     <string name="new_features_0_8_0_cyrillic_heading">Cyrillic text recognition</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
     <string name="new_features_0_8_0_cyrillic">Text recognition reads Russian, Ukrainian and other languages written in Cyrillic, with a model that you download. Go to Settings, Image and screen descriptions, Cyrillic text recognition.</string>
+    <!-- Page title of this build's update notes, the page the New features row in Help and feedback opens. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_18_title">What changed in this update</string>
+    <!-- Heading of the update note about dictionary downloads. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_18_dictionaries_heading">Dictionary downloads</string>
+    <!-- Update note about where a dictionary comes from. "Download dictionary", "Typing", "Spelling" and "Access Tech Hub" are names. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_18_dictionaries">Download dictionary, in Settings, Typing, Spelling, takes the dictionary and its context model from the Access Tech Hub release on GitHub now, so the download no longer depends on the address the app used before. A dictionary already downloaded stays as it is and is not downloaded again.</string>
+    <!-- Heading of the update note about the languages that have a dictionary. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_18_languages_heading">Which languages have a dictionary</string>
+    <!-- Update note about the languages with a dictionary. Language names are names. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_18_languages">A dictionary is offered for English (US), English (UK), Arabic, Bengali, Hindi, Malayalam, Tamil and Telugu. English and Arabic have their files now; the five Indian languages follow in a later update. Every other language keeps its word list, but has no dictionary to download.</string>
+    <!-- Heading of the update note about the settings title. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_18_settings_title_heading">Settings title</string>
+    <!-- Update note about the title of the settings screen. "Access Tech Hub" is the app name. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_18_settings_title">The title at the top of the settings screen says Access Tech Hub.</string>
 </resources>

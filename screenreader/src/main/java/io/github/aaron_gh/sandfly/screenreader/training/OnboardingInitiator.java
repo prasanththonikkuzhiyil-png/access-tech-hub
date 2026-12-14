@@ -92,12 +92,25 @@ public class OnboardingInitiator {
   }
 
   /**
+   * Whether the new features pages open by themselves after an update. Off from 1.18: an update
+   * opens no screen on its own, and the New features row in Help and feedback shows the pages when
+   * the user opens it. A method rather than a constant, so that the code after it stays reachable
+   * for a build that turns the pages back on.
+   */
+  private static boolean opensNewFeaturesAfterUpdate() {
+    return false;
+  }
+
+  /**
    * Shows onboarding if users update TalkBack, or shows a updated notification if users update to
    * Android R after having new TalkBack.
    *
    * @return {@code true} if the onboarding for new features is initiated
    */
   public static boolean showOnboardingIfNecessary(Context context) {
+    if (!opensNewFeaturesAfterUpdate()) {
+      return false;
+    }
     if (FormFactorUtils.isAndroidTv() || FormFactorUtils.isAndroidWear()) {
       return false;
     }

@@ -51,7 +51,7 @@
     <!-- The title of the first settings screen. It is the app's name, so it is the same in every
          language, and it is drawn on two lines: the break is a line on the screen, and a screen
          reader reads the two lines as one phrase. [CHAR_LIMIT=60] -->
-    <string name="sandfly_settings_title" translatable="false">Access Tech</string>
+    <string name="sandfly_settings_title" translatable="false">Access Tech Hub</string>
 
     <!--
       Source: Title for the activity that manages Text to speech settings.

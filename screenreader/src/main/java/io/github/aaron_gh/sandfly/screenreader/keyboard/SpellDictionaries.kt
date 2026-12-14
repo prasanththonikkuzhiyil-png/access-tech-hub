@@ -31,44 +31,42 @@ import java.util.concurrent.ThreadPoolExecutor
 import java.util.concurrent.TimeUnit
 
 /**
- * The Hunspell dictionaries of the SandFly keyboard's spell checker, one for each word list
- * language. A dictionary is downloaded only when the user chooses **Download dictionary**, into the
+ * The Hunspell dictionaries of the SandFly keyboard's spell checker, one for each language that has
+ * one. A dictionary is downloaded only when the user chooses **Download dictionary**, into the
  * app's files, `spelling/<language>`, from a fixed revision of its source, checked against its size
  * and SHA-256. Not bundled, as they take 0.5 to 9 MB each and are under their own licenses.
  *
- * English, German, Spanish, French, Portuguese, Hungarian, Turkish, Russian and Ukrainian come from
- * wooorm/dictionaries (https://github.com/wooorm/dictionaries), Arabic (Ayaspell) from
- * LibreOffice's dictionaries (https://github.com/LibreOffice/dictionaries).
+ * The files are this app's own release, tag `dictionary-1`, with a flat name for each: `<code>.aff`
+ * and `<code>.dic` are copies of the files of wooorm/dictionaries
+ * (https://github.com/wooorm/dictionaries) at 8cfea406b505e4d7df52d5a19bce525df98c54ab and, for
+ * Arabic (Ayaspell), of LibreOffice's dictionaries
+ * (https://github.com/LibreOffice/dictionaries) at 79195b017e6d70151337856c59e7d13d311d6630.
  *
  * With each dictionary comes the language's context model (a [ContextModel], gzipped), made by
- * tools/context_model.py from the Leipzig Corpora Collection and published at data.sandfly.dev.
+ * tools/context_model.py from the Leipzig Corpora Collection, as `<code>.sfcm.gz` in the same
+ * release.
  */
 object SpellDictionaries {
   private const val TAG = "SandFlyKeyboardSpelling"
   private const val DIRECTORY = "spelling"
 
   /**
-   * The dictionaries, each in a directory of its language code with its LICENSE: SandFly's R2
-   * bucket sandfly-language-data, on Cloudflare's CDN. They are the files of wooorm/dictionaries
-   * at 8cfea406b505e4d7df52d5a19bce525df98c54ab and of LibreOffice's dictionaries at
-   * 79195b017e6d70151337856c59e7d13d311d6630 (ar/ar.aff and ar/ar.dic), unchanged.
+   * The release the dictionaries and the context models come from: this app's own GitHub release,
+   * tag dictionary-1, with a flat name for each file, `<code>.aff`, `<code>.dic` and
+   * `<code>.sfcm.gz`. A new version of a file goes under a new tag, so that files once published
+   * never change.
    */
-  private const val DICTIONARIES = "https://data.sandfly.dev/dictionaries/1"
+  private const val RELEASE =
+    "https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/download/dictionary-1"
 
   private class Part(val url: String, val size: Long, val sha256: String)
 
   private class Dictionary(val aff: Part, val dic: Part)
 
-  /**
-   * The context models, in the same bucket. A new version of a dictionary or model goes under a
-   * new directory, so that files once published never change.
-   */
-  private const val LANGUAGE_DATA = "https://data.sandfly.dev/context/1"
-
   /** The context model of each language: its size and SHA-256, gzipped. */
   private val contextModels: Map<WordLanguage, Part> =
     CONTEXT_MODELS.associate { (code, size, sha256) ->
-      WordLanguage.fromCode(code)!! to Part("$LANGUAGE_DATA/$code.sfcm.gz", size, sha256)
+      WordLanguage.fromCode(code)!! to Part("$RELEASE/$code.sfcm.gz", size, sha256)
     }
 
   private fun dictionary(
@@ -79,8 +77,8 @@ object SpellDictionaries {
     dicSha256: String,
   ) =
     Dictionary(
-      Part("$DICTIONARIES/$code/index.aff", affSize, affSha256),
-      Part("$DICTIONARIES/$code/index.dic", dicSize, dicSha256),
+      Part("$RELEASE/$code.aff", affSize, affSha256),
+      Part("$RELEASE/$code.dic", dicSize, dicSha256),
     )
 
   private val dictionaries: Map<WordLanguage, Dictionary> =
@@ -100,78 +98,6 @@ object SpellDictionaries {
           "8ae1f19d4840d957728ad90555d5a8dff6cc5c046279c95ff0c00fc0a0136c7b",
           552106,
           "869fe17ba4ee4b5401c60a666ee2d6a3dcc237f460b7294435df1cc6a799aa57",
-        ),
-      WordLanguage.DE to
-        dictionary(
-          "de",
-          19199,
-          "57fdd1b16aac2131003c91e0cf2a488becb970382a402a9ce089307301cb3ef0",
-          1118194,
-          "b5c781a0cf6f285fb6b9b8ab02fbea104b987104a1efdda8a835837e89e3ec77",
-        ),
-      WordLanguage.ES to
-        dictionary(
-          "es",
-          167135,
-          "892039d59db11d747061b81c3a92a52d48ba0e055b5835af1943cbd3c2fba85b",
-          706202,
-          "907f786a8ceb3456722b20ad91dd4dbe99c5c16e45015ea63155e36f26b06d2c",
-        ),
-      WordLanguage.FR to
-        dictionary(
-          "fr",
-          199870,
-          "05a735d34c912e4e381ff08ee7c747923ccf5cf9dca81d8467982fa1ca51c2b7",
-          1229133,
-          "984e933237bc1224a48f42828233be9b03228260ef67aa8e2bdddcd03a26230d",
-        ),
-      WordLanguage.PT_BR to
-        dictionary(
-          "pt_br",
-          979789,
-          "a9f3621b94eb4d6838474bf9982027758e77dcb248815f49409b1a4a477dbd27",
-          4477692,
-          "32e2edd83541d58613bcc83ef731a79aadf85ed57e977a16c6b5f711a7a36cee",
-        ),
-      WordLanguage.PT_PT to
-        dictionary(
-          "pt_pt",
-          95089,
-          "975a209fcc892cb382fa5f34a28c391a39668661ce373ae071287809c5fcae24",
-          1475328,
-          "fcac21564163586df74ba88cde362bb75560548b35bcaa780558c8f97f43de04",
-        ),
-      WordLanguage.HU to
-        dictionary(
-          "hu",
-          807888,
-          "da5cecde3c1afb67990030f1ffe8fb9859983c9305fc207abeb5475f8f002237",
-          3153800,
-          "3ac7aa0a100cabadddb4ace6c72ea3dcd6a5535aef63c8bf94f14073a71decd5",
-        ),
-      WordLanguage.TR to
-        dictionary(
-          "tr",
-          240814,
-          "6a390c79b054ad427cf9a6bf6de43463953cc1918e7f727e9dd4ebd4f9702f42",
-          9117192,
-          "dc1d8f7724f4aefd117274678de431e4ea1765f2e02e6983b6ca48cbf5a7fc7c",
-        ),
-      WordLanguage.RU to
-        dictionary(
-          "ru",
-          71236,
-          "38ce7d4af78e211e9bafe4bf7e3d6a2c420591136cb738ec6648f8fdf6524cd7",
-          3473191,
-          "f6047416a0204adbecf3a451b874ec8a97ee37e2cbc714466ef04d8dbcc0d6fc",
-        ),
-      WordLanguage.UK to
-        dictionary(
-          "uk",
-          203292,
-          "4243327a3aa19c6db5a4fb2e0c4e3eba6ad26e7ccb8a3f4e634c28d9a2d18956",
-          8493094,
-          "48cbe32567a2c3c98f83d437bcd84ad3c11310e9df4d6c15d888b1e67654be31",
         ),
       WordLanguage.AR to
         dictionary(
@@ -320,19 +246,10 @@ object SpellDictionaries {
   }
 }
 
-/** The context models of SandFly's language data: language code, gzipped size and SHA-256. */
+/** The context models of the dictionaries: language code, gzipped size and SHA-256. */
 private val CONTEXT_MODELS: List<Triple<String, Long, String>> =
   listOf(
     Triple("en_us", 1998952L, "e8fbc071eb92ce3a9ee186a2d833ed0b30d2f66f3730fed1ba2250936e134515"),
     Triple("en_gb", 2000818L, "041c4976646229cd3e8cf15e4b010d3fbfa5be1baa738a3c6239a6b7425ea440"),
-    Triple("de", 1292326L, "5940c13455f82f9363757ddebc327710e8c293ac23808ce9fd6bbc0f7530781f"),
-    Triple("es", 1506168L, "d5918a8a3c210bed8bd9b3574a3931ecfdca3702fb30f5c0bee483a9c1c7897d"),
-    Triple("fr", 1286794L, "fd386d40619ceeaff1d14227f34008409dbe3eefc23353d3d35216c66b45a8ba"),
-    Triple("pt_br", 1570758L, "41b61ab1e2763fbe2366a72b276b698b5d2e294a764b2c897b31a5a58bba5b73"),
-    Triple("pt_pt", 1488301L, "fdf476cd0377c14bdfd840a42e4c7df45f29248c80b5a4d500a3d72819b1dcdd"),
-    Triple("hu", 1311013L, "ed061eb9c277e07137040e6f48706b2899dbb5df08af181c4edd33df1c9ae36d"),
-    Triple("tr", 1362399L, "66aac5789753bc310cda92afc34fe72f44e84c2b2856989b977a8f169ef1b676"),
-    Triple("ru", 1371051L, "447caad670b6f1796bd57a20a9a1df778fee8a3e54232c92fdafa78d5d18bd13"),
-    Triple("uk", 1077702L, "f6d6a4a1061598ac5517835e86d81f8cec46a0851396186e2752472c0913985c"),
     Triple("ar", 2004441L, "31dd469e4f4a521d0f4e461f005c7cde3fb4c5d3fe6e3cd3d112373166d79297"),
   )
