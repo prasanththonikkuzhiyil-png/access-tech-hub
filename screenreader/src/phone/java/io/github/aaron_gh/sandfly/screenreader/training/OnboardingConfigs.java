@@ -107,11 +107,9 @@ final class OnboardingConfigs {
   // the row opened before. The 0.8.0 pages below are no longer part of the flow, but
   // PageConfigMapperImpl still builds them for their ids.
   static final PageConfig.Builder updateNotes =
-      PageConfig.builder(PAGE_ID_SANDFLY_GESTURES, R.string.new_features_1_23_title)
-          .addHeading(R.string.new_features_1_23_about_heading)
-          .addText(R.string.new_features_1_23_about)
-          .addHeading(R.string.new_features_1_23_advanced_heading)
-          .addText(R.string.new_features_1_23_advanced);
+      PageConfig.builder(PAGE_ID_SANDFLY_GESTURES, R.string.new_features_1_24_title)
+          .addHeading(R.string.new_features_1_24_switches_heading)
+          .addText(R.string.new_features_1_24_switches);
 
   static final PageConfig.Builder sandflyKeyboards =
       PageConfig.builder(PAGE_ID_SANDFLY_COMMANDS, R.string.new_features_0_8_0_keyboards_title)

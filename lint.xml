@@ -108,11 +108,9 @@
         <ignore regexp="search_clear" />
         <ignore regexp="search_cleared" />
         <!-- The update notes of a build are new, so their text is untranslated. -->
-        <ignore regexp="new_features_1_23_title" />
-        <ignore regexp="new_features_1_23_about_heading" />
-        <ignore regexp="new_features_1_23_about" />
-        <ignore regexp="new_features_1_23_advanced_heading" />
-        <ignore regexp="new_features_1_23_advanced" />
+        <ignore regexp="new_features_1_24_title" />
+        <ignore regexp="new_features_1_24_switches_heading" />
+        <ignore regexp="new_features_1_24_switches" />
         <!-- The Advanced heading of Updates and installation is new, so its title is untranslated. -->
         <ignore regexp="title_pref_updates_advanced" />
         <!-- The welcome screen is new, so its text is untranslated. -->

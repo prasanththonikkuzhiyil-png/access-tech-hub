@@ -120,13 +120,9 @@
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
     <string name="new_features_0_8_0_cyrillic">Text recognition reads Russian, Ukrainian and other languages written in Cyrillic, with a model that you download. Go to Settings, Image and screen descriptions, Cyrillic text recognition.</string>
     <!-- Page title of this build's update notes, the page the New features row in Help and feedback opens. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_23_title">What changed in this update</string>
-    <!-- Heading of the update note about the About row. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_23_about_heading">About</string>
-    <!-- Update note about the About row. "About" and "Help and feedback" are names of rows of the settings screen. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_23_about">About is the last row of the main settings screen now, and opens a screen of its own, with the version of Access Tech Screen Reader, the version history, the privacy policy and the licences. It used to open inside the settings screen instead of on a screen of its own.</string>
-    <!-- Heading of the update note about the Advanced section. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_23_advanced_heading">Advanced settings</string>
-    <!-- Update note about the Advanced section. "Updates and installation" and "Development builds" are names in Settings. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_23_advanced">On Settings, Updates and installation, Development builds and the Play installer are under an Advanced heading now, so that a screen reader can jump straight to them.</string>
+    <string name="new_features_1_24_title">What changed in this update</string>
+    <!-- Heading of the update note about switches. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_24_switches_heading">Switches</string>
+    <!-- Update note about switches. "Reading controls", "Screen reader menu" and "Edit navigation options" are names of screens in Settings. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_24_switches">The rows that turn a reading control, a menu item or an edit navigation option on are switches now, instead of checkboxes, on the Reading controls, Screen reader menu and Edit navigation options screens. A switch says whether it is on or off when it is focused, the same way as every other switch in Access Tech Screen Reader.</string>
 </resources>
