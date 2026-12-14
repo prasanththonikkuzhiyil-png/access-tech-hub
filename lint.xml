@@ -107,5 +107,13 @@
         <ignore regexp="summary_pref_dev_builds" />
         <ignore regexp="search_clear" />
         <ignore regexp="search_cleared" />
+        <!-- The update notes of a build are new, so their text is untranslated. -->
+        <ignore regexp="new_features_1_18_title" />
+        <ignore regexp="new_features_1_18_dictionaries_heading" />
+        <ignore regexp="new_features_1_18_dictionaries" />
+        <ignore regexp="new_features_1_18_languages_heading" />
+        <ignore regexp="new_features_1_18_languages" />
+        <ignore regexp="new_features_1_18_settings_title_heading" />
+        <ignore regexp="new_features_1_18_settings_title" />
     </issue>
 </lint>
