@@ -93,6 +93,12 @@ android {
             excludes += ['lib/armeabi-v7a/libsherpa-onnx-jni.so', 'lib/x86_64/libsherpa-onnx-jni.so']
         }
     }
+    // The interface is English only, so the APKs carry English resources and nothing else. The
+    // other languages stay in the repository, and are only left out of what is packaged. The
+    // filter also covers the resources of every library module merged into these APKs.
+    androidResources {
+        localeFilters += ["en"]
+    }
     lint {
         checkReleaseBuilds = false
         // Lint the library modules too, where most of the code is, in one report.

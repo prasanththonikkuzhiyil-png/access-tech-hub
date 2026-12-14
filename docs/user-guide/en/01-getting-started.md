@@ -145,7 +145,7 @@ A result has every word you typed in its title or description, also inside a wor
 
 ### The user guide {#getting-started-user-guide}
 
-This guide opens from **Help & feedback** > **User guide** in the Access Tech Screen Reader settings. It starts with a table of contents, and links in the text go to the sections they name. The guide is shown in the language of Access Tech Screen Reader. Chapters that aren't translated into that language are shown in English.
+This guide opens from **Help & feedback** > **User guide** in the Access Tech Screen Reader settings. It starts with a table of contents, and links in the text go to the sections they name. The guide is in English, like the rest of Access Tech Screen Reader.
 
 Most Access Tech Screen Reader settings screens have **Help** in the app bar, after the screen title. **Help** opens the section of this guide about that screen. Links in the section to other sections open those sections, and **Back to contents** opens the whole guide.
 

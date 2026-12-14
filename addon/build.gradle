@@ -44,6 +44,10 @@ android {
     buildFeatures {
         buildConfig = true
     }
+    // English only, as in the app; see its build.gradle.
+    androidResources {
+        localeFilters += ["en"]
+    }
     lint {
         checkReleaseBuilds = false
     }
