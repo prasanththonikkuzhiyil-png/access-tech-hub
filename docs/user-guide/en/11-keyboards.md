@@ -279,7 +279,7 @@ While arrow key navigation is on, the arrow keys run commands without the Access
 
 Down Arrow + Right Arrow, Down Arrow + Left Arrow, Ctrl + Left Arrow and Ctrl + Right Arrow have no command by default.
 
-To turn arrow key navigation on or off, press Left Arrow and Right Arrow together, or turn on or off **Keyboard shortcuts** > **Arrow key navigation** > **Arrow key navigation**. **Turn arrow key navigation on or off** is also a command that you can assign to a gesture. Arrow key navigation is off by default, except where **Keymap behavior** > **Shortcuts without modifier key** is **Keyboard phone keys**, as in the keyboard phone keymaps, where it is on for the arrow keys that a trackpad sends, such as the trackpad of the Zinwa Q25.
+To turn arrow key navigation on or off, press Left Arrow and Right Arrow together, or turn on or off **Keyboard shortcuts** > **Arrow key navigation** > **Turn arrow key navigation on or off**. **Turn arrow key navigation on or off** is also a command that you can assign to a gesture. Arrow key navigation is off by default, except where **Keymap behavior** > **Shortcuts without modifier key** is **Keyboard phone keys**, as in the keyboard phone keymaps, where it is on for the arrow keys that a trackpad sends, such as the trackpad of the Zinwa Q25.
 
 To change the command of an arrow key:
 

@@ -502,7 +502,9 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
     getPreferenceScreen().addPreference(category);
     AccessibilitySuiteSwitchPreference on = new AccessibilitySuiteSwitchPreference(context);
     on.setKey(ArrowKeyNav.onKey(context));
-    on.setTitle(R.string.keycombo_menu_category_arrow_key_nav);
+    // The category is named Arrow key navigation, so the switch inside it says what it turns on
+    // and off instead of repeating the name.
+    on.setTitle(R.string.arrow_key_nav_toggle);
     on.setDefaultValue(ArrowKeyNav.isOnByDefault(context));
     on.setIconSpaceReserved(false);
     category.addPreference(on);
