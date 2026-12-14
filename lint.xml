@@ -89,5 +89,19 @@
         <ignore regexp="title_pref_about_copy_version" />
         <ignore regexp="about_version_summary" />
         <ignore regexp="about_version_details" />
+        <!-- The Contact and Community rows are new, so their text is untranslated. -->
+        <ignore regexp="title_pref_help_contact" />
+        <ignore regexp="summary_pref_help_contact" />
+        <ignore regexp="help_contact_call" />
+        <ignore regexp="help_contact_whatsapp" />
+        <ignore regexp="help_contact_telegram" />
+        <ignore regexp="title_pref_help_community" />
+        <ignore regexp="summary_pref_help_community" />
+        <ignore regexp="community_whatsapp_group" />
+        <ignore regexp="community_telegram_channel" />
+        <ignore regexp="community_youtube" />
+        <ignore regexp="community_facebook" />
+        <ignore regexp="community_instagram" />
+        <ignore regexp="help_link_unavailable" />
     </issue>
 </lint>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The three ways to reach us, as buttons, so that no phone number, address or link is ever on
+     screen as text. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/tutorial_chooser_dialog_padding">
+
+  <com.google.android.material.button.MaterialButton
+      android:id="@+id/help_contact_call"
+      style="@style/TutorialChooserButton"
+      android:text="@string/help_contact_call" />
+
+  <com.google.android.material.button.MaterialButton
+      android:id="@+id/help_contact_whatsapp"
+      style="@style/TutorialChooserButton"
+      android:text="@string/help_contact_whatsapp" />
+
+  <com.google.android.material.button.MaterialButton
+      android:id="@+id/help_contact_telegram"
+      style="@style/TutorialChooserButton"
+      android:text="@string/help_contact_telegram" />
+</LinearLayout>

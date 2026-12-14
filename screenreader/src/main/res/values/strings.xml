@@ -1291,6 +1291,28 @@
     <string name="title_pref_category_system_backup_and_updates">System backup and updates</string>
     <!-- The preference title of Help & feedback [CHAR_LIMIT=NONE]-->
     <string name="title_pref_help_and_feedback">Help and feedback</string>
+    <!-- Help and feedback row that opens the ways to reach the app's makers. [CHAR LIMIT=40] -->
+    <string name="title_pref_help_contact">Contact</string>
+    <!-- Summary of the Contact row: what it offers, with no number or address in it. [CHAR LIMIT=NONE] -->
+    <string name="summary_pref_help_contact">Call, WhatsApp, or Telegram</string>
+    <!-- The three ways to reach the app's makers, as buttons in a dialog. Call starts the phone's
+         dialler with the number filled in; the other two open their apps. Product names. [CHAR LIMIT=40] -->
+    <string name="help_contact_call">Call</string>
+    <string name="help_contact_whatsapp">WhatsApp</string>
+    <string name="help_contact_telegram">Telegram</string>
+    <!-- Help and feedback row that opens the app's social media and groups. [CHAR LIMIT=40] -->
+    <string name="title_pref_help_community">Community</string>
+    <!-- Summary of the Community row. [CHAR LIMIT=NONE] -->
+    <string name="summary_pref_help_community">Social media and groups</string>
+    <!-- The rows of the Community screen. WhatsApp, Telegram, YouTube, Facebook and Instagram are
+         product names. [CHAR LIMIT=40] -->
+    <string name="community_whatsapp_group">WhatsApp group</string>
+    <string name="community_telegram_channel">Telegram channel</string>
+    <string name="community_youtube">YouTube</string>
+    <string name="community_facebook">Facebook</string>
+    <string name="community_instagram">Instagram</string>
+    <!-- Shown when no app on the phone can open a link or start a call. [CHAR LIMIT=NONE] -->
+    <string name="help_link_unavailable">No app on this phone can open this.</string>
     <!-- Title of the folder that holds the app's name, its version, its version history, its
          licences and its privacy policy. [CHAR LIMIT=40] -->
     <string name="title_pref_category_about">About</string>

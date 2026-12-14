@@ -31,6 +31,16 @@
     <string name="privacy_policy_url" translatable="false">https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md</string>
     <string name="pref_version_history_key" translatable="false">pref_version_history</string>
     <string name="version_history_url" translatable="false">https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases</string>
+    <!-- The ways of reaching the app's makers, and the app's social media and groups. Never shown as
+         text: they are only ever the address of an intent. -->
+    <string name="help_contact_phone_uri" translatable="false">tel:+919847123313</string>
+    <string name="help_contact_whatsapp_url" translatable="false">https://wa.me/919847123313</string>
+    <string name="help_contact_telegram_url" translatable="false">https://t.me/+919847123313</string>
+    <string name="community_whatsapp_group_url" translatable="false">https://chat.whatsapp.com/EVwxYr8Tdx9Ff4UZVJ1ncB?mode=gi_t</string>
+    <string name="community_telegram_channel_url" translatable="false">https://t.me/access_tech_hub</string>
+    <string name="community_youtube_url" translatable="false">https://youtube.com/@accesstechhub?si=8lTHdcNNDigwqF7Z</string>
+    <string name="community_facebook_url" translatable="false">https://www.facebook.com/share/153NK2QnfNV/</string>
+    <string name="community_instagram_url" translatable="false">https://www.instagram.com/access_tech_hub?igsh=OWRoOXQ1NzkyNnh6</string>
     <string name="pref_export_settings_key" translatable="false">pref_export_settings</string>
     <string name="pref_import_settings_key" translatable="false">pref_import_settings</string>
     <string name="pref_settings_profiles_key" translatable="false">pref_settings_profiles</string>

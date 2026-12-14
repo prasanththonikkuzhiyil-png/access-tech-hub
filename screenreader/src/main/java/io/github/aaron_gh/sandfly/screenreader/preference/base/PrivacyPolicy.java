@@ -17,11 +17,9 @@
 
 package io.github.aaron_gh.sandfly.screenreader.preference.base;
 
-import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
-import android.widget.Toast;
 import androidx.fragment.app.FragmentActivity;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.utils.material.A11yAlertDialogWrapper;
@@ -51,15 +49,11 @@ public final class PrivacyPolicy {
         .show();
   }
 
-  /** Opens the published policy in the browser, or shows its address where there is none. */
+  /** Opens the published policy in the browser, or says so where there is none. */
   private static void openInBrowser(Context context) {
-    String url = context.getString(R.string.privacy_policy_url);
-    try {
-      context.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
-    } catch (ActivityNotFoundException e) {
-      // Watches often have no browser: show the address to open elsewhere.
-      Toast.makeText(context, url, Toast.LENGTH_LONG).show();
-    }
+    HelpLinks.start(
+        context,
+        new Intent(Intent.ACTION_VIEW, Uri.parse(context.getString(R.string.privacy_policy_url))));
   }
 
   /** The text of the policy in the app's assets, or null if it can't be read. */

@@ -17,7 +17,6 @@ package io.github.aaron_gh.sandfly.screenreader.preference.base;
 
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingUtils.GUP_SUPPORT_PORTAL_URL;
 
-import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -26,7 +25,8 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
-import android.widget.Toast;
+import android.view.LayoutInflater;
+import android.view.View;
 import androidx.annotation.StringRes;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.ListPreference;
@@ -67,6 +67,7 @@ import io.github.aaron_gh.sandfly.utils.NetworkUtils;
 import io.github.aaron_gh.sandfly.utils.PreferenceSettingsUtils;
 import io.github.aaron_gh.sandfly.utils.SettingsUtils;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
+import io.github.aaron_gh.sandfly.utils.material.A11yAlertDialogWrapper;
 import io.github.aaron_gh.sandfly.utils.monitor.InputDeviceMonitor;
 import java.util.Optional;
 
@@ -83,6 +84,8 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
   private static final String KEY_ABOUT_VERSION = "pref_about_version";
   /** About's row that copies the version and the phone's details. */
   private static final String KEY_ABOUT_COPY_VERSION = "pref_about_copy_version";
+  /** The Help and feedback row that opens the ways of reaching us. */
+  private static final String KEY_HELP_CONTACT = "pref_help_contact";
 
   private Context context;
   private SharedPreferences prefs;
@@ -180,6 +183,7 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
     AdvancedSettingFragment.setUpHelp(this);
     setUpHelpAndFeedback();
     setUpAbout();
+    setUpContact();
   }
 
   /**
@@ -267,6 +271,59 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
     getListView().announceForAccessibility(getString(R.string.notification_copied));
   }
 
+  /** The Help and feedback row that opens the ways of reaching us, with no address on screen. */
+  private void setUpContact() {
+    Preference contact = findPreference(KEY_HELP_CONTACT);
+    if (contact == null) {
+      return;
+    }
+    contact.setOnPreferenceClickListener(
+        clicked -> {
+          showContact();
+          return true;
+        });
+  }
+
+  /** A dialog of the three ways of reaching us: a call, WhatsApp or Telegram. */
+  private void showContact() {
+    View content =
+        LayoutInflater.from(context).inflate(R.layout.dialog_help_contact, /* root= */ null);
+    A11yAlertDialogWrapper dialog =
+        A11yAlertDialogWrapper.materialDialogBuilder(context)
+            .setTitle(R.string.title_pref_help_contact)
+            .setView(content)
+            .setNegativeButton(R.string.close_string, null)
+            .create();
+    dialog.show();
+    contactButton(
+        content,
+        dialog,
+        R.id.help_contact_call,
+        new Intent(Intent.ACTION_DIAL, Uri.parse(getString(R.string.help_contact_phone_uri))));
+    contactButton(
+        content,
+        dialog,
+        R.id.help_contact_whatsapp,
+        new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.help_contact_whatsapp_url))));
+    contactButton(
+        content,
+        dialog,
+        R.id.help_contact_telegram,
+        new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.help_contact_telegram_url))));
+  }
+
+  /** Makes the button {@code buttonId} close {@code dialog} and start {@code intent}. */
+  private void contactButton(
+      View content, A11yAlertDialogWrapper dialog, int buttonId, Intent intent) {
+    content
+        .findViewById(buttonId)
+        .setOnClickListener(
+            view -> {
+              dialog.dismiss();
+              HelpLinks.start(context, intent);
+            });
+  }
+
   /** Makes the preference with the key {@code keyRes} open the address {@code urlRes}. */
   private void opensUrl(@StringRes int keyRes, @StringRes int urlRes) {
     Preference preference = findPreference(getString(keyRes));
@@ -275,13 +332,9 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
     }
     preference.setOnPreferenceClickListener(
         clicked -> {
-          String url = getString(urlRes);
-          try {
-            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
-          } catch (ActivityNotFoundException e) {
-            // Watches often have no browser: show the address to open elsewhere.
-            Toast.makeText(getContext(), url, Toast.LENGTH_LONG).show();
-          }
+          HelpLinks.start(
+              requireContext(),
+              new Intent(Intent.ACTION_VIEW, Uri.parse(getString(urlRes))));
           return true;
         });
   }

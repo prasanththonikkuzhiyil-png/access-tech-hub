@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Help and feedback > Community: the places the app's users and its news are, opened by tapping a
+     row. No address is shown, here or in any row's summary. -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="community_whatsapp_group"
+      android:persistent="false"
+      android:title="@string/community_whatsapp_group" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="community_telegram_channel"
+      android:persistent="false"
+      android:title="@string/community_telegram_channel" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="community_youtube"
+      android:persistent="false"
+      android:title="@string/community_youtube" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="community_facebook"
+      android:persistent="false"
+      android:title="@string/community_facebook" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="community_instagram"
+      android:persistent="false"
+      android:title="@string/community_instagram" />
+</PreferenceScreen>

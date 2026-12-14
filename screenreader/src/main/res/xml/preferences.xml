@@ -206,6 +206,17 @@
         android:key="@string/pref_new_feature_in_talkback_entry_point_key"
         android:title="@string/new_feature_in_sandfly_title" />
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:key="pref_help_contact"
+        android:persistent="false"
+        android:summary="@string/summary_pref_help_contact"
+        android:title="@string/title_pref_help_contact" />
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:fragment="io.github.aaron_gh.sandfly.screenreader.preference.base.CommunityFragment"
+        android:key="pref_help_community"
+        android:persistent="false"
+        android:summary="@string/summary_pref_help_community"
+        android:title="@string/title_pref_help_community" />
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
         android:key="@string/pref_survey_setting_entry_point_key"
         android:title="@string/survey_setting_title" />
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
