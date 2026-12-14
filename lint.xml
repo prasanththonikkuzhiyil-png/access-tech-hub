@@ -108,9 +108,11 @@
         <ignore regexp="search_clear" />
         <ignore regexp="search_cleared" />
         <!-- The update notes of a build are new, so their text is untranslated. -->
-        <ignore regexp="new_features_1_27_title" />
-        <ignore regexp="new_features_1_27_guide_heading" />
-        <ignore regexp="new_features_1_27_guide" />
+        <ignore regexp="new_features_1_28_title" />
+        <ignore regexp="new_features_1_28_watch_updates_heading" />
+        <ignore regexp="new_features_1_28_watch_updates" />
+        <ignore regexp="new_features_1_28_arrow_keys_heading" />
+        <ignore regexp="new_features_1_28_arrow_keys" />
         <ignore regexp="adb_setup_title" />
         <ignore regexp="action_copy_named_command" />
         <ignore regexp="command_copied_named" />

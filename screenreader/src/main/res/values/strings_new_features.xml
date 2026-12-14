@@ -120,9 +120,15 @@
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
     <string name="new_features_0_8_0_cyrillic">Text recognition reads Russian, Ukrainian and other languages written in Cyrillic, with a model that you download. Go to Settings, Image and screen descriptions, Cyrillic text recognition.</string>
     <!-- Page title of this build's update notes, the page the New features row in Help and feedback opens. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_27_title">What changed in this update</string>
-    <!-- Heading of the update note about the guide. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_27_guide_heading">The guide matches the settings</string>
+    <string name="new_features_1_28_title">What changed in this update</string>
+    <!-- Heading of the update note about updates on watches. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_28_watch_updates_heading">Updates on watches</string>
+    <!-- Update note about updates on watches. "Updates and installation" is a screen in Settings. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_28_watch_updates">A watch updates itself again. Every release carries the watch build as well as the phone build, so a watch finds new builds and installs them the way it did before.</string>
+    <!-- Heading of the update note about arrow key navigation. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_28_arrow_keys_heading">Arrow key navigation</string>
+    <!-- Update note about the arrow key navigation switch. "Arrow key navigation" is the name of a group on the Keyboard shortcuts screen. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_28_arrow_keys">On Keyboard shortcuts, the switch that turns arrow key navigation on and off is named Turn arrow key navigation on or off, instead of repeating the name of the group it is in.</string>
     <!-- Update note about the guide and the Help action. "About", "Help and feedback" and "Updates and installation" are names of screens in Settings. [CHAR_LIMIT=NONE] -->
     <string name="new_features_1_27_guide">The user guide names every setting as the screen names it now, including About, the Advanced heading of Updates and installation, and the adb commands. The About screen has Help in its app bar, which opens the part of the guide about it.</string>
 </resources>
