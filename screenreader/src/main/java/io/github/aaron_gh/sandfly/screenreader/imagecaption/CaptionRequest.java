@@ -22,6 +22,7 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import io.github.aaron_gh.sandfly.utils.AccessibilityNode;
 import io.github.aaron_gh.sandfly.utils.StringBuilderUtils;
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils;
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
 import java.time.Duration;
 
 /**
@@ -144,6 +145,9 @@ public abstract class CaptionRequest extends Request {
             + StringBuilderUtils.joinFields(
                 StringBuilderUtils.optionalText("name", getClass().getSimpleName()),
                 StringBuilderUtils.optionalText("error", errorName(errorCode))));
+    // Covers what the phone could not describe or recognize: a description, an icon, or text.
+    ProblemLog.record(
+        "Description failed", getClass().getSimpleName() + ", " + errorName(errorCode));
     onErrorListener.onError(
         this, AccessibilityNode.takeOwnership(node), errorCode, isUserRequested);
   }

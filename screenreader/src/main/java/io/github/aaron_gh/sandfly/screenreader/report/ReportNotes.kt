@@ -89,13 +89,11 @@ class ReportNotes(@get:VisibleForTesting internal val maxEntries: Int) {
 
     private const val MAX_APP_SPEECH_ENTRIES = 60
 
-    /** How much of a text an [appSpeech] note keeps. */
-    @VisibleForTesting internal const val MAX_APP_SPEECH_TEXT = 40
-
     /**
      * An [appSpeech] note: what [kind] of speech it is, the [packageName] and [className] of the
      * event, its [windowId], the package of its [sourcePackage] node when it differs, whether it
-     * was [leftOut], and the start of [text].
+     * was [leftOut], and how many characters [text] has. The text itself is never kept: a note goes
+     * into a report, and what another app said can be a message, a code, or a password.
      */
     @JvmStatic
     fun appSpeechNote(
@@ -114,13 +112,8 @@ class ReportNotes(@get:VisibleForTesting internal val maxEntries: Int) {
         note.append(", item in ").append(sourcePackage)
       }
       note.append(if (leftOut) ", left out: " else ", spoken: ")
-      val whole = text?.toString().orEmpty().replace('\n', ' ')
-      note
-        .append('"')
-        .append(
-          if (whole.length > MAX_APP_SPEECH_TEXT) whole.take(MAX_APP_SPEECH_TEXT) + "…" else whole
-        )
-        .append('"')
+      val length = text?.length ?: 0
+      note.append(length).append(if (length == 1) " character" else " characters")
       return note.toString()
     }
     /** What played and recorded, each time that changed; see [AudioNotes]. */

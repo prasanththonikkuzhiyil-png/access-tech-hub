@@ -134,7 +134,7 @@ class WindowNotesTest {
       focused = true,
     )
     assertEquals(
-      "window 3945, TYPE_APPLICATION, layer 2, rs.Raiffeisen.mobile, title \"Moja mBanka\", " +
+      "window 3945, TYPE_APPLICATION, layer 2, rs.Raiffeisen.mobile, title of 12 characters, " +
         "active, focused",
       note.toString(),
     )
@@ -146,14 +146,12 @@ class WindowNotesTest {
       AccessibilityWindowInfo.TYPE_SYSTEM,
       0,
       null,
-      "x".repeat(WindowNotes.MAX_TITLE + 5),
+      "x".repeat(45),
       active = false,
       focused = false,
     )
     assertEquals(
-      "window 1, TYPE_SYSTEM, layer 0, no package, title \"" +
-        "x".repeat(WindowNotes.MAX_TITLE) +
-        "…\"",
+      "window 1, TYPE_SYSTEM, layer 0, no package, title of 45 characters",
       long.toString(),
     )
   }

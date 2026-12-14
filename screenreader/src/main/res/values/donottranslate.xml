@@ -55,6 +55,7 @@
     <string name="pref_problem_report_log_key" translatable="false">pref_problem_report_log</string>
     <string name="pref_problem_report_send_key" translatable="false">pref_problem_report_send</string>
     <string name="pref_problem_report_clear_key" translatable="false">pref_problem_report_clear</string>
+    <string name="pref_record_problems_key" translatable="false">pref_record_problems</string>
     <!-- English names written into the GitHub issue. Must match problem_report_type_entries. -->
     <string-array name="pref_keep_models_loaded_entries" translatable="false">
         <item>@string/value_keep_models_unload</item>
@@ -3670,6 +3671,7 @@
     <bool name="pref_proximity_default">false</bool>
     <bool name="pref_auto_update_check_default">true</bool>
     <bool name="pref_dev_builds_default">false</bool>
+    <bool name="pref_record_problems_default">true</bool>
     <bool name="pref_show_exit_watermark_default">true</bool>
     <bool name="pref_notification_list_default">false</bool>
     <bool name="pref_notification_list_by_time_default">false</bool>

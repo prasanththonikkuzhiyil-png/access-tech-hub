@@ -19,6 +19,7 @@ package io.github.aaron_gh.sandfly.screenreader.report
 import io.github.aaron_gh.sandfly.utils.Performance
 import io.github.aaron_gh.sandfly.utils.Performance.EventId
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -67,7 +68,7 @@ class ReportNotesTest {
   fun appSpeechNote_namesPackageClassWindowAndSourceApp() {
     assertEquals(
       "Announcement from com.oplus.viewtalk, class android.view.View, window 12, " +
-        "item in com.google.android.youtube, spoken: \"Image may contain\"",
+        "item in com.google.android.youtube, spoken: 17 characters",
       ReportNotes.appSpeechNote(
         "Announcement",
         "com.oplus.viewtalk",
@@ -83,24 +84,24 @@ class ReportNotesTest {
   @Test
   fun appSpeechNote_leavesOutUnknownsAndSamePackage() {
     assertEquals(
-      "Window name from no package, left out: \"YouTube\"",
+      "Window name from no package, left out: 7 characters",
       ReportNotes.appSpeechNote("Window name", null, null, -1, null, leftOut = true, "YouTube"),
     )
     assertEquals(
-      "Live region from a.b, spoken: \"x\"",
+      "Live region from a.b, spoken: 1 character",
       ReportNotes.appSpeechNote("Live region", "a.b", null, -1, "a.b", leftOut = false, "x"),
     )
   }
 
   @Test
-  fun appSpeechNote_cutsLongTextToOneLine() {
+  fun appSpeechNote_countsTheTextAndKeepsNoneOfIt() {
     val text = "line one\n" + "x".repeat(100)
     val note =
       ReportNotes.appSpeechNote("Announcement", "a.b", null, -1, null, leftOut = false, text)
-    val quoted = note.substringAfter('"').substringBeforeLast('"')
-    assertEquals(ReportNotes.MAX_APP_SPEECH_TEXT + 1, quoted.length)
-    assertTrue(quoted.startsWith("line one x"))
-    assertTrue(quoted.endsWith("…"))
+    assertEquals("Announcement from a.b, spoken: 109 characters", note)
+    // Not one character of what was said: a report leaves the app, and the text can be a message.
+    assertFalse(note.contains('"'))
+    assertFalse(note.contains("line one"))
   }
 
   @Test

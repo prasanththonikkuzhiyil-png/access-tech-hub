@@ -17,6 +17,7 @@
 package io.github.aaron_gh.sandfly.screenreader;
 
 import io.github.aaron_gh.sandfly.screenreader.actor.SpeechRateAndPitchActor;
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
 import io.github.aaron_gh.sandfly.screenreader.analytics.SandFlyAnalytics;
 import io.github.aaron_gh.sandfly.utils.output.FailoverTextToSpeech.FailoverTtsListener;
 
@@ -46,6 +47,9 @@ public class TtsLogger implements FailoverTtsListener {
 
   @Override
   public void onUtteranceCompleted(String utteranceId, boolean success) {
-    // Empty.
+    if (!success) {
+      // What was to be said is left out: a report leaves the app, and the text can be a message.
+      ProblemLog.record("Speech failed");
+    }
   }
 }

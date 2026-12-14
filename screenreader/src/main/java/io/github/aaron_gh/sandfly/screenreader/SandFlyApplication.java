@@ -22,6 +22,8 @@ import io.github.aaron_gh.sandfly.braille.interfaces.ScreenReaderCommands;
 import io.github.aaron_gh.sandfly.screenreader.apinames.DeprecatedApiNotification;
 import io.github.aaron_gh.sandfly.screenreader.braille.BrailleDisplayCommands;
 import io.github.aaron_gh.sandfly.screenreader.report.CrashLog;
+import io.github.aaron_gh.sandfly.screenreader.report.ExitReasons;
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
 import io.github.aaron_gh.sandfly.screenreader.report.ProblemReportSender;
 import io.github.aaron_gh.sandfly.screenreader.migration.SettingsImporter;
 import io.github.aaron_gh.sandfly.screenreader.network.NetworkForeground;
@@ -44,7 +46,10 @@ public class SandFlyApplication extends Application {
   @Override
   public void onCreate() {
     super.onCreate();
+    ProblemLog.install(this);
     CrashLog.install(this);
+    // The processes Android stopped since the app last started, which leave nothing in its own log.
+    ExitReasons.recordNew(this);
 
     // Before anything loads the preferences, so settings from the old app ID are not overwritten.
     // Only Backtalk's main process imports them, not the notification reply's.

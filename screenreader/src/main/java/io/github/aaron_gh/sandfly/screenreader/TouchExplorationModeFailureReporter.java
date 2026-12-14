@@ -8,6 +8,7 @@ import android.os.Looper;
 import android.os.Message;
 import androidx.annotation.IntDef;
 import io.github.aaron_gh.sandfly.screenreader.analytics.SandFlyAnalytics;
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
@@ -55,6 +56,9 @@ public class TouchExplorationModeFailureReporter {
               "sendRequestTouchExplorationFailureLog: state=%d",
               trackingTouchExplorationState);
           sandFlyAnalytics.sendRequestTouchExplorationFailureLog(trackingTouchExplorationState);
+          ProblemLog.record(
+              "Touch exploration did not start",
+              "state " + trackingTouchExplorationState);
           clear();
         }
       };

@@ -31,8 +31,9 @@ import java.util.concurrent.atomic.AtomicBoolean
  * Notes for [ReportNotes.windows]: the windows on the screen when Report a problem is opened from
  * the SandFly menu or by its command, while the app is still behind, and how many items the apps'
  * windows have, so that a report shows whether an app gave SandFly any items.
- * Notes give window titles, as window names are spoken, and counts and class names, not the text
- * of items.
+ * Notes give how long a window's title is, the package and class names, and counts. Neither the
+ * title nor the text of items is kept: a title can be a message, a contact's name, or a file's name,
+ * and a note goes into a report that leaves the phone.
  *
  * The items are counted on a thread of their own, within [MAX_NODES], [MAX_DEPTH] and [BUDGET_MS]
  * for all windows together; a note opened while the last one is still being made is skipped.
@@ -51,9 +52,6 @@ object WindowNotes {
 
   /** The most application windows whose items are counted. */
   private const val MAX_COUNTED_WINDOWS = 3
-
-  /** How much of a window title a note keeps. */
-  @VisibleForTesting internal const val MAX_TITLE = 40
 
   private val running = AtomicBoolean(false)
 
@@ -157,11 +155,11 @@ object WindowNotes {
       .append(layer)
       .append(", ")
       .append(pkg ?: "no package")
-    val whole = title?.toString().orEmpty().replace('\n', ' ')
+    val titleLength = title?.length ?: 0
     note
-      .append(", title \"")
-      .append(if (whole.length > MAX_TITLE) whole.take(MAX_TITLE) + "…" else whole)
-      .append('"')
+      .append(", title of ")
+      .append(titleLength)
+      .append(if (titleLength == 1) " character" else " characters")
     if (active) note.append(", active")
     if (focused) note.append(", focused")
   }

@@ -19,4 +19,12 @@
       android:persistent="false"
       android:summary="@string/summary_pref_play_installer"
       android:title="@string/title_pref_play_installer"/>
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
+      android:title="@string/title_pref_advanced">
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="@bool/pref_record_problems_default"
+        android:key="@string/pref_record_problems_key"
+        android:summary="@string/summary_pref_record_problems"
+        android:title="@string/title_pref_record_problems" />
+  </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
 </PreferenceScreen>

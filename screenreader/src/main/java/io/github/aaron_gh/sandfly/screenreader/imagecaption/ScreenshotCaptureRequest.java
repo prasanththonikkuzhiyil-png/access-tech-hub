@@ -28,6 +28,7 @@ import androidx.annotation.VisibleForTesting;
 import androidx.core.os.HandlerCompat;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import io.github.aaron_gh.sandfly.screenreader.quickmenu.QuickMenuOverlay;
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
 import io.github.aaron_gh.sandfly.screenreader.utils.FocusIndicatorUtils;
 import io.github.aaron_gh.sandfly.utils.FeatureSupport;
 import io.github.aaron_gh.sandfly.utils.StringBuilderUtils;
@@ -144,6 +145,7 @@ public class ScreenshotCaptureRequest extends Request {
 
   @Override
   protected void onError(int errorCode) {
+    ProblemLog.record("Screen capture failed", "error " + errorCode);
     onFinished(/* screenCapture= */ null, false);
   }
 

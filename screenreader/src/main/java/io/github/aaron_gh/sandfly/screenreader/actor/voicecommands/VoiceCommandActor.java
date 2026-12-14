@@ -37,6 +37,7 @@ import io.github.aaron_gh.sandfly.screenreader.Pipeline;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService;
 import io.github.aaron_gh.sandfly.screenreader.analytics.SandFlyAnalytics;
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
 import io.github.aaron_gh.sandfly.screenreader.gesture.GestureHints;
 import io.github.aaron_gh.sandfly.screenreader.training.VoiceCommandHelpInitiator;
 import io.github.aaron_gh.sandfly.screenreader.utils.SpeechRecognizerPerformer;
@@ -138,6 +139,10 @@ public class VoiceCommandActor implements SpeechRecognizerRequester {
   @Override
   public void onError(int error) {
     LogUtils.d(TAG, "errorCallback with error: %d", error);
+    if (error != ERROR_NO_MATCH) {
+      // Not what was said, only that the phone could not take it: a report leaves the app.
+      ProblemLog.record("Voice command failed", "error " + error);
+    }
     switch (error) {
       case ERROR_INSUFFICIENT_PERMISSIONS ->
           speakDelayed(sandflyContext, R.string.voice_commands_no_mic_permissions);

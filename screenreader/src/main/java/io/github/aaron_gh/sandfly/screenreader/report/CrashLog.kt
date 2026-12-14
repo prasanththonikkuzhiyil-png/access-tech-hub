@@ -44,6 +44,12 @@ object CrashLog {
         val text =
           "$time pid ${Process.myPid()} thread ${thread.name}\n" + throwable.stackTraceToString()
         file(storage).writeText(text.take(MAX_CHARS))
+        // One line in the problems kept for reports: the exception and where it was thrown. Its
+        // message is left out, since a message can carry text from a document that failed to read.
+        ProblemLog.record(
+          "Crash",
+          throwable.javaClass.name + (throwable.stackTrace.firstOrNull()?.let { " at $it" } ?: ""),
+        )
       } catch (t: Throwable) {
         // Nothing more can be done while the process is crashing.
       }

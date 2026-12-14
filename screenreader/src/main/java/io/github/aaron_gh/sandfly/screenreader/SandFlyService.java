@@ -343,6 +343,7 @@ import io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TutorialShortcuts;
 import io.github.aaron_gh.sandfly.screenreader.tutorial.TutorialHooks;
 import io.github.aaron_gh.sandfly.screenreader.report.PreferenceChangeLog;
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
 import io.github.aaron_gh.sandfly.screenreader.report.ProblemReportSender;
 import io.github.aaron_gh.sandfly.screenreader.report.ReportNotes;
 import io.github.aaron_gh.sandfly.screenreader.report.StallLog;
@@ -1167,6 +1168,9 @@ public class SandFlyService extends AccessibilityServiceCompat
     // First, while Android may still be connected to SandFly.
     boolean touchHandlingReleased = releaseTouchHandling();
     TurnOffLog.record(this, lastWindowPackage, touchHandlingReleased);
+    ProblemLog.record(
+        "Screen reader turned off",
+        touchHandlingReleased ? "touch handling released" : "touch handling kept");
     final long turningOffTime = SystemClock.uptimeMillis();
     cancelContinuousCopy();
     interruptAllFeedback(/* stopTtsSpeechCompletely= */ false);

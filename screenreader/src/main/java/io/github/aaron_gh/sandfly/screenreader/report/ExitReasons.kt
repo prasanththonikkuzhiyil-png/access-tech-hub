@@ -21,6 +21,7 @@ import android.app.ApplicationExitInfo
 import android.content.Context
 import android.os.Build
 import androidx.annotation.RequiresApi
+import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -32,6 +33,41 @@ import java.util.Locale
  */
 object ExitReasons {
   private const val MAX_EXITS = 10
+
+  /** The time of the last exit recorded in [ProblemLog], so that each is recorded once. */
+  private const val PREF_LAST_RECORDED = "pref_last_recorded_exit"
+
+  /**
+   * Records the exits since the last call in [ProblemLog], except crashes, which [CrashLog] records
+   * with the line it was thrown at.
+   */
+  @JvmStatic
+  fun recordNew(context: Context) {
+    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
+      return
+    }
+    val exits = exits(context) ?: return
+    val newest = exits.maxOfOrNull { it.timestamp } ?: return
+    val prefs = SharedPreferencesUtils.getSharedPreferences(context)
+    val last = prefs.getLong(PREF_LAST_RECORDED, 0L)
+    if (newest <= last) {
+      return
+    }
+    exits
+      .filter { it.timestamp > last && it.reason != ApplicationExitInfo.REASON_CRASH }
+      .sortedBy { it.timestamp }
+      .forEach { ProblemLog.record("App stopped", "${reasonName(it.reason)}, status ${it.status}") }
+    prefs.edit().putLong(PREF_LAST_RECORDED, newest).apply()
+  }
+
+  @RequiresApi(Build.VERSION_CODES.R)
+  private fun exits(context: Context): List<ApplicationExitInfo>? =
+    runCatching {
+        context
+          .getSystemService(ActivityManager::class.java)
+          ?.getHistoricalProcessExitReasons(context.packageName, 0, MAX_EXITS)
+      }
+      .getOrNull()
 
   /** The last process exits, newest first, or null if there are none or before Android 11. */
   @JvmStatic
