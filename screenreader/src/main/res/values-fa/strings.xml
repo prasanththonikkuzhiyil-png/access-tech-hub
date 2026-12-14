@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">تنظیمات صفحه‌کلید فیزیکی Android</string>
   <string name="title_pref_keypad_letter_keys">کلیدهای حروف دکمه‌های صفحه‌کلید عددی را فشار می‌دهند</string>
   <string name="title_pref_enter_sends_messages">کلید Enter پیام‌ها را ارسال می‌کند</string>
-  <string name="sandfly_keyboard_name">صفحه‌کلید Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">صفحه‌کلید Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">تایپ با نگه داشتن کلید</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>نویسه Alt</item>

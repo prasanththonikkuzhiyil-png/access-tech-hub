@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Tetapan papan kekunci fizikal Android</string>
   <string name="title_pref_keypad_letter_keys">Kekunci huruf menekan butang pad kekunci</string>
   <string name="title_pref_enter_sends_messages">Enter menghantar mesej</string>
-  <string name="sandfly_keyboard_name">Papan kekunci Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Papan kekunci Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Taipan kekunci yang ditahan</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Aksara Alt</item>

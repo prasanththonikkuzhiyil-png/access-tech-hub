@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android ನ ಭೌತಿಕ ಕೀಬೋರ್ಡ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
   <string name="title_pref_keypad_letter_keys">ಅಕ್ಷರ ಕೀಗಳು ಕೀಪ್ಯಾಡ್ ಬಟನ್‌ಗಳನ್ನು ಒತ್ತುತ್ತವೆ</string>
   <string name="title_pref_enter_sends_messages">Enter ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸುತ್ತದೆ</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader ಕೀಬೋರ್ಡ್</string>
+  <string name="sandfly_keyboard_name">Access Tech ಕೀಬೋರ್ಡ್</string>
   <string name="title_pref_sandfly_keyboard_held_keys">ಒತ್ತಿ ಹಿಡಿದ ಕೀಗಳ ಟೈಪಿಂಗ್</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt ಅಕ್ಷರ</item>

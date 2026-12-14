@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Androids inställningar för fysiskt tangentbord</string>
   <string name="title_pref_keypad_letter_keys">Bokstavstangenter trycker på knapparna på knappsatsen</string>
   <string name="title_pref_enter_sends_messages">Enter skickar meddelanden</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader-tangentbord</string>
+  <string name="sandfly_keyboard_name">Access Tech-tangentbord</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Inmatning med nedhållen tangent</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt-tecken</item>

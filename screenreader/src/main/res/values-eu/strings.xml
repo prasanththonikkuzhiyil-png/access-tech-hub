@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android-en teklatu fisikoaren ezarpenak</string>
   <string name="title_pref_keypad_letter_keys">Letra-teklek zenbaki-teklatuko botoiak sakatzen dituzte</string>
   <string name="title_pref_enter_sends_messages">Sartu teklak mezuak bidaltzen ditu</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader teklatua</string>
+  <string name="sandfly_keyboard_name">Access Tech teklatua</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Sakatuta edukitako teklen idazketa</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt karakterea</item>

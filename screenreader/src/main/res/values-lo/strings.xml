@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">ການຕັ້ງຄ່າແປ້ນພິມພາຍນອກຂອງ Android</string>
   <string name="title_pref_keypad_letter_keys">ປຸ່ມຕົວອັກສອນກົດປຸ່ມແປ້ນຕົວເລກ</string>
   <string name="title_pref_enter_sends_messages">Enter ສົ່ງຂໍ້ຄວາມ</string>
-  <string name="sandfly_keyboard_name">ແປ້ນພິມ Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">ແປ້ນພິມ Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">ການພິມເມື່ອກົດປຸ່ມຄ້າງໄວ້</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>ຕົວອັກສອນ Alt</item>

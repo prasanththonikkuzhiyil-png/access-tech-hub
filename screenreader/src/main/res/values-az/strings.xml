@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android fiziki klaviatura ayarları</string>
   <string name="title_pref_keypad_letter_keys">Hərf düymələri rəqəm klaviaturasının düymələrini basır</string>
   <string name="title_pref_enter_sends_messages">Enter mesajları göndərir</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader klaviaturası</string>
+  <string name="sandfly_keyboard_name">Access Tech klaviaturası</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Basılı saxlanılan düymələr yazır</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt simvolu</item>

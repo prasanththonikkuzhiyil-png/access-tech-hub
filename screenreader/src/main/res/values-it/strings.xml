@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Impostazioni della tastiera fisica di Android</string>
   <string name="title_pref_keypad_letter_keys">I tasti delle lettere premono i pulsanti del tastierino numerico</string>
   <string name="title_pref_enter_sends_messages">Il tasto Invio invia i messaggi</string>
-  <string name="sandfly_keyboard_name">Tastiera Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Tastiera Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Digitazione con tasto premuto</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Carattere Alt</item>

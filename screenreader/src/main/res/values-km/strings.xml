@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">ការកំណត់ក្ដារចុចរូបវន្តរបស់ Android</string>
   <string name="title_pref_keypad_letter_keys">គ្រាប់ចុចអក្សរចុចប៊ូតុងក្ដារលេខ</string>
   <string name="title_pref_enter_sends_messages">Enter ផ្ញើសារ</string>
-  <string name="sandfly_keyboard_name">ក្ដារចុច Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">ក្ដារចុច Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">ការវាយដោយសង្កត់គ្រាប់ចុចឱ្យជាប់</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>តួអក្សរ Alt</item>

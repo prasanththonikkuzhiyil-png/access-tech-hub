@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android ၏ ပြင်ပကီးဘုတ် ဆက်တင်များ</string>
   <string name="title_pref_keypad_letter_keys">စာလုံးကီးများဖြင့် ကီးပက်ခလုတ်များကို နှိပ်ရန်</string>
   <string name="title_pref_enter_sends_messages">Enter ဖြင့် မက်ဆေ့ဂျ်များ ပို့ရန်</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader ကီးဘုတ်</string>
+  <string name="sandfly_keyboard_name">Access Tech ကီးဘုတ်</string>
   <string name="title_pref_sandfly_keyboard_held_keys">ဖိထားသော ကီးများ ရိုက်ခြင်း</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt အက္ခရာ</item>

@@ -645,7 +645,7 @@
   <string name="title_pref_system_physical_keyboard">Android 实体键盘设置</string>
   <string name="title_pref_keypad_letter_keys">字母键按下数字键盘按钮</string>
   <string name="title_pref_enter_sends_messages">按 Enter 发送消息</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader 键盘</string>
+  <string name="sandfly_keyboard_name">Access Tech 键盘</string>
   <string name="title_pref_sandfly_keyboard_held_keys">按住按键时输入</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt 字符</item>

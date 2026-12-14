@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android 물리적 키보드 설정</string>
   <string name="title_pref_keypad_letter_keys">문자 키로 키패드 버튼 누르기</string>
   <string name="title_pref_enter_sends_messages">Enter 키로 메시지 보내기</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader 키보드</string>
+  <string name="sandfly_keyboard_name">Access Tech 키보드</string>
   <string name="title_pref_sandfly_keyboard_held_keys">키를 길게 누를 때 입력</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt 문자</item>

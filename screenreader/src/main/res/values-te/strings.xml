@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android ఫిజికల్ కీబోర్డ్ సెట్టింగ్‌లు</string>
   <string name="title_pref_keypad_letter_keys">అక్షర కీలు కీప్యాడ్ బటన్‌లను నొక్కుతాయి</string>
   <string name="title_pref_enter_sends_messages">Enter మెసేజ్‌లను పంపుతుంది</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader కీబోర్డ్</string>
+  <string name="sandfly_keyboard_name">Access Tech కీబోర్డ్</string>
   <string name="title_pref_sandfly_keyboard_held_keys">నొక్కి ఉంచిన కీలు టైప్ చేసేది</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt అక్షరం</item>

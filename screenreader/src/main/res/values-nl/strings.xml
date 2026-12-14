@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android-instellingen voor fysiek toetsenbord</string>
   <string name="title_pref_keypad_letter_keys">Lettertoetsen drukken op knoppen van het numerieke toetsenblok</string>
   <string name="title_pref_enter_sends_messages">Enter verstuurt berichten</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader-toetsenbord</string>
+  <string name="sandfly_keyboard_name">Access Tech-toetsenbord</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Invoer bij ingedrukte toets</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt-teken</item>

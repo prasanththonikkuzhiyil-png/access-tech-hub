@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Setările tastaturii fizice Android</string>
   <string name="title_pref_keypad_letter_keys">Tastele cu litere apasă butoanele tastaturii numerice</string>
   <string name="title_pref_enter_sends_messages">Enter trimite mesajele</string>
-  <string name="sandfly_keyboard_name">Tastatură Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Tastatură Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Introducere la apăsarea lungă a tastelor</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Caracter Alt</item>

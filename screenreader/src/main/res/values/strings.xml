@@ -5256,7 +5256,7 @@
     <!-- Typing > Physical keyboard: Enter presses Send in a messaging app's message field; Shift + Enter types a new line. -->
     <string name="title_pref_enter_sends_messages">Enter sends messages</string>
     <!-- Name of SandFly's input method for physical keyboards, in Android's keyboard list, and the Typing setting that opens that list. -->
-    <string name="sandfly_keyboard_name">Access Tech Screen Reader keyboard</string>
+    <string name="sandfly_keyboard_name">Access Tech keyboard</string>
     <!-- Typing > Physical keyboard: what a printing key held down types with the SandFly keyboard. -->
     <string name="title_pref_sandfly_keyboard_held_keys">Held keys type</string>
     <!-- Choices of Held keys type: the key's Alt character (or its capital when it has none), its capital letter, or the key repeated. -->
@@ -6086,7 +6086,7 @@
 
   <!-- For training on TV -->
   <string name="tv_training_overview_step_title">How Access Tech Screen Reader works</string>
-  <string name="tv_training_overview_step_summary">Access Tech Screen Reader is a screen reader based on Google\'s TalkBack. It reads aloud the text on the screen and gives you spoken feedback, so that you can use your device without looking at the screen.\n\nWith Access Tech Screen Reader on, a selected item on the screen is spoken aloud, sometimes with additional information or context added.\n\nPress Select to continue. The Select button is located at the center of the directional pad, which is the large, circular button at the top of your remote.</string>
+  <string name="tv_training_overview_step_summary">Access Tech Screen Reader is a screen reader. It reads aloud the text on the screen and gives you spoken feedback, so that you can use your device without looking at the screen.\n\nWith Access Tech Screen Reader on, a selected item on the screen is spoken aloud, sometimes with additional information or context added.\n\nPress Select to continue. The Select button is located at the center of the directional pad, which is the large, circular button at the top of your remote.</string>
   <string name="tv_training_remote_step_title">Using your remote</string>
   <string name="tv_training_remote_step_summary">Move around the screen using the circle-shaped directional button at the top of your remote. To select, press the center of the directional button at the top of your remote.\n\nIn the second row on the left, you have the back button. On the right you have the voice Assistant button.\n\nIn the third row on the left, you have the home button. On the right is the mute button.\n\nIn the fourth row on the left, you have the YouTube shortcut. On the right is the Netflix shortcut.\n\nIn the bottom row there are two small buttons. The left button is the power button. The right will open your TV’s input menu.\n\nThe volume buttons are located at the right side of the remote.\n\nPress Select to continue.</string>
   <string name="tv_training_shortcut_step_title">Access Tech Screen Reader shortcut</string>
@@ -7327,7 +7327,7 @@
     <!-- Message after SandFly's settings were replaced with those in a file. [CHAR_LIMIT=NONE] -->
     <string name="settings_import_done">Settings imported</string>
     <!-- Message when a file could not be read as SandFly settings. [CHAR_LIMIT=NONE] -->
-    <string name="settings_import_failed">This file is not an Access Tech Screen Reader or Backtalk settings file, or could not be read</string>
+    <string name="settings_import_failed">This file is not an Access Tech Screen Reader settings file, or could not be read</string>
     <!-- Title of the settings screen that lists settings profiles: named sets of settings that replace SandFly's settings while a profile is used. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_settings_profiles">Settings profiles</string>
     <!-- Button on the Settings profiles screen that adds a profile that sets no settings yet, and title of the dialog that asks for its name. [CHAR_LIMIT=NONE] -->

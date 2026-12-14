@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android se fisieke sleutelbordinstellings</string>
   <string name="title_pref_keypad_letter_keys">Lettersleutels druk sleutelblokknoppies</string>
   <string name="title_pref_enter_sends_messages">Enter stuur boodskappe</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader-sleutelbord</string>
+  <string name="sandfly_keyboard_name">Access Tech-sleutelbord</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Ingehoue sleutels tik</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt-karakter</item>

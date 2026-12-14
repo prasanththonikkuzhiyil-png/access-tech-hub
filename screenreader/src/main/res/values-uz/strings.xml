@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android tashqi klaviatura sozlamalari</string>
   <string name="title_pref_keypad_letter_keys">Harf tugmalari raqamli klaviatura tugmalarini bosadi</string>
   <string name="title_pref_enter_sends_messages">Enter xabarlarni yuboradi</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader klaviaturasi</string>
+  <string name="sandfly_keyboard_name">Access Tech klaviaturasi</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Bosib turilgan tugmalar kiritishi</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt belgisi</item>

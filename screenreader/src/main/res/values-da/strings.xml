@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Androids indstillinger for fysisk tastatur</string>
   <string name="title_pref_keypad_letter_keys">Bogstavtaster trykker på knapperne på det numeriske tastatur</string>
   <string name="title_pref_enter_sends_messages">Enter sender beskeder</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader-tastatur</string>
+  <string name="sandfly_keyboard_name">Access Tech-tastatur</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Indtastning med tast holdt nede</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt-tegn</item>

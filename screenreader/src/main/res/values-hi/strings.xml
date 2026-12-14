@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android की फ़िज़िकल कीबोर्ड सेटिंग</string>
   <string name="title_pref_keypad_letter_keys">अक्षर कुंजियां कीपैड के बटन दबाती हैं</string>
   <string name="title_pref_enter_sends_messages">Enter दबाने पर मैसेज भेजे जाते हैं</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader कीबोर्ड</string>
+  <string name="sandfly_keyboard_name">Access Tech कीबोर्ड</string>
   <string name="title_pref_sandfly_keyboard_held_keys">कुंजी दबाकर रखने पर टाइप होने वाला वर्ण</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt वर्ण</item>

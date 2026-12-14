@@ -643,7 +643,7 @@
   <string name="title_pref_system_physical_keyboard">Androidৰ কায়িক কীব’ৰ্ডৰ ছেটিং</string>
   <string name="title_pref_keypad_letter_keys">আখৰৰ কীয়ে কীপেডৰ বুটাম টিপে</string>
   <string name="title_pref_enter_sends_messages">Enter টিপিলে বাৰ্তা পঠিওৱা হয়</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader কীব’ৰ্ড</string>
+  <string name="sandfly_keyboard_name">Access Tech কীব’ৰ্ড</string>
   <string name="title_pref_sandfly_keyboard_held_keys">ধৰি ৰখা কীয়ে টাইপ কৰে</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt বৰ্ণ</item>

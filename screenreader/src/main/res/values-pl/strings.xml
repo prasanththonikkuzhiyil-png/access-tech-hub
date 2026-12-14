@@ -651,7 +651,7 @@
   <string name="title_pref_system_physical_keyboard">Ustawienia klawiatury fizycznej Androida</string>
   <string name="title_pref_keypad_letter_keys">Klawisze liter naciskają przyciski klawiatury numerycznej</string>
   <string name="title_pref_enter_sends_messages">Enter wysyła wiadomości</string>
-  <string name="sandfly_keyboard_name">Klawiatura Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Klawiatura Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Wpisywanie po przytrzymaniu klawisza</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Znak uzyskiwany z Altem</item>

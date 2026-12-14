@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Cilësimet e tastierës fizike të Android</string>
   <string name="title_pref_keypad_letter_keys">Tastet e shkronjave shtypin butonat e tastierës numerike</string>
   <string name="title_pref_enter_sends_messages">Enter dërgon mesazhet</string>
-  <string name="sandfly_keyboard_name">Tastiera Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Tastiera Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Shkrimi me tastet e mbajtura</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Karakteri Alt</item>

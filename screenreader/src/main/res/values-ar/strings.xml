@@ -793,7 +793,7 @@
   <string name="title_pref_system_physical_keyboard">إعدادات لوحة المفاتيح الخارجية في Android</string>
   <string name="title_pref_keypad_letter_keys">مفاتيح الأحرف تضغط على أزرار لوحة الأرقام</string>
   <string name="title_pref_enter_sends_messages">مفتاح Enter يرسل الرسائل</string>
-  <string name="sandfly_keyboard_name">لوحة مفاتيح Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">لوحة مفاتيح Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">الكتابة عند الضغط مطولاً على المفاتيح</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>حرف Alt</item>

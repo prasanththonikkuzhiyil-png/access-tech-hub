@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Поставки за физичка тастатура на Android</string>
   <string name="title_pref_keypad_letter_keys">Тастерите со букви ги притискаат копчињата на нумеричката тастатура</string>
   <string name="title_pref_enter_sends_messages">Enter испраќа пораки</string>
-  <string name="sandfly_keyboard_name">Тастатура Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Тастатура Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Внес со држење копчиња</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt знак</item>

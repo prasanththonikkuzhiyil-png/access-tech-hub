@@ -651,7 +651,7 @@
   <string name="title_pref_system_physical_keyboard">Nastavení fyzické klávesnice Android</string>
   <string name="title_pref_keypad_letter_keys">Písmenné klávesy stisknou tlačítka číselné klávesnice</string>
   <string name="title_pref_enter_sends_messages">Enter odesílá zprávy</string>
-  <string name="sandfly_keyboard_name">Klávesnice Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Klávesnice Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Psaní podržením klávesy</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Znak Alt</item>

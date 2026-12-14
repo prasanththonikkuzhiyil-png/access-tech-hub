@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Paramètres du clavier physique d\'Android</string>
   <string name="title_pref_keypad_letter_keys">Touches de lettres pour les boutons du pavé numérique</string>
   <string name="title_pref_enter_sends_messages">Entrée envoie les messages</string>
-  <string name="sandfly_keyboard_name">Clavier Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Clavier Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Saisie des touches maintenues</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Caractère Alt</item>

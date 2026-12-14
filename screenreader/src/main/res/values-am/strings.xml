@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">የAndroid አካላዊ የቁልፍ ሰሌዳ ቅንብሮች</string>
   <string name="title_pref_keypad_letter_keys">የፊደል ቁልፎች የቁጥር ሰሌዳ አዝራሮችን ይጫናሉ</string>
   <string name="title_pref_enter_sends_messages">Enter መልዕክቶችን ይልካል</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader ቁልፍ ሰሌዳ</string>
+  <string name="sandfly_keyboard_name">Access Tech ቁልፍ ሰሌዳ</string>
   <string name="title_pref_sandfly_keyboard_held_keys">የተያዙ ቁልፎች የሚተይቡት</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt ቁምፊ</item>

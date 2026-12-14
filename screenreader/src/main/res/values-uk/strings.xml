@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Налаштування фізичної клавіатури Android</string>
   <string name="title_pref_keypad_letter_keys">Клавіші з літерами натискають кнопки цифрової клавіатури</string>
   <string name="title_pref_enter_sends_messages">Enter надсилає повідомлення</string>
-  <string name="sandfly_keyboard_name">Клавіатура Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Клавіатура Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Введення під час утримання клавіш</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Символ Alt</item>

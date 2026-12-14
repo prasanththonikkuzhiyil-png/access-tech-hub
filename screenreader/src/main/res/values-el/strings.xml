@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Ρυθμίσεις φυσικού πληκτρολογίου Android</string>
   <string name="title_pref_keypad_letter_keys">Τα πλήκτρα γραμμάτων πατούν τα κουμπιά του αριθμητικού πληκτρολογίου</string>
   <string name="title_pref_enter_sends_messages">Το Enter στέλνει μηνύματα</string>
-  <string name="sandfly_keyboard_name">Πληκτρολόγιο Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Πληκτρολόγιο Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Πληκτρολόγηση με παρατεταμένο πάτημα πλήκτρου</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Χαρακτήρας Alt</item>

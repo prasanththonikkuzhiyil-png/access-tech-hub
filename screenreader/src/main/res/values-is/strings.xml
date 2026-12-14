@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Vélbúnaðarlyklaborðsstillingar Android</string>
   <string name="title_pref_keypad_letter_keys">Bókstafslyklar ýta á hnappa talnaborðs</string>
   <string name="title_pref_enter_sends_messages">Enter sendir skilaboð</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader-lyklaborð</string>
+  <string name="sandfly_keyboard_name">Access Tech-lyklaborð</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Innsláttur haldinna lykla</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt-stafur</item>

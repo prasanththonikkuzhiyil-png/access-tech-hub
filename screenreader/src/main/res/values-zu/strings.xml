@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Izilungiselelo zekhibhodi engokoqobo ye-Android</string>
   <string name="title_pref_keypad_letter_keys">Okhiye bezinhlamvu bacindezela izinkinobho zekhiphedi</string>
   <string name="title_pref_enter_sends_messages">U-Enter uthumela imiyalezo</string>
-  <string name="sandfly_keyboard_name">Ikhibhodi ye-Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Ikhibhodi ye-Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Okuthayiphwa ngokhiye ababanjiwe</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Uhlamvu lwe-Alt</item>

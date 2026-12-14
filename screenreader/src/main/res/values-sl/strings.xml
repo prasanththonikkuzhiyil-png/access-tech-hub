@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Nastavitve fizične tipkovnice Android</string>
   <string name="title_pref_keypad_letter_keys">Črkovne tipke pritiskajo gumbe številčnice</string>
   <string name="title_pref_enter_sends_messages">Enter pošlje sporočila</string>
-  <string name="sandfly_keyboard_name">Tipkovnica Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Tipkovnica Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Vnos ob držanju tipke</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Znak Alt</item>

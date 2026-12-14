@@ -171,10 +171,10 @@
   <string name="voice_commands_sandfly_settings">Access Tech Screen Reader settings</string>
   <!-- Voice-shortcut command to open SandFly settings, singular form. [CHAR_LIMIT=30] -->
   <string name="voice_commands_sandfly_setting">Access Tech Screen Reader setting</string>
-  <!-- Voice-shortcut command to launch TalkBack Settings. [CHAR_LIMIT=30] -->
-  <string name="voice_commands_talkback_settings">TalkBack settings</string>
-  <!-- Voice-shortcut command to launch TalkBack Settings. [CHAR_LIMIT=30] -->
-  <string name="voice_commands_talkback_setting">TalkBack setting</string>
+  <!-- Voice-shortcut command to open the settings. [CHAR_LIMIT=30] -->
+  <string name="voice_commands_talkback_settings">Access Tech settings</string>
+  <!-- Voice-shortcut command to open the settings, singular form. [CHAR_LIMIT=30] -->
+  <string name="voice_commands_talkback_setting">Access Tech setting</string>
   <!-- Voice-shortcut command to start screen search UI. [CHAR_LIMIT=30] -->
   <string name="voice_commands_screen_search">Screen search</string>
   <!-- Voice-shortcut command to start screen search UI. [CHAR_LIMIT=30] -->

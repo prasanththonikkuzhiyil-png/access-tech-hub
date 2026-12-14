@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android-ის ფიზიკური კლავიატურის პარამეტრები</string>
   <string name="title_pref_keypad_letter_keys">ასოების კლავიშები აჭერს ციფრული კლავიატურის ღილაკებს</string>
   <string name="title_pref_enter_sends_messages">Enter აგზავნის შეტყობინებებს</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader კლავიატურა</string>
+  <string name="sandfly_keyboard_name">Access Tech კლავიატურა</string>
   <string name="title_pref_sandfly_keyboard_held_keys">დაჭერილი კლავიშების შეყვანა</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt სიმბოლო</item>

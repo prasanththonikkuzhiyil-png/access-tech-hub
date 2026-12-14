@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Postavke fizičke tipkovnice Androida</string>
   <string name="title_pref_keypad_letter_keys">Tipke sa slovima pritišću gumbe numeričke tipkovnice</string>
   <string name="title_pref_enter_sends_messages">Enter šalje poruke</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader tipkovnica</string>
+  <string name="sandfly_keyboard_name">Access Tech tipkovnica</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Unos držanjem tipki</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt znak</item>

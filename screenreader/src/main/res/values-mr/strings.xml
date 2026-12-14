@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android च्या वास्तविक कीबोर्ड सेटिंग्ज</string>
   <string name="title_pref_keypad_letter_keys">अक्षर की कीपॅडची बटणे दाबतात</string>
   <string name="title_pref_enter_sends_messages">Enter मेसेज पाठवते</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader कीबोर्ड</string>
+  <string name="sandfly_keyboard_name">Access Tech कीबोर्ड</string>
   <string name="title_pref_sandfly_keyboard_held_keys">दाबून धरलेल्या की काय टाइप करतात</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt वर्ण</item>

@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">การตั้งค่าแป้นพิมพ์จริงของ Android</string>
   <string name="title_pref_keypad_letter_keys">ปุ่มตัวอักษรกดปุ่มบนแป้นตัวเลข</string>
   <string name="title_pref_enter_sends_messages">Enter ส่งข้อความ</string>
-  <string name="sandfly_keyboard_name">แป้นพิมพ์ Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">แป้นพิมพ์ Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">การพิมพ์เมื่อกดแป้นค้างไว้</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>อักขระ Alt</item>

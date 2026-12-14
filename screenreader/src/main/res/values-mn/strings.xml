@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Android-н биет гарын тохиргоо</string>
   <string name="title_pref_keypad_letter_keys">Үсгийн товчлуурууд тоон самбарын товчлууруудыг дарна</string>
   <string name="title_pref_enter_sends_messages">Enter мессеж илгээнэ</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader гар</string>
+  <string name="sandfly_keyboard_name">Access Tech гар</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Удаан дарсан товчны оруулга</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt тэмдэгт</item>

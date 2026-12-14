@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Androidର ଫିଜିକାଲ କୀବୋର୍ଡ ସେଟିଙ୍ଗ୍</string>
   <string name="title_pref_keypad_letter_keys">ଅକ୍ଷର କୀ କୀପ୍ୟାଡର ବଟନ ଦବାଏ</string>
   <string name="title_pref_enter_sends_messages">Enter ମେସେଜ ପଠାଏ</string>
-  <string name="sandfly_keyboard_name">Access Tech Screen Reader କୀବୋର୍ଡ</string>
+  <string name="sandfly_keyboard_name">Access Tech କୀବୋର୍ଡ</string>
   <string name="title_pref_sandfly_keyboard_held_keys">ଦବାଇ ରଖାଯାଇଥିବା କୀ ଯାହା ଟାଇପ କରେ</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Alt ଅକ୍ଷର</item>

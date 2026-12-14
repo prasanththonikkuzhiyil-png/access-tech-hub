@@ -646,7 +646,7 @@
   <string name="title_pref_system_physical_keyboard">Mipangilio ya kibodi halisi ya Android</string>
   <string name="title_pref_keypad_letter_keys">Vitufe vya herufi hubonyeza vitufe vya kibodi ya nambari</string>
   <string name="title_pref_enter_sends_messages">Enter hutuma ujumbe</string>
-  <string name="sandfly_keyboard_name">Kibodi ya Access Tech Screen Reader</string>
+  <string name="sandfly_keyboard_name">Kibodi ya Access Tech</string>
   <string name="title_pref_sandfly_keyboard_held_keys">Kuandika kwa vitufe vilivyoshikiliwa</string>
   <string-array name="pref_sandfly_keyboard_held_keys_entries">
     <item>Herufi ya Alt</item>
