@@ -34,6 +34,7 @@ import io.github.aaron_gh.sandfly.screenreader.SandFlyService;
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyPreferenceFragment;
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment;
 import io.github.aaron_gh.sandfly.screenreader.preference.search.SandFlySearchIndexablesProvider;
+import io.github.aaron_gh.sandfly.screenreader.welcome.Welcome;
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
 import io.github.aaron_gh.sandfly.utils.PackageManagerUtils;
 import io.github.aaron_gh.sandfly.utils.preference.PreferencesActivity;
@@ -71,6 +72,22 @@ public class SandFlyPreferencesActivity extends PreferencesActivity
     }
   }
 
+  /**
+   * Whether this launch is the app being opened as an app for the first time on a fresh install,
+   * which is the only case that shows the welcome screen by itself.
+   */
+  private boolean shouldShowWelcome() {
+    Intent intent = getIntent();
+    return !FormFactorUtils.isAndroidWear()
+        && !FormFactorUtils.isAndroidTv()
+        && !FormFactorUtils.isAndroidXr()
+        && intent != null
+        && Intent.ACTION_MAIN.equals(intent.getAction())
+        && intent.hasCategory(Intent.CATEGORY_LAUNCHER)
+        && !SandFlySearchIndexablesProvider.isFromSearchIndexablesContract(intent)
+        && Welcome.isDue(this);
+  }
+
   @Override
   protected void onCreate(@Nullable Bundle savedInstanceState) {
     // Must be called before super.onCreate
@@ -79,6 +96,18 @@ public class SandFlyPreferencesActivity extends PreferencesActivity
     getSupportFragmentManager().addFragmentOnAttachListener(this);
     getSupportFragmentManager().addOnBackStackChangedListener(this);
     super.onCreate(savedInstanceState);
+
+    // A fresh install sees the welcome screen once, before the settings home. An update never shows
+    // it, because Welcome only counts a fresh install, and neither settings search nor the
+    // accessibility settings entry does, because only the launcher opens settings as the app.
+    if (shouldShowWelcome()) {
+      Intent welcome = Welcome.intent(this);
+      if (welcome != null) {
+        startActivity(welcome);
+        finish();
+        return;
+      }
+    }
 
     // Check RTL.
     boolean isLocaleRTL =

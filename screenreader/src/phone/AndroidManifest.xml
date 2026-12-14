@@ -29,6 +29,15 @@
                 android:name="android.view.im"
                 android:resource="@xml/sandfly_keyboard_ime" />
         </service>
+        <!-- The welcome screen of a fresh install, and what the Help and feedback row opens. It is in
+             the phone source set with its layout and its resources, so the watch and TV builds have
+             neither, and Welcome opens it only where it resolves. -->
+        <activity
+            android:name="io.github.aaron_gh.sandfly.screenreader.welcome.WelcomeActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode|fontScale|density"
+            android:exported="false"
+            android:label="@string/welcome_headline"
+            android:theme="@style/WelcomeTheme" />
         <!-- Installs scripts that are opened with or shared to SandFly, through Scripts. -->
         <activity
             android:name="io.github.aaron_gh.sandfly.screenreader.scripting.ScriptImportActivity"

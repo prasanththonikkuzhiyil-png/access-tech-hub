@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The welcome screen of a fresh install, and the Help and feedback row that shows it again. -->
+<resources>
+    <!-- The screen's heading. It is the first thing spoken when the screen opens. [CHAR_LIMIT=60] -->
+    <string name="welcome_headline">Welcome to Access Tech Screen Reader</string>
+    <!-- The sentence under the heading. [CHAR_LIMIT=NONE] -->
+    <string name="welcome_subtitle">A fast, private screen reader built for everyday use.</string>
+    <!-- Title of the first card: what the screen reader does. [CHAR_LIMIT=60] -->
+    <string name="welcome_card_voice_title">Voice and touch control</string>
+    <!-- Text of the first card. [CHAR_LIMIT=NONE] -->
+    <string name="welcome_card_voice_description">Reads what is on your screen aloud and lets you control your phone with touch and gestures.</string>
+    <!-- Title of the second card: privacy. [CHAR_LIMIT=60] -->
+    <string name="welcome_card_private_title">Private by design</string>
+    <!-- Text of the second card. [CHAR_LIMIT=NONE] -->
+    <string name="welcome_card_private_description">Works directly on your phone. Nothing about you or your screen is sent anywhere unless you turn on an online feature.</string>
+    <!-- Title of the third card: turning the app on. [CHAR_LIMIT=60] -->
+    <string name="welcome_card_start_title">Easy to get started</string>
+    <!-- Text of the third card. "Accessibility settings" is the name of a screen in Android's settings. [CHAR_LIMIT=NONE] -->
+    <string name="welcome_card_start_description">Turn on Access Tech Screen Reader in Accessibility settings, often under Installed apps or Downloaded apps.</string>
+    <!-- Title of the fourth card: the basic gestures. [CHAR_LIMIT=60] -->
+    <string name="welcome_card_gestures_title">Basic gestures</string>
+    <!-- Text of the fourth card. [CHAR_LIMIT=NONE] -->
+    <string name="welcome_card_gestures_description">Swipe right or left to move between items, double-tap to activate, and use two fingers to scroll.</string>
+    <!-- The screen's only button, which closes it and opens the settings. [CHAR_LIMIT=20] -->
+    <string name="welcome_start">Start</string>
+    <!-- The Help and feedback row that shows the welcome screen again. [CHAR_LIMIT=40] -->
+    <string name="title_pref_welcome_screen">Welcome screen</string>
+</resources>

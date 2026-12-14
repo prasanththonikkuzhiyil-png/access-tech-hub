@@ -550,6 +550,7 @@
     <string name="pref_survey_setting_entry_point_key" translatable="false">pref_survey_setting_entry_point_key</string>
     <string name="pref_new_feature_in_talkback_entry_point_key" translatable="false">pref_new_feature_in_talkback_entry_point_key</string>
     <string name="pref_tutorial_and_help_key" translatable="false">pref_tutorial_and_help_key</string>
+    <string name="pref_welcome_screen_key" translatable="false">pref_welcome_screen</string>
     <string name="pref_category_typing_key" translatable="false">pref_category_typing_key</string>
     <string name="pref_category_advanced_key" translatable="false">pref_category_advanced_key</string>
     <string name="pref_tutorial_entry_point_key" translatable="false">pref_tutorial_entry_point_key</string>

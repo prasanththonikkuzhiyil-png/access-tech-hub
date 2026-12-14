@@ -16,6 +16,8 @@
 
 package io.github.aaron_gh.sandfly.screenreader.preference.base;
 
+import android.content.Context;
+import android.content.Intent;
 import android.os.Bundle;
 import androidx.preference.Preference;
 import io.github.aaron_gh.sandfly.screenreader.R;
@@ -26,6 +28,7 @@ import io.github.aaron_gh.sandfly.screenreader.training.TutorialInitiator;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.tv.TvTutorialInitiator;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.tv.VendorConfigReader;
 import io.github.aaron_gh.sandfly.screenreader.utils.SandFlyFeatureSupport;
+import io.github.aaron_gh.sandfly.screenreader.welcome.Welcome;
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
 import io.github.aaron_gh.sandfly.utils.PreferenceSettingsUtils;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
@@ -110,6 +113,19 @@ public class AdvancedSettingFragment extends SandFlyBaseFragment {
         trainer.setVisible(false);
       } else {
         trainer.setIntent(GestureTrainerActivity.intent(fragment.getContext()));
+      }
+    }
+    // The welcome screen of a fresh install, shown again from here. Only the phone build has the
+    // screen, so elsewhere Welcome answers null and the row goes.
+    Preference welcome =
+        fragment.findPreference(fragment.getString(R.string.pref_welcome_screen_key));
+    if (welcome != null) {
+      Context context = fragment.getContext();
+      Intent welcomeIntent = context == null ? null : Welcome.intent(context);
+      if (welcomeIntent == null) {
+        welcome.setVisible(false);
+      } else {
+        welcome.setIntent(welcomeIntent);
       }
     }
   }

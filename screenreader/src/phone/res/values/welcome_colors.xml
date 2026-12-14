@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The welcome screen's fixed palette, light. Not dynamic colour: the screen looks the
+     same on every phone. Every text and icon pair here is WCAG AA or better. -->
+<resources>
+    <color name="welcome_background">#FFFFFF</color>
+    <color name="welcome_card">#F0F7F9</color>
+    <color name="welcome_text_primary">#0F172A</color>
+    <color name="welcome_text_secondary">#3D4F5C</color>
+    <color name="welcome_icon_circle">#D8F3F5</color>
+    <color name="welcome_icon_tint">#006473</color>
+    <color name="welcome_button">#006B7D</color>
+    <color name="welcome_button_text">#FFFFFF</color>
+    <color name="welcome_divider">#D7E4E8</color>
+</resources>

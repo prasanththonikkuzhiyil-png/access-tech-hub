@@ -115,5 +115,18 @@
         <ignore regexp="new_features_1_18_languages" />
         <ignore regexp="new_features_1_18_settings_title_heading" />
         <ignore regexp="new_features_1_18_settings_title" />
+        <!-- The welcome screen is new, so its text is untranslated. -->
+        <ignore regexp="welcome_headline" />
+        <ignore regexp="welcome_subtitle" />
+        <ignore regexp="welcome_card_voice_title" />
+        <ignore regexp="welcome_card_voice_description" />
+        <ignore regexp="welcome_card_private_title" />
+        <ignore regexp="welcome_card_private_description" />
+        <ignore regexp="welcome_card_start_title" />
+        <ignore regexp="welcome_card_start_description" />
+        <ignore regexp="welcome_card_gestures_title" />
+        <ignore regexp="welcome_card_gestures_description" />
+        <ignore regexp="welcome_start" />
+        <ignore regexp="title_pref_welcome_screen" />
     </issue>
 </lint>

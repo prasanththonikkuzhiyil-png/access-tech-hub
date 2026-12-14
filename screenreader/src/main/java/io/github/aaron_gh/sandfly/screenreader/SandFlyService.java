@@ -226,7 +226,6 @@ import io.github.aaron_gh.sandfly.screenreader.gesture.AccelerometerGestures;
 import io.github.aaron_gh.sandfly.screenreader.gesture.GboardPopupNotes;
 import io.github.aaron_gh.sandfly.screenreader.gesture.GestureController;
 import io.github.aaron_gh.sandfly.screenreader.gesture.GestureLayout;
-import io.github.aaron_gh.sandfly.screenreader.gesture.GestureLayoutActivity;
 import io.github.aaron_gh.sandfly.screenreader.gesture.GestureHistory;
 import io.github.aaron_gh.sandfly.screenreader.gesture.GestureProfiles;
 import io.github.aaron_gh.sandfly.screenreader.gesture.GestureShortcutMapping;
@@ -3250,20 +3249,11 @@ public class SandFlyService extends AccessibilityServiceCompat
       } else if (prefs.getBoolean(PREF_TUTORIAL_OPENED, false)) {
         // Opened at an earlier start and left without closing it: counts as closed.
         ipcClientCallback.onTrainingFinish();
-      } else {
-        // The method of requestPhonePermissionIfNeeded, which is triggered after the tutorial is
-        // finished, is dependent on hasOnboardingForNewFeaturesBeenShown, so we move it at the rear
-        // of markAllOnboardingAsShown.
-        if (shouldAskGestureLayout()) {
-          // The tutorial teaches the gestures chosen, so it opens after the choice.
-          GestureLayout.markAskPending(prefs);
-          startActivity(
-              GestureLayoutActivity.intent(
-                  this, TutorialInitiator.createFirstRunTutorialIntent(getApplicationContext())));
-        } else {
-          showTutorial();
-        }
       }
+      // The tutorial no longer opens by itself, and neither does the gesture layout question: Help
+      // and feedback opens the tutorial, and Settings, Gestures, Gesture layout asks the question.
+      // Nothing else here changes, so the onboarding and first-time-user marks below stay as they
+      // were, and the permission the tutorial asked for is still asked when the tutorial is closed.
     } else {
       if (Settings.Secure.getInt(getContentResolver(), Settings.Global.DEVICE_PROVISIONED, 1)
           != 0) {
@@ -6312,20 +6302,6 @@ public class SandFlyService extends AccessibilityServiceCompat
 
   public void showTutorial() {
     startActivity(TutorialInitiator.createFirstRunTutorialIntent(getApplicationContext()));
-  }
-
-  /**
-   * Whether to ask, before the tutorial the first time SandFly starts on a touch screen, for
-   * SandFly's gestures or VoiceOver's, or again when the dialog was left without a choice.
-   */
-  private boolean shouldAskGestureLayout() {
-    return (isFirstTimeUser() || GestureLayout.isAskPending(prefs))
-        && !GestureLayout.isChosen(prefs)
-        && supportsTouchScreen
-        && getResources().getConfiguration().touchscreen != Configuration.TOUCHSCREEN_NOTOUCH
-        && !FormFactorUtils.isAndroidTv()
-        && !FormFactorUtils.isAndroidWear()
-        && !FormFactorUtils.isAndroidXr();
   }
 
   private void setFirstTimeUser(boolean newValue) {

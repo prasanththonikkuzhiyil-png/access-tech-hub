@@ -188,6 +188,12 @@
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
         android:key="@string/pref_tutorial_and_help_key"
         android:title="@string/title_pref_category_tutorial" />
+    <!-- The welcome screen of a fresh install, shown again from here. The row is hidden where the
+         build has no such screen. -->
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:key="@string/pref_welcome_screen_key"
+        android:persistent="false"
+        android:title="@string/title_pref_welcome_screen" />
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
         android:key="pref_practice_gestures_help"
         android:title="@string/practice_gestures_title" />
