@@ -1066,7 +1066,6 @@
   <string name="checking_notifications_step_two">Pēc tam velciet pa kreisi vai pa labi, lai pārvietotos paziņojumā.</string>
   <string name="checking_notifications_text_tail">Sadaļā “Iestatījumi” &gt; “Paziņojumi” varat pārbaudīt, kurām lietotnēm ir ieslēgti paziņojumi.</string>
   <string name="checking_notifications_text_tail_tts">Varat pārbaudīt, kurām lietotnēm ir ieslēgti paziņojumi, pārejot uz sadaļu “Iestatījumi” un pēc tam — “Paziņojumi”.</string>
-  <string name="checking_notifications_tips">Lai pārbaudītu paziņojumu vēsturi, no ekrāna augšdaļas ar diviem pirkstiem velciet lejup.</string>
   <string name="image_description_playground_title">Mēģiniet iegūt attēlu aprakstus</string>
   <string name="image_description_playground_content_one">Kad ir izcelts attēls, atveriet Access Tech Screen Reader izvēlni un atlasiet vienumu “Aprakstīt attēlu”.\n\nTālāk ir sniegts viens fotoattēls. Mēģiniet iegūt tā aprakstu.</string>
     <string name="image_description_playground_content_two">Jebkurā laikā varat mainīt attēla apraksta iestatījumus sadaļā Access Tech Screen Reader iestatījumi &gt; Attēlu un ekrāna apraksti.</string>

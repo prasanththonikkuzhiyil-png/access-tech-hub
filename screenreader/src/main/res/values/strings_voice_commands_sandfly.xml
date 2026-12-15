@@ -362,7 +362,7 @@
         <item>select {label}</item>
     </string-array>
     <!-- Voice command overview (Help, voice commands). Shown on the overview: where every phrase is listed. "Help & feedback", "User guide" and "Appendix C: Voice commands" are the titles of the settings screen, its item and the guide's appendix. [CHAR LIMIT=NONE] -->
-    <string name="voice_commands_help_user_guide">Every phrase is listed in Help &amp; feedback, User guide, Appendix C: Voice commands.</string>
+    <string name="voice_commands_help_user_guide">Every phrase is listed in Help and feedback, User guide, Appendix C: Voice commands.</string>
     <!-- Voice command overview: title of the page of phrases for the text of a text field, and of its link. [CHAR LIMIT=40] -->
     <string name="voice_commands_help_text_field_title">Text in a text field</string>
     <!-- Voice command overview: description of the link to the page of phrases for the text of a text field. [CHAR LIMIT=NONE] -->

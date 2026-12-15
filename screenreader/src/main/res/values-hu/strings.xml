@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Majd csúsztasson balra vagy jobbra az értesítésen belüli navigációhoz.</string>
   <string name="checking_notifications_text_tail">A Beállítások &gt; Értesítések menüpontban ellenőrizheti, hogy mely alkalmazásoknál vannak bekapcsolva az értesítések.</string>
   <string name="checking_notifications_text_tail_tts">A Beállítások, majd az Értesítések menüpontot megnyitva ellenőrizheti, hogy mely alkalmazásoknál vannak bekapcsolva az értesítések.</string>
-  <string name="checking_notifications_tips">Az értesítési előzmények ellenőrzéséhez csúsztasson lefelé két ujjal a képernyő tetejéről.</string>
   <string name="image_description_playground_title">A képleírások kérésének kipróbálása</string>
   <string name="image_description_playground_content_one">Amikor a fókusz egy képen van, nyissa meg a Access Tech Screen Reader-menüt, és válassza a „Képleírás” lehetőséget.\n\nAlább egy fotó található. Próbáljon meg leírást kérni hozzá.</string>
     <string name="image_description_playground_content_two">A képleírás beállításait bármikor módosíthatja itt: A Access Tech Screen Reader beállításai &gt; Kép- és képernyőleírások.</string>

@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Wische dann nach rechts oder links, um innerhalb der Benachrichtigung zu navigieren.</string>
   <string name="checking_notifications_text_tail">Unter „Einstellungen“ &gt; „Benachrichtigungen“ kannst du überprüfen, für welche Apps Benachrichtigungen aktiviert sind.</string>
   <string name="checking_notifications_text_tail_tts">Wenn du überprüfen möchtest, für welche Apps Benachrichtigungen aktiviert sind, öffne die „Einstellungen“ und gehe dann zu „Benachrichtigungen“.</string>
-  <string name="checking_notifications_tips">Wenn du deinen Benachrichtigungsverlauf ansehen möchtest, wische mit zwei Fingern nach unten</string>
   <string name="image_description_playground_title">Bildbeschreibungen ausprobieren</string>
   <string name="image_description_playground_content_one">Wenn du den Fokus auf ein Bild verschoben hast, öffne das Access Tech Screen Reader-Menü und wähle „Bild beschreiben“ aus.\n\nUnten siehst du ein Foto. Lass dir eine Beschreibung dafür geben.</string>
     <string name="image_description_playground_content_two">Du kannst die Einstellungen für Bildbeschreibungen jederzeit in den Access Tech Screen Reader-Einstellungen &gt; „Bild- und Bildschirmbeschreibungen“ ändern.</string>

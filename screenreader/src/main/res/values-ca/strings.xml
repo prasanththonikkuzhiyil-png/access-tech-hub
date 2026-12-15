@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Després, llisca cap a l\'esquerra o cap a la dreta per navegar-hi.</string>
   <string name="checking_notifications_text_tail">Pots comprovar quines aplicacions tenen les notificacions activades a Configuració &gt; Notificacions.</string>
   <string name="checking_notifications_text_tail_tts">Pots comprovar quines aplicacions tenen les notificacions activades a Configuració i, després, a Notificacions.</string>
-  <string name="checking_notifications_tips">Per consultar l\'historial de notificacions, llisca cap avall amb 2 dits des de la part superior de la pantalla</string>
   <string name="image_description_playground_title">Prova d\'obtenir descripcions d\'imatges</string>
   <string name="image_description_playground_content_one">Quan posis el focus en una imatge, obre el menú de Access Tech Screen Reader i selecciona Descriu la imatge.\n\nHi ha una foto més avall. Prova d\'obtenir-ne una descripció.</string>
     <string name="image_description_playground_content_two">Pots canviar la configuració de descripcions d\'imatges en qualsevol moment a la configuració de Access Tech Screen Reader &gt; Descripcions d\'imatges i pantalla.</string>

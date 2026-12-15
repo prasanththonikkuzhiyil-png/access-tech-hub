@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">इसके बाद, सूचना को देखने के लिए बाईं या दाईं ओर स्वाइप करें.</string>
   <string name="checking_notifications_text_tail">सेटिंग &gt; सूचनाएं पर जाकर, यह देखा जा सकता है कि किन ऐप्लिकेशन के लिए सूचनाएं पाने की सेटिंग चालू है.</string>
   <string name="checking_notifications_text_tail_tts">\'सेटिंग\' और फिर \'सूचनाएं\' पर जाकर, यह देखा जा सकता है कि किन ऐप्लिकेशन के लिए सूचनाएं पाने की सेटिंग चालू है.</string>
-  <string name="checking_notifications_tips">सूचनाओं का इतिहास देखने के लिए, स्क्रीन पर सबसे ऊपर दो उंगलियों से नीचे की ओर स्वाइप करें</string>
   <string name="image_description_playground_title">इमेज में मौजूद जानकारी पाने की कोशिश करें</string>
   <string name="image_description_playground_content_one">इमेज पर फ़ोकस करने के बाद, Access Tech Screen Reader मेन्यू को खोलें और “इमेज के बारे में जानकारी सुनें” को चुनें.\n\nयहां एक फ़ोटो दी गई है. इसके बारे में जानकारी पाने की कोशिश करें.</string>
   <string name="image_description_playground_content_two">इमेज के बारे में जानकारी पाने की सेटिंग को कभी भी बदला जा सकता है. इसके लिए, Access Tech Screen Reader की सेटिंग &gt; इमेज और स्क्रीन के बारे में जानकारी पर जाएं.</string>

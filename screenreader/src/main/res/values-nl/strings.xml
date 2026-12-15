@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Swipe dan naar links of rechts om binnen de melding te navigeren.</string>
   <string name="checking_notifications_text_tail">Je kunt checken voor welke apps meldingen aanstaan door naar Instellingen &gt; Meldingen te gaan.</string>
   <string name="checking_notifications_text_tail_tts">Je kunt checken voor welke apps meldingen aanstaan door naar Instellingen en dan naar Meldingen te gaan.</string>
-  <string name="checking_notifications_tips">Als je je meldingsgeschiedenis wilt checken, swipe je met 2 vingers omlaag vanaf de bovenkant van het scherm</string>
   <string name="image_description_playground_title">Probeer beschrijvingen van afbeeldingen te krijgen</string>
   <string name="image_description_playground_content_one">Als je de focus op een afbeelding plaatst, open je het Access Tech Screen Reader-menu en selecteer je Afbeelding beschrijven.\n\nHieronder staat één foto. Probeer een beschrijving te krijgen.</string>
     <string name="image_description_playground_content_two">Je kunt de instellingen voor afbeeldingsbeschrijvingen op elk moment wijzigen via Instellingen voor Access Tech Screen Reader &gt; Afbeeldings- en schermbeschrijvingen.</string>

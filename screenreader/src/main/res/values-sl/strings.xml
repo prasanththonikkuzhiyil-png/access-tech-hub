@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Nato povlecite v levo ali desno za pomikanje znotraj obvestila.</string>
   <string name="checking_notifications_text_tail">Odprite »Nastavitve« &gt; »Obvestila«, če želite preveriti, za katere aplikacije so vklopljena obvestila.</string>
   <string name="checking_notifications_text_tail_tts">Odprite »Nastavitve« in nato »Obvestila«, če želite preveriti, za katere aplikacije so vklopljena obvestila.</string>
-  <string name="checking_notifications_tips">Če želite preveriti zgodovino obvestil, z vrha zaslona povlecite navzdol z dvema prstoma</string>
   <string name="image_description_playground_title">Poskusite pridobiti opise slik</string>
   <string name="image_description_playground_content_one">Ko je fokus na sliki, odprite meni Access Tech Screen Reader in izberite »Opis slike«.\n\nSpodaj je fotografija. Poskusite pridobiti njen opis.</string>
   <string name="image_description_playground_content_two">Nastavitve opisa slike lahko kadar koli spremenite v nastavitvah funkcije Access Tech Screen Reader &gt; Opisi slik in zaslona.</string>

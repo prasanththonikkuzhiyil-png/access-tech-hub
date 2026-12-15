@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Stryg derefter til venstre eller højre for at navigere i notifikationen.</string>
   <string name="checking_notifications_text_tail">Du kan se, hvilke apps der har aktiveret notifikationer, under Indstillinger &gt; Notifikationer.</string>
   <string name="checking_notifications_text_tail_tts">Du kan se, hvilke apps der har aktiveret notifikationer, ved at gå til Indstillinger og derefter Notifikationer.</string>
-  <string name="checking_notifications_tips">Stryg nedad fra toppen af skærmen med 2 fingre for at se din notifikationshistorik</string>
   <string name="image_description_playground_title">Prøv at hente billedbeskrivelser</string>
   <string name="image_description_playground_content_one">Når du fokuserer på et billede, kan du åbne Access Tech Screen Reader-menuen og vælge \"Beskriv billedet\".\n\nDer er ét billede nedenfor. Prøv at få en beskrivelse af det.</string>
     <string name="image_description_playground_content_two">Du kan til enhver tid ændre indstillingerne for billedbeskrivelser under Access Tech Screen Reader-indstillinger &gt; Billed- og skærmbeskrivelser.</string>

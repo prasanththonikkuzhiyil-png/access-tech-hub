@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Pagkatapos, mag-swipe pakaliwa o pakanan para mag-navigate sa loob ng notification.</string>
   <string name="checking_notifications_text_tail">Puwede mong tingnan kung sa aling mga app naka-on ang mga notification sa Mga Setting &gt; Mga Notification.</string>
   <string name="checking_notifications_text_tail_tts">Puwede mong tingnan kung sa aling mga app naka-on ang mga notification sa Mga Setting, pagkatapos, Mga Notification.</string>
-  <string name="checking_notifications_tips">Para tingnan ang iyong history ng notification, mag-swipe pababa gamit ang 2 daliri mula sa itaas ng screen mo</string>
   <string name="image_description_playground_title">Subukang makakuha ng mga paglalarawan ng larawan</string>
   <string name="image_description_playground_content_one">Kapag naka-focus ka sa isang larawan, buksan ang menu ng Access Tech Screen Reader at piliin ang “Ilarawan ang larawan.”\n\nMay isang larawan sa ibaba. Subukang makakuha ng paglalarawan para rito.</string>
     <string name="image_description_playground_content_two">Puwede mong baguhin ang mga setting ng paglalarawan ng larawan anumang oras sa mga setting ng Access Tech Screen Reader &gt; Mga paglalarawan ng larawan at screen.</string>

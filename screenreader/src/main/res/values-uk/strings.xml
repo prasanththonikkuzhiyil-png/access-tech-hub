@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Потім проводьте пальцем уліво або вправо, щоб переміщатися текстом сповіщення.</string>
   <string name="checking_notifications_text_tail">Перевірити, для яких додатків увімкнено сповіщення, можна в розділі \"Налаштування\" &gt; \"Сповіщення\".</string>
   <string name="checking_notifications_text_tail_tts">Щоб перевірити, для яких додатків увімкнено сповіщення, виберіть \"Налаштування\", а потім – \"Сповіщення\".</string>
-  <string name="checking_notifications_tips">Щоб переглянути історію сповіщень, проведіть двома пальцями вниз від верхнього краю екрана</string>
   <string name="image_description_playground_title">Спробуйте отримати описи зображень</string>
   <string name="image_description_playground_content_one">Виділивши зображення, відкрийте меню Access Tech Screen Reader і виберіть опцію \"Опис зображення\".\n\nНижче наведено фотографію. Спробуйте отримати її опис.</string>
   <string name="image_description_playground_content_two">Ви можете будь-коли змінити налаштування опису зображень у розділі «Налаштування Access Tech Screen Reader &gt; Описи зображень і екрана».</string>

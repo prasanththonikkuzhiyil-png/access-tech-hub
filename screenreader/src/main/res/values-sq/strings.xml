@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Më pas, rrëshqit shpejt majtas ose djathtas për në naviguar brenda njoftimit.</string>
   <string name="checking_notifications_text_tail">Mund të kontrollosh se cilat aplikacione i kanë njoftimet të aktivizuara te Cilësimet &gt; Njoftimet.</string>
   <string name="checking_notifications_text_tail_tts">Mund të kontrollosh se cilat aplikacione i kanë njoftimet të aktivizuara te Cilësimet dhe më pas te Njoftimet.</string>
-  <string name="checking_notifications_tips">Për të kontrolluar historikun e njoftimeve, rrëshqit shpejt poshtë me 2 gishta nga kreu i ekranit</string>
   <string name="image_description_playground_title">Provo të marrësh përshkrimet e imazheve</string>
   <string name="image_description_playground_content_one">Kur je i fokusuar te një imazh, hap menynë e Access Tech Screen Reader dhe zgjidh \"Përshkruaj imazhin\".\n\nKa një fotografi më poshtë. Provo të marrësh përshkrimin e saj.</string>
     <string name="image_description_playground_content_two">Mund t\'i ndryshoni cilësimet e përshkrimit të imazheve në çdo kohë te Cilësimet e Access Tech Screen Reader &gt; Përshkrimet e imazheve dhe ekranit.</string>

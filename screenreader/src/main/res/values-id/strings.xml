@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Lalu, geser ke kiri atau ke kanan untuk berpindah antar-item di dalam notifikasi.</string>
   <string name="checking_notifications_text_tail">Anda dapat memeriksa aplikasi mana yang notifikasinya diaktifkan di Setelan &gt; Notifikasi.</string>
   <string name="checking_notifications_text_tail_tts">Anda dapat memeriksa aplikasi mana yang notifikasinya diaktifkan di Setelan, kemudian pilih Notifikasi.</string>
-  <string name="checking_notifications_tips">Untuk memeriksa histori notifikasi, geser ke bawah dari bagian atas layar dengan 2 jari</string>
   <string name="image_description_playground_title">Coba dapatkan deskripsi gambar</string>
   <string name="image_description_playground_content_one">Saat fokus berada pada gambar, buka menu Access Tech Screen Reader dan pilih “Deskripsikan gambar”.\n\nAda satu foto di bawah. Coba dapatkan deskripsinya.</string>
     <string name="image_description_playground_content_two">Anda dapat mengubah setelan deskripsi gambar kapan saja di Setelan Access Tech Screen Reader &gt; Deskripsi gambar dan layar.</string>

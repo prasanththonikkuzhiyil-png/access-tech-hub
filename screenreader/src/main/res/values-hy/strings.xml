@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Ապա մատը սահեցրեք ձախ կամ աջ՝ ծանուցման մեջ տեղաշարժվելու համար։</string>
   <string name="checking_notifications_text_tail">Անցեք Կարգավորումներ &gt; Ծանուցումներ, որպեսզի ստուգեք, թե որ հավելվածներում են միացված ծանուցումները։</string>
   <string name="checking_notifications_text_tail_tts">Անցեք Կարգավորումներ, հետո՝ Ծանուցումներ, որպեսզի ստուգեք, թե որ հավելվածներում են միացված ծանուցումները։</string>
-  <string name="checking_notifications_tips">Ծանուցումների պատմությունը տեսնելու համար 2 մատը էկրանի վերևից սահեցրեք ներքև։</string>
   <string name="image_description_playground_title">Ստացեք պատկերների նկարագրությունները</string>
   <string name="image_description_playground_content_one">Երբ կենտրոնացած եք որևէ պատկերի վրա, բացեք Access Tech Screen Reader-ի ընտրացանկը և ընտրեք «Նկարագրել պատկերը»։\n\nՆերքևում մեկ լուսանկար է։ Փորձեք ստանալ դրա նկարագրությունը։</string>
   <string name="image_description_playground_content_two">Պատկերների նկարագրության կարգավորումները կարող եք ցանկացած պահի փոխել՝ Access Tech Screen Reader-ի կարգավորումներ &gt; Պատկերների և էկրանի նկարագրություններ։</string>

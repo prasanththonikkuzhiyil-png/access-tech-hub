@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Apoi glisează la stânga sau la dreapta ca să navighezi prin notificare.</string>
   <string name="checking_notifications_text_tail">Poți să verifici care aplicații au notificările activate în Setări &gt; Notificări.</string>
   <string name="checking_notifications_text_tail_tts">Poți să verifici care aplicații au notificările activate în Setări, apoi Notificări.</string>
-  <string name="checking_notifications_tips">Pentru a consulta istoricul notificărilor, glisează în jos cu două degete din partea de sus a ecranului</string>
   <string name="image_description_playground_title">Încearcă să obții descrieri ale imaginilor</string>
   <string name="image_description_playground_content_one">Când focalizezi pe o imagine, deschide meniul Access Tech Screen Reader și selectează Descrie imaginea.\n\nMai jos este o fotografie. Solicită o descriere a acesteia.</string>
     <string name="image_description_playground_content_two">Puteți modifica oricând setările pentru descrierea imaginilor în Setări Access Tech Screen Reader &gt; Descrieri de imagini și ecran.</string>

@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Дараа нь мэдэгдэл дотор шилжихэд зүүн эсвэл баруун тийш шударна уу.</string>
   <string name="checking_notifications_text_tail">Та ямар аппуудад мэдэгдлийг асаасан болохыг Тохиргоо &gt; Мэдэгдэлд шалгах боломжтой.</string>
   <string name="checking_notifications_text_tail_tts">Та ямар аппуудад мэдэгдлийг асаасан болохыг Тохиргоо, дараа нь Мэдэгдэлд шалгах боломжтой.</string>
-  <string name="checking_notifications_tips">Мэдэгдлийн түүхээ шалгахын тулд дэлгэцийнхээ дээд талаас 2 хуруугаараа доош шударна уу</string>
   <string name="image_description_playground_title">Зургийн тайлбар авахаар оролдох</string>
   <string name="image_description_playground_content_one">Та зураг сонгосон байхдаа Access Tech Screen Reader цэсийг нээж, \"Зургийг тайлбарлах\"-ыг сонгоно уу.\n\nДоор нэг зураг байна. Энэ зурагт тайлбар авахаар оролдоно уу.</string>
   <string name="image_description_playground_content_two">Зургийн тайлбарын тохиргоог хүссэн үедээ Access Tech Screen Reader-н тохиргоо &gt; Зураг ба дэлгэцийн тайлбар хэсэгт өөрчилж болно.</string>

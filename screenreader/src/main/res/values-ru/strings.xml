@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Для навигации внутри уведомления проводите вправо и влево.</string>
   <string name="checking_notifications_text_tail">Чтобы проверить, в каких приложениях включены уведомления, откройте \"Настройки &gt; Уведомления\".</string>
   <string name="checking_notifications_text_tail_tts">Чтобы проверить, в каких приложениях включены уведомления, откройте настройки и нажмите \"Уведомления\".</string>
-  <string name="checking_notifications_tips">Чтобы посмотреть историю уведомлений, проведите двумя пальцами вниз от верхнего края экрана.</string>
   <string name="image_description_playground_title">Как слушать описания изображений</string>
   <string name="image_description_playground_content_one">Перейдите к изображению, откройте меню Access Tech Screen Reader и выберите \"Описать изображение\".\n\nНиже вы найдёте фотографию. Прослушайте её описание.</string>
   <string name="image_description_playground_content_two">Изменить параметры для описаний изображений можно в любое время. Для этого выберите \"Настройки Access Tech Screen Reader &gt; Описания изображений и экрана\".</string>

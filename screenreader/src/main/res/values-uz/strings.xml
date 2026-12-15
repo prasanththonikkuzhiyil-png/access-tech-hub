@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Keyin bildirishnoma ichida kezish uchun chapga yoki oʻngga suring.</string>
   <string name="checking_notifications_text_tail">Qaysi ilovalarda bildirishnomalar yoqilganini Sozlamalar &gt; Bildirishnomalar orqali tekshirish mumkin.</string>
   <string name="checking_notifications_text_tail_tts">Qaysi ilovalarda bildirishnomalar yoqilganini Sozlamalar, keyin Bildirishnomalar orqali tekshirish mumkin.</string>
-  <string name="checking_notifications_tips">Bildirishnomalar tarixini tekshirish uchun ekran tepasidan 2 barmoq bilan pastga suring</string>
   <string name="image_description_playground_title">Rasm tavsiflarini olishga urining</string>
   <string name="image_description_playground_content_one">Tasvirni fokusda tutsangiz, Access Tech Screen Reader menyusini oching va “Rasmga tavsif berish” bandini tanlang.\n\nQuyida bitta surat bor. Bunga tavsif olishga harakat qiling.</string>
   <string name="image_description_playground_content_two">Rasm tavsifi sozlamalarini istalgan vaqtda Access Tech Screen Reader sozlamalari &gt; Rasm va ekran tavsiflari orqali oʻzgartirishingiz mumkin.</string>

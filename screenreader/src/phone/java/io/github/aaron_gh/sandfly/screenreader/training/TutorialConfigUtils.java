@@ -711,8 +711,7 @@ final class TutorialConfigUtils {
               .addTextWithBullet(R.string.checking_notifications_step_two, /* subText= */ true)
               .addTextWithTtsSpan(
                   R.string.checking_notifications_text_tail,
-                  R.string.checking_notifications_text_tail_tts)
-              .addTip(R.string.checking_notifications_tips);
+                  R.string.checking_notifications_text_tail_tts);
       default -> {
         LogUtils.w(TAG, "No matched: " + pageId);
         yield null;

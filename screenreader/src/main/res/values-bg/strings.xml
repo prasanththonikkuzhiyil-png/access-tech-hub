@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">След това плъзнете наляво или надясно за навигиране в известието.</string>
   <string name="checking_notifications_text_tail">Можете да проверите за кои приложения са включени известията, като отворите „Настройки &gt; Известия“.</string>
   <string name="checking_notifications_text_tail_tts">Можете да проверите за кои приложения са включени известията, като отворите „Настройки“ и след това „Известия“.</string>
-  <string name="checking_notifications_tips">За да проверите историята на известията си, от горната част на екрана плъзнете 2 пръста надолу</string>
   <string name="image_description_playground_title">Опитайте да получите описания на изображенията</string>
   <string name="image_description_playground_content_one">Когато фокусът ви е върху изображение, отворете менюто на Access Tech Screen Reader и изберете „Описание на изображението“.\n\nПо-долу има една снимка. Опитайте да получите описание за нея.</string>
   <string name="image_description_playground_content_two">Можете да промените настройките за описанията на изображенията по всяко време от „Настройки на Access Tech Screen Reader &gt; Описания на изображения и екрана“.</string>

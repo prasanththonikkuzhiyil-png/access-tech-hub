@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">ከዚያ በማሳወቂያው ውስጥ ለመዳሰስ ወደ ግራ ወይም ቀኝ ያንሸራትቱ።</string>
   <string name="checking_notifications_text_tail">በቅንብሮች &gt; ማሳወቂያዎች ውስጥ የትኛዎቹ መተግበሪያዎች ማሳወቂያ እንደበራላቸው ማጣራት ይችላሉ።</string>
   <string name="checking_notifications_text_tail_tts">በቅንብሮች ከዚያ ማሳወቂያዎች ውስጥ የትኛዎቹ መተግበሪያዎች ማሳወቂያ እንደበራላቸው ማጣራት ይችላሉ።</string>
-  <string name="checking_notifications_tips">የማሳወቂያ ታሪክዎን ለመፈተሽ በማያ ገጽዎ አናት ላይ በ2 ጣቶች ወደ ታች ያንሸራትቱ</string>
   <string name="image_description_playground_title">የምስል መግለጫዎችን ለማግኘት ይሞክሩ</string>
   <string name="image_description_playground_content_one">በአንድ ምስል ላይ በሚያተኩሩበት ጊዜ Access Tech Screen Reader ምናሌን ይክፈቱ እና «ምስሉን ይግለጹት» የሚለውን ይምረጡ።\n\nከታች አንድ ፎቶ አለ። ለእሱ መግለጫ ለማግኘት ይሞክሩ።</string>
   <string name="image_description_playground_content_two">በማንኛውም ጊዜ Access Tech Screen Reader ቅንብሮች &gt; የምስል እና የማያ ገጽ መግለጫዎች ውስጥ የምስል መግለጫ ቅንብሮችን መለወጥ ይችላሉ።</string>

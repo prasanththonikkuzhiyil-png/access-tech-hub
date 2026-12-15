@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Содан кейін хабарландыру ішінде бағыттау үшін солға не оңға сырғытыңыз.</string>
   <string name="checking_notifications_text_tail">Хабарландырулар қосулы тұрған қолданбаларды \"Параметрлер &gt; Хабарландырулар\" бөлімінен тексере аласыз.</string>
   <string name="checking_notifications_text_tail_tts">Хабарландырулар қосулы тұрған қолданбаларды \"Параметрлер\", содан кейін \"Хабарландырулар\" бөліміне кіріп тексере аласыз.</string>
-  <string name="checking_notifications_tips">Хабарландыру тарихын тексеру үшін 2 саусағыңызбен экранның жоғарғы жағынан төмен сырғытыңыз.</string>
   <string name="image_description_playground_title">Сурет сипаттамаларын алып көріңіз</string>
   <string name="image_description_playground_content_one">Суретті ерекшелеп, Access Tech Screen Reader мәзірін ашып, \"Суретті сипаттау\" параметрін таңдаңыз.\n\nТөменде бір фотосурет бар. Оның сипаттамасын шығарып көріңіз.</string>
     <string name="image_description_playground_content_two">Кескін сипаттамасы параметрлерін кез келген уақытта Access Tech Screen Reader параметрлері &gt; Сурет және экран сипаттамалары тармағында өзгертуге болады.</string>

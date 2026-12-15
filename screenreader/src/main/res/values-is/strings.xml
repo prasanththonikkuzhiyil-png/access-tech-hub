@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Strjúktu síðan til vinstri eða hægri til að fletta í tilkynningunni.</string>
   <string name="checking_notifications_text_tail">Þú getur skoðað hvaða forrit eru með kveikt á tilkynningum í Stillingar &gt; Tilkynningar.</string>
   <string name="checking_notifications_text_tail_tts">Þú getur skoðað hvaða forrit eru með kveikt á tilkynningum í Stillingar og síðan Tilkynningar.</string>
-  <string name="checking_notifications_tips">Til að skoða tilkynningaferilinn skaltu strjúka niður efst á skjánum með tveimur fingrum</string>
   <string name="image_description_playground_title">Prófaðu að fá myndlýsingar</string>
   <string name="image_description_playground_content_one">Ýttu á mynd í fókus, opnaðu Access Tech Screen Reader-valmyndina og veldu „Lýsa mynd“.\n\nÞað er ein mynd fyrir neðan. Reyndu að fá lýsingu fyrir hana.</string>
     <string name="image_description_playground_content_two">Þú getur breytt stillingum myndlýsingar hvenær sem er í Access Tech Screen Reader-stillingum &gt; Mynd- og skjálýsingar.</string>

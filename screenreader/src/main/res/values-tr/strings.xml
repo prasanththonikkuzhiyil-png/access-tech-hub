@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Ardından, bildirimde gezinmek için sola veya sağa kaydırın.</string>
   <string name="checking_notifications_text_tail">Bildirimleri açık olan uygulamalara göz atmak için Ayarlar &gt; Bildirimler bölümüne gidebilirsiniz.</string>
   <string name="checking_notifications_text_tail_tts">Bildirimleri açık olan uygulamalara göz atmak için Ayarlar\'daki Bildirimler\'e gidebilirsiniz.</string>
-  <string name="checking_notifications_tips">Bildirim geçmişinize göz atmak için iki parmağınızla ekranınızın üst kısmından aşağı doğru kaydırın</string>
   <string name="image_description_playground_title">Resim açıklamaları almayı deneyin</string>
   <string name="image_description_playground_content_one">Bir resme odaklandığınızda Access Tech Screen Reader menüsünü açıp \"Resmi açıkla\"yı seçin.\n\nAşağıda bir fotoğraf bulunmaktadır. Bu fotoğrafın açıklamasını almayı deneyin.</string>
     <string name="image_description_playground_content_two">Görsel açıklaması ayarlarını istediğiniz zaman Access Tech Screen Reader ayarları &gt; Görsel ve ekran açıklamaları bölümünden değiştirebilirsiniz.</string>

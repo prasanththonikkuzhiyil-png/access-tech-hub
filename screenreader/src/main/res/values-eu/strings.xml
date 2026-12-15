@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Ondoren, pasatu hatza ezkerrera edo eskuinera jakinarazpenean nabigatzeko.</string>
   <string name="checking_notifications_text_tail">Jakinarazpenak aktibatuta dauzkaten aplikazioak ikusteko, joan Ezarpenak &gt; Jakinarazpenak atalera.</string>
   <string name="checking_notifications_text_tail_tts">Jakinarazpenak aktibatuta dauzkaten aplikazioak ikusteko, joan Ezarpenak atalera, eta sakatu Jakinarazpenak.</string>
-  <string name="checking_notifications_tips">Jakinarazpenen historia ikusteko, pasatu 2 hatz pantailaren goialdetik beherantz</string>
   <string name="image_description_playground_title">Lortu irudien azalpenak</string>
   <string name="image_description_playground_content_one">Irudi bat fokuratuta daukazula, ireki Access Tech Screen Reader-en menua eta hautatu \"Azaldu irudia\".\n\nArgazki bat dago behean. Lortu haren azalpena.</string>
     <string name="image_description_playground_content_two">Irudien azalpenen ezarpenak aldatzeko, joan Access Tech Screen Reader-en ezarpenak &gt; Irudien eta pantailaren azalpenak atalera.</string>

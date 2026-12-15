@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Ensuite, balayez l\'écran vers la gauche ou vers la droite pour naviguer dans la notification.</string>
   <string name="checking_notifications_text_tail">Vous pouvez vérifier les applis dont les notifications sont activées dans Paramètres &gt; Notifications.</string>
   <string name="checking_notifications_text_tail_tts">Vous pouvez vérifier les applis dont les notifications sont activées dans Paramètres, puis dans la section Notifications.</string>
-  <string name="checking_notifications_tips">Pour consulter l\'historique de vos notifications, balayez l\'écran vers le bas avec deux doigts à partir du haut de l\'écran</string>
   <string name="image_description_playground_title">Essayer d\'obtenir des descriptions d\'images</string>
   <string name="image_description_playground_content_one">Lorsque vous mettez en évidence une image, ouvrez le menu Access Tech Screen Reader et sélectionnez « Décrire l\'image ».\n\nIl y a une photo ci-dessous. Essayez d\'en obtenir une description.</string>
     <string name="image_description_playground_content_two">Vous pouvez modifier les paramètres de description d\'image à tout moment dans les paramètres de Access Tech Screen Reader &gt; Descriptions d\'images et d\'écran.</string>

@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">потоа повлечете налево или надесно за да се движите низ известувањето</string>
   <string name="checking_notifications_text_tail">Може да проверите за кои апликации се вклучени известувањата така што ќе отворите „Поставки &gt; Известувања“.</string>
   <string name="checking_notifications_text_tail_tts">Може да проверите за кои апликации се вклучени известувањата така што ќе отворите „Поставки“, па „Известувања“.</string>
-  <string name="checking_notifications_tips">За да ја проверите историјата на известувања, повлечете надолу со 2 прста од горниот дел на екранот</string>
   <string name="image_description_playground_title">Обидете се да добиете описи на сликите</string>
   <string name="image_description_playground_content_one">Кога сте фокусирани на слика, отворете го менито на Access Tech Screen Reader и изберете „Опиши ја сликата“.\n\nПодолу има една фотографија. Обидете се да добиете опис на фотографијата.</string>
   <string name="image_description_playground_content_two">Поставките за опис на слики може да ги промените во секое време во „Поставки за Access Tech Screen Reader &gt; Описи на слики и екран“.</string>

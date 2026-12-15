@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">אחר כך, מחליקים שמאלה או ימינה כדי לנווט בתוך ההתראה.</string>
   <string name="checking_notifications_text_tail">כדי לבדוק באילו אפליקציות מופעלות התראות, נכנסים ל\'הגדרות\' &gt; \'התראות\'.</string>
   <string name="checking_notifications_text_tail_tts">כדי לבדוק באילו אפליקציות מופעלות התראות, נכנסים ל\'הגדרות\' ואז ל\'התראות\'.</string>
-  <string name="checking_notifications_tips">כדי לבדוק את היסטוריית ההתראות, מחליקים למטה עם 2 אצבעות מהחלק העליון של המסך</string>
   <string name="image_description_playground_title">כך מקבלים תיאורי תמונות</string>
   <string name="image_description_playground_content_one">‏אחרי שמתמקדים על תמונה, פותחים את תפריט Access Tech Screen Reader ובוחרים באפשרות \'תיאור תמונה\'.\n\n הנה תמונה לדוגמה. אפשר לנסות לקבל תיאור לתמונה פה.</string>
   <string name="image_description_playground_content_two">אפשר לשנות את הגדרות תיאור התמונות בכל שלב בהגדרות של Access Tech Screen Reader &gt; תיאורי תמונות ומסך.</string>

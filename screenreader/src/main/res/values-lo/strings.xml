@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">ຈາກນັ້ນ,​ ປັດຊ້າຍ ຫຼື ຂວາເພື່ອນຳທາງພາຍໃນການແຈ້ງເຕືອນ.</string>
   <string name="checking_notifications_text_tail">ທ່ານສາມາດກວດສອບວ່າແອັບໃດເປີດໃຊ້ການແຈ້ງເຕືອນໄດ້ໃນການຕັ້ງຄ່າ &gt; ການແຈ້ງເຕືອນ.</string>
   <string name="checking_notifications_text_tail_tts">ທ່ານສາມາດກວດສອບວ່າແອັບໃດເປີດໃຊ້ການແຈ້ງເຕືອນໄດ້ໃນການຕັ້ງຄ່າ ຈາກນັ້ນເຂົ້າໄປການແຈ້ງເຕືອນ.</string>
-  <string name="checking_notifications_tips">ເພື່ອກວດສອບປະຫວັດການແຈ້ງເຕືອນຂອງທ່ານ, ໃຫ້ໃຊ້ 2 ນິ້ວປັດລົງຈາກເທິງສຸດຂອງໜ້າຈໍຂອງທ່ານ</string>
   <string name="image_description_playground_title">ລອງຮັບຄຳອະທິບາຍຮູບ</string>
   <string name="image_description_playground_content_one">ເມື່ອທ່ານໂຟກັສຮູບພາບໃດໜຶ່ງ, ໃຫ້ເປີດເມນູ Access Tech Screen Reader ແລະ ເລືອກ “ອະທິບາຍຮູບ”.\n\nມີໜຶ່ງຮູບຢູ່ລຸ່ມນີ້. ລອງໃສ່ຄຳອະທິບາຍໃຫ້ມັນ.</string>
   <string name="image_description_playground_content_two">ທ່ານສາມາດປ່ຽນການຕັ້ງຄ່າຄໍາອະທິບາຍຮູບພາບໄດ້ທຸກເວລາໃນການຕັ້ງຄ່າ Access Tech Screen Reader &gt; ຄຳອະທິບາຍຮູບ ແລະ ໜ້າຈໍ.</string>

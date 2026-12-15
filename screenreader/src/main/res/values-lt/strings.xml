@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Tada perbraukite kairėn arba dešinėn, kad galėtumėte naršyti pranešime.</string>
   <string name="checking_notifications_text_tail">Patikrinti, kuriose programose pranešimai yra įjungti, galite skiltyje „Nustatymai“ &gt; „Pranešimai“.</string>
   <string name="checking_notifications_text_tail_tts">Patikrinti, kuriose programose pranešimai yra įjungti, galite skiltyje „Nustatymai“, „Pranešimai“.</string>
-  <string name="checking_notifications_tips">Jei norite patikrinti pranešimų istoriją, perbraukite žemyn dviem pirštais nuo ekrano viršaus</string>
   <string name="image_description_playground_title">Pabandykite gauti vaizdų aprašus</string>
   <string name="image_description_playground_content_one">Suaktyvinę vaizdą, atidarykite „Access Tech Screen Reader“ meniu ir pasirinkite „Aprašyti vaizdą“.\n\nToliau pateikta viena nuotrauka. Pabandykite gauti jos aprašą.</string>
     <string name="image_description_playground_content_two">Vaizdo aprašymo nustatymus galite bet kada pakeisti skiltyje Access Tech Screen Reader nustatymai &gt; Vaizdų ir ekrano aprašai.</string>

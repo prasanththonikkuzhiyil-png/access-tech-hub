@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">پھر، اطلاع میں نیویگیٹ کرنے کے لیے دائیں یا بائیں سوائپ کریں۔</string>
   <string name="checking_notifications_text_tail">آپ ترتیبات &gt; اطلاعات میں جا کر چیک کر سکتے ہیں کہ کن ایپس میں اطلاعات آن ہیں۔</string>
   <string name="checking_notifications_text_tail_tts">آپ ترتیبات اور پھر اطلاعات میں جا کر چیک کر سکتے ہیں کہ کن ایپس میں اطلاعات آن ہیں۔</string>
-  <string name="checking_notifications_tips">اپنی اطلاع کی سرگزشت چیک کرنے کے لیے، اپنی اسکرین کے اوپری حصے سے 2 انگلیوں سے نیچے کی طرف سوائپ کریں</string>
   <string name="image_description_playground_title">تصویر کی وضاحتیں حاصل کرنے کی کوشش کریں</string>
   <string name="image_description_playground_content_one">‏آپ کے کسی تصویر پر فوکس کرتے وقت، Access Tech Screen Reader مینو کو کھولیں اور \"تصویر کی وضاحت کریں\" کو منتخب کریں۔\n\nذیل میں ایک تصویر ہے۔ اس کی تفصیل حاصل کرنے کی کوشش کریں۔</string>
   <string name="image_description_playground_content_two">آپ کسی بھی وقت Access Tech Screen Reader کی ترتیبات &gt; تصویر اور اسکرین کی تفصیلات میں تصویر کی تفصیل کی ترتیبات تبدیل کر سکتے ہیں۔</string>

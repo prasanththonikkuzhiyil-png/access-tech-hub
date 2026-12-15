@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Zatim se pomaknite ulijevo ili udesno da biste se kretali unutar obavijesti.</string>
   <string name="checking_notifications_text_tail">Možete provjeriti koje aplikacije imaju uključene obavijesti u odjeljku Postavke &gt; Obavijest.</string>
   <string name="checking_notifications_text_tail_tts">Možete provjeriti koje aplikacije imaju uključene obavijesti u odjeljku Postavke, zatim Obavijesti.</string>
-  <string name="checking_notifications_tips">Da biste provjerili povijest obavijesti, prijeđite od vrha zaslona prema dolje s dva prsta</string>
   <string name="image_description_playground_title">Pokušajte dohvatiti opise slika</string>
   <string name="image_description_playground_content_one">Kad fokusirate sliku, otvorite izbornik Access Tech Screen Readera i odaberite opciju „Opisivanje slike”.\n\nU nastavku je prikazana jedna fotografija. Pokušajte dohvatiti opis za nju.</string>
     <string name="image_description_playground_content_two">Postavke opisa slika možete promijeniti bilo kada u Postavke Access Tech Screen Readera &gt; Opisi slika i zaslona.</string>

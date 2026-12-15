@@ -1070,7 +1070,6 @@
   <string name="checking_notifications_step_two">Potom se v oznámení můžete pohybovat přejížděním doleva nebo doprava.</string>
   <string name="checking_notifications_text_tail">Aplikace, u kterých jsou oznámení zapnutá, zobrazíte v Nastavení &gt; Oznámení.</string>
   <string name="checking_notifications_text_tail_tts">Aplikace, u kterých jsou oznámení zapnutá, zobrazíte v Nastavení v sekci Oznámení.</string>
-  <string name="checking_notifications_tips">Pokud chcete zkontrolovat historii oznámení, přejeďte dvěma prsty po obrazovce shora dolů</string>
   <string name="image_description_playground_title">Zkuste si nechat popsat obrázky</string>
   <string name="image_description_playground_content_one">Když je vybrán obrázek, otevřete nabídku Access Tech Screen Reader a vyberte Popsat obrázek.\n\nNíže je fotka. Zkuste k ní získat popis.</string>
   <string name="image_description_playground_content_two">Nastavení popisů obrázků můžete kdykoli změnit v nastavení funkce Access Tech Screen Reader &gt; Popisy obrázků a obrazovky.</string>

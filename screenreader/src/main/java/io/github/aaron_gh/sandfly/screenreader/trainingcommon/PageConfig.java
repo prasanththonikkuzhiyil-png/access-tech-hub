@@ -142,7 +142,6 @@ public abstract class PageConfig {
                 || FeatureFlagReader.enableTextFormattingInline(data.getContext())),
     SUPPORT_SANDFLY_EXIT_WATERMARK(
         (data) -> SandFlyFeatureSupport.supportSandFlyExitBanner(data.getContext())),
-    SUPPORT_GOOGLE_PLAY((data) -> PackageManagerUtils.hasGmsCorePackage(data.getContext())),
     SUPPORT_SPLIT_TAP_EVERYWHERE((data) -> FeatureSupport.supportSplitTapEverywhere()),
     SUPPORT_KEYBOARD_ENHANCED_KEYMAP(
         (data) -> FeatureFlagReader.enableNewKeymap(data.getContext())),

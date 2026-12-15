@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Sveip deretter til venstre eller høyre for å navigere i varselet.</string>
   <string name="checking_notifications_text_tail">Du kan sjekke hvilke apper som har varsler slått på, i Innstillinger &gt; Varsler.</string>
   <string name="checking_notifications_text_tail_tts">Du kan sjekke hvilke apper som har varsler slått på, i Innstillinger og deretter Varsler.</string>
-  <string name="checking_notifications_tips">For å sjekke varselloggen, sveip ned med to fingre fra toppen av skjermen</string>
   <string name="image_description_playground_title">Prøv å få bildebeskrivelser</string>
   <string name="image_description_playground_content_one">Når du har uthevet et bilde, åpner du Access Tech Screen Reader-menyen og velger «Beskriv bildet».\n\nEtt bilde vises nedenfor. Prøv å få en beskrivelse av det.</string>
     <string name="image_description_playground_content_two">Du kan endre bildebeskrivelsesinnstillinger når som helst i Access Tech Screen Reader-innstillinger &gt; Bilde- og skjermbeskrivelser.</string>

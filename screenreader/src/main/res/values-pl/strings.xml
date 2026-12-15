@@ -1070,7 +1070,6 @@
   <string name="checking_notifications_step_two">Następnie przesuń w lewo lub w prawo, aby poruszać się w obrębie powiadomienia.</string>
   <string name="checking_notifications_text_tail">Aby sprawdzić, które aplikacje mają włączone powiadomienia, wybierz Ustawienia &gt; Powiadomienia.</string>
   <string name="checking_notifications_text_tail_tts">Aby sprawdzić, które aplikacje mają włączone powiadomienia, wybierz Ustawienia, a potem Powiadomienia.</string>
-  <string name="checking_notifications_tips">Aby sprawdzić historię powiadomień, przesuń 2 palcami w dół od górnej krawędzi ekranu</string>
   <string name="image_description_playground_title">Spróbuj uzyskać opisy obrazów</string>
   <string name="image_description_playground_content_one">Gdy obraz ma fokus, otwórz menu Access Tech Screen Reader i wybierz „Opisz obraz”.\n\nPoniżej znajduje się 1 zdjęcie. Spróbuj uzyskać jego opis.</string>
   <string name="image_description_playground_content_two">Ustawienia opisów obrazów możesz zmienić w każdej chwili, wybierając Ustawienia Access Tech Screen Reader &gt; Opisy obrazów i ekranu.</string>

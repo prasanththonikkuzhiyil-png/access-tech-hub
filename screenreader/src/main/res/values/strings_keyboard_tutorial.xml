@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
   <!--The text for the instructions for the keyboard tutorial. [CHAR_LIMIT=NONE]-->
-  <string name="sandfly_keyboard_tutorial_text">This tutorial is for the enhanced keymap, which includes many new commands. To select the keymap, go to Access Tech Screen Reader settings > Keyboard shortcuts.\n\nPress Meta + Right arrow to select a topic. For the best experience, turn on Access Tech Screen Reader before getting started.</string>
+  <string name="sandfly_keyboard_tutorial_text">The keys in this tutorial are those of the Access Tech Screen Reader keymap, with Meta as the Access Tech Screen Reader key. If you have chosen another keymap, or changed a key, the pages show your keys instead. To choose the keymap, go to Access Tech Screen Reader settings > Keyboards and hardware keys > Keyboard shortcuts.\n\nPress Meta + Right arrow to select a topic. For the best experience, turn on Access Tech Screen Reader before getting started.</string>
   <!-- The text of basic interaction on the index page. [CHAR_LIMIT=NONE]-->
   <string name="basic_interaction_link_text">Basic interaction</string>
   <!-- The subtext of basic interaction on the index page. [CHAR_LIMIT=NONE]-->
@@ -31,7 +31,7 @@
   <!-- The title of the keyboard tutorial reading by lines, words and characters page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_chars_words_paragraphs_page_title">Read by character, word, or paragraph</string>
   <!-- The description of how to read by lines, words and characters. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_tutorial_chars_words_paragraphs_page_text">Sometimes, you might want to hear text read aloud one character at a time.\n\nTo do this, you can use reading controls navigation. Press Meta + Shift + Right or Left arrow until you hear "characters."\n\nNext, press Meta + Up arrow to move the navigation focus backward by character. Press Meta + Down arrow down to move the navigation focus forward by character.\n\nTry it now. You can also choose to read by words, lines, or paragraphs using Meta + Shift + Right or Left arrow.</string>
+  <string name="keyboard_tutorial_chars_words_paragraphs_page_text">Sometimes, you might want to hear text read aloud one character at a time.\n\nTo do this, you can use reading controls navigation. Press Meta + Shift + Right or Left arrow until you hear "characters."\n\nNext, press Meta + Up arrow to move the navigation focus backward by character. Press Meta + Down arrow to move the navigation focus forward by character.\n\nTry it now. You can also choose to read by words, lines, or paragraphs using Meta + Shift + Right or Left arrow.</string>
   <!-- The title of the keyboard tutorial system navigation page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_system_navigation_page_title">System navigation</string>
   <!-- The description of how to navigate to system pages. "Search" is a generic term, not a product name. [CHAR_LIMIT=NONE]-->
@@ -47,7 +47,7 @@
   <!-- The title of the keyboard tutorial finished page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_finished_page_title">All set!</string>
   <!-- The description of the keyboard tutorial finished page. "Keep" is a generic term, not a product name. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_tutorial_finished_page_text">You are ready to use Access Tech Screen Reader.\n\nKeep learning about other topics now, or review this info anytime in Access Tech Screen Reader settings > Help &amp; feedback > Access Tech Screen Reader tutorial.</string>
+  <string name="keyboard_tutorial_finished_page_text">You are ready to use Access Tech Screen Reader.\n\nKeep learning about other topics now, or review this info anytime in Access Tech Screen Reader settings > Help and feedback > Tutorial.</string>
 
   <!-- Browse mode pages in keyboard tutorial. -->
   <!-- The title of the keyboard tutorial browse mode page. [CHAR_LIMIT=NONE]-->
@@ -69,14 +69,14 @@
   <!-- The title of the keyboard tutorial more browse mode page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_more_browse_mode_page_title">More about browse mode</string>
   <!-- The description of how to use more browse mode. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_tutorial_more_browse_mode_page_text">To check the complete list of items you can jump between in browse mode, press Meta + Shift + / and search for\"browse mode\" in the keyboard shortcuts menu.</string>
+  <string name="keyboard_tutorial_more_browse_mode_page_text">To check the complete list of items you can jump between in browse mode, press Meta + Shift + / and search for \"browse mode\" in the keyboard shortcuts menu.</string>
 
 
   <!-- Reading controls pages in keyboard tutorial. -->
   <!-- The title of the keyboard tutorial reading controls page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_reading_controls_page_title">Read by character, word, or paragraph</string>
   <!-- The description of how to use reading controls. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_tutorial_reading_controls_page_text">Sometimes, you might want to hear text read aloud one character at a time.\n\nTo do this, you can use reading controls navigation. Press Meta + Shift + Right or Left arrow until you hear "characters." Next, press Meta + Up arrow to move the navigation focus backward by character. Press Meta + Down arrow down to move the navigation focus forward by character.\n\nTry it now. You can also choose to read by words, lines or paragraphs using Meta + Shift + Right or Left arrow.</string>
+  <string name="keyboard_tutorial_reading_controls_page_text">Sometimes, you might want to hear text read aloud one character at a time.\n\nTo do this, you can use reading controls navigation. Press Meta + Shift + Right or Left arrow until you hear "characters." Next, press Meta + Up arrow to move the navigation focus backward by character. Press Meta + Down arrow to move the navigation focus forward by character.\n\nTry it now. You can also choose to read by words, lines or paragraphs using Meta + Shift + Right or Left arrow.</string>
   <!-- The title of the keyboard tutorial jump between controls page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_jump_between_controls_page_title">Jump between controls</string>
   <!-- The description of how to use jump between controls. [CHAR_LIMIT=NONE]-->
@@ -100,11 +100,11 @@
   <!-- The description of how to exit out of a container using the keyboard. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_exit_container">To exit this container, press Meta + Alt + Ctrl + Right arrow</string>
   <!-- The description of how to add containers to reading controls. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_tutorial_add_container_reading_controls">You\'ve exited the container. You can also add containers to your reading controls and then press Meta + Shift + Right or Left arrow to select containers and Meta + Down or Up arrow to jump between containers. To update reading controls, go to Access Tech Screen Reader settings > Reading controls.\n\nPress Meta + Right arrow to find the next button.</string>
+  <string name="keyboard_tutorial_add_container_reading_controls">You\'ve exited the container. You can also add containers to your reading controls and then press Meta + Shift + Right or Left arrow to select containers and Meta + Down or Up arrow to jump between containers. To update reading controls, go to Access Tech Screen Reader settings > Reading and verbosity > Reading controls.\n\nPress Meta + Right arrow to find the next button.</string>
   <!-- The title of the keyboard tutorial customize reading controls page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_customize_reading_controls_page_title">Customize reading controls</string>
   <!-- The description of how to use customize reading controls. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_tutorial_customize_reading_controls_page_text">You can also adjust speech settings using reading controls and customize what you can do with reading controls in Access Tech Screen Reader settings > Reading controls.</string>
+  <string name="keyboard_tutorial_customize_reading_controls_page_text">You can also adjust speech settings using reading controls and customize what you can do with reading controls in Access Tech Screen Reader settings > Reading and verbosity > Reading controls.</string>
 
 
   <!-- Image description pages in keyboard tutorial. -->
@@ -113,9 +113,9 @@
   <!-- The description of how to use image description. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_image_description_page_text">When you\'re focused on an image, press Meta + R, then I. There\'s one photo below. Try getting a description for it.</string>
   <!-- Keyboard tutorial image description settings description. [CHAR_LIMIT=NONE] -->
-  <string name="keyboard_tutorial_image_description_settings_description">You can change image description settings anytime in Access Tech Screen Reader settings > Image and screen descriptions.</string>
+  <string name="keyboard_tutorial_image_description_settings_description">You can change image description settings anytime in Access Tech Screen Reader settings > AI descriptions and translation > Image and screen descriptions.</string>
   <!-- Keyboard tutorial image description settings description for TTS. [CHAR_LIMIT=NONE] -->
-  <string name="keyboard_tutorial_image_description_settings_description_tts">You can change image description settings anytime in Access Tech Screen Reader settings then Image and screen descriptions.</string>
+  <string name="keyboard_tutorial_image_description_settings_description_tts">You can change image description settings anytime in Access Tech Screen Reader settings then AI descriptions and translation then Image and screen descriptions.</string>
   <!-- Keyboard tutorial image description sample image content description. [CHAR_LIMIT=NONE] -->
   <string name="keyboard_tutorial_image_description_sample_image_content_description">Sample image. Press Meta + R, then I to hear a description.</string>
 
@@ -134,7 +134,7 @@
   <!-- The title of the keyboard tutorial navigate to screen search page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_navigate_to_screen_search_page_title">Navigate by screen search</string>
   <!-- The description of how to use navigate to screen search. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_tutorial_navigate_to_screen_search_page_text">You can quickly move between different search results from screen search after you\'ve selected a result.\n\nTo do this, you can use reading controls navigation. Press Meta + Shift + Right or Left arrow until you hear \"screen search.\" Next, press Meta + Down or Up arrow to navigate by screen search results.\n\nLet\'s try it now. Below is a list of 3 buttons, all of them containing the text\"action.\" Search for\"action\" using screen search, then navigate by screen search to move between them.</string>
+  <string name="keyboard_tutorial_navigate_to_screen_search_page_text">You can quickly move between different search results from screen search after you\'ve selected a result.\n\nTo do this, you can use reading controls navigation. Press Meta + Shift + Right or Left arrow until you hear \"screen search.\" Next, press Meta + Down or Up arrow to navigate by screen search results.\n\nLet\'s try it now. Below is a list of 3 buttons, all of them containing the text \"action.\" Search for \"action\" using screen search, then navigate by screen search to move between them.</string>
 
 
   <!-- Practice area with various web elements like headings, links, and buttons to navigate. [CHAR_LIMIT=NONE]-->

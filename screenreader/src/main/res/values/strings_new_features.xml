@@ -18,7 +18,7 @@
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_8_0_gesture_trainer_heading">Gesture trainer</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_8_0_gesture_trainer">The gesture trainer measures your gestures against the limits that Access Tech Screen Reader uses, and names the settings to change. Go to Settings, Help &amp; feedback, Gesture trainer, choose a group, and make each gesture 3 times. It needs Android 13 or later.</string>
+    <string name="new_features_0_8_0_gesture_trainer">The gesture trainer measures your gestures against the limits that Access Tech Screen Reader uses, and names the settings to change. Go to Settings, Help and feedback, Gesture trainer, choose a group, and make each gesture 3 times. It needs Android 13 or later.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_8_0_taps_heading">Triple-tap and Quadruple-tap</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
@@ -34,7 +34,7 @@
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_8_0_keyboard_practice_heading">Keyboard practice</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_8_0_keyboard_practice">Access Tech Screen Reader says each key you press and the command it runs, without running it. Go to Settings, Help &amp; feedback, Keyboard practice, or press Access Tech Screen Reader key + K in the VoiceOver keymap. Press the keys again, Back or Escape to stop.</string>
+    <string name="new_features_0_8_0_keyboard_practice">Access Tech Screen Reader says each key you press and the command it runs, without running it. Go to Settings, Help and feedback, Keyboard practice, or press Access Tech Screen Reader key + K in the VoiceOver keymap. Press the keys again, Back or Escape to stop.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_8_0_suggestions_heading">Auto-correct and Word suggestions</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->

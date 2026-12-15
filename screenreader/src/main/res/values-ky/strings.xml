@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Андан кийин билдирмедеги элементтерге өтүү үчүн солго же оңго сүрүңүз.</string>
   <string name="checking_notifications_text_tail">Параметрлер &gt; Билдирмелер бөлүмүнө өтүп, кайсы колдонмолордо билдирмелер күйгүзүлгөнүн текшере аласыз.</string>
   <string name="checking_notifications_text_tail_tts">Параметрлер, андан соң Билдирмелер бөлүмүнө өтүп, кайсы колдонмолордо билдирмелер күйгүзүлгөнүн текшере аласыз.</string>
-  <string name="checking_notifications_tips">Билдирмелердин таржымалын көрүү үчүн 2 манжаңыз менен экрандын жогору жагынан төмөн карай сүрүңүз</string>
   <string name="image_description_playground_title">Сүрөттөрдүн түшүндүрмөлөрүн алып көрүү</string>
   <string name="image_description_playground_content_one">Сүрөттү басып, Access Tech Screen Reader менюсун ачып, \"Сүрөт тууралуу учкай маалымат\" параметрин тандаңыз.\n\nТөмөндө сүрөт берилди. Анын түшүндүрмөсүн угуп көрүңүз.</string>
     <string name="image_description_playground_content_two">Сүрөттөрдү сүрөттөө жөндөөлөрүн каалаган убакта Access Tech Screen Reader параметрлери &gt; Сүрөт жана экран сүрөттөмөлөрү бөлүмүнөн өзгөртө аласыз.</string>

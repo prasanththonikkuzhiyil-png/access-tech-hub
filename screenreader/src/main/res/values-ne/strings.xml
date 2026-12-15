@@ -1066,7 +1066,6 @@
   <string name="checking_notifications_step_two">त्यसपछि नोटिफिकेसनभित्रै नेभिगेट गर्न दायाँ वा बायाँतिर स्वाइप गर्नुहोस्।</string>
   <string name="checking_notifications_text_tail">तपाईं सेटिङ &gt; नोटिफिकेसनमा गई कुन-कुन एपहरूको नोटिफिकेसन अन गरिएको छ भन्ने कुरा हेर्न सक्नुहुन्छ।</string>
   <string name="checking_notifications_text_tail_tts">तपाईं सेटिङको नोटिफिकेसनमा गई कुन-कुन एपहरूको नोटिफिकेसन अन गरिएको छ भन्ने कुरा हेर्न सक्नुहुन्छ।</string>
-  <string name="checking_notifications_tips">आफ्नो नोटिफिकेसनसम्बन्धी हिस्ट्री हेर्न २ औँलाले स्क्रिनको सिरानबाट तलतिर स्वाइप गर्नुहोस्</string>
   <string name="image_description_playground_title">फोटोका वर्णन डाउनलोड गरी हेर्नुहोस्</string>
   <string name="image_description_playground_content_one">तपाईंले कुनै फोटोमा फोकस गरेका बेला Access Tech Screen Reader मेनु खोल्नुहोस् र “यो फोटोका बारेमा वर्णन गर्नुहोस्” चयन गर्नुहोस्।\n\nएउटा फोटो तल दिइएको छ। यसको एउटा वर्णन प्राप्त गर्ने प्रयास गर्नुहोस्।</string>
   <string name="image_description_playground_content_two">तपाईं जुनसुकै बेला Access Tech Screen Reader का सेटिङ &gt; फोटो र स्क्रिनका विवरणहरूमा गई छवि विवरण सेटिङ परिवर्तन गर्न सक्नुहुन्छ।</string>

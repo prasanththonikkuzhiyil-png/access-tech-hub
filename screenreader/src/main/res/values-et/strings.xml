@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Seejärel tõmmake märguandes navigeerimiseks sõrmega vasakule või paremale.</string>
   <string name="checking_notifications_text_tail">Saate kontrollida, millistes rakendustes on märguanded sisse lülitatud, tehes valikud Seaded &gt; Märguanded.</string>
   <string name="checking_notifications_text_tail_tts">Saate kontrollida, millistes rakendustes on märguanded sisse lülitatud, tehes valiku Seaded ja seejärel Märguanded.</string>
-  <string name="checking_notifications_tips">Märguannete ajaloo vaatamiseks tõmmake kahe sõrmega ekraani ülaservast alla</string>
   <string name="image_description_playground_title">Proovige hankida pildikirjeldused</string>
   <string name="image_description_playground_content_one">Kui pilt on esile tõstetud, avage Access Tech Screen Readeri menüü ja tehke valik „Pildi kirjeldamine“.\n\nAllpool on üks foto. Proovige hankida selle kirjeldus.</string>
     <string name="image_description_playground_content_two">Pildikirjelduse seadeid saate igal ajal muuta menüüs Access Tech Screen Readeri seaded &gt; Pildi- ja ekraanikirjeldused.</string>

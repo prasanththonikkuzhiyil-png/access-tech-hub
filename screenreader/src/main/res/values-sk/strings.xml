@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Potom sa v upozornení pohybujte potiahnutím doľava alebo doprava.</string>
   <string name="checking_notifications_text_tail">V sekcii Nastavenia &gt; Upozornenia môžete skontrolovať, ktoré aplikácie majú zapnuté upozornenia.</string>
   <string name="checking_notifications_text_tail_tts">Výberom položky Nastavenia a potom Upozornenia môžete skontrolovať, ktoré aplikácie majú zapnuté upozornenia.</string>
-  <string name="checking_notifications_tips">Ak si chcete pozrieť históriu upozornení, potiahnite dvoma prstami zhora obrazovky nadol</string>
   <string name="image_description_playground_title">Skúste získať opisy obrázkov</string>
   <string name="image_description_playground_content_one">Keď označíte obrázok, otvorte ponuku Access Tech Screen Reader a vyberte Opísať obrázok.\n\nNižšie je jedna fotka. Skúste získať jej opis.</string>
   <string name="image_description_playground_content_two">Nastavenia popisu obrázkov môžete kedykoľvek zmeniť v nastaveniach aplikácie Access Tech Screen Reader &gt; Opisy obrázkov a obrazovky.</string>

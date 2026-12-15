@@ -1063,7 +1063,6 @@
   <string name="checking_notifications_step_two">然后，左右滑动以便在通知中浏览。</string>
   <string name="checking_notifications_text_tail">您可以依次前往“设置”&gt;“通知”，查看哪些应用的通知设置已开启。</string>
   <string name="checking_notifications_text_tail_tts">您可以依次前往“设置”和“通知”，查看哪些应用的通知设置已开启。</string>
-  <string name="checking_notifications_tips">如需查看通知历史记录，请用双指从屏幕顶部下滑</string>
   <string name="image_description_playground_title">尝试获取图片描述</string>
   <string name="image_description_playground_content_one">将焦点置于某个图片上时，打开 Access Tech Screen Reader 菜单并选择“描述图片”。\n\n下面有一张图片。请尝试获取图片描述。</string>
     <string name="image_description_playground_content_two">您可以随时在 Access Tech Screen Reader 设置 &gt; 图片和屏幕描述中更改图片描述设置。</string>

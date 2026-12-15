@@ -1064,7 +1064,6 @@
   <string name="checking_notifications_step_two">然後，向左或向右滑動，在通知中移動焦點。</string>
   <string name="checking_notifications_text_tail">你可前往「設定」&gt; [通知]，查看哪些應用程式已開啟通知功能。</string>
   <string name="checking_notifications_text_tail_tts">你可前往「設定」&gt; [通知]，查看哪些應用程式已開啟通知功能。</string>
-  <string name="checking_notifications_tips">如要查看通知記錄，請用 2 隻手從螢幕頂部向下滑動</string>
   <string name="image_description_playground_title">嘗試取得圖片描述</string>
   <string name="image_description_playground_content_one">將焦點放在圖片上時，開啟 Access Tech Screen Reader 選單。接著，選取 [描述圖片]。\n\n下方有一張相片，嘗試取得描述。</string>
     <string name="image_description_playground_content_two">你可以隨時在「Access Tech Screen Reader 設定」&gt;「圖片和畫面描述」中變更圖片描述設定。</string>

@@ -1066,7 +1066,6 @@
   <string name="checking_notifications_step_two">จากนั้นปัดไปทางซ้ายหรือขวาเพื่อไปยังส่วนต่างๆ ในการแจ้งเตือน</string>
   <string name="checking_notifications_text_tail">คุณตรวจสอบว่าแอปใดเปิดการแจ้งเตือนไว้ได้ที่การตั้งค่า &gt; การแจ้งเตือน</string>
   <string name="checking_notifications_text_tail_tts">คุณตรวจสอบว่าแอปใดเปิดการแจ้งเตือนไว้ได้โดยไปที่การตั้งค่า แล้วไปที่การแจ้งเตือน</string>
-  <string name="checking_notifications_tips">หากต้องการตรวจสอบประวัติการแจ้งเตือน ให้ใช้ 2 นิ้วปัดลงจากด้านบนของหน้าจอ</string>
   <string name="image_description_playground_title">ลองฟังคำอธิบายรูปภาพ</string>
   <string name="image_description_playground_content_one">เมื่อคุณโฟกัสที่รูปภาพ ให้เปิดเมนู Access Tech Screen Reader แล้วเลือก \"อธิบายรูปภาพ\"\n\nมีรูปภาพด้านล่างนี้ 1 รูป ลองฟังคำอธิบายรูปภาพดูสิ</string>
   <string name="image_description_playground_content_two">คุณสามารถเปลี่ยนการตั้งค่าคำอธิบายรูปภาพได้ตลอดเวลาในการตั้งค่า Access Tech Screen Reader &gt; คำอธิบายรูปภาพและหน้าจอ</string>

@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">შემდეგ გადაფურცლეთ მარცხნივ ან მარჯვნივ, შეტყობინებებს შორის ნავიგაციისთვის.</string>
   <string name="checking_notifications_text_tail">შეგიძლიათ, შეამოწმოთ, რომელ აპებზეა ჩართული შეტყობინებები. შედით: პარამეტრები &gt; შეტყობინებები.</string>
   <string name="checking_notifications_text_tail_tts">შეგიძლიათ, შეამოწმოთ, რომელ აპებზეა ჩართული შეტყობინებები, ამისთვის შედით პარამეტრებში და შემდეგ შეტყობინებებში.</string>
-  <string name="checking_notifications_tips">შეტყობინებების ისტორიის სანახავად გადაფურცლეთ ქვემოთ 2 თითით თქვენი ეკრანის ზემოდან</string>
   <string name="image_description_playground_title">ცადეთ სურათის აღწერების მიღება</string>
   <string name="image_description_playground_content_one">როცა სურათი გაქვთ ფოკუსში მოქცეული, გახსენით Access Tech Screen Reader-ის მენიუ და აირჩიეთ „სურათის აღწერა“.\n\nქვემოთ ერთი ფოტოა. ცადეთ მისთვის აღწერის მიღება.</string>
   <string name="image_description_playground_content_two">სურათების აღწერის პარამეტრების შეცვლა ნებისმიერ დროს შეგიძლიათ აქ: Access Tech Screen Reader-ის პარამეტრები &gt; სურათებისა და ეკრანის აღწერილობები.</string>

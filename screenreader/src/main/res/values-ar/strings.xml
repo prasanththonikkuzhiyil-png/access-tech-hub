@@ -1230,7 +1230,6 @@
   <string name="checking_notifications_step_two">بعد ذلك، مرِّر سريعًا لليمين أو اليسار للتنقّل بين تفاصيل الإشعار.</string>
   <string name="checking_notifications_text_tail">في \"الإعدادات\" &gt; \"الإشعارات\"، يمكنك الاطّلاع على التطبيقات المسموح لها بإرسال إشعارات.</string>
   <string name="checking_notifications_text_tail_tts">في \"الإعدادات\" &gt; \"الإشعارات\"، يمكنك الاطّلاع على التطبيقات المسموح لها بإرسال إشعارات.</string>
-  <string name="checking_notifications_tips">للاطّلاع على سجلّ الإشعارات، مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام إصبعين</string>
   <string name="image_description_playground_title">الحصول على وصف للصور</string>
   <string name="image_description_playground_content_one">‏عند التركيز على صورة، افتح قائمة Access Tech Screen Reader وانقر على \"وصف الصورة\".\n\nتتوفّر صورة واحدة أدناه. جرِّب الحصول على وصف لها.</string>
   <string name="image_description_playground_content_two">‏يمكنك تغيير إعدادات وصف الصور متى شئت من \"إعدادات Access Tech Screen Reader\" &gt; \"أوصاف الصور والشاشة\".</string>

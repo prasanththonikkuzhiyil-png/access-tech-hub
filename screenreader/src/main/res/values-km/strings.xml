@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">បន្ទាប់មក អូសទៅឆ្វេង ឬស្ដាំ ដើម្បីរុករកនៅក្នុងការជូនដំណឹង។</string>
   <string name="checking_notifications_text_tail">អ្នកអាចពិនិត្យមើលកម្មវិធីណាមួយដែលបើកការជូនដំណឹងនៅក្នុងការកំណត់ &gt; ការជូនដំណឹង។</string>
   <string name="checking_notifications_text_tail_tts">អ្នកអាចពិនិត្យមើលកម្មវិធីណាមួយដែលបើកការជូនដំណឹងនៅក្នុងការកំណត់ បន្ទាប់មកការជូនដំណឹង។</string>
-  <string name="checking_notifications_tips">ដើម្បីពិនិត្យមើលប្រវត្តិនៃការជូនដំណឹងរបស់អ្នក សូមអូសពីផ្នែកខាងលើនៃអេក្រង់របស់អ្នកចុះក្រោមដោយប្រើម្រាមដៃ 2</string>
   <string name="image_description_playground_title">សាកល្បងយកការពណ៌នារូបភាព</string>
   <string name="image_description_playground_content_one">នៅពេលអ្នកផ្ដោតលើរូបភាព សូមបើកម៉ឺនុយ Access Tech Screen Reader រួចជ្រើសរើស “ពណ៌នារូបភាព”។\n\nមានរូបថតមួយសន្លឹកនៅខាងក្រោម។ សាកល្បងយកការពណ៌នាសម្រាប់រូបភាពនោះ។</string>
   <string name="image_description_playground_content_two">អ្នកអាចផ្លាស់ប្តូរការកំណត់ការពិពណ៌នារូបភាពបានគ្រប់ពេលនៅក្នុងការកំណត់ Access Tech Screen Reader &gt; ការពណ៌នារូបភាព និងអេក្រង់។</string>

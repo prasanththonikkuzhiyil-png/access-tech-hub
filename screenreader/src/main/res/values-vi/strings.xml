@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Sau đó, vuốt sang trái hoặc phải để di chuyển trong thông báo.</string>
   <string name="checking_notifications_text_tail">Bạn có thể vào phần Cài đặt &gt; Thông báo để kiểm tra xem những ứng dụng nào đã bật thông báo.</string>
   <string name="checking_notifications_text_tail_tts">Bạn có thể vào phần Cài đặt, sau đó vào Thông báo để kiểm tra xem những ứng dụng nào đã bật thông báo.</string>
-  <string name="checking_notifications_tips">Để kiểm tra nhật ký thông báo, hãy dùng 2 ngón tay vuốt xuống từ đầu màn hình</string>
   <string name="image_description_playground_title">Thử nghe nội dung mô tả hình ảnh</string>
   <string name="image_description_playground_content_one">Khi bạn đã lấy tiêu điểm vào một hình ảnh, hãy mở trình đơn Access Tech Screen Reader rồi chọn \"Mô tả hình ảnh\".\n\nCó một bức ảnh ở bên dưới. Hãy thử nghe nội dung mô tả hình ảnh đó.</string>
   <string name="image_description_playground_content_two">Bạn có thể thay đổi chế độ cài đặt tính năng mô tả hình ảnh bất cứ lúc nào trong phần Cài đặt Access Tech Screen Reader &gt; Mô tả hình ảnh và màn hình.</string>

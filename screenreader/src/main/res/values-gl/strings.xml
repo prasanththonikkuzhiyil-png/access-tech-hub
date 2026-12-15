@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Despois pasa o dedo cara á esquerda ou cara á dereita para navegar na notificación.</string>
   <string name="checking_notifications_text_tail">Podes comprobar que aplicacións teñen as notificacións activadas en Configuración &gt; Notificacións.</string>
   <string name="checking_notifications_text_tail_tts">Podes comprobar que aplicacións teñen as notificacións activadas na opción Notificacións, en Configuración.</string>
-  <string name="checking_notifications_tips">Para revisar o historial de notificacións, pasa dous dedos cara abaixo desde a parte superior da pantalla</string>
   <string name="image_description_playground_title">Probar as descricións de imaxes</string>
   <string name="image_description_playground_content_one">Despois de enfocar unha imaxe, abre o menú de Access Tech Screen Reader e selecciona Describir imaxe.\n\nTes unha foto abaixo. Proba a facer o que che acabamos de indicar.</string>
     <string name="image_description_playground_content_two">Podes cambiar a opción de descrición de imaxes en calquera momento na configuración de Access Tech Screen Reader &gt; Descricións de imaxes e pantalla.</string>

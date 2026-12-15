@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">Siirry sitten ilmoituksessa pyyhkäisemällä vasemmalle tai oikealle.</string>
   <string name="checking_notifications_text_tail">Voit tarkistaa, millä sovelluksilla ilmoitukset on laitettu päälle, valitsemalla Asetukset &gt; Ilmoitukset.</string>
   <string name="checking_notifications_text_tail_tts">Voit tarkistaa, millä sovelluksilla ilmoitukset on laitettu päälle, siirtymällä Asetuksiin ja valitsemalla Ilmoitukset.</string>
-  <string name="checking_notifications_tips">Jos haluat tarkistaa ilmoitushistorian, pyyhkäise näytön yläreunasta alas kahdella sormella</string>
   <string name="image_description_playground_title">Kokeile kuvien kuvauksia</string>
   <string name="image_description_playground_content_one">Kun olet kohdistanut kuvaan, avaa Access Tech Screen Reader-valikko ja valitse Kuvaile kuvaa.\n\nAlla on yksi kuva. Kokeile saada sen kuvaus.</string>
     <string name="image_description_playground_content_two">Voit muuttaa kuvien kuvausten asetuksia milloin tahansa valitsemalla Access Tech Screen Reader-asetukset &gt; Kuvien ja näytön kuvaukset.</string>

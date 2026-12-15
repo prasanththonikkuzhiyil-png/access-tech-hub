@@ -1065,7 +1065,6 @@
   <string name="checking_notifications_step_two">ထို့နောက် အကြောင်းကြားချက်အတွင်း ရွှေ့ကြည့်ရန် ဘယ် (သို့) ညာသို့ ပွတ်ဆွဲပါ။</string>
   <string name="checking_notifications_text_tail">အကြောင်းကြားချက်ဖွင့်ထားသော အက်ပ်များကို ဆက်တင်များ &gt; အကြောင်းကြားချက်များတွင် ကြည့်နိုင်သည်။</string>
   <string name="checking_notifications_text_tail_tts">အကြောင်းကြားချက်ဖွင့်ထားသော အက်ပ်များကို ဆက်တင်များရှိ အကြောင်းကြားချက်များတွင် ကြည့်နိုင်သည်။</string>
-  <string name="checking_notifications_tips">အကြောင်းကြားချက်မှတ်တမ်း ကြည့်ရန် စခရင်၏ထိပ်ပိုင်းမှ အောက်သို့ လက် ၂ ချောင်းဖြင့် ပွတ်ဆွဲပါ</string>
   <string name="image_description_playground_title">ပုံရှင်းလင်းချက်များ ရယူကြည့်ပါ</string>
   <string name="image_description_playground_content_one">ပုံတစ်ပုံကို အာရုံစိုက်ထားသည့်အခါ Access Tech Screen Reader မီနူးကိုဖွင့်ပြီး “ပုံကို ရှင်းပြရန်” ကိုရွေးချယ်ပါ။\n\n အောက်တွင် ဓာတ်ပုံတစ်ပုံရှိသည်။ ၎င်းအတွက် ဖော်ပြချက်တစ်ခုကို ရယူကြည့်ပါ။</string>
   <string name="image_description_playground_content_two">ပုံဖော်ပြချက် ဆက်တင်များကို Access Tech Screen Reader ဆက်တင်များ &gt; ပုံနှင့် စခရင် ရှင်းလင်းချက်များ တွင် အချိန်မရွေး ပြောင်းနိုင်သည်။</string>
