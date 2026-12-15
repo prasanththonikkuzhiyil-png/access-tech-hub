@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Τα πατήματα σε στοιχεία χωρίς αναγνωριστικό ή ετικέτα δεν καταγράφηκαν.</string>
     <string name="hide_screen_turned_off_after_stop">Η απόκρυψη οθόνης είναι ανενεργή. Το Access Tech Screen Reader απενεργοποιήθηκε αμέσως μετά την απόκρυψη της οθόνης.</string>
     <string name="title_pref_window_names_on_app_change">Ονόματα παραθύρων μόνο όταν αλλάζει η εφαρμογή</string>
-    <string name="directory_rights_message">Μεταφορτώνετε μόνο περιεχόμενο που έχετε δικαίωμα να διανέμετε: περιεχόμενο που δημιουργήσατε ή που έχετε άδεια να μοιραστείτε. Αυτό ισχύει για όλα όσα περιέχει η μεταφόρτωση, όπως κώδικα και ήχους.</string>
-    <string name="directory_rights_agree">Αποδοχή και μεταφόρτωση</string>
-    <string name="directory_version_removed">Η έκδοση <xliff:g id="version" example="1.2">%1$s</xliff:g> καταργήθηκε από το Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Εισαγωγή μπράιγ</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Πατήματα πλήκτρων μπράιγ</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Πλήκτρα μπράιγ</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Το λεξικό λήφθηκε</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Η λήψη του λεξικού απέτυχε</string>
     <string name="sandfly_keyboard_dictionary_deleted">Το λεξικό διαγράφηκε</string>
-    <string name="directory_reviews">Κριτικές</string>
-    <string name="directory_reviews_of">Κριτικές για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Κριτική</string>
-    <string name="directory_review_of">Κριτική για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Καμία κριτική</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">επεξεργάστηκε <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Καταργήθηκε από το Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Αιτία: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Η κριτική σας</string>
-    <string name="directory_review_write">Σύνταξη κριτικής</string>
-    <string name="directory_review_write_title">Κριτική για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Επεξεργασία κριτικής για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Βαθμολογία</string>
-    <string name="directory_review_text">Κείμενο κριτικής</string>
-    <string name="directory_review_report_title">Αναφορά κριτικής από <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Αναφορά απάντησης από <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Διαγραφή της κριτικής σας και των προηγούμενων εκδόσεών της;</string>
-    <string name="directory_response_delete_message">Διαγραφή της απάντησής σας και των προηγούμενων εκδόσεών της;</string>
-    <string name="directory_response_from">Απάντηση από <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Απάντηση</string>
-    <string name="directory_response_by">Απάντηση από <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Απάντηση</string>
-    <string name="directory_review_revisions">Εκδόσεις κριτικής</string>
-    <string name="directory_response_revisions">Εκδόσεις απάντησης</string>
-    <string name="directory_review_edited_by_sandfly">επεξεργασία από το Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Επεξεργασία κριτικής</string>
-    <string name="directory_review_delete">Διαγραφή κριτικής</string>
-    <string name="directory_response_edit">Επεξεργασία απάντησης</string>
-    <string name="directory_response_delete">Διαγραφή απάντησης</string>
-    <string name="directory_response_title">Απάντηση σε <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Ειδοποιήσεις κριτικών</string>
-    <string name="directory_no_notifications">Καμία ειδοποίηση</string>
-    <string name="directory_notification_unread">Μη αναγνωσμένη</string>
-    <string name="directory_notification_review_new">Νέα κριτική για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Η κριτική για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> επεξεργάστηκε</string>
-    <string name="directory_notification_review_deleted">Το Access Tech Screen Reader διέγραψε την κριτική σας για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Το Access Tech Screen Reader επανέφερε την κριτική σας για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Το Access Tech Screen Reader επεξεργάστηκε την κριτική σας για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Το Access Tech Screen Reader διέγραψε μια προηγούμενη έκδοση της κριτικής σας για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Απάντηση στην κριτική σας για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Η απάντηση στην κριτική σας για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> επεξεργάστηκε</string>
-    <string name="directory_notification_response_deleted">Το Access Tech Screen Reader διέγραψε την απάντησή σας σε μια κριτική για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Το Access Tech Screen Reader επανέφερε την απάντησή σας σε μια κριτική για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Το Access Tech Screen Reader επεξεργάστηκε την απάντησή σας σε μια κριτική για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Το Access Tech Screen Reader διέγραψε μια προηγούμενη έκδοση της απάντησής σας σε μια κριτική για <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Δεν είναι δυνατή η κριτική των δικών σας μεταφορτώσεων.</string>
-    <string name="directory_review_error_owner">Μόνο ο χρήστης που έκανε τη μεταφόρτωση μπορεί να απαντήσει.</string>
-    <string name="directory_review_error_removed">Το Access Tech Screen Reader το κατάργησε. Δεν είναι δυνατή η αλλαγή του.</string>
-    <string name="directory_review_error_text">Έως 2000 χαρακτήρες.</string>
-    <string name="directory_review_error_revisions">Υπερβολικά πολλές επεξεργασίες.</string>
-    <string name="directory_review_error_not_found">Δεν βρέθηκε. Ίσως έχει διαγραφεί.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> αστέρι</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> αστέρια</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Βαθμολογία <xliff:g id="rating" example="4.5">%1$s</xliff:g> από 5, <xliff:g id="count" example="1">%2$d</xliff:g> κριτική</item>
-        <item quantity="other">Βαθμολογία <xliff:g id="rating" example="4.5">%1$s</xliff:g> από 5, <xliff:g id="count" example="12">%2$d</xliff:g> κριτικές</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> νέα ειδοποίηση κριτικής</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> νέες ειδοποιήσεις κριτικών</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (Ρωσικά)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, απαιτείται μοντέλο που έχει ληφθεί</string>
     <string name="title_pref_gigaam_models">Μοντέλα GigaAM (Ρωσικά)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Κινήσεις: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Καμία κίνηση</string>
     <string name="list_app_gestures_none">Καμία κίνηση σε αυτήν την εφαρμογή</string>
-    <string name="directory_kind_macro">Μακροεντολή</string>
-    <string name="directory_kind_gesture_profile">Προφίλ κινήσεων</string>
-    <string name="directory_kind_keymap">Διάταξη πληκτρολογίου</string>
-    <string name="directory_kind_app">Κινήσεις και συντομεύσεις πληκτρολογίου σε μια εφαρμογή</string>
-    <string name="directory_upload_title">Μεταφόρτωση <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Περιγραφή</string>
-    <string name="directory_uploaded_item">Μεταφορτώθηκε: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, έκδοση <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Ίδιο με την έκδοση στον κατάλογο.</string>
-    <string name="directory_replaces">Αντικαθιστά σε αυτό το τηλέφωνο: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Αντικατάσταση</string>
-    <string name="directory_updates_category">Ενημερώσεις</string>
-    <string name="directory_version">Έκδοση <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Έκδοση <xliff:g id="version" example="2">%1$s</xliff:g>, εγκατεστημένη</string>
-    <string name="directory_update_available">Διαθέσιμη έκδοση <xliff:g id="version" example="3">%1$s</xliff:g>, εγκατεστημένη έκδοση <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Αυτός ο λογαριασμός Access Tech Screen Reader έχει αποκλειστεί.</string>
-    <string name="account_title">Λογαριασμός Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">Δεν έχετε συνδεθεί</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Σύνδεση σε λογαριασμό Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">Σε κάθε σύνδεση αποστέλλεται ένας κωδικός σε αυτήν τη διεύθυνση. Η διεύθυνση δεν εμφανίζεται σε άλλους.</string>
-    <string name="account_email">Διεύθυνση email</string>
-    <string name="account_code">Κωδικός</string>
-    <string name="account_code_message">Εισαγάγετε τον κωδικό που στάλθηκε στη διεύθυνση <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Όνομα στις μεταφορτώσεις</string>
-    <string name="account_name_message">2 έως 40 χαρακτήρες.</string>
-    <string name="account_sign_out">Αποσύνδεση</string>
-    <string name="account_failed">Αποτυχία: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Υπερβολικά πολλά αιτήματα. Δοκιμάστε ξανά αργότερα.</string>
-    <string name="account_error_email">Μη έγκυρη διεύθυνση email.</string>
-    <string name="account_error_code">Λάθος ή ληγμένος κωδικός.</string>
-    <string name="account_error_name">Το όνομα πρέπει να έχει 2 έως 40 χαρακτήρες.</string>
-    <string name="account_error_unavailable">Δεν είναι δυνατή η αποστολή email σύνδεσης αυτήν τη στιγμή. Δοκιμάστε ξανά αργότερα.</string>
-    <string name="account_error_token">Έχετε αποσυνδεθεί. Συνδεθείτε ξανά.</string>
-    <string name="sandfly_directory">Κατάλογος Access Tech Screen Reader</string>
-    <string name="script_from_directory">Από τον κατάλογο Access Tech Screen Reader.</string>
-    <string name="directory_upload">Μεταφόρτωση στον κατάλογο Access Tech Screen Reader</string>
-    <string name="directory_uploading">Μεταφόρτωση σε εξέλιξη</string>
-    <string name="directory_uploaded">Μεταφορτώθηκε: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Τα εγκατεστημένα αντίγραφα ενημερώνονται αυτόματα σε αυτήν την έκδοση μόνο αφού το Access Tech Screen Reader την υπογράψει.</string>
-    <string name="directory_theme_needs_version">Οι μεταφορτώσεις στον κατάλογο Access Tech Screen Reader απαιτούν έκδοση.</string>
     <string name="sound_theme_version">Έκδοση</string>
     <string name="sound_theme_set_version">Ορισμός έκδοσης</string>
     <string name="sound_theme_version_value">Έκδοση <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Αυτός ο λογαριασμός δεν μπορεί να μεταφορτώσει στον κατάλογο Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">Άλλος λογαριασμός μεταφόρτωσε σενάριο με αυτό το αναγνωριστικό ή θέμα με αυτό το όνομα.</string>
-    <string name="directory_error_removed">Το Access Tech Screen Reader κατάργησε αυτό το στοιχείο από τον κατάλογο.</string>
-    <string name="directory_error_version">Η έκδοση πρέπει να είναι μεγαλύτερη από <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Ίδιο με το <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> στον κατάλογο.</string>
-    <string name="directory_error_large">Το αρχείο είναι υπερβολικά μεγάλο.</string>
-    <string name="directory_error_invalid">Δεν είναι δυνατή η μεταφόρτωση: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Αναζήτηση</string>
-    <string name="directory_empty">Δεν έχει μεταφορτωθεί τίποτα ακόμα</string>
-    <string name="directory_none_found">Δεν βρέθηκε τίποτα</string>
-    <string name="directory_more">Εμφάνιση περισσότερων</string>
-    <string name="directory_uploads_category">Μεταφορτώσεις</string>
-    <string name="directory_your_uploads">Οι μεταφορτώσεις σας</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Μεταφόρτωση από <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Εγκατάσταση</string>
-    <string name="directory_report">Αναφορά</string>
-    <string name="directory_report_title">Αναφορά <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Αποστέλλεται στον προγραμματιστή του Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Αιτία</string>
-    <string name="directory_reported">Η αναφορά στάλθηκε</string>
-    <string name="directory_no_uploads">Καμία μεταφόρτωση</string>
-    <string name="directory_kind_script">Σενάριο</string>
-    <string name="directory_kind_theme">Θέμα ήχου</string>
-    <string name="directory_removed_by_sandfly">Καταργήθηκε από το Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> λήψη</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> λήψεις</item>
-    </plurals>
-    <string name="directory_delete_title">Διαγραφή <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>;</string>
-    <string name="directory_delete_message">Καταργείται από τον κατάλογο Access Tech Screen Reader. Τα εγκατεστημένα αντίγραφα παραμένουν.</string>
-    <string name="directory_delete">Διαγραφή</string>
     <string name="sound_themes_updates_category">Ενημερώσεις</string>
     <string name="sound_themes_auto_update">Αυτόματη ενημέρωση θεμάτων ήχου</string>
     <plurals name="sound_themes_updated">

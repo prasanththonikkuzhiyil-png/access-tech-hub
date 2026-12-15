@@ -3112,9 +3112,6 @@ Access Tech Screen Reader सेटिंग्जमध्ये Access Tech Sc
     <string name="script_builder_recording_unnamed">ID किंवा लेबल नसलेल्या आयटमवरील प्रेस रेकॉर्ड केले नाहीत.</string>
     <string name="hide_screen_turned_off_after_stop">स्क्रीन लपवा बंद आहे. स्क्रीन लपवल्यानंतर लगेच Access Tech Screen Reader बंद केले गेले.</string>
     <string name="title_pref_window_names_on_app_change">फक्त ॲप बदलल्यावर विंडो नावे</string>
-    <string name="directory_rights_message">फक्त तुम्हाला वितरित करण्याचा अधिकार असलेली सामग्री अपलोड करा: तुम्ही बनवलेली सामग्री, किंवा शेअर करण्याची परवानगी असलेली सामग्री. हे अपलोडमधील सर्व गोष्टींना लागू होते, जसे की कोड आणि ध्वनी.</string>
-    <string name="directory_rights_agree">सहमत व्हा आणि अपलोड करा</string>
-    <string name="directory_version_removed">आवृत्ती <xliff:g id="version" example="1.2">%1$s</xliff:g> Access Tech Screen Reader ने काढली: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">ब्रेल इनपुट</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">ब्रेल की प्रेस</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">ब्रेल की</string>
@@ -3145,70 +3142,6 @@ Access Tech Screen Reader सेटिंग्जमध्ये Access Tech Sc
     <string name="sandfly_keyboard_dictionary_downloaded">शब्दकोश डाउनलोड केला</string>
     <string name="sandfly_keyboard_dictionary_download_failed">शब्दकोश डाउनलोड अयशस्वी झाला</string>
     <string name="sandfly_keyboard_dictionary_deleted">शब्दकोश हटवला</string>
-    <string name="directory_reviews">पुनरावलोकने</string>
-    <string name="directory_reviews_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ची पुनरावलोकने</string>
-    <string name="directory_review">पुनरावलोकन</string>
-    <string name="directory_review_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> चे पुनरावलोकन</string>
-    <string name="directory_no_reviews">पुनरावलोकने नाहीत</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited"><xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g> रोजी संपादित केले</string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader ने काढले: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">कारण: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">तुमचे पुनरावलोकन</string>
-    <string name="directory_review_write">पुनरावलोकन लिहा</string>
-    <string name="directory_review_write_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> चे पुनरावलोकन करा</string>
-    <string name="directory_review_edit_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> चे पुनरावलोकन संपादित करा</string>
-    <string name="directory_review_rating">रेटिंग</string>
-    <string name="directory_review_text">पुनरावलोकनाचा मजकूर</string>
-    <string name="directory_review_report_title"><xliff:g id="name" example="Alex">%1$s</xliff:g> यांचे पुनरावलोकन नोंदवा</string>
-    <string name="directory_response_report_title"><xliff:g id="name" example="Alex">%1$s</xliff:g> यांचा प्रतिसाद नोंदवा</string>
-    <string name="directory_review_delete_message">तुमचे पुनरावलोकन आणि त्याच्या आधीच्या आवृत्त्या हटवायच्या?</string>
-    <string name="directory_response_delete_message">तुमचा प्रतिसाद आणि त्याच्या आधीच्या आवृत्त्या हटवायच्या?</string>
-    <string name="directory_response_from"><xliff:g id="name" example="Alex">%1$s</xliff:g> यांचा प्रतिसाद: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">प्रतिसाद</string>
-    <string name="directory_response_by"><xliff:g id="name" example="Alex">%1$s</xliff:g> यांचा प्रतिसाद</string>
-    <string name="directory_respond">प्रतिसाद द्या</string>
-    <string name="directory_review_revisions">पुनरावलोकनाच्या आवृत्त्या</string>
-    <string name="directory_response_revisions">प्रतिसादाच्या आवृत्त्या</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader ने संपादित केले</string>
-    <string name="directory_review_edit">पुनरावलोकन संपादित करा</string>
-    <string name="directory_review_delete">पुनरावलोकन हटवा</string>
-    <string name="directory_response_edit">प्रतिसाद संपादित करा</string>
-    <string name="directory_response_delete">प्रतिसाद हटवा</string>
-    <string name="directory_response_title"><xliff:g id="name" example="Alex">%1$s</xliff:g> यांना प्रतिसाद</string>
-    <string name="directory_notifications">पुनरावलोकन सूचना</string>
-    <string name="directory_no_notifications">सूचना नाहीत</string>
-    <string name="directory_notification_unread">न वाचलेली</string>
-    <string name="directory_notification_review_new"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> चे नवीन पुनरावलोकन</string>
-    <string name="directory_notification_review_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> चे पुनरावलोकन संपादित केले</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader ने <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> चे तुमचे पुनरावलोकन हटवले</string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader ने <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> चे तुमचे पुनरावलोकन पुनर्संचयित केले</string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader ने <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> चे तुमचे पुनरावलोकन संपादित केले</string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader ने <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> च्या तुमच्या पुनरावलोकनाची आधीची आवृत्ती हटवली</string>
-    <string name="directory_notification_response_new"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> च्या तुमच्या पुनरावलोकनाला प्रतिसाद</string>
-    <string name="directory_notification_response_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> च्या तुमच्या पुनरावलोकनाला दिलेला प्रतिसाद संपादित केला</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader ने <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> च्या पुनरावलोकनाला दिलेला तुमचा प्रतिसाद हटवला</string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader ने <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> च्या पुनरावलोकनाला दिलेला तुमचा प्रतिसाद पुनर्संचयित केला</string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader ने <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> च्या पुनरावलोकनाला दिलेला तुमचा प्रतिसाद संपादित केला</string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader ने <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> च्या पुनरावलोकनाला दिलेल्या तुमच्या प्रतिसादाची आधीची आवृत्ती हटवली</string>
-    <string name="directory_review_error_own">तुमच्या स्वतःच्या अपलोडचे पुनरावलोकन करता येत नाही.</string>
-    <string name="directory_review_error_owner">फक्त अपलोड करणारी व्यक्ती प्रतिसाद देऊ शकते.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader ने हे काढले. ते बदलता येत नाही.</string>
-    <string name="directory_review_error_text">जास्तीत जास्त 2000 वर्ण.</string>
-    <string name="directory_review_error_revisions">खूप वेळा संपादित केले.</string>
-    <string name="directory_review_error_not_found">सापडले नाही. ते हटवले गेले असू शकते.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> तारा</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> तारे</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">5 पैकी <xliff:g id="rating" example="4.5">%1$s</xliff:g> रेटिंग, <xliff:g id="count" example="1">%2$d</xliff:g> पुनरावलोकन</item>
-        <item quantity="other">5 पैकी <xliff:g id="rating" example="4.5">%1$s</xliff:g> रेटिंग, <xliff:g id="count" example="12">%2$d</xliff:g> पुनरावलोकने</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> नवीन पुनरावलोकन सूचना</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> नवीन पुनरावलोकन सूचना</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (रशियन)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, डाउनलोड केलेले मॉडेल आवश्यक</string>
     <string name="title_pref_gigaam_models">GigaAM मॉडेल (रशियन)</string>
@@ -3234,81 +3167,9 @@ Access Tech Screen Reader सेटिंग्जमध्ये Access Tech Sc
     <string name="list_gestures_profile_title">जेश्चर: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">जेश्चर नाहीत</string>
     <string name="list_app_gestures_none">या ॲपमध्ये जेश्चर नाहीत</string>
-    <string name="directory_kind_macro">मॅक्रो</string>
-    <string name="directory_kind_gesture_profile">जेश्चर प्रोफाइल</string>
-    <string name="directory_kind_keymap">कीमॅप</string>
-    <string name="directory_kind_app">ॲपमधील जेश्चर आणि कीबोर्ड शॉर्टकट</string>
-    <string name="directory_upload_title"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> अपलोड करा</string>
-    <string name="directory_description">वर्णन</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> अपलोड केले, आवृत्ती <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">डिरेक्टरीमधील आवृत्तीसारखेच.</string>
-    <string name="directory_replaces">या फोनवर यांची जागा घेते: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">जागा घ्या</string>
-    <string name="directory_updates_category">अपडेट</string>
-    <string name="directory_version">आवृत्ती <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">आवृत्ती <xliff:g id="version" example="2">%1$s</xliff:g>, इंस्टॉल केलेली</string>
-    <string name="directory_update_available">आवृत्ती <xliff:g id="version" example="3">%1$s</xliff:g> उपलब्ध, आवृत्ती <xliff:g id="installed" example="2">%2$s</xliff:g> इंस्टॉल केलेली</string>
-    <string name="account_error_banned">हे Access Tech Screen Reader खाते प्रतिबंधित आहे.</string>
-    <string name="account_title">Access Tech Screen Reader खाते</string>
-    <string name="account_not_signed_in">साइन इन केलेले नाही</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Access Tech Screen Reader खात्यामध्ये साइन इन करा</string>
-    <string name="account_sign_in_message">प्रत्येक वेळी तुम्ही साइन इन करता तेव्हा या पत्त्यावर कोड पाठवला जातो. पत्ता इतरांना दाखवला जात नाही.</string>
-    <string name="account_email">ईमेल पत्ता</string>
-    <string name="account_code">कोड</string>
-    <string name="account_code_message"><xliff:g id="email" example="name@example.com">%1$s</xliff:g> वर पाठवलेला कोड एंटर करा.</string>
-    <string name="account_name">अपलोडवर दाखवले जाणारे नाव</string>
-    <string name="account_name_message">2 ते 40 वर्ण.</string>
-    <string name="account_sign_out">साइन आउट करा</string>
-    <string name="account_failed">अयशस्वी: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">खूप जास्त विनंत्या. नंतर पुन्हा प्रयत्न करा.</string>
-    <string name="account_error_email">वैध ईमेल पत्ता नाही.</string>
-    <string name="account_error_code">चुकीचा किंवा कालबाह्य कोड.</string>
-    <string name="account_error_name">नाव 2 ते 40 वर्णांचे असणे आवश्यक आहे.</string>
-    <string name="account_error_unavailable">साइन-इन ईमेल आता पाठवता येत नाहीत. नंतर पुन्हा प्रयत्न करा.</string>
-    <string name="account_error_token">साइन आउट केले. पुन्हा साइन इन करा.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader डिरेक्टरी</string>
-    <string name="script_from_directory">Access Tech Screen Reader डिरेक्टरीमधून.</string>
-    <string name="directory_upload">Access Tech Screen Reader डिरेक्टरीमध्ये अपलोड करा</string>
-    <string name="directory_uploading">अपलोड होत आहे</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> अपलोड केले.</string>
-    <string name="directory_uploaded_script">Access Tech Screen Reader ने या आवृत्तीवर स्वाक्षरी केल्यानंतरच इंस्टॉल केलेल्या प्रती या आवृत्तीवर आपोआप अपडेट होतात.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader डिरेक्टरीमधील अपलोडसाठी आवृत्ती आवश्यक आहे.</string>
     <string name="sound_theme_version">आवृत्ती</string>
     <string name="sound_theme_set_version">आवृत्ती सेट करा</string>
     <string name="sound_theme_version_value">आवृत्ती <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">हे खाते Access Tech Screen Reader डिरेक्टरीमध्ये अपलोड करू शकत नाही.</string>
-    <string name="directory_error_taken">दुसऱ्या खात्याने या ID ची स्क्रिप्ट किंवा या नावाची थीम अपलोड केली आहे.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader ने हा आयटम डिरेक्टरीमधून काढला.</string>
-    <string name="directory_error_version">आवृत्ती <xliff:g id="version" example="1.2">%1$s</xliff:g> पेक्षा जास्त असणे आवश्यक आहे.</string>
-    <string name="directory_error_duplicate">डिरेक्टरीमधील <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> सारखेच.</string>
-    <string name="directory_error_large">फाइल खूप मोठी आहे.</string>
-    <string name="directory_error_invalid">अपलोड करता येत नाही: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">शोधा</string>
-    <string name="directory_empty">अद्याप काहीही अपलोड केलेले नाही</string>
-    <string name="directory_none_found">काहीही सापडले नाही</string>
-    <string name="directory_more">आणखी दाखवा</string>
-    <string name="directory_uploads_category">अपलोड</string>
-    <string name="directory_your_uploads">तुमचे अपलोड</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by"><xliff:g id="name" example="Alex">%1$s</xliff:g> यांनी अपलोड केले</string>
-    <string name="directory_install">इंस्टॉल करा</string>
-    <string name="directory_report">नोंदवा</string>
-    <string name="directory_report_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> नोंदवा</string>
-    <string name="directory_report_message">Access Tech Screen Reader च्या डेव्हलपरला पाठवले.</string>
-    <string name="directory_report_reason">कारण</string>
-    <string name="directory_reported">नोंद पाठवली</string>
-    <string name="directory_no_uploads">अपलोड नाहीत</string>
-    <string name="directory_kind_script">स्क्रिप्ट</string>
-    <string name="directory_kind_theme">ध्वनी थीम</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader ने काढले</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> डाउनलोड</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> डाउनलोड</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> हटवायचे?</string>
-    <string name="directory_delete_message">ते Access Tech Screen Reader डिरेक्टरीमधून काढले जाते. इंस्टॉल केलेल्या प्रती राहतात.</string>
-    <string name="directory_delete">हटवा</string>
     <string name="sound_themes_updates_category">अपडेट</string>
     <string name="sound_themes_auto_update">ध्वनी थीम आपोआप अपडेट करा</string>
     <plurals name="sound_themes_updated">

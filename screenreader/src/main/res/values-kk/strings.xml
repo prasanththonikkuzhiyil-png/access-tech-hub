@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">ID-сы немесе белгісі жоқ элементтерді басу жазылмады.</string>
     <string name="hide_screen_turned_off_after_stop">Экранды жасыру өшірулі. Access Tech Screen Reader экран жасырылғаннан кейін бірден өшірілді.</string>
     <string name="title_pref_window_names_on_app_change">Терезе атаулары тек қолданба өзгергенде</string>
-    <string name="directory_rights_message">Тек тарату құқығыңыз бар мазмұнды жүктеп салыңыз: өзіңіз жасаған немесе бөлісуге рұқсатыңыз бар мазмұн. Бұл жүктеп салынатын нәрсенің бәріне, мысалы, кодқа және дыбыстарға қатысты.</string>
-    <string name="directory_rights_agree">Келісу және жүктеп салу</string>
-    <string name="directory_version_removed"><xliff:g id="version" example="1.2">%1$s</xliff:g> нұсқасын Access Tech Screen Reader жойды: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Брайль енгізу</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Брайль пернелерін басу</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Брайль пернелері</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Сөздік жүктеп алынды</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Сөздікті жүктеп алу сәтсіз аяқталды</string>
     <string name="sandfly_keyboard_dictionary_deleted">Сөздік жойылды</string>
-    <string name="directory_reviews">Пікірлер</string>
-    <string name="directory_reviews_of">Пікірлер: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Пікір</string>
-    <string name="directory_review_of">Пікір: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Пікірлер жоқ</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">өңделді: <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader жойды: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Себебі: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Сіздің пікіріңіз</string>
-    <string name="directory_review_write">Пікір жазу</string>
-    <string name="directory_review_write_title">Пікір: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Пікірді өңдеу: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Баға</string>
-    <string name="directory_review_text">Пікір мәтіні</string>
-    <string name="directory_review_report_title">Пікір туралы шағым, авторы: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Жауап туралы шағым, авторы: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Пікіріңізді және оның бұрынғы нұсқаларын жою керек пе?</string>
-    <string name="directory_response_delete_message">Жауабыңызды және оның бұрынғы нұсқаларын жою керек пе?</string>
-    <string name="directory_response_from">Жауап, авторы <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Жауап</string>
-    <string name="directory_response_by">Жауап, авторы: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Жауап беру</string>
-    <string name="directory_review_revisions">Пікір нұсқалары</string>
-    <string name="directory_response_revisions">Жауап нұсқалары</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader өңдеді</string>
-    <string name="directory_review_edit">Пікірді өңдеу</string>
-    <string name="directory_review_delete">Пікірді жою</string>
-    <string name="directory_response_edit">Жауапты өңдеу</string>
-    <string name="directory_response_delete">Жауапты жою</string>
-    <string name="directory_response_title">Жауап, кімге: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Пікір хабарландырулары</string>
-    <string name="directory_no_notifications">Хабарландырулар жоқ</string>
-    <string name="directory_notification_unread">Оқылмаған</string>
-    <string name="directory_notification_review_new">Жаңа пікір: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Пікір өңделді: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader сіздің пікіріңізді жойды: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader сіздің пікіріңізді қалпына келтірді: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader сіздің пікіріңізді өңдеді: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader сіздің пікіріңіздің бұрынғы нұсқасын жойды: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Пікіріңізге жауап: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Пікіріңізге жауап өңделді: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader пікірге берген жауабыңызды жойды: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader пікірге берген жауабыңызды қалпына келтірді: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader пікірге берген жауабыңызды өңдеді: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader пікірге берген жауабыңыздың бұрынғы нұсқасын жойды: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Өз жүктеп салғандарыңызға пікір қалдыру мүмкін емес.</string>
-    <string name="directory_review_error_owner">Тек жүктеп салушы жауап бере алады.</string>
-    <string name="directory_review_error_removed">Мұны Access Tech Screen Reader жойды. Оны өзгерту мүмкін емес.</string>
-    <string name="directory_review_error_text">Ең көбі 2000 таңба.</string>
-    <string name="directory_review_error_revisions">Тым көп рет өңделді.</string>
-    <string name="directory_review_error_not_found">Табылмады. Жойылған болуы мүмкін.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> жұлдыз</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> жұлдыз</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Бағасы: 5-тен <xliff:g id="rating" example="4.5">%1$s</xliff:g>, <xliff:g id="count" example="1">%2$d</xliff:g> пікір</item>
-        <item quantity="other">Бағасы: 5-тен <xliff:g id="rating" example="4.5">%1$s</xliff:g>, <xliff:g id="count" example="12">%2$d</xliff:g> пікір</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> жаңа пікір хабарландыруы</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> жаңа пікір хабарландыруы</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (орысша)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, жүктеп алынған модель қажет</string>
     <string name="title_pref_gigaam_models">GigaAM модельдері (орысша)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Қимылдар: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Қимылдар жоқ</string>
     <string name="list_app_gestures_none">Бұл қолданбада қимылдар жоқ</string>
-    <string name="directory_kind_macro">Макрос</string>
-    <string name="directory_kind_gesture_profile">Қимыл профилі</string>
-    <string name="directory_kind_keymap">Пернетақта схемасы</string>
-    <string name="directory_kind_app">Қолданбадағы қимылдар мен пернелер тіркесімдері</string>
-    <string name="directory_upload_title">Жүктеп салу: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Сипаттама</string>
-    <string name="directory_uploaded_item">Жүктеп салынды: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, <xliff:g id="version" example="2">%2$s</xliff:g> нұсқасы.</string>
-    <string name="directory_error_unchanged">Каталогтағы нұсқамен бірдей.</string>
-    <string name="directory_replaces">Осы телефонда ауыстырады: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Ауыстыру</string>
-    <string name="directory_updates_category">Жаңартулар</string>
-    <string name="directory_version"><xliff:g id="version" example="2">%1$s</xliff:g> нұсқасы</string>
-    <string name="directory_installed_version"><xliff:g id="version" example="2">%1$s</xliff:g> нұсқасы, орнатылған</string>
-    <string name="directory_update_available"><xliff:g id="version" example="3">%1$s</xliff:g> нұсқасы қолжетімді, <xliff:g id="installed" example="2">%2$s</xliff:g> нұсқасы орнатылған</string>
-    <string name="account_error_banned">Бұл Access Tech Screen Reader аккаунты бұғатталған.</string>
-    <string name="account_title">Access Tech Screen Reader аккаунты</string>
-    <string name="account_not_signed_in">Кірмегенсіз</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Access Tech Screen Reader аккаунтына кіру</string>
-    <string name="account_sign_in_message">Әр кірген сайын осы мекенжайға код жіберіледі. Мекенжай басқаларға көрсетілмейді.</string>
-    <string name="account_email">Электрондық пошта мекенжайы</string>
-    <string name="account_code">Код</string>
-    <string name="account_code_message"><xliff:g id="email" example="name@example.com">%1$s</xliff:g> мекенжайына жіберілген кодты енгізіңіз.</string>
-    <string name="account_name">Жүктеп салынғандарда көрсетілетін атау</string>
-    <string name="account_name_message">2-ден 40-қа дейін таңба.</string>
-    <string name="account_sign_out">Шығу</string>
-    <string name="account_failed">Сәтсіз: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Сұраулар тым көп. Кейінірек қайталаңыз.</string>
-    <string name="account_error_email">Электрондық пошта мекенжайы жарамсыз.</string>
-    <string name="account_error_code">Код қате немесе мерзімі өткен.</string>
-    <string name="account_error_name">Атау 2-ден 40-қа дейін таңбадан тұруы керек.</string>
-    <string name="account_error_unavailable">Кіру хаттарын қазір жіберу мүмкін емес. Кейінірек қайталаңыз.</string>
-    <string name="account_error_token">Аккаунттан шықтыңыз. Қайта кіріңіз.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader каталогы</string>
-    <string name="script_from_directory">Access Tech Screen Reader каталогынан.</string>
-    <string name="directory_upload">Access Tech Screen Reader каталогына жүктеп салу</string>
-    <string name="directory_uploading">Жүктеп салынуда</string>
-    <string name="directory_uploaded">Жүктеп салынды: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Орнатылған көшірмелер осы нұсқаға Access Tech Screen Reader оған қол қойғаннан кейін ғана автоматты түрде жаңартылады.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader каталогына жүктеп салу үшін нұсқа қажет.</string>
     <string name="sound_theme_version">Нұсқа</string>
     <string name="sound_theme_set_version">Нұсқаны орнату</string>
     <string name="sound_theme_version_value"><xliff:g id="version" example="1.2">%1$s</xliff:g> нұсқасы</string>
-    <string name="directory_error_banned">Бұл аккаунт Access Tech Screen Reader каталогына жүктеп сала алмайды.</string>
-    <string name="directory_error_taken">Осы ID-мен скриптті немесе осы атаумен тақырыпты басқа аккаунт жүктеп салған.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader бұл элементті каталогтан алып тастады.</string>
-    <string name="directory_error_version">Нұсқа <xliff:g id="version" example="1.2">%1$s</xliff:g> нұсқасынан жоғары болуы керек.</string>
-    <string name="directory_error_duplicate">Каталогтағы <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> элементімен бірдей.</string>
-    <string name="directory_error_large">Файл тым үлкен.</string>
-    <string name="directory_error_invalid">Жүктеп салу мүмкін емес: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Іздеу</string>
-    <string name="directory_empty">Әлі ештеңе жүктеп салынбаған</string>
-    <string name="directory_none_found">Ештеңе табылмады</string>
-    <string name="directory_more">Тағы көрсету</string>
-    <string name="directory_uploads_category">Жүктеп салынғандар</string>
-    <string name="directory_your_uploads">Сіздің жүктеп салғандарыңыз</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Жүктеп салған: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Орнату</string>
-    <string name="directory_report">Шағымдану</string>
-    <string name="directory_report_title">Шағымдану: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Access Tech Screen Reader әзірлеушісіне жіберіледі.</string>
-    <string name="directory_report_reason">Себебі</string>
-    <string name="directory_reported">Шағым жіберілді</string>
-    <string name="directory_no_uploads">Жүктеп салынғандар жоқ</string>
-    <string name="directory_kind_script">Скрипт</string>
-    <string name="directory_kind_theme">Дыбыстық тақырып</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader алып тастады</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> жүктеп алу</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> жүктеп алу</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> жойылсын ба?</string>
-    <string name="directory_delete_message">Ол Access Tech Screen Reader каталогынан алынып тасталады. Орнатылған көшірмелер сақталады.</string>
-    <string name="directory_delete">Жою</string>
     <string name="sound_themes_updates_category">Жаңартулар</string>
     <string name="sound_themes_auto_update">Дыбыстық тақырыптарды автоматты түрде жаңарту</string>
     <plurals name="sound_themes_updated">

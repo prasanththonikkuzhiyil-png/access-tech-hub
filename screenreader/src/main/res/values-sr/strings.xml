@@ -3124,9 +3124,6 @@
     <string name="script_builder_recording_unnamed">Притисци на ставке без ID-а или ознаке нису снимљени.</string>
     <string name="hide_screen_turned_off_after_stop">„Сакриј екран“ је искључено. Access Tech Screen Reader је искључен одмах након што је екран сакривен.</string>
     <string name="title_pref_window_names_on_app_change">Називи прозора само при промени апликације</string>
-    <string name="directory_rights_message">Отпремајте само садржај који имате право да дистрибуирате: садржај који сте направили или за чије дељење имате дозволу. Ово важи за све у отпремању, на пример за кôд и звукове.</string>
-    <string name="directory_rights_agree">Прихвати и отпреми</string>
-    <string name="directory_version_removed">Верзију <xliff:g id="version" example="1.2">%1$s</xliff:g> је уклонио Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Унос Брајевом азбуком</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Притисци Брајевих тастера</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Брајеви тастери</string>
@@ -3157,73 +3154,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Речник је преузет</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Преузимање речника није успело</string>
     <string name="sandfly_keyboard_dictionary_deleted">Речник је избрисан</string>
-    <string name="directory_reviews">Рецензије</string>
-    <string name="directory_reviews_of">Рецензије за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Рецензија</string>
-    <string name="directory_review_of">Рецензија за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Нема рецензија</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">измењено <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Уклонио Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Разлог: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Ваша рецензија</string>
-    <string name="directory_review_write">Напиши рецензију</string>
-    <string name="directory_review_write_title">Рецензија за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Измени рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Оцена</string>
-    <string name="directory_review_text">Текст рецензије</string>
-    <string name="directory_review_report_title">Пријави рецензију корисника <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Пријави одговор корисника <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Желите ли да избришете рецензију и њене раније верзије?</string>
-    <string name="directory_response_delete_message">Желите ли да избришете одговор и његове раније верзије?</string>
-    <string name="directory_response_from">Одговор од <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Одговор</string>
-    <string name="directory_response_by">Одговор од <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Одговори</string>
-    <string name="directory_review_revisions">Верзије рецензије</string>
-    <string name="directory_response_revisions">Верзије одговора</string>
-    <string name="directory_review_edited_by_sandfly">изменио Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Измени рецензију</string>
-    <string name="directory_review_delete">Избриши рецензију</string>
-    <string name="directory_response_edit">Измени одговор</string>
-    <string name="directory_response_delete">Избриши одговор</string>
-    <string name="directory_response_title">Одговор кориснику <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Обавештења о рецензијама</string>
-    <string name="directory_no_notifications">Нема обавештења</string>
-    <string name="directory_notification_unread">Непрочитано</string>
-    <string name="directory_notification_review_new">Нова рецензија за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Рецензија за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> је измењена</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader је избрисао вашу рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader је вратио вашу рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader је изменио вашу рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader је избрисао ранију верзију ваше рецензије за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Одговор на вашу рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Одговор на вашу рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> је измењен</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader је избрисао ваш одговор на рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader је вратио ваш одговор на рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader је изменио ваш одговор на рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader је избрисао ранију верзију вашег одговора на рецензију за <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Не можете да пишете рецензије за своја отпремања.</string>
-    <string name="directory_review_error_owner">Само онај ко је отпремио може да одговори.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader је ово уклонио. Не може да се мења.</string>
-    <string name="directory_review_error_text">Највише 2000 знакова.</string>
-    <string name="directory_review_error_revisions">Измењено превише пута.</string>
-    <string name="directory_review_error_not_found">Није пронађено. Можда је избрисано.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> звездица</item>
-        <item quantity="few"><xliff:g id="count" example="4">%1$d</xliff:g> звездице</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> звездица</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Оцена <xliff:g id="rating" example="4.5">%1$s</xliff:g> од 5, <xliff:g id="count" example="1">%2$d</xliff:g> рецензија</item>
-        <item quantity="few">Оцена <xliff:g id="rating" example="4.5">%1$s</xliff:g> од 5, <xliff:g id="count" example="12">%2$d</xliff:g> рецензије</item>
-        <item quantity="other">Оцена <xliff:g id="rating" example="4.5">%1$s</xliff:g> од 5, <xliff:g id="count" example="12">%2$d</xliff:g> рецензија</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ново обавештење о рецензијама</item>
-        <item quantity="few"><xliff:g id="count" example="6">%1$d</xliff:g> нова обавештења о рецензијама</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> нових обавештења о рецензијама</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (руски)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, потребан је преузети модел</string>
     <string name="title_pref_gigaam_models">GigaAM модели (руски)</string>
@@ -3249,82 +3179,9 @@
     <string name="list_gestures_profile_title">Покрети: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Нема покрета</string>
     <string name="list_app_gestures_none">Нема покрета у овој апликацији</string>
-    <string name="directory_kind_macro">Макро</string>
-    <string name="directory_kind_gesture_profile">Профил покрета</string>
-    <string name="directory_kind_keymap">Распоред тастера</string>
-    <string name="directory_kind_app">Покрети и тастерске пречице у апликацији</string>
-    <string name="directory_upload_title">Отпреми <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Опис</string>
-    <string name="directory_uploaded_item">Отпремљено: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, верзија <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Исто као верзија у каталогу.</string>
-    <string name="directory_replaces">Замењује на овом телефону: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Замени</string>
-    <string name="directory_updates_category">Ажурирања</string>
-    <string name="directory_version">Верзија <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Верзија <xliff:g id="version" example="2">%1$s</xliff:g>, инсталирано</string>
-    <string name="directory_update_available">Доступна је верзија <xliff:g id="version" example="3">%1$s</xliff:g>, инсталирана је верзија <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Овај Access Tech Screen Reader налог је блокиран.</string>
-    <string name="account_title">Access Tech Screen Reader налог</string>
-    <string name="account_not_signed_in">Нисте пријављени</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Пријава на Access Tech Screen Reader налог</string>
-    <string name="account_sign_in_message">При свакој пријави на ову адресу се шаље кôд. Адреса се не приказује другима.</string>
-    <string name="account_email">Имејл адреса</string>
-    <string name="account_code">Кôд</string>
-    <string name="account_code_message">Унесите кôд послат на <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Име приказано уз отпремања</string>
-    <string name="account_name_message">Од 2 до 40 знакова.</string>
-    <string name="account_sign_out">Одјави ме</string>
-    <string name="account_failed">Није успело: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Превише захтева. Пробајте поново касније.</string>
-    <string name="account_error_email">Имејл адреса није важећа.</string>
-    <string name="account_error_code">Погрешан или истекао кôд.</string>
-    <string name="account_error_name">Име мора да има од 2 до 40 знакова.</string>
-    <string name="account_error_unavailable">Имејлови за пријаву тренутно не могу да се пошаљу. Пробајте поново касније.</string>
-    <string name="account_error_token">Одјављени сте. Пријавите се поново.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader каталог</string>
-    <string name="script_from_directory">Из Access Tech Screen Reader каталога.</string>
-    <string name="directory_upload">Отпреми у Access Tech Screen Reader каталог</string>
-    <string name="directory_uploading">Отпремање</string>
-    <string name="directory_uploaded">Отпремљено: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Инсталиране копије се аутоматски ажурирају на ову верзију тек када је Access Tech Screen Reader потпише.</string>
-    <string name="directory_theme_needs_version">За отпремање у Access Tech Screen Reader каталог потребна је верзија.</string>
     <string name="sound_theme_version">Верзија</string>
     <string name="sound_theme_set_version">Подеси верзију</string>
     <string name="sound_theme_version_value">Верзија <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Овај налог не може да отпрема у Access Tech Screen Reader каталог.</string>
-    <string name="directory_error_taken">Други налог је отпремио скрипту са овим ID-ом или тему са овим називом.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader је уклонио ову ставку из каталога.</string>
-    <string name="directory_error_version">Верзија мора да буде виша од <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Исто као <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> у каталогу.</string>
-    <string name="directory_error_large">Датотека је превелика.</string>
-    <string name="directory_error_invalid">Не може да се отпреми: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Претрага</string>
-    <string name="directory_empty">Још ништа није отпремљено</string>
-    <string name="directory_none_found">Ништа није пронађено</string>
-    <string name="directory_more">Прикажи још</string>
-    <string name="directory_uploads_category">Отпремања</string>
-    <string name="directory_your_uploads">Ваша отпремања</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Отпремио/ла: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Инсталирај</string>
-    <string name="directory_report">Пријави</string>
-    <string name="directory_report_title">Пријави <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Шаље се програмеру апликације Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Разлог</string>
-    <string name="directory_reported">Пријава је послата</string>
-    <string name="directory_no_uploads">Нема отпремања</string>
-    <string name="directory_kind_script">Скрипта</string>
-    <string name="directory_kind_theme">Звучна тема</string>
-    <string name="directory_removed_by_sandfly">Уклонио Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> преузимање</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> преузимања</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> преузимања</item>
-    </plurals>
-    <string name="directory_delete_title">Желите ли да избришете <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Уклања се из Access Tech Screen Reader каталога. Инсталиране копије остају.</string>
-    <string name="directory_delete">Избриши</string>
     <string name="sound_themes_updates_category">Ажурирања</string>
     <string name="sound_themes_auto_update">Аутоматски ажурирај звучне теме</string>
     <plurals name="sound_themes_updated">

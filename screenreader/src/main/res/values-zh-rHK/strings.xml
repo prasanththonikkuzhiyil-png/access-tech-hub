@@ -3097,9 +3097,6 @@
     <string name="script_builder_recording_unnamed">未錄製按下沒有 ID 或標籤的項目的操作。</string>
     <string name="hide_screen_turned_off_after_stop">「隱藏螢幕」已關閉。螢幕隱藏後，Access Tech Screen Reader 隨即被關閉。</string>
     <string name="title_pref_window_names_on_app_change">僅在應用程式變更時朗讀視窗名稱</string>
-    <string name="directory_rights_message">請只上傳你有權發佈的內容：你製作的內容，或你已獲准分享的內容。這適用於上傳中的所有內容，例如程式碼和音效。</string>
-    <string name="directory_rights_agree">同意並上傳</string>
-    <string name="directory_version_removed">Access Tech Screen Reader 已移除版本 <xliff:g id="version" example="1.2">%1$s</xliff:g>：<xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">點字輸入</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">點字按鍵方式</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">點字按鍵</string>
@@ -3130,67 +3127,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">字典已下載</string>
     <string name="sandfly_keyboard_dictionary_download_failed">字典下載失敗</string>
     <string name="sandfly_keyboard_dictionary_deleted">字典已刪除</string>
-    <string name="directory_reviews">評論</string>
-    <string name="directory_reviews_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論</string>
-    <string name="directory_review">評論</string>
-    <string name="directory_review_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論</string>
-    <string name="directory_no_reviews">沒有評論</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>，<xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">編輯於 <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">已被 Access Tech Screen Reader 移除：<xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">原因：<xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">你的評論</string>
-    <string name="directory_review_write">撰寫評論</string>
-    <string name="directory_review_write_title">評論<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">編輯對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論</string>
-    <string name="directory_review_rating">評分</string>
-    <string name="directory_review_text">評論內容</string>
-    <string name="directory_review_report_title">舉報 <xliff:g id="name" example="Alex">%1$s</xliff:g> 的評論</string>
-    <string name="directory_response_report_title">舉報 <xliff:g id="name" example="Alex">%1$s</xliff:g> 的回覆</string>
-    <string name="directory_review_delete_message">要刪除你的評論及其先前版本嗎？</string>
-    <string name="directory_response_delete_message">要刪除你的回覆及其先前版本嗎？</string>
-    <string name="directory_response_from"><xliff:g id="name" example="Alex">%1$s</xliff:g> 的回覆：<xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">回覆</string>
-    <string name="directory_response_by"><xliff:g id="name" example="Alex">%1$s</xliff:g> 的回覆</string>
-    <string name="directory_respond">回覆</string>
-    <string name="directory_review_revisions">評論修訂記錄</string>
-    <string name="directory_response_revisions">回覆修訂記錄</string>
-    <string name="directory_review_edited_by_sandfly">已由 Access Tech Screen Reader 編輯</string>
-    <string name="directory_review_edit">編輯評論</string>
-    <string name="directory_review_delete">刪除評論</string>
-    <string name="directory_response_edit">編輯回覆</string>
-    <string name="directory_response_delete">刪除回覆</string>
-    <string name="directory_response_title">回覆 <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">評論通知</string>
-    <string name="directory_no_notifications">沒有通知</string>
-    <string name="directory_notification_unread">未讀</string>
-    <string name="directory_notification_review_new"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>有新評論</string>
-    <string name="directory_notification_review_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論已編輯</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader 刪除了你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論</string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader 還原了你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論</string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader 編輯了你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論</string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader 刪除了你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論的一個先前版本</string>
-    <string name="directory_notification_response_new">你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論有新回覆</string>
-    <string name="directory_notification_response_edited">你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的評論的回覆已編輯</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader 刪除了你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的一則評論的回覆</string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader 還原了你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的一則評論的回覆</string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader 編輯了你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的一則評論的回覆</string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader 刪除了你對<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>的一則評論的回覆的一個先前版本</string>
-    <string name="directory_review_error_own">無法評論自己上傳的內容。</string>
-    <string name="directory_review_error_owner">只有上傳者可以回覆。</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader 已移除這項內容，無法變更。</string>
-    <string name="directory_review_error_text">最多 2000 個字元。</string>
-    <string name="directory_review_error_revisions">編輯次數過多。</string>
-    <string name="directory_review_error_not_found">找不到，可能已被刪除。</string>
-    <plurals name="directory_stars">
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> 顆星</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="other">評分 <xliff:g id="rating" example="4.5">%1$s</xliff:g>/5，<xliff:g id="count" example="12">%2$d</xliff:g> 則評論</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> 則新評論通知</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (俄文)</string>
     <string name="dictation_gigaam_needs_model">GigaAM，需要下載模型</string>
     <string name="title_pref_gigaam_models">GigaAM 模型 (俄文)</string>
@@ -3216,80 +3152,9 @@
     <string name="list_gestures_profile_title">手勢：<xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">沒有手勢</string>
     <string name="list_app_gestures_none">這個應用程式中沒有手勢</string>
-    <string name="directory_kind_macro">巨集</string>
-    <string name="directory_kind_gesture_profile">手勢設定檔</string>
-    <string name="directory_kind_keymap">按鍵配置</string>
-    <string name="directory_kind_app">應用程式中的手勢和鍵盤快速鍵</string>
-    <string name="directory_upload_title">上傳<xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">描述</string>
-    <string name="directory_uploaded_item">已上傳<xliff:g id="name" example="WhatsApp">%1$s</xliff:g>，版本 <xliff:g id="version" example="2">%2$s</xliff:g>。</string>
-    <string name="directory_error_unchanged">與目錄中的版本相同。</string>
-    <string name="directory_replaces">將取代這支手機上的：<xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">取代</string>
-    <string name="directory_updates_category">更新</string>
-    <string name="directory_version">版本 <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">版本 <xliff:g id="version" example="2">%1$s</xliff:g>，已安裝</string>
-    <string name="directory_update_available">版本 <xliff:g id="version" example="3">%1$s</xliff:g> 可供使用，已安裝版本 <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">這個 Access Tech Screen Reader 帳戶已被停權。</string>
-    <string name="account_title">Access Tech Screen Reader 帳戶</string>
-    <string name="account_not_signed_in">未登入</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>，<xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">登入 Access Tech Screen Reader 帳戶</string>
-    <string name="account_sign_in_message">每次登入時都會傳送驗證碼至這個地址。這個地址不會向他人顯示。</string>
-    <string name="account_email">電子郵件地址</string>
-    <string name="account_code">驗證碼</string>
-    <string name="account_code_message">請輸入傳送至 <xliff:g id="email" example="name@example.com">%1$s</xliff:g> 的驗證碼。</string>
-    <string name="account_name">上傳內容中顯示的名稱</string>
-    <string name="account_name_message">2 到 40 個字元。</string>
-    <string name="account_sign_out">登出</string>
-    <string name="account_failed">失敗：<xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">要求過多。請稍後再試。</string>
-    <string name="account_error_email">電子郵件地址無效。</string>
-    <string name="account_error_code">驗證碼錯誤或已過期。</string>
-    <string name="account_error_name">名稱必須為 2 到 40 個字元。</string>
-    <string name="account_error_unavailable">目前無法傳送登入電子郵件。請稍後再試。</string>
-    <string name="account_error_token">已登出。請重新登入。</string>
-    <string name="sandfly_directory">Access Tech Screen Reader 目錄</string>
-    <string name="script_from_directory">來自 Access Tech Screen Reader 目錄。</string>
-    <string name="directory_upload">上傳至 Access Tech Screen Reader 目錄</string>
-    <string name="directory_uploading">正在上傳</string>
-    <string name="directory_uploaded">已上傳<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>。</string>
-    <string name="directory_uploaded_script">Access Tech Screen Reader 簽署後，已安裝的副本才會自動更新至這個版本。</string>
-    <string name="directory_theme_needs_version">上傳至 Access Tech Screen Reader 目錄需要版本號碼。</string>
     <string name="sound_theme_version">版本</string>
     <string name="sound_theme_set_version">設定版本</string>
     <string name="sound_theme_version_value">版本 <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">這個帳戶無法上傳至 Access Tech Screen Reader 目錄。</string>
-    <string name="directory_error_taken">另一個帳戶已上傳具有這個 ID 的腳本或具有這個名稱的主題。</string>
-    <string name="directory_error_removed">Access Tech Screen Reader 已從目錄中移除這個項目。</string>
-    <string name="directory_error_version">版本必須高於 <xliff:g id="version" example="1.2">%1$s</xliff:g>。</string>
-    <string name="directory_error_duplicate">與目錄中的<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>相同。</string>
-    <string name="directory_error_large">檔案過大。</string>
-    <string name="directory_error_invalid">無法上傳：<xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">搜尋</string>
-    <string name="directory_empty">尚未上傳任何內容</string>
-    <string name="directory_none_found">找不到任何內容</string>
-    <string name="directory_more">顯示更多</string>
-    <string name="directory_uploads_category">上傳</string>
-    <string name="directory_your_uploads">你的上傳內容</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">上傳者：<xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">安裝</string>
-    <string name="directory_report">舉報</string>
-    <string name="directory_report_title">舉報<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">將傳送給 Access Tech Screen Reader 的開發人員。</string>
-    <string name="directory_report_reason">原因</string>
-    <string name="directory_reported">已送出舉報</string>
-    <string name="directory_no_uploads">沒有上傳內容</string>
-    <string name="directory_kind_script">腳本</string>
-    <string name="directory_kind_theme">聲音主題</string>
-    <string name="directory_removed_by_sandfly">已被 Access Tech Screen Reader 移除</string>
-    <plurals name="directory_downloads">
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> 次下載</item>
-    </plurals>
-    <string name="directory_delete_title">要刪除<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>嗎？</string>
-    <string name="directory_delete_message">它將從 Access Tech Screen Reader 目錄中移除。已安裝的副本會保留。</string>
-    <string name="directory_delete">刪除</string>
     <string name="sound_themes_updates_category">更新</string>
     <string name="sound_themes_auto_update">自動更新聲音主題</string>
     <plurals name="sound_themes_updated">

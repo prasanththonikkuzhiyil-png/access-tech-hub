@@ -3124,9 +3124,6 @@
     <string name="script_builder_recording_unnamed">לחיצות על פריטים ללא מזהה או תווית לא הוקלטו.</string>
     <string name="hide_screen_turned_off_after_stop">״הסתרת המסך״ מושבתת. Access Tech Screen Reader הושבת מיד אחרי שהמסך הוסתר.</string>
     <string name="title_pref_window_names_on_app_change">שמות חלונות רק כשהאפליקציה משתנה</string>
-    <string name="directory_rights_message">יש להעלות רק תוכן שיש לך זכות להפיץ: תוכן שיצרת או שיש לך הרשאה לשתף. הדבר חל על כל מה שבהעלאה, כמו קוד וצלילים.</string>
-    <string name="directory_rights_agree">הסכמה והעלאה</string>
-    <string name="directory_version_removed">גרסה <xliff:g id="version" example="1.2">%1$s</xliff:g> הוסרה על ידי Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">קלט ברייל</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">לחיצות על מקשי ברייל</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">מקשי ברייל</string>
@@ -3157,73 +3154,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">המילון הורד</string>
     <string name="sandfly_keyboard_dictionary_download_failed">הורדת המילון נכשלה</string>
     <string name="sandfly_keyboard_dictionary_deleted">המילון נמחק</string>
-    <string name="directory_reviews">ביקורות</string>
-    <string name="directory_reviews_of">ביקורות על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">ביקורת</string>
-    <string name="directory_review_of">ביקורת על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">אין ביקורות</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">נערך ב-<xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">הוסר על ידי Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">סיבה: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">הביקורת שלך</string>
-    <string name="directory_review_write">כתיבת ביקורת</string>
-    <string name="directory_review_write_title">ביקורת על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">עריכת הביקורת על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">דירוג</string>
-    <string name="directory_review_text">טקסט הביקורת</string>
-    <string name="directory_review_report_title">דיווח על ביקורת של <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">דיווח על תגובה של <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">למחוק את הביקורת שלך ואת הגרסאות הקודמות שלה?</string>
-    <string name="directory_response_delete_message">למחוק את התגובה שלך ואת הגרסאות הקודמות שלה?</string>
-    <string name="directory_response_from">תגובה מאת <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">תגובה</string>
-    <string name="directory_response_by">תגובה מאת <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">הגבה</string>
-    <string name="directory_review_revisions">גרסאות הביקורת</string>
-    <string name="directory_response_revisions">גרסאות התגובה</string>
-    <string name="directory_review_edited_by_sandfly">נערך על ידי Access Tech Screen Reader</string>
-    <string name="directory_review_edit">עריכת הביקורת</string>
-    <string name="directory_review_delete">מחיקת הביקורת</string>
-    <string name="directory_response_edit">עריכת התגובה</string>
-    <string name="directory_response_delete">מחיקת התגובה</string>
-    <string name="directory_response_title">תגובה ל<xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">התראות על ביקורות</string>
-    <string name="directory_no_notifications">אין התראות</string>
-    <string name="directory_notification_unread">לא נקראה</string>
-    <string name="directory_notification_review_new">ביקורת חדשה על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">הביקורת על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> נערכה</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader מחק את הביקורת שלך על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader שחזר את הביקורת שלך על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader ערך את הביקורת שלך על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader מחק גרסה קודמת של הביקורת שלך על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">תגובה לביקורת שלך על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">התגובה לביקורת שלך על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> נערכה</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader מחק את התגובה שלך לביקורת על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader שחזר את התגובה שלך לביקורת על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader ערך את התגובה שלך לביקורת על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader מחק גרסה קודמת של התגובה שלך לביקורת על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">אי אפשר לכתוב ביקורת על ההעלאות שלך.</string>
-    <string name="directory_review_error_owner">רק מי שהעלה את הפריט יכול להגיב.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader הסיר את התוכן הזה. אי אפשר לשנות אותו.</string>
-    <string name="directory_review_error_text">עד 2000 תווים.</string>
-    <string name="directory_review_error_revisions">נערך יותר מדי פעמים.</string>
-    <string name="directory_review_error_not_found">לא נמצא. ייתכן שנמחק.</string>
-    <plurals name="directory_stars">
-        <item quantity="one">כוכב <xliff:g id="count" example="1">%1$d</xliff:g></item>
-        <item quantity="two"><xliff:g id="count" example="4">%1$d</xliff:g> כוכבים</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> כוכבים</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">דירוג <xliff:g id="rating" example="4.5">%1$s</xliff:g> מתוך 5, ביקורת <xliff:g id="count" example="1">%2$d</xliff:g></item>
-        <item quantity="two">דירוג <xliff:g id="rating" example="4.5">%1$s</xliff:g> מתוך 5, <xliff:g id="count" example="12">%2$d</xliff:g> ביקורות</item>
-        <item quantity="other">דירוג <xliff:g id="rating" example="4.5">%1$s</xliff:g> מתוך 5, <xliff:g id="count" example="12">%2$d</xliff:g> ביקורות</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one">התראה חדשה <xliff:g id="count" example="1">%1$d</xliff:g> על ביקורת</item>
-        <item quantity="two"><xliff:g id="count" example="6">%1$d</xliff:g> התראות חדשות על ביקורות</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> התראות חדשות על ביקורות</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (רוסית)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, נדרש מודל שהורד</string>
     <string name="title_pref_gigaam_models">מודלים של GigaAM (רוסית)</string>
@@ -3249,82 +3179,9 @@
     <string name="list_gestures_profile_title">תנועות: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">אין תנועות</string>
     <string name="list_app_gestures_none">אין תנועות באפליקציה הזו</string>
-    <string name="directory_kind_macro">מאקרו</string>
-    <string name="directory_kind_gesture_profile">פרופיל תנועות</string>
-    <string name="directory_kind_keymap">מפת מקשים</string>
-    <string name="directory_kind_app">תנועות ומקשי קיצור באפליקציה</string>
-    <string name="directory_upload_title">העלאת <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">תיאור</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> הועלה, גרסה <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">זהה לגרסה שבספרייה.</string>
-    <string name="directory_replaces">מחליף בטלפון הזה: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">החלפה</string>
-    <string name="directory_updates_category">עדכונים</string>
-    <string name="directory_version">גרסה <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">גרסה <xliff:g id="version" example="2">%1$s</xliff:g>, מותקנת</string>
-    <string name="directory_update_available">גרסה <xliff:g id="version" example="3">%1$s</xliff:g> זמינה, גרסה <xliff:g id="installed" example="2">%2$s</xliff:g> מותקנת</string>
-    <string name="account_error_banned">חשבון Access Tech Screen Reader הזה חסום.</string>
-    <string name="account_title">חשבון Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">לא מחובר</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">כניסה לחשבון Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">קוד נשלח לכתובת הזו בכל כניסה. הכתובת לא מוצגת לאחרים.</string>
-    <string name="account_email">כתובת אימייל</string>
-    <string name="account_code">קוד</string>
-    <string name="account_code_message">יש להזין את הקוד שנשלח אל <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">השם שמוצג בהעלאות</string>
-    <string name="account_name_message">2 עד 40 תווים.</string>
-    <string name="account_sign_out">יציאה</string>
-    <string name="account_failed">נכשל: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">יותר מדי בקשות. יש לנסות שוב מאוחר יותר.</string>
-    <string name="account_error_email">כתובת האימייל לא תקינה.</string>
-    <string name="account_error_code">הקוד שגוי או שתוקפו פג.</string>
-    <string name="account_error_name">השם חייב להכיל 2 עד 40 תווים.</string>
-    <string name="account_error_unavailable">לא ניתן לשלוח כרגע אימיילים לכניסה. יש לנסות שוב מאוחר יותר.</string>
-    <string name="account_error_token">בוצעה יציאה מהחשבון. יש להיכנס שוב.</string>
-    <string name="sandfly_directory">ספריית Access Tech Screen Reader</string>
-    <string name="script_from_directory">מספריית Access Tech Screen Reader.</string>
-    <string name="directory_upload">העלאה לספריית Access Tech Screen Reader</string>
-    <string name="directory_uploading">בהעלאה</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> הועלה.</string>
-    <string name="directory_uploaded_script">עותקים מותקנים מתעדכנים לגרסה הזו באופן אוטומטי רק אחרי ש-Access Tech Screen Reader חותם עליה.</string>
-    <string name="directory_theme_needs_version">העלאות לספריית Access Tech Screen Reader צריכות מספר גרסה.</string>
     <string name="sound_theme_version">גרסה</string>
     <string name="sound_theme_set_version">הגדרת גרסה</string>
     <string name="sound_theme_version_value">גרסה <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">החשבון הזה לא יכול להעלות לספריית Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">חשבון אחר העלה סקריפט עם המזהה הזה או ערכת נושא עם השם הזה.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader הסיר את הפריט הזה מהספרייה.</string>
-    <string name="directory_error_version">הגרסה חייבת להיות גבוהה מ-<xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">זהה ל-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> שבספרייה.</string>
-    <string name="directory_error_large">הקובץ גדול מדי.</string>
-    <string name="directory_error_invalid">לא ניתן להעלות: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">חיפוש</string>
-    <string name="directory_empty">עדיין לא הועלה דבר</string>
-    <string name="directory_none_found">לא נמצאו תוצאות</string>
-    <string name="directory_more">הצגת עוד</string>
-    <string name="directory_uploads_category">העלאות</string>
-    <string name="directory_your_uploads">ההעלאות שלך</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">הועלה על ידי <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">התקנה</string>
-    <string name="directory_report">דיווח</string>
-    <string name="directory_report_title">דיווח על <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">נשלח למפתח של Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">סיבה</string>
-    <string name="directory_reported">הדיווח נשלח</string>
-    <string name="directory_no_uploads">אין העלאות</string>
-    <string name="directory_kind_script">סקריפט</string>
-    <string name="directory_kind_theme">ערכת נושא של צלילים</string>
-    <string name="directory_removed_by_sandfly">הוסר על ידי Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one">הורדה <xliff:g id="count" example="1">%1$d</xliff:g></item>
-        <item quantity="two"><xliff:g id="count" example="2">%1$d</xliff:g> הורדות</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> הורדות</item>
-    </plurals>
-    <string name="directory_delete_title">למחוק את <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">הפריט יוסר מספריית Access Tech Screen Reader. עותקים מותקנים יישארו.</string>
-    <string name="directory_delete">מחיקה</string>
     <string name="sound_themes_updates_category">עדכונים</string>
     <string name="sound_themes_auto_update">עדכון אוטומטי של ערכות נושא של צלילים</string>
     <plurals name="sound_themes_updated">

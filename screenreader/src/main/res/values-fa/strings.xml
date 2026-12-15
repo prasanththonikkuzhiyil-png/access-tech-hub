@@ -3305,9 +3305,6 @@
     <string name="script_builder_recording_unnamed">فشارها روی مواردی که شناسه یا برچسب ندارند ضبط نشد.</string>
     <string name="hide_screen_turned_off_after_stop">‏«پنهان کردن صفحه‌نمایش» خاموش است. Access Tech Screen Reader بلافاصله پس از پنهان شدن صفحه‌نمایش خاموش شد.</string>
     <string name="title_pref_window_names_on_app_change">نام پنجره‌ها فقط هنگام تغییر برنامه</string>
-    <string name="directory_rights_message">فقط محتوایی را بارگذاری کنید که حق توزیع آن را دارید: محتوایی که خودتان ساخته‌اید یا اجازه هم‌رسانی آن را دارید. این شرط برای همه بخش‌های بارگذاری، مانند کد و صداها، اعمال می‌شود.</string>
-    <string name="directory_rights_agree">موافقت و بارگذاری</string>
-    <string name="directory_version_removed">‏نسخه <xliff:g id="version" example="1.2">%1$s</xliff:g> توسط Access Tech Screen Reader حذف شد: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <plurals name="place_markers_deleted">
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> نشانگر حذف شد</item>
         <item quantity="other"><xliff:g id="count" example="3">%1$d</xliff:g> نشانگر حذف شد</item>

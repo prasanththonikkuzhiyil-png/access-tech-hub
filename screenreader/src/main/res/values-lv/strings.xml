@@ -3107,9 +3107,6 @@
     <string name="script_builder_recording_unnamed">Nospiešanas uz vienumiem bez ID vai iezīmes netika ierakstītas.</string>
     <string name="hide_screen_turned_off_after_stop">Ekrāna paslēpšana ir izslēgta. Access Tech Screen Reader tika izslēgta uzreiz pēc ekrāna paslēpšanas.</string>
     <string name="title_pref_window_names_on_app_change">Logu nosaukumi tikai tad, kad mainās lietotne</string>
-    <string name="directory_rights_message">Augšupielādējiet tikai saturu, kuru jums ir tiesības izplatīt: saturu, ko izveidojāt pats, vai saturu, kuru jums ir atļauts kopīgot. Tas attiecas uz visu augšupielādēto, piemēram, kodu un skaņām.</string>
-    <string name="directory_rights_agree">Piekrist un augšupielādēt</string>
-    <string name="directory_version_removed">Access Tech Screen Reader noņēma versiju <xliff:g id="version" example="1.2">%1$s</xliff:g>: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Braila raksta ievade</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Braila taustiņu nospiešana</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Braila taustiņi</string>
@@ -3140,73 +3137,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Vārdnīca lejupielādēta</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Vārdnīcas lejupielāde neizdevās</string>
     <string name="sandfly_keyboard_dictionary_deleted">Vārdnīca izdzēsta</string>
-    <string name="directory_reviews">Atsauksmes</string>
-    <string name="directory_reviews_of">Atsauksmes par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Atsauksme</string>
-    <string name="directory_review_of">Atsauksme par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Nav atsauksmju</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">rediģēts <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader noņēma: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Iemesls: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Jūsu atsauksme</string>
-    <string name="directory_review_write">Rakstīt atsauksmi</string>
-    <string name="directory_review_write_title">Atsauksme par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Rediģēt atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Vērtējums</string>
-    <string name="directory_review_text">Atsauksmes teksts</string>
-    <string name="directory_review_report_title">Ziņot par lietotāja <xliff:g id="name" example="Alex">%1$s</xliff:g> atsauksmi</string>
-    <string name="directory_response_report_title">Ziņot par lietotāja <xliff:g id="name" example="Alex">%1$s</xliff:g> atbildi</string>
-    <string name="directory_review_delete_message">Vai dzēst jūsu atsauksmi un tās iepriekšējās versijas?</string>
-    <string name="directory_response_delete_message">Vai dzēst jūsu atbildi un tās iepriekšējās versijas?</string>
-    <string name="directory_response_from">Atbilde no <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Atbilde</string>
-    <string name="directory_response_by">Atbilde no <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Atbildēt</string>
-    <string name="directory_review_revisions">Atsauksmes versijas</string>
-    <string name="directory_response_revisions">Atbildes versijas</string>
-    <string name="directory_review_edited_by_sandfly">rediģēja Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Rediģēt atsauksmi</string>
-    <string name="directory_review_delete">Dzēst atsauksmi</string>
-    <string name="directory_response_edit">Rediģēt atbildi</string>
-    <string name="directory_response_delete">Dzēst atbildi</string>
-    <string name="directory_response_title">Atbilde lietotājam <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Paziņojumi par atsauksmēm</string>
-    <string name="directory_no_notifications">Nav paziņojumu</string>
-    <string name="directory_notification_unread">Nelasīts</string>
-    <string name="directory_notification_review_new">Jauna atsauksme par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Atsauksme par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> rediģēta</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader izdzēsa jūsu atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader atjaunoja jūsu atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader rediģēja jūsu atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader izdzēsa iepriekšējo versiju jūsu atsauksmei par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Atbilde uz jūsu atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Atbilde uz jūsu atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> rediģēta</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader izdzēsa jūsu atbildi uz atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader atjaunoja jūsu atbildi uz atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader rediģēja jūsu atbildi uz atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader izdzēsa iepriekšējo versiju jūsu atbildei uz atsauksmi par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Savus augšupielādētos vienumus nevar novērtēt.</string>
-    <string name="directory_review_error_owner">Atbildēt var tikai augšupielādētājs.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader to noņēma. To nevar mainīt.</string>
-    <string name="directory_review_error_text">Ne vairāk kā 2000 rakstzīmes.</string>
-    <string name="directory_review_error_revisions">Rediģēts pārāk daudz reižu.</string>
-    <string name="directory_review_error_not_found">Nav atrasts. Iespējams, tas ir izdzēsts.</string>
-    <plurals name="directory_stars">
-        <item quantity="zero"><xliff:g id="count" example="4">%1$d</xliff:g> zvaigznes</item>
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> zvaigzne</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> zvaigznes</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="zero">Vērtējums: <xliff:g id="rating" example="4.5">%1$s</xliff:g> no 5, <xliff:g id="count" example="12">%2$d</xliff:g> atsauksmes</item>
-        <item quantity="one">Vērtējums: <xliff:g id="rating" example="4.5">%1$s</xliff:g> no 5, <xliff:g id="count" example="1">%2$d</xliff:g> atsauksme</item>
-        <item quantity="other">Vērtējums: <xliff:g id="rating" example="4.5">%1$s</xliff:g> no 5, <xliff:g id="count" example="12">%2$d</xliff:g> atsauksmes</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="zero"><xliff:g id="count" example="6">%1$d</xliff:g> jauni paziņojumi par atsauksmēm</item>
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> jauns paziņojums par atsauksmēm</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> jauni paziņojumi par atsauksmēm</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (krievu valoda)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, nepieciešams lejupielādēts modelis</string>
     <string name="title_pref_gigaam_models">GigaAM modeļi (krievu valoda)</string>
@@ -3232,82 +3162,9 @@
     <string name="list_gestures_profile_title">Žesti: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Nav žestu</string>
     <string name="list_app_gestures_none">Šajā lietotnē nav žestu</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Žestu profils</string>
-    <string name="directory_kind_keymap">Taustiņu piesaiste</string>
-    <string name="directory_kind_app">Lietotnes žesti un īsinājumtaustiņi</string>
-    <string name="directory_upload_title">Augšupielādēt <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Apraksts</string>
-    <string name="directory_uploaded_item">Augšupielādēts: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, versija <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Tāda pati kā katalogā esošā versija.</string>
-    <string name="directory_replaces">Aizstāj šajā tālrunī: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Aizstāt</string>
-    <string name="directory_updates_category">Atjauninājumi</string>
-    <string name="directory_version">Versija <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Versija <xliff:g id="version" example="2">%1$s</xliff:g>, instalēta</string>
-    <string name="directory_update_available">Pieejama versija <xliff:g id="version" example="3">%1$s</xliff:g>, instalēta versija <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Šis Access Tech Screen Reader konts ir bloķēts.</string>
-    <string name="account_title">Access Tech Screen Reader konts</string>
-    <string name="account_not_signed_in">Nav pierakstīts</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Pierakstīties Access Tech Screen Reader kontā</string>
-    <string name="account_sign_in_message">Uz šo adresi tiek nosūtīts kods katru reizi, kad pierakstāties. Adrese citiem netiek rādīta.</string>
-    <string name="account_email">E-pasta adrese</string>
-    <string name="account_code">Kods</string>
-    <string name="account_code_message">Ievadiet kodu, kas nosūtīts uz <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Pie augšupielādēm rādītais vārds</string>
-    <string name="account_name_message">No 2 līdz 40 rakstzīmēm.</string>
-    <string name="account_sign_out">Izrakstīties</string>
-    <string name="account_failed">Neizdevās: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Pārāk daudz pieprasījumu. Vēlāk mēģiniet vēlreiz.</string>
-    <string name="account_error_email">Nederīga e-pasta adrese.</string>
-    <string name="account_error_code">Nepareizs kods vai koda derīgums beidzies.</string>
-    <string name="account_error_name">Vārdā jābūt no 2 līdz 40 rakstzīmēm.</string>
-    <string name="account_error_unavailable">Pierakstīšanās e-pasta ziņojumus pašlaik nevar nosūtīt. Vēlāk mēģiniet vēlreiz.</string>
-    <string name="account_error_token">Izrakstīts. Pierakstieties vēlreiz.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader katalogs</string>
-    <string name="script_from_directory">No Access Tech Screen Reader kataloga.</string>
-    <string name="directory_upload">Augšupielādēt Access Tech Screen Reader katalogā</string>
-    <string name="directory_uploading">Notiek augšupielāde</string>
-    <string name="directory_uploaded">Augšupielādēts: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Instalētās kopijas automātiski atjauninās uz šo versiju tikai pēc tam, kad Access Tech Screen Reader to paraksta.</string>
-    <string name="directory_theme_needs_version">Augšupielādēm Access Tech Screen Reader katalogā nepieciešama versija.</string>
     <string name="sound_theme_version">Versija</string>
     <string name="sound_theme_set_version">Iestatīt versiju</string>
     <string name="sound_theme_version_value">Versija <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Šis konts nevar augšupielādēt Access Tech Screen Reader katalogā.</string>
-    <string name="directory_error_taken">Cits konts augšupielādēja skriptu ar šo ID vai motīvu ar šo nosaukumu.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader noņēma šo vienumu no kataloga.</string>
-    <string name="directory_error_version">Versijai jābūt augstākai par <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Tāds pats kā katalogā esošais vienums <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>.</string>
-    <string name="directory_error_large">Fails ir pārāk liels.</string>
-    <string name="directory_error_invalid">Nevar augšupielādēt: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Meklēt</string>
-    <string name="directory_empty">Vēl nekas nav augšupielādēts</string>
-    <string name="directory_none_found">Nekas nav atrasts</string>
-    <string name="directory_more">Rādīt vairāk</string>
-    <string name="directory_uploads_category">Augšupielādes</string>
-    <string name="directory_your_uploads">Jūsu augšupielādes</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Augšupielādēja <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Instalēt</string>
-    <string name="directory_report">Ziņot</string>
-    <string name="directory_report_title">Ziņot par <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Tiek nosūtīts Access Tech Screen Reader izstrādātājam.</string>
-    <string name="directory_report_reason">Iemesls</string>
-    <string name="directory_reported">Ziņojums nosūtīts</string>
-    <string name="directory_no_uploads">Nav augšupielāžu</string>
-    <string name="directory_kind_script">Skripts</string>
-    <string name="directory_kind_theme">Skaņu motīvs</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader noņēma</string>
-    <plurals name="directory_downloads">
-        <item quantity="zero"><xliff:g id="count" example="2">%1$d</xliff:g> lejupielādes</item>
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> lejupielāde</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> lejupielādes</item>
-    </plurals>
-    <string name="directory_delete_title">Vai dzēst <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Vienums tiek noņemts no Access Tech Screen Reader kataloga. Instalētās kopijas paliek.</string>
-    <string name="directory_delete">Dzēst</string>
     <string name="sound_themes_updates_category">Atjauninājumi</string>
     <string name="sound_themes_auto_update">Automātiski atjaunināt skaņu motīvus</string>
     <plurals name="sound_themes_updated">

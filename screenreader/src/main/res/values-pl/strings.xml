@@ -3011,9 +3011,6 @@
     <string name="script_builder_recording_unnamed">Nie nagrano kliknięć elementów bez identyfikatora lub etykiety.</string>
     <string name="hide_screen_turned_off_after_stop">Ukrywanie ekranu wyłączone. Access Tech Screen Reader został wyłączony zaraz po ukryciu ekranu.</string>
     <string name="title_pref_window_names_on_app_change">Nazwy okien tylko przy zmianie aplikacji</string>
-    <string name="directory_rights_message">Publikuj tylko treści, do których rozpowszechniania masz prawo: treści utworzone przez Ciebie lub takie, które możesz udostępniać za zgodą. Dotyczy to wszystkiego w publikacji, np. kodu i dźwięków.</string>
-    <string name="directory_rights_agree">Zgadzam się i publikuję</string>
-    <string name="directory_version_removed">Wersja <xliff:g id="version" example="1.2">%1$s</xliff:g> usunięta przez Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Wprowadzanie brajlem</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Naciśnięcia klawiszy brajlowskich</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Klawisze brajlowskie</string>

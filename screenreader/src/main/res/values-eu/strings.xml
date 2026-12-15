@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">IDrik edo etiketarik gabeko elementuetan egindako sakatzeak ez dira grabatu.</string>
     <string name="hide_screen_turned_off_after_stop">Ezkutatu pantaila desaktibatuta dago. Pantaila ezkutatu eta berehala desaktibatu da Access Tech Screen Reader.</string>
     <string name="title_pref_window_names_on_app_change">Leihoen izenak aplikazioa aldatzean soilik</string>
-    <string name="directory_rights_message">Kargatu banatzeko eskubidea duzun edukia soilik: zuk sortutako edukia edo partekatzeko baimena duzuna. Kargako guztiari aplikatzen zaio, hala nola kodeari eta soinuei.</string>
-    <string name="directory_rights_agree">Onartu eta kargatu</string>
-    <string name="directory_version_removed">Access Tech Screen Reader-k <xliff:g id="version" example="1.2">%1$s</xliff:g> bertsioa kendu du: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Braille-idazketa</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Braille-teklen sakatzeak</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Braille-teklak</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Deskargatu da hiztegia</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Ezin izan da deskargatu hiztegia</string>
     <string name="sandfly_keyboard_dictionary_deleted">Ezabatu da hiztegia</string>
-    <string name="directory_reviews">Iritziak</string>
-    <string name="directory_reviews_of">Iritziak: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Iritzia</string>
-    <string name="directory_review_of">Iritzia: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Ez dago iritzirik</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">editatze-data: <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader-k kendu du: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Arrazoia: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Zure iritzia</string>
-    <string name="directory_review_write">Idatzi iritzi bat</string>
-    <string name="directory_review_write_title">Eman iritzia: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Editatu iritzia: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Balorazioa</string>
-    <string name="directory_review_text">Iritziaren testua</string>
-    <string name="directory_review_report_title">Salatu iritzia (egilea: <xliff:g id="name" example="Alex">%1$s</xliff:g>)</string>
-    <string name="directory_response_report_title">Salatu erantzuna (egilea: <xliff:g id="name" example="Alex">%1$s</xliff:g>)</string>
-    <string name="directory_review_delete_message">Zure iritzia eta haren aurreko bertsioak ezabatu nahi dituzu?</string>
-    <string name="directory_response_delete_message">Zure erantzuna eta haren aurreko bertsioak ezabatu nahi dituzu?</string>
-    <string name="directory_response_from"><xliff:g id="name" example="Alex">%1$s</xliff:g> erabiltzailearen erantzuna: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Erantzuna</string>
-    <string name="directory_response_by"><xliff:g id="name" example="Alex">%1$s</xliff:g> erabiltzailearen erantzuna</string>
-    <string name="directory_respond">Erantzun</string>
-    <string name="directory_review_revisions">Iritziaren bertsioak</string>
-    <string name="directory_response_revisions">Erantzunaren bertsioak</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader-k editatua</string>
-    <string name="directory_review_edit">Editatu iritzia</string>
-    <string name="directory_review_delete">Ezabatu iritzia</string>
-    <string name="directory_response_edit">Editatu erantzuna</string>
-    <string name="directory_response_delete">Ezabatu erantzuna</string>
-    <string name="directory_response_title">Erantzuna honi: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Iritzien jakinarazpenak</string>
-    <string name="directory_no_notifications">Ez dago jakinarazpenik</string>
-    <string name="directory_notification_unread">Irakurri gabea</string>
-    <string name="directory_notification_review_new">Iritzi berria: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Iritzia editatu da: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader-k zure iritzia ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader-k zure iritzia leheneratu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader-k zure iritzia editatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader-k zure iritziaren aurreko bertsio bat ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Zure iritziari erantzun diote: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Zure iritziaren erantzuna editatu da: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader-k iritzi bati emandako zure erantzuna ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader-k iritzi bati emandako zure erantzuna leheneratu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader-k iritzi bati emandako zure erantzuna editatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader-k iritzi bati emandako zure erantzunaren aurreko bertsio bat ezabatu du: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Ezin duzu zuk kargatutakoaren iritzirik eman.</string>
-    <string name="directory_review_error_owner">Kargatu duenak soilik erantzun dezake.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader-k kendu du. Ezin da aldatu.</string>
-    <string name="directory_review_error_text">Gehienez 2000 karaktere.</string>
-    <string name="directory_review_error_revisions">Gehiegitan editatu da.</string>
-    <string name="directory_review_error_not_found">Ez da aurkitu. Baliteke ezabatu izana.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> izar</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> izar</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Balorazioa: <xliff:g id="rating" example="4.5">%1$s</xliff:g>/5, <xliff:g id="count" example="1">%2$d</xliff:g> iritzi</item>
-        <item quantity="other">Balorazioa: <xliff:g id="rating" example="4.5">%1$s</xliff:g>/5, <xliff:g id="count" example="12">%2$d</xliff:g> iritzi</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one">Iritziei buruzko <xliff:g id="count" example="1">%1$d</xliff:g> jakinarazpen berri</item>
-        <item quantity="other">Iritziei buruzko <xliff:g id="count" example="6">%1$d</xliff:g> jakinarazpen berri</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (errusiera)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, eredu bat deskargatu behar da</string>
     <string name="title_pref_gigaam_models">GigaAM ereduak (errusiera)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Keinuak: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Ez dago keinurik</string>
     <string name="list_app_gestures_none">Aplikazio honek ez du keinurik</string>
-    <string name="directory_kind_macro">Makroa</string>
-    <string name="directory_kind_gesture_profile">Keinu-profila</string>
-    <string name="directory_kind_keymap">Teklen mapa</string>
-    <string name="directory_kind_app">Aplikazio bateko keinuak eta lasterbideak</string>
-    <string name="directory_upload_title">Kargatu <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Azalpena</string>
-    <string name="directory_uploaded_item">Kargatu da <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, <xliff:g id="version" example="2">%2$s</xliff:g> bertsioa.</string>
-    <string name="directory_error_unchanged">Direktorioko bertsioaren berdina da.</string>
-    <string name="directory_replaces">Telefono honetan hauek ordeztuko ditu: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Ordeztu</string>
-    <string name="directory_updates_category">Eguneratzeak</string>
-    <string name="directory_version"><xliff:g id="version" example="2">%1$s</xliff:g> bertsioa</string>
-    <string name="directory_installed_version"><xliff:g id="version" example="2">%1$s</xliff:g> bertsioa, instalatuta</string>
-    <string name="directory_update_available"><xliff:g id="version" example="3">%1$s</xliff:g> bertsioa erabilgarri, <xliff:g id="installed" example="2">%2$s</xliff:g> bertsioa instalatuta</string>
-    <string name="account_error_banned">Access Tech Screen Reader kontu hau debekatuta dago.</string>
-    <string name="account_title">Access Tech Screen Reader kontua</string>
-    <string name="account_not_signed_in">Saioa hasi gabe</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Hasi saioa Access Tech Screen Reader kontu batean</string>
-    <string name="account_sign_in_message">Saioa hasten duzun bakoitzean kode bat bidaltzen da helbide honetara. Helbidea ez zaie besteei erakusten.</string>
-    <string name="account_email">Helbide elektronikoa</string>
-    <string name="account_code">Kodea</string>
-    <string name="account_code_message">Idatzi helbide honetara bidalitako kodea: <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Kargetan erakusten den izena</string>
-    <string name="account_name_message">2 eta 40 karaktere artean.</string>
-    <string name="account_sign_out">Amaitu saioa</string>
-    <string name="account_failed">Huts egin du: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Eskaera gehiegi. Saiatu berriro geroago.</string>
-    <string name="account_error_email">Helbide elektronikoa ez da baliozkoa.</string>
-    <string name="account_error_code">Kodea okerra da edo iraungita dago.</string>
-    <string name="account_error_name">Izenak 2 eta 40 karaktere artean izan behar ditu.</string>
-    <string name="account_error_unavailable">Ezin da saioa hasteko mezu elektronikorik bidali orain. Saiatu berriro geroago.</string>
-    <string name="account_error_token">Saioa amaitu da. Hasi saioa berriro.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader direktorioa</string>
-    <string name="script_from_directory">Access Tech Screen Reader direktoriotik.</string>
-    <string name="directory_upload">Kargatu Access Tech Screen Reader direktoriora</string>
-    <string name="directory_uploading">Kargatzen</string>
-    <string name="directory_uploaded">Kargatu da <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Instalatutako kopiak automatikoki eguneratzen dira bertsio honetara Access Tech Screen Reader-k sinatu ondoren soilik.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader direktoriora kargatzeko, bertsio bat behar da.</string>
     <string name="sound_theme_version">Bertsioa</string>
     <string name="sound_theme_set_version">Ezarri bertsioa</string>
     <string name="sound_theme_version_value"><xliff:g id="version" example="1.2">%1$s</xliff:g> bertsioa</string>
-    <string name="directory_error_banned">Kontu honek ezin du ezer kargatu Access Tech Screen Reader direktoriora.</string>
-    <string name="directory_error_taken">Beste kontu batek ID hau duen script bat edo izen hau duen gai bat kargatu du.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader-k direktoriotik kendu du elementu hau.</string>
-    <string name="directory_error_version">Bertsioak <xliff:g id="version" example="1.2">%1$s</xliff:g> baino handiagoa izan behar du.</string>
-    <string name="directory_error_duplicate">Direktorioko hau bezalakoa da: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_error_large">Fitxategia handiegia da.</string>
-    <string name="directory_error_invalid">Ezin da kargatu: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Bilatu</string>
-    <string name="directory_empty">Oraindik ez da ezer kargatu</string>
-    <string name="directory_none_found">Ez da ezer aurkitu</string>
-    <string name="directory_more">Erakutsi gehiago</string>
-    <string name="directory_uploads_category">Kargak</string>
-    <string name="directory_your_uploads">Zure kargak</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Kargatzailea: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Instalatu</string>
-    <string name="directory_report">Salatu</string>
-    <string name="directory_report_title">Salatu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Access Tech Screen Reader-ren garatzaileari bidaltzen zaio.</string>
-    <string name="directory_report_reason">Arrazoia</string>
-    <string name="directory_reported">Bidali da salaketa</string>
-    <string name="directory_no_uploads">Ez dago kargarik</string>
-    <string name="directory_kind_script">Scripta</string>
-    <string name="directory_kind_theme">Soinu-gaia</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader-k kendua</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> deskarga</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> deskarga</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ezabatu nahi duzu?</string>
-    <string name="directory_delete_message">Access Tech Screen Reader direktoriotik kentzen da. Instalatutako kopiak ez dira ezabatzen.</string>
-    <string name="directory_delete">Ezabatu</string>
     <string name="sound_themes_updates_category">Eguneratzeak</string>
     <string name="sound_themes_auto_update">Eguneratu soinu-gaiak automatikoki</string>
     <plurals name="sound_themes_updated">

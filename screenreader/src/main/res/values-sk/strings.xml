@@ -3139,9 +3139,6 @@
     <string name="script_builder_recording_unnamed">Stlačenia položiek bez ID alebo štítka neboli nahrané.</string>
     <string name="hide_screen_turned_off_after_stop">Skrytie obrazovky je vypnuté. Access Tech Screen Reader bol vypnutý hneď po skrytí obrazovky.</string>
     <string name="title_pref_window_names_on_app_change">Názvy okien iba pri zmene aplikácie</string>
-    <string name="directory_rights_message">Nahrávajte iba obsah, ktorý máte právo šíriť: obsah, ktorý ste vytvorili, alebo obsah, na ktorého zdieľanie máte povolenie. Týka sa to všetkého v nahrávanom súbore, napríklad kódu a zvukov.</string>
-    <string name="directory_rights_agree">Súhlasiť a nahrať</string>
-    <string name="directory_version_removed">Verziu <xliff:g id="version" example="1.2">%1$s</xliff:g> odstránil Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Braillovský vstup</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Stlačenia braillovských klávesov</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Braillovské klávesy</string>
@@ -3172,76 +3169,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Slovník bol stiahnutý</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Slovník sa nepodarilo stiahnuť</string>
     <string name="sandfly_keyboard_dictionary_deleted">Slovník bol odstránený</string>
-    <string name="directory_reviews">Recenzie</string>
-    <string name="directory_reviews_of">Recenzie položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Recenzia</string>
-    <string name="directory_review_of">Recenzia položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Žiadne recenzie</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">upravené <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Odstránil Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Dôvod: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Vaša recenzia</string>
-    <string name="directory_review_write">Napísať recenziu</string>
-    <string name="directory_review_write_title">Recenzia položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Upraviť recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Hodnotenie</string>
-    <string name="directory_review_text">Text recenzie</string>
-    <string name="directory_review_report_title">Nahlásiť recenziu od používateľa <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Nahlásiť odpoveď od používateľa <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Chcete odstrániť svoju recenziu a jej staršie verzie?</string>
-    <string name="directory_response_delete_message">Chcete odstrániť svoju odpoveď a jej staršie verzie?</string>
-    <string name="directory_response_from">Odpoveď od <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Odpoveď</string>
-    <string name="directory_response_by">Odpoveď od <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Odpovedať</string>
-    <string name="directory_review_revisions">Verzie recenzie</string>
-    <string name="directory_response_revisions">Verzie odpovede</string>
-    <string name="directory_review_edited_by_sandfly">upravil Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Upraviť recenziu</string>
-    <string name="directory_review_delete">Odstrániť recenziu</string>
-    <string name="directory_response_edit">Upraviť odpoveď</string>
-    <string name="directory_response_delete">Odstrániť odpoveď</string>
-    <string name="directory_response_title">Odpoveď používateľovi <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Upozornenia na recenzie</string>
-    <string name="directory_no_notifications">Žiadne upozornenia</string>
-    <string name="directory_notification_unread">Neprečítané</string>
-    <string name="directory_notification_review_new">Nová recenzia položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Recenzia položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> bola upravená</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader odstránil vašu recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader obnovil vašu recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader upravil vašu recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader odstránil staršiu verziu vašej recenzie položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Odpoveď na vašu recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Odpoveď na vašu recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> bola upravená</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader odstránil vašu odpoveď na recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader obnovil vašu odpoveď na recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader upravil vašu odpoveď na recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader odstránil staršiu verziu vašej odpovede na recenziu položky <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Vlastné nahrané položky nemôžete recenzovať.</string>
-    <string name="directory_review_error_owner">Odpovedať môže iba ten, kto položku nahral.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader toto odstránil. Nedá sa to zmeniť.</string>
-    <string name="directory_review_error_text">Najviac 2000 znakov.</string>
-    <string name="directory_review_error_revisions">Upravené príliš veľakrát.</string>
-    <string name="directory_review_error_not_found">Nenájdené. Možno bolo odstránené.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> hviezdička</item>
-        <item quantity="few"><xliff:g id="count" example="4">%1$d</xliff:g> hviezdičky</item>
-        <item quantity="many"><xliff:g id="count" example="4">%1$d</xliff:g> hviezdičky</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> hviezdičiek</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Hodnotenie <xliff:g id="rating" example="4.5">%1$s</xliff:g> z 5, <xliff:g id="count" example="1">%2$d</xliff:g> recenzia</item>
-        <item quantity="few">Hodnotenie <xliff:g id="rating" example="4.5">%1$s</xliff:g> z 5, <xliff:g id="count" example="12">%2$d</xliff:g> recenzie</item>
-        <item quantity="many">Hodnotenie <xliff:g id="rating" example="4.5">%1$s</xliff:g> z 5, <xliff:g id="count" example="12">%2$d</xliff:g> recenzie</item>
-        <item quantity="other">Hodnotenie <xliff:g id="rating" example="4.5">%1$s</xliff:g> z 5, <xliff:g id="count" example="12">%2$d</xliff:g> recenzií</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> nové upozornenie na recenzie</item>
-        <item quantity="few"><xliff:g id="count" example="6">%1$d</xliff:g> nové upozornenia na recenzie</item>
-        <item quantity="many"><xliff:g id="count" example="6">%1$d</xliff:g> nového upozornenia na recenzie</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> nových upozornení na recenzie</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (ruština)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, vyžaduje stiahnutý model</string>
     <string name="title_pref_gigaam_models">Modely GigaAM (ruština)</string>
@@ -3267,83 +3194,9 @@
     <string name="list_gestures_profile_title">Gestá: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Žiadne gestá</string>
     <string name="list_app_gestures_none">Žiadne gestá v tejto aplikácii</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Profil gest</string>
-    <string name="directory_kind_keymap">Mapa klávesov</string>
-    <string name="directory_kind_app">Gestá a klávesové skratky v aplikácii</string>
-    <string name="directory_upload_title">Nahrať <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Popis</string>
-    <string name="directory_uploaded_item">Nahrané: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, verzia <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Rovnaké ako verzia v katalógu.</string>
-    <string name="directory_replaces">Nahradí v tomto telefóne: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Nahradiť</string>
-    <string name="directory_updates_category">Aktualizácie</string>
-    <string name="directory_version">Verzia <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Verzia <xliff:g id="version" example="2">%1$s</xliff:g>, nainštalovaná</string>
-    <string name="directory_update_available">K dispozícii je verzia <xliff:g id="version" example="3">%1$s</xliff:g>, nainštalovaná je verzia <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Tento účet Access Tech Screen Reader je zablokovaný.</string>
-    <string name="account_title">Účet Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">Neprihlásené</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Prihlásenie do účtu Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">Pri každom prihlásení sa na túto adresu odošle kód. Adresa sa nezobrazuje ostatným.</string>
-    <string name="account_email">E‑mailová adresa</string>
-    <string name="account_code">Kód</string>
-    <string name="account_code_message">Zadajte kód odoslaný na adresu <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Meno zobrazené pri nahraných položkách</string>
-    <string name="account_name_message">2 až 40 znakov.</string>
-    <string name="account_sign_out">Odhlásiť sa</string>
-    <string name="account_failed">Zlyhalo: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Príliš veľa žiadostí. Skúste to znova neskôr.</string>
-    <string name="account_error_email">Neplatná e‑mailová adresa.</string>
-    <string name="account_error_code">Nesprávny kód alebo kód s uplynutou platnosťou.</string>
-    <string name="account_error_name">Meno musí mať 2 až 40 znakov.</string>
-    <string name="account_error_unavailable">E‑maily na prihlásenie teraz nie je možné odoslať. Skúste to znova neskôr.</string>
-    <string name="account_error_token">Ste odhlásení. Prihláste sa znova.</string>
-    <string name="sandfly_directory">Katalóg Access Tech Screen Reader</string>
-    <string name="script_from_directory">Z katalógu Access Tech Screen Reader.</string>
-    <string name="directory_upload">Nahrať do katalógu Access Tech Screen Reader</string>
-    <string name="directory_uploading">Nahráva sa</string>
-    <string name="directory_uploaded">Nahrané: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Nainštalované kópie sa na túto verziu aktualizujú automaticky až potom, čo ju Access Tech Screen Reader podpíše.</string>
-    <string name="directory_theme_needs_version">Nahrávanie do katalógu Access Tech Screen Reader vyžaduje verziu.</string>
     <string name="sound_theme_version">Verzia</string>
     <string name="sound_theme_set_version">Nastaviť verziu</string>
     <string name="sound_theme_version_value">Verzia <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Tento účet nemôže nahrávať do katalógu Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">Iný účet nahral skript s týmto ID alebo tému s týmto názvom.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader odstránil túto položku z katalógu.</string>
-    <string name="directory_error_version">Verzia musí byť vyššia ako <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Rovnaké ako <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> v katalógu.</string>
-    <string name="directory_error_large">Súbor je príliš veľký.</string>
-    <string name="directory_error_invalid">Nedá sa nahrať: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Hľadať</string>
-    <string name="directory_empty">Zatiaľ nič nie je nahrané</string>
-    <string name="directory_none_found">Nič sa nenašlo</string>
-    <string name="directory_more">Zobraziť viac</string>
-    <string name="directory_uploads_category">Nahrané položky</string>
-    <string name="directory_your_uploads">Vaše nahrané položky</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Nahral(a): <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Inštalovať</string>
-    <string name="directory_report">Nahlásiť</string>
-    <string name="directory_report_title">Nahlásiť <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Odošle sa vývojárovi aplikácie Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Dôvod</string>
-    <string name="directory_reported">Hlásenie bolo odoslané</string>
-    <string name="directory_no_uploads">Žiadne nahrané položky</string>
-    <string name="directory_kind_script">Skript</string>
-    <string name="directory_kind_theme">Zvuková téma</string>
-    <string name="directory_removed_by_sandfly">Odstránil Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> stiahnutie</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> stiahnutia</item>
-        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> stiahnutia</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> stiahnutí</item>
-    </plurals>
-    <string name="directory_delete_title">Odstrániť <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Odstráni sa z katalógu Access Tech Screen Reader. Nainštalované kópie zostanú.</string>
-    <string name="directory_delete">Odstrániť</string>
     <string name="sound_themes_updates_category">Aktualizácie</string>
     <string name="sound_themes_auto_update">Automaticky aktualizovať zvukové témy</string>
     <plurals name="sound_themes_updated">

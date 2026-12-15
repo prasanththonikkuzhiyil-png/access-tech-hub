@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Shtypjet mbi artikujt pa ID ose etiketë nuk u regjistruan.</string>
     <string name="hide_screen_turned_off_after_stop">“Fshih ekranin” është joaktiv. Access Tech Screen Reader u çaktivizua menjëherë pasi u fsheh ekrani.</string>
     <string name="title_pref_window_names_on_app_change">Emrat e dritareve vetëm kur ndryshon aplikacioni</string>
-    <string name="directory_rights_message">Ngarko vetëm përmbajtje që ke të drejtë ta shpërndash: përmbajtje që e ke krijuar vetë ose që ke leje ta ndash. Kjo vlen për gjithçka në ngarkim, si kodi dhe tingujt.</string>
-    <string name="directory_rights_agree">Prano dhe ngarko</string>
-    <string name="directory_version_removed">Versioni <xliff:g id="version" example="1.2">%1$s</xliff:g> u hoq nga Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Hyrja breil</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Shtypjet e tasteve breil</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Tastet breil</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Fjalori u shkarkua</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Shkarkimi i fjalorit dështoi</string>
     <string name="sandfly_keyboard_dictionary_deleted">Fjalori u fshi</string>
-    <string name="directory_reviews">Vlerësimet</string>
-    <string name="directory_reviews_of">Vlerësimet për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Vlerësimi</string>
-    <string name="directory_review_of">Vlerësim për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Nuk ka vlerësime</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">redaktuar më <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Hequr nga Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Arsyeja: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Vlerësimi yt</string>
-    <string name="directory_review_write">Shkruaj një vlerësim</string>
-    <string name="directory_review_write_title">Vlerëso <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Redakto vlerësimin për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Yjet</string>
-    <string name="directory_review_text">Teksti i vlerësimit</string>
-    <string name="directory_review_report_title">Raporto vlerësimin nga <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Raporto përgjigjen nga <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Të fshihet vlerësimi yt dhe versionet e tij të mëparshme?</string>
-    <string name="directory_response_delete_message">Të fshihet përgjigjja jote dhe versionet e saj të mëparshme?</string>
-    <string name="directory_response_from">Përgjigje nga <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Përgjigjja</string>
-    <string name="directory_response_by">Përgjigje nga <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Përgjigju</string>
-    <string name="directory_review_revisions">Versionet e vlerësimit</string>
-    <string name="directory_response_revisions">Versionet e përgjigjes</string>
-    <string name="directory_review_edited_by_sandfly">redaktuar nga Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Redakto vlerësimin</string>
-    <string name="directory_review_delete">Fshi vlerësimin</string>
-    <string name="directory_response_edit">Redakto përgjigjen</string>
-    <string name="directory_response_delete">Fshi përgjigjen</string>
-    <string name="directory_response_title">Përgjigje për <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Njoftimet e vlerësimeve</string>
-    <string name="directory_no_notifications">Nuk ka njoftime</string>
-    <string name="directory_notification_unread">I palexuar</string>
-    <string name="directory_notification_review_new">Vlerësim i ri për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Vlerësimi për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> u redaktua</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader fshiu vlerësimin tënd për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader riktheu vlerësimin tënd për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader redaktoi vlerësimin tënd për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader fshiu një version të mëparshëm të vlerësimit tënd për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Përgjigje për vlerësimin tënd për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Përgjigjja për vlerësimin tënd për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> u redaktua</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader fshiu përgjigjen tënde për një vlerësim për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader riktheu përgjigjen tënde për një vlerësim për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader redaktoi përgjigjen tënde për një vlerësim për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader fshiu një version të mëparshëm të përgjigjes tënde për një vlerësim për <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Ngarkimet e tua nuk mund të vlerësohen.</string>
-    <string name="directory_review_error_owner">Vetëm ai që e ka ngarkuar mund të përgjigjet.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader e hoqi këtë. Nuk mund të ndryshohet.</string>
-    <string name="directory_review_error_text">Maksimumi 2000 karaktere.</string>
-    <string name="directory_review_error_revisions">Redaktuar shumë herë.</string>
-    <string name="directory_review_error_not_found">Nuk u gjet. Mund të jetë fshirë.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> yll</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> yje</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Vlerësuar <xliff:g id="rating" example="4.5">%1$s</xliff:g> nga 5, <xliff:g id="count" example="1">%2$d</xliff:g> vlerësim</item>
-        <item quantity="other">Vlerësuar <xliff:g id="rating" example="4.5">%1$s</xliff:g> nga 5, <xliff:g id="count" example="12">%2$d</xliff:g> vlerësime</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> njoftim i ri vlerësimi</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> njoftime të reja vlerësimesh</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (rusisht)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, kërkon një model të shkarkuar</string>
     <string name="title_pref_gigaam_models">Modelet GigaAM (rusisht)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Gjestet: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Nuk ka gjeste</string>
     <string name="list_app_gestures_none">Nuk ka gjeste në këtë aplikacion</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Profili i gjesteve</string>
-    <string name="directory_kind_keymap">Harta e tasteve</string>
-    <string name="directory_kind_app">Gjestet dhe shkurtoret e tastierës në një aplikacion</string>
-    <string name="directory_upload_title">Ngarko <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Përshkrimi</string>
-    <string name="directory_uploaded_item">U ngarkua <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, versioni <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Njëlloj si versioni në direktori.</string>
-    <string name="directory_replaces">Zëvendëson në këtë telefon: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Zëvendëso</string>
-    <string name="directory_updates_category">Përditësimet</string>
-    <string name="directory_version">Versioni <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Versioni <xliff:g id="version" example="2">%1$s</xliff:g>, i instaluar</string>
-    <string name="directory_update_available">Ofrohet versioni <xliff:g id="version" example="3">%1$s</xliff:g>, i instaluar versioni <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Kjo llogari Access Tech Screen Reader është bllokuar.</string>
-    <string name="account_title">Llogaria Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">Nuk je identifikuar</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Identifikohu në një llogari Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">Një kod dërgohet në këtë adresë sa herë që identifikohesh. Adresa nuk u shfaqet të tjerëve.</string>
-    <string name="account_email">Adresa e emailit</string>
-    <string name="account_code">Kodi</string>
-    <string name="account_code_message">Fut kodin e dërguar te <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Emri që shfaqet në ngarkime</string>
-    <string name="account_name_message">2 deri në 40 karaktere.</string>
-    <string name="account_sign_out">Dil</string>
-    <string name="account_failed">Dështoi: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Shumë kërkesa. Provo përsëri më vonë.</string>
-    <string name="account_error_email">Adresë emaili e pavlefshme.</string>
-    <string name="account_error_code">Kod i gabuar ose i skaduar.</string>
-    <string name="account_error_name">Emri duhet të ketë 2 deri në 40 karaktere.</string>
-    <string name="account_error_unavailable">Emailet e identifikimit nuk mund të dërgohen tani. Provo përsëri më vonë.</string>
-    <string name="account_error_token">Je shkëputur. Identifikohu përsëri.</string>
-    <string name="sandfly_directory">Direktoria e Access Tech Screen Reader</string>
-    <string name="script_from_directory">Nga direktoria e Access Tech Screen Reader.</string>
-    <string name="directory_upload">Ngarko në direktorinë e Access Tech Screen Reader</string>
-    <string name="directory_uploading">Po ngarkohet</string>
-    <string name="directory_uploaded">U ngarkua <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Kopjet e instaluara përditësohen automatikisht në këtë version vetëm pasi Access Tech Screen Reader ta nënshkruajë.</string>
-    <string name="directory_theme_needs_version">Ngarkimet në direktorinë e Access Tech Screen Reader kërkojnë një version.</string>
     <string name="sound_theme_version">Versioni</string>
     <string name="sound_theme_set_version">Cakto versionin</string>
     <string name="sound_theme_version_value">Versioni <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Kjo llogari nuk mund të ngarkojë në direktorinë e Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">Një llogari tjetër ka ngarkuar një skript me këtë ID ose një temë me këtë emër.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader e hoqi këtë artikull nga direktoria.</string>
-    <string name="directory_error_version">Versioni duhet të jetë më i lartë se <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Njëlloj si <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> në direktori.</string>
-    <string name="directory_error_large">Skedari është shumë i madh.</string>
-    <string name="directory_error_invalid">Nuk mund të ngarkohet: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Kërko</string>
-    <string name="directory_empty">Ende nuk është ngarkuar asgjë</string>
-    <string name="directory_none_found">Nuk u gjet asgjë</string>
-    <string name="directory_more">Shfaq më shumë</string>
-    <string name="directory_uploads_category">Ngarkimet</string>
-    <string name="directory_your_uploads">Ngarkimet e tua</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Ngarkuar nga <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Instalo</string>
-    <string name="directory_report">Raporto</string>
-    <string name="directory_report_title">Raporto <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Dërgohet te zhvilluesi i Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Arsyeja</string>
-    <string name="directory_reported">Raporti u dërgua</string>
-    <string name="directory_no_uploads">Nuk ka ngarkime</string>
-    <string name="directory_kind_script">Skript</string>
-    <string name="directory_kind_theme">Temë zëri</string>
-    <string name="directory_removed_by_sandfly">Hequr nga Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> shkarkim</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> shkarkime</item>
-    </plurals>
-    <string name="directory_delete_title">Të fshihet <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Hiqet nga direktoria e Access Tech Screen Reader. Kopjet e instaluara mbeten.</string>
-    <string name="directory_delete">Fshi</string>
     <string name="sound_themes_updates_category">Përditësimet</string>
     <string name="sound_themes_auto_update">Përditëso automatikisht temat e zërit</string>
     <plurals name="sound_themes_updated">

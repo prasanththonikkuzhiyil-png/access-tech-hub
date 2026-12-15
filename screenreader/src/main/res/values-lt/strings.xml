@@ -3139,9 +3139,6 @@
     <string name="script_builder_recording_unnamed">Elementų be ID ar etiketės paspaudimai neįrašyti.</string>
     <string name="hide_screen_turned_off_after_stop">Ekrano slėpimas išjungtas. Access Tech Screen Reader buvo išjungta iškart po to, kai ekranas buvo paslėptas.</string>
     <string name="title_pref_window_names_on_app_change">Langų pavadinimai tik pasikeitus programai</string>
-    <string name="directory_rights_message">Įkelkite tik turinį, kurį turite teisę platinti: turinį, kurį sukūrėte patys arba kurį turite leidimą bendrinti. Tai taikoma viskam, kas įkeliama, pvz., kodui ir garsams.</string>
-    <string name="directory_rights_agree">Sutikti ir įkelti</string>
-    <string name="directory_version_removed">Versiją <xliff:g id="version" example="1.2">%1$s</xliff:g> pašalino Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Brailio rašto įvestis</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Brailio klavišų paspaudimai</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Brailio klavišai</string>
@@ -3172,76 +3169,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Žodynas atsisiųstas</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Nepavyko atsisiųsti žodyno</string>
     <string name="sandfly_keyboard_dictionary_deleted">Žodynas ištrintas</string>
-    <string name="directory_reviews">Atsiliepimai</string>
-    <string name="directory_reviews_of">Atsiliepimai apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Atsiliepimas</string>
-    <string name="directory_review_of">Atsiliepimas apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Nėra atsiliepimų</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">redaguota <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Pašalino Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Priežastis: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Jūsų atsiliepimas</string>
-    <string name="directory_review_write">Parašyti atsiliepimą</string>
-    <string name="directory_review_write_title">Atsiliepimas apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Redaguoti atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Įvertinimas</string>
-    <string name="directory_review_text">Atsiliepimo tekstas</string>
-    <string name="directory_review_report_title">Pranešti apie naudotojo <xliff:g id="name" example="Alex">%1$s</xliff:g> atsiliepimą</string>
-    <string name="directory_response_report_title">Pranešti apie naudotojo <xliff:g id="name" example="Alex">%1$s</xliff:g> atsakymą</string>
-    <string name="directory_review_delete_message">Ištrinti jūsų atsiliepimą ir ankstesnes jo versijas?</string>
-    <string name="directory_response_delete_message">Ištrinti jūsų atsakymą ir ankstesnes jo versijas?</string>
-    <string name="directory_response_from">Atsakymas nuo <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Atsakymas</string>
-    <string name="directory_response_by">Atsakymas nuo <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Atsakyti</string>
-    <string name="directory_review_revisions">Atsiliepimo versijos</string>
-    <string name="directory_response_revisions">Atsakymo versijos</string>
-    <string name="directory_review_edited_by_sandfly">redagavo Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Redaguoti atsiliepimą</string>
-    <string name="directory_review_delete">Ištrinti atsiliepimą</string>
-    <string name="directory_response_edit">Redaguoti atsakymą</string>
-    <string name="directory_response_delete">Ištrinti atsakymą</string>
-    <string name="directory_response_title">Atsakymas naudotojui <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Pranešimai apie atsiliepimus</string>
-    <string name="directory_no_notifications">Nėra pranešimų</string>
-    <string name="directory_notification_unread">Neperskaityta</string>
-    <string name="directory_notification_review_new">Naujas atsiliepimas apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Atsiliepimas apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> redaguotas</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader ištrynė jūsų atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader atkūrė jūsų atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader redagavo jūsų atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader ištrynė ankstesnę jūsų atsiliepimo apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> versiją</string>
-    <string name="directory_notification_response_new">Atsakymas į jūsų atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Atsakymas į jūsų atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> redaguotas</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader ištrynė jūsų atsakymą į atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader atkūrė jūsų atsakymą į atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader redagavo jūsų atsakymą į atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader ištrynė ankstesnę jūsų atsakymo į atsiliepimą apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> versiją</string>
-    <string name="directory_review_error_own">Savo įkeltų elementų vertinti negalima.</string>
-    <string name="directory_review_error_owner">Atsakyti gali tik įkėlėjas.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader tai pašalino. To pakeisti negalima.</string>
-    <string name="directory_review_error_text">Daugiausia 2000 simbolių.</string>
-    <string name="directory_review_error_revisions">Redaguota per daug kartų.</string>
-    <string name="directory_review_error_not_found">Nerasta. Galbūt ištrinta.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> žvaigždutė</item>
-        <item quantity="few"><xliff:g id="count" example="4">%1$d</xliff:g> žvaigždutės</item>
-        <item quantity="many"><xliff:g id="count" example="4">%1$d</xliff:g> žvaigždutės</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> žvaigždučių</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Įvertinimas <xliff:g id="rating" example="4.5">%1$s</xliff:g> iš 5, <xliff:g id="count" example="1">%2$d</xliff:g> atsiliepimas</item>
-        <item quantity="few">Įvertinimas <xliff:g id="rating" example="4.5">%1$s</xliff:g> iš 5, <xliff:g id="count" example="12">%2$d</xliff:g> atsiliepimai</item>
-        <item quantity="many">Įvertinimas <xliff:g id="rating" example="4.5">%1$s</xliff:g> iš 5, <xliff:g id="count" example="12">%2$d</xliff:g> atsiliepimo</item>
-        <item quantity="other">Įvertinimas <xliff:g id="rating" example="4.5">%1$s</xliff:g> iš 5, <xliff:g id="count" example="12">%2$d</xliff:g> atsiliepimų</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> naujas pranešimas apie atsiliepimus</item>
-        <item quantity="few"><xliff:g id="count" example="6">%1$d</xliff:g> nauji pranešimai apie atsiliepimus</item>
-        <item quantity="many"><xliff:g id="count" example="6">%1$d</xliff:g> naujo pranešimo apie atsiliepimus</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> naujų pranešimų apie atsiliepimus</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (rusų k.)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, reikia atsisiųsti modelį</string>
     <string name="title_pref_gigaam_models">GigaAM modeliai (rusų k.)</string>
@@ -3267,83 +3194,9 @@
     <string name="list_gestures_profile_title">Gestai: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Nėra gestų</string>
     <string name="list_app_gestures_none">Šioje programoje nėra gestų</string>
-    <string name="directory_kind_macro">Makrokomanda</string>
-    <string name="directory_kind_gesture_profile">Gestų profilis</string>
-    <string name="directory_kind_keymap">Klavišų schema</string>
-    <string name="directory_kind_app">Programos gestai ir spartieji klavišai</string>
-    <string name="directory_upload_title">Įkelti <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Aprašas</string>
-    <string name="directory_uploaded_item">Įkelta: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, versija <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Tokia pati kaip kataloge esanti versija.</string>
-    <string name="directory_replaces">Pakeičia šiame telefone: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Pakeisti</string>
-    <string name="directory_updates_category">Naujiniai</string>
-    <string name="directory_version">Versija <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Versija <xliff:g id="version" example="2">%1$s</xliff:g>, įdiegta</string>
-    <string name="directory_update_available">Pasiekiama versija <xliff:g id="version" example="3">%1$s</xliff:g>, įdiegta versija <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Ši Access Tech Screen Reader paskyra užblokuota.</string>
-    <string name="account_title">Access Tech Screen Reader paskyra</string>
-    <string name="account_not_signed_in">Neprisijungta</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Prisijungti prie Access Tech Screen Reader paskyros</string>
-    <string name="account_sign_in_message">Kodas siunčiamas šiuo adresu kaskart prisijungiant. Adresas kitiems nerodomas.</string>
-    <string name="account_email">El. pašto adresas</string>
-    <string name="account_code">Kodas</string>
-    <string name="account_code_message">Įveskite kodą, išsiųstą adresu <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Prie įkeltų elementų rodomas vardas</string>
-    <string name="account_name_message">Nuo 2 iki 40 simbolių.</string>
-    <string name="account_sign_out">Atsijungti</string>
-    <string name="account_failed">Nepavyko: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Per daug užklausų. Bandykite vėliau.</string>
-    <string name="account_error_email">Netinkamas el. pašto adresas.</string>
-    <string name="account_error_code">Neteisingas arba nebegaliojantis kodas.</string>
-    <string name="account_error_name">Vardas turi būti nuo 2 iki 40 simbolių.</string>
-    <string name="account_error_unavailable">Šiuo metu negalima išsiųsti prisijungimo el. laiškų. Bandykite vėliau.</string>
-    <string name="account_error_token">Atsijungta. Prisijunkite iš naujo.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader katalogas</string>
-    <string name="script_from_directory">Iš Access Tech Screen Reader katalogo.</string>
-    <string name="directory_upload">Įkelti į Access Tech Screen Reader katalogą</string>
-    <string name="directory_uploading">Įkeliama</string>
-    <string name="directory_uploaded">Įkelta: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Įdiegtos kopijos automatiškai atnaujinamos į šią versiją tik tada, kai Access Tech Screen Reader ją pasirašo.</string>
-    <string name="directory_theme_needs_version">Į Access Tech Screen Reader katalogą įkeliamiems elementams reikia versijos.</string>
     <string name="sound_theme_version">Versija</string>
     <string name="sound_theme_set_version">Nustatyti versiją</string>
     <string name="sound_theme_version_value">Versija <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Ši paskyra negali įkelti į Access Tech Screen Reader katalogą.</string>
-    <string name="directory_error_taken">Kita paskyra jau įkėlė scenarijų su šiuo ID arba temą šiuo pavadinimu.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader pašalino šį elementą iš katalogo.</string>
-    <string name="directory_error_version">Versija turi būti aukštesnė nei <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Toks pats kaip kataloge esantis elementas <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>.</string>
-    <string name="directory_error_large">Failas per didelis.</string>
-    <string name="directory_error_invalid">Negalima įkelti: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Ieškoti</string>
-    <string name="directory_empty">Kol kas nieko neįkelta</string>
-    <string name="directory_none_found">Nieko nerasta</string>
-    <string name="directory_more">Rodyti daugiau</string>
-    <string name="directory_uploads_category">Įkelti elementai</string>
-    <string name="directory_your_uploads">Jūsų įkelti elementai</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Įkėlė <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Įdiegti</string>
-    <string name="directory_report">Pranešti</string>
-    <string name="directory_report_title">Pranešti apie <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Siunčiama Access Tech Screen Reader kūrėjui.</string>
-    <string name="directory_report_reason">Priežastis</string>
-    <string name="directory_reported">Pranešimas išsiųstas</string>
-    <string name="directory_no_uploads">Nėra įkeltų elementų</string>
-    <string name="directory_kind_script">Scenarijus</string>
-    <string name="directory_kind_theme">Garso tema</string>
-    <string name="directory_removed_by_sandfly">Pašalino Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> atsisiuntimas</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> atsisiuntimai</item>
-        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> atsisiuntimo</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> atsisiuntimų</item>
-    </plurals>
-    <string name="directory_delete_title">Ištrinti <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Elementas pašalinamas iš Access Tech Screen Reader katalogo. Įdiegtos kopijos lieka.</string>
-    <string name="directory_delete">Ištrinti</string>
     <string name="sound_themes_updates_category">Naujiniai</string>
     <string name="sound_themes_auto_update">Automatiškai atnaujinti garso temas</string>
     <plurals name="sound_themes_updated">

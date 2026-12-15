@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Ukucindezela izinto ezingenayo i-ID noma ilebula akuzange kurekhodwe.</string>
     <string name="hide_screen_turned_off_after_stop">Fihla isikrini kuvaliwe. I-Access Tech Screen Reader ivalwe ngokushesha ngemva kokuba isikrini sifihliwe.</string>
     <string name="title_pref_window_names_on_app_change">Amagama amawindi kuphela uma i-app ishintsha</string>
-    <string name="directory_rights_message">Layisha kuphela okuqukethwe onelungelo lokukusabalalisa: okuqukethwe okwenzile, noma onemvume yokukwabelana. Lokhu kusebenza kukho konke okulayishwayo, njengekhodi nemisindo.</string>
-    <string name="directory_rights_agree">Vuma bese ulayisha</string>
-    <string name="directory_version_removed">Inguqulo <xliff:g id="version" example="1.2">%1$s</xliff:g> isuswe yi-Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Okokufaka kwe-Braille</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Ukucindezela okhiye be-Braille</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Okhiye be-Braille</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Isichazamazwi sidawunilodiwe</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Ukudawuniloda isichazamazwi kwehlulekile</string>
     <string name="sandfly_keyboard_dictionary_deleted">Isichazamazwi sisusiwe</string>
-    <string name="directory_reviews">Imibono</string>
-    <string name="directory_reviews_of">Imibono nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Umbono</string>
-    <string name="directory_review_of">Umbono nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Ayikho imibono</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">kuhlelwe ngo-<xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Kususwe yi-Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Isizathu: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Umbono wakho</string>
-    <string name="directory_review_write">Bhala umbono</string>
-    <string name="directory_review_write_title">Umbono nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Hlela umbono nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Isilinganiso</string>
-    <string name="directory_review_text">Umbhalo wombono</string>
-    <string name="directory_review_report_title">Bika umbono ka-<xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Bika impendulo ka-<xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Susa umbono wakho nezinguqulo zawo zangaphambili?</string>
-    <string name="directory_response_delete_message">Susa impendulo yakho nezinguqulo zayo zangaphambili?</string>
-    <string name="directory_response_from">Impendulo evela ku-<xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Impendulo</string>
-    <string name="directory_response_by">Impendulo evela ku-<xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Phendula</string>
-    <string name="directory_review_revisions">Izinguqulo zombono</string>
-    <string name="directory_response_revisions">Izinguqulo zempendulo</string>
-    <string name="directory_review_edited_by_sandfly">kuhlelwe yi-Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Hlela umbono</string>
-    <string name="directory_review_delete">Susa umbono</string>
-    <string name="directory_response_edit">Hlela impendulo</string>
-    <string name="directory_response_delete">Susa impendulo</string>
-    <string name="directory_response_title">Impendulo eya ku-<xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Izaziso zemibono</string>
-    <string name="directory_no_notifications">Azikho izaziso</string>
-    <string name="directory_notification_unread">Akufundiwe</string>
-    <string name="directory_notification_review_new">Umbono omusha nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Umbono nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> uhleliwe</string>
-    <string name="directory_notification_review_deleted">I-Access Tech Screen Reader isuse umbono wakho nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">I-Access Tech Screen Reader ibuyisele umbono wakho nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">I-Access Tech Screen Reader ihlele umbono wakho nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">I-Access Tech Screen Reader isuse inguqulo yangaphambili yombono wakho nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Impendulo embonweni wakho nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Impendulo embonweni wakho nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ihleliwe</string>
-    <string name="directory_notification_response_deleted">I-Access Tech Screen Reader isuse impendulo yakho embonweni nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">I-Access Tech Screen Reader ibuyisele impendulo yakho embonweni nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">I-Access Tech Screen Reader ihlele impendulo yakho embonweni nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">I-Access Tech Screen Reader isuse inguqulo yangaphambili yempendulo yakho embonweni nge-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Okulayishwe nguwe akukwazi ukunikwa umbono.</string>
-    <string name="directory_review_error_owner">Olayishile kuphela ongaphendula.</string>
-    <string name="directory_review_error_removed">I-Access Tech Screen Reader isuse lokhu. Akukwazi ukushintshwa.</string>
-    <string name="directory_review_error_text">Izinhlamvu ezingeqile ku-2000.</string>
-    <string name="directory_review_error_revisions">Kuhlelwe izikhathi eziningi kakhulu.</string>
-    <string name="directory_review_error_not_found">Akutholakalanga. Kungenzeka ukuthi kususiwe.</string>
-    <plurals name="directory_stars">
-        <item quantity="one">Inkanyezi engu-<xliff:g id="count" example="1">%1$d</xliff:g></item>
-        <item quantity="other">Izinkanyezi ezingu-<xliff:g id="count" example="4">%1$d</xliff:g></item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Isilinganiso esingu-<xliff:g id="rating" example="4.5">%1$s</xliff:g> kokungu-5, umbono ongu-<xliff:g id="count" example="1">%2$d</xliff:g></item>
-        <item quantity="other">Isilinganiso esingu-<xliff:g id="rating" example="4.5">%1$s</xliff:g> kokungu-5, imibono engu-<xliff:g id="count" example="12">%2$d</xliff:g></item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one">Isaziso esisha sombono esingu-<xliff:g id="count" example="1">%1$d</xliff:g></item>
-        <item quantity="other">Izaziso ezintsha zemibono ezingu-<xliff:g id="count" example="6">%1$d</xliff:g></item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (isiRashiya)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, idinga imodeli edawunilodiwe</string>
     <string name="title_pref_gigaam_models">Amamodeli e-GigaAM (isiRashiya)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Ukunyakaza: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Akukho ukunyakaza</string>
     <string name="list_app_gestures_none">Akukho ukunyakaza kule app</string>
-    <string name="directory_kind_macro">Imakhro</string>
-    <string name="directory_kind_gesture_profile">Iphrofayili yokunyakaza</string>
-    <string name="directory_kind_keymap">Imephu yokhiye</string>
-    <string name="directory_kind_app">Ukunyakaza nezinqamuleli zekhibhodi ku-app</string>
-    <string name="directory_upload_title">Layisha i-<xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Incazelo</string>
-    <string name="directory_uploaded_item">Kulayishwe i-<xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, inguqulo <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Kuyafana nenguqulo esenkombeni.</string>
-    <string name="directory_replaces">Kushintsha kule foni: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Shintsha</string>
-    <string name="directory_updates_category">Izibuyekezo</string>
-    <string name="directory_version">Inguqulo <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Inguqulo <xliff:g id="version" example="2">%1$s</xliff:g>, ifakiwe</string>
-    <string name="directory_update_available">Inguqulo <xliff:g id="version" example="3">%1$s</xliff:g> iyatholakala, inguqulo <xliff:g id="installed" example="2">%2$s</xliff:g> ifakiwe</string>
-    <string name="account_error_banned">Le akhawunti ye-Access Tech Screen Reader ivinjiwe.</string>
-    <string name="account_title">I-akhawunti ye-Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">Awungenile</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Ngena ku-akhawunti ye-Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">Ikhodi ithunyelwa kuleli kheli njalo uma ungena. Ikheli alibonakali kwabanye.</string>
-    <string name="account_email">Ikheli le-imeyili</string>
-    <string name="account_code">Ikhodi</string>
-    <string name="account_code_message">Faka ikhodi ethunyelwe ku-<xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Igama elibonakala kokulayishiwe</string>
-    <string name="account_name_message">Izinhlamvu ezingu-2 kuya kwezingu-40.</string>
-    <string name="account_sign_out">Phuma</string>
-    <string name="account_failed">Kwehlulekile: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Izicelo eziningi kakhulu. Zama futhi emuva kwesikhathi.</string>
-    <string name="account_error_email">Akulona ikheli le-imeyili elivumelekile.</string>
-    <string name="account_error_code">Ikhodi engalungile noma ephelelwe isikhathi.</string>
-    <string name="account_error_name">Igama kufanele libe nezinhlamvu ezingu-2 kuya kwezingu-40.</string>
-    <string name="account_error_unavailable">Ama-imeyili okungena awakwazi ukuthunyelwa manje. Zama futhi emuva kwesikhathi.</string>
-    <string name="account_error_token">Uphumile. Ngena futhi.</string>
-    <string name="sandfly_directory">Inkomba ye-Access Tech Screen Reader</string>
-    <string name="script_from_directory">Kusuka kunkomba ye-Access Tech Screen Reader.</string>
-    <string name="directory_upload">Layisha kunkomba ye-Access Tech Screen Reader</string>
-    <string name="directory_uploading">Kuyalayishwa</string>
-    <string name="directory_uploaded">Kulayishwe i-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Amakhophi afakiwe abuyekezeka kule nguqulo ngokuzenzakalela kuphela ngemva kokuba i-Access Tech Screen Reader iyisayinile.</string>
-    <string name="directory_theme_needs_version">Okulayishwa kunkomba ye-Access Tech Screen Reader kudinga inguqulo.</string>
     <string name="sound_theme_version">Inguqulo</string>
     <string name="sound_theme_set_version">Setha inguqulo</string>
     <string name="sound_theme_version_value">Inguqulo <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Le akhawunti ayikwazi ukulayisha kunkomba ye-Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">Enye i-akhawunti ilayishe iskripthi esine-ID le noma itimu enegama leli.</string>
-    <string name="directory_error_removed">I-Access Tech Screen Reader isuse le nto enkombeni.</string>
-    <string name="directory_error_version">Inguqulo kufanele ibe ngaphezu kuka-<xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Kuyafana ne-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> esenkombeni.</string>
-    <string name="directory_error_large">Ifayela likhulu kakhulu.</string>
-    <string name="directory_error_invalid">Akukwazi ukulayishwa: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Sesha</string>
-    <string name="directory_empty">Akukho okulayishiwe okwamanje</string>
-    <string name="directory_none_found">Akukho okutholakele</string>
-    <string name="directory_more">Bonisa okwengeziwe</string>
-    <string name="directory_uploads_category">Okulayishiwe</string>
-    <string name="directory_your_uploads">Okulayishwe nguwe</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Kulayishwe ngu-<xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Faka</string>
-    <string name="directory_report">Bika</string>
-    <string name="directory_report_title">Bika i-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Kuthunyelwa kunjiniyela we-Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Isizathu</string>
-    <string name="directory_reported">Umbiko uthunyelwe</string>
-    <string name="directory_no_uploads">Akukho okulayishiwe</string>
-    <string name="directory_kind_script">Iskripthi</string>
-    <string name="directory_kind_theme">Itimu yomsindo</string>
-    <string name="directory_removed_by_sandfly">Kususwe yi-Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one">Ukudawuniloda okungu-<xliff:g id="count" example="1">%1$d</xliff:g></item>
-        <item quantity="other">Ukudawuniloda okungu-<xliff:g id="count" example="2">%1$d</xliff:g></item>
-    </plurals>
-    <string name="directory_delete_title">Susa i-<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Kuyasuswa enkombeni ye-Access Tech Screen Reader. Amakhophi afakiwe ayahlala.</string>
-    <string name="directory_delete">Susa</string>
     <string name="sound_themes_updates_category">Izibuyekezo</string>
     <string name="sound_themes_auto_update">Buyekeza amatimu omsindo ngokuzenzakalela</string>
     <plurals name="sound_themes_updated">

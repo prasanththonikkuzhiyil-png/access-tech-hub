@@ -3098,9 +3098,6 @@
     <string name="script_builder_recording_unnamed">ID သို့မဟုတ် အညွှန်း မရှိသော အရာများပေါ်ရှိ နှိပ်ချက်များကို မှတ်တမ်းမတင်ခဲ့ပါ။</string>
     <string name="hide_screen_turned_off_after_stop">ဖန်သားပြင် ဝှက်ရန် ပိတ်ထားသည်။ ဖန်သားပြင်ကို ဝှက်ပြီးချက်ချင်း Access Tech Screen Reader ကို ပိတ်ခဲ့သည်။</string>
     <string name="title_pref_window_names_on_app_change">အက်ပ်ပြောင်းသည့်အခါမှသာ ဝင်းဒိုး အမည်များ</string>
-    <string name="directory_rights_message">ဖြန့်ဝေခွင့်ရှိသော အကြောင်းအရာကိုသာ အပ်လုဒ်လုပ်ပါ- သင်ပြုလုပ်ထားသော သို့မဟုတ် မျှဝေခွင့်ရှိသော အကြောင်းအရာ။ ၎င်းသည် ကုဒ်နှင့် အသံများကဲ့သို့ အပ်လုဒ်ရှိ အရာအားလုံးနှင့် သက်ဆိုင်သည်။</string>
-    <string name="directory_rights_agree">သဘောတူပြီး အပ်လုဒ်လုပ်ရန်</string>
-    <string name="directory_version_removed">ဗားရှင်း <xliff:g id="version" example="1.2">%1$s</xliff:g> ကို Access Tech Screen Reader က ဖယ်ရှားခဲ့သည်- <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">ဘရေးလ် ထည့်သွင်းမှု</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">ဘရေးလ် ကီး နှိပ်ချက်များ</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">ဘရေးလ် ကီးများ</string>
@@ -3131,67 +3128,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">အဘိဓာန် ဒေါင်းလုဒ်လုပ်ပြီးပြီ</string>
     <string name="sandfly_keyboard_dictionary_download_failed">အဘိဓာန် ဒေါင်းလုဒ်လုပ်ခြင်း မအောင်မြင်ပါ</string>
     <string name="sandfly_keyboard_dictionary_deleted">အဘိဓာန် ဖျက်လိုက်သည်</string>
-    <string name="directory_reviews">သုံးသပ်ချက်များ</string>
-    <string name="directory_reviews_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ၏ သုံးသပ်ချက်များ</string>
-    <string name="directory_review">သုံးသပ်ချက်</string>
-    <string name="directory_review_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ၏ သုံးသပ်ချက်</string>
-    <string name="directory_no_reviews">သုံးသပ်ချက် မရှိပါ</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>၊ <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited"><xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g> တွင် တည်းဖြတ်ထားသည်</string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader က ဖယ်ရှားခဲ့သည်- <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">အကြောင်းရင်း- <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">သင့်သုံးသပ်ချက်</string>
-    <string name="directory_review_write">သုံးသပ်ချက် ရေးရန်</string>
-    <string name="directory_review_write_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ကို သုံးသပ်ရန်</string>
-    <string name="directory_review_edit_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ၏ သုံးသပ်ချက်ကို တည်းဖြတ်ရန်</string>
-    <string name="directory_review_rating">အဆင့်သတ်မှတ်ချက်</string>
-    <string name="directory_review_text">သုံးသပ်ချက် စာသား</string>
-    <string name="directory_review_report_title"><xliff:g id="name" example="Alex">%1$s</xliff:g> ၏ သုံးသပ်ချက်ကို တိုင်ကြားရန်</string>
-    <string name="directory_response_report_title"><xliff:g id="name" example="Alex">%1$s</xliff:g> ၏ တုံ့ပြန်ချက်ကို တိုင်ကြားရန်</string>
-    <string name="directory_review_delete_message">သင့်သုံးသပ်ချက်နှင့် ၎င်း၏ ယခင်ဗားရှင်းများကို ဖျက်မလား။</string>
-    <string name="directory_response_delete_message">သင့်တုံ့ပြန်ချက်နှင့် ၎င်း၏ ယခင်ဗားရှင်းများကို ဖျက်မလား။</string>
-    <string name="directory_response_from"><xliff:g id="name" example="Alex">%1$s</xliff:g> ၏ တုံ့ပြန်ချက်- <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">တုံ့ပြန်ချက်</string>
-    <string name="directory_response_by"><xliff:g id="name" example="Alex">%1$s</xliff:g> ၏ တုံ့ပြန်ချက်</string>
-    <string name="directory_respond">တုံ့ပြန်ရန်</string>
-    <string name="directory_review_revisions">သုံးသပ်ချက် ပြင်ဆင်မှုများ</string>
-    <string name="directory_response_revisions">တုံ့ပြန်ချက် ပြင်ဆင်မှုများ</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader က တည်းဖြတ်ထားသည်</string>
-    <string name="directory_review_edit">သုံးသပ်ချက်ကို တည်းဖြတ်ရန်</string>
-    <string name="directory_review_delete">သုံးသပ်ချက်ကို ဖျက်ရန်</string>
-    <string name="directory_response_edit">တုံ့ပြန်ချက်ကို တည်းဖြတ်ရန်</string>
-    <string name="directory_response_delete">တုံ့ပြန်ချက်ကို ဖျက်ရန်</string>
-    <string name="directory_response_title"><xliff:g id="name" example="Alex">%1$s</xliff:g> ထံ တုံ့ပြန်ချက်</string>
-    <string name="directory_notifications">သုံးသပ်ချက် အကြောင်းကြားချက်များ</string>
-    <string name="directory_no_notifications">အကြောင်းကြားချက် မရှိပါ</string>
-    <string name="directory_notification_unread">မဖတ်ရသေး</string>
-    <string name="directory_notification_review_new"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ၏ သုံးသပ်ချက်အသစ်</string>
-    <string name="directory_notification_review_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ၏ သုံးသပ်ချက်ကို တည်းဖြတ်ထားသည်</string>
-    <string name="directory_notification_review_deleted"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သင့်သုံးသပ်ချက်ကို Access Tech Screen Reader က ဖျက်လိုက်သည်</string>
-    <string name="directory_notification_review_restored"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သင့်သုံးသပ်ချက်ကို Access Tech Screen Reader က ပြန်ယူထားသည်</string>
-    <string name="directory_notification_review_support_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သင့်သုံးသပ်ချက်ကို Access Tech Screen Reader က တည်းဖြတ်ထားသည်</string>
-    <string name="directory_notification_review_revision_deleted"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သင့်သုံးသပ်ချက်၏ ယခင်ဗားရှင်းတစ်ခုကို Access Tech Screen Reader က ဖျက်လိုက်သည်</string>
-    <string name="directory_notification_response_new"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သင့်သုံးသပ်ချက်ကို တုံ့ပြန်ချက်</string>
-    <string name="directory_notification_response_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သင့်သုံးသပ်ချက်ကို တုံ့ပြန်ချက် တည်းဖြတ်ထားသည်</string>
-    <string name="directory_notification_response_deleted"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သုံးသပ်ချက်တစ်ခုကို သင့်တုံ့ပြန်ချက်အား Access Tech Screen Reader က ဖျက်လိုက်သည်</string>
-    <string name="directory_notification_response_restored"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သုံးသပ်ချက်တစ်ခုကို သင့်တုံ့ပြန်ချက်အား Access Tech Screen Reader က ပြန်ယူထားသည်</string>
-    <string name="directory_notification_response_support_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သုံးသပ်ချက်တစ်ခုကို သင့်တုံ့ပြန်ချက်အား Access Tech Screen Reader က တည်းဖြတ်ထားသည်</string>
-    <string name="directory_notification_response_revision_deleted"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> အတွက် သုံးသပ်ချက်တစ်ခုကို သင့်တုံ့ပြန်ချက်၏ ယခင်ဗားရှင်းတစ်ခုကို Access Tech Screen Reader က ဖျက်လိုက်သည်</string>
-    <string name="directory_review_error_own">သင့်ကိုယ်ပိုင် အပ်လုဒ်များကို သုံးသပ်၍ မရပါ။</string>
-    <string name="directory_review_error_owner">အပ်လုဒ်လုပ်သူသာ တုံ့ပြန်နိုင်သည်။</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader က ၎င်းကို ဖယ်ရှားခဲ့သည်။ ၎င်းကို ပြောင်း၍ မရပါ။</string>
-    <string name="directory_review_error_text">အများဆုံး အက္ခရာ 2000။</string>
-    <string name="directory_review_error_revisions">အကြိမ်များလွန်းစွာ တည်းဖြတ်ထားသည်။</string>
-    <string name="directory_review_error_not_found">မတွေ့ပါ။ ၎င်းကို ဖျက်ထားနိုင်သည်။</string>
-    <plurals name="directory_stars">
-        <item quantity="other">ကြယ် <xliff:g id="count" example="4">%1$d</xliff:g> ပွင့်</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="other">5 တွင် <xliff:g id="rating" example="4.5">%1$s</xliff:g> အဆင့်၊ သုံးသပ်ချက် <xliff:g id="count" example="12">%2$d</xliff:g> ခု</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="other">သုံးသပ်ချက် အကြောင်းကြားချက်အသစ် <xliff:g id="count" example="6">%1$d</xliff:g> ခု</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (ရုရှား)</string>
     <string name="dictation_gigaam_needs_model">GigaAM၊ ဒေါင်းလုဒ်လုပ်ထားသော မော်ဒယ် လိုအပ်သည်</string>
     <string name="title_pref_gigaam_models">GigaAM မော်ဒယ်များ (ရုရှား)</string>
@@ -3217,80 +3153,9 @@
     <string name="list_gestures_profile_title">လက်ဟန်များ- <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">လက်ဟန် မရှိပါ</string>
     <string name="list_app_gestures_none">ဤအက်ပ်တွင် လက်ဟန် မရှိပါ</string>
-    <string name="directory_kind_macro">မက်ခရို</string>
-    <string name="directory_kind_gesture_profile">လက်ဟန် ပရိုဖိုင်</string>
-    <string name="directory_kind_keymap">ကီးမြေပုံ</string>
-    <string name="directory_kind_app">အက်ပ်တစ်ခုရှိ လက်ဟန်များနှင့် ကီးဘုတ် ဖြတ်လမ်းများ</string>
-    <string name="directory_upload_title"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> ကို အပ်လုဒ်လုပ်ရန်</string>
-    <string name="directory_description">ဖော်ပြချက်</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> ကို အပ်လုဒ်လုပ်ပြီးပြီ၊ ဗားရှင်း <xliff:g id="version" example="2">%2$s</xliff:g>။</string>
-    <string name="directory_error_unchanged">လမ်းညွှန်ရှိ ဗားရှင်းနှင့် တူညီသည်။</string>
-    <string name="directory_replaces">ဤဖုန်းတွင် အစားထိုးမည့်အရာများ- <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">အစားထိုးရန်</string>
-    <string name="directory_updates_category">အပ်ဒိတ်များ</string>
-    <string name="directory_version">ဗားရှင်း <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">ဗားရှင်း <xliff:g id="version" example="2">%1$s</xliff:g>၊ ထည့်သွင်းထားသည်</string>
-    <string name="directory_update_available">ဗားရှင်း <xliff:g id="version" example="3">%1$s</xliff:g> ရနိုင်သည်၊ ဗားရှင်း <xliff:g id="installed" example="2">%2$s</xliff:g> ထည့်သွင်းထားသည်</string>
-    <string name="account_error_banned">ဤ Access Tech Screen Reader အကောင့်ကို ပိတ်ပင်ထားသည်။</string>
-    <string name="account_title">Access Tech Screen Reader အကောင့်</string>
-    <string name="account_not_signed_in">လက်မှတ်မထိုးဝင်ထားပါ</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>၊ <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Access Tech Screen Reader အကောင့်သို့ လက်မှတ်ထိုးဝင်ရန်</string>
-    <string name="account_sign_in_message">လက်မှတ်ထိုးဝင်သည့်အခါတိုင်း ဤလိပ်စာသို့ ကုဒ်တစ်ခု ပို့သည်။ လိပ်စာကို အခြားသူများအား မပြပါ။</string>
-    <string name="account_email">အီးမေးလ်လိပ်စာ</string>
-    <string name="account_code">ကုဒ်</string>
-    <string name="account_code_message"><xliff:g id="email" example="name@example.com">%1$s</xliff:g> သို့ ပို့ထားသော ကုဒ်ကို ထည့်ပါ။</string>
-    <string name="account_name">အပ်လုဒ်များတွင် ပြသမည့် အမည်</string>
-    <string name="account_name_message">အက္ခရာ 2 မှ 40။</string>
-    <string name="account_sign_out">လက်မှတ်ထိုးထွက်ရန်</string>
-    <string name="account_failed">မအောင်မြင်ပါ- <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">တောင်းဆိုမှု များလွန်းသည်။ နောက်မှ ထပ်စမ်းကြည့်ပါ။</string>
-    <string name="account_error_email">မှန်ကန်သော အီးမေးလ်လိပ်စာ မဟုတ်ပါ။</string>
-    <string name="account_error_code">မှားယွင်းသော သို့မဟုတ် သက်တမ်းကုန်သော ကုဒ်။</string>
-    <string name="account_error_name">အမည်သည် အက္ခရာ 2 မှ 40 ဖြစ်ရမည်။</string>
-    <string name="account_error_unavailable">လက်မှတ်ထိုးဝင်ရန် အီးမေးလ်များကို ယခု ပို့၍ မရပါ။ နောက်မှ ထပ်စမ်းကြည့်ပါ။</string>
-    <string name="account_error_token">လက်မှတ်ထိုးထွက်ပြီးပြီ။ ပြန်လည် လက်မှတ်ထိုးဝင်ပါ။</string>
-    <string name="sandfly_directory">Access Tech Screen Reader လမ်းညွှန်</string>
-    <string name="script_from_directory">Access Tech Screen Reader လမ်းညွှန်မှ။</string>
-    <string name="directory_upload">Access Tech Screen Reader လမ်းညွှန်သို့ အပ်လုဒ်လုပ်ရန်</string>
-    <string name="directory_uploading">အပ်လုဒ်လုပ်နေသည်</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> ကို အပ်လုဒ်လုပ်ပြီးပြီ။</string>
-    <string name="directory_uploaded_script">Access Tech Screen Reader က လက်မှတ်ထိုးပြီးမှသာ ထည့်သွင်းထားသော မိတ္တူများသည် ဤဗားရှင်းသို့ အလိုအလျောက် အပ်ဒိတ်ဖြစ်မည်။</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader လမ်းညွှန်သို့ အပ်လုဒ်လုပ်ရန် ဗားရှင်း လိုအပ်သည်။</string>
     <string name="sound_theme_version">ဗားရှင်း</string>
     <string name="sound_theme_set_version">ဗားရှင်း သတ်မှတ်ရန်</string>
     <string name="sound_theme_version_value">ဗားရှင်း <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">ဤအကောင့်သည် Access Tech Screen Reader လမ်းညွှန်သို့ အပ်လုဒ်လုပ်၍ မရပါ။</string>
-    <string name="directory_error_taken">အခြားအကောင့်တစ်ခုက ဤ ID ပါသော စခရစ် သို့မဟုတ် ဤအမည်ပါသော အပြင်အဆင်ကို အပ်လုဒ်လုပ်ထားသည်။</string>
-    <string name="directory_error_removed">Access Tech Screen Reader က ဤအရာကို လမ်းညွှန်မှ ဖယ်ရှားခဲ့သည်။</string>
-    <string name="directory_error_version">ဗားရှင်းသည် <xliff:g id="version" example="1.2">%1$s</xliff:g> ထက် မြင့်ရမည်။</string>
-    <string name="directory_error_duplicate">လမ်းညွှန်ရှိ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> နှင့် တူညီသည်။</string>
-    <string name="directory_error_large">ဖိုင် ကြီးလွန်းသည်။</string>
-    <string name="directory_error_invalid">အပ်လုဒ်လုပ်၍ မရပါ- <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">ရှာရန်</string>
-    <string name="directory_empty">မည်သည့်အရာမျှ အပ်လုဒ်မလုပ်ရသေးပါ</string>
-    <string name="directory_none_found">ဘာမျှ မတွေ့ပါ</string>
-    <string name="directory_more">ထပ်ပြရန်</string>
-    <string name="directory_uploads_category">အပ်လုဒ်များ</string>
-    <string name="directory_your_uploads">သင့်အပ်လုဒ်များ</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by"><xliff:g id="name" example="Alex">%1$s</xliff:g> က အပ်လုဒ်လုပ်ထားသည်</string>
-    <string name="directory_install">ထည့်သွင်းရန်</string>
-    <string name="directory_report">တိုင်ကြားရန်</string>
-    <string name="directory_report_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ကို တိုင်ကြားရန်</string>
-    <string name="directory_report_message">Access Tech Screen Reader ဆော့ဖ်ဝဲရေးသူထံ ပို့သည်။</string>
-    <string name="directory_report_reason">အကြောင်းရင်း</string>
-    <string name="directory_reported">တိုင်ကြားချက် ပို့ပြီးပြီ</string>
-    <string name="directory_no_uploads">အပ်လုဒ် မရှိပါ</string>
-    <string name="directory_kind_script">စခရစ်</string>
-    <string name="directory_kind_theme">အသံအပြင်အဆင်</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader က ဖယ်ရှားခဲ့သည်</string>
-    <plurals name="directory_downloads">
-        <item quantity="other">ဒေါင်းလုဒ် <xliff:g id="count" example="2">%1$d</xliff:g> ကြိမ်</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ကို ဖျက်မလား။</string>
-    <string name="directory_delete_message">၎င်းကို Access Tech Screen Reader လမ်းညွှန်မှ ဖယ်ရှားမည်။ ထည့်သွင်းထားသော မိတ္တူများ ကျန်ရှိမည်။</string>
-    <string name="directory_delete">ဖျက်ရန်</string>
     <string name="sound_themes_updates_category">အပ်ဒိတ်များ</string>
     <string name="sound_themes_auto_update">အသံအပြင်အဆင်များကို အလိုအလျောက် အပ်ဒိတ်လုပ်ရန်</string>
     <plurals name="sound_themes_updated">

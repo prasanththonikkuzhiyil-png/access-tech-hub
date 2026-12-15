@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Vajutusi üksustele, millel pole ID-d ega silti, ei salvestatud.</string>
     <string name="hide_screen_turned_off_after_stop">Ekraanikuva peitmine on välja lülitatud. Access Tech Screen Reader lülitati välja kohe pärast ekraanikuva peitmist.</string>
     <string name="title_pref_window_names_on_app_change">Akende nimed ainult rakenduse vahetumisel</string>
-    <string name="directory_rights_message">Laadige üles ainult sisu, mida teil on õigus levitada: sisu, mille olete ise loonud või mille jagamiseks teil on luba. See kehtib kõigele üleslaaditavale, näiteks koodile ja helidele.</string>
-    <string name="directory_rights_agree">Nõustu ja laadi üles</string>
-    <string name="directory_version_removed">Access Tech Screen Reader eemaldas versiooni <xliff:g id="version" example="1.2">%1$s</xliff:g>: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Braille sisestus</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Braille klahvide vajutused</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Braille klahvid</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Sõnastik laaditi alla</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Sõnastiku allalaadimine ebaõnnestus</string>
     <string name="sandfly_keyboard_dictionary_deleted">Sõnastik kustutati</string>
-    <string name="directory_reviews">Arvustused</string>
-    <string name="directory_reviews_of">Arvustused: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Arvustus</string>
-    <string name="directory_review_of">Arvustus: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Arvustusi pole</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">muudetud <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader eemaldas: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Põhjus: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Teie arvustus</string>
-    <string name="directory_review_write">Kirjuta arvustus</string>
-    <string name="directory_review_write_title">Arvusta: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Muuda arvustust: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Hinnang</string>
-    <string name="directory_review_text">Arvustuse tekst</string>
-    <string name="directory_review_report_title">Teavita arvustusest, autor <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Teavita vastusest, autor <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Kas kustutada teie arvustus ja selle varasemad versioonid?</string>
-    <string name="directory_response_delete_message">Kas kustutada teie vastus ja selle varasemad versioonid?</string>
-    <string name="directory_response_from">Vastus, <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Vastus</string>
-    <string name="directory_response_by">Vastus, <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Vasta</string>
-    <string name="directory_review_revisions">Arvustuse versioonid</string>
-    <string name="directory_response_revisions">Vastuse versioonid</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader muudetud</string>
-    <string name="directory_review_edit">Muuda arvustust</string>
-    <string name="directory_review_delete">Kustuta arvustus</string>
-    <string name="directory_response_edit">Muuda vastust</string>
-    <string name="directory_response_delete">Kustuta vastus</string>
-    <string name="directory_response_title">Vastus arvustusele, autor <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Arvustuste märguanded</string>
-    <string name="directory_no_notifications">Märguandeid pole</string>
-    <string name="directory_notification_unread">Lugemata</string>
-    <string name="directory_notification_review_new">Uus arvustus: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Arvustust muudeti: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader kustutas teie arvustuse: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader taastas teie arvustuse: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader muutis teie arvustust: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader kustutas teie arvustuse varasema versiooni: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Vastus teie arvustusele: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Vastust teie arvustusele muudeti: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader kustutas teie vastuse arvustusele: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader taastas teie vastuse arvustusele: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader muutis teie vastust arvustusele: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader kustutas teie arvustusele antud vastuse varasema versiooni: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Oma üleslaadimisi ei saa arvustada.</string>
-    <string name="directory_review_error_owner">Vastata saab ainult üleslaadija.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader eemaldas selle. Seda ei saa muuta.</string>
-    <string name="directory_review_error_text">Kuni 2000 märki.</string>
-    <string name="directory_review_error_revisions">Liiga palju kordi muudetud.</string>
-    <string name="directory_review_error_not_found">Ei leitud. See võib olla kustutatud.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> täht</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> tähte</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Hinnang <xliff:g id="rating" example="4.5">%1$s</xliff:g>/5, <xliff:g id="count" example="1">%2$d</xliff:g> arvustus</item>
-        <item quantity="other">Hinnang <xliff:g id="rating" example="4.5">%1$s</xliff:g>/5, <xliff:g id="count" example="12">%2$d</xliff:g> arvustust</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> uus arvustuste märguanne</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> uut arvustuste märguannet</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (vene)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, vajab allalaaditud mudelit</string>
     <string name="title_pref_gigaam_models">GigaAM-i mudelid (vene)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Liigutused: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Liigutusi pole</string>
     <string name="list_app_gestures_none">Selles rakenduses pole liigutusi</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Liigutuste profiil</string>
-    <string name="directory_kind_keymap">Klahvitabel</string>
-    <string name="directory_kind_app">Rakenduse liigutused ja kiirklahvid</string>
-    <string name="directory_upload_title">Laadi üles: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Kirjeldus</string>
-    <string name="directory_uploaded_item">Üles laaditud: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, versioon <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Sama mis kataloogis olev versioon.</string>
-    <string name="directory_replaces">Asendab selles telefonis: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Asenda</string>
-    <string name="directory_updates_category">Värskendused</string>
-    <string name="directory_version">Versioon <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Versioon <xliff:g id="version" example="2">%1$s</xliff:g>, installitud</string>
-    <string name="directory_update_available">Versioon <xliff:g id="version" example="3">%1$s</xliff:g> saadaval, versioon <xliff:g id="installed" example="2">%2$s</xliff:g> installitud</string>
-    <string name="account_error_banned">See Access Tech Screen Reader konto on blokeeritud.</string>
-    <string name="account_title">Access Tech Screen Reader konto</string>
-    <string name="account_not_signed_in">Pole sisse logitud</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Logi Access Tech Screen Reader kontole sisse</string>
-    <string name="account_sign_in_message">Igal sisselogimisel saadetakse sellele aadressile kood. Aadressi teistele ei näidata.</string>
-    <string name="account_email">E-posti aadress</string>
-    <string name="account_code">Kood</string>
-    <string name="account_code_message">Sisestage kood, mis saadeti aadressile <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Üleslaadimistel kuvatav nimi</string>
-    <string name="account_name_message">2 kuni 40 märki.</string>
-    <string name="account_sign_out">Logi välja</string>
-    <string name="account_failed">Ebaõnnestus: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Liiga palju päringuid. Proovige hiljem uuesti.</string>
-    <string name="account_error_email">Sobimatu e-posti aadress.</string>
-    <string name="account_error_code">Vale või aegunud kood.</string>
-    <string name="account_error_name">Nimi peab olema 2 kuni 40 märki pikk.</string>
-    <string name="account_error_unavailable">Sisselogimise e-kirju ei saa praegu saata. Proovige hiljem uuesti.</string>
-    <string name="account_error_token">Välja logitud. Logige uuesti sisse.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader kataloog</string>
-    <string name="script_from_directory">Access Tech Screen Reader kataloogist.</string>
-    <string name="directory_upload">Laadi üles Access Tech Screen Reader kataloogi</string>
-    <string name="directory_uploading">Üleslaadimine</string>
-    <string name="directory_uploaded">Üles laaditud: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Installitud koopiad värskendatakse sellele versioonile automaatselt alles pärast seda, kui Access Tech Screen Reader on selle allkirjastanud.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader kataloogi üleslaadimistel peab olema versioon.</string>
     <string name="sound_theme_version">Versioon</string>
     <string name="sound_theme_set_version">Määra versioon</string>
     <string name="sound_theme_version_value">Versioon <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">See konto ei saa Access Tech Screen Reader kataloogi üles laadida.</string>
-    <string name="directory_error_taken">Teine konto on üles laadinud selle ID-ga skripti või selle nimega teema.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader eemaldas selle üksuse kataloogist.</string>
-    <string name="directory_error_version">Versioon peab olema kõrgem kui <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Sama mis kataloogis olev üksus: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>.</string>
-    <string name="directory_error_large">Fail on liiga suur.</string>
-    <string name="directory_error_invalid">Ei saa üles laadida: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Otsi</string>
-    <string name="directory_empty">Midagi pole veel üles laaditud</string>
-    <string name="directory_none_found">Midagi ei leitud</string>
-    <string name="directory_more">Kuva rohkem</string>
-    <string name="directory_uploads_category">Üleslaadimised</string>
-    <string name="directory_your_uploads">Teie üleslaadimised</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Üleslaadija: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Installi</string>
-    <string name="directory_report">Teavita</string>
-    <string name="directory_report_title">Teavita: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Saadetakse Access Tech Screen Reader arendajale.</string>
-    <string name="directory_report_reason">Põhjus</string>
-    <string name="directory_reported">Teavitus saadeti</string>
-    <string name="directory_no_uploads">Üleslaadimisi pole</string>
-    <string name="directory_kind_script">Skript</string>
-    <string name="directory_kind_theme">Heliteema</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader eemaldas</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> allalaadimine</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> allalaadimist</item>
-    </plurals>
-    <string name="directory_delete_title">Kas kustutada <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">See eemaldatakse Access Tech Screen Reader kataloogist. Installitud koopiad jäävad alles.</string>
-    <string name="directory_delete">Kustuta</string>
     <string name="sound_themes_updates_category">Värskendused</string>
     <string name="sound_themes_auto_update">Värskenda heliteemasid automaatselt</string>
     <plurals name="sound_themes_updated">

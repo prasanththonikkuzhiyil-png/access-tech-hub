@@ -3098,9 +3098,6 @@
     <string name="script_builder_recording_unnamed">ການກົດລາຍການທີ່ບໍ່ມີ ID ຫຼື ປ້າຍກຳກັບ ບໍ່ໄດ້ຖືກບັນທຶກ.</string>
     <string name="hide_screen_turned_off_after_stop">ເຊື່ອງໜ້າຈໍປິດຢູ່. Access Tech Screen Reader ຖືກປິດທັນທີຫຼັງຈາກເຊື່ອງໜ້າຈໍ.</string>
     <string name="title_pref_window_names_on_app_change">ຊື່ປ່ອງຢ້ຽມສະເພາະເມື່ອແອັບປ່ຽນ</string>
-    <string name="directory_rights_message">ອັບໂຫຼດສະເພາະເນື້ອຫາທີ່ທ່ານມີສິດແຈກຢາຍ: ເນື້ອຫາທີ່ທ່ານສ້າງ ຫຼື ທີ່ທ່ານໄດ້ຮັບອະນຸຍາດໃຫ້ແບ່ງປັນ. ສິ່ງນີ້ໃຊ້ກັບທຸກຢ່າງໃນການອັບໂຫຼດ ເຊັ່ນ: ໂຄດ ແລະ ສຽງ.</string>
-    <string name="directory_rights_agree">ຍອມຮັບ ແລະ ອັບໂຫຼດ</string>
-    <string name="directory_version_removed">ເວີຊັນ <xliff:g id="version" example="1.2">%1$s</xliff:g> ຖືກ Access Tech Screen Reader ເອົາອອກ: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">ການປ້ອນອັກສອນນູນ</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">ການກົດປຸ່ມອັກສອນນູນ</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">ປຸ່ມອັກສອນນູນ</string>
@@ -3131,67 +3128,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">ດາວໂຫຼດວັດຈະນານຸກົມແລ້ວ</string>
     <string name="sandfly_keyboard_dictionary_download_failed">ດາວໂຫຼດວັດຈະນານຸກົມບໍ່ສຳເລັດ</string>
     <string name="sandfly_keyboard_dictionary_deleted">ລຶບວັດຈະນານຸກົມແລ້ວ</string>
-    <string name="directory_reviews">ການຣີວິວ</string>
-    <string name="directory_reviews_of">ການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">ການຣີວິວ</string>
-    <string name="directory_review_of">ການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">ບໍ່ມີການຣີວິວ</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">ແກ້ໄຂເມື່ອ <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">ຖືກ Access Tech Screen Reader ເອົາອອກ: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">ເຫດຜົນ: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">ການຣີວິວຂອງທ່ານ</string>
-    <string name="directory_review_write">ຂຽນການຣີວິວ</string>
-    <string name="directory_review_write_title">ຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">ແກ້ໄຂການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">ຄະແນນ</string>
-    <string name="directory_review_text">ຂໍ້ຄວາມຣີວິວ</string>
-    <string name="directory_review_report_title">ລາຍງານການຣີວິວໂດຍ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">ລາຍງານການຕອບກັບໂດຍ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">ລຶບການຣີວິວຂອງທ່ານ ແລະ ເວີຊັນກ່ອນໜ້າຂອງມັນບໍ?</string>
-    <string name="directory_response_delete_message">ລຶບການຕອບກັບຂອງທ່ານ ແລະ ເວີຊັນກ່ອນໜ້າຂອງມັນບໍ?</string>
-    <string name="directory_response_from">ການຕອບກັບຈາກ <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">ການຕອບກັບ</string>
-    <string name="directory_response_by">ການຕອບກັບຈາກ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">ຕອບກັບ</string>
-    <string name="directory_review_revisions">ການແກ້ໄຂຂອງການຣີວິວ</string>
-    <string name="directory_response_revisions">ການແກ້ໄຂຂອງການຕອບກັບ</string>
-    <string name="directory_review_edited_by_sandfly">ແກ້ໄຂໂດຍ Access Tech Screen Reader</string>
-    <string name="directory_review_edit">ແກ້ໄຂການຣີວິວ</string>
-    <string name="directory_review_delete">ລຶບການຣີວິວ</string>
-    <string name="directory_response_edit">ແກ້ໄຂການຕອບກັບ</string>
-    <string name="directory_response_delete">ລຶບການຕອບກັບ</string>
-    <string name="directory_response_title">ການຕອບກັບຫາ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">ການແຈ້ງເຕືອນການຣີວິວ</string>
-    <string name="directory_no_notifications">ບໍ່ມີການແຈ້ງເຕືອນ</string>
-    <string name="directory_notification_unread">ຍັງບໍ່ໄດ້ອ່ານ</string>
-    <string name="directory_notification_review_new">ການຣີວິວໃໝ່ຂອງ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">ການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ຖືກແກ້ໄຂແລ້ວ</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader ລຶບການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ຂອງທ່ານແລ້ວ</string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader ກູ້ຄືນການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ຂອງທ່ານແລ້ວ</string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader ແກ້ໄຂການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ຂອງທ່ານແລ້ວ</string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader ລຶບເວີຊັນກ່ອນໜ້າຂອງການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ຂອງທ່ານແລ້ວ</string>
-    <string name="directory_notification_response_new">ການຕອບກັບການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ຂອງທ່ານ</string>
-    <string name="directory_notification_response_edited">ການຕອບກັບການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ຂອງທ່ານຖືກແກ້ໄຂແລ້ວ</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader ລຶບການຕອບກັບຂອງທ່ານຕໍ່ການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ແລ້ວ</string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader ກູ້ຄືນການຕອບກັບຂອງທ່ານຕໍ່ການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ແລ້ວ</string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader ແກ້ໄຂການຕອບກັບຂອງທ່ານຕໍ່ການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ແລ້ວ</string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader ລຶບເວີຊັນກ່ອນໜ້າຂອງການຕອບກັບຂອງທ່ານຕໍ່ການຣີວິວ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ແລ້ວ</string>
-    <string name="directory_review_error_own">ບໍ່ສາມາດຣີວິວການອັບໂຫຼດຂອງທ່ານເອງໄດ້.</string>
-    <string name="directory_review_error_owner">ສະເພາະຜູ້ອັບໂຫຼດເທົ່ານັ້ນທີ່ຕອບກັບໄດ້.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader ເອົາອັນນີ້ອອກແລ້ວ. ບໍ່ສາມາດປ່ຽນແປງໄດ້.</string>
-    <string name="directory_review_error_text">ສູງສຸດ 2000 ຕົວອັກສອນ.</string>
-    <string name="directory_review_error_revisions">ແກ້ໄຂຫຼາຍເທື່ອເກີນໄປ.</string>
-    <string name="directory_review_error_not_found">ບໍ່ພົບ. ມັນອາດຈະຖືກລຶບແລ້ວ.</string>
-    <plurals name="directory_stars">
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> ດາວ</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="other">ຄະແນນ <xliff:g id="rating" example="4.5">%1$s</xliff:g> ຈາກ 5, <xliff:g id="count" example="12">%2$d</xliff:g> ການຣີວິວ</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> ການແຈ້ງເຕືອນການຣີວິວໃໝ່</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (ຣັດເຊຍ)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, ຕ້ອງການໂມເດວທີ່ດາວໂຫຼດແລ້ວ</string>
     <string name="title_pref_gigaam_models">ໂມເດວ GigaAM (ຣັດເຊຍ)</string>
@@ -3217,80 +3153,9 @@
     <string name="list_gestures_profile_title">ທ່າທາງ: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">ບໍ່ມີທ່າທາງ</string>
     <string name="list_app_gestures_none">ບໍ່ມີທ່າທາງໃນແອັບນີ້</string>
-    <string name="directory_kind_macro">ມາໂຄຣ</string>
-    <string name="directory_kind_gesture_profile">ໂປຣໄຟລ໌ທ່າທາງ</string>
-    <string name="directory_kind_keymap">ຄີແມັບ</string>
-    <string name="directory_kind_app">ທ່າທາງ ແລະ ທາງລັດແປ້ນພິມໃນແອັບໜຶ່ງ</string>
-    <string name="directory_upload_title">ອັບໂຫຼດ <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">ຄຳອະທິບາຍ</string>
-    <string name="directory_uploaded_item">ອັບໂຫຼດ <xliff:g id="name" example="WhatsApp">%1$s</xliff:g> ແລ້ວ, ເວີຊັນ <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">ຄືກັນກັບເວີຊັນໃນໄດເຣັກທໍຣີ.</string>
-    <string name="directory_replaces">ແທນທີ່ໃນໂທລະສັບນີ້: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">ແທນທີ່</string>
-    <string name="directory_updates_category">ອັບເດດ</string>
-    <string name="directory_version">ເວີຊັນ <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">ເວີຊັນ <xliff:g id="version" example="2">%1$s</xliff:g>, ຕິດຕັ້ງແລ້ວ</string>
-    <string name="directory_update_available">ມີເວີຊັນ <xliff:g id="version" example="3">%1$s</xliff:g>, ຕິດຕັ້ງເວີຊັນ <xliff:g id="installed" example="2">%2$s</xliff:g> ແລ້ວ</string>
-    <string name="account_error_banned">ບັນຊີ Access Tech Screen Reader ນີ້ຖືກຫ້າມ.</string>
-    <string name="account_title">ບັນຊີ Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">ບໍ່ໄດ້ເຂົ້າສູ່ລະບົບ</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">ເຂົ້າສູ່ລະບົບບັນຊີ Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">ລະຫັດຈະຖືກສົ່ງໄປທີ່ທີ່ຢູ່ນີ້ທຸກເທື່ອທີ່ທ່ານເຂົ້າສູ່ລະບົບ. ທີ່ຢູ່ຈະບໍ່ຖືກສະແດງໃຫ້ຜູ້ອື່ນເຫັນ.</string>
-    <string name="account_email">ທີ່ຢູ່ອີເມວ</string>
-    <string name="account_code">ລະຫັດ</string>
-    <string name="account_code_message">ໃສ່ລະຫັດທີ່ສົ່ງໄປທີ່ <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">ຊື່ທີ່ສະແດງໃນການອັບໂຫຼດ</string>
-    <string name="account_name_message">2 ຫາ 40 ຕົວອັກສອນ.</string>
-    <string name="account_sign_out">ອອກຈາກລະບົບ</string>
-    <string name="account_failed">ບໍ່ສຳເລັດ: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">ຄຳຮ້ອງຂໍຫຼາຍເກີນໄປ. ລອງໃໝ່ພາຍຫຼັງ.</string>
-    <string name="account_error_email">ບໍ່ແມ່ນທີ່ຢູ່ອີເມວທີ່ຖືກຕ້ອງ.</string>
-    <string name="account_error_code">ລະຫັດຜິດ ຫຼື ໝົດອາຍຸ.</string>
-    <string name="account_error_name">ຊື່ຕ້ອງມີ 2 ຫາ 40 ຕົວອັກສອນ.</string>
-    <string name="account_error_unavailable">ບໍ່ສາມາດສົ່ງອີເມວເຂົ້າສູ່ລະບົບໄດ້ໃນຕອນນີ້. ລອງໃໝ່ພາຍຫຼັງ.</string>
-    <string name="account_error_token">ອອກຈາກລະບົບແລ້ວ. ເຂົ້າສູ່ລະບົບອີກຄັ້ງ.</string>
-    <string name="sandfly_directory">ໄດເຣັກທໍຣີ Access Tech Screen Reader</string>
-    <string name="script_from_directory">ຈາກໄດເຣັກທໍຣີ Access Tech Screen Reader.</string>
-    <string name="directory_upload">ອັບໂຫຼດໄປໄດເຣັກທໍຣີ Access Tech Screen Reader</string>
-    <string name="directory_uploading">ກຳລັງອັບໂຫຼດ</string>
-    <string name="directory_uploaded">ອັບໂຫຼດ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> ແລ້ວ.</string>
-    <string name="directory_uploaded_script">ສຳເນົາທີ່ຕິດຕັ້ງແລ້ວຈະອັບເດດເປັນເວີຊັນນີ້ອັດຕະໂນມັດ ຫຼັງຈາກ Access Tech Screen Reader ເຊັນມັນແລ້ວເທົ່ານັ້ນ.</string>
-    <string name="directory_theme_needs_version">ການອັບໂຫຼດໄປໄດເຣັກທໍຣີ Access Tech Screen Reader ຕ້ອງມີເວີຊັນ.</string>
     <string name="sound_theme_version">ເວີຊັນ</string>
     <string name="sound_theme_set_version">ຕັ້ງເວີຊັນ</string>
     <string name="sound_theme_version_value">ເວີຊັນ <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">ບັນຊີນີ້ບໍ່ສາມາດອັບໂຫຼດໄປໄດເຣັກທໍຣີ Access Tech Screen Reader ໄດ້.</string>
-    <string name="directory_error_taken">ບັນຊີອື່ນໄດ້ອັບໂຫຼດສະຄຣິບທີ່ມີ ID ນີ້ ຫຼື ທີມທີ່ມີຊື່ນີ້ແລ້ວ.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader ເອົາລາຍການນີ້ອອກຈາກໄດເຣັກທໍຣີແລ້ວ.</string>
-    <string name="directory_error_version">ເວີຊັນຕ້ອງສູງກວ່າ <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">ຄືກັນກັບ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ໃນໄດເຣັກທໍຣີ.</string>
-    <string name="directory_error_large">ໄຟລ໌ໃຫຍ່ເກີນໄປ.</string>
-    <string name="directory_error_invalid">ອັບໂຫຼດບໍ່ໄດ້: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">ຊອກຫາ</string>
-    <string name="directory_empty">ຍັງບໍ່ມີຫຍັງຖືກອັບໂຫຼດ</string>
-    <string name="directory_none_found">ບໍ່ພົບຫຍັງ</string>
-    <string name="directory_more">ສະແດງເພີ່ມເຕີມ</string>
-    <string name="directory_uploads_category">ການອັບໂຫຼດ</string>
-    <string name="directory_your_uploads">ການອັບໂຫຼດຂອງທ່ານ</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">ອັບໂຫຼດໂດຍ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">ຕິດຕັ້ງ</string>
-    <string name="directory_report">ລາຍງານ</string>
-    <string name="directory_report_title">ລາຍງານ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">ສົ່ງໄປຫາຜູ້ພັດທະນາ Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">ເຫດຜົນ</string>
-    <string name="directory_reported">ສົ່ງລາຍງານແລ້ວ</string>
-    <string name="directory_no_uploads">ບໍ່ມີການອັບໂຫຼດ</string>
-    <string name="directory_kind_script">ສະຄຣິບ</string>
-    <string name="directory_kind_theme">ຮູບແບບສຽງ</string>
-    <string name="directory_removed_by_sandfly">ຖືກ Access Tech Screen Reader ເອົາອອກ</string>
-    <plurals name="directory_downloads">
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> ການດາວໂຫຼດ</item>
-    </plurals>
-    <string name="directory_delete_title">ລຶບ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ບໍ?</string>
-    <string name="directory_delete_message">ມັນຈະຖືກເອົາອອກຈາກໄດເຣັກທໍຣີ Access Tech Screen Reader. ສຳເນົາທີ່ຕິດຕັ້ງແລ້ວຍັງຄົງຢູ່.</string>
-    <string name="directory_delete">ລຶບ</string>
     <string name="sound_themes_updates_category">ອັບເດດ</string>
     <string name="sound_themes_auto_update">ອັບເດດຮູບແບບສຽງອັດຕະໂນມັດ</string>
     <plurals name="sound_themes_updated">

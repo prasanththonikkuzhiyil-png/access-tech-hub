@@ -3207,9 +3207,6 @@
     <string name="script_builder_recording_unnamed">Penekanan pada item tanpa ID atau label tidak direkam.</string>
     <string name="hide_screen_turned_off_after_stop">Sembunyikan layar nonaktif. Access Tech Screen Reader dinonaktifkan tepat setelah layar disembunyikan.</string>
     <string name="title_pref_window_names_on_app_change">Nama jendela hanya saat aplikasi berganti</string>
-    <string name="directory_rights_message">Hanya unggah konten yang berhak Anda distribusikan: konten yang Anda buat, atau yang boleh Anda bagikan. Ini berlaku untuk semua isi unggahan, seperti kode dan suara.</string>
-    <string name="directory_rights_agree">Setuju dan unggah</string>
-    <string name="directory_version_removed">Versi <xliff:g id="version" example="1.2">%1$s</xliff:g> dihapus oleh Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
   <string name="list_reading_no_list">Tidak berada di daftar</string>
   <string name="permission_keyboard_input_label">mengambil tombol dari Access Tech Screen Reader</string>
   <string name="permission_keyboard_input_description">Mengizinkan aplikasi untuk mengambil alih tombol dari Access Tech Screen Reader, juga saat aplikasi tidak berada di depan. Anda dapat menonaktifkannya untuk aplikasi itu di setelan Access Tech Screen Reader.</string>

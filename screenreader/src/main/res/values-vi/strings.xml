@@ -3094,9 +3094,6 @@
     <string name="script_builder_recording_unnamed">Các lần nhấn vào mục không có ID hoặc nhãn đã không được ghi.</string>
     <string name="hide_screen_turned_off_after_stop">Ẩn màn hình đang tắt. Access Tech Screen Reader đã bị tắt ngay sau khi màn hình bị ẩn.</string>
     <string name="title_pref_window_names_on_app_change">Tên cửa sổ chỉ khi ứng dụng thay đổi</string>
-    <string name="directory_rights_message">Chỉ tải lên nội dung bạn có quyền phân phối: nội dung bạn tạo, hoặc nội dung bạn được phép chia sẻ. Điều này áp dụng cho mọi thứ trong bản tải lên, chẳng hạn như mã và âm thanh.</string>
-    <string name="directory_rights_agree">Đồng ý và tải lên</string>
-    <string name="directory_version_removed">Access Tech Screen Reader đã xoá phiên bản <xliff:g id="version" example="1.2">%1$s</xliff:g>: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Nhập chữ nổi</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Cách nhấn phím chữ nổi</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Phím chữ nổi</string>
@@ -3127,67 +3124,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Đã tải từ điển xuống</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Không tải được từ điển xuống</string>
     <string name="sandfly_keyboard_dictionary_deleted">Đã xoá từ điển</string>
-    <string name="directory_reviews">Bài đánh giá</string>
-    <string name="directory_reviews_of">Bài đánh giá về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Bài đánh giá</string>
-    <string name="directory_review_of">Bài đánh giá về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Không có bài đánh giá nào</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">đã chỉnh sửa <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader đã xoá: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Lý do: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Bài đánh giá của bạn</string>
-    <string name="directory_review_write">Viết bài đánh giá</string>
-    <string name="directory_review_write_title">Đánh giá <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Chỉnh sửa bài đánh giá về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Xếp hạng</string>
-    <string name="directory_review_text">Nội dung đánh giá</string>
-    <string name="directory_review_report_title">Báo cáo bài đánh giá của <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Báo cáo phản hồi của <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Xoá bài đánh giá của bạn và các phiên bản trước của nó?</string>
-    <string name="directory_response_delete_message">Xoá phản hồi của bạn và các phiên bản trước của nó?</string>
-    <string name="directory_response_from">Phản hồi từ <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Phản hồi</string>
-    <string name="directory_response_by">Phản hồi từ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Phản hồi</string>
-    <string name="directory_review_revisions">Các bản sửa đổi bài đánh giá</string>
-    <string name="directory_response_revisions">Các bản sửa đổi phản hồi</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader đã chỉnh sửa</string>
-    <string name="directory_review_edit">Chỉnh sửa bài đánh giá</string>
-    <string name="directory_review_delete">Xoá bài đánh giá</string>
-    <string name="directory_response_edit">Chỉnh sửa phản hồi</string>
-    <string name="directory_response_delete">Xoá phản hồi</string>
-    <string name="directory_response_title">Phản hồi <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Thông báo về bài đánh giá</string>
-    <string name="directory_no_notifications">Không có thông báo nào</string>
-    <string name="directory_notification_unread">Chưa đọc</string>
-    <string name="directory_notification_review_new">Bài đánh giá mới về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Bài đánh giá về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> đã được chỉnh sửa</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader đã xoá bài đánh giá của bạn về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader đã khôi phục bài đánh giá của bạn về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader đã chỉnh sửa bài đánh giá của bạn về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader đã xoá một phiên bản trước của bài đánh giá của bạn về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Phản hồi cho bài đánh giá của bạn về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Phản hồi cho bài đánh giá của bạn về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> đã được chỉnh sửa</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader đã xoá phản hồi của bạn cho một bài đánh giá về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader đã khôi phục phản hồi của bạn cho một bài đánh giá về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader đã chỉnh sửa phản hồi của bạn cho một bài đánh giá về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader đã xoá một phiên bản trước của phản hồi của bạn cho một bài đánh giá về <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Không thể đánh giá nội dung do chính bạn tải lên.</string>
-    <string name="directory_review_error_owner">Chỉ người tải lên mới có thể phản hồi.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader đã xoá nội dung này. Không thể thay đổi.</string>
-    <string name="directory_review_error_text">Tối đa 2000 ký tự.</string>
-    <string name="directory_review_error_revisions">Đã chỉnh sửa quá nhiều lần.</string>
-    <string name="directory_review_error_not_found">Không tìm thấy. Có thể nội dung đã bị xoá.</string>
-    <plurals name="directory_stars">
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> sao</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="other">Xếp hạng <xliff:g id="rating" example="4.5">%1$s</xliff:g>/5, <xliff:g id="count" example="12">%2$d</xliff:g> bài đánh giá</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> thông báo mới về bài đánh giá</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (tiếng Nga)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, cần tải mô hình xuống</string>
     <string name="title_pref_gigaam_models">Mô hình GigaAM (tiếng Nga)</string>
@@ -3213,80 +3149,9 @@
     <string name="list_gestures_profile_title">Cử chỉ: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Không có cử chỉ nào</string>
     <string name="list_app_gestures_none">Không có cử chỉ nào trong ứng dụng này</string>
-    <string name="directory_kind_macro">Macro</string>
-    <string name="directory_kind_gesture_profile">Hồ sơ cử chỉ</string>
-    <string name="directory_kind_keymap">Sơ đồ bàn phím</string>
-    <string name="directory_kind_app">Cử chỉ và phím tắt trong một ứng dụng</string>
-    <string name="directory_upload_title">Tải lên <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Nội dung mô tả</string>
-    <string name="directory_uploaded_item">Đã tải lên <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, phiên bản <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Giống với phiên bản trong thư mục.</string>
-    <string name="directory_replaces">Thay thế trên điện thoại này: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Thay thế</string>
-    <string name="directory_updates_category">Bản cập nhật</string>
-    <string name="directory_version">Phiên bản <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Phiên bản <xliff:g id="version" example="2">%1$s</xliff:g>, đã cài đặt</string>
-    <string name="directory_update_available">Có phiên bản <xliff:g id="version" example="3">%1$s</xliff:g>, đã cài đặt phiên bản <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Tài khoản Access Tech Screen Reader này đã bị cấm.</string>
-    <string name="account_title">Tài khoản Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">Chưa đăng nhập</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Đăng nhập vào tài khoản Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">Mỗi lần bạn đăng nhập, một mã sẽ được gửi đến địa chỉ này. Người khác không thấy địa chỉ này.</string>
-    <string name="account_email">Địa chỉ email</string>
-    <string name="account_code">Mã</string>
-    <string name="account_code_message">Nhập mã đã gửi đến <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Tên hiển thị trên bản tải lên</string>
-    <string name="account_name_message">2 đến 40 ký tự.</string>
-    <string name="account_sign_out">Đăng xuất</string>
-    <string name="account_failed">Không thành công: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Quá nhiều yêu cầu. Hãy thử lại sau.</string>
-    <string name="account_error_email">Địa chỉ email không hợp lệ.</string>
-    <string name="account_error_code">Mã sai hoặc đã hết hạn.</string>
-    <string name="account_error_name">Tên phải có 2 đến 40 ký tự.</string>
-    <string name="account_error_unavailable">Hiện không gửi được email đăng nhập. Hãy thử lại sau.</string>
-    <string name="account_error_token">Đã đăng xuất. Hãy đăng nhập lại.</string>
-    <string name="sandfly_directory">Thư mục Access Tech Screen Reader</string>
-    <string name="script_from_directory">Từ thư mục Access Tech Screen Reader.</string>
-    <string name="directory_upload">Tải lên thư mục Access Tech Screen Reader</string>
-    <string name="directory_uploading">Đang tải lên</string>
-    <string name="directory_uploaded">Đã tải lên <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Các bản sao đã cài đặt chỉ tự động cập nhật lên phiên bản này sau khi Access Tech Screen Reader ký.</string>
-    <string name="directory_theme_needs_version">Bản tải lên thư mục Access Tech Screen Reader cần có phiên bản.</string>
     <string name="sound_theme_version">Phiên bản</string>
     <string name="sound_theme_set_version">Đặt phiên bản</string>
     <string name="sound_theme_version_value">Phiên bản <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Tài khoản này không thể tải lên thư mục Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">Một tài khoản khác đã tải lên tập lệnh có ID này hoặc chủ đề có tên này.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader đã xoá mục này khỏi thư mục.</string>
-    <string name="directory_error_version">Phiên bản phải cao hơn <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Giống với <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> trong thư mục.</string>
-    <string name="directory_error_large">Tệp quá lớn.</string>
-    <string name="directory_error_invalid">Không thể tải lên: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Tìm kiếm</string>
-    <string name="directory_empty">Chưa có nội dung nào được tải lên</string>
-    <string name="directory_none_found">Không tìm thấy gì</string>
-    <string name="directory_more">Hiển thị thêm</string>
-    <string name="directory_uploads_category">Bản tải lên</string>
-    <string name="directory_your_uploads">Bản tải lên của bạn</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Người tải lên: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Cài đặt</string>
-    <string name="directory_report">Báo cáo</string>
-    <string name="directory_report_title">Báo cáo <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Được gửi đến nhà phát triển Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Lý do</string>
-    <string name="directory_reported">Đã gửi báo cáo</string>
-    <string name="directory_no_uploads">Không có bản tải lên nào</string>
-    <string name="directory_kind_script">Tập lệnh</string>
-    <string name="directory_kind_theme">Chủ đề âm thanh</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader đã xoá</string>
-    <plurals name="directory_downloads">
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> lượt tải xuống</item>
-    </plurals>
-    <string name="directory_delete_title">Xoá <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Mục này sẽ bị xoá khỏi thư mục Access Tech Screen Reader. Các bản sao đã cài đặt vẫn được giữ lại.</string>
-    <string name="directory_delete">Xoá</string>
     <string name="sound_themes_updates_category">Bản cập nhật</string>
     <string name="sound_themes_auto_update">Tự động cập nhật chủ đề âm thanh</string>
     <plurals name="sound_themes_updated">

@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Hindi na-record ang mga pagpindot sa mga item na walang ID o label.</string>
     <string name="hide_screen_turned_off_after_stop">Naka-off ang Itago ang screen. Na-off ang Access Tech Screen Reader kaagad pagkatapos maitago ang screen.</string>
     <string name="title_pref_window_names_on_app_change">Mga pangalan ng window kapag nagbago lang ang app</string>
-    <string name="directory_rights_message">Mag-upload lang ng content na may karapatan kang ipamahagi: content na ginawa mo, o na may pahintulot kang ibahagi. Nalalapat ito sa lahat ng nasa upload, gaya ng code at mga tunog.</string>
-    <string name="directory_rights_agree">Sumang-ayon at i-upload</string>
-    <string name="directory_version_removed">Inalis ng Access Tech Screen Reader ang bersyon <xliff:g id="version" example="1.2">%1$s</xliff:g>: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Braille input</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Mga pagpindot ng braille key</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Mga braille key</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Na-download ang diksyunaryo</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Hindi na-download ang diksyunaryo</string>
     <string name="sandfly_keyboard_dictionary_deleted">Na-delete ang diksyunaryo</string>
-    <string name="directory_reviews">Mga review</string>
-    <string name="directory_reviews_of">Mga review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Review</string>
-    <string name="directory_review_of">Review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Walang review</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">na-edit <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Inalis ng Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Dahilan: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Ang iyong review</string>
-    <string name="directory_review_write">Magsulat ng review</string>
-    <string name="directory_review_write_title">I-review ang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">I-edit ang review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Rating</string>
-    <string name="directory_review_text">Text ng review</string>
-    <string name="directory_review_report_title">I-report ang review ni <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">I-report ang tugon ni <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">I-delete ang iyong review at ang mga naunang bersyon nito?</string>
-    <string name="directory_response_delete_message">I-delete ang iyong tugon at ang mga naunang bersyon nito?</string>
-    <string name="directory_response_from">Tugon mula kay <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Tugon</string>
-    <string name="directory_response_by">Tugon mula kay <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Tumugon</string>
-    <string name="directory_review_revisions">Mga rebisyon ng review</string>
-    <string name="directory_response_revisions">Mga rebisyon ng tugon</string>
-    <string name="directory_review_edited_by_sandfly">na-edit ng Access Tech Screen Reader</string>
-    <string name="directory_review_edit">I-edit ang review</string>
-    <string name="directory_review_delete">I-delete ang review</string>
-    <string name="directory_response_edit">I-edit ang tugon</string>
-    <string name="directory_response_delete">I-delete ang tugon</string>
-    <string name="directory_response_title">Tugon kay <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Mga notification ng review</string>
-    <string name="directory_no_notifications">Walang notification</string>
-    <string name="directory_notification_unread">Hindi pa nababasa</string>
-    <string name="directory_notification_review_new">Bagong review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Na-edit ang review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">Na-delete ng Access Tech Screen Reader ang iyong review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Na-restore ng Access Tech Screen Reader ang iyong review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Na-edit ng Access Tech Screen Reader ang iyong review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Na-delete ng Access Tech Screen Reader ang isang naunang bersyon ng iyong review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Tugon sa iyong review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Na-edit ang tugon sa iyong review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">Na-delete ng Access Tech Screen Reader ang iyong tugon sa isang review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Na-restore ng Access Tech Screen Reader ang iyong tugon sa isang review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Na-edit ng Access Tech Screen Reader ang iyong tugon sa isang review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Na-delete ng Access Tech Screen Reader ang isang naunang bersyon ng iyong tugon sa isang review ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Hindi mare-review ang sarili mong mga upload.</string>
-    <string name="directory_review_error_owner">Ang nag-upload lang ang puwedeng tumugon.</string>
-    <string name="directory_review_error_removed">Inalis ito ng Access Tech Screen Reader. Hindi ito mababago.</string>
-    <string name="directory_review_error_text">Hanggang 2000 character lang.</string>
-    <string name="directory_review_error_revisions">Masyadong maraming beses na na-edit.</string>
-    <string name="directory_review_error_not_found">Hindi nahanap. Posibleng na-delete na ito.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> star</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> na star</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">May rating na <xliff:g id="rating" example="4.5">%1$s</xliff:g> sa 5, <xliff:g id="count" example="1">%2$d</xliff:g> review</item>
-        <item quantity="other">May rating na <xliff:g id="rating" example="4.5">%1$s</xliff:g> sa 5, <xliff:g id="count" example="12">%2$d</xliff:g> na review</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> bagong notification ng review</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> na bagong notification ng review</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (Russian)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, kailangan ng na-download na model</string>
     <string name="title_pref_gigaam_models">Mga GigaAM model (Russian)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Mga galaw: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Walang galaw</string>
     <string name="list_app_gestures_none">Walang galaw sa app na ito</string>
-    <string name="directory_kind_macro">Macro</string>
-    <string name="directory_kind_gesture_profile">Profile ng galaw</string>
-    <string name="directory_kind_keymap">Keymap</string>
-    <string name="directory_kind_app">Mga galaw at keyboard shortcut sa isang app</string>
-    <string name="directory_upload_title">I-upload ang <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Paglalarawan</string>
-    <string name="directory_uploaded_item">Na-upload ang <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, bersyon <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Kapareho ng bersyon sa direktoryo.</string>
-    <string name="directory_replaces">Papalitan sa teleponong ito: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Palitan</string>
-    <string name="directory_updates_category">Mga update</string>
-    <string name="directory_version">Bersyon <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Bersyon <xliff:g id="version" example="2">%1$s</xliff:g>, naka-install</string>
-    <string name="directory_update_available">Available ang bersyon <xliff:g id="version" example="3">%1$s</xliff:g>, naka-install ang bersyon <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Naka-ban ang Access Tech Screen Reader account na ito.</string>
-    <string name="account_title">Access Tech Screen Reader account</string>
-    <string name="account_not_signed_in">Hindi naka-sign in</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Mag-sign in sa isang Access Tech Screen Reader account</string>
-    <string name="account_sign_in_message">May ipinapadalang code sa address na ito sa tuwing magsa-sign in ka. Hindi ipinapakita sa iba ang address.</string>
-    <string name="account_email">Email address</string>
-    <string name="account_code">Code</string>
-    <string name="account_code_message">Ilagay ang code na ipinadala sa <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Pangalang ipinapakita sa mga upload</string>
-    <string name="account_name_message">2 hanggang 40 character.</string>
-    <string name="account_sign_out">Mag-sign out</string>
-    <string name="account_failed">Hindi nagtagumpay: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Masyadong maraming kahilingan. Subukan ulit mamaya.</string>
-    <string name="account_error_email">Hindi valid na email address.</string>
-    <string name="account_error_code">Mali o nag-expire na code.</string>
-    <string name="account_error_name">Dapat ay 2 hanggang 40 character ang pangalan.</string>
-    <string name="account_error_unavailable">Hindi maipadala ang mga sign-in email ngayon. Subukan ulit mamaya.</string>
-    <string name="account_error_token">Na-sign out. Mag-sign in ulit.</string>
-    <string name="sandfly_directory">Direktoryo ng Access Tech Screen Reader</string>
-    <string name="script_from_directory">Mula sa direktoryo ng Access Tech Screen Reader.</string>
-    <string name="directory_upload">I-upload sa direktoryo ng Access Tech Screen Reader</string>
-    <string name="directory_uploading">Nag-a-upload</string>
-    <string name="directory_uploaded">Na-upload ang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Awtomatikong maa-update sa bersyong ito ang mga naka-install na kopya pagkatapos lang itong i-sign ng Access Tech Screen Reader.</string>
-    <string name="directory_theme_needs_version">Kailangan ng bersyon ang mga upload sa direktoryo ng Access Tech Screen Reader.</string>
     <string name="sound_theme_version">Bersyon</string>
     <string name="sound_theme_set_version">Itakda ang bersyon</string>
     <string name="sound_theme_version_value">Bersyon <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Hindi makakapag-upload ang account na ito sa direktoryo ng Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">Nag-upload na ang ibang account ng script na may ganitong ID o tema na may ganitong pangalan.</string>
-    <string name="directory_error_removed">Inalis ng Access Tech Screen Reader ang item na ito sa direktoryo.</string>
-    <string name="directory_error_version">Dapat ay mas mataas ang bersyon kaysa sa <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Kapareho ng <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> sa direktoryo.</string>
-    <string name="directory_error_large">Masyadong malaki ang file.</string>
-    <string name="directory_error_invalid">Hindi ma-upload: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Maghanap</string>
-    <string name="directory_empty">Wala pang na-upload</string>
-    <string name="directory_none_found">Walang nahanap</string>
-    <string name="directory_more">Magpakita pa</string>
-    <string name="directory_uploads_category">Mga upload</string>
-    <string name="directory_your_uploads">Ang iyong mga upload</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">In-upload ni <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">I-install</string>
-    <string name="directory_report">I-report</string>
-    <string name="directory_report_title">I-report ang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Ipapadala sa developer ng Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Dahilan</string>
-    <string name="directory_reported">Naipadala ang report</string>
-    <string name="directory_no_uploads">Walang upload</string>
-    <string name="directory_kind_script">Script</string>
-    <string name="directory_kind_theme">Tema ng tunog</string>
-    <string name="directory_removed_by_sandfly">Inalis ng Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> download</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> na download</item>
-    </plurals>
-    <string name="directory_delete_title">I-delete ang <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Aalisin ito sa direktoryo ng Access Tech Screen Reader. Mananatili ang mga naka-install na kopya.</string>
-    <string name="directory_delete">I-delete</string>
     <string name="sound_themes_updates_category">Mga update</string>
     <string name="sound_themes_auto_update">Awtomatikong i-update ang mga tema ng tunog</string>
     <plurals name="sound_themes_updated">

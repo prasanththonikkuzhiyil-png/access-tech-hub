@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Ýtingar á atriði án auðkennis eða merkis voru ekki teknar upp.</string>
     <string name="hide_screen_turned_off_after_stop">Slökkt á Fela skjá. Slökkt var á Access Tech Screen Reader strax eftir að skjárinn var falinn.</string>
     <string name="title_pref_window_names_on_app_change">Glugganöfn aðeins þegar skipt er um forrit</string>
-    <string name="directory_rights_message">Hladdu aðeins upp efni sem þú hefur rétt til að dreifa: efni sem þú bjóst til eða hefur leyfi til að deila. Þetta á við um allt í upphleðslunni, til dæmis kóða og hljóð.</string>
-    <string name="directory_rights_agree">Samþykkja og hlaða upp</string>
-    <string name="directory_version_removed">Access Tech Screen Reader fjarlægði útgáfu <xliff:g id="version" example="1.2">%1$s</xliff:g>: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Blindraletursinnsláttur</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Ýtingar á blindraleturslykla</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Blindraleturslyklar</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Orðabók sótt</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Ekki tókst að sækja orðabók</string>
     <string name="sandfly_keyboard_dictionary_deleted">Orðabók eytt</string>
-    <string name="directory_reviews">Umsagnir</string>
-    <string name="directory_reviews_of">Umsagnir um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Umsögn</string>
-    <string name="directory_review_of">Umsögn um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Engar umsagnir</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">breytt <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader fjarlægði: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Ástæða: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Umsögn þín</string>
-    <string name="directory_review_write">Skrifa umsögn</string>
-    <string name="directory_review_write_title">Umsögn um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Breyta umsögn um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Einkunn</string>
-    <string name="directory_review_text">Texti umsagnar</string>
-    <string name="directory_review_report_title">Tilkynna umsögn frá <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Tilkynna svar frá <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Eyða umsögn þinni og fyrri útgáfum hennar?</string>
-    <string name="directory_response_delete_message">Eyða svari þínu og fyrri útgáfum þess?</string>
-    <string name="directory_response_from">Svar frá <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Svar</string>
-    <string name="directory_response_by">Svar frá <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Svara</string>
-    <string name="directory_review_revisions">Útgáfur umsagnar</string>
-    <string name="directory_response_revisions">Útgáfur svars</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader breytti</string>
-    <string name="directory_review_edit">Breyta umsögn</string>
-    <string name="directory_review_delete">Eyða umsögn</string>
-    <string name="directory_response_edit">Breyta svari</string>
-    <string name="directory_response_delete">Eyða svari</string>
-    <string name="directory_response_title">Svar til <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Tilkynningar um umsagnir</string>
-    <string name="directory_no_notifications">Engar tilkynningar</string>
-    <string name="directory_notification_unread">Ólesið</string>
-    <string name="directory_notification_review_new">Ný umsögn um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Umsögn um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> breytt</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader eyddi umsögn þinni um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader endurheimti umsögn þína um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader breytti umsögn þinni um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader eyddi fyrri útgáfu af umsögn þinni um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Svar við umsögn þinni um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Svari við umsögn þinni um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> breytt</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader eyddi svari þínu við umsögn um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader endurheimti svar þitt við umsögn um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader breytti svari þínu við umsögn um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader eyddi fyrri útgáfu af svari þínu við umsögn um <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Ekki er hægt að gefa eigin upphleðslum umsögn.</string>
-    <string name="directory_review_error_owner">Aðeins sá sem hlóð upp getur svarað.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader fjarlægði þetta. Ekki er hægt að breyta því.</string>
-    <string name="directory_review_error_text">Mest 2000 stafir.</string>
-    <string name="directory_review_error_revisions">Breytt of oft.</string>
-    <string name="directory_review_error_not_found">Fannst ekki. Því gæti hafa verið eytt.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> stjarna</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> stjörnur</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Einkunn <xliff:g id="rating" example="4.5">%1$s</xliff:g> af 5, <xliff:g id="count" example="1">%2$d</xliff:g> umsögn</item>
-        <item quantity="other">Einkunn <xliff:g id="rating" example="4.5">%1$s</xliff:g> af 5, <xliff:g id="count" example="12">%2$d</xliff:g> umsagnir</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ný tilkynning um umsagnir</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> nýjar tilkynningar um umsagnir</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (rússneska)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, þarf sótt líkan</string>
     <string name="title_pref_gigaam_models">GigaAM-líkön (rússneska)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Bendingar: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Engar bendingar</string>
     <string name="list_app_gestures_none">Engar bendingar í þessu forriti</string>
-    <string name="directory_kind_macro">Fjölvi</string>
-    <string name="directory_kind_gesture_profile">Bendingasnið</string>
-    <string name="directory_kind_keymap">Lyklaskipan</string>
-    <string name="directory_kind_app">Bendingar og flýtilyklar í forriti</string>
-    <string name="directory_upload_title">Hlaða upp <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Lýsing</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, útgáfu <xliff:g id="version" example="2">%2$s</xliff:g> hlaðið upp.</string>
-    <string name="directory_error_unchanged">Eins og útgáfan í safninu.</string>
-    <string name="directory_replaces">Kemur í stað á þessum síma: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Skipta út</string>
-    <string name="directory_updates_category">Uppfærslur</string>
-    <string name="directory_version">Útgáfa <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Útgáfa <xliff:g id="version" example="2">%1$s</xliff:g>, uppsett</string>
-    <string name="directory_update_available">Útgáfa <xliff:g id="version" example="3">%1$s</xliff:g> í boði, útgáfa <xliff:g id="installed" example="2">%2$s</xliff:g> uppsett</string>
-    <string name="account_error_banned">Þessi Access Tech Screen Reader-aðgangur hefur verið bannaður.</string>
-    <string name="account_title">Access Tech Screen Reader-aðgangur</string>
-    <string name="account_not_signed_in">Ekki skráð inn</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Skrá inn á Access Tech Screen Reader-aðgang</string>
-    <string name="account_sign_in_message">Kóði er sendur á þetta netfang í hvert sinn sem þú skráir þig inn. Netfangið er ekki sýnt öðrum.</string>
-    <string name="account_email">Netfang</string>
-    <string name="account_code">Kóði</string>
-    <string name="account_code_message">Sláðu inn kóðann sem var sendur á <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Nafn sem birtist á upphleðslum</string>
-    <string name="account_name_message">2 til 40 stafir.</string>
-    <string name="account_sign_out">Skrá út</string>
-    <string name="account_failed">Mistókst: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Of margar beiðnir. Reyndu aftur síðar.</string>
-    <string name="account_error_email">Ekki gilt netfang.</string>
-    <string name="account_error_code">Rangur eða útrunninn kóði.</string>
-    <string name="account_error_name">Nafnið verður að vera 2 til 40 stafir.</string>
-    <string name="account_error_unavailable">Ekki er hægt að senda innskráningarpósta núna. Reyndu aftur síðar.</string>
-    <string name="account_error_token">Útskráð. Skráðu þig inn aftur.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader-safnið</string>
-    <string name="script_from_directory">Úr Access Tech Screen Reader-safninu.</string>
-    <string name="directory_upload">Hlaða upp í Access Tech Screen Reader-safnið</string>
-    <string name="directory_uploading">Hleður upp</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> hlaðið upp.</string>
-    <string name="directory_uploaded_script">Uppsett afrit uppfærast sjálfkrafa í þessa útgáfu aðeins eftir að Access Tech Screen Reader hefur undirritað hana.</string>
-    <string name="directory_theme_needs_version">Upphleðslur í Access Tech Screen Reader-safnið þurfa útgáfu.</string>
     <string name="sound_theme_version">Útgáfa</string>
     <string name="sound_theme_set_version">Stilla útgáfu</string>
     <string name="sound_theme_version_value">Útgáfa <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Þessi aðgangur getur ekki hlaðið upp í Access Tech Screen Reader-safnið.</string>
-    <string name="directory_error_taken">Annar aðgangur hlóð upp skriftu með þessu auðkenni eða þema með þessu nafni.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader fjarlægði þetta atriði úr safninu.</string>
-    <string name="directory_error_version">Útgáfan verður að vera hærri en <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Eins og <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> í safninu.</string>
-    <string name="directory_error_large">Skráin er of stór.</string>
-    <string name="directory_error_invalid">Ekki hægt að hlaða upp: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Leita</string>
-    <string name="directory_empty">Engu hlaðið upp enn</string>
-    <string name="directory_none_found">Ekkert fannst</string>
-    <string name="directory_more">Sýna meira</string>
-    <string name="directory_uploads_category">Upphleðslur</string>
-    <string name="directory_your_uploads">Upphleðslur þínar</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Hlaðið upp af <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Setja upp</string>
-    <string name="directory_report">Tilkynna</string>
-    <string name="directory_report_title">Tilkynna <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Sent til þróunaraðila Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Ástæða</string>
-    <string name="directory_reported">Tilkynning send</string>
-    <string name="directory_no_uploads">Engar upphleðslur</string>
-    <string name="directory_kind_script">Skrifta</string>
-    <string name="directory_kind_theme">Hljóðþema</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader fjarlægði</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> niðurhal</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> niðurhöl</item>
-    </plurals>
-    <string name="directory_delete_title">Eyða <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Það er fjarlægt úr Access Tech Screen Reader-safninu. Uppsett afrit haldast.</string>
-    <string name="directory_delete">Eyða</string>
     <string name="sound_themes_updates_category">Uppfærslur</string>
     <string name="sound_themes_auto_update">Uppfæra hljóðþemu sjálfkrafa</string>
     <plurals name="sound_themes_updated">

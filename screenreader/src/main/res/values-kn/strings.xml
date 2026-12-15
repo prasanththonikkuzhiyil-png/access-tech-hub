@@ -3110,9 +3110,6 @@
     <string name="script_builder_recording_unnamed">ID ಅಥವಾ ಲೇಬಲ್ ಇಲ್ಲದ ಐಟಂಗಳ ಮೇಲಿನ ಒತ್ತುವಿಕೆಗಳನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗಿಲ್ಲ.</string>
     <string name="hide_screen_turned_off_after_stop">ಸ್ಕ್ರೀನ್ ಮರೆಮಾಡಿ ಆಫ್ ಆಗಿದೆ. ಸ್ಕ್ರೀನ್ ಮರೆಮಾಡಿದ ತಕ್ಷಣ Access Tech Screen Reader ಆಫ್ ಆಗಿತ್ತು.</string>
     <string name="title_pref_window_names_on_app_change">ಆ್ಯಪ್ ಬದಲಾದಾಗ ಮಾತ್ರ ವಿಂಡೋ ಹೆಸರುಗಳು</string>
-    <string name="directory_rights_message">ವಿತರಿಸುವ ಹಕ್ಕು ನಿಮಗಿರುವ ವಿಷಯವನ್ನು ಮಾತ್ರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ: ನೀವು ರಚಿಸಿದ ಅಥವಾ ಹಂಚಿಕೊಳ್ಳಲು ಅನುಮತಿ ಇರುವ ವಿಷಯ. ಇದು ಕೋಡ್ ಮತ್ತು ಧ್ವನಿಗಳಂತಹ ಅಪ್‌ಲೋಡ್‌ನಲ್ಲಿರುವ ಎಲ್ಲದಕ್ಕೂ ಅನ್ವಯಿಸುತ್ತದೆ.</string>
-    <string name="directory_rights_agree">ಒಪ್ಪಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
-    <string name="directory_version_removed">ಆವೃತ್ತಿ <xliff:g id="version" example="1.2">%1$s</xliff:g> ಅನ್ನು Access Tech Screen Reader ತೆಗೆದುಹಾಕಿದೆ: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">ಬ್ರೈಲ್ ಇನ್‌ಪುಟ್</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">ಬ್ರೈಲ್ ಕೀ ಒತ್ತುವಿಕೆಗಳು</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">ಬ್ರೈಲ್ ಕೀಗಳು</string>
@@ -3143,70 +3140,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">ನಿಘಂಟು ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ</string>
     <string name="sandfly_keyboard_dictionary_download_failed">ನಿಘಂಟು ಡೌನ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ</string>
     <string name="sandfly_keyboard_dictionary_deleted">ನಿಘಂಟನ್ನು ಅಳಿಸಲಾಗಿದೆ</string>
-    <string name="directory_reviews">ವಿಮರ್ಶೆಗಳು</string>
-    <string name="directory_reviews_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ವಿಮರ್ಶೆಗಳು</string>
-    <string name="directory_review">ವಿಮರ್ಶೆ</string>
-    <string name="directory_review_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ವಿಮರ್ಶೆ</string>
-    <string name="directory_no_reviews">ವಿಮರ್ಶೆಗಳಿಲ್ಲ</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited"><xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g> ರಂದು ಎಡಿಟ್ ಮಾಡಲಾಗಿದೆ</string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader ತೆಗೆದುಹಾಕಿದೆ: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">ಕಾರಣ: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">ನಿಮ್ಮ ವಿಮರ್ಶೆ</string>
-    <string name="directory_review_write">ವಿಮರ್ಶೆ ಬರೆಯಿರಿ</string>
-    <string name="directory_review_write_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ಅನ್ನು ವಿಮರ್ಶಿಸಿ</string>
-    <string name="directory_review_edit_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ವಿಮರ್ಶೆಯನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
-    <string name="directory_review_rating">ರೇಟಿಂಗ್</string>
-    <string name="directory_review_text">ವಿಮರ್ಶೆಯ ಪಠ್ಯ</string>
-    <string name="directory_review_report_title"><xliff:g id="name" example="Alex">%1$s</xliff:g> ಅವರ ವಿಮರ್ಶೆಯನ್ನು ವರದಿ ಮಾಡಿ</string>
-    <string name="directory_response_report_title"><xliff:g id="name" example="Alex">%1$s</xliff:g> ಅವರ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ವರದಿ ಮಾಡಿ</string>
-    <string name="directory_review_delete_message">ನಿಮ್ಮ ವಿಮರ್ಶೆ ಮತ್ತು ಅದರ ಹಿಂದಿನ ಆವೃತ್ತಿಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</string>
-    <string name="directory_response_delete_message">ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ಅದರ ಹಿಂದಿನ ಆವೃತ್ತಿಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</string>
-    <string name="directory_response_from"><xliff:g id="name" example="Alex">%1$s</xliff:g> ಅವರಿಂದ ಪ್ರತಿಕ್ರಿಯೆ: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">ಪ್ರತಿಕ್ರಿಯೆ</string>
-    <string name="directory_response_by"><xliff:g id="name" example="Alex">%1$s</xliff:g> ಅವರಿಂದ ಪ್ರತಿಕ್ರಿಯೆ</string>
-    <string name="directory_respond">ಪ್ರತಿಕ್ರಿಯಿಸಿ</string>
-    <string name="directory_review_revisions">ವಿಮರ್ಶೆಯ ಪರಿಷ್ಕರಣೆಗಳು</string>
-    <string name="directory_response_revisions">ಪ್ರತಿಕ್ರಿಯೆಯ ಪರಿಷ್ಕರಣೆಗಳು</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader ಎಡಿಟ್ ಮಾಡಿದೆ</string>
-    <string name="directory_review_edit">ವಿಮರ್ಶೆಯನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
-    <string name="directory_review_delete">ವಿಮರ್ಶೆಯನ್ನು ಅಳಿಸಿ</string>
-    <string name="directory_response_edit">ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
-    <string name="directory_response_delete">ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಅಳಿಸಿ</string>
-    <string name="directory_response_title"><xliff:g id="name" example="Alex">%1$s</xliff:g> ಅವರಿಗೆ ಪ್ರತಿಕ್ರಿಯೆ</string>
-    <string name="directory_notifications">ವಿಮರ್ಶೆ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು</string>
-    <string name="directory_no_notifications">ನೋಟಿಫಿಕೇಶನ್‌ಗಳಿಲ್ಲ</string>
-    <string name="directory_notification_unread">ಓದದಿರುವುದು</string>
-    <string name="directory_notification_review_new"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ಹೊಸ ವಿಮರ್ಶೆ</string>
-    <string name="directory_notification_review_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ವಿಮರ್ಶೆಯನ್ನು ಎಡಿಟ್ ಮಾಡಲಾಗಿದೆ</string>
-    <string name="directory_notification_review_deleted"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ನಿಮ್ಮ ವಿಮರ್ಶೆಯನ್ನು Access Tech Screen Reader ಅಳಿಸಿದೆ</string>
-    <string name="directory_notification_review_restored"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ನಿಮ್ಮ ವಿಮರ್ಶೆಯನ್ನು Access Tech Screen Reader ಮರುಸ್ಥಾಪಿಸಿದೆ</string>
-    <string name="directory_notification_review_support_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ನಿಮ್ಮ ವಿಮರ್ಶೆಯನ್ನು Access Tech Screen Reader ಎಡಿಟ್ ಮಾಡಿದೆ</string>
-    <string name="directory_notification_review_revision_deleted"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ನಿಮ್ಮ ವಿಮರ್ಶೆಯ ಹಿಂದಿನ ಆವೃತ್ತಿಯನ್ನು Access Tech Screen Reader ಅಳಿಸಿದೆ</string>
-    <string name="directory_notification_response_new"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ನಿಮ್ಮ ವಿಮರ್ಶೆಗೆ ಪ್ರತಿಕ್ರಿಯೆ</string>
-    <string name="directory_notification_response_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ನಿಮ್ಮ ವಿಮರ್ಶೆಗೆ ಬಂದ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಎಡಿಟ್ ಮಾಡಲಾಗಿದೆ</string>
-    <string name="directory_notification_response_deleted"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ವಿಮರ್ಶೆಗೆ ನೀಡಿದ ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು Access Tech Screen Reader ಅಳಿಸಿದೆ</string>
-    <string name="directory_notification_response_restored"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ವಿಮರ್ಶೆಗೆ ನೀಡಿದ ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು Access Tech Screen Reader ಮರುಸ್ಥಾಪಿಸಿದೆ</string>
-    <string name="directory_notification_response_support_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ವಿಮರ್ಶೆಗೆ ನೀಡಿದ ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು Access Tech Screen Reader ಎಡಿಟ್ ಮಾಡಿದೆ</string>
-    <string name="directory_notification_response_revision_deleted"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನ ವಿಮರ್ಶೆಗೆ ನೀಡಿದ ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆಯ ಹಿಂದಿನ ಆವೃತ್ತಿಯನ್ನು Access Tech Screen Reader ಅಳಿಸಿದೆ</string>
-    <string name="directory_review_error_own">ನಿಮ್ಮ ಸ್ವಂತ ಅಪ್‌ಲೋಡ್‌ಗಳನ್ನು ವಿಮರ್ಶಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
-    <string name="directory_review_error_owner">ಅಪ್‌ಲೋಡ್ ಮಾಡಿದವರು ಮಾತ್ರ ಪ್ರತಿಕ್ರಿಯಿಸಬಹುದು.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader ಇದನ್ನು ತೆಗೆದುಹಾಕಿದೆ. ಇದನ್ನು ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
-    <string name="directory_review_error_text">ಗರಿಷ್ಠ 2000 ಕ್ಯಾರೆಕ್ಟರ್‌ಗಳು.</string>
-    <string name="directory_review_error_revisions">ತುಂಬಾ ಬಾರಿ ಎಡಿಟ್ ಮಾಡಲಾಗಿದೆ.</string>
-    <string name="directory_review_error_not_found">ಕಂಡುಬಂದಿಲ್ಲ. ಇದನ್ನು ಅಳಿಸಿರಬಹುದು.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ಸ್ಟಾರ್</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> ಸ್ಟಾರ್‌ಗಳು</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">5 ರಲ್ಲಿ <xliff:g id="rating" example="4.5">%1$s</xliff:g> ರೇಟಿಂಗ್, <xliff:g id="count" example="1">%2$d</xliff:g> ವಿಮರ್ಶೆ</item>
-        <item quantity="other">5 ರಲ್ಲಿ <xliff:g id="rating" example="4.5">%1$s</xliff:g> ರೇಟಿಂಗ್, <xliff:g id="count" example="12">%2$d</xliff:g> ವಿಮರ್ಶೆಗಳು</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ಹೊಸ ವಿಮರ್ಶೆ ನೋಟಿಫಿಕೇಶನ್</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> ಹೊಸ ವಿಮರ್ಶೆ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (ರಷ್ಯನ್)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಮಾಡೆಲ್ ಅಗತ್ಯವಿದೆ</string>
     <string name="title_pref_gigaam_models">GigaAM ಮಾಡೆಲ್‌ಗಳು (ರಷ್ಯನ್)</string>
@@ -3232,81 +3165,9 @@
     <string name="list_gestures_profile_title">ಜೆಸ್ಚರ್‌ಗಳು: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">ಜೆಸ್ಚರ್‌ಗಳಿಲ್ಲ</string>
     <string name="list_app_gestures_none">ಈ ಆ್ಯಪ್‌ನಲ್ಲಿ ಜೆಸ್ಚರ್‌ಗಳಿಲ್ಲ</string>
-    <string name="directory_kind_macro">ಮ್ಯಾಕ್ರೋ</string>
-    <string name="directory_kind_gesture_profile">ಜೆಸ್ಚರ್ ಪ್ರೊಫೈಲ್</string>
-    <string name="directory_kind_keymap">ಕೀಮ್ಯಾಪ್</string>
-    <string name="directory_kind_app">ಒಂದು ಆ್ಯಪ್‌ನಲ್ಲಿನ ಜೆಸ್ಚರ್‌ಗಳು ಮತ್ತು ಕೀಬೋರ್ಡ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು</string>
-    <string name="directory_upload_title"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> ಅನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
-    <string name="directory_description">ವಿವರಣೆ</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> ಅಪ್‌ಲೋಡ್ ಆಗಿದೆ, ಆವೃತ್ತಿ <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">ಡೈರೆಕ್ಟರಿಯಲ್ಲಿರುವ ಆವೃತ್ತಿಯಂತೆಯೇ ಇದೆ.</string>
-    <string name="directory_replaces">ಈ ಫೋನ್‌ನಲ್ಲಿ ಬದಲಾಯಿಸುವವು: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">ಬದಲಾಯಿಸಿ</string>
-    <string name="directory_updates_category">ಅಪ್‌ಡೇಟ್‌ಗಳು</string>
-    <string name="directory_version">ಆವೃತ್ತಿ <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">ಆವೃತ್ತಿ <xliff:g id="version" example="2">%1$s</xliff:g>, ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿದೆ</string>
-    <string name="directory_update_available">ಆವೃತ್ತಿ <xliff:g id="version" example="3">%1$s</xliff:g> ಲಭ್ಯವಿದೆ, ಆವೃತ್ತಿ <xliff:g id="installed" example="2">%2$s</xliff:g> ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿದೆ</string>
-    <string name="account_error_banned">ಈ Access Tech Screen Reader ಖಾತೆಯನ್ನು ನಿಷೇಧಿಸಲಾಗಿದೆ.</string>
-    <string name="account_title">Access Tech Screen Reader ಖಾತೆ</string>
-    <string name="account_not_signed_in">ಸೈನ್ ಇನ್ ಮಾಡಿಲ್ಲ</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Access Tech Screen Reader ಖಾತೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
-    <string name="account_sign_in_message">ನೀವು ಸೈನ್ ಇನ್ ಮಾಡಿದ ಪ್ರತಿ ಬಾರಿ ಈ ವಿಳಾಸಕ್ಕೆ ಕೋಡ್ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ವಿಳಾಸವನ್ನು ಇತರರಿಗೆ ತೋರಿಸಲಾಗುವುದಿಲ್ಲ.</string>
-    <string name="account_email">ಇಮೇಲ್ ವಿಳಾಸ</string>
-    <string name="account_code">ಕೋಡ್</string>
-    <string name="account_code_message"><xliff:g id="email" example="name@example.com">%1$s</xliff:g> ಗೆ ಕಳುಹಿಸಿದ ಕೋಡ್ ಅನ್ನು ನಮೂದಿಸಿ.</string>
-    <string name="account_name">ಅಪ್‌ಲೋಡ್‌ಗಳಲ್ಲಿ ತೋರಿಸುವ ಹೆಸರು</string>
-    <string name="account_name_message">2 ರಿಂದ 40 ಕ್ಯಾರೆಕ್ಟರ್‌ಗಳು.</string>
-    <string name="account_sign_out">ಸೈನ್ ಔಟ್ ಮಾಡಿ</string>
-    <string name="account_failed">ವಿಫಲವಾಗಿದೆ: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">ಹಲವು ವಿನಂತಿಗಳು. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string name="account_error_email">ಮಾನ್ಯವಾದ ಇಮೇಲ್ ವಿಳಾಸವಲ್ಲ.</string>
-    <string name="account_error_code">ತಪ್ಪಾದ ಅಥವಾ ಅವಧಿ ಮುಗಿದ ಕೋಡ್.</string>
-    <string name="account_error_name">ಹೆಸರು 2 ರಿಂದ 40 ಕ್ಯಾರೆಕ್ಟರ್‌ಗಳಿರಬೇಕು.</string>
-    <string name="account_error_unavailable">ಸೈನ್-ಇನ್ ಇಮೇಲ್‌ಗಳನ್ನು ಈಗ ಕಳುಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string name="account_error_token">ಸೈನ್ ಔಟ್ ಆಗಿದೆ. ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader ಡೈರೆಕ್ಟರಿ</string>
-    <string name="script_from_directory">Access Tech Screen Reader ಡೈರೆಕ್ಟರಿಯಿಂದ.</string>
-    <string name="directory_upload">Access Tech Screen Reader ಡೈರೆಕ್ಟರಿಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
-    <string name="directory_uploading">ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> ಅಪ್‌ಲೋಡ್ ಆಗಿದೆ.</string>
-    <string name="directory_uploaded_script">Access Tech Screen Reader ಸಹಿ ಮಾಡಿದ ನಂತರವೇ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ನಕಲುಗಳು ಈ ಆವೃತ್ತಿಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತವೆ.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader ಡೈರೆಕ್ಟರಿಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಆವೃತ್ತಿ ಅಗತ್ಯವಿದೆ.</string>
     <string name="sound_theme_version">ಆವೃತ್ತಿ</string>
     <string name="sound_theme_set_version">ಆವೃತ್ತಿಯನ್ನು ಹೊಂದಿಸಿ</string>
     <string name="sound_theme_version_value">ಆವೃತ್ತಿ <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">ಈ ಖಾತೆಯು Access Tech Screen Reader ಡೈರೆಕ್ಟರಿಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
-    <string name="directory_error_taken">ಬೇರೊಂದು ಖಾತೆಯು ಈ ID ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಅಥವಾ ಈ ಹೆಸರಿನ ಥೀಮ್ ಅನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿದೆ.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader ಈ ಐಟಂ ಅನ್ನು ಡೈರೆಕ್ಟರಿಯಿಂದ ತೆಗೆದುಹಾಕಿದೆ.</string>
-    <string name="directory_error_version">ಆವೃತ್ತಿಯು <xliff:g id="version" example="1.2">%1$s</xliff:g> ಗಿಂತ ಹೆಚ್ಚಿರಬೇಕು.</string>
-    <string name="directory_error_duplicate">ಡೈರೆಕ್ಟರಿಯಲ್ಲಿರುವ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ನಂತೆಯೇ ಇದೆ.</string>
-    <string name="directory_error_large">ಫೈಲ್ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ.</string>
-    <string name="directory_error_invalid">ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">ಹುಡುಕಿ</string>
-    <string name="directory_empty">ಇನ್ನೂ ಏನೂ ಅಪ್‌ಲೋಡ್ ಆಗಿಲ್ಲ</string>
-    <string name="directory_none_found">ಏನೂ ಕಂಡುಬಂದಿಲ್ಲ</string>
-    <string name="directory_more">ಇನ್ನಷ್ಟು ತೋರಿಸಿ</string>
-    <string name="directory_uploads_category">ಅಪ್‌ಲೋಡ್‌ಗಳು</string>
-    <string name="directory_your_uploads">ನಿಮ್ಮ ಅಪ್‌ಲೋಡ್‌ಗಳು</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by"><xliff:g id="name" example="Alex">%1$s</xliff:g> ಅಪ್‌ಲೋಡ್ ಮಾಡಿದ್ದಾರೆ</string>
-    <string name="directory_install">ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ</string>
-    <string name="directory_report">ವರದಿ ಮಾಡಿ</string>
-    <string name="directory_report_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ಅನ್ನು ವರದಿ ಮಾಡಿ</string>
-    <string name="directory_report_message">Access Tech Screen Reader ಡೆವಲಪರ್‌ಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ.</string>
-    <string name="directory_report_reason">ಕಾರಣ</string>
-    <string name="directory_reported">ವರದಿ ಕಳುಹಿಸಲಾಗಿದೆ</string>
-    <string name="directory_no_uploads">ಅಪ್‌ಲೋಡ್‌ಗಳಿಲ್ಲ</string>
-    <string name="directory_kind_script">ಸ್ಕ್ರಿಪ್ಟ್</string>
-    <string name="directory_kind_theme">ಧ್ವನಿ ಥೀಮ್</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader ತೆಗೆದುಹಾಕಿದೆ</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ಡೌನ್‌ಲೋಡ್</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> ಡೌನ್‌ಲೋಡ್‌ಗಳು</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ಅನ್ನು ಅಳಿಸಬೇಕೇ?</string>
-    <string name="directory_delete_message">ಇದನ್ನು Access Tech Screen Reader ಡೈರೆಕ್ಟರಿಯಿಂದ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ. ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ನಕಲುಗಳು ಉಳಿಯುತ್ತವೆ.</string>
-    <string name="directory_delete">ಅಳಿಸಿ</string>
     <string name="sound_themes_updates_category">ಅಪ್‌ಡೇಟ್‌ಗಳು</string>
     <string name="sound_themes_auto_update">ಧ್ವನಿ ಥೀಮ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ</string>
     <plurals name="sound_themes_updated">

@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Mibonyezo kwenye vipengee visivyo na kitambulisho (ID) wala lebo haikurekodiwa.</string>
     <string name="hide_screen_turned_off_after_stop">Ficha skrini imezimwa. Access Tech Screen Reader ilizimwa mara tu baada ya skrini kufichwa.</string>
     <string name="title_pref_window_names_on_app_change">Majina ya madirisha tu programu inapobadilika</string>
-    <string name="directory_rights_message">Pakia tu maudhui ambayo una haki ya kuyasambaza: maudhui uliyotengeneza, au ambayo una ruhusa ya kuyashiriki. Hii inahusu kila kitu kwenye upakiaji, kama vile msimbo na sauti.</string>
-    <string name="directory_rights_agree">Kubali na upakie</string>
-    <string name="directory_version_removed">Toleo <xliff:g id="version" example="1.2">%1$s</xliff:g> limeondolewa na Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Uingizaji wa nukta nundu</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Mibonyezo ya vitufe vya nukta nundu</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Vitufe vya nukta nundu</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Kamusi imepakuliwa</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Imeshindwa kupakua kamusi</string>
     <string name="sandfly_keyboard_dictionary_deleted">Kamusi imefutwa</string>
-    <string name="directory_reviews">Maoni</string>
-    <string name="directory_reviews_of">Maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Maoni</string>
-    <string name="directory_review_of">Maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Hakuna maoni</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">yalihaririwa <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Yameondolewa na Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Sababu: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Maoni yako</string>
-    <string name="directory_review_write">Andika maoni</string>
-    <string name="directory_review_write_title">Toa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Hariri maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Ukadiriaji</string>
-    <string name="directory_review_text">Maandishi ya maoni</string>
-    <string name="directory_review_report_title">Ripoti maoni ya <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Ripoti jibu la <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Ungependa kufuta maoni yako na matoleo yake ya awali?</string>
-    <string name="directory_response_delete_message">Ungependa kufuta jibu lako na matoleo yake ya awali?</string>
-    <string name="directory_response_from">Jibu kutoka kwa <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Jibu</string>
-    <string name="directory_response_by">Jibu kutoka kwa <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Jibu</string>
-    <string name="directory_review_revisions">Matoleo ya maoni</string>
-    <string name="directory_response_revisions">Matoleo ya jibu</string>
-    <string name="directory_review_edited_by_sandfly">limehaririwa na Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Hariri maoni</string>
-    <string name="directory_review_delete">Futa maoni</string>
-    <string name="directory_response_edit">Hariri jibu</string>
-    <string name="directory_response_delete">Futa jibu</string>
-    <string name="directory_response_title">Jibu kwa <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Arifa za maoni</string>
-    <string name="directory_no_notifications">Hakuna arifa</string>
-    <string name="directory_notification_unread">Haijasomwa</string>
-    <string name="directory_notification_review_new">Maoni mapya kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> yamehaririwa</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader imefuta maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader imerejesha maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader imehariri maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader imefuta toleo la awali la maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Jibu kwa maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Jibu kwa maoni yako kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> limehaririwa</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader imefuta jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader imerejesha jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader imehariri jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader imefuta toleo la awali la jibu lako kwa maoni kuhusu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Upakiaji wako mwenyewe hauwezi kutolewa maoni.</string>
-    <string name="directory_review_error_owner">Aliyepakia pekee ndiye anayeweza kujibu.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader imeondoa hiki. Hakiwezi kubadilishwa.</string>
-    <string name="directory_review_error_text">Herufi 2000 kwa upeo.</string>
-    <string name="directory_review_error_revisions">Imehaririwa mara nyingi mno.</string>
-    <string name="directory_review_error_not_found">Haikupatikana. Huenda imefutwa.</string>
-    <plurals name="directory_stars">
-        <item quantity="one">Nyota <xliff:g id="count" example="1">%1$d</xliff:g></item>
-        <item quantity="other">Nyota <xliff:g id="count" example="4">%1$d</xliff:g></item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Ukadiriaji <xliff:g id="rating" example="4.5">%1$s</xliff:g> kati ya 5, maoni <xliff:g id="count" example="1">%2$d</xliff:g></item>
-        <item quantity="other">Ukadiriaji <xliff:g id="rating" example="4.5">%1$s</xliff:g> kati ya 5, maoni <xliff:g id="count" example="12">%2$d</xliff:g></item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one">Arifa <xliff:g id="count" example="1">%1$d</xliff:g> mpya ya maoni</item>
-        <item quantity="other">Arifa <xliff:g id="count" example="6">%1$d</xliff:g> mpya za maoni</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (Kirusi)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, inahitaji muundo uliopakuliwa</string>
     <string name="title_pref_gigaam_models">Miundo ya GigaAM (Kirusi)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Ishara: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Hakuna ishara</string>
     <string name="list_app_gestures_none">Hakuna ishara katika programu hii</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Wasifu wa ishara</string>
-    <string name="directory_kind_keymap">Ramani ya vitufe</string>
-    <string name="directory_kind_app">Ishara na mikato ya kibodi katika programu</string>
-    <string name="directory_upload_title">Pakia <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Maelezo</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> imepakiwa, toleo <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Sawa na toleo lililo kwenye saraka.</string>
-    <string name="directory_replaces">Inabadilisha kwenye simu hii: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Badilisha</string>
-    <string name="directory_updates_category">Masasisho</string>
-    <string name="directory_version">Toleo <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Toleo <xliff:g id="version" example="2">%1$s</xliff:g>, limesakinishwa</string>
-    <string name="directory_update_available">Toleo <xliff:g id="version" example="3">%1$s</xliff:g> linapatikana, toleo <xliff:g id="installed" example="2">%2$s</xliff:g> limesakinishwa</string>
-    <string name="account_error_banned">Akaunti hii ya Access Tech Screen Reader imepigwa marufuku.</string>
-    <string name="account_title">Akaunti ya Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">Hujaingia</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Ingia katika akaunti ya Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">Msimbo hutumwa kwa anwani hii kila unapoingia. Anwani haionyeshwi kwa wengine.</string>
-    <string name="account_email">Anwani ya barua pepe</string>
-    <string name="account_code">Msimbo</string>
-    <string name="account_code_message">Weka msimbo uliotumwa kwa <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Jina linaloonyeshwa kwenye upakiaji</string>
-    <string name="account_name_message">Herufi 2 hadi 40.</string>
-    <string name="account_sign_out">Ondoka</string>
-    <string name="account_failed">Imeshindwa: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Maombi mengi mno. Jaribu tena baadaye.</string>
-    <string name="account_error_email">Si anwani sahihi ya barua pepe.</string>
-    <string name="account_error_code">Msimbo si sahihi au umeisha muda.</string>
-    <string name="account_error_name">Jina lazima liwe na herufi 2 hadi 40.</string>
-    <string name="account_error_unavailable">Barua pepe za kuingia haziwezi kutumwa sasa. Jaribu tena baadaye.</string>
-    <string name="account_error_token">Umeondolewa. Ingia tena.</string>
-    <string name="sandfly_directory">Saraka ya Access Tech Screen Reader</string>
-    <string name="script_from_directory">Kutoka saraka ya Access Tech Screen Reader.</string>
-    <string name="directory_upload">Pakia kwenye saraka ya Access Tech Screen Reader</string>
-    <string name="directory_uploading">Inapakia</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> imepakiwa.</string>
-    <string name="directory_uploaded_script">Nakala zilizosakinishwa zinasasishwa kiotomatiki hadi toleo hili tu baada ya Access Tech Screen Reader kulitia sahihi.</string>
-    <string name="directory_theme_needs_version">Upakiaji kwenye saraka ya Access Tech Screen Reader unahitaji toleo.</string>
     <string name="sound_theme_version">Toleo</string>
     <string name="sound_theme_set_version">Weka toleo</string>
     <string name="sound_theme_version_value">Toleo <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Akaunti hii haiwezi kupakia kwenye saraka ya Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">Akaunti nyingine ilipakia skripti yenye kitambulisho (ID) hiki au mandhari yenye jina hili.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader imeondoa kipengee hiki kwenye saraka.</string>
-    <string name="directory_error_version">Toleo lazima liwe juu kuliko <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Sawa na <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> kwenye saraka.</string>
-    <string name="directory_error_large">Faili ni kubwa mno.</string>
-    <string name="directory_error_invalid">Haiwezi kupakiwa: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Tafuta</string>
-    <string name="directory_empty">Bado hakuna kilichopakiwa</string>
-    <string name="directory_none_found">Hakuna kilichopatikana</string>
-    <string name="directory_more">Onyesha zaidi</string>
-    <string name="directory_uploads_category">Upakiaji</string>
-    <string name="directory_your_uploads">Upakiaji wako</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Imepakiwa na <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Sakinisha</string>
-    <string name="directory_report">Ripoti</string>
-    <string name="directory_report_title">Ripoti <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Hutumwa kwa msanidi programu wa Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Sababu</string>
-    <string name="directory_reported">Ripoti imetumwa</string>
-    <string name="directory_no_uploads">Hakuna upakiaji</string>
-    <string name="directory_kind_script">Skripti</string>
-    <string name="directory_kind_theme">Mandhari ya sauti</string>
-    <string name="directory_removed_by_sandfly">Imeondolewa na Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one">Upakuaji <xliff:g id="count" example="1">%1$d</xliff:g></item>
-        <item quantity="other">Upakuaji <xliff:g id="count" example="2">%1$d</xliff:g></item>
-    </plurals>
-    <string name="directory_delete_title">Ungependa kufuta <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Inaondolewa kwenye saraka ya Access Tech Screen Reader. Nakala zilizosakinishwa zinabaki.</string>
-    <string name="directory_delete">Futa</string>
     <string name="sound_themes_updates_category">Masasisho</string>
     <string name="sound_themes_auto_update">Sasisha mandhari za sauti kiotomatiki</string>
     <plurals name="sound_themes_updated">

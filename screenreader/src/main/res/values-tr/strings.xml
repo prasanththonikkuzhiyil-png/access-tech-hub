@@ -3110,9 +3110,6 @@
     <string name="script_builder_recording_unnamed">Kimliği veya etiketi olmayan öğelere basmalar kaydedilmedi.</string>
     <string name="hide_screen_turned_off_after_stop">Ekranı gizle kapalı. Access Tech Screen Reader, ekran gizlendikten hemen sonra kapatıldı.</string>
     <string name="title_pref_window_names_on_app_change">Pencere adları yalnızca uygulama değiştiğinde</string>
-    <string name="directory_rights_message">Yalnızca dağıtma hakkına sahip olduğunuz içeriği karşıya yükleyin: kendi yaptığınız veya paylaşma izniniz olan içerik. Bu, yüklemedeki kod ve sesler gibi her şey için geçerlidir.</string>
-    <string name="directory_rights_agree">Kabul et ve karşıya yükle</string>
-    <string name="directory_version_removed"><xliff:g id="version" example="1.2">%1$s</xliff:g> sürümü Access Tech Screen Reader tarafından kaldırıldı: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Braille girişi</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Braille tuşlarına basma</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Braille tuşları</string>
@@ -3143,70 +3140,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Sözlük indirildi</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Sözlük indirilemedi</string>
     <string name="sandfly_keyboard_dictionary_deleted">Sözlük silindi</string>
-    <string name="directory_reviews">Değerlendirmeler</string>
-    <string name="directory_reviews_of">Değerlendirmeler: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Değerlendirme</string>
-    <string name="directory_review_of">Değerlendirme: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Değerlendirme yok</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">düzenlendi: <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader tarafından kaldırıldı: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Neden: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Değerlendirmeniz</string>
-    <string name="directory_review_write">Değerlendirme yaz</string>
-    <string name="directory_review_write_title">Değerlendir: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Değerlendirmeyi düzenle: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Puan</string>
-    <string name="directory_review_text">Değerlendirme metni</string>
-    <string name="directory_review_report_title">Değerlendirmeyi bildir, yazan: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Yanıtı bildir, yazan: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Değerlendirmeniz ve önceki sürümleri silinsin mi?</string>
-    <string name="directory_response_delete_message">Yanıtınız ve önceki sürümleri silinsin mi?</string>
-    <string name="directory_response_from">Yanıt, yazan <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Yanıt</string>
-    <string name="directory_response_by">Yanıt, yazan: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Yanıtla</string>
-    <string name="directory_review_revisions">Değerlendirme sürümleri</string>
-    <string name="directory_response_revisions">Yanıt sürümleri</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader tarafından düzenlendi</string>
-    <string name="directory_review_edit">Değerlendirmeyi düzenle</string>
-    <string name="directory_review_delete">Değerlendirmeyi sil</string>
-    <string name="directory_response_edit">Yanıtı düzenle</string>
-    <string name="directory_response_delete">Yanıtı sil</string>
-    <string name="directory_response_title">Yanıt, şu kişiye: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Değerlendirme bildirimleri</string>
-    <string name="directory_no_notifications">Bildirim yok</string>
-    <string name="directory_notification_unread">Okunmadı</string>
-    <string name="directory_notification_review_new">Yeni değerlendirme: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Değerlendirme düzenlendi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader değerlendirmenizi sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader değerlendirmenizi geri yükledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader değerlendirmenizi düzenledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader değerlendirmenizin önceki bir sürümünü sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Değerlendirmenize yanıt: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Değerlendirmenize verilen yanıt düzenlendi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader bir değerlendirmeye verdiğiniz yanıtı sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader bir değerlendirmeye verdiğiniz yanıtı geri yükledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader bir değerlendirmeye verdiğiniz yanıtı düzenledi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader bir değerlendirmeye verdiğiniz yanıtın önceki bir sürümünü sildi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Kendi yüklemeleriniz değerlendirilemez.</string>
-    <string name="directory_review_error_owner">Yalnızca karşıya yükleyen kişi yanıt verebilir.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader bunu kaldırdı. Değiştirilemez.</string>
-    <string name="directory_review_error_text">En fazla 2000 karakter.</string>
-    <string name="directory_review_error_revisions">Çok fazla kez düzenlendi.</string>
-    <string name="directory_review_error_not_found">Bulunamadı. Silinmiş olabilir.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> yıldız</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> yıldız</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Puan: 5 üzerinden <xliff:g id="rating" example="4.5">%1$s</xliff:g>, <xliff:g id="count" example="1">%2$d</xliff:g> değerlendirme</item>
-        <item quantity="other">Puan: 5 üzerinden <xliff:g id="rating" example="4.5">%1$s</xliff:g>, <xliff:g id="count" example="12">%2$d</xliff:g> değerlendirme</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> yeni değerlendirme bildirimi</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> yeni değerlendirme bildirimi</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (Rusça)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, indirilmiş bir model gerekli</string>
     <string name="title_pref_gigaam_models">GigaAM modelleri (Rusça)</string>
@@ -3232,81 +3165,9 @@
     <string name="list_gestures_profile_title">Hareketler: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Hareket yok</string>
     <string name="list_app_gestures_none">Bu uygulamada hareket yok</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Hareket profili</string>
-    <string name="directory_kind_keymap">Tuş eşleme</string>
-    <string name="directory_kind_app">Bir uygulamadaki hareketler ve klavye kısayolları</string>
-    <string name="directory_upload_title">Karşıya yükle: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Açıklama</string>
-    <string name="directory_uploaded_item">Karşıya yüklendi: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, sürüm <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Katalogdaki sürümle aynı.</string>
-    <string name="directory_replaces">Bu telefonda şunların yerini alır: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Değiştir</string>
-    <string name="directory_updates_category">Güncellemeler</string>
-    <string name="directory_version">Sürüm <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Sürüm <xliff:g id="version" example="2">%1$s</xliff:g>, yüklü</string>
-    <string name="directory_update_available">Sürüm <xliff:g id="version" example="3">%1$s</xliff:g> mevcut, sürüm <xliff:g id="installed" example="2">%2$s</xliff:g> yüklü</string>
-    <string name="account_error_banned">Bu Access Tech Screen Reader hesabı yasaklandı.</string>
-    <string name="account_title">Access Tech Screen Reader hesabı</string>
-    <string name="account_not_signed_in">Oturum açılmadı</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Access Tech Screen Reader hesabında oturum aç</string>
-    <string name="account_sign_in_message">Her oturum açışınızda bu adrese bir kod gönderilir. Adres başkalarına gösterilmez.</string>
-    <string name="account_email">E-posta adresi</string>
-    <string name="account_code">Kod</string>
-    <string name="account_code_message">Şu adrese gönderilen kodu girin: <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Yüklemelerde gösterilen ad</string>
-    <string name="account_name_message">2 ile 40 karakter arası.</string>
-    <string name="account_sign_out">Oturumu kapat</string>
-    <string name="account_failed">Başarısız: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Çok fazla istek. Daha sonra tekrar deneyin.</string>
-    <string name="account_error_email">Geçerli bir e-posta adresi değil.</string>
-    <string name="account_error_code">Kod yanlış veya süresi dolmuş.</string>
-    <string name="account_error_name">Ad 2 ile 40 karakter arasında olmalıdır.</string>
-    <string name="account_error_unavailable">Oturum açma e-postaları şu anda gönderilemiyor. Daha sonra tekrar deneyin.</string>
-    <string name="account_error_token">Oturum kapatıldı. Yeniden oturum açın.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader kataloğu</string>
-    <string name="script_from_directory">Access Tech Screen Reader kataloğundan.</string>
-    <string name="directory_upload">Access Tech Screen Reader kataloğuna yükle</string>
-    <string name="directory_uploading">Karşıya yükleniyor</string>
-    <string name="directory_uploaded">Karşıya yüklendi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Yüklü kopyalar bu sürüme ancak Access Tech Screen Reader onu imzaladıktan sonra otomatik olarak güncellenir.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader kataloğuna yüklemeler için bir sürüm gerekir.</string>
     <string name="sound_theme_version">Sürüm</string>
     <string name="sound_theme_set_version">Sürümü ayarla</string>
     <string name="sound_theme_version_value">Sürüm <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Bu hesap Access Tech Screen Reader kataloğuna yükleme yapamaz.</string>
-    <string name="directory_error_taken">Başka bir hesap bu kimliğe sahip bir komut dosyası veya bu ada sahip bir tema yükledi.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader bu öğeyi katalogdan kaldırdı.</string>
-    <string name="directory_error_version">Sürüm şundan yüksek olmalıdır: <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Katalogdaki şu öğeyle aynı: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>.</string>
-    <string name="directory_error_large">Dosya çok büyük.</string>
-    <string name="directory_error_invalid">Karşıya yüklenemez: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Ara</string>
-    <string name="directory_empty">Henüz karşıya yüklenen bir şey yok</string>
-    <string name="directory_none_found">Hiçbir şey bulunamadı</string>
-    <string name="directory_more">Daha fazla göster</string>
-    <string name="directory_uploads_category">Karşıya yüklemeler</string>
-    <string name="directory_your_uploads">Karşıya yüklemeleriniz</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Karşıya yükleyen: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Yükle</string>
-    <string name="directory_report">Bildir</string>
-    <string name="directory_report_title">Bildir: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Access Tech Screen Reader\'ın geliştiricisine gönderilir.</string>
-    <string name="directory_report_reason">Neden</string>
-    <string name="directory_reported">Bildirim gönderildi</string>
-    <string name="directory_no_uploads">Karşıya yükleme yok</string>
-    <string name="directory_kind_script">Komut dosyası</string>
-    <string name="directory_kind_theme">Ses teması</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader tarafından kaldırıldı</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> indirme</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> indirme</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> silinsin mi?</string>
-    <string name="directory_delete_message">Access Tech Screen Reader kataloğundan kaldırılır. Yüklü kopyalar kalır.</string>
-    <string name="directory_delete">Sil</string>
     <string name="sound_themes_updates_category">Güncellemeler</string>
     <string name="sound_themes_auto_update">Ses temalarını otomatik olarak güncelle</string>
     <plurals name="sound_themes_updated">

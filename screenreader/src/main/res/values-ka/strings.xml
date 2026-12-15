@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">დაჭერები ელემენტებზე ID-ის ან ლეიბლის გარეშე არ ჩაიწერა.</string>
     <string name="hide_screen_turned_off_after_stop">ეკრანის დამალვა გამორთულია. Access Tech Screen Reader გამოირთო ეკრანის დამალვისთანავე.</string>
     <string name="title_pref_window_names_on_app_change">ფანჯრების სახელები მხოლოდ აპის შეცვლისას</string>
-    <string name="directory_rights_message">ატვირთეთ მხოლოდ კონტენტი, რომლის გავრცელების უფლებაც გაქვთ: თქვენ მიერ შექმნილი ან ისეთი, რომლის გაზიარების ნებართვაც გაქვთ. ეს ეხება ატვირთვის ყველა ნაწილს, მაგალითად კოდსა და ხმებს.</string>
-    <string name="directory_rights_agree">ვეთანხმები და ატვირთვა</string>
-    <string name="directory_version_removed">ვერსია <xliff:g id="version" example="1.2">%1$s</xliff:g> წაშალა Access Tech Screen Reader-მ: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">ბრაილის შეყვანა</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">ბრაილის კლავიშების დაჭერა</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">ბრაილის კლავიშები</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">ლექსიკონი ჩამოიტვირთა</string>
     <string name="sandfly_keyboard_dictionary_download_failed">ლექსიკონის ჩამოტვირთვა ვერ მოხერხდა</string>
     <string name="sandfly_keyboard_dictionary_deleted">ლექსიკონი წაიშალა</string>
-    <string name="directory_reviews">მიმოხილვები</string>
-    <string name="directory_reviews_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>-ის მიმოხილვები</string>
-    <string name="directory_review">მიმოხილვა</string>
-    <string name="directory_review_of"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>-ის მიმოხილვა</string>
-    <string name="directory_no_reviews">მიმოხილვები არ არის</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">რედაქტირებულია <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">წაშალა Access Tech Screen Reader-მ: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">მიზეზი: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">თქვენი მიმოხილვა</string>
-    <string name="directory_review_write">მიმოხილვის დაწერა</string>
-    <string name="directory_review_write_title">მიმოხილვა: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>-ის მიმოხილვის რედაქტირება</string>
-    <string name="directory_review_rating">შეფასება</string>
-    <string name="directory_review_text">მიმოხილვის ტექსტი</string>
-    <string name="directory_review_report_title"><xliff:g id="name" example="Alex">%1$s</xliff:g>-ის მიმოხილვის შესახებ მოხსენება</string>
-    <string name="directory_response_report_title"><xliff:g id="name" example="Alex">%1$s</xliff:g>-ის პასუხის შესახებ მოხსენება</string>
-    <string name="directory_review_delete_message">წაიშალოს თქვენი მიმოხილვა და მისი წინა ვერსიები?</string>
-    <string name="directory_response_delete_message">წაიშალოს თქვენი პასუხი და მისი წინა ვერსიები?</string>
-    <string name="directory_response_from"><xliff:g id="name" example="Alex">%1$s</xliff:g>-ის პასუხი: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">პასუხი</string>
-    <string name="directory_response_by"><xliff:g id="name" example="Alex">%1$s</xliff:g>-ის პასუხი</string>
-    <string name="directory_respond">პასუხის გაცემა</string>
-    <string name="directory_review_revisions">მიმოხილვის ვერსიები</string>
-    <string name="directory_response_revisions">პასუხის ვერსიები</string>
-    <string name="directory_review_edited_by_sandfly">რედაქტირებულია Access Tech Screen Reader-ის მიერ</string>
-    <string name="directory_review_edit">მიმოხილვის რედაქტირება</string>
-    <string name="directory_review_delete">მიმოხილვის წაშლა</string>
-    <string name="directory_response_edit">პასუხის რედაქტირება</string>
-    <string name="directory_response_delete">პასუხის წაშლა</string>
-    <string name="directory_response_title">პასუხი <xliff:g id="name" example="Alex">%1$s</xliff:g>-ს</string>
-    <string name="directory_notifications">მიმოხილვების შეტყობინებები</string>
-    <string name="directory_no_notifications">შეტყობინებები არ არის</string>
-    <string name="directory_notification_unread">წაუკითხავი</string>
-    <string name="directory_notification_review_new">ახალი მიმოხილვა: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>-ის მიმოხილვა რედაქტირებულია</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader-მ წაშალა თქვენი მიმოხილვა: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader-მ აღადგინა თქვენი მიმოხილვა: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader-მ შეცვალა თქვენი მიმოხილვა: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader-მ წაშალა თქვენი მიმოხილვის წინა ვერსია: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">პასუხი თქვენს მიმოხილვაზე: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">პასუხი თქვენს მიმოხილვაზე რედაქტირებულია: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader-მ წაშალა თქვენი პასუხი მიმოხილვაზე: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader-მ აღადგინა თქვენი პასუხი მიმოხილვაზე: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader-მ შეცვალა თქვენი პასუხი მიმოხილვაზე: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader-მ წაშალა თქვენი პასუხის წინა ვერსია მიმოხილვაზე: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">საკუთარ ატვირთვებზე მიმოხილვის დაწერა შეუძლებელია.</string>
-    <string name="directory_review_error_owner">პასუხის გაცემა მხოლოდ ამტვირთავს შეუძლია.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader-მ ეს წაშალა. მისი შეცვლა შეუძლებელია.</string>
-    <string name="directory_review_error_text">მაქსიმუმ 2000 სიმბოლო.</string>
-    <string name="directory_review_error_revisions">ძალიან ბევრჯერ რედაქტირდა.</string>
-    <string name="directory_review_error_not_found">ვერ მოიძებნა. შესაძლოა წაშლილია.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ვარსკვლავი</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> ვარსკვლავი</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">შეფასება <xliff:g id="rating" example="4.5">%1$s</xliff:g> 5-დან, <xliff:g id="count" example="1">%2$d</xliff:g> მიმოხილვა</item>
-        <item quantity="other">შეფასება <xliff:g id="rating" example="4.5">%1$s</xliff:g> 5-დან, <xliff:g id="count" example="12">%2$d</xliff:g> მიმოხილვა</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ახალი შეტყობინება მიმოხილვების შესახებ</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> ახალი შეტყობინება მიმოხილვების შესახებ</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (რუსული)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, საჭიროა ჩამოტვირთული მოდელი</string>
     <string name="title_pref_gigaam_models">GigaAM მოდელები (რუსული)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">ჟესტები: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">ჟესტები არ არის</string>
     <string name="list_app_gestures_none">ამ აპში ჟესტები არ არის</string>
-    <string name="directory_kind_macro">მაკრო</string>
-    <string name="directory_kind_gesture_profile">ჟესტების პროფილი</string>
-    <string name="directory_kind_keymap">კლავიშთა განლაგება</string>
-    <string name="directory_kind_app">ჟესტები და კლავიატურის მალსახმობები აპში</string>
-    <string name="directory_upload_title">ატვირთვა: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">აღწერა</string>
-    <string name="directory_uploaded_item">ატვირთულია <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, ვერსია <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">იგივეა, რაც დირექტორიაში არსებული ვერსია.</string>
-    <string name="directory_replaces">ჩაანაცვლებს ამ ტელეფონზე: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">ჩანაცვლება</string>
-    <string name="directory_updates_category">განახლებები</string>
-    <string name="directory_version">ვერსია <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">ვერსია <xliff:g id="version" example="2">%1$s</xliff:g>, დაინსტალირებულია</string>
-    <string name="directory_update_available">ხელმისაწვდომია ვერსია <xliff:g id="version" example="3">%1$s</xliff:g>, დაინსტალირებულია ვერსია <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">ეს Access Tech Screen Reader ანგარიში დაბლოკილია.</string>
-    <string name="account_title">Access Tech Screen Reader ანგარიში</string>
-    <string name="account_not_signed_in">შესული არ ხართ</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Access Tech Screen Reader ანგარიშში შესვლა</string>
-    <string name="account_sign_in_message">ყოველი შესვლისას ამ მისამართზე კოდი იგზავნება. მისამართი სხვებს არ უჩანთ.</string>
-    <string name="account_email">ელფოსტის მისამართი</string>
-    <string name="account_code">კოდი</string>
-    <string name="account_code_message">შეიყვანეთ <xliff:g id="email" example="name@example.com">%1$s</xliff:g>-ზე გაგზავნილი კოდი.</string>
-    <string name="account_name">ატვირთვებზე ნაჩვენები სახელი</string>
-    <string name="account_name_message">2-დან 40-მდე სიმბოლო.</string>
-    <string name="account_sign_out">გასვლა</string>
-    <string name="account_failed">ვერ მოხერხდა: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">ძალიან ბევრი მოთხოვნა. სცადეთ მოგვიანებით.</string>
-    <string name="account_error_email">ელფოსტის მისამართი არასწორია.</string>
-    <string name="account_error_code">კოდი არასწორია ან ვადაგასულია.</string>
-    <string name="account_error_name">სახელი უნდა იყოს 2-დან 40-მდე სიმბოლო.</string>
-    <string name="account_error_unavailable">შესვლის ელფოსტების გაგზავნა ახლა შეუძლებელია. სცადეთ მოგვიანებით.</string>
-    <string name="account_error_token">სესია დასრულდა. შედით ხელახლა.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader დირექტორია</string>
-    <string name="script_from_directory">Access Tech Screen Reader დირექტორიიდან.</string>
-    <string name="directory_upload">Access Tech Screen Reader დირექტორიაში ატვირთვა</string>
-    <string name="directory_uploading">იტვირთება</string>
-    <string name="directory_uploaded">ატვირთულია <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">დაინსტალირებული ასლები ამ ვერსიამდე ავტომატურად განახლდება მხოლოდ მას შემდეგ, რაც Access Tech Screen Reader მას ხელს მოაწერს.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader დირექტორიაში ატვირთვას ვერსია სჭირდება.</string>
     <string name="sound_theme_version">ვერსია</string>
     <string name="sound_theme_set_version">ვერსიის დაყენება</string>
     <string name="sound_theme_version_value">ვერსია <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">ამ ანგარიშს Access Tech Screen Reader დირექტორიაში ატვირთვა არ შეუძლია.</string>
-    <string name="directory_error_taken">სხვა ანგარიშმა უკვე ატვირთა სკრიპტი ამ ID-ით ან თემა ამ სახელით.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader-მ ეს ელემენტი დირექტორიიდან ამოიღო.</string>
-    <string name="directory_error_version">ვერსია უნდა იყოს <xliff:g id="version" example="1.2">%1$s</xliff:g>-ზე მაღალი.</string>
-    <string name="directory_error_duplicate">იგივეა, რაც <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> დირექტორიაში.</string>
-    <string name="directory_error_large">ფაილი ძალიან დიდია.</string>
-    <string name="directory_error_invalid">ატვირთვა შეუძლებელია: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">ძიება</string>
-    <string name="directory_empty">ჯერ არაფერია ატვირთული</string>
-    <string name="directory_none_found">არაფერი მოიძებნა</string>
-    <string name="directory_more">მეტის ჩვენება</string>
-    <string name="directory_uploads_category">ატვირთვები</string>
-    <string name="directory_your_uploads">თქვენი ატვირთვები</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">ატვირთა: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">ინსტალაცია</string>
-    <string name="directory_report">მოხსენება</string>
-    <string name="directory_report_title">მოხსენება: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">ეგზავნება Access Tech Screen Reader-ის დეველოპერს.</string>
-    <string name="directory_report_reason">მიზეზი</string>
-    <string name="directory_reported">მოხსენება გაიგზავნა</string>
-    <string name="directory_no_uploads">ატვირთვები არ არის</string>
-    <string name="directory_kind_script">სკრიპტი</string>
-    <string name="directory_kind_theme">ხმოვანი თემა</string>
-    <string name="directory_removed_by_sandfly">ამოღებულია Access Tech Screen Reader-ის მიერ</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ჩამოტვირთვა</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> ჩამოტვირთვა</item>
-    </plurals>
-    <string name="directory_delete_title">წაიშალოს <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">ის წაიშლება Access Tech Screen Reader დირექტორიიდან. დაინსტალირებული ასლები რჩება.</string>
-    <string name="directory_delete">წაშლა</string>
     <string name="sound_themes_updates_category">განახლებები</string>
     <string name="sound_themes_auto_update">ხმოვანი თემების ავტომატური განახლება</string>
     <plurals name="sound_themes_updated">

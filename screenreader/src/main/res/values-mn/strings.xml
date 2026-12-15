@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">ID эсвэл шошгогүй зүйлс дээрх даралтыг бичээгүй.</string>
     <string name="hide_screen_turned_off_after_stop">Дэлгэцийг нуух унтраалттай. Access Tech Screen Reader дэлгэцийг нуусны дараа шууд унтарсан.</string>
     <string name="title_pref_window_names_on_app_change">Цонхны нэрийг зөвхөн апп солигдоход</string>
-    <string name="directory_rights_message">Зөвхөн түгээх эрхтэй контентоо байршуулна уу: өөрийн хийсэн, эсвэл хуваалцах зөвшөөрөлтэй контент. Энэ нь байршуулж буй бүх зүйлд, жишээ нь код болон дуунд хамаарна.</string>
-    <string name="directory_rights_agree">Зөвшөөрөөд байршуулах</string>
-    <string name="directory_version_removed"><xliff:g id="version" example="1.2">%1$s</xliff:g> хувилбарыг Access Tech Screen Reader хассан: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Брайл оруулга</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Брайл товч дарах</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Брайл товчнууд</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Толь бичгийг татаж авлаа</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Толь бичгийг татаж чадсангүй</string>
     <string name="sandfly_keyboard_dictionary_deleted">Толь бичгийг устгасан</string>
-    <string name="directory_reviews">Сэтгэгдлүүд</string>
-    <string name="directory_reviews_of">Сэтгэгдлүүд: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Сэтгэгдэл</string>
-    <string name="directory_review_of">Сэтгэгдэл: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Сэтгэгдэл байхгүй</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">засварласан: <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader хассан: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Шалтгаан: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Таны сэтгэгдэл</string>
-    <string name="directory_review_write">Сэтгэгдэл бичих</string>
-    <string name="directory_review_write_title">Сэтгэгдэл: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Сэтгэгдэл засах: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Үнэлгээ</string>
-    <string name="directory_review_text">Сэтгэгдлийн текст</string>
-    <string name="directory_review_report_title">Сэтгэгдлийн талаар мэдээлэх, зохиогч: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Хариултын талаар мэдээлэх, зохиогч: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Сэтгэгдэл болон түүний өмнөх хувилбаруудыг устгах уу?</string>
-    <string name="directory_response_delete_message">Хариулт болон түүний өмнөх хувилбаруудыг устгах уу?</string>
-    <string name="directory_response_from">Хариулт, зохиогч <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Хариулт</string>
-    <string name="directory_response_by">Хариулт, зохиогч: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Хариулах</string>
-    <string name="directory_review_revisions">Сэтгэгдлийн хувилбарууд</string>
-    <string name="directory_response_revisions">Хариултын хувилбарууд</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader засварласан</string>
-    <string name="directory_review_edit">Сэтгэгдэл засах</string>
-    <string name="directory_review_delete">Сэтгэгдэл устгах</string>
-    <string name="directory_response_edit">Хариулт засах</string>
-    <string name="directory_response_delete">Хариулт устгах</string>
-    <string name="directory_response_title">Хариулт, хэнд: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Сэтгэгдлийн мэдэгдлүүд</string>
-    <string name="directory_no_notifications">Мэдэгдэл байхгүй</string>
-    <string name="directory_notification_unread">Уншаагүй</string>
-    <string name="directory_notification_review_new">Шинэ сэтгэгдэл: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Сэтгэгдлийг засварласан: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader таны сэтгэгдлийг устгасан: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader таны сэтгэгдлийг сэргээсэн: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader таны сэтгэгдлийг засварласан: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader таны сэтгэгдлийн өмнөх хувилбарыг устгасан: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Таны сэтгэгдэлд ирсэн хариулт: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Таны сэтгэгдэлд ирсэн хариултыг засварласан: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader сэтгэгдэлд өгсөн таны хариултыг устгасан: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader сэтгэгдэлд өгсөн таны хариултыг сэргээсэн: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader сэтгэгдэлд өгсөн таны хариултыг засварласан: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader сэтгэгдэлд өгсөн таны хариултын өмнөх хувилбарыг устгасан: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Өөрийн байршуулсан зүйлд сэтгэгдэл бичих боломжгүй.</string>
-    <string name="directory_review_error_owner">Зөвхөн байршуулагч хариулах боломжтой.</string>
-    <string name="directory_review_error_removed">Үүнийг Access Tech Screen Reader хассан. Өөрчлөх боломжгүй.</string>
-    <string name="directory_review_error_text">Хамгийн ихдээ 2000 тэмдэгт.</string>
-    <string name="directory_review_error_revisions">Хэт олон удаа засварласан.</string>
-    <string name="directory_review_error_not_found">Олдсонгүй. Устгагдсан байж магадгүй.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> од</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> од</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Үнэлгээ: 5-аас <xliff:g id="rating" example="4.5">%1$s</xliff:g>, <xliff:g id="count" example="1">%2$d</xliff:g> сэтгэгдэл</item>
-        <item quantity="other">Үнэлгээ: 5-аас <xliff:g id="rating" example="4.5">%1$s</xliff:g>, <xliff:g id="count" example="12">%2$d</xliff:g> сэтгэгдэл</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> шинэ сэтгэгдлийн мэдэгдэл</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> шинэ сэтгэгдлийн мэдэгдэл</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (орос)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, татаж авсан загвар шаардлагатай</string>
     <string name="title_pref_gigaam_models">GigaAM загварууд (орос)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Зангаа: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Зангаа байхгүй</string>
     <string name="list_app_gestures_none">Энэ апп-д зангаа байхгүй</string>
-    <string name="directory_kind_macro">Макро</string>
-    <string name="directory_kind_gesture_profile">Зангааны профайл</string>
-    <string name="directory_kind_keymap">Гарны зураглал</string>
-    <string name="directory_kind_app">Апп дахь зангаа болон гарын товчлол</string>
-    <string name="directory_upload_title">Байршуулах: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Тайлбар</string>
-    <string name="directory_uploaded_item">Байршуулсан: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, хувилбар <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Каталог дахь хувилбартай ижил.</string>
-    <string name="directory_replaces">Энэ утсан дээр орлуулна: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Орлуулах</string>
-    <string name="directory_updates_category">Шинэчлэлт</string>
-    <string name="directory_version">Хувилбар <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Хувилбар <xliff:g id="version" example="2">%1$s</xliff:g>, суулгасан</string>
-    <string name="directory_update_available">Хувилбар <xliff:g id="version" example="3">%1$s</xliff:g> боломжтой, хувилбар <xliff:g id="installed" example="2">%2$s</xliff:g> суулгасан</string>
-    <string name="account_error_banned">Энэ Access Tech Screen Reader бүртгэлийг хориглосон.</string>
-    <string name="account_title">Access Tech Screen Reader бүртгэл</string>
-    <string name="account_not_signed_in">Нэвтрээгүй</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Access Tech Screen Reader бүртгэлд нэвтрэх</string>
-    <string name="account_sign_in_message">Нэвтрэх бүрд энэ хаяг руу код илгээнэ. Хаягийг бусдад харуулахгүй.</string>
-    <string name="account_email">Имэйл хаяг</string>
-    <string name="account_code">Код</string>
-    <string name="account_code_message"><xliff:g id="email" example="name@example.com">%1$s</xliff:g> руу илгээсэн кодыг оруулна уу.</string>
-    <string name="account_name">Байршуулалт дээр харагдах нэр</string>
-    <string name="account_name_message">2-оос 40 тэмдэгт.</string>
-    <string name="account_sign_out">Гарах</string>
-    <string name="account_failed">Амжилтгүй: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Хэт олон хүсэлт. Дараа дахин оролдоно уу.</string>
-    <string name="account_error_email">Имэйл хаяг буруу байна.</string>
-    <string name="account_error_code">Код буруу эсвэл хугацаа дууссан.</string>
-    <string name="account_error_name">Нэр 2-оос 40 тэмдэгттэй байх ёстой.</string>
-    <string name="account_error_unavailable">Нэвтрэх имэйлийг одоо илгээх боломжгүй. Дараа дахин оролдоно уу.</string>
-    <string name="account_error_token">Бүртгэлээс гарсан. Дахин нэвтэрнэ үү.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader каталог</string>
-    <string name="script_from_directory">Access Tech Screen Reader каталогоос.</string>
-    <string name="directory_upload">Access Tech Screen Reader каталогт байршуулах</string>
-    <string name="directory_uploading">Байршуулж байна</string>
-    <string name="directory_uploaded">Байршуулсан: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Суулгасан хуулбарууд Access Tech Screen Reader үүнд гарын үсэг зурсны дараа л энэ хувилбар руу автоматаар шинэчлэгдэнэ.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader каталогт байршуулахад хувилбар шаардлагатай.</string>
     <string name="sound_theme_version">Хувилбар</string>
     <string name="sound_theme_set_version">Хувилбар тохируулах</string>
     <string name="sound_theme_version_value">Хувилбар <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Энэ бүртгэл Access Tech Screen Reader каталогт байршуулах боломжгүй.</string>
-    <string name="directory_error_taken">Энэ ID-тай скрипт эсвэл энэ нэртэй загварыг өөр бүртгэл байршуулсан.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader энэ зүйлийг каталогоос хассан.</string>
-    <string name="directory_error_version">Хувилбар <xliff:g id="version" example="1.2">%1$s</xliff:g>-ээс өндөр байх ёстой.</string>
-    <string name="directory_error_duplicate">Каталог дахь <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>-тэй ижил.</string>
-    <string name="directory_error_large">Файл хэт том байна.</string>
-    <string name="directory_error_invalid">Байршуулах боломжгүй: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Хайх</string>
-    <string name="directory_empty">Одоогоор юу ч байршуулаагүй</string>
-    <string name="directory_none_found">Юу ч олдсонгүй</string>
-    <string name="directory_more">Илүүг харуулах</string>
-    <string name="directory_uploads_category">Байршуулалт</string>
-    <string name="directory_your_uploads">Таны байршуулалт</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Байршуулсан: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Суулгах</string>
-    <string name="directory_report">Мэдээлэх</string>
-    <string name="directory_report_title">Мэдээлэх: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Access Tech Screen Reader-н хөгжүүлэгч рүү илгээнэ.</string>
-    <string name="directory_report_reason">Шалтгаан</string>
-    <string name="directory_reported">Мэдээллийг илгээсэн</string>
-    <string name="directory_no_uploads">Байршуулалт байхгүй</string>
-    <string name="directory_kind_script">Скрипт</string>
-    <string name="directory_kind_theme">Дууны загвар</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader хассан</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> татан авалт</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> татан авалт</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>-г устгах уу?</string>
-    <string name="directory_delete_message">Үүнийг Access Tech Screen Reader каталогоос хасна. Суулгасан хуулбарууд хэвээр үлдэнэ.</string>
-    <string name="directory_delete">Устгах</string>
     <string name="sound_themes_updates_category">Шинэчлэлт</string>
     <string name="sound_themes_auto_update">Дууны загваруудыг автоматаар шинэчлэх</string>
     <plurals name="sound_themes_updated">

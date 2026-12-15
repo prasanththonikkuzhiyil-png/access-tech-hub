@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Tryck på objekt utan id eller etikett spelades inte in.</string>
     <string name="hide_screen_turned_off_after_stop">Dölj skärm är av. Access Tech Screen Reader stängdes av direkt efter att skärmen dolts.</string>
     <string name="title_pref_window_names_on_app_change">Fönsternamn bara när appen byts</string>
-    <string name="directory_rights_message">Ladda bara upp innehåll som du har rätt att sprida: innehåll som du har skapat eller har tillåtelse att dela. Detta gäller allt i uppladdningen, till exempel kod och ljud.</string>
-    <string name="directory_rights_agree">Godkänn och ladda upp</string>
-    <string name="directory_version_removed">Version <xliff:g id="version" example="1.2">%1$s</xliff:g> borttagen av Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Punktskriftsinmatning</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Tryck på punktskriftstangenter</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Punktskriftstangenter</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Ordlistan har laddats ned</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Det gick inte att ladda ned ordlistan</string>
     <string name="sandfly_keyboard_dictionary_deleted">Ordlistan har raderats</string>
-    <string name="directory_reviews">Recensioner</string>
-    <string name="directory_reviews_of">Recensioner av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Recension</string>
-    <string name="directory_review_of">Recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Inga recensioner</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">redigerad <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Borttagen av Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Anledning: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Din recension</string>
-    <string name="directory_review_write">Skriv en recension</string>
-    <string name="directory_review_write_title">Recensera <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Redigera recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Betyg</string>
-    <string name="directory_review_text">Recensionstext</string>
-    <string name="directory_review_report_title">Rapportera recension från <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Rapportera svar från <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Vill du radera din recension och dess tidigare versioner?</string>
-    <string name="directory_response_delete_message">Vill du radera ditt svar och dess tidigare versioner?</string>
-    <string name="directory_response_from">Svar från <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Svar</string>
-    <string name="directory_response_by">Svar från <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Svara</string>
-    <string name="directory_review_revisions">Versioner av recensionen</string>
-    <string name="directory_response_revisions">Versioner av svaret</string>
-    <string name="directory_review_edited_by_sandfly">redigerad av Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Redigera recension</string>
-    <string name="directory_review_delete">Radera recension</string>
-    <string name="directory_response_edit">Redigera svar</string>
-    <string name="directory_response_delete">Radera svar</string>
-    <string name="directory_response_title">Svar till <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Aviseringar om recensioner</string>
-    <string name="directory_no_notifications">Inga aviseringar</string>
-    <string name="directory_notification_unread">Oläst</string>
-    <string name="directory_notification_review_new">Ny recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> redigerad</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader raderade din recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader återställde din recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader redigerade din recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader raderade en tidigare version av din recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Svar på din recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Svar på din recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> redigerat</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader raderade ditt svar på en recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader återställde ditt svar på en recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader redigerade ditt svar på en recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader raderade en tidigare version av ditt svar på en recension av <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Dina egna uppladdningar kan inte recenseras.</string>
-    <string name="directory_review_error_owner">Bara den som laddade upp kan svara.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader har tagit bort detta. Det kan inte ändras.</string>
-    <string name="directory_review_error_text">Högst 2000 tecken.</string>
-    <string name="directory_review_error_revisions">Redigerad för många gånger.</string>
-    <string name="directory_review_error_not_found">Hittades inte. Det kan ha raderats.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> stjärna</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> stjärnor</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Betyg <xliff:g id="rating" example="4.5">%1$s</xliff:g> av 5, <xliff:g id="count" example="1">%2$d</xliff:g> recension</item>
-        <item quantity="other">Betyg <xliff:g id="rating" example="4.5">%1$s</xliff:g> av 5, <xliff:g id="count" example="12">%2$d</xliff:g> recensioner</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ny avisering om recensioner</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> nya aviseringar om recensioner</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (ryska)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, kräver en nedladdad modell</string>
     <string name="title_pref_gigaam_models">GigaAM-modeller (ryska)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Rörelser: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Inga rörelser</string>
     <string name="list_app_gestures_none">Inga rörelser i den här appen</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Rörelseprofil</string>
-    <string name="directory_kind_keymap">Tangentbordslayout</string>
-    <string name="directory_kind_app">Rörelser och kortkommandon i en app</string>
-    <string name="directory_upload_title">Ladda upp <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Beskrivning</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, version <xliff:g id="version" example="2">%2$s</xliff:g> har laddats upp.</string>
-    <string name="directory_error_unchanged">Samma som versionen i katalogen.</string>
-    <string name="directory_replaces">Ersätter på den här telefonen: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Ersätt</string>
-    <string name="directory_updates_category">Uppdateringar</string>
-    <string name="directory_version">Version <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Version <xliff:g id="version" example="2">%1$s</xliff:g>, installerad</string>
-    <string name="directory_update_available">Version <xliff:g id="version" example="3">%1$s</xliff:g> tillgänglig, version <xliff:g id="installed" example="2">%2$s</xliff:g> installerad</string>
-    <string name="account_error_banned">Det här Access Tech Screen Reader-kontot är avstängt.</string>
-    <string name="account_title">Access Tech Screen Reader-konto</string>
-    <string name="account_not_signed_in">Inte inloggad</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Logga in på ett Access Tech Screen Reader-konto</string>
-    <string name="account_sign_in_message">En kod skickas till den här adressen varje gång du loggar in. Adressen visas inte för andra.</string>
-    <string name="account_email">E-postadress</string>
-    <string name="account_code">Kod</string>
-    <string name="account_code_message">Ange koden som skickades till <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Namn som visas på uppladdningar</string>
-    <string name="account_name_message">2 till 40 tecken.</string>
-    <string name="account_sign_out">Logga ut</string>
-    <string name="account_failed">Misslyckades: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">För många förfrågningar. Försök igen senare.</string>
-    <string name="account_error_email">Ogiltig e-postadress.</string>
-    <string name="account_error_code">Fel eller utgången kod.</string>
-    <string name="account_error_name">Namnet måste vara 2 till 40 tecken.</string>
-    <string name="account_error_unavailable">Inloggningsmejl kan inte skickas just nu. Försök igen senare.</string>
-    <string name="account_error_token">Utloggad. Logga in igen.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader-katalogen</string>
-    <string name="script_from_directory">Från Access Tech Screen Reader-katalogen.</string>
-    <string name="directory_upload">Ladda upp till Access Tech Screen Reader-katalogen</string>
-    <string name="directory_uploading">Laddar upp</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> har laddats upp.</string>
-    <string name="directory_uploaded_script">Installerade kopior uppdateras automatiskt till den här versionen först när Access Tech Screen Reader har signerat den.</string>
-    <string name="directory_theme_needs_version">Uppladdningar till Access Tech Screen Reader-katalogen måste ha en version.</string>
     <string name="sound_theme_version">Version</string>
     <string name="sound_theme_set_version">Ange version</string>
     <string name="sound_theme_version_value">Version <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Det här kontot kan inte ladda upp till Access Tech Screen Reader-katalogen.</string>
-    <string name="directory_error_taken">Ett annat konto har laddat upp ett skript med det här id:t eller ett tema med det här namnet.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader har tagit bort det här objektet från katalogen.</string>
-    <string name="directory_error_version">Versionen måste vara högre än <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Samma som <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> i katalogen.</string>
-    <string name="directory_error_large">Filen är för stor.</string>
-    <string name="directory_error_invalid">Kan inte laddas upp: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Sök</string>
-    <string name="directory_empty">Inget uppladdat än</string>
-    <string name="directory_none_found">Inget hittades</string>
-    <string name="directory_more">Visa fler</string>
-    <string name="directory_uploads_category">Uppladdningar</string>
-    <string name="directory_your_uploads">Dina uppladdningar</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Uppladdad av <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Installera</string>
-    <string name="directory_report">Rapportera</string>
-    <string name="directory_report_title">Rapportera <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Skickas till Access Tech Screen Readers utvecklare.</string>
-    <string name="directory_report_reason">Anledning</string>
-    <string name="directory_reported">Rapporten har skickats</string>
-    <string name="directory_no_uploads">Inga uppladdningar</string>
-    <string name="directory_kind_script">Skript</string>
-    <string name="directory_kind_theme">Ljudtema</string>
-    <string name="directory_removed_by_sandfly">Borttagen av Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> nedladdning</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> nedladdningar</item>
-    </plurals>
-    <string name="directory_delete_title">Vill du radera <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Det tas bort från Access Tech Screen Reader-katalogen. Installerade kopior finns kvar.</string>
-    <string name="directory_delete">Radera</string>
     <string name="sound_themes_updates_category">Uppdateringar</string>
     <string name="sound_themes_auto_update">Uppdatera ljudteman automatiskt</string>
     <plurals name="sound_themes_updated">

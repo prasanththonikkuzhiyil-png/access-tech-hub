@@ -3141,9 +3141,6 @@
     <string name="script_builder_recording_unnamed">Нажатия на элементы без идентификатора или ярлыка не записаны.</string>
     <string name="hide_screen_turned_off_after_stop">Функция «Защитить экран» выключена. Access Tech Screen Reader был выключен сразу после защиты экрана.</string>
     <string name="title_pref_window_names_on_app_change">Названия окон только при смене приложения</string>
-    <string name="directory_rights_message">Загружайте только контент, который вы вправе распространять: созданный вами или тот, на распространение которого у вас есть разрешение. Это относится ко всему содержимому загрузки, например к коду и звукам.</string>
-    <string name="directory_rights_agree">Принять и загрузить</string>
-    <string name="directory_version_removed">Версия <xliff:g id="version" example="1.2">%1$s</xliff:g> удалена Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Ввод шрифтом Брайля</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Нажатия клавиш Брайля</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Клавиши Брайля</string>
@@ -3174,76 +3171,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Словарь скачан</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Не удалось скачать словарь</string>
     <string name="sandfly_keyboard_dictionary_deleted">Словарь удалён</string>
-    <string name="directory_reviews">Отзывы</string>
-    <string name="directory_reviews_of">Отзывы о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Отзыв</string>
-    <string name="directory_review_of">Отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Нет отзывов</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">изменено <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Удалено Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Причина: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Ваш отзыв</string>
-    <string name="directory_review_write">Написать отзыв</string>
-    <string name="directory_review_write_title">Отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Изменить отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Оценка</string>
-    <string name="directory_review_text">Текст отзыва</string>
-    <string name="directory_review_report_title">Пожаловаться на отзыв пользователя <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Пожаловаться на ответ пользователя <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Удалить ваш отзыв и его предыдущие версии?</string>
-    <string name="directory_response_delete_message">Удалить ваш ответ и его предыдущие версии?</string>
-    <string name="directory_response_from">Ответ от <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Ответ</string>
-    <string name="directory_response_by">Ответ от <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Ответить</string>
-    <string name="directory_review_revisions">Версии отзыва</string>
-    <string name="directory_response_revisions">Версии ответа</string>
-    <string name="directory_review_edited_by_sandfly">изменено Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Изменить отзыв</string>
-    <string name="directory_review_delete">Удалить отзыв</string>
-    <string name="directory_response_edit">Изменить ответ</string>
-    <string name="directory_response_delete">Удалить ответ</string>
-    <string name="directory_response_title">Ответ пользователю <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Уведомления об отзывах</string>
-    <string name="directory_no_notifications">Нет уведомлений</string>
-    <string name="directory_notification_unread">Не прочитано</string>
-    <string name="directory_notification_review_new">Новый отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> изменён</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader удалил ваш отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader восстановил ваш отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader изменил ваш отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader удалил предыдущую версию вашего отзыва о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Ответ на ваш отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Ответ на ваш отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> изменён</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader удалил ваш ответ на отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader восстановил ваш ответ на отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader изменил ваш ответ на отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader удалил предыдущую версию вашего ответа на отзыв о <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Нельзя оставлять отзывы о своих загрузках.</string>
-    <string name="directory_review_error_owner">Отвечать может только автор загрузки.</string>
-    <string name="directory_review_error_removed">Удалено Access Tech Screen Reader. Изменить нельзя.</string>
-    <string name="directory_review_error_text">Не более 2000 символов.</string>
-    <string name="directory_review_error_revisions">Слишком много изменений.</string>
-    <string name="directory_review_error_not_found">Не найдено. Возможно, удалено.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> звезда</item>
-        <item quantity="few"><xliff:g id="count" example="4">%1$d</xliff:g> звезды</item>
-        <item quantity="many"><xliff:g id="count" example="4">%1$d</xliff:g> звёзд</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> звезды</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Оценка <xliff:g id="rating" example="4.5">%1$s</xliff:g> из 5, <xliff:g id="count" example="1">%2$d</xliff:g> отзыв</item>
-        <item quantity="few">Оценка <xliff:g id="rating" example="4.5">%1$s</xliff:g> из 5, <xliff:g id="count" example="12">%2$d</xliff:g> отзыва</item>
-        <item quantity="many">Оценка <xliff:g id="rating" example="4.5">%1$s</xliff:g> из 5, <xliff:g id="count" example="12">%2$d</xliff:g> отзывов</item>
-        <item quantity="other">Оценка <xliff:g id="rating" example="4.5">%1$s</xliff:g> из 5, <xliff:g id="count" example="12">%2$d</xliff:g> отзыва</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> новое уведомление об отзывах</item>
-        <item quantity="few"><xliff:g id="count" example="6">%1$d</xliff:g> новых уведомления об отзывах</item>
-        <item quantity="many"><xliff:g id="count" example="6">%1$d</xliff:g> новых уведомлений об отзывах</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> нового уведомления об отзывах</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (русский)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, нужна загруженная модель</string>
     <string name="title_pref_gigaam_models">Модели GigaAM (русский)</string>
@@ -3269,83 +3196,9 @@
     <string name="list_gestures_profile_title">Жесты: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Нет жестов</string>
     <string name="list_app_gestures_none">Нет жестов в этом приложении</string>
-    <string name="directory_kind_macro">Макрос</string>
-    <string name="directory_kind_gesture_profile">Профиль жестов</string>
-    <string name="directory_kind_keymap">Раскладка клавиш</string>
-    <string name="directory_kind_app">Жесты и быстрые клавиши в приложении</string>
-    <string name="directory_upload_title">Загрузить <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Описание</string>
-    <string name="directory_uploaded_item">Загружено: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, версия <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Совпадает с версией в каталоге.</string>
-    <string name="directory_replaces">Заменяет на этом телефоне: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Заменить</string>
-    <string name="directory_updates_category">Обновления</string>
-    <string name="directory_version">Версия <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Версия <xliff:g id="version" example="2">%1$s</xliff:g>, установлена</string>
-    <string name="directory_update_available">Доступна версия <xliff:g id="version" example="3">%1$s</xliff:g>, установлена версия <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">Этот аккаунт Access Tech Screen Reader заблокирован.</string>
-    <string name="account_title">Аккаунт Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">Вход не выполнен</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Вход в аккаунт Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">При каждом входе на этот адрес отправляется код. Адрес не показывается другим пользователям.</string>
-    <string name="account_email">Адрес электронной почты</string>
-    <string name="account_code">Код</string>
-    <string name="account_code_message">Введите код, отправленный на адрес <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Имя в загрузках</string>
-    <string name="account_name_message">От 2 до 40 символов.</string>
-    <string name="account_sign_out">Выйти</string>
-    <string name="account_failed">Ошибка: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Слишком много запросов. Повторите попытку позже.</string>
-    <string name="account_error_email">Недействительный адрес электронной почты.</string>
-    <string name="account_error_code">Неверный код или срок его действия истёк.</string>
-    <string name="account_error_name">Имя должно содержать от 2 до 40 символов.</string>
-    <string name="account_error_unavailable">Сейчас невозможно отправить письма для входа. Повторите попытку позже.</string>
-    <string name="account_error_token">Выполнен выход. Войдите снова.</string>
-    <string name="sandfly_directory">Каталог Access Tech Screen Reader</string>
-    <string name="script_from_directory">Из каталога Access Tech Screen Reader.</string>
-    <string name="directory_upload">Загрузить в каталог Access Tech Screen Reader</string>
-    <string name="directory_uploading">Загрузка</string>
-    <string name="directory_uploaded">Загружено: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Установленные копии обновляются до этой версии автоматически только после подписания Access Tech Screen Reader.</string>
-    <string name="directory_theme_needs_version">Для загрузки в каталог Access Tech Screen Reader нужна версия.</string>
     <string name="sound_theme_version">Версия</string>
     <string name="sound_theme_set_version">Указать версию</string>
     <string name="sound_theme_version_value">Версия <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Этот аккаунт не может загружать в каталог Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">Другой аккаунт загрузил скрипт с этим идентификатором или тему с этим названием.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader удалил этот элемент из каталога.</string>
-    <string name="directory_error_version">Версия должна быть выше <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Совпадает с <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> в каталоге.</string>
-    <string name="directory_error_large">Файл слишком большой.</string>
-    <string name="directory_error_invalid">Невозможно загрузить: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Поиск</string>
-    <string name="directory_empty">Пока ничего не загружено</string>
-    <string name="directory_none_found">Ничего не найдено</string>
-    <string name="directory_more">Показать ещё</string>
-    <string name="directory_uploads_category">Загрузки</string>
-    <string name="directory_your_uploads">Ваши загрузки</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Загрузил: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Установить</string>
-    <string name="directory_report">Пожаловаться</string>
-    <string name="directory_report_title">Пожаловаться на <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Отправляется разработчику Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Причина</string>
-    <string name="directory_reported">Жалоба отправлена</string>
-    <string name="directory_no_uploads">Нет загрузок</string>
-    <string name="directory_kind_script">Скрипт</string>
-    <string name="directory_kind_theme">Звуковая тема</string>
-    <string name="directory_removed_by_sandfly">Удалено Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> скачивание</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> скачивания</item>
-        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> скачиваний</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> скачивания</item>
-    </plurals>
-    <string name="directory_delete_title">Удалить <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Элемент удаляется из каталога Access Tech Screen Reader. Установленные копии сохраняются.</string>
-    <string name="directory_delete">Удалить</string>
     <string name="sound_themes_updates_category">Обновления</string>
     <string name="sound_themes_auto_update">Обновлять звуковые темы автоматически</string>
     <plurals name="sound_themes_updated">

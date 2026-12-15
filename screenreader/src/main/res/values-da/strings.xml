@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Tryk på elementer uden id eller etiket blev ikke optaget.</string>
     <string name="hide_screen_turned_off_after_stop">Skjul skærm er slået fra. Access Tech Screen Reader blev deaktiveret lige efter, at skærmen blev skjult.</string>
     <string name="title_pref_window_names_on_app_change">Vinduesnavne kun ved skift af app</string>
-    <string name="directory_rights_message">Upload kun indhold, som du har ret til at distribuere: indhold, du har lavet, eller som du har tilladelse til at dele. Det gælder alt i uploaden, f.eks. kode og lyde.</string>
-    <string name="directory_rights_agree">Accepter og upload</string>
-    <string name="directory_version_removed">Version <xliff:g id="version" example="1.2">%1$s</xliff:g> fjernet af Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Brailleinput</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Tryk på brailletaster</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Brailletaster</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Ordbogen er downloadet</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Download af ordbog mislykkedes</string>
     <string name="sandfly_keyboard_dictionary_deleted">Ordbogen er slettet</string>
-    <string name="directory_reviews">Anmeldelser</string>
-    <string name="directory_reviews_of">Anmeldelser af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Anmeldelse</string>
-    <string name="directory_review_of">Anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Ingen anmeldelser</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">redigeret <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Fjernet af Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Årsag: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Din anmeldelse</string>
-    <string name="directory_review_write">Skriv en anmeldelse</string>
-    <string name="directory_review_write_title">Anmeld <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Rediger anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Bedømmelse</string>
-    <string name="directory_review_text">Anmeldelsestekst</string>
-    <string name="directory_review_report_title">Rapportér anmeldelse fra <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Rapportér svar fra <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Vil du slette din anmeldelse og dens tidligere versioner?</string>
-    <string name="directory_response_delete_message">Vil du slette dit svar og dets tidligere versioner?</string>
-    <string name="directory_response_from">Svar fra <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Svar</string>
-    <string name="directory_response_by">Svar fra <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Svar</string>
-    <string name="directory_review_revisions">Versioner af anmeldelsen</string>
-    <string name="directory_response_revisions">Versioner af svaret</string>
-    <string name="directory_review_edited_by_sandfly">redigeret af Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Rediger anmeldelse</string>
-    <string name="directory_review_delete">Slet anmeldelse</string>
-    <string name="directory_response_edit">Rediger svar</string>
-    <string name="directory_response_delete">Slet svar</string>
-    <string name="directory_response_title">Svar til <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Notifikationer om anmeldelser</string>
-    <string name="directory_no_notifications">Ingen notifikationer</string>
-    <string name="directory_notification_unread">Ulæst</string>
-    <string name="directory_notification_review_new">Ny anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> redigeret</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader slettede din anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader gendannede din anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader redigerede din anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader slettede en tidligere version af din anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Svar på din anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Svar på din anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> redigeret</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader slettede dit svar på en anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader gendannede dit svar på en anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader redigerede dit svar på en anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader slettede en tidligere version af dit svar på en anmeldelse af <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Dine egne uploads kan ikke anmeldes.</string>
-    <string name="directory_review_error_owner">Kun den, der har uploadet, kan svare.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader har fjernet dette. Det kan ikke ændres.</string>
-    <string name="directory_review_error_text">Højst 2000 tegn.</string>
-    <string name="directory_review_error_revisions">Redigeret for mange gange.</string>
-    <string name="directory_review_error_not_found">Ikke fundet. Det er muligvis slettet.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> stjerne</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> stjerner</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Bedømt <xliff:g id="rating" example="4.5">%1$s</xliff:g> ud af 5, <xliff:g id="count" example="1">%2$d</xliff:g> anmeldelse</item>
-        <item quantity="other">Bedømt <xliff:g id="rating" example="4.5">%1$s</xliff:g> ud af 5, <xliff:g id="count" example="12">%2$d</xliff:g> anmeldelser</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ny notifikation om anmeldelser</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> nye notifikationer om anmeldelser</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (russisk)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, kræver en downloadet model</string>
     <string name="title_pref_gigaam_models">GigaAM-modeller (russisk)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Bevægelser: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Ingen bevægelser</string>
     <string name="list_app_gestures_none">Ingen bevægelser i denne app</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Bevægelsesprofil</string>
-    <string name="directory_kind_keymap">Tastaturoversigt</string>
-    <string name="directory_kind_app">Bevægelser og tastaturgenveje i en app</string>
-    <string name="directory_upload_title">Upload <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Beskrivelse</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, version <xliff:g id="version" example="2">%2$s</xliff:g> er uploadet.</string>
-    <string name="directory_error_unchanged">Det samme som versionen i kataloget.</string>
-    <string name="directory_replaces">Erstatter på denne telefon: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Erstat</string>
-    <string name="directory_updates_category">Opdateringer</string>
-    <string name="directory_version">Version <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Version <xliff:g id="version" example="2">%1$s</xliff:g>, installeret</string>
-    <string name="directory_update_available">Version <xliff:g id="version" example="3">%1$s</xliff:g> tilgængelig, version <xliff:g id="installed" example="2">%2$s</xliff:g> installeret</string>
-    <string name="account_error_banned">Denne Access Tech Screen Reader-konto er udelukket.</string>
-    <string name="account_title">Access Tech Screen Reader-konto</string>
-    <string name="account_not_signed_in">Ikke logget ind</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Log ind på en Access Tech Screen Reader-konto</string>
-    <string name="account_sign_in_message">Der sendes en kode til denne adresse, hver gang du logger ind. Adressen vises ikke for andre.</string>
-    <string name="account_email">Mailadresse</string>
-    <string name="account_code">Kode</string>
-    <string name="account_code_message">Angiv koden, der blev sendt til <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Navn vist på uploads</string>
-    <string name="account_name_message">2 til 40 tegn.</string>
-    <string name="account_sign_out">Log ud</string>
-    <string name="account_failed">Mislykkedes: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">For mange anmodninger. Prøv igen senere.</string>
-    <string name="account_error_email">Ikke en gyldig mailadresse.</string>
-    <string name="account_error_code">Forkert eller udløbet kode.</string>
-    <string name="account_error_name">Navnet skal være på 2 til 40 tegn.</string>
-    <string name="account_error_unavailable">Login-mails kan ikke sendes lige nu. Prøv igen senere.</string>
-    <string name="account_error_token">Logget ud. Log ind igen.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader-katalog</string>
-    <string name="script_from_directory">Fra Access Tech Screen Reader-kataloget.</string>
-    <string name="directory_upload">Upload til Access Tech Screen Reader-kataloget</string>
-    <string name="directory_uploading">Uploader</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> er uploadet.</string>
-    <string name="directory_uploaded_script">Installerede kopier opdateres først automatisk til denne version, når Access Tech Screen Reader har signeret den.</string>
-    <string name="directory_theme_needs_version">Uploads til Access Tech Screen Reader-kataloget skal have en version.</string>
     <string name="sound_theme_version">Version</string>
     <string name="sound_theme_set_version">Angiv version</string>
     <string name="sound_theme_version_value">Version <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Denne konto kan ikke uploade til Access Tech Screen Reader-kataloget.</string>
-    <string name="directory_error_taken">En anden konto har uploadet et script med dette id eller et tema med dette navn.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader har fjernet dette element fra kataloget.</string>
-    <string name="directory_error_version">Versionen skal være højere end <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Det samme som <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> i kataloget.</string>
-    <string name="directory_error_large">Filen er for stor.</string>
-    <string name="directory_error_invalid">Kan ikke uploades: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Søg</string>
-    <string name="directory_empty">Intet uploadet endnu</string>
-    <string name="directory_none_found">Intet fundet</string>
-    <string name="directory_more">Vis flere</string>
-    <string name="directory_uploads_category">Uploads</string>
-    <string name="directory_your_uploads">Dine uploads</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Uploadet af <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Installer</string>
-    <string name="directory_report">Rapportér</string>
-    <string name="directory_report_title">Rapportér <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Sendes til Access Tech Screen Readers udvikler.</string>
-    <string name="directory_report_reason">Årsag</string>
-    <string name="directory_reported">Rapport sendt</string>
-    <string name="directory_no_uploads">Ingen uploads</string>
-    <string name="directory_kind_script">Script</string>
-    <string name="directory_kind_theme">Lydtema</string>
-    <string name="directory_removed_by_sandfly">Fjernet af Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> download</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> downloads</item>
-    </plurals>
-    <string name="directory_delete_title">Vil du slette <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Det fjernes fra Access Tech Screen Reader-kataloget. Installerede kopier bevares.</string>
-    <string name="directory_delete">Slet</string>
     <string name="sound_themes_updates_category">Opdateringer</string>
     <string name="sound_themes_auto_update">Opdater lydtemaer automatisk</string>
     <plurals name="sound_themes_updated">

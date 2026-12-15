@@ -3124,9 +3124,6 @@
     <string name="script_builder_recording_unnamed">Apăsările pe elemente fără ID sau etichetă nu au fost înregistrate.</string>
     <string name="hide_screen_turned_off_after_stop">Ascunde ecranul este dezactivat. Access Tech Screen Reader a fost dezactivat imediat după ascunderea ecranului.</string>
     <string name="title_pref_window_names_on_app_change">Numele ferestrelor doar la schimbarea aplicației</string>
-    <string name="directory_rights_message">Încarcă doar conținut pe care ai dreptul să-l distribui: conținut creat de tine sau pe care ai permisiunea să-l partajezi. Acest lucru se aplică tuturor elementelor din încărcare, cum ar fi codul și sunetele.</string>
-    <string name="directory_rights_agree">Sunt de acord și încarcă</string>
-    <string name="directory_version_removed">Versiunea <xliff:g id="version" example="1.2">%1$s</xliff:g> a fost eliminată de Access Tech Screen Reader: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Introducere braille</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Apăsări ale tastelor braille</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Taste braille</string>
@@ -3157,73 +3154,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Dicționarul a fost descărcat</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Descărcarea dicționarului nu a reușit</string>
     <string name="sandfly_keyboard_dictionary_deleted">Dicționarul a fost șters</string>
-    <string name="directory_reviews">Recenzii</string>
-    <string name="directory_reviews_of">Recenzii pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Recenzie</string>
-    <string name="directory_review_of">Recenzie pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Nicio recenzie</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">editată <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Eliminat de Access Tech Screen Reader: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Motiv: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Recenzia ta</string>
-    <string name="directory_review_write">Scrie o recenzie</string>
-    <string name="directory_review_write_title">Recenzie pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Editează recenzia pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Evaluare</string>
-    <string name="directory_review_text">Textul recenziei</string>
-    <string name="directory_review_report_title">Raportează recenzia scrisă de <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Raportează răspunsul scris de <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Ștergi recenzia ta și versiunile ei anterioare?</string>
-    <string name="directory_response_delete_message">Ștergi răspunsul tău și versiunile lui anterioare?</string>
-    <string name="directory_response_from">Răspuns de la <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Răspuns</string>
-    <string name="directory_response_by">Răspuns de la <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Răspunde</string>
-    <string name="directory_review_revisions">Versiunile recenziei</string>
-    <string name="directory_response_revisions">Versiunile răspunsului</string>
-    <string name="directory_review_edited_by_sandfly">editat de Access Tech Screen Reader</string>
-    <string name="directory_review_edit">Editează recenzia</string>
-    <string name="directory_review_delete">Șterge recenzia</string>
-    <string name="directory_response_edit">Editează răspunsul</string>
-    <string name="directory_response_delete">Șterge răspunsul</string>
-    <string name="directory_response_title">Răspuns pentru <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Notificări despre recenzii</string>
-    <string name="directory_no_notifications">Nicio notificare</string>
-    <string name="directory_notification_unread">Necitită</string>
-    <string name="directory_notification_review_new">Recenzie nouă pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Recenzia pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> a fost editată</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader a șters recenzia ta pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader a restabilit recenzia ta pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader a editat recenzia ta pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader a șters o versiune anterioară a recenziei tale pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Răspuns la recenzia ta pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Răspunsul la recenzia ta pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> a fost editat</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader a șters răspunsul tău la o recenzie pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader a restabilit răspunsul tău la o recenzie pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader a editat răspunsul tău la o recenzie pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader a șters o versiune anterioară a răspunsului tău la o recenzie pentru <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Propriile încărcări nu pot primi recenzii de la tine.</string>
-    <string name="directory_review_error_owner">Doar persoana care a încărcat elementul poate răspunde.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader a eliminat acest conținut. Nu mai poate fi modificat.</string>
-    <string name="directory_review_error_text">Cel mult 2000 de caractere.</string>
-    <string name="directory_review_error_revisions">Editat de prea multe ori.</string>
-    <string name="directory_review_error_not_found">Nu a fost găsit. Este posibil să fi fost șters.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> stea</item>
-        <item quantity="few"><xliff:g id="count" example="4">%1$d</xliff:g> stele</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> de stele</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Evaluat cu <xliff:g id="rating" example="4.5">%1$s</xliff:g> din 5, <xliff:g id="count" example="1">%2$d</xliff:g> recenzie</item>
-        <item quantity="few">Evaluat cu <xliff:g id="rating" example="4.5">%1$s</xliff:g> din 5, <xliff:g id="count" example="12">%2$d</xliff:g> recenzii</item>
-        <item quantity="other">Evaluat cu <xliff:g id="rating" example="4.5">%1$s</xliff:g> din 5, <xliff:g id="count" example="12">%2$d</xliff:g> de recenzii</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> notificare nouă despre recenzii</item>
-        <item quantity="few"><xliff:g id="count" example="6">%1$d</xliff:g> notificări noi despre recenzii</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> de notificări noi despre recenzii</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (rusă)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, necesită un model descărcat</string>
     <string name="title_pref_gigaam_models">Modele GigaAM (rusă)</string>
@@ -3249,82 +3179,9 @@
     <string name="list_gestures_profile_title">Gesturi: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Niciun gest</string>
     <string name="list_app_gestures_none">Niciun gest în această aplicație</string>
-    <string name="directory_kind_macro">Macrocomandă</string>
-    <string name="directory_kind_gesture_profile">Profil de gesturi</string>
-    <string name="directory_kind_keymap">Aranjarea tastelor</string>
-    <string name="directory_kind_app">Gesturi și comenzi rapide de la tastatură într-o aplicație</string>
-    <string name="directory_upload_title">Încarcă <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Descriere</string>
-    <string name="directory_uploaded_item">S-a încărcat <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, versiunea <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Identic cu versiunea din catalog.</string>
-    <string name="directory_replaces">Înlocuiește pe acest telefon: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Înlocuiește</string>
-    <string name="directory_updates_category">Actualizări</string>
-    <string name="directory_version">Versiunea <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Versiunea <xliff:g id="version" example="2">%1$s</xliff:g>, instalată</string>
-    <string name="directory_update_available">Versiunea <xliff:g id="version" example="3">%1$s</xliff:g> disponibilă, versiunea <xliff:g id="installed" example="2">%2$s</xliff:g> instalată</string>
-    <string name="account_error_banned">Acest cont Access Tech Screen Reader este blocat.</string>
-    <string name="account_title">Cont Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">Neconectat</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Conectează-te la un cont Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">La fiecare conectare, un cod este trimis la această adresă. Adresa nu este afișată altor persoane.</string>
-    <string name="account_email">Adresă de e-mail</string>
-    <string name="account_code">Cod</string>
-    <string name="account_code_message">Introdu codul trimis la <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Numele afișat la încărcări</string>
-    <string name="account_name_message">Între 2 și 40 de caractere.</string>
-    <string name="account_sign_out">Deconectează-te</string>
-    <string name="account_failed">Eroare: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Prea multe solicitări. Încearcă din nou mai târziu.</string>
-    <string name="account_error_email">Adresa de e-mail nu este validă.</string>
-    <string name="account_error_code">Cod greșit sau expirat.</string>
-    <string name="account_error_name">Numele trebuie să aibă între 2 și 40 de caractere.</string>
-    <string name="account_error_unavailable">E-mailurile de conectare nu pot fi trimise acum. Încearcă din nou mai târziu.</string>
-    <string name="account_error_token">Deconectat. Conectează-te din nou.</string>
-    <string name="sandfly_directory">Catalogul Access Tech Screen Reader</string>
-    <string name="script_from_directory">Din catalogul Access Tech Screen Reader.</string>
-    <string name="directory_upload">Încarcă în catalogul Access Tech Screen Reader</string>
-    <string name="directory_uploading">Se încarcă</string>
-    <string name="directory_uploaded">S-a încărcat <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Copiile instalate se actualizează automat la această versiune numai după ce Access Tech Screen Reader o semnează.</string>
-    <string name="directory_theme_needs_version">Încărcările în catalogul Access Tech Screen Reader necesită o versiune.</string>
     <string name="sound_theme_version">Versiune</string>
     <string name="sound_theme_set_version">Setează versiunea</string>
     <string name="sound_theme_version_value">Versiunea <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Acest cont nu poate încărca în catalogul Access Tech Screen Reader.</string>
-    <string name="directory_error_taken">Alt cont a încărcat un script cu acest ID sau o temă cu acest nume.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader a eliminat acest element din catalog.</string>
-    <string name="directory_error_version">Versiunea trebuie să fie mai mare decât <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Identic cu <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> din catalog.</string>
-    <string name="directory_error_large">Fișierul este prea mare.</string>
-    <string name="directory_error_invalid">Nu poate fi încărcat: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Caută</string>
-    <string name="directory_empty">Nimic încărcat încă</string>
-    <string name="directory_none_found">Nu s-a găsit nimic</string>
-    <string name="directory_more">Afișează mai multe</string>
-    <string name="directory_uploads_category">Încărcări</string>
-    <string name="directory_your_uploads">Încărcările tale</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Încărcat de <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Instalează</string>
-    <string name="directory_report">Raportează</string>
-    <string name="directory_report_title">Raportează <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Se trimite dezvoltatorului Access Tech Screen Reader.</string>
-    <string name="directory_report_reason">Motiv</string>
-    <string name="directory_reported">Raport trimis</string>
-    <string name="directory_no_uploads">Nicio încărcare</string>
-    <string name="directory_kind_script">Script</string>
-    <string name="directory_kind_theme">Temă sonoră</string>
-    <string name="directory_removed_by_sandfly">Eliminat de Access Tech Screen Reader</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> descărcare</item>
-        <item quantity="few"><xliff:g id="count" example="2">%1$d</xliff:g> descărcări</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> de descărcări</item>
-    </plurals>
-    <string name="directory_delete_title">Ștergi <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Este eliminat din catalogul Access Tech Screen Reader. Copiile instalate rămân.</string>
-    <string name="directory_delete">Șterge</string>
     <string name="sound_themes_updates_category">Actualizări</string>
     <string name="sound_themes_auto_update">Actualizează automat temele sonore</string>
     <plurals name="sound_themes_updated">

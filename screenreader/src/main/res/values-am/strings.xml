@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">መታወቂያ (ID) ወይም መሰየሚያ በሌላቸው ንጥሎች ላይ የተደረጉ ጫናዎች አልተቀዱም።</string>
     <string name="hide_screen_turned_off_after_stop">ማያ ገጽ መደበቅ ጠፍቷል። Access Tech Screen Reader ማያ ገጹ ከተደበቀ በኋላ ወዲያውኑ ጠፍቶ ነበር።</string>
     <string name="title_pref_window_names_on_app_change">የመስኮት ስሞች መተግበሪያው ሲቀየር ብቻ</string>
-    <string name="directory_rights_message">የማሰራጨት መብት ያለዎትን ይዘት ብቻ ይስቀሉ፦ እርስዎ የሠሩትን ወይም ለማጋራት ፈቃድ ያለዎትን ይዘት። ይህ በሰቀላው ውስጥ ያለውን ሁሉ፣ ለምሳሌ ኮድ እና ድምፆችን ይመለከታል።</string>
-    <string name="directory_rights_agree">ተስማማ እና ስቀል</string>
-    <string name="directory_version_removed">ስሪት <xliff:g id="version" example="1.2">%1$s</xliff:g> በAccess Tech Screen Reader ተወግዷል፦ <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">የብሬይል ግቤት</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">የብሬይል ቁልፍ ጫናዎች</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">የብሬይል ቁልፎች</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">መዝገበ ቃላቱ ወርዷል</string>
     <string name="sandfly_keyboard_dictionary_download_failed">መዝገበ ቃላቱን ማውረድ አልተሳካም</string>
     <string name="sandfly_keyboard_dictionary_deleted">መዝገበ ቃላቱ ተሰርዟል</string>
-    <string name="directory_reviews">ግምገማዎች</string>
-    <string name="directory_reviews_of">የ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማዎች</string>
-    <string name="directory_review">ግምገማ</string>
-    <string name="directory_review_of">የ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማ</string>
-    <string name="directory_no_reviews">ምንም ግምገማዎች የሉም</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>፣ <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">የተስተካከለው <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">በAccess Tech Screen Reader ተወግዷል፦ <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">ምክንያት፦ <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">የእርስዎ ግምገማ</string>
-    <string name="directory_review_write">ግምገማ ጻፍ</string>
-    <string name="directory_review_write_title">ግምገማ፦ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">የ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማን አርትዕ</string>
-    <string name="directory_review_rating">ደረጃ</string>
-    <string name="directory_review_text">የግምገማ ጽሑፍ</string>
-    <string name="directory_review_report_title">የ<xliff:g id="name" example="Alex">%1$s</xliff:g> ግምገማን ሪፖርት አድርግ</string>
-    <string name="directory_response_report_title">የ<xliff:g id="name" example="Alex">%1$s</xliff:g> ምላሽን ሪፖርት አድርግ</string>
-    <string name="directory_review_delete_message">ግምገማዎ እና የቀድሞ ስሪቶቹ ይሰረዙ?</string>
-    <string name="directory_response_delete_message">ምላሽዎ እና የቀድሞ ስሪቶቹ ይሰረዙ?</string>
-    <string name="directory_response_from">ምላሽ ከ<xliff:g id="name" example="Alex">%1$s</xliff:g>፦ <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">ምላሽ</string>
-    <string name="directory_response_by">ምላሽ ከ<xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">ምላሽ ስጥ</string>
-    <string name="directory_review_revisions">የግምገማ ክለሳዎች</string>
-    <string name="directory_response_revisions">የምላሽ ክለሳዎች</string>
-    <string name="directory_review_edited_by_sandfly">በAccess Tech Screen Reader የተስተካከለ</string>
-    <string name="directory_review_edit">ግምገማ አርትዕ</string>
-    <string name="directory_review_delete">ግምገማ ሰርዝ</string>
-    <string name="directory_response_edit">ምላሽ አርትዕ</string>
-    <string name="directory_response_delete">ምላሽ ሰርዝ</string>
-    <string name="directory_response_title">ምላሽ ለ<xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">የግምገማ ማሳወቂያዎች</string>
-    <string name="directory_no_notifications">ምንም ማሳወቂያዎች የሉም</string>
-    <string name="directory_notification_unread">ያልተነበበ</string>
-    <string name="directory_notification_review_new">አዲስ የ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማ</string>
-    <string name="directory_notification_review_edited">የ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማ ተስተካክሏል</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader የ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማዎን ሰርዟል</string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader የ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማዎን መልሷል</string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader የ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማዎን አስተካክሏል</string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader የ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማዎን የቀድሞ ስሪት ሰርዟል</string>
-    <string name="directory_notification_response_new">ለ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማዎ ምላሽ</string>
-    <string name="directory_notification_response_edited">ለ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማዎ የተሰጠው ምላሽ ተስተካክሏል</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader ለ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማ የሰጡትን ምላሽ ሰርዟል</string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader ለ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማ የሰጡትን ምላሽ መልሷል</string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader ለ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማ የሰጡትን ምላሽ አስተካክሏል</string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader ለ<xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ግምገማ የሰጡትን ምላሽ የቀድሞ ስሪት ሰርዟል</string>
-    <string name="directory_review_error_own">የራስዎን ሰቀላዎች መገምገም አይቻልም።</string>
-    <string name="directory_review_error_owner">ምላሽ መስጠት የሚችለው ሰቃዩ ብቻ ነው።</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader ይህን አስወግዷል። ሊቀየር አይችልም።</string>
-    <string name="directory_review_error_text">ቢበዛ 2000 ቁምፊዎች።</string>
-    <string name="directory_review_error_revisions">በጣም ብዙ ጊዜ ተስተካክሏል።</string>
-    <string name="directory_review_error_not_found">አልተገኘም። ተሰርዞ ሊሆን ይችላል።</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ኮከብ</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> ኮከቦች</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">ደረጃ <xliff:g id="rating" example="4.5">%1$s</xliff:g> ከ5፣ <xliff:g id="count" example="1">%2$d</xliff:g> ግምገማ</item>
-        <item quantity="other">ደረጃ <xliff:g id="rating" example="4.5">%1$s</xliff:g> ከ5፣ <xliff:g id="count" example="12">%2$d</xliff:g> ግምገማዎች</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> አዲስ የግምገማ ማሳወቂያ</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> አዲስ የግምገማ ማሳወቂያዎች</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (ሩሲያኛ)</string>
     <string name="dictation_gigaam_needs_model">GigaAM፣ የወረደ ሞዴል ያስፈልገዋል</string>
     <string name="title_pref_gigaam_models">GigaAM ሞዴሎች (ሩሲያኛ)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">የእጅ ምልክቶች፦ <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">ምንም የእጅ ምልክቶች የሉም</string>
     <string name="list_app_gestures_none">በዚህ መተግበሪያ ውስጥ ምንም የእጅ ምልክቶች የሉም</string>
-    <string name="directory_kind_macro">ማክሮ</string>
-    <string name="directory_kind_gesture_profile">የእጅ ምልክት መገለጫ</string>
-    <string name="directory_kind_keymap">የቁልፍ ካርታ</string>
-    <string name="directory_kind_app">በመተግበሪያ ውስጥ ያሉ የእጅ ምልክቶች እና የቁልፍ ሰሌዳ አቋራጮች</string>
-    <string name="directory_upload_title"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g>ን ስቀል</string>
-    <string name="directory_description">መግለጫ</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> ተሰቅሏል፣ ስሪት <xliff:g id="version" example="2">%2$s</xliff:g>።</string>
-    <string name="directory_error_unchanged">በማውጫው ውስጥ ካለው ስሪት ጋር ተመሳሳይ ነው።</string>
-    <string name="directory_replaces">በዚህ ስልክ ላይ የሚተካው፦ <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">ተካ</string>
-    <string name="directory_updates_category">ዝማኔዎች</string>
-    <string name="directory_version">ስሪት <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">ስሪት <xliff:g id="version" example="2">%1$s</xliff:g>፣ ተጭኗል</string>
-    <string name="directory_update_available">ስሪት <xliff:g id="version" example="3">%1$s</xliff:g> ይገኛል፣ ስሪት <xliff:g id="installed" example="2">%2$s</xliff:g> ተጭኗል</string>
-    <string name="account_error_banned">ይህ የAccess Tech Screen Reader መለያ ታግዷል።</string>
-    <string name="account_title">የAccess Tech Screen Reader መለያ</string>
-    <string name="account_not_signed_in">አልገቡም</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>፣ <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">ወደ Access Tech Screen Reader መለያ ይግቡ</string>
-    <string name="account_sign_in_message">በገቡ ቁጥር ወደዚህ አድራሻ ኮድ ይላካል። አድራሻው ለሌሎች አይታይም።</string>
-    <string name="account_email">የኢሜይል አድራሻ</string>
-    <string name="account_code">ኮድ</string>
-    <string name="account_code_message">ወደ <xliff:g id="email" example="name@example.com">%1$s</xliff:g> የተላከውን ኮድ ያስገቡ።</string>
-    <string name="account_name">በሰቀላዎች ላይ የሚታይ ስም</string>
-    <string name="account_name_message">ከ2 እስከ 40 ቁምፊዎች።</string>
-    <string name="account_sign_out">ውጣ</string>
-    <string name="account_failed">አልተሳካም፦ <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">በጣም ብዙ ጥያቄዎች። ቆይተው እንደገና ይሞክሩ።</string>
-    <string name="account_error_email">ልክ ያልሆነ የኢሜይል አድራሻ።</string>
-    <string name="account_error_code">የተሳሳተ ወይም ጊዜው ያለፈበት ኮድ።</string>
-    <string name="account_error_name">ስሙ ከ2 እስከ 40 ቁምፊዎች መሆን አለበት።</string>
-    <string name="account_error_unavailable">የመግቢያ ኢሜይሎች አሁን ሊላኩ አይችሉም። ቆይተው እንደገና ይሞክሩ።</string>
-    <string name="account_error_token">ወጥተዋል። እንደገና ይግቡ።</string>
-    <string name="sandfly_directory">የAccess Tech Screen Reader ማውጫ</string>
-    <string name="script_from_directory">ከAccess Tech Screen Reader ማውጫ።</string>
-    <string name="directory_upload">ወደ Access Tech Screen Reader ማውጫ ስቀል</string>
-    <string name="directory_uploading">በመስቀል ላይ</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> ተሰቅሏል።</string>
-    <string name="directory_uploaded_script">የተጫኑ ቅጂዎች ወደዚህ ስሪት በራስ-ሰር የሚዘመኑት Access Tech Screen Reader ከፈረመው በኋላ ብቻ ነው።</string>
-    <string name="directory_theme_needs_version">ወደ Access Tech Screen Reader ማውጫ የሚሰቀሉ ስሪት ያስፈልጋቸዋል።</string>
     <string name="sound_theme_version">ስሪት</string>
     <string name="sound_theme_set_version">ስሪት አቀናብር</string>
     <string name="sound_theme_version_value">ስሪት <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">ይህ መለያ ወደ Access Tech Screen Reader ማውጫ መስቀል አይችልም።</string>
-    <string name="directory_error_taken">ሌላ መለያ በዚህ መታወቂያ (ID) ስክሪፕት ወይም በዚህ ስም ገጽታ ሰቅሏል።</string>
-    <string name="directory_error_removed">Access Tech Screen Reader ይህን ንጥል ከማውጫው አስወግዷል።</string>
-    <string name="directory_error_version">ስሪቱ ከ<xliff:g id="version" example="1.2">%1$s</xliff:g> ከፍ ያለ መሆን አለበት።</string>
-    <string name="directory_error_duplicate">በማውጫው ውስጥ ካለው <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ጋር ተመሳሳይ ነው።</string>
-    <string name="directory_error_large">ፋይሉ በጣም ትልቅ ነው።</string>
-    <string name="directory_error_invalid">መስቀል አይቻልም፦ <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">ፍለጋ</string>
-    <string name="directory_empty">እስካሁን ምንም አልተሰቀለም</string>
-    <string name="directory_none_found">ምንም አልተገኘም</string>
-    <string name="directory_more">ተጨማሪ አሳይ</string>
-    <string name="directory_uploads_category">ሰቀላዎች</string>
-    <string name="directory_your_uploads">የእርስዎ ሰቀላዎች</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">የሰቀለው፦ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">ጫን</string>
-    <string name="directory_report">ሪፖርት አድርግ</string>
-    <string name="directory_report_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>ን ሪፖርት አድርግ</string>
-    <string name="directory_report_message">ወደ Access Tech Screen Reader ገንቢ ይላካል።</string>
-    <string name="directory_report_reason">ምክንያት</string>
-    <string name="directory_reported">ሪፖርት ተልኳል</string>
-    <string name="directory_no_uploads">ምንም ሰቀላዎች የሉም</string>
-    <string name="directory_kind_script">ስክሪፕት</string>
-    <string name="directory_kind_theme">የድምፅ ገጽታ</string>
-    <string name="directory_removed_by_sandfly">በAccess Tech Screen Reader ተወግዷል</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ውርድ</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> ውርዶች</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ይሰረዝ?</string>
-    <string name="directory_delete_message">ከAccess Tech Screen Reader ማውጫ ይወገዳል። የተጫኑ ቅጂዎች ይቀራሉ።</string>
-    <string name="directory_delete">ሰርዝ</string>
     <string name="sound_themes_updates_category">ዝማኔዎች</string>
     <string name="sound_themes_auto_update">የድምፅ ገጽታዎችን በራስ-ሰር አዘምን</string>
     <plurals name="sound_themes_updated">

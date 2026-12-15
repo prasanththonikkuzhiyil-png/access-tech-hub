@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">Painalluksia kohteisiin, joilla ei ole tunnusta tai tunnistetta, ei tallennettu.</string>
     <string name="hide_screen_turned_off_after_stop">Piilota näyttö on pois päältä. Access Tech Screen Reader sammutettiin heti näytön piilottamisen jälkeen.</string>
     <string name="title_pref_window_names_on_app_change">Ikkunoiden nimet vain sovelluksen vaihtuessa</string>
-    <string name="directory_rights_message">Lähetä vain sisältöä, jota sinulla on oikeus levittää: sisältöä, jonka olet tehnyt tai jonka jakamiseen sinulla on lupa. Tämä koskee kaikkea lähetyksen sisältöä, kuten koodia ja ääniä.</string>
-    <string name="directory_rights_agree">Hyväksy ja lähetä</string>
-    <string name="directory_version_removed">Access Tech Screen Reader poisti version <xliff:g id="version" example="1.2">%1$s</xliff:g>: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Pistekirjoitussyöte</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Pistekirjoitusnäppäinten painallukset</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Pistekirjoitusnäppäimet</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Sanakirja ladattu</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Sanakirjan lataus epäonnistui</string>
     <string name="sandfly_keyboard_dictionary_deleted">Sanakirja poistettu</string>
-    <string name="directory_reviews">Arvostelut</string>
-    <string name="directory_reviews_of">Arvostelut: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Arvostelu</string>
-    <string name="directory_review_of">Arvostelu: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Ei arvosteluja</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">muokattu <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader poisti: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Syy: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Oma arvostelusi</string>
-    <string name="directory_review_write">Kirjoita arvostelu</string>
-    <string name="directory_review_write_title">Arvostele: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Muokkaa arvostelua: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Arvosana</string>
-    <string name="directory_review_text">Arvostelun teksti</string>
-    <string name="directory_review_report_title">Ilmoita arvostelusta, kirjoittaja <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Ilmoita vastauksesta, kirjoittaja <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Poistetaanko arvostelusi ja sen aiemmat versiot?</string>
-    <string name="directory_response_delete_message">Poistetaanko vastauksesi ja sen aiemmat versiot?</string>
-    <string name="directory_response_from">Vastaus, <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Vastaus</string>
-    <string name="directory_response_by">Vastaus, <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Vastaa</string>
-    <string name="directory_review_revisions">Arvostelun versiot</string>
-    <string name="directory_response_revisions">Vastauksen versiot</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Readern muokkaama</string>
-    <string name="directory_review_edit">Muokkaa arvostelua</string>
-    <string name="directory_review_delete">Poista arvostelu</string>
-    <string name="directory_response_edit">Muokkaa vastausta</string>
-    <string name="directory_response_delete">Poista vastaus</string>
-    <string name="directory_response_title">Vastaus käyttäjälle <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Arvosteluilmoitukset</string>
-    <string name="directory_no_notifications">Ei ilmoituksia</string>
-    <string name="directory_notification_unread">Lukematon</string>
-    <string name="directory_notification_review_new">Uusi arvostelu: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Arvostelua muokattu: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader poisti arvostelusi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader palautti arvostelusi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader muokkasi arvosteluasi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader poisti arvostelusi aiemman version: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Vastaus arvosteluusi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Vastausta arvosteluusi muokattu: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader poisti vastauksesi arvosteluun: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader palautti vastauksesi arvosteluun: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader muokkasi vastaustasi arvosteluun: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader poisti arvosteluun antamasi vastauksen aiemman version: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Omia lähetyksiä ei voi arvostella.</string>
-    <string name="directory_review_error_owner">Vain lähettäjä voi vastata.</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader poisti tämän. Sitä ei voi muuttaa.</string>
-    <string name="directory_review_error_text">Enintään 2000 merkkiä.</string>
-    <string name="directory_review_error_revisions">Muokattu liian monta kertaa.</string>
-    <string name="directory_review_error_not_found">Ei löytynyt. Se on ehkä poistettu.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> tähti</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> tähteä</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Arvosana <xliff:g id="rating" example="4.5">%1$s</xliff:g>/5, <xliff:g id="count" example="1">%2$d</xliff:g> arvostelu</item>
-        <item quantity="other">Arvosana <xliff:g id="rating" example="4.5">%1$s</xliff:g>/5, <xliff:g id="count" example="12">%2$d</xliff:g> arvostelua</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> uusi arvosteluilmoitus</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> uutta arvosteluilmoitusta</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (venäjä)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, vaatii ladatun mallin</string>
     <string name="title_pref_gigaam_models">GigaAM-mallit (venäjä)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Eleet: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Ei eleitä</string>
     <string name="list_app_gestures_none">Tässä sovelluksessa ei ole eleitä</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Eleprofiili</string>
-    <string name="directory_kind_keymap">Näppäinkartta</string>
-    <string name="directory_kind_app">Sovelluksen eleet ja pikanäppäimet</string>
-    <string name="directory_upload_title">Lähetä: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Kuvaus</string>
-    <string name="directory_uploaded_item">Lähetetty: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, versio <xliff:g id="version" example="2">%2$s</xliff:g>.</string>
-    <string name="directory_error_unchanged">Sama kuin hakemistossa oleva versio.</string>
-    <string name="directory_replaces">Korvaa tässä puhelimessa: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Korvaa</string>
-    <string name="directory_updates_category">Päivitykset</string>
-    <string name="directory_version">Versio <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Versio <xliff:g id="version" example="2">%1$s</xliff:g>, asennettu</string>
-    <string name="directory_update_available">Versio <xliff:g id="version" example="3">%1$s</xliff:g> saatavilla, versio <xliff:g id="installed" example="2">%2$s</xliff:g> asennettu</string>
-    <string name="account_error_banned">Tämä Access Tech Screen Reader-tili on estetty.</string>
-    <string name="account_title">Access Tech Screen Reader-tili</string>
-    <string name="account_not_signed_in">Ei kirjautunut</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Kirjaudu Access Tech Screen Reader-tilille</string>
-    <string name="account_sign_in_message">Tähän osoitteeseen lähetetään koodi aina, kun kirjaudut sisään. Osoitetta ei näytetä muille.</string>
-    <string name="account_email">Sähköpostiosoite</string>
-    <string name="account_code">Koodi</string>
-    <string name="account_code_message">Anna koodi, joka lähetettiin osoitteeseen <xliff:g id="email" example="name@example.com">%1$s</xliff:g>.</string>
-    <string name="account_name">Lähetyksissä näkyvä nimi</string>
-    <string name="account_name_message">2–40 merkkiä.</string>
-    <string name="account_sign_out">Kirjaudu ulos</string>
-    <string name="account_failed">Epäonnistui: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Liian monta pyyntöä. Yritä myöhemmin uudelleen.</string>
-    <string name="account_error_email">Virheellinen sähköpostiosoite.</string>
-    <string name="account_error_code">Väärä tai vanhentunut koodi.</string>
-    <string name="account_error_name">Nimen pituuden on oltava 2–40 merkkiä.</string>
-    <string name="account_error_unavailable">Kirjautumissähköposteja ei voi lähettää nyt. Yritä myöhemmin uudelleen.</string>
-    <string name="account_error_token">Kirjauduttu ulos. Kirjaudu uudelleen.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader-hakemisto</string>
-    <string name="script_from_directory">Access Tech Screen Reader-hakemistosta.</string>
-    <string name="directory_upload">Lähetä Access Tech Screen Reader-hakemistoon</string>
-    <string name="directory_uploading">Lähetetään</string>
-    <string name="directory_uploaded">Lähetetty: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Asennetut kopiot päivittyvät tähän versioon automaattisesti vasta, kun Access Tech Screen Reader on allekirjoittanut sen.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader-hakemistoon lähetettävillä on oltava versio.</string>
     <string name="sound_theme_version">Versio</string>
     <string name="sound_theme_set_version">Aseta versio</string>
     <string name="sound_theme_version_value">Versio <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Tämä tili ei voi lähettää Access Tech Screen Reader-hakemistoon.</string>
-    <string name="directory_error_taken">Toinen tili on lähettänyt skriptin tällä tunnuksella tai teeman tällä nimellä.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader poisti tämän kohteen hakemistosta.</string>
-    <string name="directory_error_version">Version on oltava suurempi kuin <xliff:g id="version" example="1.2">%1$s</xliff:g>.</string>
-    <string name="directory_error_duplicate">Sama kuin hakemistossa oleva <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>.</string>
-    <string name="directory_error_large">Tiedosto on liian suuri.</string>
-    <string name="directory_error_invalid">Ei voi lähettää: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Haku</string>
-    <string name="directory_empty">Mitään ei ole vielä lähetetty</string>
-    <string name="directory_none_found">Mitään ei löytynyt</string>
-    <string name="directory_more">Näytä lisää</string>
-    <string name="directory_uploads_category">Lähetykset</string>
-    <string name="directory_your_uploads">Omat lähetykset</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Lähettäjä: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Asenna</string>
-    <string name="directory_report">Ilmoita</string>
-    <string name="directory_report_title">Ilmoita: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Lähetetään Access Tech Screen Readern kehittäjälle.</string>
-    <string name="directory_report_reason">Syy</string>
-    <string name="directory_reported">Ilmoitus lähetetty</string>
-    <string name="directory_no_uploads">Ei lähetyksiä</string>
-    <string name="directory_kind_script">Skripti</string>
-    <string name="directory_kind_theme">Ääniteema</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader poisti</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> lataus</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> latausta</item>
-    </plurals>
-    <string name="directory_delete_title">Poistetaanko <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g>?</string>
-    <string name="directory_delete_message">Se poistetaan Access Tech Screen Reader-hakemistosta. Asennetut kopiot säilyvät.</string>
-    <string name="directory_delete">Poista</string>
     <string name="sound_themes_updates_category">Päivitykset</string>
     <string name="sound_themes_auto_update">Päivitä ääniteemat automaattisesti</string>
     <plurals name="sound_themes_updated">

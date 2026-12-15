@@ -3110,9 +3110,6 @@
     <string name="script_builder_recording_unnamed">Drücken auf Elemente ohne ID oder Label wurde nicht aufgezeichnet.</string>
     <string name="hide_screen_turned_off_after_stop">„Display ausschalten“ ist deaktiviert. Access Tech Screen Reader wurde direkt nach dem Ausblenden des Displays ausgeschaltet.</string>
     <string name="title_pref_window_names_on_app_change">Fensternamen nur bei App-Wechsel</string>
-    <string name="directory_rights_message">Lade nur Inhalte hoch, die du verbreiten darfst: Inhalte, die du erstellt hast oder für die du eine Erlaubnis zum Teilen hast. Das gilt für alles im Upload, z. B. Code und Sounds.</string>
-    <string name="directory_rights_agree">Zustimmen und hochladen</string>
-    <string name="directory_version_removed">Version <xliff:g id="version" example="1.2">%1$s</xliff:g> von Access Tech Screen Reader entfernt: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Brailleeingabe</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Drücken der Brailletasten</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Brailletasten</string>
@@ -3143,70 +3140,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Wörterbuch heruntergeladen</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Herunterladen des Wörterbuchs fehlgeschlagen</string>
     <string name="sandfly_keyboard_dictionary_deleted">Wörterbuch gelöscht</string>
-    <string name="directory_reviews">Bewertungen</string>
-    <string name="directory_reviews_of">Bewertungen von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Bewertung</string>
-    <string name="directory_review_of">Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Keine Bewertungen</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">bearbeitet <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Von Access Tech Screen Reader entfernt: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Grund: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Deine Bewertung</string>
-    <string name="directory_review_write">Bewertung schreiben</string>
-    <string name="directory_review_write_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> bewerten</string>
-    <string name="directory_review_edit_title">Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> bearbeiten</string>
-    <string name="directory_review_rating">Bewertung in Sternen</string>
-    <string name="directory_review_text">Bewertungstext</string>
-    <string name="directory_review_report_title">Bewertung von <xliff:g id="name" example="Alex">%1$s</xliff:g> melden</string>
-    <string name="directory_response_report_title">Antwort von <xliff:g id="name" example="Alex">%1$s</xliff:g> melden</string>
-    <string name="directory_review_delete_message">Deine Bewertung und ihre früheren Versionen löschen?</string>
-    <string name="directory_response_delete_message">Deine Antwort und ihre früheren Versionen löschen?</string>
-    <string name="directory_response_from">Antwort von <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Antwort</string>
-    <string name="directory_response_by">Antwort von <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Antworten</string>
-    <string name="directory_review_revisions">Versionen der Bewertung</string>
-    <string name="directory_response_revisions">Versionen der Antwort</string>
-    <string name="directory_review_edited_by_sandfly">von Access Tech Screen Reader bearbeitet</string>
-    <string name="directory_review_edit">Bewertung bearbeiten</string>
-    <string name="directory_review_delete">Bewertung löschen</string>
-    <string name="directory_response_edit">Antwort bearbeiten</string>
-    <string name="directory_response_delete">Antwort löschen</string>
-    <string name="directory_response_title">Antwort an <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Benachrichtigungen zu Bewertungen</string>
-    <string name="directory_no_notifications">Keine Benachrichtigungen</string>
-    <string name="directory_notification_unread">Ungelesen</string>
-    <string name="directory_notification_review_new">Neue Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> bearbeitet</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader hat deine Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> gelöscht</string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader hat deine Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> wiederhergestellt</string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader hat deine Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> bearbeitet</string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader hat eine frühere Version deiner Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> gelöscht</string>
-    <string name="directory_notification_response_new">Antwort auf deine Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Antwort auf deine Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> bearbeitet</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader hat deine Antwort auf eine Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> gelöscht</string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader hat deine Antwort auf eine Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> wiederhergestellt</string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader hat deine Antwort auf eine Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> bearbeitet</string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader hat eine frühere Version deiner Antwort auf eine Bewertung von <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> gelöscht</string>
-    <string name="directory_review_error_own">Eigene Uploads können nicht bewertet werden.</string>
-    <string name="directory_review_error_owner">Nur die Person, die hochgeladen hat, kann antworten.</string>
-    <string name="directory_review_error_removed">Von Access Tech Screen Reader entfernt. Kann nicht geändert werden.</string>
-    <string name="directory_review_error_text">Höchstens 2000 Zeichen.</string>
-    <string name="directory_review_error_revisions">Zu oft bearbeitet.</string>
-    <string name="directory_review_error_not_found">Nicht gefunden. Möglicherweise gelöscht.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> Stern</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> Sterne</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Bewertet mit <xliff:g id="rating" example="4.5">%1$s</xliff:g> von 5, <xliff:g id="count" example="1">%2$d</xliff:g> Bewertung</item>
-        <item quantity="other">Bewertet mit <xliff:g id="rating" example="4.5">%1$s</xliff:g> von 5, <xliff:g id="count" example="12">%2$d</xliff:g> Bewertungen</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> neue Benachrichtigung zu Bewertungen</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> neue Benachrichtigungen zu Bewertungen</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (Russisch)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, heruntergeladenes Modell erforderlich</string>
     <string name="title_pref_gigaam_models">GigaAM-Modelle (Russisch)</string>
@@ -3232,81 +3165,9 @@
     <string name="list_gestures_profile_title">Gesten: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Keine Gesten</string>
     <string name="list_app_gestures_none">Keine Gesten in dieser App</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Gestenprofil</string>
-    <string name="directory_kind_keymap">Tastaturbelegung</string>
-    <string name="directory_kind_app">Gesten und Tastenkombinationen in einer App</string>
-    <string name="directory_upload_title"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g> hochladen</string>
-    <string name="directory_description">Beschreibung</string>
-    <string name="directory_uploaded_item"><xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, Version <xliff:g id="version" example="2">%2$s</xliff:g> hochgeladen.</string>
-    <string name="directory_error_unchanged">Identisch mit der Version im Verzeichnis.</string>
-    <string name="directory_replaces">Ersetzt auf diesem Smartphone: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Ersetzen</string>
-    <string name="directory_updates_category">Updates</string>
-    <string name="directory_version">Version <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">Version <xliff:g id="version" example="2">%1$s</xliff:g>, installiert</string>
-    <string name="directory_update_available">Version <xliff:g id="version" example="3">%1$s</xliff:g> verfügbar, Version <xliff:g id="installed" example="2">%2$s</xliff:g> installiert</string>
-    <string name="account_error_banned">Dieses Access Tech Screen Reader-Konto ist gesperrt.</string>
-    <string name="account_title">Access Tech Screen Reader-Konto</string>
-    <string name="account_not_signed_in">Nicht angemeldet</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Bei einem Access Tech Screen Reader-Konto anmelden</string>
-    <string name="account_sign_in_message">Bei jeder Anmeldung wird ein Code an diese Adresse gesendet. Die Adresse ist für andere nicht sichtbar.</string>
-    <string name="account_email">E-Mail-Adresse</string>
-    <string name="account_code">Code</string>
-    <string name="account_code_message">Gib den Code ein, der an <xliff:g id="email" example="name@example.com">%1$s</xliff:g> gesendet wurde.</string>
-    <string name="account_name">Name bei Uploads</string>
-    <string name="account_name_message">2 bis 40 Zeichen.</string>
-    <string name="account_sign_out">Abmelden</string>
-    <string name="account_failed">Fehlgeschlagen: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Zu viele Anfragen. Versuche es später noch einmal.</string>
-    <string name="account_error_email">Keine gültige E-Mail-Adresse.</string>
-    <string name="account_error_code">Falscher oder abgelaufener Code.</string>
-    <string name="account_error_name">Der Name muss 2 bis 40 Zeichen lang sein.</string>
-    <string name="account_error_unavailable">Anmelde-E-Mails können gerade nicht gesendet werden. Versuche es später noch einmal.</string>
-    <string name="account_error_token">Abgemeldet. Melde dich wieder an.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader-Verzeichnis</string>
-    <string name="script_from_directory">Aus dem Access Tech Screen Reader-Verzeichnis.</string>
-    <string name="directory_upload">In das Access Tech Screen Reader-Verzeichnis hochladen</string>
-    <string name="directory_uploading">Wird hochgeladen</string>
-    <string name="directory_uploaded"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g> hochgeladen.</string>
-    <string name="directory_uploaded_script">Installierte Kopien werden erst automatisch auf diese Version aktualisiert, nachdem Access Tech Screen Reader sie signiert hat.</string>
-    <string name="directory_theme_needs_version">Uploads in das Access Tech Screen Reader-Verzeichnis brauchen eine Version.</string>
     <string name="sound_theme_version">Version</string>
     <string name="sound_theme_set_version">Version festlegen</string>
     <string name="sound_theme_version_value">Version <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">Dieses Konto kann nicht in das Access Tech Screen Reader-Verzeichnis hochladen.</string>
-    <string name="directory_error_taken">Ein anderes Konto hat ein Skript mit dieser ID oder ein Schema mit diesem Namen hochgeladen.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader hat dieses Element aus dem Verzeichnis entfernt.</string>
-    <string name="directory_error_version">Die Version muss höher als <xliff:g id="version" example="1.2">%1$s</xliff:g> sein.</string>
-    <string name="directory_error_duplicate">Identisch mit <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> im Verzeichnis.</string>
-    <string name="directory_error_large">Die Datei ist zu groß.</string>
-    <string name="directory_error_invalid">Kann nicht hochgeladen werden: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Suchen</string>
-    <string name="directory_empty">Noch nichts hochgeladen</string>
-    <string name="directory_none_found">Nichts gefunden</string>
-    <string name="directory_more">Mehr anzeigen</string>
-    <string name="directory_uploads_category">Uploads</string>
-    <string name="directory_your_uploads">Deine Uploads</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Hochgeladen von <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Installieren</string>
-    <string name="directory_report">Melden</string>
-    <string name="directory_report_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> melden</string>
-    <string name="directory_report_message">Wird an den Entwickler von Access Tech Screen Reader gesendet.</string>
-    <string name="directory_report_reason">Grund</string>
-    <string name="directory_reported">Meldung gesendet</string>
-    <string name="directory_no_uploads">Keine Uploads</string>
-    <string name="directory_kind_script">Skript</string>
-    <string name="directory_kind_theme">Soundschema</string>
-    <string name="directory_removed_by_sandfly">Von Access Tech Screen Reader entfernt</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> Download</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> Downloads</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> löschen?</string>
-    <string name="directory_delete_message">Es wird aus dem Access Tech Screen Reader-Verzeichnis entfernt. Installierte Kopien bleiben erhalten.</string>
-    <string name="directory_delete">Löschen</string>
     <string name="sound_themes_updates_category">Updates</string>
     <string name="sound_themes_auto_update">Soundschemas automatisch aktualisieren</string>
     <plurals name="sound_themes_updated">

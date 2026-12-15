@@ -3098,9 +3098,6 @@
     <string name="script_builder_recording_unnamed">ការចុចលើធាតុដែលគ្មាន ID ឬស្លាក មិនត្រូវបានថតទេ។</string>
     <string name="hide_screen_turned_off_after_stop">លាក់អេក្រង់ត្រូវបានបិទ។ Access Tech Screen Reader ត្រូវបានបិទភ្លាមៗបន្ទាប់ពីអេក្រង់ត្រូវបានលាក់។</string>
     <string name="title_pref_window_names_on_app_change">ឈ្មោះបង្អួចតែនៅពេលកម្មវិធីផ្លាស់ប្ដូរ</string>
-    <string name="directory_rights_message">បង្ហោះតែខ្លឹមសារដែលអ្នកមានសិទ្ធិចែកចាយ៖ ខ្លឹមសារដែលអ្នកបានបង្កើត ឬដែលអ្នកមានការអនុញ្ញាតឱ្យចែករំលែក។ នេះអនុវត្តចំពោះអ្វីៗទាំងអស់ក្នុងការបង្ហោះ ដូចជាកូដ និងសំឡេង។</string>
-    <string name="directory_rights_agree">យល់ព្រម ហើយបង្ហោះ</string>
-    <string name="directory_version_removed">កំណែ <xliff:g id="version" example="1.2">%1$s</xliff:g> ត្រូវបាន Access Tech Screen Reader ដកចេញ៖ <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">ការបញ្ចូលអក្សរស្ទាប</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">ការចុចគ្រាប់ចុចអក្សរស្ទាប</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">គ្រាប់ចុចអក្សរស្ទាប</string>
@@ -3131,67 +3128,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">បានទាញយកវចនានុក្រម</string>
     <string name="sandfly_keyboard_dictionary_download_failed">ការទាញយកវចនានុក្រមបានបរាជ័យ</string>
     <string name="sandfly_keyboard_dictionary_deleted">បានលុបវចនានុក្រម</string>
-    <string name="directory_reviews">ការវាយតម្លៃ</string>
-    <string name="directory_reviews_of">ការវាយតម្លៃលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">ការវាយតម្លៃ</string>
-    <string name="directory_review_of">ការវាយតម្លៃលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">គ្មានការវាយតម្លៃ</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">បានកែនៅ <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">ត្រូវបាន Access Tech Screen Reader ដកចេញ៖ <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">មូលហេតុ៖ <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">ការវាយតម្លៃរបស់អ្នក</string>
-    <string name="directory_review_write">សរសេរការវាយតម្លៃ</string>
-    <string name="directory_review_write_title">វាយតម្លៃ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">កែការវាយតម្លៃលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">ចំណាត់ថ្នាក់</string>
-    <string name="directory_review_text">អត្ថបទការវាយតម្លៃ</string>
-    <string name="directory_review_report_title">រាយការណ៍ការវាយតម្លៃដោយ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">រាយការណ៍ការឆ្លើយតបដោយ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">លុបការវាយតម្លៃរបស់អ្នក និងកំណែមុនៗរបស់វាឬ?</string>
-    <string name="directory_response_delete_message">លុបការឆ្លើយតបរបស់អ្នក និងកំណែមុនៗរបស់វាឬ?</string>
-    <string name="directory_response_from">ការឆ្លើយតបពី <xliff:g id="name" example="Alex">%1$s</xliff:g>៖ <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">ការឆ្លើយតប</string>
-    <string name="directory_response_by">ការឆ្លើយតបពី <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">ឆ្លើយតប</string>
-    <string name="directory_review_revisions">កំណែកែប្រែនៃការវាយតម្លៃ</string>
-    <string name="directory_response_revisions">កំណែកែប្រែនៃការឆ្លើយតប</string>
-    <string name="directory_review_edited_by_sandfly">កែដោយ Access Tech Screen Reader</string>
-    <string name="directory_review_edit">កែការវាយតម្លៃ</string>
-    <string name="directory_review_delete">លុបការវាយតម្លៃ</string>
-    <string name="directory_response_edit">កែការឆ្លើយតប</string>
-    <string name="directory_response_delete">លុបការឆ្លើយតប</string>
-    <string name="directory_response_title">ឆ្លើយតបទៅ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">ការជូនដំណឹងអំពីការវាយតម្លៃ</string>
-    <string name="directory_no_notifications">គ្មានការជូនដំណឹង</string>
-    <string name="directory_notification_unread">មិនទាន់អាន</string>
-    <string name="directory_notification_review_new">ការវាយតម្លៃថ្មីលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">ការវាយតម្លៃលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ត្រូវបានកែ</string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader បានលុបការវាយតម្លៃរបស់អ្នកលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader បានស្ដារការវាយតម្លៃរបស់អ្នកលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader បានកែការវាយតម្លៃរបស់អ្នកលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader បានលុបកំណែមុនមួយនៃការវាយតម្លៃរបស់អ្នកលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">ការឆ្លើយតបទៅការវាយតម្លៃរបស់អ្នកលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">ការឆ្លើយតបទៅការវាយតម្លៃរបស់អ្នកលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ត្រូវបានកែ</string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader បានលុបការឆ្លើយតបរបស់អ្នកទៅការវាយតម្លៃមួយលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader បានស្ដារការឆ្លើយតបរបស់អ្នកទៅការវាយតម្លៃមួយលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader បានកែការឆ្លើយតបរបស់អ្នកទៅការវាយតម្លៃមួយលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader បានលុបកំណែមុនមួយនៃការឆ្លើយតបរបស់អ្នកទៅការវាយតម្លៃមួយលើ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">មិនអាចវាយតម្លៃការបង្ហោះផ្ទាល់ខ្លួនរបស់អ្នកបានទេ។</string>
-    <string name="directory_review_error_owner">មានតែអ្នកបង្ហោះទេដែលអាចឆ្លើយតបបាន។</string>
-    <string name="directory_review_error_removed">Access Tech Screen Reader បានដកវាចេញ។ មិនអាចផ្លាស់ប្ដូរវាបានទេ។</string>
-    <string name="directory_review_error_text">យ៉ាងច្រើន 2000 តួអក្សរ។</string>
-    <string name="directory_review_error_revisions">បានកែច្រើនដងពេក។</string>
-    <string name="directory_review_error_not_found">រកមិនឃើញ។ វាប្រហែលជាត្រូវបានលុប។</string>
-    <plurals name="directory_stars">
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> ផ្កាយ</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="other">ចំណាត់ថ្នាក់ <xliff:g id="rating" example="4.5">%1$s</xliff:g> លើ 5, ការវាយតម្លៃ <xliff:g id="count" example="12">%2$d</xliff:g></item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="other">ការជូនដំណឹងអំពីការវាយតម្លៃថ្មី <xliff:g id="count" example="6">%1$d</xliff:g></item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (រុស្ស៊ី)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, ត្រូវការម៉ូដែលដែលបានទាញយក</string>
     <string name="title_pref_gigaam_models">ម៉ូដែល GigaAM (រុស្ស៊ី)</string>
@@ -3217,80 +3153,9 @@
     <string name="list_gestures_profile_title">ចលនា៖ <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">គ្មានចលនា</string>
     <string name="list_app_gestures_none">គ្មានចលនាក្នុងកម្មវិធីនេះ</string>
-    <string name="directory_kind_macro">ម៉ាក្រូ</string>
-    <string name="directory_kind_gesture_profile">កម្រងព័ត៌មានចលនា</string>
-    <string name="directory_kind_keymap">ផែនទីគ្រាប់ចុច</string>
-    <string name="directory_kind_app">ចលនា និងផ្លូវកាត់ក្ដារចុចក្នុងកម្មវិធីមួយ</string>
-    <string name="directory_upload_title">បង្ហោះ <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">ការពណ៌នា</string>
-    <string name="directory_uploaded_item">បានបង្ហោះ <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, កំណែ <xliff:g id="version" example="2">%2$s</xliff:g>។</string>
-    <string name="directory_error_unchanged">ដូចគ្នានឹងកំណែក្នុងបញ្ជីឈ្មោះ។</string>
-    <string name="directory_replaces">ជំនួសនៅលើទូរសព្ទនេះ៖ <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">ជំនួស</string>
-    <string name="directory_updates_category">បច្ចុប្បន្នភាព</string>
-    <string name="directory_version">កំណែ <xliff:g id="version" example="2">%1$s</xliff:g></string>
-    <string name="directory_installed_version">កំណែ <xliff:g id="version" example="2">%1$s</xliff:g>, បានដំឡើង</string>
-    <string name="directory_update_available">មានកំណែ <xliff:g id="version" example="3">%1$s</xliff:g>, បានដំឡើងកំណែ <xliff:g id="installed" example="2">%2$s</xliff:g></string>
-    <string name="account_error_banned">គណនី Access Tech Screen Reader នេះត្រូវបានហាមឃាត់។</string>
-    <string name="account_title">គណនី Access Tech Screen Reader</string>
-    <string name="account_not_signed_in">មិនបានចូលគណនី</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">ចូលគណនី Access Tech Screen Reader</string>
-    <string name="account_sign_in_message">កូដមួយត្រូវបានផ្ញើទៅអាសយដ្ឋាននេះរាល់ពេលដែលអ្នកចូល។ អាសយដ្ឋាននេះមិនត្រូវបានបង្ហាញដល់អ្នកដទៃទេ។</string>
-    <string name="account_email">អាសយដ្ឋានអ៊ីមែល</string>
-    <string name="account_code">កូដ</string>
-    <string name="account_code_message">បញ្ចូលកូដដែលបានផ្ញើទៅ <xliff:g id="email" example="name@example.com">%1$s</xliff:g>។</string>
-    <string name="account_name">ឈ្មោះដែលបង្ហាញលើការបង្ហោះ</string>
-    <string name="account_name_message">2 ដល់ 40 តួអក្សរ។</string>
-    <string name="account_sign_out">ចេញពីគណនី</string>
-    <string name="account_failed">បរាជ័យ៖ <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">សំណើច្រើនពេក។ សូមព្យាយាមម្ដងទៀតនៅពេលក្រោយ។</string>
-    <string name="account_error_email">មិនមែនជាអាសយដ្ឋានអ៊ីមែលត្រឹមត្រូវទេ។</string>
-    <string name="account_error_code">កូដខុស ឬផុតកំណត់។</string>
-    <string name="account_error_name">ឈ្មោះត្រូវមាន 2 ដល់ 40 តួអក្សរ។</string>
-    <string name="account_error_unavailable">មិនអាចផ្ញើអ៊ីមែលចូលគណនីឥឡូវនេះបានទេ។ សូមព្យាយាមម្ដងទៀតនៅពេលក្រោយ។</string>
-    <string name="account_error_token">បានចេញពីគណនី។ សូមចូលម្ដងទៀត។</string>
-    <string name="sandfly_directory">បញ្ជីឈ្មោះ Access Tech Screen Reader</string>
-    <string name="script_from_directory">ពីបញ្ជីឈ្មោះ Access Tech Screen Reader។</string>
-    <string name="directory_upload">បង្ហោះទៅបញ្ជីឈ្មោះ Access Tech Screen Reader</string>
-    <string name="directory_uploading">កំពុងបង្ហោះ</string>
-    <string name="directory_uploaded">បានបង្ហោះ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>។</string>
-    <string name="directory_uploaded_script">ច្បាប់ចម្លងដែលបានដំឡើងធ្វើបច្ចុប្បន្នភាពទៅកំណែនេះដោយស្វ័យប្រវត្តិ លុះត្រាតែ Access Tech Screen Reader ចុះហត្ថលេខាលើវា។</string>
-    <string name="directory_theme_needs_version">ការបង្ហោះទៅបញ្ជីឈ្មោះ Access Tech Screen Reader ត្រូវការកំណែ។</string>
     <string name="sound_theme_version">កំណែ</string>
     <string name="sound_theme_set_version">កំណត់កំណែ</string>
     <string name="sound_theme_version_value">កំណែ <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
-    <string name="directory_error_banned">គណនីនេះមិនអាចបង្ហោះទៅបញ្ជីឈ្មោះ Access Tech Screen Reader បានទេ។</string>
-    <string name="directory_error_taken">គណនីផ្សេងបានបង្ហោះស្គ្រីបដែលមាន ID នេះ ឬរចនាប័ទ្មដែលមានឈ្មោះនេះ។</string>
-    <string name="directory_error_removed">Access Tech Screen Reader បានដកធាតុនេះចេញពីបញ្ជីឈ្មោះ។</string>
-    <string name="directory_error_version">កំណែត្រូវតែខ្ពស់ជាង <xliff:g id="version" example="1.2">%1$s</xliff:g>។</string>
-    <string name="directory_error_duplicate">ដូចគ្នានឹង <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ក្នុងបញ្ជីឈ្មោះ។</string>
-    <string name="directory_error_large">ឯកសារធំពេក។</string>
-    <string name="directory_error_invalid">មិនអាចបង្ហោះបានទេ៖ <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">ស្វែងរក</string>
-    <string name="directory_empty">មិនទាន់មានអ្វីត្រូវបានបង្ហោះទេ</string>
-    <string name="directory_none_found">រកមិនឃើញអ្វីទេ</string>
-    <string name="directory_more">បង្ហាញបន្ថែម</string>
-    <string name="directory_uploads_category">ការបង្ហោះ</string>
-    <string name="directory_your_uploads">ការបង្ហោះរបស់អ្នក</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">បង្ហោះដោយ <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">ដំឡើង</string>
-    <string name="directory_report">រាយការណ៍</string>
-    <string name="directory_report_title">រាយការណ៍ <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">ផ្ញើទៅអ្នកអភិវឌ្ឍ Access Tech Screen Reader។</string>
-    <string name="directory_report_reason">មូលហេតុ</string>
-    <string name="directory_reported">បានផ្ញើរបាយការណ៍</string>
-    <string name="directory_no_uploads">គ្មានការបង្ហោះ</string>
-    <string name="directory_kind_script">ស្គ្រីប</string>
-    <string name="directory_kind_theme">រចនាប័ទ្មសំឡេង</string>
-    <string name="directory_removed_by_sandfly">ត្រូវបាន Access Tech Screen Reader ដកចេញ</string>
-    <plurals name="directory_downloads">
-        <item quantity="other">ការទាញយក <xliff:g id="count" example="2">%1$d</xliff:g></item>
-    </plurals>
-    <string name="directory_delete_title">លុប <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> ឬ?</string>
-    <string name="directory_delete_message">វាត្រូវបានដកចេញពីបញ្ជីឈ្មោះ Access Tech Screen Reader។ ច្បាប់ចម្លងដែលបានដំឡើងនៅដដែល។</string>
-    <string name="directory_delete">លុប</string>
     <string name="sound_themes_updates_category">បច្ចុប្បន្នភាព</string>
     <string name="sound_themes_auto_update">ធ្វើបច្ចុប្បន្នភាពរចនាប័ទ្មសំឡេងដោយស្វ័យប្រវត្តិ</string>
     <plurals name="sound_themes_updated">

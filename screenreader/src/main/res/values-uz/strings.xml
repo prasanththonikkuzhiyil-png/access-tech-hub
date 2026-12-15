@@ -3109,9 +3109,6 @@
     <string name="script_builder_recording_unnamed">ID yoki yorligʻi boʻlmagan elementlardagi bosishlar yozib olinmadi.</string>
     <string name="hide_screen_turned_off_after_stop">Ekranni berkitish oʻchiq. Access Tech Screen Reader ekran berkitilgandan soʻng darhol oʻchirilgan edi.</string>
     <string name="title_pref_window_names_on_app_change">Oyna nomlari faqat ilova almashganda</string>
-    <string name="directory_rights_message">Faqat tarqatish huquqingiz bor kontentni yuklang: oʻzingiz yaratgan yoki ulashishga ruxsatingiz bor kontent. Bu yuklanadigan barcha narsaga, masalan, kod va tovushlarga taalluqli.</string>
-    <string name="directory_rights_agree">Roziman va yuklash</string>
-    <string name="directory_version_removed"><xliff:g id="version" example="1.2">%1$s</xliff:g> versiyasini Access Tech Screen Reader olib tashladi: <xliff:g id="reason" example="It doesn\'t work.">%2$s</xliff:g></string>
     <string name="title_pref_sandfly_keyboard_braille_input">Brayl kiritish</string>
     <string name="title_pref_sandfly_keyboard_braille_presses">Brayl tugmalarini bosish</string>
     <string name="title_pref_sandfly_keyboard_braille_keys">Brayl tugmalari</string>
@@ -3142,70 +3139,6 @@
     <string name="sandfly_keyboard_dictionary_downloaded">Lugʻat yuklab olindi</string>
     <string name="sandfly_keyboard_dictionary_download_failed">Lugʻatni yuklab olib boʻlmadi</string>
     <string name="sandfly_keyboard_dictionary_deleted">Lugʻat oʻchirildi</string>
-    <string name="directory_reviews">Sharhlar</string>
-    <string name="directory_reviews_of">Sharhlar: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review">Sharh</string>
-    <string name="directory_review_of">Sharh: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_no_reviews">Sharhlar yoʻq</string>
-    <string name="directory_review_title"><xliff:g id="stars" example="4 stars">%1$s</xliff:g>, <xliff:g id="name" example="Alex">%2$s</xliff:g></string>
-    <string name="directory_review_edited">tahrirlangan: <xliff:g id="date" example="2 Dec 2026, 14:05">%1$s</xliff:g></string>
-    <string name="directory_review_removed_reason">Access Tech Screen Reader olib tashladi: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_reason">Sabab: <xliff:g id="reason" example="Personal details">%1$s</xliff:g></string>
-    <string name="directory_review_yours">Sizning sharhingiz</string>
-    <string name="directory_review_write">Sharh yozish</string>
-    <string name="directory_review_write_title">Sharh: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_edit_title">Sharhni tahrirlash: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_rating">Baho</string>
-    <string name="directory_review_text">Sharh matni</string>
-    <string name="directory_review_report_title">Sharh haqida shikoyat, muallif: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_response_report_title">Javob haqida shikoyat, muallif: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_review_delete_message">Sharhingiz va uning oldingi versiyalari oʻchirilsinmi?</string>
-    <string name="directory_response_delete_message">Javobingiz va uning oldingi versiyalari oʻchirilsinmi?</string>
-    <string name="directory_response_from">Javob, muallif <xliff:g id="name" example="Alex">%1$s</xliff:g>: <xliff:g id="text" example="Fixed in 1.2.">%2$s</xliff:g></string>
-    <string name="directory_response">Javob</string>
-    <string name="directory_response_by">Javob, muallif: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_respond">Javob berish</string>
-    <string name="directory_review_revisions">Sharh versiyalari</string>
-    <string name="directory_response_revisions">Javob versiyalari</string>
-    <string name="directory_review_edited_by_sandfly">Access Tech Screen Reader tahrirlagan</string>
-    <string name="directory_review_edit">Sharhni tahrirlash</string>
-    <string name="directory_review_delete">Sharhni oʻchirish</string>
-    <string name="directory_response_edit">Javobni tahrirlash</string>
-    <string name="directory_response_delete">Javobni oʻchirish</string>
-    <string name="directory_response_title">Javob, kimga: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_notifications">Sharh bildirishnomalari</string>
-    <string name="directory_no_notifications">Bildirishnomalar yoʻq</string>
-    <string name="directory_notification_unread">Oʻqilmagan</string>
-    <string name="directory_notification_review_new">Yangi sharh: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_edited">Sharh tahrirlandi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_deleted">Access Tech Screen Reader sharhingizni oʻchirdi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_restored">Access Tech Screen Reader sharhingizni tikladi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_support_edited">Access Tech Screen Reader sharhingizni tahrirladi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_review_revision_deleted">Access Tech Screen Reader sharhingizning oldingi versiyasini oʻchirdi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_new">Sharhingizga javob: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_edited">Sharhingizga javob tahrirlandi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_deleted">Access Tech Screen Reader sharhga bergan javobingizni oʻchirdi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_restored">Access Tech Screen Reader sharhga bergan javobingizni tikladi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_support_edited">Access Tech Screen Reader sharhga bergan javobingizni tahrirladi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_notification_response_revision_deleted">Access Tech Screen Reader sharhga bergan javobingizning oldingi versiyasini oʻchirdi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_review_error_own">Oʻz yuklamalaringizga sharh yozib boʻlmaydi.</string>
-    <string name="directory_review_error_owner">Faqat yuklagan foydalanuvchi javob bera oladi.</string>
-    <string name="directory_review_error_removed">Buni Access Tech Screen Reader olib tashlagan. Uni oʻzgartirib boʻlmaydi.</string>
-    <string name="directory_review_error_text">Koʻpi bilan 2000 ta belgi.</string>
-    <string name="directory_review_error_revisions">Juda koʻp marta tahrirlangan.</string>
-    <string name="directory_review_error_not_found">Topilmadi. Oʻchirilgan boʻlishi mumkin.</string>
-    <plurals name="directory_stars">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> yulduz</item>
-        <item quantity="other"><xliff:g id="count" example="4">%1$d</xliff:g> yulduz</item>
-    </plurals>
-    <plurals name="directory_rating">
-        <item quantity="one">Baho: 5 dan <xliff:g id="rating" example="4.5">%1$s</xliff:g>, <xliff:g id="count" example="1">%2$d</xliff:g> ta sharh</item>
-        <item quantity="other">Baho: 5 dan <xliff:g id="rating" example="4.5">%1$s</xliff:g>, <xliff:g id="count" example="12">%2$d</xliff:g> ta sharh</item>
-    </plurals>
-    <plurals name="directory_notifications_new">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> ta yangi sharh bildirishnomasi</item>
-        <item quantity="other"><xliff:g id="count" example="6">%1$d</xliff:g> ta yangi sharh bildirishnomasi</item>
-    </plurals>
     <string name="dictation_recognition_gigaam">GigaAM (rus tili)</string>
     <string name="dictation_gigaam_needs_model">GigaAM, yuklab olingan model kerak</string>
     <string name="title_pref_gigaam_models">GigaAM modellari (rus tili)</string>
@@ -3231,81 +3164,9 @@
     <string name="list_gestures_profile_title">Imo-ishoralar: <xliff:g id="profile" example="Games">%1$s</xliff:g></string>
     <string name="list_gestures_none">Imo-ishoralar yoʻq</string>
     <string name="list_app_gestures_none">Bu ilovada imo-ishoralar yoʻq</string>
-    <string name="directory_kind_macro">Makro</string>
-    <string name="directory_kind_gesture_profile">Imo-ishora profili</string>
-    <string name="directory_kind_keymap">Tugmalar sxemasi</string>
-    <string name="directory_kind_app">Ilovadagi imo-ishoralar va tezkor tugmalar</string>
-    <string name="directory_upload_title">Yuklash: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_description">Tavsif</string>
-    <string name="directory_uploaded_item">Yuklandi: <xliff:g id="name" example="WhatsApp">%1$s</xliff:g>, <xliff:g id="version" example="2">%2$s</xliff:g>-versiya.</string>
-    <string name="directory_error_unchanged">Katalogdagi versiya bilan bir xil.</string>
-    <string name="directory_replaces">Bu telefonda almashtiradi: <xliff:g id="names" example="Open chat, WhatsApp">%1$s</xliff:g></string>
-    <string name="directory_replace">Almashtirish</string>
-    <string name="directory_updates_category">Yangilanishlar</string>
-    <string name="directory_version"><xliff:g id="version" example="2">%1$s</xliff:g>-versiya</string>
-    <string name="directory_installed_version"><xliff:g id="version" example="2">%1$s</xliff:g>-versiya, oʻrnatilgan</string>
-    <string name="directory_update_available"><xliff:g id="version" example="3">%1$s</xliff:g>-versiya mavjud, <xliff:g id="installed" example="2">%2$s</xliff:g>-versiya oʻrnatilgan</string>
-    <string name="account_error_banned">Bu Access Tech Screen Reader hisobi bloklangan.</string>
-    <string name="account_title">Access Tech Screen Reader hisobi</string>
-    <string name="account_not_signed_in">Hisobga kirilmagan</string>
-    <string name="account_signed_in_as"><xliff:g id="name" example="Alex">%1$s</xliff:g>, <xliff:g id="email" example="alex@example.com">%2$s</xliff:g></string>
-    <string name="account_sign_in">Access Tech Screen Reader hisobiga kirish</string>
-    <string name="account_sign_in_message">Har safar kirganingizda bu manzilga kod yuboriladi. Manzil boshqalarga koʻrsatilmaydi.</string>
-    <string name="account_email">Email manzili</string>
-    <string name="account_code">Kod</string>
-    <string name="account_code_message"><xliff:g id="email" example="name@example.com">%1$s</xliff:g> manziliga yuborilgan kodni kiriting.</string>
-    <string name="account_name">Yuklamalarda koʻrsatiladigan ism</string>
-    <string name="account_name_message">2 dan 40 tagacha belgi.</string>
-    <string name="account_sign_out">Chiqish</string>
-    <string name="account_failed">Bajarilmadi: <xliff:g id="reason" example="HTTP 500">%1$s</xliff:g></string>
-    <string name="account_error_rate">Soʻrovlar juda koʻp. Keyinroq qayta urining.</string>
-    <string name="account_error_email">Email manzili yaroqsiz.</string>
-    <string name="account_error_code">Kod notoʻgʻri yoki muddati oʻtgan.</string>
-    <string name="account_error_name">Ism 2 dan 40 tagacha belgidan iborat boʻlishi kerak.</string>
-    <string name="account_error_unavailable">Hozir kirish xatlarini yuborib boʻlmaydi. Keyinroq qayta urining.</string>
-    <string name="account_error_token">Hisobdan chiqildi. Qayta kiring.</string>
-    <string name="sandfly_directory">Access Tech Screen Reader katalogi</string>
-    <string name="script_from_directory">Access Tech Screen Reader katalogidan.</string>
-    <string name="directory_upload">Access Tech Screen Reader katalogiga yuklash</string>
-    <string name="directory_uploading">Yuklanmoqda</string>
-    <string name="directory_uploaded">Yuklandi: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g>.</string>
-    <string name="directory_uploaded_script">Oʻrnatilgan nusxalar bu versiyaga faqat Access Tech Screen Reader uni imzolagandan keyin avtomatik yangilanadi.</string>
-    <string name="directory_theme_needs_version">Access Tech Screen Reader katalogiga yuklash uchun versiya kerak.</string>
     <string name="sound_theme_version">Versiya</string>
     <string name="sound_theme_set_version">Versiyani belgilash</string>
     <string name="sound_theme_version_value"><xliff:g id="version" example="1.2">%1$s</xliff:g>-versiya</string>
-    <string name="directory_error_banned">Bu hisob Access Tech Screen Reader katalogiga yuklay olmaydi.</string>
-    <string name="directory_error_taken">Bu ID bilan skriptni yoki bu nom bilan mavzuni boshqa hisob yuklagan.</string>
-    <string name="directory_error_removed">Access Tech Screen Reader bu elementni katalogdan olib tashladi.</string>
-    <string name="directory_error_version">Versiya <xliff:g id="version" example="1.2">%1$s</xliff:g> dan yuqori boʻlishi kerak.</string>
-    <string name="directory_error_duplicate">Katalogdagi <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> bilan bir xil.</string>
-    <string name="directory_error_large">Fayl juda katta.</string>
-    <string name="directory_error_invalid">Yuklab boʻlmaydi: <xliff:g id="reason" example="The theme has no theme.json">%1$s</xliff:g></string>
-    <string name="directory_search">Qidiruv</string>
-    <string name="directory_empty">Hali hech narsa yuklanmagan</string>
-    <string name="directory_none_found">Hech narsa topilmadi</string>
-    <string name="directory_more">Yana koʻrsatish</string>
-    <string name="directory_uploads_category">Yuklamalar</string>
-    <string name="directory_your_uploads">Yuklamalaringiz</string>
-    <string name="directory_item_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> <xliff:g id="version" example="1.2">%2$s</xliff:g></string>
-    <string name="directory_uploaded_by">Yuklagan: <xliff:g id="name" example="Alex">%1$s</xliff:g></string>
-    <string name="directory_install">Oʻrnatish</string>
-    <string name="directory_report">Shikoyat qilish</string>
-    <string name="directory_report_title">Shikoyat: <xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g></string>
-    <string name="directory_report_message">Access Tech Screen Reader dasturchisiga yuboriladi.</string>
-    <string name="directory_report_reason">Sabab</string>
-    <string name="directory_reported">Shikoyat yuborildi</string>
-    <string name="directory_no_uploads">Yuklamalar yoʻq</string>
-    <string name="directory_kind_script">Skript</string>
-    <string name="directory_kind_theme">Ovozli mavzu</string>
-    <string name="directory_removed_by_sandfly">Access Tech Screen Reader olib tashlagan</string>
-    <plurals name="directory_downloads">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> marta yuklab olingan</item>
-        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> marta yuklab olingan</item>
-    </plurals>
-    <string name="directory_delete_title"><xliff:g id="name" example="WhatsApp messages">%1$s</xliff:g> oʻchirilsinmi?</string>
-    <string name="directory_delete_message">U Access Tech Screen Reader katalogidan olib tashlanadi. Oʻrnatilgan nusxalar qoladi.</string>
-    <string name="directory_delete">Oʻchirish</string>
     <string name="sound_themes_updates_category">Yangilanishlar</string>
     <string name="sound_themes_auto_update">Ovozli mavzularni avtomatik yangilash</string>
     <plurals name="sound_themes_updated">
