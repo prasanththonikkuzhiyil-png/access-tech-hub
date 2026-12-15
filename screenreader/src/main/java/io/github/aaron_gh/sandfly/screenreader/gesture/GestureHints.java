@@ -89,15 +89,28 @@ public final class GestureHints {
   }
 
   /**
+   * Returns a line naming {@code actionTitle} and {@code gesture}, or {@code route} if the action
+   * has none, or else the gesture settings screen.
+   */
+  public static String actionLine(
+      Context context,
+      CharSequence actionTitle,
+      @Nullable String gesture,
+      @Nullable String route) {
+    String how =
+        !TextUtils.isEmpty(gesture)
+            ? gesture
+            : (route != null ? route : gestureSettingsPath(context));
+    return context.getString(R.string.template_action_and_gesture, actionTitle, how);
+  }
+
+  /**
    * Returns a line naming {@code actionTitle} and {@code gesture}, or the gesture settings screen
    * if {@code gesture} is null.
    */
   public static String actionLine(
       Context context, CharSequence actionTitle, @Nullable String gesture) {
-    return context.getString(
-        R.string.template_action_and_gesture,
-        actionTitle,
-        TextUtils.isEmpty(gesture) ? gestureSettingsPath(context) : gesture);
+    return actionLine(context, actionTitle, gesture, /* route= */ null);
   }
 
   /**
@@ -118,12 +131,28 @@ public final class GestureHints {
     return actionLine(context, mapping, R.string.shortcut_value_screen_search);
   }
 
-  /** The path to the gesture settings, such as "Backtalk settings > Gestures". */
+  /**
+   * The path to the gesture settings, "Access Tech Screen Reader settings > Navigation and gestures
+   * > Gestures", the two screens the Gestures screen sits under.
+   */
   public static String gestureSettingsPath(Context context) {
+    String inCategory =
+        context.getString(
+            R.string.template_settings_path,
+            context.getString(R.string.sandfly_preferences_title),
+            context.getString(R.string.title_pref_category_navigation_and_gestures));
     return context.getString(
         R.string.template_settings_path,
-        context.getString(R.string.sandfly_preferences_title),
+        inCategory,
         context.getString(R.string.title_pref_category_manage_gestures));
+  }
+
+  /**
+   * The way to {@code actionTitle} when no gesture runs it: the Actions reading control, which
+   * offers the editing actions on a text field whatever the gesture layout.
+   */
+  public static String actionsReadingControlRoute(Context context, CharSequence actionTitle) {
+    return context.getString(R.string.route_actions_reading_control, actionTitle);
   }
 
   /** Lower-cases the first letter of {@code text}, leaving the rest, which can hold nouns. */

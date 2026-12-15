@@ -16,6 +16,7 @@
 
 package io.github.aaron_gh.sandfly.screenreader.trainingcommon.content
 
+import android.accessibilityservice.AccessibilityService.GESTURE_3_FINGER_SINGLE_TAP
 import android.accessibilityservice.AccessibilityService.GESTURE_SWIPE_LEFT
 import android.accessibilityservice.AccessibilityService.GESTURE_SWIPE_RIGHT
 import android.content.Context
@@ -81,6 +82,49 @@ class TutorialGestureUsesTest {
     assertNull(
         TutorialGestureUses.gestureLinesIfChanged(
             context, R.string.wear_training_welcome_paragraph, data))
+  }
+
+  @Test
+  fun defaultGesturesKeepTheMenuAndEditingTexts() {
+    // These texts send the user to the menu or to a gesture, and the default gestures do what they
+    // say: the menu is a 3-finger tap, cut is a 3-finger double-tap and hold, paste is a 3-finger
+    // triple-tap and hold, and notifications are a 4-finger double-tap and hold.
+    val data = dataWithDefaultGestures()
+    for (res in
+        listOf(
+            R.string.copy_text,
+            R.string.selecting_text_text,
+            R.string.cut_paste_text,
+            R.string.copy_text_pre_r,
+            R.string.cut_paste_text_pre_r,
+            R.string.checking_notifications_step_one,
+            R.string.welcome_to_sandfly_text_tts)) {
+      assertNull(
+          context.resources.getResourceEntryName(res),
+          TutorialGestureUses.gestureLinesIfChanged(context, res, data))
+    }
+  }
+
+  @Test
+  fun withoutTheMenuGestureTheCopyTextNamesTheActionsReadingControl() {
+    // With the VoiceOver layout, a 3-finger tap speaks the position, and no gesture opens the menu.
+    // The Actions reading control still copies, so the line says so instead of only naming settings.
+    val data = dataWithDefaultGestures()
+    data.shortcuts.putGestureAction(
+        GESTURE_3_FINGER_SINGLE_TAP, context.getString(R.string.shortcut_value_unassigned))
+    val lines = TutorialGestureUses.gestureLinesIfChanged(context, R.string.copy_text, data)
+    assertNotNull(lines)
+    val copy =
+        GestureShortcutMapping.getActionString(
+            context, context.getString(R.string.shortcut_value_copy))
+    assertTrue(lines!!.contains(context.getString(R.string.route_actions_reading_control, copy)))
+  }
+
+  @Test
+  fun theGestureSettingsPathNamesTheScreensAboveTheGesturesScreen() {
+    assertEquals(
+        "Access Tech Screen Reader settings > Navigation and gestures > Gestures",
+        GestureHints.gestureSettingsPath(context))
   }
 
   @Test

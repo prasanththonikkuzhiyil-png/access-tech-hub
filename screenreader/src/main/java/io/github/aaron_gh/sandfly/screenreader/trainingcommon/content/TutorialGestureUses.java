@@ -18,14 +18,13 @@ package io.github.aaron_gh.sandfly.screenreader.trainingcommon.content;
 
 import static android.accessibilityservice.AccessibilityService.GESTURE_2_FINGER_DOUBLE_TAP;
 import static android.accessibilityservice.AccessibilityService.GESTURE_2_FINGER_DOUBLE_TAP_AND_HOLD;
-import static android.accessibilityservice.AccessibilityService.GESTURE_2_FINGER_SINGLE_TAP;
 import static android.accessibilityservice.AccessibilityService.GESTURE_3_FINGER_DOUBLE_TAP;
 import static android.accessibilityservice.AccessibilityService.GESTURE_3_FINGER_DOUBLE_TAP_AND_HOLD;
 import static android.accessibilityservice.AccessibilityService.GESTURE_3_FINGER_SINGLE_TAP;
 import static android.accessibilityservice.AccessibilityService.GESTURE_3_FINGER_SWIPE_LEFT;
 import static android.accessibilityservice.AccessibilityService.GESTURE_3_FINGER_SWIPE_RIGHT;
-import static android.accessibilityservice.AccessibilityService.GESTURE_3_FINGER_TRIPLE_TAP;
-import static android.accessibilityservice.AccessibilityService.GESTURE_4_FINGER_SWIPE_DOWN;
+import static android.accessibilityservice.AccessibilityService.GESTURE_3_FINGER_TRIPLE_TAP_AND_HOLD;
+import static android.accessibilityservice.AccessibilityService.GESTURE_4_FINGER_DOUBLE_TAP_AND_HOLD;
 import static android.accessibilityservice.AccessibilityService.GESTURE_4_FINGER_SWIPE_LEFT;
 import static android.accessibilityservice.AccessibilityService.GESTURE_4_FINGER_SWIPE_RIGHT;
 import static android.accessibilityservice.AccessibilityService.GESTURE_SWIPE_DOWN;
@@ -58,7 +57,12 @@ import java.util.Set;
  */
 public final class TutorialGestureUses {
 
-  /** A gesture that a text names, and the action that the text says it does. */
+  /**
+   * A gesture that a text names, and the action that the text says it does. A use with no gesture
+   * is an action that the text names without tying it to one, such as Copy in a text that sends the
+   * user to the menu: it is shown as written whatever gestures the user has, and its line appears
+   * only when another use on the same text has changed.
+   */
   public static final class GestureUse {
     public final int gestureId;
     @StringRes public final int actionKey;
@@ -67,10 +71,20 @@ public final class TutorialGestureUses {
       this.gestureId = gestureId;
       this.actionKey = actionKey;
     }
+
+    /** Whether the text names the action without naming the gesture that runs it. */
+    public boolean namesTheActionOnly() {
+      return gestureId == 0;
+    }
   }
 
   private static GestureUse use(int gestureId, @StringRes int actionKey) {
     return new GestureUse(gestureId, actionKey);
+  }
+
+  /** A use of an action the text names without naming its gesture. */
+  private static GestureUse actionOnly(GestureUse use) {
+    return new GestureUse(/* gestureId= */ 0, use.actionKey);
   }
 
   private static final GestureUse NEXT = use(GESTURE_SWIPE_RIGHT, R.string.shortcut_value_next);
@@ -92,11 +106,9 @@ public final class TutorialGestureUses {
       use(GESTURE_SWIPE_DOWN_AND_RIGHT, R.string.shortcut_value_sandfly_breakout);
   private static final GestureUse MEDIA =
       use(GESTURE_2_FINGER_DOUBLE_TAP, R.string.shortcut_value_dictate_or_media_control);
-  private static final GestureUse PAUSE_SPEECH =
-      use(GESTURE_2_FINGER_SINGLE_TAP, R.string.shortcut_value_pause_or_resume_feedback);
   private static final GestureUse COPY = use(GESTURE_3_FINGER_DOUBLE_TAP, R.string.shortcut_value_copy);
   private static final GestureUse PASTE =
-      use(GESTURE_3_FINGER_TRIPLE_TAP, R.string.shortcut_value_paste);
+      use(GESTURE_3_FINGER_TRIPLE_TAP_AND_HOLD, R.string.shortcut_value_paste);
   private static final GestureUse CUT =
       use(GESTURE_3_FINGER_DOUBLE_TAP_AND_HOLD, R.string.shortcut_value_cut);
   private static final GestureUse SELECTION_MODE =
@@ -105,8 +117,8 @@ public final class TutorialGestureUses {
       use(GESTURE_4_FINGER_SWIPE_RIGHT, R.string.shortcut_value_next_container);
   private static final GestureUse PREVIOUS_CONTAINER =
       use(GESTURE_4_FINGER_SWIPE_LEFT, R.string.shortcut_value_prev_container);
-  private static final GestureUse NEXT_WINDOW =
-      use(GESTURE_4_FINGER_SWIPE_DOWN, R.string.shortcut_value_next_window);
+  private static final GestureUse NOTIFICATIONS =
+      use(GESTURE_4_FINGER_DOUBLE_TAP_AND_HOLD, R.string.shortcut_value_notifications);
   private static final GestureUse VOICE_COMMANDS =
       use(GESTURE_SWIPE_RIGHT_AND_UP, R.string.shortcut_value_voice_commands);
   private static final GestureUse VOLUME_UP_WATCH =
@@ -125,11 +137,15 @@ public final class TutorialGestureUses {
           .put(R.string.menus_selector_text, ImmutableList.of(PREVIOUS_CONTROL_3F, NEXT_CONTROL_3F))
           .put(R.string.menus_selector_text_pre_r, ImmutableList.of(NEXT_CONTROL_PRE_R))
           .put(R.string.sandfly_tutorial_text, ImmutableList.of(NEXT))
-          .put(R.string.selecting_text_text, ImmutableList.of(SELECTION_MODE))
+          .put(
+              R.string.selecting_text_text,
+              ImmutableList.of(MENU_3F, actionOnly(SELECTION_MODE)))
           .put(R.string.selecting_text_text_pre_r, ImmutableList.of(MENU_PRE_R))
-          .put(R.string.copy_text, ImmutableList.of(COPY))
+          .put(R.string.copy_text, ImmutableList.of(MENU_3F, actionOnly(COPY)))
           .put(R.string.cut_paste_text, ImmutableList.of(CUT, PASTE))
           .put(R.string.copy_text_pre_r, ImmutableList.of(MENU_PRE_R))
+          .put(R.string.cut_paste_text_pre_r, ImmutableList.of(MENU_PRE_R))
+          .put(R.string.welcome_to_sandfly_text_tts, ImmutableList.of(NEXT, PREVIOUS))
           .put(R.string.typo_correction_text, ImmutableList.of(NEXT_CONTROL_3F))
           .put(R.string.typo_correction_text_pre_r, ImmutableList.of(NEXT_CONTROL_PRE_R))
           .put(
@@ -174,7 +190,7 @@ public final class TutorialGestureUses {
               R.string.screen_search_navigation_text,
               ImmutableList.of(PREVIOUS_CONTROL_3F, NEXT_CONTROL_3F))
           .put(R.string.making_calls_text, ImmutableList.of(MEDIA))
-          .put(R.string.checking_notifications_step_one, ImmutableList.of(NEXT_WINDOW))
+          .put(R.string.checking_notifications_step_one, ImmutableList.of(NOTIFICATIONS))
           .put(R.string.checking_notifications_step_two, ImmutableList.of(PREVIOUS, NEXT))
           .put(R.string.voice_commands_help_description, ImmutableList.of(VOICE_COMMANDS))
           .put(R.string.container_item_subtext, ImmutableList.of(NEXT_CONTAINER))
@@ -214,28 +230,45 @@ public final class TutorialGestureUses {
     }
     ImmutableList<GestureUse> uses = forText(textResId);
     if (uses.isEmpty()
-        || uses.stream()
-            .allMatch(
-                use ->
-                    data.getShortcuts().isGestureAssigned(context, use.gestureId, use.actionKey))) {
+        || uses.stream().allMatch(use -> stillTrue(context, use, data))) {
       return null;
     }
     Set<Integer> actions = new LinkedHashSet<>();
+    Set<Integer> namedActions = new LinkedHashSet<>();
     for (GestureUse use : uses) {
       actions.add(use.actionKey);
+      if (use.namesTheActionOnly()) {
+        namedActions.add(use.actionKey);
+      }
     }
     StringBuilder lines = new StringBuilder();
     for (int actionKey : actions) {
       if (lines.length() > 0) {
         lines.append('\n');
       }
+      CharSequence actionTitle =
+          GestureShortcutMapping.getActionString(context, context.getString(actionKey));
       lines.append(
           GestureHints.actionLine(
               context,
-              GestureShortcutMapping.getActionString(context, context.getString(actionKey)),
-              data.getGestureFromActionKey(actionKey)));
+              actionTitle,
+              data.getGestureFromActionKey(actionKey),
+              // The Actions reading control does the editing actions whatever the layout, so a
+              // text that only names the action keeps a way to do it.
+              namedActions.contains(actionKey)
+                  ? GestureHints.actionsReadingControlRoute(context, actionTitle)
+                  : null));
     }
     return lines.toString();
+  }
+
+  /**
+   * Whether the gesture {@code use} names still runs its action, or the use names only an action,
+   * which the text does not tie to a gesture.
+   */
+  private static boolean stillTrue(Context context, GestureUse use, ServiceData data) {
+    return use.namesTheActionOnly()
+        || data.getShortcuts().isGestureAssigned(context, use.gestureId, use.actionKey);
   }
 
   /** Returns the text {@code textResId}, or the lines from {@link #gestureLinesIfChanged}. */

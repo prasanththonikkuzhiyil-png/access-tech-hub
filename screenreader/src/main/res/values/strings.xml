@@ -6369,6 +6369,8 @@
   <string name="moving_cursor_text">When you have activated a text box, you can move the cursor between letters by swiping up or down.\n\nTry it in the text box below.</string>
   <!-- The text in edit box to try some editing actions, like copy and paste. [CHAR_LIMIT=NONE]-->
   <string name="edit_box_text">Welcome to Access Tech Screen Reader</string>
+  <!-- A tutorial line for an action no gesture runs, such as "Copy: select the Actions reading control, then move to Copy and double-tap". [CHAR_LIMIT=NONE] -->
+  <string name="route_actions_reading_control">select the Actions reading control, then move to %1$s and double-tap</string>
   <!-- The title of selecting text from edit box. [CHAR_LIMIT=NONE]-->
   <string name="selecting_text_title">Selecting text</string>
   <!-- The description about how to select the text via gesture. [CHAR_LIMIT=NONE]-->
