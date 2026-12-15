@@ -155,6 +155,9 @@
         pathway. This string should not be used if dialog_text equals dialog_url. The text will be
         truncated if the text exceeds more than one line on the dialog.
     -->
+    <!-- Toast: a Learn more or Help button that opens the user guide cannot, because this device has no guide. -->
+    <string name="guide_not_available">Guide not available</string>
+
     <string name="url_dialog_table"><xliff:g id="dialog_text" example="Google">%1$s</xliff:g> (<xliff:g id="dialog_url" example="www.google.com">%2$s</xliff:g>)</string>
 
 

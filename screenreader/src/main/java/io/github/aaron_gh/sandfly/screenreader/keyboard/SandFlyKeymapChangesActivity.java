@@ -3,12 +3,12 @@ package io.github.aaron_gh.sandfly.screenreader.keyboard;
 import static io.github.aaron_gh.sandfly.utils.preference.PreferencesActivity.FRAGMENT_NAME;
 
 import android.content.Intent;
-import android.net.Uri;
 import android.os.Bundle;
 import android.text.SpannableString;
 import android.text.SpannableStringBuilder;
 import android.text.method.LinkMovementMethod;
-import android.text.style.URLSpan;
+import android.text.style.ClickableSpan;
+import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
 import androidx.annotation.VisibleForTesting;
@@ -17,15 +17,14 @@ import io.github.aaron_gh.sandfly.screenreader.preference.SandFlyPreferencesActi
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyKeyboardShortcutPreferenceFragment;
 import io.github.aaron_gh.sandfly.utils.preference.BasePreferencesActivity;
-import java.util.Locale;
+import io.github.aaron_gh.sandfly.utils.preference.GuideLink;
 
 /** Activity shows notifications for user how to switch to Default keymap. */
 // TODO: b/370662049 - Remove this activity after the new keymap is fully launched.
 public class SandFlyKeymapChangesActivity extends BasePreferencesActivity {
 
-  @VisibleForTesting
-  static final Uri HYPERLINK_DEFAULT_KEYMAP_HELP_PAGE =
-      Uri.parse("https://support.google.com/accessibility/android/answer/6110948");
+  /** The guide's section on keymaps, which Learn more about keymaps opens. */
+  @VisibleForTesting static final String KEYMAP_GUIDE_SECTION = "keyboards-keymaps";
 
   @Override
   public void onCreate(Bundle savedInstanceState) {
@@ -40,10 +39,15 @@ public class SandFlyKeymapChangesActivity extends BasePreferencesActivity {
     SpannableString learnMore =
         SpannableString.valueOf(
             getString(R.string.keycombo_keymap_changes_activity_content_learn_more));
-    URLSpan urlSpan =
-        new URLSpan(
-            HYPERLINK_DEFAULT_KEYMAP_HELP_PAGE + "?hl=" + Locale.getDefault().toLanguageTag());
-    learnMore.setSpan(urlSpan, 0, learnMore.length(), SpannableString.SPAN_EXCLUSIVE_EXCLUSIVE);
+    // The guide is in the app, so this reads without a connection.
+    ClickableSpan guideSpan =
+        new ClickableSpan() {
+          @Override
+          public void onClick(View view) {
+            GuideLink.openOrSay(view.getContext(), KEYMAP_GUIDE_SECTION);
+          }
+        };
+    learnMore.setSpan(guideSpan, 0, learnMore.length(), SpannableString.SPAN_EXCLUSIVE_EXCLUSIVE);
     content.append(learnMore);
     TextView contentTextView = findViewById(R.id.content);
     contentTextView.setMovementMethod(LinkMovementMethod.getInstance());

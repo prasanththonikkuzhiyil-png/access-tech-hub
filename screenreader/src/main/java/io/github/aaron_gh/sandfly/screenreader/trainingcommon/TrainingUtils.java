@@ -28,9 +28,6 @@ import io.github.aaron_gh.sandfly.utils.PreferenceSettingsUtils;
 public class TrainingUtils {
   private TrainingUtils() {}
 
-  public static final String GUP_SUPPORT_PORTAL_URL =
-      "https://support.google.com/accessibility?p=talkback_setting";
-
   /** Gets the height of the training navigation bar's height if existed. */
   public static int getTrainingNavBarHeight(ViewGroup root) {
     View navBar = root.findViewById(R.id.nav_container);

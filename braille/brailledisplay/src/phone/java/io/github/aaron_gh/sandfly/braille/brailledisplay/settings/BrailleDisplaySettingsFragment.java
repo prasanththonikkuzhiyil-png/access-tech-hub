@@ -72,6 +72,7 @@ import io.github.aaron_gh.sandfly.braille.interfaces.BrailleCharacter;
 import io.github.aaron_gh.sandfly.utils.BuildVersionUtils;
 import io.github.aaron_gh.sandfly.utils.PreferenceSettingsUtils;
 import io.github.aaron_gh.sandfly.utils.material.MaterialComponentUtils;
+import io.github.aaron_gh.sandfly.utils.preference.GuideLink;
 import com.google.common.collect.ImmutableList;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -89,12 +90,10 @@ import androidx.preference.PreferenceFragmentCompat;
   public class BrailleDisplaySettingsFragment extends PreferenceFragmentCompat {
   private static final BrailleCharacter SHORTCUT_SWITCH_INPUT_CODE = new BrailleCharacter("2478");
   private static final BrailleCharacter SHORTCUT_SWITCH_OUTPUT_CODE = new BrailleCharacter("13578");
-  private static final String HELP_CONTEXT = "android_default";
   /** The value of None in the secondary braille table list. */
   private static final String SECONDARY_OUTPUT_CODE_NONE = "";
-  // TODO: update the help link.
-  private static final String GOOGLE_HELP_URI =
-      "https://support.google.com/accessibility/android/answer/3535226";
+  /** The guide's section on connecting a braille display, which a failure dialog opens. */
+  private static final String BRAILLE_DISPLAY_CONNECT_SECTION = "braille-displays-connect";
   private Connectioneer connectioneer;
   private Connectioneer.AspectEnablement aspectEnablement;
   private Connectioneer.AspectConnection aspectConnection;
@@ -826,8 +825,16 @@ import androidx.preference.PreferenceFragmentCompat;
                 : R.string.bd_preference_key_learning_mode_summary_inactive));
   }
 
+  /**
+   * Opens the guide where connecting a braille display is explained, which is what the failure
+   * dialog's Learn more button offers. The guide is in the app, so it opens without a
+   * connection.
+   */
   private void launchHelpCenter() {
-    // Open Help Center page.
+    Context context = getContext();
+    if (context != null) {
+      GuideLink.open(context, BRAILLE_DISPLAY_CONNECT_SECTION);
+    }
   }
 
   private final ActivityResultLauncher<String[]> requestPermissionLauncher =

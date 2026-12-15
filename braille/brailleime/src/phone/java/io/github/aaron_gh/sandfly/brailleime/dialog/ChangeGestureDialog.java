@@ -2,19 +2,22 @@ package io.github.aaron_gh.sandfly.brailleime.dialog;
 
 import android.app.Dialog;
 import android.content.Context;
+import android.text.Spannable;
 import android.text.SpannableString;
+import android.text.method.LinkMovementMethod;
+import android.text.style.ClickableSpan;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.CheckBox;
 import android.widget.TextView;
 import io.github.aaron_gh.sandfly.brailleime.R;
-import io.github.aaron_gh.sandfly.brailleime.Utils;
 import io.github.aaron_gh.sandfly.utils.material.A11yAlertDialogWrapper;
+import io.github.aaron_gh.sandfly.utils.preference.GuideLink;
 
 /** A dialog to change the gesture. */
 public class ChangeGestureDialog extends CommonDialog {
-  private static final String BRAILLE_KEYBOARD_HELP_URI =
-      "https://support.google.com/accessibility/android/answer/9728765";
+  /** The guide's section on changing the braille keyboard gestures, which the link opens. */
+  private static final String GESTURES_GUIDE_SECTION = "braille-keyboard-gestures";
 
   /** A callback to notify its client. */
   public interface ButtonClickListener {
@@ -44,8 +47,21 @@ public class ChangeGestureDialog extends CommonDialog {
     SpannableString spannableMessageString =
         SpannableString.valueOf(context.getString(R.string.change_gestures_dialog_message));
     String subString = context.getString(R.string.change_gestures_dialog_message_link);
-    Utils.formatSubstringAsUrl(spannableMessageString, subString, BRAILLE_KEYBOARD_HELP_URI);
+    int linkStart = spannableMessageString.toString().indexOf(subString);
+    if (linkStart != -1) {
+      spannableMessageString.setSpan(
+          new ClickableSpan() {
+            @Override
+            public void onClick(View widget) {
+              GuideLink.openOrSay(context, GESTURES_GUIDE_SECTION);
+            }
+          },
+          linkStart,
+          linkStart + subString.length(),
+          Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
+    }
     messageTextView.setText(spannableMessageString);
+    messageTextView.setMovementMethod(LinkMovementMethod.getInstance());
     builder =
         builder
             .setTitle(R.string.change_gestures_dialog_message_title)

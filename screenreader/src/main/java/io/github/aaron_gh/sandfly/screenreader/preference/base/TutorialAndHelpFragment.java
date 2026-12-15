@@ -15,20 +15,14 @@
  */
 package io.github.aaron_gh.sandfly.screenreader.preference.base;
 
-import static io.github.aaron_gh.sandfly.screenreader.preference.PreferencesActivityUtils.HELP_URL;
 
-import android.content.Intent;
-import android.net.Uri;
 import android.os.Bundle;
 import androidx.preference.Preference;
-import io.github.aaron_gh.sandfly.screenreader.HelpAndFeedbackUtils;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.training.TutorialInitiator;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.tv.TvTutorialInitiator;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.tv.VendorConfigReader;
-import io.github.aaron_gh.sandfly.screenreader.utils.RemoteIntentUtils;
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
-import io.github.aaron_gh.sandfly.utils.WebActivity;
 
 /** Fragment to display tutorial and help page. */
 public class TutorialAndHelpFragment extends SandFlyBaseFragment {
@@ -54,7 +48,6 @@ public class TutorialAndHelpFragment extends SandFlyBaseFragment {
 
     assignTutorialIntent();
     assignPracticeGesturesIntent();
-    assignFeedbackIntentToPreference();
   }
 
   private void assignTutorialIntent() {
@@ -76,36 +69,5 @@ public class TutorialAndHelpFragment extends SandFlyBaseFragment {
     }
 
     prefPracticeGestures.setIntent(TutorialInitiator.createPracticeGesturesIntent(getActivity()));
-  }
-
-  /** Provide the setting of Feedback Intent for the Help preference. */
-  private void assignFeedbackIntentToPreference() {
-    final Preference pref = findPreferenceByResId(R.string.pref_help_and_feedback_key);
-
-    if (pref == null) {
-      return;
-    }
-
-    // Only wear doesn't support help and feedback
-    if (HelpAndFeedbackUtils.supportsHelpAndFeedback(getContext())) {
-      pref.setTitle(R.string.title_pref_help_and_feedback);
-      if (FormFactorUtils.isAndroidAuto()) {
-        RemoteIntentUtils.assignWebIntentToPreference(this, pref, null);
-
-        return;
-      }
-      pref.setOnPreferenceClickListener(
-          preference -> {
-            HelpAndFeedbackUtils.launchHelpAndFeedback(getActivity());
-            return true;
-          });
-    } else {
-      pref.setTitle(R.string.title_pref_help);
-      if (FormFactorUtils.isAndroidTv()) {
-        pref.setIntent(new Intent(getContext(), WebActivity.class).setData(Uri.parse(HELP_URL)));
-      } else {
-        RemoteIntentUtils.assignWebIntentToPreference(this, pref, HELP_URL);
-      }
-    }
   }
 }

@@ -15,7 +15,6 @@
  */
 package io.github.aaron_gh.sandfly.screenreader.preference.base;
 
-import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingUtils.GUP_SUPPORT_PORTAL_URL;
 
 import android.content.Context;
 import android.content.Intent;

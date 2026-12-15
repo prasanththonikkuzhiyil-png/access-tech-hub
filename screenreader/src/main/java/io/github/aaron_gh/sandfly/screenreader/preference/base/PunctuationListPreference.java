@@ -18,14 +18,13 @@ package io.github.aaron_gh.sandfly.screenreader.preference.base;
 import android.app.Dialog;
 import android.content.Context;
 import android.content.DialogInterface;
-import android.content.Intent;
-import android.net.Uri;
 import android.os.Bundle;
 import androidx.appcompat.app.AlertDialog;
 import android.util.AttributeSet;
 import androidx.preference.ListPreference;
 import androidx.preference.ListPreferenceDialogFragmentCompat;
 import io.github.aaron_gh.sandfly.screenreader.R;
+import io.github.aaron_gh.sandfly.utils.preference.GuideLink;
 
 /**
  * Speak punctuation verbosity preference. The user can single-select the verbosity level by all,
@@ -40,8 +39,8 @@ import io.github.aaron_gh.sandfly.screenreader.R;
  */
 public class PunctuationListPreference extends ListPreference {
 
-  public static final String VERBOSITY_WEB_ADDRESS =
-      "https://support.google.com/accessibility/android?p=change_verbosity";
+  /** The guide's section on punctuation and symbols, which Learn more opens. */
+  public static final String VERBOSITY_GUIDE_SECTION = "verbosity-text";
 
   public PunctuationListPreference(Context context, AttributeSet attrs) {
     super(context, attrs);
@@ -53,10 +52,8 @@ public class PunctuationListPreference extends ListPreference {
     builder.setNegativeButton(
         R.string.learn_more,
         (dialog, which) -> {
-          // Jumps to Android Accessibility help for change_verbosity.
-          Uri uriUrl = Uri.parse(VERBOSITY_WEB_ADDRESS);
-          Intent launchBrowser = new Intent(Intent.ACTION_VIEW, uriUrl);
-          getContext().startActivity(launchBrowser);
+          // Opens the user guide, which is in the app and reads without a connection.
+          GuideLink.openOrSay(getContext(), VERBOSITY_GUIDE_SECTION);
         });
   }
 

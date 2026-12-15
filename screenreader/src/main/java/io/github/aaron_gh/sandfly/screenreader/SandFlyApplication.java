@@ -36,8 +36,10 @@ import io.github.aaron_gh.sandfly.screenreader.training.content.TutorialContentS
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingActivityInterfaceInjector;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.content.TutorialContentInterfaceInjector;
 import io.github.aaron_gh.sandfly.screenreader.userguide.SettingsGuideSections;
+import io.github.aaron_gh.sandfly.screenreader.userguide.UserGuideActivity;
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
 import io.github.aaron_gh.sandfly.utils.mlkit.MlKitHelper;
+import io.github.aaron_gh.sandfly.utils.preference.GuideLink;
 import io.github.aaron_gh.sandfly.utils.preference.SettingsHelp;
 
 /** A top level Application for TalkBack. */
@@ -81,6 +83,10 @@ public class SandFlyApplication extends Application {
     ScreenReaderCommands.Provider.set(BrailleDisplayCommands.INSTANCE);
     // The Help action of settings screens opens their section of the user guide.
     SettingsHelp.setProvider(SettingsGuideSections.INSTANCE);
+    // A dialog outside the settings, such as the braille display's, opens the guide too.
+    GuideLink.setOpener(
+        (context, section) ->
+            UserGuideActivity.isAvailable() ? UserGuideActivity.intent(context, section) : null);
     // Settings screens opened by commands stack on a settings screen in front.
     SettingsScreenLauncher.install(this);
     // The screen reader runs in the main process, whose screens it tracks.
