@@ -54,6 +54,7 @@ import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import java.io.IOException
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 
 /**
  * A row for each of Backtalk's sounds in a theme, where the user can choose a sound file to play in
@@ -241,7 +242,7 @@ class ThemeSoundsFragment : SandFlyBaseFragment() {
   private fun addSounds(screen: PreferenceScreen, title: CharSequence, items: List<FeedbackItem>) {
     val context = requireContext()
     val sounds =
-      PreferenceCategory(context).apply {
+      AccessibilitySuitePreferenceCategory(context).apply {
         this.title = title
         isIconSpaceReserved = false
       }

@@ -173,7 +173,7 @@ abstract class ItemListFragment(xmlResId: Int) :
 
     if (options.isNotEmpty()) {
       val optionsCategory =
-        PreferenceCategory(context).apply {
+        AccessibilitySuitePreferenceCategory(context).apply {
           key = "${orderKey}_options"
           setTitle(R.string.item_list_options)
           isIconSpaceReserved = false
@@ -183,7 +183,7 @@ abstract class ItemListFragment(xmlResId: Int) :
     }
 
     notInListCategory =
-      PreferenceCategory(context).apply {
+      AccessibilitySuitePreferenceCategory(context).apply {
         key = "${orderKey}_not_in_list"
         setTitle(notInListTitle)
         isIconSpaceReserved = false

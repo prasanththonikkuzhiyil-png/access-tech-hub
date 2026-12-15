@@ -27,6 +27,7 @@ import io.github.aaron_gh.sandfly.screenreader.notifications.NotificationCodeFra
 import io.github.aaron_gh.sandfly.screenreader.notifications.RowAction
 import io.github.aaron_gh.sandfly.screenreader.placemarkers.PlaceMarkerNames
 import io.github.aaron_gh.sandfly.screenreader.preference.base.AdvancedSettingFragment
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 
 /** Screen grid settings: the columns and rows of the grid, and the saved points. */
 class ScreenGridFragment :
@@ -59,7 +60,7 @@ class ScreenGridPointsFragment : NotificationCodeFragment(R.string.saved_points_
     val size = ScreenUtils.getRealScreenSize(context)
     for ((packageName, appName, points) in apps) {
       val category =
-        PreferenceCategory(context).also {
+        AccessibilitySuitePreferenceCategory(context).also {
           it.key = "app_$packageName"
           it.title = appName
           it.isIconSpaceReserved = false

@@ -148,7 +148,7 @@ class ReadingControlListFragment :
     controls.indices.forEach { index -> current.addPreference(ControlRow(requireContext(), controls, names, index)) }
     current.setCollapsible(getString(R.string.category_collapsed), getString(R.string.category_expanded))
     val notInList =
-      PreferenceCategory(requireContext()).also {
+      AccessibilitySuitePreferenceCategory(requireContext()).also {
         it.title = getString(R.string.item_list_not_in_reading_control_list, list.name)
         it.isIconSpaceReserved = false
         screen.addPreference(it)

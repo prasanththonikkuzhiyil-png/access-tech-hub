@@ -50,6 +50,7 @@ import java.io.IOException
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 import io.github.aaron_gh.sandfly.utils.widget.KeyboardSafeEditText
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 
 /**
  * The installed sound themes, each with a screen of its own ([SoundThemeFragment]) and actions, and
@@ -406,7 +407,7 @@ class SoundThemesFragment : SandFlyBaseFragment() {
   }
 
   private fun category(context: Context, title: CharSequence) =
-    PreferenceCategory(context).apply {
+    AccessibilitySuitePreferenceCategory(context).apply {
       this.title = title
       isIconSpaceReserved = false
     }

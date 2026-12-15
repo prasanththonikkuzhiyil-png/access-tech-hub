@@ -38,6 +38,7 @@ import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import java.io.InputStream
 import java.util.concurrent.Executors
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 
 /**
  * Settings for direct touch: the master switch, what Backtalk reports when it changes, the apps
@@ -110,7 +111,7 @@ class DirectTouchFragment : SandFlyBaseFragment() {
       }
     )
     val category =
-      PreferenceCategory(context).apply {
+      AccessibilitySuitePreferenceCategory(context).apply {
         setTitle(R.string.direct_touch_apps_category)
         isIconSpaceReserved = false
       }
