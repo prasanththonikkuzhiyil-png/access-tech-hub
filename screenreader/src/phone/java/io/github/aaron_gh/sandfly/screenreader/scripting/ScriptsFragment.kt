@@ -99,9 +99,7 @@ class ScriptsFragment : ScriptInstallFragment() {
         category.action(getString(R.string.script_update_available, update.name, update.version)) {
           toast(getString(R.string.script_source_downloading, update.name))
           val context = requireContext().applicationContext
-          val from =
-            if (SandflyDirectory.itemOf(update.origin) != null) ScriptFrom.Directory
-            else ScriptFrom.Source(ScriptUpdater.sourceTitle(context, update))
+          val from = ScriptFrom.Source(ScriptUpdater.sourceTitle(context, update))
           read(from, update.origin) {
             ScriptUpdater.download(context, update)
           }

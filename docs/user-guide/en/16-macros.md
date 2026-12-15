@@ -23,7 +23,6 @@ The **Macros** screen has:
 - **Add folder**: makes a folder for macros and opens it. See [](#macros-folders).
 - **Add app**: chooses an app and opens the list of its macros, where **Add macro** makes a macro that runs only in that app.
 - **Import from file** and **Export to file**: read macros from a file, or save all macros to one. On the list of an app, **Export to file** saves the macros of that app. See [](#api-item-files).
-- **Access Tech Screen Reader directory**: macros that Access Tech Screen Reader users uploaded. See [](#profiles-item-directory).
 - **Folders**: the folders of the macros for all apps, with the number of macros in each.
 - **All apps**: the macros for all apps that aren't in a folder.
 - **Apps**: each app that has macros, with the number of its macros. Choose an app to open its list.
@@ -46,7 +45,7 @@ The screen of a folder has:
 - **Delete folder**: deletes the folder, after you confirm. Its macros aren't deleted; they move out of the folder.
 - The macros in the folder.
 
-Folders are saved in item files and settings backups. A macro imported from a file without a folder stays in the folder of the macro it replaces. Uploads to the Access Tech Screen Reader directory don't include folders.
+Folders are saved in item files and settings backups. A macro imported from a file without a folder stays in the folder of the macro it replaces.
 
 ### The macro screen {#macros-macro-screen}
 
@@ -64,7 +63,7 @@ The screen of a macro has:
 - **Steps**: the steps in order. Steps inside an **If** or a repeat are indented.
 - **Gestures and keyboard shortcut**: the gestures, arrow keys, braille cells and keyboard shortcut that run the macro.
 - **Add to home screen**: adds a home screen shortcut that runs the macro on the screen that you open it from. Renaming the macro renames the shortcut; deleting the macro disables it. Not every launcher supports shortcuts.
-- **Rename**, **Export to file**, **Upload to the Access Tech Screen Reader directory** and **Delete macro**. An upload includes the macros that the macro runs. See [](#profiles-item-directory).
+- **Rename**, **Export to file** and **Delete macro**.
 
 Choose a step for these actions, which are also accessibility actions on the step: **Edit**, **Add step after**, **Move up**, **Move down**, **Move to top**, **Move to bottom**, **Move before…** and **Delete**. **Move before…** lists the other steps and moves the step right before the one you choose. Deleting an **If** or a repeat also deletes its **Else if**, **Else** and end steps, and keeps the steps inside it. A macro has at most 200 steps.
 

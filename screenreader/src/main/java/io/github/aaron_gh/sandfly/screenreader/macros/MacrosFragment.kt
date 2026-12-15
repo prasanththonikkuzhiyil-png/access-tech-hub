@@ -27,8 +27,6 @@ import androidx.preference.PreferenceGroup
 import androidx.preference.PreferenceViewHolder
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService
-import io.github.aaron_gh.sandfly.screenreader.backup.ItemDirectory
-import io.github.aaron_gh.sandfly.screenreader.backup.ItemDirectoryFragment
 import io.github.aaron_gh.sandfly.screenreader.backup.ItemFileLauncher
 import io.github.aaron_gh.sandfly.screenreader.backup.ItemFiles
 import io.github.aaron_gh.sandfly.screenreader.commands.CommandFragment
@@ -41,7 +39,6 @@ import io.github.aaron_gh.sandfly.screenreader.preference.base.focusAfterLayout
 import io.github.aaron_gh.sandfly.screenreader.preference.base.positionText
 import io.github.aaron_gh.sandfly.screenreader.preference.base.moveOptions
 import io.github.aaron_gh.sandfly.screenreader.preference.base.setMoveActions
-import io.github.aaron_gh.sandfly.screenreader.scripting.DirectoryKind
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import java.util.concurrent.LinkedBlockingQueue
 import java.util.concurrent.ThreadPoolExecutor
@@ -80,9 +77,6 @@ class MacrosFragment : NotificationCodeFragment(R.string.title_pref_macros) {
     if (ItemFileLauncher.isAvailable) {
       if (app == null) {
         screen.action(getString(R.string.item_file_import)) { files.importFile() }
-        screen.link(getString(R.string.sandfly_directory), null, ItemDirectoryFragment::class.java) {
-          putString(ItemDirectoryFragment.ARG_KIND, DirectoryKind.MACRO.api)
-        }
       }
       val exported = if (app == null) all else macros
       if (exported.isNotEmpty()) {
@@ -602,11 +596,6 @@ class MacroFragment : MacroEditorFragment() {
     if (ItemFileLauncher.isAvailable && !external) {
       screen.action(getString(R.string.item_file_export)) {
         files.export(macro.name) { ItemFiles.exportMacros(it, setOf(macro.id)) }
-      }
-      screen.action(getString(R.string.directory_upload)) {
-        ItemDirectory.upload(this, DirectoryKind.MACRO, macro.name, macro.name, macro.id) {
-          ItemFiles.exportMacros(it, setOf(macro.id))
-        }
       }
     }
     screen.action(getString(if (external) R.string.menu_delete else R.string.macro_delete)) { confirmDelete() }

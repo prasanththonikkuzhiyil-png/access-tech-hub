@@ -309,7 +309,6 @@ import io.github.aaron_gh.sandfly.screenreader.pause.PauseController;
 import io.github.aaron_gh.sandfly.screenreader.preference.PreferencesActivityUtils;
 import io.github.aaron_gh.sandfly.screenreader.quicksettings.SystemPanelClicker;
 import io.github.aaron_gh.sandfly.screenreader.recognition.LiveRecognition;
-import io.github.aaron_gh.sandfly.screenreader.scripting.DirectoryInbox;
 import io.github.aaron_gh.sandfly.screenreader.scripting.ScriptHost;
 import io.github.aaron_gh.sandfly.screenreader.scripting.ScriptHostFactory;
 import io.github.aaron_gh.sandfly.screenreader.scripting.ScriptServices;
@@ -1085,6 +1084,10 @@ public class SandFlyService extends AccessibilityServiceCompat
 
     disableSandFlyDialog = new DisableSandFlyDialog(this);
     inflateDumpComponents(new ArrayList<>());
+
+    // The sign-in token of a service this app no longer talks to, left on disk by an older build.
+    // Deleting it when it isn't there does nothing, so this runs on every start.
+    deleteSharedPreferences("sandfly_account");
   }
 
   /**
@@ -1342,7 +1345,6 @@ public class SandFlyService extends AccessibilityServiceCompat
     }
 
     Distribution.onServiceDestroyed();
-    DirectoryInbox.stopFollowing();
     ExitAfterTurnOff.schedule(getApplication());
     ShizukuGrants.onServiceDestroyed();
     ScreenElements.detach();
@@ -3205,7 +3207,6 @@ public class SandFlyService extends AccessibilityServiceCompat
     // Handle any update actions.
     new SandFlyUpdateHelper(this).checkUpdate();
     Distribution.onServiceConnected(this);
-    DirectoryInbox.startFollowing(this);
     ShizukuGrants.onServiceConnected(this);
     ScreenElements.attach(this, () -> pipeline == null ? null : pipeline.getFeedbackReturner());
     SpeechHistory.start();

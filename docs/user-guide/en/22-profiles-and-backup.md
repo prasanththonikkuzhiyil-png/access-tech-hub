@@ -167,25 +167,6 @@ Access Tech Screen Reader imports every item in the file, whichever screen you i
 
 After an import, Access Tech Screen Reader lists what it left out, such as unknown commands, gestures, keys and settings, and regular expressions it refuses. If the file is a settings file, Access Tech Screen Reader says "This is a settings file. Import it with Back up and restore > Import settings".
 
-#### Share items in the Access Tech Screen Reader directory {#profiles-item-directory}
-
-Macros, gesture profiles, keymaps, and the gestures and keyboard shortcuts of an app can be uploaded to the Access Tech Screen Reader directory, where other Access Tech Screen Reader users find and install them. Uploads need a Access Tech Screen Reader account.
-
-To upload an item:
-
-1. Open its screen: a macro, a gesture profile, an app under **Gestures in apps** or **Keyboard shortcuts in apps**, or **Keyboard shortcuts** with the keymap in use.
-2. Select **Upload to the Access Tech Screen Reader directory**.
-3. Type a **Description**, or leave it empty, and select **OK**.
-4. Read the message about the right to distribute, then select **Agree and upload**.
-
-An upload includes the macros that the item runs, and the macros that those run. The uploads of each account are identified by kind and name, and an app's by its package. Uploading the same name or app again is the next version of your upload, numbered 1, 2 and so on. An upload that is the same as its last version is refused. Others can upload items with the same names; each is a separate item.
-
-To install an item, select **Access Tech Screen Reader directory** on the **Macros**, **Gesture profiles**, **Gestures in apps** or **Keyboard shortcuts in apps** screen, or under **Keymap** on the **Keyboard shortcuts** screen. On the screen of an app, **Access Tech Screen Reader directory** lists the uploads for that app. Select an item, then **Install**, **Reviews** or **Report**. Installing imports the item and its macros as **Import from file** does. When it replaces items on this phone with the same names, Access Tech Screen Reader lists them and asks first; choose **Replace** to install.
-
-Items installed from the directory, and items you uploaded, show their version in the list. When a newer version is uploaded, the item is listed under **Updates** at the top of the list. Select it and choose **Install** to update it. Installed items aren't updated automatically.
-
-**Search**, **Show more**, **Access Tech Screen Reader account**, **Your uploads** and **Review notifications** work as for scripts; see [](#scripts-directory). For reviews, see [](#scripts-directory-reviews).
-
 #### Write an item file {#profiles-item-reference}
 
 **Backup and restore** > **Export file format reference** saves a document, `sandfly-file-format.md`, that describes item files, followed by the gestures, commands and settings of this phone, with the value each setting has now. To have an AI chat write items for you, give it this file with a description of the items, save the reply as a file, and import it with **Import from file**.

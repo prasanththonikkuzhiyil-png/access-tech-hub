@@ -135,13 +135,6 @@ class SoundThemeFragment : SandFlyBaseFragment() {
       screen.addPreference(
         action(context, getString(R.string.sound_theme_set_version)) { askVersion(theme) }
       )
-      if (SoundThemeSourcesScreen.UPDATES) {
-        screen.addPreference(
-          action(context, getString(R.string.directory_upload)) {
-            SoundThemeSourcesScreen.upload(this, themeId)
-          }
-        )
-      }
       screen.addPreference(
         action(context, getString(R.string.sound_theme_remove)) {
           confirmRemove(this, prefs, theme) { activity?.onBackPressedDispatcher?.onBackPressed() }

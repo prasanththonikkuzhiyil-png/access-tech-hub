@@ -19,25 +19,15 @@ package io.github.aaron_gh.sandfly.screenreader.soundthemes
 import android.content.Context
 import androidx.fragment.app.Fragment
 import io.github.aaron_gh.sandfly.screenreader.R
-import io.github.aaron_gh.sandfly.screenreader.scripting.DirectoryUpload
 import io.github.aaron_gh.sandfly.screenreader.scripting.SoundThemeSourcesFragment
-import io.github.aaron_gh.sandfly.screenreader.scripting.ThemeDirectoryFragment
 import io.github.aaron_gh.sandfly.screenreader.scripting.ThemeUpdater
 
 /**
- * Sound theme sources, the SandFly directory and theme updates, which use the scripts code of phone
+ * Sound theme sources and theme updates, which use the scripts code of phone
  * builds.
  */
 object SoundThemeSourcesScreen {
   @JvmField val screen: Class<out Fragment>? = SoundThemeSourcesFragment::class.java
-
-  @JvmField val directory: Class<out Fragment>? = ThemeDirectoryFragment::class.java
-
-  /** Whether themes can be uploaded and updated. */
-  const val UPDATES = true
-
-  /** Uploads the installed theme [id] to the SandFly directory. */
-  fun upload(fragment: Fragment, id: String) = DirectoryUpload.uploadTheme(fragment, id)
 
   /** The newer versions of installed themes that wait for the user. */
   fun available(context: Context): List<SoundThemeOrigins.Available> = ThemeUpdater.available(context)

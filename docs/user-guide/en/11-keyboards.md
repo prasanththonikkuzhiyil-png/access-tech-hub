@@ -78,10 +78,8 @@ While a keymap that you made is in use, **Keyboard shortcuts** also has:
 
 - **Export to file**: saves the keymap in use, with its shortcuts and Access Tech Screen Reader key, to a file that you choose.
 - **Import from file**: adds a keymap from a file.
-- **Upload to the Access Tech Screen Reader directory**: uploads the keymap in use, with the macros its shortcuts run.
-- **Access Tech Screen Reader directory**: keymaps that Access Tech Screen Reader users uploaded.
 
-These aren't available on watches. For uploads and installs, see [](#profiles-item-directory). For the file format, see [](#api-item-files).
+These aren't available on watches. For the file format, see [](#api-item-files).
 
 #### Reset a keymap {#keyboards-reset-keymap}
 
@@ -92,7 +90,7 @@ These aren't available on watches. For uploads and installs, see [](#profiles-it
 **Keyboard shortcuts** in Access Tech Screen Reader settings has:
 
 - **Search**: a field that stays at the top while the list scrolls. As you type, it lists the commands and arrow keys that have each word you typed in their names or their keys, in place of the screen's list, and Access Tech Screen Reader says how many it found. Choosing one opens its shortcut. Clear the field to see the screen's list again. See [](#getting-started-search).
-- **Keymap**: **Choose a keymap**, **Screen reader modifier key**, **Reset the keymap**, **View system keyboard shortcuts**, **New keymap**, **Export to file**, **Upload to the Access Tech Screen Reader directory**, **Access Tech Screen Reader directory**, **Import from file**, and for keymaps that you made, **Rename keymap** and **Delete keymap**. **View system keyboard shortcuts** opens the list of the keyboard shortcuts of Android and the app in use.
+- **Keymap**: **Choose a keymap**, **Screen reader modifier key**, **Reset the keymap**, **View system keyboard shortcuts**, **New keymap**, **Export to file**, **Import from file**, and for keymaps that you made, **Rename keymap** and **Delete keymap**. **View system keyboard shortcuts** opens the list of the keyboard shortcuts of Android and the app in use.
 - **Keyboard shortcuts in apps**: shortcuts that run other commands in one app. See [](#keyboards-app-shortcuts).
 - **Ctrl in apps**: the apps that get Ctrl. See [](#keyboards-ctrl-in-apps).
 - **Keyboard input to apps**: the apps that ask to take keys. See [](#keyboards-apps-take-keys).
@@ -198,8 +196,6 @@ To record these, press the keys the same way in the shortcut dialog. In these ke
 **Add keyboard shortcut** is available only while Access Tech Screen Reader is on. Select a shortcut for **Choose command** or **Remove**. **Remove app** removes the gestures and shortcuts of the app, after you confirm when there is more than one.
 
 The same screen has the gestures of each app. For gestures in apps, see [](#gestures).
-
-**Upload to the Access Tech Screen Reader directory** on the screen of an app uploads its gestures and keyboard shortcuts, with the macros they run, and **Access Tech Screen Reader directory** lists those that Access Tech Screen Reader users uploaded. See [](#profiles-item-directory).
 
 ### Find a keyboard shortcut {#keyboards-shortcut-list}
 

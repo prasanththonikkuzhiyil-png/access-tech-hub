@@ -252,4 +252,21 @@
     <string name="theme_sound_not_audio">Access Tech Screen Reader can\'t play that file. Choose a WAV, OGG, MP3 or FLAC sound.</string>
     <!-- Theme sounds: message when the chosen file cannot be read. [CHAR LIMIT=NONE] -->
     <string name="theme_sound_failed">Access Tech Screen Reader couldn\'t read that file.</string>
+    <!-- Category in Sound themes with the update settings and the updates that wait. [CHAR LIMIT=NONE] -->
+    <string name="sound_themes_updates_category">Updates</string>
+    <!-- [CHAR LIMIT=NONE] -->
+    <string name="sound_themes_auto_update">Update sound themes automatically</string>
+    <!-- Shown after checking for updates when themes were updated, with their names. [CHAR LIMIT=NONE] -->
+    <plurals name="sound_themes_updated">
+        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> sound theme updated: <xliff:g id="names" example="Rain">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> sound themes updated: <xliff:g id="names" example="Rain, Wind">%2$s</xliff:g></item>
+    </plurals>
+    <!-- [CHAR LIMIT=NONE] -->
+    <string name="sound_themes_up_to_date">All sound themes are up to date</string>
+    <!-- Label of the field for a sound theme's version, such as 1.2. [CHAR LIMIT=NONE] -->
+    <string name="sound_theme_version">Version</string>
+    <!-- Action on an installed sound theme that sets its version. [CHAR LIMIT=NONE] -->
+    <string name="sound_theme_set_version">Set version</string>
+    <!-- Line in a sound theme's description. [CHAR LIMIT=NONE] -->
+    <string name="sound_theme_version_value">Version <xliff:g id="version" example="1.2">%1$s</xliff:g></string>
 </resources>

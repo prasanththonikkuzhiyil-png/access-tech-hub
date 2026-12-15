@@ -24,7 +24,6 @@ import android.widget.Toast
 import androidx.core.content.FileProvider
 import androidx.fragment.app.Fragment
 import io.github.aaron_gh.sandfly.screenreader.R
-import io.github.aaron_gh.sandfly.screenreader.account.AccountDialogs
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import java.io.File
 import java.io.IOException
@@ -63,15 +62,15 @@ object ScriptFiles {
     val context = fragment.requireContext().applicationContext
     val script = ScriptStore.get(context).find(scriptId) ?: return
     val name = fileNameOf(script.manifest.name).ifEmpty { fileNameOf(scriptId) }.ifEmpty { "script" }
-    AccountDialogs.background(fragment, { save(context, scriptId, name) }) { result ->
-      result.fold(
-        { file -> send(fragment, file) },
-        { error ->
-          LogUtils.w(TAG, "Could not save the script file: %s", error)
-          Toast.makeText(context, R.string.script_share_failed, Toast.LENGTH_LONG).show()
-        },
-      )
-    }
+    val file =
+      try {
+        save(context, scriptId, name)
+      } catch (e: IOException) {
+        LogUtils.w(TAG, "Could not save the script file: %s", e)
+        Toast.makeText(context, R.string.script_share_failed, Toast.LENGTH_LONG).show()
+        return
+      }
+    send(fragment, file)
   }
 
   /**

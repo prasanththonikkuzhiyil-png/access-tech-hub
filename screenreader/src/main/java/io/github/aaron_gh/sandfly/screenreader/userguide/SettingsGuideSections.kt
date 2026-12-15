@@ -209,9 +209,6 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.scripting.ScriptReadFragment" to "scripts-builder-rules",
       "$SANDFLY.scripting.ScriptBuiltCommandFragment" to "scripts-builder-commands",
       "$SANDFLY.scripting.ScriptSpeechChangeFragment" to "scripts-builder-speech",
-      "$SANDFLY.scripting.DirectoryUploadsFragment" to "scripts-directory",
-      "$SANDFLY.scripting.DirectoryReviewsFragment" to "scripts-directory-reviews",
-      "$SANDFLY.scripting.DirectoryReviewFragment" to "scripts-directory-reviews",
       "$SANDFLY.scripting.DirectoryNotificationsFragment" to "scripts-directory-reviews",
       "$SANDFLY.labeling.LabelManagerSummaryActivity" to "scripts-labels-manage",
       "$SANDFLY.labeling.LabelManagerPackageActivity" to "scripts-labels-manage",
@@ -220,7 +217,6 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.backup.SettingsProfilesFragment" to "profiles-settings-profiles",
       "$SANDFLY.backup.SettingsProfileFragment" to "profiles-change-settings",
       "$SANDFLY.preference.base.BackupFragment" to "profiles-backup",
-      "$SANDFLY.backup.ItemDirectoryFragment" to "profiles-item-directory",
       // Updates, Shizuku and root.
       "$SANDFLY.preference.base.UpdatesFragment" to "updates",
       "$SANDFLY.preference.base.ShizukuRootFragment" to "updates-shizuku",

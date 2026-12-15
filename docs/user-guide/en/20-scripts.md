@@ -53,45 +53,12 @@ To add a source:
 
 Select a source to list its scripts. Select a script to download it and open the install dialog. If the list can't be loaded, select **Try again**. **Remove source** removes the source from the list; scripts installed from it stay installed.
 
-#### Access Tech Screen Reader directory {#scripts-directory}
-
-The Access Tech Screen Reader directory holds scripts, sound themes and Access Tech Screen Reader items such as macros that Access Tech Screen Reader users upload; for items, see [](#profiles-item-directory). This build of Access Tech Screen Reader doesn't list it: no row in the settings opens its lists. The uploads and the reviews described here still exist, and a theme or an item can still be uploaded from its own page.
-
-
-
-A script is identified by the `id` in its manifest. The first account to upload an `id` owns it; only that account can upload newer versions. Each upload needs a higher `version` than the versions before it. Uploads that are the same as a script already in the directory are refused, even with another `id` or name.
-
-Under **Uploads**, **Access Tech Screen Reader account** signs in, changes the name shown on uploads or signs out. **Your uploads** lists what you uploaded, with its downloads and rating; select one, then **Reviews** to read its reviews, or **Delete** to delete it from the directory. Installed copies stay installed. **Review notifications** lists the notifications of the account signed in; see [](#scripts-directory-reviews).
-
-Access Tech Screen Reader's developer can sign scripts in the directory, remove uploads and ban accounts from uploading. A new version of a script is not signed until Access Tech Screen Reader's developer signs it. See [](#scripts-updates).
-
-When Access Tech Screen Reader's developer deletes, restores, signs or unsigns your upload, you get an email at the address of your Access Tech Screen Reader account. **Your uploads** shows the reason for a deletion.
-
-#### Reviews in the Access Tech Screen Reader directory {#scripts-directory-reviews}
-
-Every script, sound theme and item in the Access Tech Screen Reader directory can be rated from 1 to 5 stars and reviewed. The lists show each upload's average rating and number of reviews. **Reviews** lists the reviews of an upload, newest first, each with its rating, author, date, the version reviewed and the uploader's response.
-
-- **Write a review**: choose a **Rating** and enter a **Review text**, which can be empty. Reviews need a Access Tech Screen Reader account; one review per account and upload. Your own uploads can't be reviewed. Once written, **Your review** is listed first.
-- Select a review to open it. Select the review again for **Edit review** and **Delete review** (your own), **Respond** (the uploader of the item), or **Report**. Under **Response**, the uploader edits or deletes their response, and others report it.
-- Every edit is kept. **Review revisions** and **Response revisions** list every version of a review or response, with its date and rating; versions Access Tech Screen Reader's developer wrote say **edited by Access Tech Screen Reader**.
-- Deleting your review or response deletes its earlier versions too. A deleted review's response is deleted with it.
-
-Access Tech Screen Reader's developer can edit and delete reviews and responses, and delete their earlier versions. A review or response deleted by Access Tech Screen Reader is shown to its author as **Removed by Access Tech Screen Reader** with the reason, and can't be edited or written again.
-
-**Review notifications**, under **Uploads**, lists:
-
-- new and edited reviews of your uploads;
-- new and edited responses to your reviews;
-- changes Access Tech Screen Reader's developer made to your reviews and responses, with the reason.
-
-Select a notification to open the review. While Access Tech Screen Reader is on and an account is signed in, Access Tech Screen Reader checks for new notifications every hour and shows each as an Android notification in the **Access Tech Screen Reader directory** channel; more than 5 at once are shown as one. Notifications from before the account signed in on this phone are listed but not shown. Opening **Review notifications** marks them read.
-
 #### Review a script before installing {#scripts-install-dialog}
 
 Before Access Tech Screen Reader installs a script, the install dialog shows:
 
-- Where the script came from: a file, a link, a script source, the Access Tech Screen Reader directory, or **Included with Access Tech Screen Reader.**
-- Whether Access Tech Screen Reader signed the script. Access Tech Screen Reader signs the scripts in its own repository, and the scripts in the Access Tech Screen Reader directory that Access Tech Screen Reader's developer checked. A signed script shows **Signed by Access Tech Screen Reader.** wherever it came from. Other scripts show **Not signed by Access Tech Screen Reader.** A signed script that was changed after signing shows that the signature doesn't match. The author named in a script is whatever its writer put there; only the signature shows that a script comes from Access Tech Screen Reader.
+- Where the script came from: a file, a link, a script source, or **Included with Access Tech Screen Reader.**
+- Whether Access Tech Screen Reader signed the script. Access Tech Screen Reader signs the scripts in its own repository. A signed script shows **Signed by Access Tech Screen Reader.** wherever it came from. Other scripts show **Not signed by Access Tech Screen Reader.** A signed script that was changed after signing shows that the signature doesn't match. The author named in a script is whatever its writer put there; only the signature shows that a script comes from Access Tech Screen Reader.
 - **It can:** the permissions that the script needs. Permissions marked "Allow only for trusted scripts" give the script access to sensitive data or to all of Access Tech Screen Reader. See [](#scripts-permissions).
 - **It adds:** the commands the script adds, with their gestures, keys, Access Tech Screen Reader menu items and reading controls.
 
@@ -103,9 +70,9 @@ Importing a script that is already installed updates it, and keeps its data and 
 
 Access Tech Screen Reader checks the installed scripts for newer versions in their sources once a day. To check now, go to **Scripts** > **Check for updates**.
 
-With **Update scripts automatically** on, Access Tech Screen Reader installs a newer version without asking when it has the same author, needs no new permissions, is made for this version of Access Tech Screen Reader, and comes from the source of the script. A newer version from the Access Tech Screen Reader repository or the Access Tech Screen Reader directory installs without asking only if Access Tech Screen Reader signed it, and then may have another author.
+With **Update scripts automatically** on, Access Tech Screen Reader installs a newer version without asking when it has the same author, needs no new permissions, is made for this version of Access Tech Screen Reader, and comes from the source of the script. A newer version from the Access Tech Screen Reader repository installs without asking only if Access Tech Screen Reader signed it, and then may have another author.
 
-Scripts installed from the Access Tech Screen Reader repository update from the Access Tech Screen Reader directory once it has a script with the same ID that Access Tech Screen Reader signed. The scripts Access Tech Screen Reader published are maintained there by other people. **Update scripts automatically** is on by default.
+**Update scripts automatically** is on by default.
 
 Other newer versions are listed under **Updates** on the **Scripts** screen. Select one to open the install dialog.
 

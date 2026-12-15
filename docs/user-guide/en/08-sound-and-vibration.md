@@ -147,14 +147,13 @@ Note: Watches have no file picker. On a watch, install themes from a link. **Fro
    - **About this theme**: shows the author, the description, the number of sounds and vibrations, the license and the website.
    - **Save as a theme file**: saves the theme as a ZIP file that you can share.
    - **Set version**: sets the version in the theme's `theme.json`, such as `1.2`.
-   - **Upload to the Access Tech Screen Reader directory**: uploads the theme. A theme without a version asks for one first. A theme is identified by its name: the first account to upload a name owns it, and each upload needs a higher version. A theme with the same sounds as a theme already in the directory is refused, even with another name.
    - **Remove**: removes the theme. Not available for the **Access Tech Screen Reader** theme.
 
 The settings and sounds of a theme that isn't in use can be changed and previewed; the theme in use stays in use. The actions menu of each theme in the list has **Use this theme**, **Sounds**, **Save as a theme file** and **Remove**.
 
 #### Update sound themes {#sound-themes-updates}
 
-Access Tech Screen Reader checks themes installed from the Access Tech Screen Reader directory or from a source for newer versions once a day. A theme is newer when the `version` in its `theme.json` is higher. To check now, go to **Sound themes** > **Check for updates**.
+Access Tech Screen Reader checks themes installed from a source for newer versions once a day. A theme is newer when the `version` in its `theme.json` is higher. To check now, go to **Sound themes** > **Check for updates**.
 
 With **Update sound themes automatically** on, Access Tech Screen Reader installs newer versions without asking. A theme in use stays in use, with the settings of the new version. With it off, newer versions are listed under **Updates**; select one to open the install dialog. Themes installed from a file or a link aren't updated.
 

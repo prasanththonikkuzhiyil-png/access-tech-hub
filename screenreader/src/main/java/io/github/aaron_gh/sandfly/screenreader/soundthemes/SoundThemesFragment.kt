@@ -147,7 +147,7 @@ class SoundThemesFragment : SandFlyBaseFragment() {
         }
       )
     }
-    if (SoundThemeSourcesScreen.UPDATES) addUpdates(context, screen)
+    addUpdates(context, screen)
   }
 
   private var checking = false

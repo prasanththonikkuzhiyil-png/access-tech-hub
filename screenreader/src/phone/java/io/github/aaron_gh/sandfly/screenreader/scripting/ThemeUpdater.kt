@@ -31,8 +31,8 @@ import java.util.concurrent.Executors
 import java.util.concurrent.atomic.AtomicBoolean
 
 /**
- * Keeps sound themes up to date from where they were installed: a theme source or the SandFly
- * directory. A theme is newer when its theme.json has a higher version. Newer versions install on
+ * Keeps sound themes up to date from where they were installed: a theme source. A theme is newer
+ * when its theme.json has a higher version. Newer versions install on
  * their own when updates are automatic, as a theme can't run code; otherwise they are listed in
  * Sound themes. A theme from a source is downloaded only when the source lists a changed file.
  */
@@ -84,7 +84,7 @@ object ThemeUpdater {
     return true
   }
 
-  private class Candidate(val url: String, val tag: String?, val listedVersion: String?)
+  private class Candidate(val url: String, val tag: String?)
 
   private fun run(context: Context, install: Boolean): Result {
     val prefs = SharedPreferencesUtils.getSharedPreferences(context)
@@ -94,16 +94,6 @@ object ThemeUpdater {
       }
     if (origins.isEmpty()) return Result(emptyList(), 0, 0, 0)
     var failed = 0
-    val directoryIds = origins.values.mapNotNull { SandflyDirectory.itemOf(it.origin) }
-    val directory =
-      if (directoryIds.isEmpty()) emptyMap()
-      else
-        try {
-          SandflyDirectory.versions(directoryIds)
-        } catch (e: IOException) {
-          failed++
-          null
-        }
     val listings = mutableMapOf<String, List<SourceScript>?>()
     val updated = mutableListOf<String>()
     val available = mutableListOf<SoundThemeOrigins.Available>()
@@ -112,18 +102,8 @@ object ThemeUpdater {
     for ((id, origin) in origins) {
       val theme = SoundThemes.theme(context, id) ?: continue
       val installedVersion = theme.manifest.version.orEmpty()
-      val itemId = SandflyDirectory.itemOf(origin.origin)
-      if (itemId != null && directory == null) {
-        unchecked += id
-        continue
-      }
       val candidate =
-        if (itemId != null) {
-          // Deleted from the directory: nothing to update to.
-          val item = directory?.get(itemId) ?: continue
-          if (ScriptUpdater.compareVersions(item.version, installedVersion) <= 0) continue
-          Candidate(SandflyDirectory.fileUrl(itemId, count = false), null, item.version)
-        } else {
+        run {
           val address = origin.origin.substringBefore('\n')
           val file = origin.origin.substringAfter('\n')
           val source = ScriptSource.parse(address) ?: continue
@@ -143,13 +123,8 @@ object ThemeUpdater {
           }
           val entry = listing.firstOrNull { it.file == file } ?: continue
           if (entry.tag != null && entry.tag == origin.tag) continue
-          Candidate(entry.url, entry.tag, null)
+          Candidate(entry.url, entry.tag)
         }
-      // The directory lists versions, so a theme to approve isn't downloaded until it is.
-      if (!install && candidate.listedVersion != null) {
-        available += SoundThemeOrigins.Available(id, theme.manifest.name, candidate.listedVersion, origin.origin, candidate.url, null)
-        continue
-      }
       if (downloads++ >= MAX_DOWNLOADS) {
         unchecked += id
         continue

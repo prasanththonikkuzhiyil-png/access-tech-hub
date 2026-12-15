@@ -22,15 +22,12 @@ import androidx.preference.PreferenceGroup
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
 import io.github.aaron_gh.sandfly.screenreader.R
-import io.github.aaron_gh.sandfly.screenreader.backup.ItemDirectory
-import io.github.aaron_gh.sandfly.screenreader.backup.ItemDirectoryFragment
 import io.github.aaron_gh.sandfly.screenreader.backup.ItemFileLauncher
 import io.github.aaron_gh.sandfly.screenreader.backup.ItemFiles
 import io.github.aaron_gh.sandfly.screenreader.gesture.GestureProfiles
 import io.github.aaron_gh.sandfly.screenreader.gesture.SwipesBeforeLift
 import io.github.aaron_gh.sandfly.screenreader.notifications.NotificationCodeFragment
 import io.github.aaron_gh.sandfly.screenreader.preference.base.GestureListPreference
-import io.github.aaron_gh.sandfly.screenreader.scripting.DirectoryKind
 
 /** Gestures > Gesture profiles: the profile in use, and the profiles to add, change or delete. */
 class GestureProfilesFragment : NotificationCodeFragment(R.string.title_pref_gesture_profiles) {
@@ -56,9 +53,6 @@ class GestureProfilesFragment : NotificationCodeFragment(R.string.title_pref_ges
         screen.action(getString(R.string.item_file_export)) {
           files.export(getString(R.string.title_pref_gesture_profiles)) { ItemFiles.exportGestureProfiles(it) }
         }
-      }
-      screen.link(getString(R.string.sandfly_directory), null, ItemDirectoryFragment::class.java) {
-        putString(ItemDirectoryFragment.ARG_KIND, DirectoryKind.GESTURE_PROFILE.api)
       }
     }
     for (profile in profiles) {
@@ -136,11 +130,6 @@ class GestureProfileFragment : NotificationCodeFragment(R.string.title_pref_gest
     if (ItemFileLauncher.isAvailable) {
       screen.action(getString(R.string.item_file_export)) {
         files.export(profile.name) { ItemFiles.exportGestureProfiles(it, setOf(id)) }
-      }
-      screen.action(getString(R.string.directory_upload)) {
-        ItemDirectory.upload(this, DirectoryKind.GESTURE_PROFILE, profile.name, profile.name, null) {
-          ItemFiles.exportGestureProfiles(it, setOf(id))
-        }
       }
     }
     screen.action(getString(R.string.title_pref_delete_gesture_profile)) {

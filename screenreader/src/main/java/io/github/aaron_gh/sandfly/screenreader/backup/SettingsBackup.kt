@@ -43,7 +43,6 @@ import io.github.aaron_gh.sandfly.screenreader.placemarkers.PlaceMarkerStore
 import io.github.aaron_gh.sandfly.screenreader.quicksettings.SystemTiles
 import io.github.aaron_gh.sandfly.screenreader.sandflyai.SandflyAi
 import io.github.aaron_gh.sandfly.screenreader.scripting.ScriptHostFactory
-import io.github.aaron_gh.sandfly.screenreader.account.SandflyAccount
 import io.github.aaron_gh.sandfly.screenreader.soundthemes.SoundThemeOrigins
 import io.github.aaron_gh.sandfly.screenreader.soundthemes.SoundThemes
 import io.github.aaron_gh.sandfly.screenreader.soundthemes.StagedTheme
@@ -113,8 +112,7 @@ object SettingsBackup {
       PRO_PREFS,
       AppShortcutActions.LISTED_PREFS,
       NotUnderstoodPhrases.PREFS,
-      // The SandFly account sign-in, and where this phone's sound themes came from.
-      SandflyAccount.PREFS,
+      // Where this phone's sound themes came from.
       SoundThemeOrigins.PREFS,
       PlaceMarkerStore.FILE,
     )

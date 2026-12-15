@@ -36,11 +36,8 @@ import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPr
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService.SandFlyServiceStateNotifier.SandFlyServiceStateChangeListener;
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService;
-import io.github.aaron_gh.sandfly.screenreader.backup.ItemDirectory;
-import io.github.aaron_gh.sandfly.screenreader.backup.ItemDirectoryFragment;
 import io.github.aaron_gh.sandfly.screenreader.backup.ItemFileLauncher;
 import io.github.aaron_gh.sandfly.screenreader.backup.ItemFiles;
-import io.github.aaron_gh.sandfly.screenreader.scripting.DirectoryKind;
 import io.github.aaron_gh.sandfly.screenreader.commands.CommandBindings;
 import io.github.aaron_gh.sandfly.screenreader.commands.Commands;
 import io.github.aaron_gh.sandfly.screenreader.gesture.AppShortcutActions;
@@ -850,10 +847,7 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
     category.addPreference(delete);
   }
 
-  /**
-   * Adds Export to file and Upload to the SandFly directory, which save the keymap in use, SandFly
-   * directory, and Import from file.
-   */
+  /** Adds Export to file, which saves the keymap in use, and Import from file. */
   private void addKeymapFileActions(PreferenceCategory category, Context context) {
     if (!ItemFileLauncher.isAvailable()) {
       return;
@@ -875,30 +869,6 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
           return true;
         });
     category.addPreference(export);
-    Preference upload = new Preference(context);
-    upload.setKey("pref_upload_keymap");
-    upload.setTitle(R.string.directory_upload);
-    upload.setIconSpaceReserved(false);
-    upload.setOnPreferenceClickListener(
-        preference -> {
-          KeyComboManager manager = getKeyComboManager();
-          if (!(manager.getKeyComboModel() instanceof NewKeyComboModel model)) {
-            return true;
-          }
-          String name = getKeymapName(keymap);
-          // Read now, while the keymap is the one shown.
-          String text = ItemFiles.INSTANCE.exportKeymap(context, model, name, manager.getSandFlyKey());
-          ItemDirectory.upload(this, DirectoryKind.KEYMAP, name, name, null, unused -> text);
-          return true;
-        });
-    category.addPreference(upload);
-    Preference directory = new Preference(context);
-    directory.setKey("pref_keymap_directory");
-    directory.setTitle(R.string.sandfly_directory);
-    directory.setIconSpaceReserved(false);
-    directory.setFragment(ItemDirectoryFragment.class.getName());
-    directory.getExtras().putString(ItemDirectoryFragment.ARG_KIND, DirectoryKind.KEYMAP.getApi());
-    category.addPreference(directory);
     Preference imported = new Preference(context);
     imported.setKey("pref_import_keymap");
     imported.setTitle(R.string.item_file_import);
