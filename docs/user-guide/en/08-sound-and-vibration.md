@@ -38,7 +38,7 @@ Every sound has a vibration of its own, which plays with the sound and also play
 
 The sounds, by the names shown in **Individual sounds and vibrations** and in the sound list of a theme:
 
-The built-in sounds are **Focus on an item**, **Focus on an actionable item**, **Actions available**, **Touching an empty area**, **Click**, **Long press**, **Scroll**, **Entering a list**, **Leaving a list**, **Action done or end reached**, **Window change**, **Link**, **Spelling error**, **Screen off**, **Screen on**, **Unlock** and **Control sound: clock**. The rest of the sounds below have no sound in the built-in theme for now: the app plays nothing for them, and their rows in **Sounds** say **No sound**. To hear one, choose a sound file for it, or use a theme that has one.
+The built-in sounds are **Focus on an item**, **Focus on an actionable item**, **Actions available**, **Touching an empty area**, **Click**, **Long press**, **Scroll**, **Entering a list**, **Leaving a list**, **Action done or end reached**, **Window change**, **Link**, **Spelling error**, **Screen off**, **Screen on**, **Unlock**, **Edge gesture bottom**, **Edge gesture top** and **Control sound: clock**. The rest of the sounds below have no sound in the built-in theme for now: the app plays nothing for them, and their rows in **Sounds** say **No sound**. To hear one, choose a sound file for it, or use a theme that has one.
 
 | Sound | Plays for |
 | --- | --- |
@@ -76,7 +76,7 @@ The built-in sounds are **Focus on an item**, **Focus on an actionable item**, *
 
 #### Navigation sounds {#sound-navigation-sounds}
 
-Access Tech Screen Reader plays no sound when a gesture starts or ends. These sounds give feedback during navigation instead. None of them has a sound in the built-in theme for now, so they are silent until you choose a file for one:
+Access Tech Screen Reader plays no sound when a gesture starts or ends. These sounds give feedback during navigation instead. Of these, only **Edge gesture bottom** and **Edge gesture top** have a sound in the built-in theme for now, so the rest are silent until you choose a file for one:
 
 - **Next reading control** and **Previous reading control** play when you select another reading control with a gesture, the circle menu, a keyboard shortcut or the braille keyboard.
 - The edge gesture sounds play when a finger touches an edge where an edge gesture starts (**Edge gesture bottom**, a low tick), when the gesture reaches its first stage (**Edge gesture middle**), and when it reaches its second stage (**Edge gesture top**). Sliding back plays the sound of the stage the finger returns to. Lifting the finger plays nothing. For edge gestures, see [](#gestures).

@@ -935,9 +935,7 @@ object SoundThemes {
     setOf(
         "next_reading_control",
         "previous_reading_control",
-        "edge_gesture_bottom",
         "edge_gesture_middle",
-        "edge_gesture_top",
         "insertion_point_moved",
         "column_wrap",
         "column_wrap_back",
