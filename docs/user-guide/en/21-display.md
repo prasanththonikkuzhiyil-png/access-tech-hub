@@ -4,7 +4,7 @@
 
 ### Change the focus indicator {#display-focus-indicator}
 
-The focus indicator is the border that Access Tech Screen Reader draws around the item with accessibility focus. Its settings are in **Display** > **Focus indicator**, on Android 12 and later:
+The focus indicator is the border that Access Tech Screen Reader draws around the item with accessibility focus. Its settings are in **Notifications and display** > **Display** > **Focus indicator**, on Android 12 and later:
 
 - **Show the focus indicator**: draws the border. On by default.
 - **Thick borders**: draws a wider border.
@@ -128,7 +128,7 @@ While split screen is shown, the Access Tech Screen Reader menu has a **Split sc
 
 ### The Access Tech Screen Reader quick settings panel {#display-quick-settings}
 
-The Access Tech Screen Reader quick settings panel is a grid of switches, sliders and buttons that you choose and arrange. It opens in place of the system quick settings when you turn on **Quick settings** > **Custom quick settings**. The setting is off by default.
+The Access Tech Screen Reader quick settings panel is a grid of switches, sliders and buttons that you choose and arrange. It opens in place of the system quick settings when you turn on **Menus and controls** > **Quick settings** > **Custom quick settings**. The setting is off by default.
 
 #### Use the quick settings panel {#display-quick-settings-use}
 
@@ -151,7 +151,7 @@ Access Tech Screen Reader activates app tiles and system tiles in the system qui
 
 #### Choose what the panel shows {#display-quick-settings-edit}
 
-Go to **Quick settings** > **Quick settings panel**, or select **Edit** in the panel. The screen lists the items in the panel, each with its row and column.
+Go to **Menus and controls** > **Quick settings** > **Quick settings panel**, or select **Edit** in the panel. The screen lists the items in the panel, each with its row and column.
 
 - **Add control**: lists the controls of Access Tech Screen Reader that aren't in the panel: Wi-Fi, Bluetooth, mobile data, hotspot, airplane mode, data saver, Do Not Disturb, sound mode, flashlight, flashlight brightness, location, auto-rotate, battery saver, dark theme, Night Light, Extra dim, color inversion, color correction, NFC, microphone access, camera access, brightness, adaptive brightness, screen timeout, font size, display size, media, media output, the media, call, ring, notification, alarm, accessibility and system volumes, next alarm, battery, Settings and power menu. Controls that the phone doesn't have aren't listed.
 - **Add app tile**: lists the quick settings tiles that installed apps offer.

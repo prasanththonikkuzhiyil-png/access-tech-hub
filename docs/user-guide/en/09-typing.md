@@ -313,7 +313,7 @@ Access Tech Screen Reader handwriting is a keyboard that types what you write on
 
 #### Turn on the handwriting keyboard {#typing-handwriting-turn-on}
 
-1. Go to **Typing** > **Handwriting keyboard**. Android keyboard settings open.
+1. Go to **Keyboards and hardware keys** > **Typing** > **Handwriting keyboard**. Android keyboard settings open.
 2. Turn on **Access Tech Screen Reader handwriting**.
 3. In a text field, choose **Access Tech Screen Reader handwriting** as the keyboard, such as with the **Switch keyboard** command or the keyboard switcher of Android.
 

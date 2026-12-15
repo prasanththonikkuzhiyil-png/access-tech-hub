@@ -2,7 +2,7 @@
 
 Access Tech Screen Reader reads new notifications as they arrive, and can read the notifications in the shade on request or at a set time. **Notifications** in Access Tech Screen Reader settings sets which notifications Access Tech Screen Reader reads, what it says, in which voice, and when. It also turns on the Access Tech Screen Reader notification list, which can take the place of the notification shade.
 
-Incoming calls are read whatever the notification settings are. **Verbosity** > **Announce caller** sets whether the caller is said once, two to five times, repeated while the call rings, or not said. See [](#verbosity-announcements).
+Incoming calls are read whatever the notification settings are. **Reading and verbosity** > **Verbosity** > **Announce caller** sets whether the caller is said once, two to five times, repeated while the call rings, or not said. See [](#verbosity-announcements).
 
 ### Notification access {#notifications-access}
 
@@ -15,13 +15,13 @@ Some features need notification access for Access Tech Screen Reader, which Andr
 - Summaries of the notifications in the shade.
 - The Access Tech Screen Reader notification list.
 - Ending the call in progress of an app, such as WhatsApp, with **End call**. See [](#commands-calls).
-- Repeating the caller of an app's call with **Verbosity** > **Announce caller**. See [](#verbosity-announcements).
+- Repeating the caller of an app's call with **Reading and verbosity** > **Verbosity** > **Announce caller**. See [](#verbosity-announcements).
 
 To give notification access, select **Turn on notification access** on the **When to read**, **Stop reading** or **Summary and time** screen, and turn on Access Tech Screen Reader in the list. The item is shown only while Access Tech Screen Reader has no notification access. Access Tech Screen Reader connects to notifications only while Access Tech Screen Reader is on.
 
 ### Turn notification speech on or off {#notifications-speech-on-off}
 
-**Notifications** > **Speak notifications** turns reading new notifications on or off. It's on by default. Incoming calls are read while it is off, as **Verbosity** > **Announce caller** sets.
+**Notifications** > **Speak notifications** turns reading new notifications on or off. It's on by default. Incoming calls are read while it is off, as **Reading and verbosity** > **Verbosity** > **Announce caller** sets.
 
 You can also turn notification speech on or off with:
 
@@ -246,7 +246,7 @@ To open the history from the system quick settings, add the **Notification histo
 
 ### Test the settings {#notifications-test}
 
-**Notifications** > **Send a test notification** posts a Access Tech Screen Reader test notification after 5 seconds, so that you can turn off the screen or open another app first. Access Tech Screen Reader reads it with your notification settings. Access Tech Screen Reader needs permission to show notifications.
+**Notifications and display** > **Notifications** > **Send a test notification** posts a Access Tech Screen Reader test notification after 5 seconds, so that you can turn off the screen or open another app first. Access Tech Screen Reader reads it with your notification settings. Access Tech Screen Reader needs permission to show notifications.
 
 ### Automation {#notifications-automation}
 
@@ -289,7 +289,7 @@ From Android 15, Android hides the text of notifications that it finds sensitive
 
 Access Tech Screen Reader lists the whole text of these notifications from what Android tells screen readers when a notification arrives. That doesn't work for a notification that arrived while the phone was locked, or while Access Tech Screen Reader was off.
 
-**Notifications** > **Show sensitive notifications** lets Access Tech Screen Reader receive the whole text of every notification. Turning it on allows the app op through Shizuku; see [](#updates-shizuku). Without Shizuku, open the setting for the setup dialog, which lists the commands, each with a **Copy** button; the actions menu of the setting has **Copy command** too. Run the command with adb, then open the **Notifications** settings again. The setting is on while Android allows it, and can't be turned off in Access Tech Screen Reader. It isn't shown before Android 15.
+**Notifications and display** > **Notifications** > **Show sensitive notifications** lets Access Tech Screen Reader receive the whole text of every notification. Turning it on allows the app op through Shizuku; see [](#updates-shizuku). Without Shizuku, open the setting for the setup dialog, which lists the commands, each with a **Copy** button; the actions menu of the setting has **Copy command** too. Run the command with adb, then open the **Notifications** settings again. The setting is on while Android allows it, and can't be turned off in Access Tech Screen Reader. It isn't shown before Android 15.
 
 ### Notifications Android doesn't announce {#notifications-not-announced}
 

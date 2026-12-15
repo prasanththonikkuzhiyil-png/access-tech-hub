@@ -18,7 +18,7 @@ Access Tech Screen Reader uses its own speech engine setting, separate from the 
 
 Both lists show "Loading" while Access Tech Screen Reader starts the engine to list its languages and voices. Choosing another engine sets both to **Default**. With both on **Default**, Access Tech Screen Reader speaks in the language set for the engine in Android, or else in the system language. Text in other languages still switches language, and languages with a voice in **Voices by language** use that voice. See [](#speech-voices-by-language).
 
-**Speech** > **System text-to-speech settings** opens the Android text-to-speech settings, where you can install voices and set the system default engine. It isn't shown on TVs.
+**Speech and audio** > **Speech** > **System text-to-speech settings** opens the Android text-to-speech settings, where you can install voices and set the system default engine. It isn't shown on TVs.
 
 The **Speech engine** reading control switches between the installed engines when you swipe up or down. It changes the engine of **Access Tech Screen Reader default** and sets **Language** and **Voice** to **Default**, so it isn't available while a voice profile is in use. It isn't in the reading controls by default. To add it, go to **Reading controls**. See [](#commands).
 
@@ -237,11 +237,11 @@ The two phonetic letter settings each have four choices:
 
 ### Speech dictionary {#speech-dictionary}
 
-**Speech** > **Speech dictionary** changes how text is spoken in all speech, such as a word said as another word, or a symbol said as a space. Entries apply in order, each to the text that the one before it left. They apply in Access Tech Screen Reader settings too, except on the speech, symbol and braille dictionary screens and their dialogs, which are read as written.
+**Speech and audio** > **Speech** > **Speech dictionary** changes how text is spoken in all speech, such as a word said as another word, or a symbol said as a space. Entries apply in order, each to the text that the one before it left. They apply in Access Tech Screen Reader settings too, except on the speech, symbol and braille dictionary screens and their dialogs, which are read as written.
 
 To add an entry:
 
-1. Go to **Speech** > **Speech dictionary**.
+1. Go to **Speech and audio** > **Speech** > **Speech dictionary**.
 2. Choose **Add a replacement**.
 3. In **Text**, enter the text to find. In **Say as**, enter what to say instead. Leave **Say as** empty to leave the text out.
 4. Choose **Whole words only**, on by default, to match only whole words, and **Regular expression** to match a regular expression.
@@ -315,7 +315,7 @@ To use the command, assign it to a gesture or keyboard shortcut, or add it to a 
 
 ### Let other apps speak {#speech-other-apps}
 
-Apps and scripts can send text to Access Tech Screen Reader to speak in your Access Tech Screen Reader voice and settings. **Speech** > **Let other apps speak** sets which apps can:
+Apps and scripts can send text to Access Tech Screen Reader to speak in your Access Tech Screen Reader voice and settings. **Speech and audio** > **Speech** > **Let other apps speak** sets which apps can:
 
 - **Let other apps speak**: turns speech from other apps on or off. Off by default.
 - **Play a sound before other apps speak**: plays a sound before each text from another app, so that it can't be mistaken for Access Tech Screen Reader speech. Off by default.

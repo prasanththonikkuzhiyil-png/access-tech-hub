@@ -97,7 +97,7 @@ Questions go to the same AI service or on-device model as the description.
 
 In the **Image description** or **Screen description** window:
 
-- **Ask by voice** records a question with the speech recognizer chosen in **Typing** > **Dictation**, sends it and reads the answer. **Stop listening** ends the recording. See [](#typing).
+- **Ask by voice** records a question with the speech recognizer chosen in **Keyboards and hardware keys** > **Typing** > **Dictation**, sends it and reads the answer. **Stop listening** ends the recording. See [](#typing).
 - **Type a question** opens a text field. Type the question and choose **Ask**.
 
 Each answer stays in the window, so you can ask follow-up questions about the same image or screen.
@@ -265,7 +265,7 @@ The model loads on the first request and runs in its own process. Before it load
 
 ### Model settings {#descriptions-model-settings}
 
-These two settings are in **AI services** and in **Typing** > **Dictation**, and apply to on-device AI models and to the speech recognition models of dictation:
+These two settings are in **AI services** and in **Keyboards and hardware keys** > **Typing** > **Dictation**, and apply to on-device AI models and to the speech recognition models of dictation:
 
 - **Keep recognition models loaded**: how long models stay in memory after use: **Unload after use** (the default), **5 minutes**, **15 minutes**, **30 minutes** or **Until Access Tech Screen Reader stops**. The on-device AI model always stays loaded for at least 2 minutes after a request. With **Until Access Tech Screen Reader stops**, the on-device AI model loads when Access Tech Screen Reader starts.
 - **Model download server**: **Hugging Face** (the default) or **hf-mirror.com**, for places where Hugging Face can't be reached.

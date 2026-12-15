@@ -69,6 +69,8 @@ To change the layout later, go to **Gestures** > **Gesture layout**. See [](#ges
 
 The Access Tech Screen Reader tutorial teaches the basic gestures with lessons that you practice on the screen. It opens the first time Access Tech Screen Reader is turned on. To open it later, go to **Help and feedback** > **Tutorial**, or use the **Open tutorial** command.
 
+The lessons name the gestures and keys you have. A lesson that names a gesture you have changed, or one your **Gesture layout** doesn't have, is replaced by the gesture that runs the command, or, when no gesture runs it, the way to the command that still works, such as the **Actions** reading control, and the screen where a gesture can be assigned. The keyboard lessons do the same for your keymap.
+
 The tutorial has 16 lessons in five chapters:
 
 - **Basics**: Welcome, Exploring by touch, Moving between items, Activating items, Pausing speech.
@@ -87,7 +89,7 @@ The tutorial opens by itself only the first time Access Tech Screen Reader start
 
 In **Gesture practice**, each gesture says its name and the command assigned to it, without running the command. Moving to the next and previous item and activating still work, so that you can reach **End practice**. To open this lesson directly, use **Help and feedback** > **Practice gestures**, or **Practice gestures** at the top of the **Gestures** screen.
 
-Note: The tutorial only takes gestures that Access Tech Screen Reader recognizes. If **Handle gestures in Access Tech Screen Reader** is off in **Developer settings**, Android recognizes the gestures, and the navigation gestures of Android can leave the tutorial. The lessons on sliders and actions need **Reading controls** > **Change reading control automatically**, which is on by default.
+Note: The tutorial only takes gestures that Access Tech Screen Reader recognizes. If **Handle gestures in Access Tech Screen Reader** is off in **Developer settings**, Android recognizes the gestures, and the navigation gestures of Android can leave the tutorial. The lessons on sliders and actions need **Reading and verbosity** > **Reading controls** > **Change reading control automatically**, which is on by default.
 
 #### Keyboard tutorial {#getting-started-keyboard-tutorial}
 
@@ -139,7 +141,7 @@ The **Search** field at the top of the main settings screen finds settings and c
 
 As you type, the list under the field shows the results in place of the settings screens, and Access Tech Screen Reader says how many it found. The **Search** key of the keyboard closes the keyboard. Clear the field to see the settings screens again.
 
-A result has every word you typed in its title or description, also inside a word. Case and accents are ignored. Each result shows its title and the screens and categories that lead to it, such as **Speech** > **Stopping speech**. Choosing a setting opens its screen with the setting focused. Choosing a command opens it in **Commands**. On return to the main settings screen, focus is on the result you chose.
+A result has every word you typed in its title or description, also inside a word. Case and accents are ignored. Each result shows its title and the screens and categories that lead to it, such as **Speech and audio** > **Speech** > **Stopping speech**. Choosing a setting opens its screen with the setting focused. Choosing a command opens it in **Commands**. On return to the main settings screen, focus is on the result you chose.
 
 **Gestures**, **Keyboard shortcuts**, **Commands**, the list of commands for a gesture and the **Add command** lists of menus have a **Search** field of their own, which works the same way. A result on those screens also says which category of the screen it is in. On **Gestures** and **Keyboard shortcuts**, it finds a gesture or shortcut by its name or by the command assigned to it.
 

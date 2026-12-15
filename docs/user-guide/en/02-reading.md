@@ -10,13 +10,13 @@ Access Tech Screen Reader focus is the item that Access Tech Screen Reader reads
 
 Access Tech Screen Reader focus is separate from input focus, the item that receives typing from a keyboard. Text fields, and some web content, can have input focus while Access Tech Screen Reader focus is elsewhere.
 
-An item can be a button, a line of text, a list row, a picture or anything else an app shows. Apps decide how their screens are divided into items. When an item contains other text, Access Tech Screen Reader reads it all as one item, unless **Navigation** > **Focus text inside items separately** is set to a choice other than **Off**. Buttons without a label inside an item are skipped unless **Navigation** > **Focus unlabeled buttons inside items** is on. See [](#reading-navigation-settings).
+An item can be a button, a line of text, a list row, a picture or anything else an app shows. Apps decide how their screens are divided into items. When an item contains other text, Access Tech Screen Reader reads it all as one item, unless **Navigation and gestures** > **Navigation** > **Focus text inside items separately** is set to a choice other than **Off**. Buttons without a label inside an item are skipped unless **Navigation and gestures** > **Navigation** > **Focus unlabeled buttons inside items** is on. See [](#reading-navigation-settings).
 
 ### Explore by touch {#reading-explore}
 
 Touch the screen and move your finger. Access Tech Screen Reader focuses and reads the item under your finger. When your finger moves over an empty part of the screen, Access Tech Screen Reader plays a sound.
 
-Access Tech Screen Reader waits a short time after you touch the screen, to tell a gesture from a touch, before it focuses the item under your finger. To change this wait, go to **Touch** > **Focus delay**. The default is 0.1 seconds. Touch settings are described in [](#touch).
+Access Tech Screen Reader waits a short time after you touch the screen, to tell a gesture from a touch, before it focuses the item under your finger. To change this wait, go to **Navigation and gestures** > **Touch** > **Focus delay**. The default is 0.1 seconds. Touch settings are described in [](#touch).
 
 - Touching between the icons of the home screen doesn't read the page, such as "Home screen 1 of 2". Swiping still reaches it.
 - A picture-in-picture window, such as a video that plays over the home screen, is one item, named after the app and "picture in picture". The controls in the window are actions of that item. Touch still reaches each control.

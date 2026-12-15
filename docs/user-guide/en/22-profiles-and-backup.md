@@ -30,7 +30,7 @@ BlackBerry mode is used everywhere, as **Use now** uses a profile, so it replace
 
 ### Add a settings profile {#profiles-add}
 
-1. Go to **Settings profiles** > **New settings profile**.
+1. Go to **Automation and profiles** > **Settings profiles** > **New settings profile**.
 2. Enter a name, or leave the field empty to use the suggested name, such as "Profile 2".
 3. Select **OK**.
 
@@ -93,7 +93,7 @@ The screen of a profile also has:
 
 #### Export settings {#profiles-export}
 
-1. Go to **Backup and restore** > **Export settings**.
+1. Go to **System backup and updates** > **Backup and restore** > **Export settings**.
 2. Choose where to save the file. The suggested name is `access-tech-settings.zip`.
 
 Access Tech Screen Reader says "Settings exported. API keys are not included".
@@ -115,7 +115,7 @@ It leaves out:
 
 #### Import settings {#profiles-import}
 
-1. Go to **Backup and restore** > **Import settings**.
+1. Go to **System backup and updates** > **Backup and restore** > **Import settings**.
 2. Choose the settings file.
 
 The settings in the file replace your settings, and Access Tech Screen Reader says "Settings imported". Settings that the file doesn't hold, and the API keys on this phone, stay as they are. The settings profiles in use are applied again over the imported settings.
@@ -169,6 +169,6 @@ After an import, Access Tech Screen Reader lists what it left out, such as unkno
 
 #### Write an item file {#profiles-item-reference}
 
-**Backup and restore** > **Export file format reference** saves a document, `access-tech-file-format.md`, that describes item files, followed by the gestures, commands and settings of this phone, with the value each setting has now. To have an AI chat write items for you, give it this file with a description of the items, save the reply as a file, and import it with **Import from file**.
+**System backup and updates** > **Backup and restore** > **Export file format reference** saves a document, `access-tech-file-format.md`, that describes item files, followed by the gestures, commands and settings of this phone, with the value each setting has now. To have an AI chat write items for you, give it this file with a description of the items, save the reply as a file, and import it with **Import from file**.
 
 The format is described in [](#api-item-files).

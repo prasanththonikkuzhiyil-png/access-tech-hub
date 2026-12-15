@@ -69,7 +69,7 @@ By default, touching the screen stops speech. To keep speech going until touch f
 
 ### Lock touch {#touch-lock}
 
-While touch is locked, touches and gestures on the screen do nothing, and nothing reaches the app. Keys, volume key commands, fingerprint gestures, back tap and shake still work. Commands that touch the screen, such as **Activate with a tap**, **Hold a touch on the focused item**, the swipe on item commands and touches in macros, still reach the app. Touch lock needs Android 13 or later and **Developer settings** > **Handle gestures in Access Tech Screen Reader**.
+While touch is locked, touches and gestures on the screen do nothing, and nothing reaches the app. Keys, volume key commands, fingerprint gestures, back tap and shake still work. Commands that touch the screen, such as **Activate with a tap**, **Hold a touch on the focused item**, the swipe on item commands and touches in macros, still reach the app. Touch lock needs Android 13 or later and **System backup and updates** > **Developer settings** > **Handle gestures in Access Tech Screen Reader**.
 
 To lock or unlock touch, use the **Lock or unlock touch** command. Access Tech Screen Reader says "Touch locked" or "Touch unlocked". Assign the command to a volume key press, a keyboard shortcut or a back tap, so that you can unlock touch without the screen; see [](#buttons) and [](#gestures-back-tap). Pressing both volume keys together always unlocks touch.
 
@@ -192,7 +192,7 @@ When the screen turns off during a touch, Android can keep the lifted fingers as
 
 ### Reset all delay settings {#touch-reset-delays}
 
-**Touch** > **Reset all delay settings** sets these settings back to their defaults, after the **Reset delay settings?** dialog:
+**Navigation and gestures** > **Touch** > **Reset all delay settings** sets these settings back to their defaults, after the **Reset delay settings?** dialog:
 
 - **Touch** > **Single-tap to activate** and **Focus delay**.
 - **Display** > **Turn off animations**.

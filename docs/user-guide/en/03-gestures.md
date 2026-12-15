@@ -10,7 +10,7 @@ A touch that rests on the screen or moves slowly is touch exploration: Access Te
 
 On Android 13 and later, Access Tech Screen Reader recognizes gestures itself. Many gestures in this chapter need this: the rotor, edge gestures, corner gestures, the scrub, pinch and spread, swipe and hold, three-part swipes, two-stroke swipes, tap then swipe, two-finger angle gestures, the one-finger triple-tap and quadruple-tap, the quadruple-tap with three fingers, the two-finger double-tap at the top and bottom of the screen and the four-finger taps on the top or bottom half of the screen. The timing settings on the **Gestures** screen need it too. Gestures with two or more fingers need Android 11 or later.
 
-Recognition by Access Tech Screen Reader is controlled by **Developer settings** > **Handle gestures in Access Tech Screen Reader**, which is on by default. When you turn it off, Android recognizes gestures, and the gestures and settings above are not available. Turn Access Tech Screen Reader off and on again after you change this setting.
+Recognition by Access Tech Screen Reader is controlled by **System backup and updates** > **Developer settings** > **Handle gestures in Access Tech Screen Reader**, which is on by default. When you turn it off, Android recognizes gestures, and the gestures and settings above are not available. Turn Access Tech Screen Reader off and on again after you change this setting.
 
 ### Taps {#gestures-taps}
 
@@ -301,7 +301,7 @@ You can also give a command a gesture from the **Commands** screen; see [](#comm
 
 ### Reset gestures {#gestures-reset}
 
-**Gestures** > **Reset gesture settings** sets every gesture of the gesture layout in use back to its default command, after the **Reset gestures?** dialog. Choose **Reset** to confirm. Gestures in apps, gesture profiles and the other settings on the screen don't change.
+**Navigation and gestures** > **Gestures** > **Reset gesture settings** sets every gesture of the gesture layout in use back to its default command, after the **Reset gestures?** dialog. Choose **Reset** to confirm. Gestures in apps, gesture profiles and the other settings on the screen don't change.
 
 ### Export and import gestures {#gestures-files}
 
@@ -386,7 +386,7 @@ The shortcut is added to the list, where you can rename or delete it. See [](#co
 
 ### Gesture trainer {#gestures-trainer}
 
-**Gestures** > **Gesture trainer** and **Help and feedback** > **Gesture trainer** measure gestures against the limits Access Tech Screen Reader uses with your settings. It needs Android 13 or later, and isn't on watches or TVs.
+**Navigation and gestures** > **Gestures** > **Gesture trainer** and **Help and feedback** > **Gesture trainer** measure gestures against the limits Access Tech Screen Reader uses with your settings. It needs Android 13 or later, and isn't on watches or TVs.
 
 1. Choose a group, such as **One finger**, **Edge menus** or **Back tap**.
 2. Read the description of the gesture, and choose **Start**.

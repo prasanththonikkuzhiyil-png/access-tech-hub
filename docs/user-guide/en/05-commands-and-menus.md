@@ -166,7 +166,7 @@ Some items have options, which follow the item in **Current** and are hidden whi
 
 #### Default items {#commands-menu-defaults}
 
-By default, the Access Tech Screen Reader menu has **Spelling / grammar suggestions**, script items, **Describe image**, **Describe screen**, **Read from focused item**, **Gesture profile**, **Gestures for this app**, **Hide or show screen**, **Pause Access Tech Screen Reader**, **Turn off Access Tech Screen Reader**, **Access Tech Screen Reader settings**, **Send feedback**, **Text-to-speech** and **Split screen**. Items such as **Actions**, **Screen search**, **Navigation**, **Read from top**, **Copy last spoken phrase**, **Voice commands**, **Verbosity**, **Spoken language**, **Inspect focused item** and **Copy item details** are off by default; add them with **Add command**.
+By default, the Access Tech Screen Reader menu has **Spelling / grammar suggestions**, script items, **Describe image**, **Describe screen**, **Read from focused item**, **Gesture profile**, **Gestures for this app**, **Hide or show screen**, **Pause Access Tech Screen Reader**, **Turn off Access Tech Screen Reader**, **Access Tech Screen Reader settings**, **Send feedback**, **Text-to-speech** and **Split screen**. Some items appear only in the items they apply to, such as **Editing** in a text field and **List reading** in a list. Items such as **Actions**, **Screen search**, **Navigation**, **Read from top**, **Copy last spoken phrase**, **Voice commands**, **Verbosity**, **Spoken language**, **Inspect focused item** and **Copy item details** are off by default; add them with **Add command**.
 
 On watches, the Access Tech Screen Reader menu settings are a list of switches in a fixed order. See [](#devices).
 

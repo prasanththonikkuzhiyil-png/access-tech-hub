@@ -88,7 +88,7 @@ On a TV, the remote moves focus:
 - Select activates the focused item. When the focused item can't be activated, select goes to the app.
 - Press and hold select to touch and hold the focused item.
 - On a slider, select starts slider mode, and Access Tech Screen Reader says "Slider mode started". The arrow buttons then change the value. Press select again to end slider mode.
-- With **Developer settings** > **Node tree debugging** on, the search button writes the tree of items on the screen to the system log. See [](#help-developer).
+- With **System backup and updates** > **Developer settings** > **Node tree debugging** on, the search button writes the tree of items on the screen to the system log. See [](#help-developer).
 
 Access Tech Screen Reader doesn't handle the arrow and select buttons while the on-screen keyboard is shown. For physical keyboards, see [](#keyboards).
 

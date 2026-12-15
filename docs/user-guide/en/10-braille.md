@@ -91,7 +91,7 @@ When you swipe to another control before the braille keyboard opens, Access Tech
 1. Go to **Braille** > **Braille keyboard** > **Gestures**.
 2. Choose a group: **Basic controls**, **Cursor movement**, **Text selection and editing** or **Proofreading**.
 3. Choose an action, then choose **Change gesture**, **Reset to default** or **Remove gesture**.
-4. For **Change gesture**, the braille keyboard opens. Perform the new gesture, then perform it again to confirm. To cancel, swipe down with two fingers.
+4. For **Change gesture**, a dialog first explains that the braille keyboard opens. Its **See available gestures** link opens this section of the guide. Then the braille keyboard opens. Perform the new gesture, then perform it again to confirm. To cancel, swipe down with two fingers.
 5. A dialog offers the mirrored gesture for the action too. Choose **Use mirrored gesture** or **Skip**.
 
 If the gesture runs another action, Access Tech Screen Reader announces the action; perform the gesture again to replace it. **Reset all gestures** gives every action its default gesture back.
@@ -181,7 +181,7 @@ Any other gesture closes the search. The names are the Unicode CLDR names in the
 2. Speak.
 3. Hold dot 4 and swipe right again. A second chime plays, and Access Tech Screen Reader types the text at the cursor, after the braille typed so far.
 
-The braille keyboard stays open. Dictation uses the settings in **Typing** > **Dictation**; see [](#typing-dictate). To change the gesture, go to **Braille** > **Braille keyboard** > **Gestures** > **Basic controls** > **Dictate**.
+The braille keyboard stays open. Dictation uses the settings in **Keyboards and hardware keys** > **Typing** > **Dictation**; see [](#typing-dictate). To change the gesture, go to **Braille** > **Braille keyboard** > **Gestures** > **Basic controls** > **Dictate**.
 
 #### Autocomplete suggestions {#braille-keyboard-suggestions}
 
@@ -197,9 +197,9 @@ The next and previous gestures read the suggestion. At the first or last suggest
 
 With **Braille** > **Braille keyboard** > **Word suggestions** on, the same gestures go through word suggestions where the app shows no autocomplete suggestions: corrections and longer words for the word you type, such as "keyboard" for "keyb", from the word lists of the Access Tech Screen Reader keyboard. **Choose autocomplete suggestion** types the braille typed so far into the field, puts the word suggestion that you moved to, or the first one, in place of the word, followed by a space, and reads it. Where the app shows autocomplete suggestions, the gestures go through those. **Word suggestions** is off by default.
 
-With **Braille** > **Braille keyboard** > **Next word suggestions** also on, after a word and a space, or at the start of a sentence, the gestures go through the words most likely to come next, such as "you" after "thank", and **Choose autocomplete suggestion** types the word with a space after it. It needs the context model of the language, which comes with the downloaded dictionary: set **Typing** > **Spelling** > **Spell checker** to **Downloaded dictionary** and choose **Download dictionary**. **Next word suggestions** is off by default.
+With **Braille** > **Braille keyboard** > **Next word suggestions** also on, after a word and a space, or at the start of a sentence, the gestures go through the words most likely to come next, such as "you" after "thank", and **Choose autocomplete suggestion** types the word with a space after it. It needs the context model of the language, which comes with the English and Arabic dictionaries: set **Keyboards and hardware keys** > **Typing** > **Spelling** > **Spell checker** to **Downloaded dictionary** and choose **Download dictionary**. **Next word suggestions** is off by default.
 
-Word suggestions use the word list of the braille typing language, or the **Word list language** where it is the same language, such as English (UK) with Unified English Braille. Braille typing languages without a word list have no word suggestions. The spell checker settings in **Typing** > **Spelling** apply. Word suggestions aren't used in password, email address, web address and number fields, nor in fields marked for no suggestions. See [](#keyboards-word-suggestions).
+Word suggestions use the word list of the braille typing language, or the **Word list language** where it is the same language, such as English (UK) with Unified English Braille. Braille typing languages without a word list have no word suggestions. The spell checker settings in **Keyboards and hardware keys** > **Typing** > **Spelling** apply. Word suggestions aren't used in password, email address, web address and number fields, nor in fields marked for no suggestions. See [](#keyboards-word-suggestions).
 
 When the number of suggestions changes while you type, Access Tech Screen Reader announces it, such as "3 autocomplete suggestions". To turn this off, turn off **Braille** > **Braille keyboard** > **Announce autocomplete suggestions**. It's on by default.
 
