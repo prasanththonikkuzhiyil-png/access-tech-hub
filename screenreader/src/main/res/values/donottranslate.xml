@@ -4703,7 +4703,6 @@
 
     <!-- LINT.IfChange(onboarding_update) -->
     <string name="pref_update_talkback91_shown_key" translatable="false">pref_update_talkback91_shown_key</string>
-    <string name="pref_update_multi_finger_gestures_shown_key" translatable="false">pref_update_multi_finger_gestures_shown_key</string>
     <string name="pref_update_welcome_12_2_shown_key" translatable="false">pref_update_welcome_12_2_shown_key</string>
     <string name="pref_update_welcome_13_0_shown_key" translatable="false">pref_update_welcome_13_0_shown_key</string>
     <string name="pref_update_welcome_13_1_shown_key" translatable="false">pref_update_welcome_13_1_shown_key</string>

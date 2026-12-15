@@ -116,16 +116,6 @@ public final class TutorialGestureUses {
 
   private static final ImmutableMap<Integer, ImmutableList<GestureUse>> USES =
       ImmutableMap.<Integer, ImmutableList<GestureUse>>builder()
-          // New gestures in onboarding.
-          .put(R.string.new_shortcut_gesture_pause_or_play_media_text, ImmutableList.of(MEDIA))
-          .put(R.string.new_shortcut_gesture_stop_speech_text, ImmutableList.of(PAUSE_SPEECH))
-          .put(R.string.new_shortcut_gesture_copy_text_text, ImmutableList.of(COPY))
-          .put(R.string.new_shortcut_gesture_paste_text_text, ImmutableList.of(PASTE))
-          .put(R.string.new_shortcut_gesture_cut_text_text, ImmutableList.of(CUT))
-          .put(R.string.new_shortcut_gesture_selection_mode_text, ImmutableList.of(SELECTION_MODE))
-          .put(
-              R.string.new_shortcut_gesture_reading_menu_text,
-              ImmutableList.of(PREVIOUS_CONTROL_3F, NEXT_CONTROL_3F))
           // Touch tutorial.
           .put(R.string.welcome_to_sandfly_text, ImmutableList.of(NEXT, PREVIOUS))
           .put(R.string.scrolling_text_completed, ImmutableList.of(NEXT))
@@ -200,18 +190,9 @@ public final class TutorialGestureUses {
           .put(R.string.wear_training_open_sandfly_menu_text, ImmutableList.of(MENU_PRE_R))
           .buildOrThrow();
 
-  /** The action that each onboarding announcement says its gesture did. */
+  /** The action that each onboarding announcement says its gesture did. None are left. */
   private static final ImmutableMap<Integer, Integer> ANNOUNCEMENT_ACTIONS =
-      ImmutableMap.<Integer, Integer>builder()
-          .put(R.string.new_shortcut_gesture_pause_media_announcement, MEDIA.actionKey)
-          .put(R.string.new_shortcut_gesture_stop_speech_announcement, PAUSE_SPEECH.actionKey)
-          .put(R.string.new_shortcut_gesture_copy_text_announcement, COPY.actionKey)
-          .put(R.string.new_shortcut_gesture_paste_text_announcement, PASTE.actionKey)
-          .put(R.string.new_shortcut_gesture_cut_text_announcement, CUT.actionKey)
-          .put(
-              R.string.new_shortcut_gesture_selection_mode_on_announcement,
-              SELECTION_MODE.actionKey)
-          .buildOrThrow();
+      ImmutableMap.<Integer, Integer>builder().buildOrThrow();
 
   private TutorialGestureUses() {}
 

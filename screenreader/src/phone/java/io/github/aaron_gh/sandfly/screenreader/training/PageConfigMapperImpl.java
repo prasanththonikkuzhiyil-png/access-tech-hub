@@ -31,8 +31,6 @@ public final class PageConfigMapperImpl implements PageConfigMapper {
   @Nullable
   public PageConfig getPage(PageId pageId, Context context, int vendorPageIndex) {
     switch (pageId) {
-      case PAGE_ID_WELCOME_TO_UPDATED_SANDFLY_FOR_MULTIFINGER_GESTURES:
-        return OnboardingConfigs.welcomeToUpdatedSandFlyForMultiFingerGestures.build();
       case PAGE_ID_WELCOME_TO_SANDFLY:
       case PAGE_ID_EXPLORE_BY_TOUCH:
       case PAGE_ID_SCROLLING:

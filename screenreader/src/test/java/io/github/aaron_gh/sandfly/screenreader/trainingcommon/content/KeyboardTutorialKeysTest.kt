@@ -18,6 +18,7 @@ package io.github.aaron_gh.sandfly.screenreader.trainingcommon.content
 
 import android.content.Context
 import io.github.aaron_gh.sandfly.screenreader.R
+import io.github.aaron_gh.sandfly.screenreader.keyboard.NewKeyComboModel
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingIpcClient.ServiceData
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -92,15 +93,24 @@ class KeyboardTutorialKeysTest {
     val next = R.string.keycombo_shortcut_navigate_next_default
     data.shortcuts.putKeyCombo(
         key(next), context.getString(R.string.keycombo_unassigned), false, true)
-    val path =
-        context.getString(
-            R.string.template_settings_path,
-            context.getString(R.string.sandfly_preferences_title),
-            context.getString(R.string.title_pref_manage_keyboard_shortcuts))
+    val path = KeyboardTutorialKeys.keyboardShortcutsPath(context)
+    assertEquals(
+        "Access Tech Screen Reader settings > Keyboards and hardware keys > Keyboard shortcuts",
+        path)
     assertEquals(
         context.getString(R.string.template_action_and_gesture, title(next), path),
         KeyboardTutorialKeys.linesIfChanged(
             context, R.string.keyboard_tutorial_welcome_to_sandfly_page_text, data))
+  }
+
+  @Test
+  fun everyNamedShortcutIsAShortcutOfTheDefaultKeymap() {
+    // A shortcut the keymap does not have is never sent to the tutorial, so a page naming it would
+    // always be replaced by lines that say it has no keys.
+    val model = NewKeyComboModel(context)
+    val missing =
+        KeyboardTutorialKeys.keys().map { key(it) }.filter { !model.keyComboMap.containsKey(it) }
+    assertEquals(emptyList<String>(), missing)
   }
 
   @Test

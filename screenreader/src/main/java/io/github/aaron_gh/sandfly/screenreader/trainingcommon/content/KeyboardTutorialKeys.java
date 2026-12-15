@@ -89,7 +89,7 @@ final class KeyboardTutorialKeys {
           .put(
               R.string.keyboard_tutorial_browse_mode_page_text,
               ImmutableList.of(
-                  R.string.keycombo_shortcut_other_toggle_browse_mode,
+                  R.string.keycombo_shortcut_other_toggle_browse_mode_extra,
                   R.string.keycombo_shortcut_navigate_next_aria_landmark,
                   R.string.keycombo_shortcut_navigate_next_control,
                   R.string.keycombo_shortcut_navigate_next_button,
@@ -178,11 +178,7 @@ final class KeyboardTutorialKeys {
       }
       @Nullable String keysText = shortcuts.getKeyComboText(key);
       if (keysText == null || keysText.equals(context.getString(R.string.keycombo_unassigned))) {
-        keysText =
-            context.getString(
-                R.string.template_settings_path,
-                context.getString(R.string.sandfly_preferences_title),
-                context.getString(R.string.title_pref_manage_keyboard_shortcuts));
+        keysText = keyboardShortcutsPath(context);
       }
       if (lines.length() > 0) {
         lines.append('\n');
@@ -191,6 +187,20 @@ final class KeyboardTutorialKeys {
           context.getString(R.string.template_action_and_gesture, title, keysText));
     }
     return lines.toString();
+  }
+
+  /** The path to the keyboard shortcuts, "Access Tech Screen Reader settings > Keyboards and hardware keys > Keyboard shortcuts". */
+  @VisibleForTesting
+  static String keyboardShortcutsPath(Context context) {
+    String inCategory =
+        context.getString(
+            R.string.template_settings_path,
+            context.getString(R.string.sandfly_preferences_title),
+            context.getString(R.string.title_pref_category_keyboards_and_hardware_keys));
+    return context.getString(
+        R.string.template_settings_path,
+        inCategory,
+        context.getString(R.string.title_pref_manage_keyboard_shortcuts));
   }
 
   /** The texts that name keyboard shortcuts. */

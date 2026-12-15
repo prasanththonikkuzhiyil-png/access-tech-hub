@@ -17,11 +17,8 @@
 package io.github.aaron_gh.sandfly.screenreader.training;
 
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingConfig.TrainingId.TRAINING_ID_FIRST_RUN_AFTER_UPDATED_ON_BOARDING_SANDFLY;
-import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingConfig.TrainingId.TRAINING_ID_ON_BOARDING_FOR_MULTIFINGER_GESTURES;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingConfig.TrainingId.TRAINING_ID_ON_BOARDING_SANDFLY;
 
-import android.app.NotificationManager;
-import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -30,15 +27,11 @@ import androidx.annotation.StringRes;
 import androidx.annotation.VisibleForTesting;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingActivity;
-import io.github.aaron_gh.sandfly.screenreader.utils.NotificationUtils;
-import io.github.aaron_gh.sandfly.utils.FeatureSupport;
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
 
 /** Starts a {@link TrainingActivity} to show onboarding. */
 public class OnboardingInitiator {
-
-  static final int NEW_GESTURE_NOTIFICATION_ID = 1;
 
   // LINT.IfChange(onboarding_update)
   @StringRes @VisibleForTesting
@@ -78,10 +71,6 @@ public class OnboardingInitiator {
     if (!hasOnboardingForNewFeaturesBeenShown(prefs, context)) {
       markOnboardingForNewFeaturesAsShown(prefs, context);
     }
-    if (FeatureSupport.isMultiFingerGestureSupported()
-        && !hasOnboardingForMultiFingerGestureSupportBeenShown(prefs, context)) {
-      markOnboardingForMultiFingerGesturesAsShown(prefs, context);
-    }
   }
 
   /** Checks if onboarding has been shown. */
@@ -118,56 +107,11 @@ public class OnboardingInitiator {
     SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(context);
 
     if (hasOnboardingForNewFeaturesBeenShown(prefs, context)) {
-      if (!hasOnboardingForMultiFingerGestureSupportBeenShown(prefs, context)
-          && FeatureSupport.isMultiFingerGestureSupported()) {
-        // Shows a notification to notify that new gestures are supported in TalkBack.
-        // Builds an intent to run TrainingActivity when the notification is clicked.
-        ((NotificationManager) context.getSystemService(Context.NOTIFICATION_SERVICE))
-            .notify(
-                NEW_GESTURE_NOTIFICATION_ID,
-                NotificationUtils.createNotification(
-                    context,
-                    context.getString(R.string.new_gesture_notification_title),
-                    context.getString(R.string.new_gesture_notification_title),
-                    context.getString(R.string.new_gesture_notification_content),
-                    PendingIntent.getActivity(
-                        context,
-                        0,
-                        TrainingActivity.createTrainingIntent(
-                            context,
-                            TRAINING_ID_ON_BOARDING_FOR_MULTIFINGER_GESTURES,
-                            /* showExitBanner= */ true),
-                        PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE),
-                    /* autoCancel= */ true));
-        markOnboardingForMultiFingerGesturesAsShown(prefs, context);
-      }
-    } else {
-      if (FeatureSupport.isMultiFingerGestureSupported()) {
-        // Device is Android R, so it's unnecessary to show an onboarding for R.
-        markOnboardingForMultiFingerGesturesAsShown(prefs, context);
-      }
-      context.startActivity(createOnboardingIntent(context, /* showExitBanner= */ true));
-      markOnboardingForNewFeaturesAsShown(prefs, context);
-      return true;
+      return false;
     }
-    return false;
-  }
-
-  private static boolean hasOnboardingForMultiFingerGestureSupportBeenShown(
-      SharedPreferences prefs, Context context) {
-    return prefs.getBoolean(
-        context.getString(R.string.pref_update_multi_finger_gestures_shown_key),
-        /* defValue= */ false);
-  }
-
-  private static void markOnboardingForMultiFingerGesturesAsShown(
-      SharedPreferences prefs, Context context) {
-    prefs
-        .edit()
-        .putBoolean(
-            context.getString(R.string.pref_update_multi_finger_gestures_shown_key),
-            /* value= */ true)
-        .apply();
+    context.startActivity(createOnboardingIntent(context, /* showExitBanner= */ true));
+    markOnboardingForNewFeaturesAsShown(prefs, context);
+    return true;
   }
 
   /** Returns an intent to start onboarding for settings. */

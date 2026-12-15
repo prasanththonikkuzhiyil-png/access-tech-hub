@@ -38,7 +38,6 @@ import static io.github.aaron_gh.sandfly.screenreader.ipc.IpcService.MSG_TRAININ
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_FINISHED;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingActivity.SandFlyEnabledReceiver.SANDFLY_ENABLED_INTENT_FILTER;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingConfig.TrainingId.TRAINING_ID_FIRST_RUN_AFTER_UPDATED_ON_BOARDING_SANDFLY;
-import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingConfig.TrainingId.TRAINING_ID_ON_BOARDING_FOR_MULTIFINGER_GESTURES;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingConfig.TrainingId.TRAINING_ID_ON_BOARDING_SANDFLY;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingMetricStore.Type.ONBOARDING;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingMetricStore.Type.TUTORIAL;
@@ -823,8 +822,7 @@ public class TrainingActivity extends FragmentActivity
       return false;
     }
     return trainingId == TRAINING_ID_ON_BOARDING_SANDFLY
-        || trainingId == TRAINING_ID_FIRST_RUN_AFTER_UPDATED_ON_BOARDING_SANDFLY
-        || trainingId == TRAINING_ID_ON_BOARDING_FOR_MULTIFINGER_GESTURES;
+        || trainingId == TRAINING_ID_FIRST_RUN_AFTER_UPDATED_ON_BOARDING_SANDFLY;
   }
 
   /** Creates new navigation buttons. */

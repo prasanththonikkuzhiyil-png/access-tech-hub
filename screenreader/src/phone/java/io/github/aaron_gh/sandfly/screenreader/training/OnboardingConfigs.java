@@ -16,7 +16,6 @@
 
 package io.github.aaron_gh.sandfly.screenreader.training;
 
-import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.NavigationButtonBar.BUTTON_TYPE_EXIT;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.NavigationButtonBar.DEFAULT_BUTTONS;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.LinkInfo.NAVIGATION_SETTINGS;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.LinkInfo.BRAILLE_DISPLAY;
@@ -45,7 +44,6 @@ import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_SANDFLY_OTHER;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_UPDATE_WELCOME;
 
-import android.accessibilityservice.AccessibilityService;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageAndContentPredicate;
@@ -60,48 +58,6 @@ final class OnboardingConfigs {
 
   ////////////////////////////////////////////////////////////////////////////////////////////////
   // Pages
-  static final PageConfig.Builder welcomeToUpdatedSandFlyForMultiFingerGestures =
-      PageConfig.builder(
-              PageId.PAGE_ID_WELCOME_TO_UPDATED_SANDFLY_FOR_MULTIFINGER_GESTURES,
-              R.string.welcome_to_updated_sandfly_title)
-          .addText(R.string.welcome_to_android11_text)
-          .addNote(R.string.new_shortcut_gesture_note, PageAndContentPredicate.GESTURE_CHANGED)
-          .addTextWithIcon(
-              R.string.new_shortcut_gesture_pause_or_play_media_text,
-              R.string.new_shortcut_gesture_pause_or_play_media_subtext,
-              R.drawable.ic_gesture_2fingerdoubletap)
-          .captureGesture(
-              AccessibilityService.GESTURE_2_FINGER_DOUBLE_TAP,
-              R.string.new_shortcut_gesture_pause_media_announcement)
-          .addTextWithIcon(
-              R.string.new_shortcut_gesture_stop_speech_text, R.drawable.ic_gesture_2fingertap)
-          .captureGesture(
-              AccessibilityService.GESTURE_2_FINGER_SINGLE_TAP,
-              R.string.new_shortcut_gesture_stop_speech_announcement)
-          .addTextWithIcon(
-              R.string.new_shortcut_gesture_reading_menu_text, R.drawable.ic_gesture_3fingerright)
-          .addTextWithIcon(
-              R.string.new_shortcut_gesture_copy_text_text, R.drawable.ic_gesture_3fingerdoubletap)
-          .captureGesture(
-              AccessibilityService.GESTURE_3_FINGER_DOUBLE_TAP,
-              R.string.new_shortcut_gesture_copy_text_announcement)
-          .addTextWithIcon(
-              R.string.new_shortcut_gesture_paste_text_text, R.drawable.ic_gesture_3fingertripletap)
-          .captureGesture(
-              AccessibilityService.GESTURE_3_FINGER_TRIPLE_TAP,
-              R.string.new_shortcut_gesture_paste_text_announcement)
-          .addTextWithIcon(
-              R.string.new_shortcut_gesture_cut_text_text,
-              R.drawable.ic_gesture_3fingerdoubletaphold)
-          .captureGesture(
-              AccessibilityService.GESTURE_3_FINGER_DOUBLE_TAP_AND_HOLD,
-              R.string.new_shortcut_gesture_cut_text_announcement)
-          .addTextWithIcon(
-              R.string.new_shortcut_gesture_selection_mode_text,
-              R.drawable.ic_gesture_2fingerdoubletaphold)
-          .captureGesture(
-              AccessibilityService.GESTURE_2_FINGER_DOUBLE_TAP_AND_HOLD,
-              R.string.new_shortcut_gesture_selection_mode_on_announcement);
   // The update notes of this build: one page, with a heading for each change. Each release rewrites
   // this page, and the New features row in Help and feedback opens it. It keeps the id of the page
   // the row opened before. The 0.8.0 pages below are no longer part of the flow, but
@@ -252,12 +208,6 @@ final class OnboardingConfigs {
   static TrainingConfig getSandFlyOnBoardingForUpdated() {
     return constructOnBoardingConfigBuilder().build();
   }
-
-  static final TrainingConfig ON_BOARDING_FOR_MULTIFINGER_GESTURES =
-      TrainingConfig.builder(R.string.welcome_to_updated_sandfly_title)
-          .setPages(ImmutableList.of(welcomeToUpdatedSandFlyForMultiFingerGestures))
-          .setButtons(ImmutableList.of(BUTTON_TYPE_EXIT))
-          .build();
 
   private static TrainingConfig.Builder constructOnBoardingConfigBuilder() {
     return TrainingConfig.builder(R.string.new_feature_in_sandfly_title)

@@ -37,8 +37,6 @@ public final class TrainingConfigMapperImpl implements TrainingConfigMapper {
       case TRAINING_ID_ON_BOARDING_SANDFLY -> getSandFlyOnBoardingForSettings();
       case TRAINING_ID_FIRST_RUN_AFTER_UPDATED_ON_BOARDING_SANDFLY ->
           getSandFlyOnBoardingForUpdated();
-      case TRAINING_ID_ON_BOARDING_FOR_MULTIFINGER_GESTURES ->
-          OnboardingConfigs.ON_BOARDING_FOR_MULTIFINGER_GESTURES;
       case TRAINING_ID_FIRST_RUN_TUTORIAL -> TutorialConfigUtils.getFirstRunTutorial(context);
       case TRAINING_ID_FIRST_RUN_KEYBOARD_TUTORIAL ->
           TutorialConfigUtils.getFirstRunKeyboardTutorial(context);

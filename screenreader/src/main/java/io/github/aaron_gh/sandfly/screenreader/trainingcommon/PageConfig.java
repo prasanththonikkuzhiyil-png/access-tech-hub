@@ -226,7 +226,6 @@ public abstract class PageConfig {
     PAGE_ID_UNKNOWN,
     PAGE_ID_FINISHED,
     // For multi-finger gestures.
-    PAGE_ID_WELCOME_TO_UPDATED_SANDFLY_FOR_MULTIFINGER_GESTURES,
     // For TalkBack tutorial.
     PAGE_ID_WELCOME_TO_SANDFLY,
     PAGE_ID_EXPLORE_BY_TOUCH,
