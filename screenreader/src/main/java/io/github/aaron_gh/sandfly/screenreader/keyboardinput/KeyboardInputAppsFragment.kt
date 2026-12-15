@@ -20,7 +20,6 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.content.pm.PackageManager
 import android.os.Bundle
-import androidx.preference.CheckBoxPreference
 import androidx.preference.Preference
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.directtouch.AppEntry
@@ -28,6 +27,7 @@ import io.github.aaron_gh.sandfly.screenreader.directtouch.DirectTouchApps
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import java.util.concurrent.Executors
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
 
 /** The apps that ask to take keys from SandFly, with a check box each, for Keyboard input to apps. */
 class KeyboardInputAppsFragment : SandFlyBaseFragment() {
@@ -83,7 +83,7 @@ class KeyboardInputAppsFragment : SandFlyBaseFragment() {
     }
 
   private fun appPreference(context: Context, entry: AppEntry) =
-    CheckBoxPreference(context).apply {
+    AccessibilitySuiteSwitchPreference(context).apply {
       key = entry.packageName
       isPersistent = false
       layoutResource = R.layout.listitem_2texts

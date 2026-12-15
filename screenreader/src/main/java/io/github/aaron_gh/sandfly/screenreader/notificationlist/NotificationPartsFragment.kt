@@ -21,7 +21,6 @@ import android.content.SharedPreferences
 import android.os.Bundle
 import android.view.View
 import android.view.accessibility.AccessibilityNodeInfo
-import androidx.preference.CheckBoxPreference
 import androidx.preference.PreferenceViewHolder
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
@@ -29,6 +28,7 @@ import io.github.aaron_gh.sandfly.screenreader.preference.base.announce
 import io.github.aaron_gh.sandfly.screenreader.preference.base.positionText
 import io.github.aaron_gh.sandfly.screenreader.preference.base.setMoveActions
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
 
 /**
  * Chooses which parts of a notification Backtalk's notification list speaks, and their order. Each
@@ -94,7 +94,7 @@ class NotificationPartsFragment : SandFlyBaseFragment() {
   }
 
   private inner class PartPreference(context: Context, private val part: NotificationPart) :
-    CheckBoxPreference(context) {
+    AccessibilitySuiteSwitchPreference(context) {
     init {
       key = part.name
       isPersistent = false

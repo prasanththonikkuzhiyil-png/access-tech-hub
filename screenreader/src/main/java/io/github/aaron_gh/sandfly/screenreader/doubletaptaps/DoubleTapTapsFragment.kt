@@ -19,13 +19,13 @@ package io.github.aaron_gh.sandfly.screenreader.doubletaptaps
 import android.content.Context
 import android.content.SharedPreferences
 import android.os.Bundle
-import androidx.preference.CheckBoxPreference
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.directtouch.AppEntry
 import io.github.aaron_gh.sandfly.screenreader.directtouch.DirectTouchApps
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import java.util.concurrent.Executors
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
 
 /** The apps, home screen apps included, with a check box each, for Double tap taps the screen. */
 class DoubleTapTapsFragment : SandFlyBaseFragment() {
@@ -62,7 +62,7 @@ class DoubleTapTapsFragment : SandFlyBaseFragment() {
   }
 
   private fun appPreference(context: Context, entry: AppEntry) =
-    CheckBoxPreference(context).apply {
+    AccessibilitySuiteSwitchPreference(context).apply {
       key = entry.packageName
       isPersistent = false
       layoutResource = R.layout.listitem_2texts

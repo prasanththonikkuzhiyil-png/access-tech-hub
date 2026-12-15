@@ -29,7 +29,6 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.view.ViewCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
 import androidx.core.view.accessibility.AccessibilityViewCommand
-import androidx.preference.CheckBoxPreference
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceViewHolder
@@ -38,6 +37,7 @@ import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragme
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import java.io.InputStream
 import java.util.concurrent.Executors
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
 
 /**
  * Settings for direct touch: the master switch, what Backtalk reports when it changes, the apps
@@ -127,7 +127,7 @@ class DirectTouchFragment : SandFlyBaseFragment() {
     summary: Int?,
     checked: Boolean,
   ) =
-    CheckBoxPreference(context).apply {
+    AccessibilitySuiteSwitchPreference(context).apply {
       this.key = key
       isPersistent = false
       layoutResource = R.layout.listitem_2texts
@@ -237,7 +237,7 @@ class DirectTouchFragment : SandFlyBaseFragment() {
   }
 
   private inner class AppPreference(context: Context, private val entry: AppEntry) :
-    CheckBoxPreference(context) {
+    AccessibilitySuiteSwitchPreference(context) {
     init {
       key = entry.packageName
       isPersistent = false

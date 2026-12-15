@@ -45,7 +45,6 @@ import androidx.appcompat.app.AlertDialog
 import androidx.core.view.ViewCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
 import androidx.fragment.app.Fragment
-import androidx.preference.CheckBoxPreference
 import androidx.preference.SwitchPreferenceCompat
 import androidx.preference.TwoStatePreference
 import androidx.preference.Preference
@@ -63,6 +62,7 @@ import io.github.aaron_gh.sandfly.utils.widget.KeyboardSafeEditText
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import java.util.Date
 import java.util.concurrent.Executors
+import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
 
 /**
  * A notification settings screen built in code, which builds itself again each time it shows, so
@@ -74,7 +74,7 @@ private val PLAIN_ROWS: Set<Class<*>> =
     Preference::class.java,
     ActionRow::class.java,
     SwitchPreferenceCompat::class.java,
-    CheckBoxPreference::class.java,
+    AccessibilitySuiteSwitchPreference::class.java,
     PreferenceCategory::class.java,
   )
 
