@@ -148,6 +148,13 @@
         android:protectionLevel="signature" />
     <uses-permission android:name="${applicationId}.permission.BIND_BRAILLE_DISPLAY" />
 
+    <!-- Guards the provider of the user's custom labels. Only this app, signed with this key, reads
+         or changes them: the labels say what a user cared enough about to name. -->
+    <permission
+        android:name="${applicationId}.permission.LABELS"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="${applicationId}.permission.LABELS" />
+
     <!-- Declared by an app that chooses where it gets direct touch while it runs. Direct touch is
          turned on for it the first time SandFly sees it, and the user can turn it off. See
          docs/direct-touch-api.md. Named after the app ID, as SPEAK is. -->
@@ -676,6 +683,8 @@
             android:name="io.github.aaron_gh.sandfly.screenreader.labeling.LabelProvider"
             android:authorities="${applicationId}.providers.LabelProvider"
             android:exported="true"
+            android:readPermission="${applicationId}.permission.LABELS"
+            android:writePermission="${applicationId}.permission.LABELS"
             android:directBootAware="true" />
 
         <provider
