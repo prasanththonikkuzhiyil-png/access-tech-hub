@@ -84,8 +84,8 @@ import org.json.JSONObject
 object SettingsBackup {
   private const val FORMAT = "sandfly-settings"
   private const val VERSION = 1
-  private const val FILE_NAME = "sandfly-settings.zip"
-  private const val REFERENCE_FILE_NAME = "sandfly-file-format.md"
+  private const val FILE_NAME = "access-tech-settings.zip"
+  private const val REFERENCE_FILE_NAME = "access-tech-file-format.md"
   private const val MAX_BYTES = 5 * 1024 * 1024
   private const val PREFS_SUFFIX = ".xml"
 

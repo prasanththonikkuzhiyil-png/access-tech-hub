@@ -94,7 +94,7 @@ The screen of a profile also has:
 #### Export settings {#profiles-export}
 
 1. Go to **Backup and restore** > **Export settings**.
-2. Choose where to save the file. The suggested name is `sandfly-settings.zip`.
+2. Choose where to save the file. The suggested name is `access-tech-settings.zip`.
 
 Access Tech Screen Reader says "Settings exported. API keys are not included".
 
@@ -169,6 +169,6 @@ After an import, Access Tech Screen Reader lists what it left out, such as unkno
 
 #### Write an item file {#profiles-item-reference}
 
-**Backup and restore** > **Export file format reference** saves a document, `sandfly-file-format.md`, that describes item files, followed by the gestures, commands and settings of this phone, with the value each setting has now. To have an AI chat write items for you, give it this file with a description of the items, save the reply as a file, and import it with **Import from file**.
+**Backup and restore** > **Export file format reference** saves a document, `access-tech-file-format.md`, that describes item files, followed by the gestures, commands and settings of this phone, with the value each setting has now. To have an AI chat write items for you, give it this file with a description of the items, save the reply as a file, and import it with **Import from file**.
 
 The format is described in [](#api-item-files).
