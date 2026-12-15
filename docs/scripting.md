@@ -19,7 +19,7 @@ Scripts run on phones and tablets. Watches and TVs don't run scripts.
 ### What a script can't do
 
 *   Use anything its manifest doesn't ask for. The user sees the [permissions](#permissions) before installing, and can turn each one off.
-*   Change Access Tech Screen Reader screens, such as Access Tech Screen Reader settings. See [Access Tech Screen Reader screens](#sandfly-screens).
+*   Change Access Tech Screen Reader screens, such as Access Tech Screen Reader settings. See [Access Tech Screen Reader screens](#access-tech-screen-reader-screens).
 *   Read or write files, other than reading the files in its own package and, with the `files` permission, text files in [shared storage](#shared-storage). It has no `io`, `os.execute`, `debug` or `package`.
 *   Call Android or Java, unless it has the [`java` permission](#java).
 *   Run for long: each call into a script has 2 seconds. See [Limits](#limits).
@@ -323,7 +323,7 @@ Access Tech Screen Reader looks for the item inside the item the Actions menu is
 } }
 ```
 
-*Version 8.* A step can also be `{ command = id }`, which runs an Access Tech Screen Reader command, such as `'QUICK_SETTINGS'` or `'BACK'`, as [`sf.commands.run`](#run-sandfly-commands) does, with the permissions that command needs. The step after a command waits up to 3 seconds for its item, as the command can open a window, such as Quick Settings. An action with a command that `sf.commands.run` can't run, a macro, or the Actions menu does nothing, and the log gets a warning.
+*Version 8.* A step can also be `{ command = id }`, which runs an Access Tech Screen Reader command, such as `'QUICK_SETTINGS'` or `'BACK'`, as [`sf.commands.run`](#run-access-tech-screen-reader-commands) does, with the permissions that command needs. The step after a command waits up to 3 seconds for its item, as the command can open a window, such as Quick Settings. An action with a command that `sf.commands.run` can't run, a macro, or the Actions menu does nothing, and the log gets a warning.
 
 ```lua
 { title = 'Hotspot', steps = {
@@ -811,7 +811,7 @@ sf.message('Keys go to the game')
 *   `values` is a record of texts the steps use as `{name}`, such as `{ text = item.text }`: up to 200 names of letters, digits, `.`, `-` and `_`, up to 64 characters each, with values up to 10,000 characters. The macro also has the values that macros of the script kept with **Set value**, **Fetch link**, **Translate text** and **Ask AI**.
 *   It raises an error on Access Tech Screen Reader screens, for a file that holds no macro, and for a macro that runs **Turn all scripts on or off** or **Turn Access Tech Screen Reader keyboard input on or off**.
 
-The script needs the permissions of the steps: `screen` for steps and tests that read the screen or use `{item}`; `screen` and `actions` for steps that press, hold, focus or act on items; `actions` to tap a position, type text or press keys; `speech` to speak; `input` to run commands, with the permissions those commands need as for [`sf.commands.run`](#run-sandfly-commands); `system` to open apps, links, settings pages and the share sheet, set the volume, ringer mode or device controls, press media keys, set timers and alarms, call, message and open the camera; `clipboard` to copy text or use `{clipboard}`; `dialogs` to show a message; `network` to fetch a link or translate text; and `network` and `system` to ask AI.
+The script needs the permissions of the steps: `screen` for steps and tests that read the screen or use `{item}`; `screen` and `actions` for steps that press, hold, focus or act on items; `actions` to tap a position, type text or press keys; `speech` to speak; `input` to run commands, with the permissions those commands need as for [`sf.commands.run`](#run-access-tech-screen-reader-commands); `system` to open apps, links, settings pages and the share sheet, set the volume, ringer mode or device controls, press media keys, set timers and alarms, call, message and open the camera; `clipboard` to copy text or use `{clipboard}`; `dialogs` to show a message; `network` to fetch a link or translate text; and `network` and `system` to ask AI.
 
 **`sf.macros.stop()`** stops a macro this script started.
 
@@ -889,7 +889,7 @@ settings = {
 | `default` | The value before the user changes it. If left out: `false` for a switch, the first option for a list, `''` for text, 0 for a number, `''` (no command) for a command setting. |
 | `options` | For a list, required: values, or `{ value, label }` records. For a command setting, the script's own choices, in the same form. |
 
-*Version 7.* A command setting lets the user choose an Access Tech Screen Reader command in the list used to assign a command to a gesture or a volume key press, with its categories and its search. The list has the setting's own `options` first, then **Unassigned**, then the commands of [`sf.commands.list()`](#run-sandfly-commands). The value is the command's id, which [`sf.commands.run`](#run-sandfly-commands) takes, an option's value, or `''` for **Unassigned**, so an option's value can't be empty. `sf.commands.run` needs the `input` permission, and the permissions some commands need, such as `system`. A script handles its own options itself, as in this example:
+*Version 7.* A command setting lets the user choose an Access Tech Screen Reader command in the list used to assign a command to a gesture or a volume key press, with its categories and its search. The list has the setting's own `options` first, then **Unassigned**, then the commands of [`sf.commands.list()`](#run-access-tech-screen-reader-commands). The value is the command's id, which [`sf.commands.run`](#run-access-tech-screen-reader-commands) takes, an option's value, or `''` for **Unassigned**, so an option's value can't be empty. `sf.commands.run` needs the `input` permission, and the permissions some commands need, such as `system`. A script handles its own options itself, as in this example:
 
 ```lua
 local command = sf.settings.get('onUnlock')
