@@ -18,10 +18,14 @@
     <string name="update_notification_title">Access Tech Screen Reader update available</string>
     <!-- Text of the update notification when it has no list of changes. [CHAR LIMIT=NONE] -->
     <string name="update_notification_text">Build <xliff:g id="build" example="97">%1$d</xliff:g>. Tap to install.</string>
+    <!-- Notification text for a build that has to be downloaded before it can be installed. -->
+    <string name="update_notification_text_download">Build <xliff:g id="build" example="97">%1$d</xliff:g>. Tap to download and install.</string>
     <!-- Title of the dialog that offers to install a new build. [CHAR LIMIT=NONE] -->
     <string name="update_dialog_title">Access Tech Screen Reader build <xliff:g id="build" example="97">%1$d</xliff:g> is available</string>
     <!-- Button in the update dialog that downloads and installs the new build. [CHAR LIMIT=20] -->
     <string name="update_dialog_install">Install</string>
+    <!-- Dialog button for a build that has to be downloaded before it can be installed. -->
+    <string name="update_dialog_download_install">Download and install</string>
 
     <!-- Toast shown when a manual update check starts. [CHAR LIMIT=NONE] -->
     <string name="update_checking">Checking for updates</string>

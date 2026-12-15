@@ -128,9 +128,21 @@ object Updater {
   @JvmStatic
   fun startAutomaticChecks(context: Context) {
     serviceContext = context.applicationContext
-    // A download interrupted by the process ending leaves its APK behind.
+    // A download interrupted by the process ending leaves its APK behind. It is kept, so that an
+    // install whose prompt was cancelled does not have to download it again, and deleted once the
+    // installed app is at least as new as the file.
     if (!isBusy) {
-      File(context.filesDir, DOWNLOAD_DIRECTORY).deleteRecursively()
+      val file = apkFile(context)
+      if (file.isFile) {
+        val info = readArchive(context, file)
+        val installed = installedVersionCode(context)
+        if (info == null ||
+          !UpdateApk.keep(installed, PackageInfoCompat.getLongVersionCode(info)) ||
+          UpdateApk.expired(file.lastModified(), System.currentTimeMillis())
+        ) {
+          file.delete()
+        }
+      }
     }
     mainHandler.removeCallbacks(startupCheck)
     mainHandler.removeCallbacks(periodicCheck)
@@ -251,8 +263,10 @@ object Updater {
   private fun notificationText(context: Context, update: UpdateInfo): String =
     if (update.move) {
       context.getString(R.string.update_move_notification_text)
-    } else {
+    } else if (readyApk(context, update.build) != null) {
       context.getString(R.string.update_notification_text, update.build)
+    } else {
+      context.getString(R.string.update_notification_text_download, update.build)
     }
 
   private fun describe(context: Context, update: UpdateInfo): String =
@@ -274,8 +288,11 @@ object Updater {
     A11yAlertDialogWrapper.materialDialogBuilder(activity)
       .setTitle(title)
       .setMessage(message)
-      .setPositiveButton(R.string.update_dialog_install) { _, _ ->
-        install(activity, update.downloadUrl, update.apiDownloadUrl, update.size)
+      .setPositiveButton(
+        if (readyApk(activity, update.build) != null) R.string.update_dialog_install
+        else R.string.update_dialog_download_install
+      ) { _, _ ->
+        install(activity, update.downloadUrl, update.apiDownloadUrl, update.size, update.build)
       }
       .setNegativeButton(android.R.string.cancel) { dialog, _ -> dialog.dismiss() }
       .setCancelable(true)
@@ -290,6 +307,7 @@ object Updater {
         .putExtra(UpdateReceiver.EXTRA_DOWNLOAD_URL, update.downloadUrl)
         .putExtra(UpdateReceiver.EXTRA_API_DOWNLOAD_URL, update.apiDownloadUrl)
         .putExtra(UpdateReceiver.EXTRA_SIZE, update.size)
+        .putExtra(UpdateReceiver.EXTRA_BUILD, update.build)
     val pendingIntent =
       PendingIntent.getBroadcast(
         context,
@@ -325,6 +343,7 @@ object Updater {
     downloadUrl: String,
     apiDownloadUrl: String? = null,
     size: Long = -1L,
+    build: Int = -1,
   ) {
     val appContext = context.applicationContext
     // With the Play-installer setting on and Shizuku, the shell installs the update, so SandFly
@@ -348,6 +367,27 @@ object Updater {
       )
       return
     }
+    // An update downloaded before, whose install prompt was cancelled, is installed from the file
+    // on the device rather than downloaded again.
+    val ready = if (build >= 0) readyApk(appContext, build) else null
+    if (ready != null) {
+      if (!installing.compareAndSet(false, true)) {
+        toast(appContext, R.string.update_already_downloading)
+        return
+      }
+      try {
+        installApk(appContext, ready)
+      } catch (e: WrongPackageException) {
+        LogUtils.e(TAG, "Refused the update: %s", e.message)
+        mainHandler.post { toast(appContext, R.string.update_wrong_package, Toast.LENGTH_LONG) }
+      } catch (e: Exception) {
+        LogUtils.e(TAG, "Cannot install the update: %s", e)
+        mainHandler.post { toast(appContext, R.string.update_install_failed) }
+      } finally {
+        installing.set(false)
+      }
+      return
+    }
     if (!downloading.compareAndSet(false, true)) {
       toast(appContext, R.string.update_already_downloading)
       return
@@ -364,11 +404,9 @@ object Updater {
             downloading.set(false)
             cancelProgress(appContext)
           }
-        try {
-          installApk(appContext, apk)
-        } finally {
-          apk.delete()
-        }
+        // The file stays, so that an install whose prompt is cancelled can be installed again
+        // without downloading it. It is deleted once the installed app is at least as new.
+        installApk(appContext, apk)
       } catch (e: WrongPackageException) {
         LogUtils.e(TAG, "Refused the update: %s", e.message)
         mainHandler.post { toast(appContext, R.string.update_wrong_package, Toast.LENGTH_LONG) }
@@ -389,6 +427,45 @@ object Updater {
    * previous one downloaded, and a part left by a failed download is resumed by the next install of
    * the same build. A watch downloads over its own Wi-Fi when it comes up, not through the phone.
    */
+  /** The APK of the update, in the app's own storage, kept until it is installed. */
+  private fun apkFile(context: Context): File =
+    File(File(context.filesDir, DOWNLOAD_DIRECTORY), APK_FILE_NAME)
+
+  /** The version code of the installed app. */
+  private fun installedVersionCode(context: Context): Long =
+    try {
+      PackageInfoCompat.getLongVersionCode(context.packageManager.getPackageInfo(context.packageName, 0))
+    } catch (e: Exception) {
+      -1L
+    }
+
+  /**
+   * The APK already on the device when it is exactly the build [build], this app and signed with
+   * this app's key, or null. An APK of another build, or of another app, is deleted here, so that
+   * an older build is never installed in place of the one offered.
+   */
+  private fun readyApk(context: Context, build: Int): File? {
+    val file = apkFile(context)
+    if (!file.isFile) return null
+    val info = readArchive(context, file)
+    val action =
+      UpdateApk.decide(
+        hasFile = true,
+        packageName = info?.packageName,
+        versionCode = if (info == null) 0L else PackageInfoCompat.getLongVersionCode(info),
+        sameSigner = info != null && isSameSigner(context, info),
+        ourPackage = context.packageName,
+        offeredVersionCode = UpdateApk.versionCodeOf(build),
+      )
+    if (action == UpdateApk.Action.DELETE ||
+      UpdateApk.expired(file.lastModified(), System.currentTimeMillis())
+    ) {
+      file.delete()
+      return null
+    }
+    return if (action == UpdateApk.Action.INSTALL) file else null
+  }
+
   private fun download(context: Context, url: String, apiUrl: String?, size: Long): File {
     // Not the cache directory: with little free storage, Android deletes cache files to make room
     // for the install session, which would delete this APK before it is copied there.

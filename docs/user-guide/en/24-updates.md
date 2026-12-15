@@ -38,10 +38,12 @@ Turn off **Auto-check for updates** to check only with **Check for updates**.
 
 ### Install an update {#updates-install}
 
-1. Tap the **Access Tech Screen Reader update available** notification, or choose **Install** in the dialog of **Check for updates**.
+1. Tap the **Access Tech Screen Reader update available** notification, or choose **Download and install** in the dialog of **Check for updates**.
 2. The first time, Android opens the setting that allows Access Tech Screen Reader to install apps, and Access Tech Screen Reader shows "Allow Access Tech Screen Reader to install apps, then try the update again". Turn on the setting, go back, and repeat step 1.
 3. Access Tech Screen Reader shows "Downloading update" and the progress of the download in a notification: the percentage, and after a few seconds the time left, such as "40%, 1 minute, 20 seconds left".
 4. When the download is complete, the Android install prompt opens. Choose **Update** or **Install**.
+
+If you cancel the Android prompt, the update stays downloaded. Choosing the update again installs that file instead of downloading it again, and its button says **Install**; the file is deleted once the update is installed, or when a newer build is offered.
 
 Access Tech Screen Reader restarts with the new build, with the same settings. If the install prompt doesn't open, such as when the screen turned off during the download, tap the notification **Access Tech Screen Reader update downloaded**. The notification goes away after 10 minutes.
 
