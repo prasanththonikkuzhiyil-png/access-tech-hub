@@ -60,7 +60,7 @@ The sounds, by the names shown in **Individual sounds and vibrations** and in th
 | **Formatted text** | Formatted text, such as bold. |
 | **Emoji** | After an emoji, with **Verbosity** > **After emoji names** set to **Play a sound**. No built-in vibration; a sound theme can give it one. See [](#verbosity-emoji). |
 | **Screen off** and **Screen on** | The screen turns off or on, in every ringer mode. **Screen on** plays when the screen turns on, before the phone is unlocked. Not on watches. |
-| **Unlock** | The phone is unlocked. No built-in sound or vibration; a sound theme can give it both. Not on watches. |
+| **Unlock** | The phone is unlocked. A sound theme can give it a vibration. Not on watches. |
 | **Screen hidden** and **Screen shown** | The screen is hidden, or shown again. See [](#display). |
 | **Loading** | A description or other result is loading. |
 | **On-device AI model loading** | The on-device AI model is loading. |
@@ -172,7 +172,7 @@ You can replace any sound of a theme with a sound file. To replace sounds withou
    - **No sound**: plays no sound for the event.
    - **Use Access Tech Screen Reader's sound**: goes back to the built-in sound.
 
-The summary of each sound shows **Access Tech Screen Reader's sound**, **Theme sound** or **No sound**. **Unlock**, which has no built-in sound, shows **No sound** until you choose a file for it. The same actions are in the actions menu of each sound, as **Preview**, **Set to no sound**, **Use Access Tech Screen Reader's sound** and **Choose a sound file**. **Use Access Tech Screen Reader's sounds for all** removes every sound of the theme and uses the built-in sounds.
+The summary of each sound shows **Access Tech Screen Reader's sound**, **Theme sound** or **No sound**. **Unlock** has a sound of its own, which you can replace or set to **No sound** like any other. The same actions are in the actions menu of each sound, as **Preview**, **Set to no sound**, **Use Access Tech Screen Reader's sound** and **Choose a sound file**. **Use Access Tech Screen Reader's sounds for all** removes every sound of the theme and uses the built-in sounds.
 
 The sound list also has sounds that **Individual sounds and vibrations** doesn't: **Volume change**, which plays for each volume step when **Volume change feedback** is set to a tone (see [](#buttons)), and the braille keyboard typing sounds, which play with **Typing sounds** on in the braille keyboard settings (see [](#braille)).
 

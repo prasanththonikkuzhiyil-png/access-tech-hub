@@ -366,9 +366,8 @@ public class RingerModeAndScreenMonitor extends SameThreadBroadcastReceiver
 
   /** Handles when the device is unlocked. Speaks "Device unlocked" and the items chosen for it. */
   private void handleDeviceUnlocked(EventId eventId) {
-    // The Unlock sound has no file of SandFly's own; it plays only when the sound theme gives it one.
     if (!isWatch) {
-      pipeline.returnFeedback(eventId, Feedback.part().setSound(Feedback.Sound.create(R.id.unlock)));
+      pipeline.returnFeedback(eventId, Feedback.part().setSound(Feedback.Sound.create(R.raw.unlock)));
     }
     if (AppSpeechFilter.leavesOutReadouts()) {
       // Spoken while an assistant records, it would become part of what the user asks.

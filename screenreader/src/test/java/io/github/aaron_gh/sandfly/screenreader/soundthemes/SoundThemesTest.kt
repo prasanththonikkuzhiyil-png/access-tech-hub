@@ -49,13 +49,13 @@ class SoundThemesTest {
   }
 
   @Test
-  fun unlockIsAThemeOnlySoundWithASwitch() {
+  fun unlockHasASoundOfItsOwnAndAThemeCanReplaceIt() {
     val unlock = IndividualFeedbackSettings.UNLOCK
     assertTrue(SoundThemes.SOUND_KEYS.contains(unlock))
     assertTrue(SoundThemes.VIBRATION_NAMES.contains(unlock))
     assertTrue(IndividualFeedbackSettings.SOUNDS.any { it.key == unlock })
-    assertTrue(unlock in IndividualFeedbackSettings.NO_BUILT_IN_SOUND)
-    assertFalse(File("src/main/res/raw/$unlock.wav").exists())
+    assertFalse(unlock in IndividualFeedbackSettings.NO_BUILT_IN_SOUND)
+    assertTrue(listOf("wav", "ogg", "mp3").any { File("src/main/res/raw/$unlock.$it").exists() })
   }
 
   @Test

@@ -48,8 +48,11 @@ object IndividualFeedbackSettings {
    */
   const val UNLOCK = "unlock"
 
-  /** Sounds without a file of SandFly's own, which play only when the sound theme gives them one. */
-  @JvmField val NO_BUILT_IN_SOUND: Set<String> = setOf(UNLOCK)
+  /**
+   * Sounds without a file of SandFly's own, which play only when the sound theme gives them one.
+   * Unlock was the only one, and now has a file of its own.
+   */
+  @JvmField val NO_BUILT_IN_SOUND: Set<String> = emptySet()
 
   /** SandFly AI's agent sounds, which builds without SandFly AI leave out. */
   val AGENT_SOUNDS =
