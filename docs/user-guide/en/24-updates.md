@@ -72,7 +72,7 @@ adb install -r -i com.android.vending AccessTechScreenReader.apk
 
 To record the installer as a normal install again, run `adb install -r AccessTechScreenReader.apk`.
 
-### Shizuku {#updates-shizuku}
+### Shizuku and root {#updates-shizuku}
 
 [Shizuku](https://shizuku.rikka.app) is an app that runs commands for other apps with the permissions of adb. With Shizuku running and allowing Access Tech Screen Reader, Access Tech Screen Reader grants itself permissions that Android gives only through adb, and runs commands that only adb can run. Access Tech Screen Reader needs Shizuku version 11 or later.
 

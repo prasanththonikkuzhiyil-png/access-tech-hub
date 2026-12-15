@@ -41,6 +41,7 @@ import io.github.aaron_gh.sandfly.screenreader.keyboard.SandFlyKey
 import io.github.aaron_gh.sandfly.screenreader.keyboard.SandFlyPhysicalKeyboardShortcut
 import io.github.aaron_gh.sandfly.screenreader.macros.Macros
 import io.github.aaron_gh.sandfly.screenreader.notifications.Replacement
+import io.github.aaron_gh.sandfly.screenreader.preference.search.SettingsIndex
 import io.github.aaron_gh.sandfly.screenreader.speechdictionary.BrailleDictionary
 import io.github.aaron_gh.sandfly.screenreader.speechdictionary.DictionaryEntry
 import io.github.aaron_gh.sandfly.screenreader.speechdictionary.SpeechDictionary
@@ -562,6 +563,23 @@ object ItemFiles {
     private val gestures by lazy { gestures(context) }
     private var known: Set<String> = emptySet()
 
+    /**
+     * The title of each setting by its key, and the titles of the screens that lead to it, read
+     * once when an import leaves a setting out. Null when the settings can't be read.
+     */
+    private val settingTitles: Map<String, Pair<String, List<String>>>? by lazy {
+      try {
+        val titles = mutableMapOf<String, Pair<String, List<String>>>()
+        for (entry in SettingsIndex.build(context, includeHidden = true)) {
+          val key = entry.key ?: continue
+          titles.putIfAbsent(key, entry.title to entry.path)
+        }
+        titles
+      } catch (e: Exception) {
+        null
+      }
+    }
+
     fun run(): Result {
       planIds()
       known = knownCommands()
@@ -577,6 +595,13 @@ object ItemFiles {
       importSettingsProfiles()
       if (moreProblems) problems += context.getString(R.string.item_file_problem_more)
       return Result.Imported(counts, problems, layoutGestures)
+    }
+
+    /** The title of the setting with [key] as its screen shows it, or null if this version has none. */
+    private fun settingTitle(key: String): String? {
+      val titles = settingTitles ?: return null
+      titles[key]?.let { return it.first }
+      return CodeSettingTitles.of(context, key, titles)?.first
     }
 
     private fun problem(@StringRes text: Int, vararg args: Any) {
@@ -1036,7 +1061,12 @@ object ItemFiles {
             if (raw == null || raw == JSONObject.NULL) null
             else SettingsBackup.profileValueFromJson(context, profileKey, raw) ?: SETTING_NOT_SET
           if (value === SETTING_NOT_SET || !SettingsBackup.canSetProfileValue(context, profileKey, value)) {
-            problem(R.string.item_file_problem_setting, name, key)
+            val title = settingTitle(key)
+            if (title != null) {
+              problem(R.string.item_file_problem_setting, name, title)
+            } else {
+              problem(R.string.item_file_problem_setting_unknown, name)
+            }
             continue
           }
           settings[profileKey] = value

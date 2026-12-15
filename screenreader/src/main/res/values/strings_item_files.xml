@@ -17,7 +17,7 @@
     <!-- Message when a file chosen for Import from file is not an item file. [CHAR_LIMIT=NONE] -->
     <string name="item_file_not_read">This file is not an Access Tech Screen Reader item file, or could not be read</string>
     <!-- Message when a file chosen for Import from file holds all of SandFly's settings. [CHAR_LIMIT=NONE] -->
-    <string name="item_file_settings_file">This is a settings file. Import it with Back up and restore &gt; Import settings</string>
+    <string name="item_file_settings_file">This is a settings file. Import it with Backup and restore &gt; Import settings</string>
     <!-- Message when an item file is of a later version of the format than this SandFly reads. [CHAR_LIMIT=NONE] -->
     <string name="item_file_newer">This file is from a newer version of Access Tech Screen Reader</string>
     <!-- Message when an item file had nothing that could be imported. [CHAR_LIMIT=NONE] -->
@@ -37,7 +37,9 @@
     <!-- Keys that another command of the same keymap already has, left out. %1$s is the keymap's name; %2$s the keys. [CHAR_LIMIT=NONE] -->
     <string name="item_file_problem_keys_taken"><xliff:g id="item" example="My keymap">%1$s</xliff:g>: keys already used: <xliff:g id="keys" example="Access Tech Screen Reader+H">%2$s</xliff:g></string>
     <!-- A setting of a settings profile that was left out. %1$s is the profile's name; %2$s the setting's key. [CHAR_LIMIT=NONE] -->
-    <string name="item_file_problem_setting"><xliff:g id="item" example="Reading">%1$s</xliff:g>: setting <xliff:g id="key" example="pref_vibration">%2$s</xliff:g> is unknown, can\'t be in a profile, or has a value of the wrong type</string>
+    <string name="item_file_problem_setting"><xliff:g id="item" example="Reading">%1$s</xliff:g>: <xliff:g id="setting" example="Vibration">%2$s</xliff:g> can\'t be in a profile, or has a value of the wrong type</string>
+    <!-- A setting of a settings profile that was left out, which this version does not have. %1$s is the profile\'s name. [CHAR_LIMIT=NONE] -->
+    <string name="item_file_problem_setting_unknown"><xliff:g id="item" example="Reading">%1$s</xliff:g>: a setting this version does not know</string>
     <!-- A dictionary entry whose regular expression is invalid or could take very long to match, left out. %1$s is the dictionary; %2$s the expression. [CHAR_LIMIT=NONE] -->
     <string name="item_file_problem_regex"><xliff:g id="dictionary" example="Speech dictionary">%1$s</xliff:g>: regular expression refused: <xliff:g id="expression" example="(a+)+">%2$s</xliff:g></string>
     <!-- Items past the most that are kept, left out. %1$s is the kind of item; %2$d the most kept. [CHAR_LIMIT=NONE] -->

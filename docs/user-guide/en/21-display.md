@@ -67,7 +67,7 @@ While Access Tech Screen Reader is the wallpaper, the setting says "Access Tech 
 
 These settings are on phones and tablets only.
 
-### The Access Tech Screen Reader overview {#display-overview}
+### Recent apps (Overview) {#display-overview}
 
 The Access Tech Screen Reader overview lists the recent apps in a column or grid that Access Tech Screen Reader reads in order. It opens in place of the system overview when you turn on **Overview** > **Custom recent apps view**. The setting is off by default.
 

@@ -165,7 +165,7 @@ Item files aren't available on watches.
 
 Access Tech Screen Reader imports every item in the file, whichever screen you import it from, except on the **Gestures** screen, where a gesture profile changes the gestures of the layout in use; see [](#gestures-files). Access Tech Screen Reader says what it imported, such as "Imported 2 macros, 1 gesture profile". An imported item replaces the item of the same kind with the same name, ignoring case. Other items stay. Dictionary entries replace entries with the same text to find in the same app. Custom braille characters replace those with the same text in the same braille table. Custom voice commands replace those with the same phrase. Imported keymaps are always custom keymaps.
 
-After an import, Access Tech Screen Reader lists what it left out, such as unknown commands, gestures, keys and settings, and regular expressions it refuses. If the file is a settings file, Access Tech Screen Reader says "This is a settings file. Import it with Back up and restore > Import settings".
+After an import, Access Tech Screen Reader lists what it left out, such as unknown commands, gestures, keys and settings, and regular expressions it refuses. If the file is a settings file, Access Tech Screen Reader says "This is a settings file. Import it with Backup and restore > Import settings".
 
 #### Write an item file {#profiles-item-reference}
 

@@ -41,18 +41,6 @@ import org.xmlpull.v1.XmlPullParser
 class SettingsGuideCoverageTest {
 
   /**
-   * Rows whose words differ from the section they open, with a word the guide uses for the same
-   * screen instead.
-   */
-  private val knownNameGaps =
-    mapOf(
-      // The row says Recent apps (Overview); the section is The Access Tech Screen Reader overview.
-      "Recent apps (Overview)" to "overview",
-      // The row says Shizuku and root; the section is titled Shizuku.
-      "Shizuku and root" to "shizuku",
-    )
-
-  /**
    * Screens whose Help opens a section chosen at runtime rather than by the map, such as the app
    * gestures screen opened from Keyboard shortcuts.
    */
@@ -93,7 +81,7 @@ class SettingsGuideCoverageTest {
         continue
       }
       val text = normalise(section)
-      val expected = knownNameGaps[screen.title] ?: normalise(screen.title)
+      val expected = normalise(screen.title)
       if (expected !in text) wrongName += "$name opens $anchor, which does not use those words"
     }
     assertEquals(emptyList<String>(), withoutHelp)
