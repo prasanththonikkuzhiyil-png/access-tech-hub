@@ -319,7 +319,7 @@ Apps and scripts can send text to Access Tech Screen Reader to speak in your Acc
 
 - **Let other apps speak**: turns speech from other apps on or off. Off by default.
 - **Play a sound before other apps speak**: plays a sound before each text from another app, so that it can't be mistaken for Access Tech Screen Reader speech. Off by default.
-- **Apps**: each app that has connected, with a check box to allow it. An app that can speak while the device is locked also has a check box with its name and "while the device is locked". "No app has connected yet." means the list is empty.
+- **Apps**: each app that has connected, with a switch to allow it. An app that can speak while the device is locked also has a check box with its name and "while the device is locked". "No app has connected yet." means the list is empty.
 
 The first time an app tries to speak, Access Tech Screen Reader shows a notification, "Allow" and the name of the app "to speak through Access Tech Screen Reader?", with **Allow** and **Don't allow**. Nothing from the app is spoken until you allow it. Nothing from other apps is spoken while Access Tech Screen Reader is off or paused, and apps can't stop or replace Access Tech Screen Reader speech.
 

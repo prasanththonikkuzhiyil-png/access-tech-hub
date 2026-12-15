@@ -107,7 +107,7 @@ The **Direct touch** screen has:
 - **Speak when direct touch changes**: on by default.
 - **Vibrate when direct touch changes**: off by default.
 - **Back up settings** and **Restore settings**: save the direct touch settings to a file and load them, such as on another device.
-- **Apps**: the apps and on-screen keyboards, each with a check box.
+- **Apps**: the apps and on-screen keyboards, each with a switch.
 
 The **Turn direct touch on or off for this app** command adds the app in front to the list or removes it, and turns on **Direct touch** when it turns an app on. Assign it to a volume key press, so that a sighted helper can use an app that doesn't work with Access Tech Screen Reader while Access Tech Screen Reader keeps speaking, and you can turn direct touch off without touching the screen. With Access Tech Screen Reader or the notification shade in front, Access Tech Screen Reader says "No app for direct touch".
 
