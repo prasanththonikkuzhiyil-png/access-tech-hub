@@ -1,3 +1,4 @@
+// Modified for Access Tech Screen Reader: see NOTICE.
 /*
  * Copyright 2026 SandFly contributors
  *
@@ -38,13 +39,19 @@ import java.util.concurrent.TimeUnit
  *
  * The files are this app's own release, tag `dictionary-1`, with a flat name for each: `<code>.aff`
  * and `<code>.dic` are copies of the files of wooorm/dictionaries
- * (https://github.com/wooorm/dictionaries) at 8cfea406b505e4d7df52d5a19bce525df98c54ab and, for
- * Arabic (Ayaspell), of LibreOffice's dictionaries
- * (https://github.com/LibreOffice/dictionaries) at 79195b017e6d70151337856c59e7d13d311d6630.
+ * (https://github.com/wooorm/dictionaries) at 8cfea406b505e4d7df52d5a19bce525df98c54ab, of
+ * LibreOffice's dictionaries (https://github.com/LibreOffice/dictionaries) at
+ * 79195b017e6d70151337856c59e7d13d311d6630 for Arabic (Ayaspell), Bengali, Hindi, Tamil and
+ * Telugu, and of SMC's Malayalam package
+ * (https://download.savannah.gnu.org/releases/smc/Spellchecker/ooo-hunspell-ml-0.1.tar.bz2). Their
+ * names are shortened to the language code, and the UTF-8 byte order mark is removed from hi.aff,
+ * ta.aff and ta.dic, which Hunspell does not skip. Each dictionary's licence is its
+ * `<code>.LICENSE` in the same release, and is in **Licenses and credits**.
  *
- * With each dictionary comes the language's context model (a [ContextModel], gzipped), made by
- * tools/context_model.py from the Leipzig Corpora Collection, as `<code>.sfcm.gz` in the same
- * release.
+ * The English and Arabic dictionaries come with a context model (a [ContextModel], gzipped), made
+ * by tools/context_model.py from the Leipzig Corpora Collection, as `<code>.sfcm.gz` in the same
+ * release. The Indian ones have none yet: they check spelling, but they do not suggest the next
+ * word.
  */
 object SpellDictionaries {
   private const val TAG = "SandFlyKeyboardSpelling"
@@ -106,6 +113,46 @@ object SpellDictionaries {
           "cec30b8621001e49618feb05aec1984c5fcfbf7d2ec309901d5cbf66585217a3",
           7217161,
           "2a3e5367f61c1583734db9d66734f5603e6be5c2d227cf5c5cd7e4ca586e34fe",
+        ),
+      WordLanguage.BN to
+        dictionary(
+          "bn",
+          125422,
+          "6beeacefab0f691cb415c9ab8de227091a3be65510c3d8c0479513b261e61b97",
+          2237684,
+          "cfc78b361861a726d22f0654d7c4e0b47f843c4a9e8b605c4c99e91ea683e116",
+        ),
+      WordLanguage.HI to
+        dictionary(
+          "hi",
+          12668,
+          "50302371624a1e4b3d711dd2b194da2469bbce15da241b4f2f26e723de2b0db3",
+          5004835,
+          "1e01f962a02638ef73e3f8de3c44bfd854f7059d31c9fa96cff0b73a2840f9d9",
+        ),
+      WordLanguage.ML to
+        dictionary(
+          "ml",
+          10,
+          "7f6d7c55043d4b09d0a4380720847457b7954048bf1dac70512593006bae8c37",
+          5396303,
+          "fda00cd392df6db40098f82810870cc163f393e5a22e028484473ebb48756c9b",
+        ),
+      WordLanguage.TA to
+        dictionary(
+          "ta",
+          12111,
+          "9296ce1578517b4f332f54203dc2cf6ed864a2eff0b854e67b64a97da64e472b",
+          2422289,
+          "082b894339271410039866b9fbc1fedfe536bfc1a801c8d1b1afed5f84022641",
+        ),
+      WordLanguage.TE to
+        dictionary(
+          "te",
+          160,
+          "24883e46a03ebb381f40ce2c0ae59c30c6e3e14808de224c0005935bf3565b1e",
+          3402272,
+          "d8f2eb5301199b1e8874545c9ffc5058fc1d2cc76ea1fdf0765338501906b719",
         ),
     )
 

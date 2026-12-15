@@ -93,6 +93,7 @@ The **Report AI response** command opens a new report with the last text that an
 - **Apache License 2.0**: the licence of Access Tech Screen Reader and of the projects it was built from.
 - **Attribution**: SandFly, Backtalk and TalkBack, with the copyright of each and the address of each project.
 - **LuaJava**, **Word lists**, **Emoji names** and **libkuraji**: the licences of the libraries that ship with Access Tech Screen Reader.
+- **Spelling dictionaries**: where each spell-check dictionary comes from and the licence of each, including the Bengali, Hindi, Malayalam, Tamil and Telugu dictionaries, which are downloaded when one is chosen.
 
 Choose one to read its text. Each opens in a dialog that Access Tech Screen Reader reads from the top, and the text can be selected and copied. The texts are in the app, so they are read without a connection. The same files are in the app's repository, and the Apache License 2.0 is in the LICENSE file of each release.
 

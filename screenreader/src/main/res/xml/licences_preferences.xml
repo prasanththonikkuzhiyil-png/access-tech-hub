@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Modified for Access Tech Screen Reader: see NOTICE. -->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
   <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
       android:key="licence_apache"
@@ -26,4 +27,8 @@
       android:key="licence_libkuraji"
       android:persistent="false"
       android:title="@string/title_licence_libkuraji" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="licence_spelling_dictionaries"
+      android:persistent="false"
+      android:title="@string/title_licence_spelling_dictionaries" />
 </PreferenceScreen>

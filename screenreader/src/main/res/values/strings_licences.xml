@@ -18,6 +18,8 @@
     <string name="title_licence_emoji_names">Emoji names</string>
     <!-- Item in the licences screen for the licence of libkuraji, which the Japanese braille translation uses. Product name. [CHAR LIMIT=40] -->
     <string name="title_licence_libkuraji">libkuraji</string>
+    <!-- Item in the licences screen for the licences of the spelling dictionaries, which are downloaded when one is chosen. [CHAR LIMIT=40] -->
+    <string name="title_licence_spelling_dictionaries">Spelling dictionaries</string>
     <!-- Shown when a licence file cannot be read. [CHAR LIMIT=NONE] -->
     <string name="licence_unavailable">This licence text could not be read.</string>
 </resources>
