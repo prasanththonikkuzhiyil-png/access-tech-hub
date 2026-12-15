@@ -18,7 +18,7 @@
     <!-- Toast after the wallpaper image was set. [CHAR_LIMIT=40] -->
     <string name="wallpaper_image_set">Wallpaper image set</string>
     <!-- Toast when the chosen file can't be used as the wallpaper image. [CHAR_LIMIT=60] -->
-    <string name="wallpaper_image_failed">Can\'t use this image</string>
+    <string name="wallpaper_image_failed">Can\'t use this image. Choose another one.</string>
 
     <!--
       Source: A brief description of TalkBack.
@@ -217,7 +217,7 @@
     <!-- Spoken when Share image of focused item or Share screenshot can't take or save the screenshot. -->
     <string name="share_image_failed">Screenshot failed</string>
     <!-- Spoken when Read text in image, Read text on screen, Share image of focused item, Share screenshot or Recognize screen text is used while Hide screen is on, on Android versions before 14, where the screenshot would show only the black curtain. -->
-    <string name="screenshot_screen_hidden">Can\'t take a screenshot while the screen is hidden</string>
+    <string name="screenshot_screen_hidden">Can\'t take a screenshot while the screen is hidden. Show the screen again, then take the screenshot.</string>
     <!-- Hint of the text field for the question in the Ask about screen and Ask about image windows. -->
     <string name="ai_question_hint">Question</string>
     <!-- Button that sends the question in the Ask about screen and Ask about image windows. -->
@@ -1463,7 +1463,7 @@
     <!-- Spoken when a feature that needs root can't run because su doesn't give SandFly root, with Use root instead of Shizuku on, such as when the system power menu opens in place of Restart phone or Power off phone. [CHAR_LIMIT=NONE] -->
     <string name="no_root_access">No root access</string>
     <!-- Spoken when SandFly's overview couldn't switch to or close an app. [CHAR_LIMIT=NONE] -->
-    <string name="overview_failed">Failed</string>
+    <string name="overview_failed">Could not show the recent apps. Try again.</string>
     <!-- Spoken when there is no app to switch to with the Previous app command. [CHAR_LIMIT=NONE] -->
     <string name="overview_no_previous_app">No previous app</string>
     <!-- Spoken when the Next app command runs at the most recent app in the list of recent apps. [CHAR_LIMIT=NONE] -->
@@ -2856,7 +2856,7 @@
     <!-- Said after a shortcut is added on the App shortcuts screen, with the command's name. [CHAR_LIMIT=NONE] -->
     <string name="app_shortcut_added">Added <xliff:g id="name" example="MacroDroid: Morning">%1$s</xliff:g></string>
     <!-- Said when a command that opens an app shortcut fails, because the app or shortcut is gone or its activity can't start. [CHAR_LIMIT=NONE] -->
-    <string name="app_shortcut_not_opened">Could not open app shortcut</string>
+    <string name="app_shortcut_not_opened">Could not open the app shortcut. Check that its app is installed.</string>
     <!-- Said when a command opens an app shortcut that only Shizuku can open, while Shizuku isn't allowed or runs as root. [CHAR_LIMIT=NONE] -->
     <string name="app_shortcut_needs_shizuku">App shortcut needs Shizuku started through adb or wireless debugging</string>
 
@@ -3246,7 +3246,7 @@
     <!-- The button of the Power off phone dialog that turns the phone off. [CHAR_LIMIT=NONE] -->
     <string name="power_off_phone_confirm_button">Power off</string>
     <!-- Spoken when Restart phone or Power off phone fails through Shizuku or root, as the system power menu opens in its place. [CHAR_LIMIT=NONE] -->
-    <string name="power_command_failed">Failed, power menu opened</string>
+    <string name="power_command_failed">Could not run the command, so the power menu opened.</string>
     <!-- Label for the shortcut that opens the custom action menu. [CHAR_LIMIT=40] -->
     <string name="shortcut_show_custom_actions">Show custom actions</string>
     <!-- Label for the shortcut that opens the TalkBack context breakout menu [CHAR_LIMIT=100] -->
@@ -6894,12 +6894,12 @@
   Source: Hint spoken when image caption on an image but there is no text.
   Description: This is spoken to the user. [CHAR_LIMIT=NONE]
   -->
-  <string name="screen_overview_no_result">Cannot summarize screen</string>
+  <string name="screen_overview_no_result">Cannot summarize the screen. Try again.</string>
   <!--
   Source: Hint spoken when image caption on an image but there is no text.
   Description: This is spoken to the user. [CHAR_LIMIT=NONE]
   -->
-  <string name="image_caption_no_result">Cannot describe image</string>
+  <string name="image_caption_no_result">Cannot describe the image. Try again.</string>
   <!--
   Source: Hint spoken when performing image caption when screen is hidden.
   Description: This is spoken to the user. [CHAR_LIMIT=NONE]
@@ -6951,13 +6951,13 @@
   <!-- The hint to notify the icon-detection has been downloaded successfully. [CHAR_LIMIT=NONE]-->
   <string name="download_icon_detection_successful_hint">Icon descriptions downloaded</string>
   <!-- The hint to notify the failure of downloading the icon-detection module. [CHAR_LIMIT=NONE]-->
-  <string name="download_icon_detection_failed_hint">Can\'t download automatic icon descriptions</string>
+  <string name="download_icon_detection_failed_hint">Can\'t download automatic icon descriptions. Check the internet connection.</string>
   <!-- The hint to notify the image-description is downloading. [CHAR_LIMIT=NONE]-->
   <string name="downloading_image_description_hint">Downloading automatic image descriptions</string>
   <!-- The hint to notify the image-description has been downloaded successfully. [CHAR_LIMIT=NONE]-->
   <string name="download_image_description_successful_hint">Automatic image descriptions downloaded</string>
   <!-- The hint to notify the failure of downloading the image-description module. [CHAR_LIMIT=NONE]-->
-  <string name="download_image_description_failed_hint">Can\'t download automatic image descriptions</string>
+  <string name="download_image_description_failed_hint">Can\'t download automatic image descriptions. Check the internet connection.</string>
   <!-- The hint to notify all image-captioning modules are downloading. [CHAR_LIMIT=NONE]-->
   <string name="downloading_all_image_captioning_hint">Downloading automatic image &amp; icon descriptions </string>
   <!-- The hint to notify all image-captioning modules have been downloaded successfully. [CHAR_LIMIT=NONE]-->
@@ -7013,7 +7013,7 @@
   <!-- The Gemini service unavailable . [CHAR_LIMIT=NONE]-->
   <string name="gemini_error_message">Something went wrong. Try again.</string>
   <!-- The Gemini service blocked . [CHAR_LIMIT=NONE]-->
-  <string name="gemini_block_message">Can\'t process this image</string>
+  <string name="gemini_block_message">Can\'t process this image. Try another image.</string>
   <!-- The network is not accessible. [CHAR_LIMIT=NONE]-->
   <string name="gemini_network_error">No internet connection. Check your Wi-Fi or mobile network and try again.</string>
   <!-- Fail to take screenshot. [CHAR_LIMIT=NONE]-->

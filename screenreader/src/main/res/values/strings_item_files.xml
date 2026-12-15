@@ -13,7 +13,7 @@
     <!-- Message after a file was exported. [CHAR_LIMIT=NONE] -->
     <string name="item_file_exported">Exported</string>
     <!-- Message when a file could not be exported. [CHAR_LIMIT=NONE] -->
-    <string name="item_file_export_failed">Could not export</string>
+    <string name="item_file_export_failed">Could not export. Try again.</string>
     <!-- Message when a file chosen for Import from file is not an item file. [CHAR_LIMIT=NONE] -->
     <string name="item_file_not_read">This file is not an Access Tech Screen Reader item file, or could not be read</string>
     <!-- Message when a file chosen for Import from file holds all of SandFly's settings. [CHAR_LIMIT=NONE] -->

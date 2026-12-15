@@ -155,7 +155,7 @@ Item files aren't available on watches.
 2. Select **Export to file**.
 3. Choose where to save the file.
 
-**Export to file** on a list screen saves every item in the list. On the screen of a single item, such as a settings profile, it saves that item. Access Tech Screen Reader says "Exported", or "Could not export".
+**Export to file** on a list screen saves every item in the list. On the screen of a single item, such as a settings profile, it saves that item. Access Tech Screen Reader says "Exported", or "Could not export. Try again".
 
 #### Import items from a file {#profiles-item-import}
 

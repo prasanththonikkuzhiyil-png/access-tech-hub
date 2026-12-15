@@ -24,7 +24,7 @@ Access Tech Screen Reader shows "Checking for updates", then one of these:
 
 - "Access Tech Screen Reader is up to date".
 - A dialog **Access Tech Screen Reader build** *number* **is available**, with the changes in the new build. For a stable release, the changes are the release notes. For a development build, they are the changes since the installed build. Choose **Install** to install it, or **Cancel**.
-- "Could not check for updates", when GitHub can't be reached. Try again later.
+- "Could not check for updates. Check the internet connection", when GitHub can't be reached.
 
 While a new development build is being published, the check waits for it and tries again, for up to a minute.
 
@@ -45,7 +45,7 @@ Turn off **Auto-check for updates** to check only with **Check for updates**.
 
 Access Tech Screen Reader restarts with the new build, with the same settings. If the install prompt doesn't open, such as when the screen turned off during the download, tap the notification **Access Tech Screen Reader update downloaded**. The notification goes away after 10 minutes.
 
-Access Tech Screen Reader installs only builds of Access Tech Screen Reader signed with the Access Tech Screen Reader key. If the download is something else, Access Tech Screen Reader shows "The download is not a build of this app, so it was not installed". When the connection drops, Access Tech Screen Reader retries up to five times, and continues the download where it stopped. If the download still fails, Access Tech Screen Reader shows "Could not download the update". Installing the same build again, before Access Tech Screen Reader restarts, continues the download.
+Access Tech Screen Reader installs only builds of Access Tech Screen Reader signed with the Access Tech Screen Reader key. If the download is something else, Access Tech Screen Reader shows "The download is not a build of this app, so it was not installed". When the connection drops, Access Tech Screen Reader retries up to five times, and continues the download where it stopped. If the download still fails, Access Tech Screen Reader shows "Could not download the update. Check the internet connection, then try again". Installing the same build again, before Access Tech Screen Reader restarts, continues the download.
 
 A build of Access Tech Screen Reader that you build yourself is signed with another key. Android doesn't install a Access Tech Screen Reader release over it, or the other way around. Uninstall one before you install the other.
 

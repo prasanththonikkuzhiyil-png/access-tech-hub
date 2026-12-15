@@ -63,7 +63,7 @@ Some phones, such as Vivo phones, stop Access Tech Screen Reader in the backgrou
 1. Go to **Display** > **Live wallpaper mode**.
 2. On the Android wallpaper screen that opens, set the wallpaper.
 
-While Access Tech Screen Reader is the wallpaper, the setting says "Access Tech Screen Reader is the wallpaper". The wallpaper is black. To show an image instead, go to **Display** > **Wallpaper image** and choose an image. Access Tech Screen Reader says "Wallpaper image set", or "Can't use this image".
+While Access Tech Screen Reader is the wallpaper, the setting says "Access Tech Screen Reader is the wallpaper". The wallpaper is black. To show an image instead, go to **Display** > **Wallpaper image** and choose an image. Access Tech Screen Reader says "Wallpaper image set", or "Can't use this image. Choose another one".
 
 These settings are on phones and tablets only.
 

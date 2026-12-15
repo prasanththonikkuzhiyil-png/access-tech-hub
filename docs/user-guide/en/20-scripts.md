@@ -285,7 +285,7 @@ A label for a control without a resource ID is kept by the position of the contr
 2. Run the **Add or edit labels** command, in the **Activation** group of commands. See [](#commands).
 3. In the **Add label** or **Edit label** dialog, enter the label, then select **OK**.
 
-To remove a label, run **Add or edit labels** on the item, then select **Remove label**. Access Tech Screen Reader says "Cannot label" when the item can't be labeled.
+To remove a label, run **Add or edit labels** on the item, then select **Remove label**. Access Tech Screen Reader says "Cannot label this item" when the item can't be labeled.
 
 To label items from the Access Tech Screen Reader menu, turn on **Add or edit labels** in **Access Tech Screen Reader menu**. It is off by default. The Access Tech Screen Reader menu then has **Labels** for items that can be labeled. When focus is on an unlabeled item, Access Tech Screen Reader says that labels are available.
 

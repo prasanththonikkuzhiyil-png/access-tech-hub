@@ -61,7 +61,7 @@
     <!-- Message of the dialog that waits for the gesture to choose. [CHAR LIMIT=NONE] -->
     <string name="command_perform_gesture_message">Make the gesture.</string>
     <!-- Spoken when the gesture performed isn't in the list of gestures to choose from. %1$s is the gesture. [CHAR LIMIT=NONE] -->
-    <string name="command_gesture_not_assignable">Can\'t assign <xliff:g id="gesture" example="Pinch">%1$s</xliff:g></string>
+    <string name="command_gesture_not_assignable">Can\'t assign <xliff:g id="gesture" example="Pinch">%1$s</xliff:g> here. Choose a different command.</string>
     <!-- Spoken when the dialog that waits for the gesture to choose closes because no gesture came in time. %1$d is the number of seconds. [CHAR LIMIT=NONE] -->
     <string name="command_perform_gesture_timeout">No gesture in <xliff:g id="seconds" example="10">%1$d</xliff:g> seconds</string>
     <!-- Item on a command's screen: leaves SandFly settings and runs the command in the app shown before. [CHAR LIMIT=40] -->

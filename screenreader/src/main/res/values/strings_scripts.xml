@@ -186,7 +186,7 @@
     <!-- On a script's page: sends the script's .lua or .zip file through the Android share sheet. [CHAR LIMIT=40] -->
     <string name="script_share">Share</string>
     <!-- Shown when the script's file could not be saved or sent. [CHAR LIMIT=NONE] -->
-    <string name="script_share_failed">Could not share the script</string>
+    <string name="script_share_failed">Could not share the script. Try again.</string>
     <!-- Deletes the data a script stored. [CHAR LIMIT=40] -->
     <string name="script_clear_storage">Clear stored data</string>
     <!-- Question before Clear stored data deletes the data a script stored. [CHAR LIMIT=NONE] -->

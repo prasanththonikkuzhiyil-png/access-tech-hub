@@ -289,7 +289,7 @@
   <!-- Basic gestures dialog: review all button [CHAR_LIMIT=100] -->
   <string name="review_gestures_review_all_button">All gestures</string>
   <!-- Basic gestures dialog: close button [CHAR_LIMIT=100] -->
-  <string name="review_gestures_close_button" translatable="false">@string/context_menu_close_button</string>
+  <string name="review_gestures_close_button" translatable="false">Close</string>
 
   <!-- Braille keyboard gestures. -->
   <!-- The title of all gestures. [CHAR_LIMIT=100] -->
@@ -350,7 +350,7 @@
   <!-- Not enough touch points dialog: message. [CHAR_LIMIT=200] -->
   <string name="not_enough_touch_points_dialog_message">Your device doesn’t support enough touch points. For more information, contact your device manufacturer.</string>
   <!-- Not enough touch points dialog (from custom gestures): button. [CHAR_LIMIT=50] -->
-  <string name="not_enough_touch_points_dialog_button" translatable="false">@string/context_menu_close_button</string>
+  <string name="not_enough_touch_points_dialog_button" translatable="false">Close</string>
 
   <!-- Use braille keyboard when TalkBack is off dialog. -->
   <!-- Title of use braille keyboard when TalkBack is off dialog. [CHAR_LIMIT=100] -->

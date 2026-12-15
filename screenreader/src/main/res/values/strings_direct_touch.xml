@@ -37,9 +37,9 @@
     <!-- Direct touch settings: shown after the settings were saved to a file. [CHAR LIMIT=40] -->
     <string name="direct_touch_backup_done">Settings saved</string>
     <!-- Direct touch settings: shown when the settings could not be saved. [CHAR LIMIT=40] -->
-    <string name="direct_touch_backup_failed">Could not save the settings</string>
+    <string name="direct_touch_backup_failed">Could not save the settings. Try again, or choose another folder.</string>
     <!-- Direct touch settings: shown after the settings were loaded from a file. [CHAR LIMIT=40] -->
     <string name="direct_touch_restore_done">Settings restored</string>
     <!-- Direct touch settings: shown when the chosen file is not a direct touch backup. [CHAR LIMIT=40] -->
-    <string name="direct_touch_restore_failed">Could not read that file</string>
+    <string name="direct_touch_restore_failed">Could not read that file. Choose a settings file that Access Tech Screen Reader saved.</string>
 </resources>
