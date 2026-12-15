@@ -27,10 +27,12 @@ HEADER = b"SandFly script signature 1\n"
 MAIN = "main.lua"
 KEY = os.environ.get("SANDFLY_SCRIPT_KEY", os.path.expanduser("~/.android/sandfly-scripts-signing.pem"))
 KEYCHAIN_ITEM = "SandFly script signing key"
-# The key ScriptSignature.kt checks against, so that --check needs no password.
-PUBLIC_KEY = (
+# The keys ScriptSignature.kt checks against, so that --check needs no password.
+PUBLIC_KEYS = (
     "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEX/hmvPKIkIBBtQvSevroddRdNGt5gr9hkcmjZubISke34ICwp6GkWzuZ"
-    "DotkGseH3oKZ7NnShYMsRz1agg67AA=="
+    "DotkGseH3oKZ7NnShYMsRz1agg67AA==",
+    "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEB8CJ9v9WlwDv9ZF558hgnd9+myM5uo8FmocDbsmHsqoCI2Q4c9MIOsgL"
+    "7PgAmY2MZjOv1mB3ldcRMi/7zGbq5g==",
 )
 
 
@@ -104,19 +106,26 @@ def sign(content, ssl, key_password):
 
 
 def verify(content, signature, ssl):
+    """Whether any of PUBLIC_KEYS verifies the signature, as ScriptSignature checks with any of its keys."""
     with tempfile.TemporaryDirectory() as d:
-        data, sig, pub = (os.path.join(d, n) for n in ("data", "sig", "pub.pem"))
+        data, sig = (os.path.join(d, n) for n in ("data", "sig"))
         open(data, "wb").write(content)
         try:
             open(sig, "wb").write(base64.b64decode(signature, validate=True))
         except ValueError:
             return False
-        lines = [PUBLIC_KEY[i:i + 64] for i in range(0, len(PUBLIC_KEY), 64)]
-        open(pub, "w").write("-----BEGIN PUBLIC KEY-----\n" + "\n".join(lines) + "\n-----END PUBLIC KEY-----\n")
-        result = subprocess.run(
-            [ssl, "dgst", "-sha256", "-verify", pub, "-signature", sig, data], capture_output=True
-        )
-        return result.returncode == 0
+        for index, key in enumerate(PUBLIC_KEYS):
+            pub = os.path.join(d, f"pub{index}.pem")
+            lines = [key[i:i + 64] for i in range(0, len(key), 64)]
+            open(pub, "w").write(
+                "-----BEGIN PUBLIC KEY-----\n" + "\n".join(lines) + "\n-----END PUBLIC KEY-----\n"
+            )
+            result = subprocess.run(
+                [ssl, "dgst", "-sha256", "-verify", pub, "-signature", sig, data], capture_output=True
+            )
+            if result.returncode == 0:
+                return True
+        return False
 
 
 def main():

@@ -29,7 +29,8 @@ import java.util.Base64
  * that covers every file of the script as SandFly reads it, with main.lua up to that line.
  * tools/sign_script.py writes it, with the private key that belongs to [PUBLIC_KEY], and the
  * SandFly directory's server writes it for the scripts SandFly's developer signs there, with the
- * key of [DIRECTORY_KEY].
+ * key of [DIRECTORY_KEY]. Scripts in the Access Tech Screen Reader repository are signed with
+ * the key of [ACCESS_TECH_KEY].
  */
 object ScriptSignature {
   enum class Status {
@@ -51,13 +52,18 @@ object ScriptSignature {
     "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEX/hmvPKIkIBBtQvSevroddRdNGt5gr9hkcmjZubISke34ICwp6GkWzuZ" +
       "DotkGseH3oKZ7NnShYMsRz1agg67AA=="
 
+  /** Access Tech Screen Reader's signing key (EC P-256, X.509), SHA-256 9166385a…2b9c54. */
+  private const val ACCESS_TECH_KEY =
+    "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEB8CJ9v9WlwDv9ZF558hgnd9+myM5uo8FmocDbsmHsqoCI2Q4c9MIOsgL" +
+      "7PgAmY2MZjOv1mB3ldcRMi/7zGbq5g=="
+
   /** The SandFly directory's signing key (EC P-256, X.509), DIRECTORY_SIGNING_KEY of its server. */
   private const val DIRECTORY_KEY =
     "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaid5WLgGrAzCKIlQZPSKN0n04OJet48C4QELAjUO2nLKjt260hh3XUEn" +
       "GtZ1kaJm1Xrdo/4uuc4K5zINxWlp6g=="
 
   private val keys: List<PublicKey> by lazy {
-    listOf(PUBLIC_KEY, DIRECTORY_KEY).map {
+    listOf(PUBLIC_KEY, ACCESS_TECH_KEY, DIRECTORY_KEY).map {
       KeyFactory.getInstance("EC").generatePublic(X509EncodedKeySpec(Base64.getDecoder().decode(it)))
     }
   }
