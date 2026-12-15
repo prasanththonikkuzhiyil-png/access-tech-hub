@@ -19,12 +19,9 @@ package io.github.aaron_gh.sandfly.screenreader.training;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.NavigationButtonBar.DEFAULT_BUTTONS;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageAndContentPredicate.ACCESSIBILITY_SERVICE_TOGGLE_VIA_SHORTCUT;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageAndContentPredicate.SUPPORT_EXIT_BANNER;
-import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageAndContentPredicate.SUPPORT_GOOGLE_PLAY;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageAndContentPredicate.SANDFLY_ON;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_ADDITIONAL_TIPS_CHECKING_NOTIFICATIONS;
-import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_ADDITIONAL_TIPS_LOOKOUT;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_ADDITIONAL_TIPS_MAKING_CALLS;
-import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_ADDITIONAL_TIPS_READING_WEB_EMAILS;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_ADDITIONAL_TIPS_SENDING_MESSAGES;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_ADJUSTING_VOLUME;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_BASIC_TYPING_TEXT;
@@ -87,8 +84,6 @@ import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_USING_TEXT_BOXES;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_VOICE_COMMANDS;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.PageConfig.PageId.PAGE_ID_WELCOME_TO_SANDFLY;
-import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.content.PageButton.PageButtonAction.OPEN_LOOKOUT_PAGE;
-import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.content.PageButton.PageButtonAction.OPEN_READING_MODE_PAGE;
 import static io.github.aaron_gh.sandfly.screenreader.trainingcommon.content.PageButton.PageButtonAction.OPEN_TYPING_PREFERENCE_PAGE;
 
 import android.app.Activity;
@@ -702,27 +697,11 @@ final class TutorialConfigUtils {
               .captureAllGestures();
       case PAGE_ID_ADDITIONAL_TIPS_MAKING_CALLS ->
           PageConfig.builder(PAGE_ID_ADDITIONAL_TIPS_MAKING_CALLS, R.string.making_calls_title)
-              .addText(R.string.making_calls_text)
-              .addTip(R.string.making_calls_tips);
+              .addText(R.string.making_calls_text);
       case PAGE_ID_ADDITIONAL_TIPS_SENDING_MESSAGES ->
           PageConfig.builder(
                   PAGE_ID_ADDITIONAL_TIPS_SENDING_MESSAGES, R.string.sending_messages_title)
-              .addText(R.string.sending_messages_text)
-              .addTip(R.string.sending_message_tips);
-      case PAGE_ID_ADDITIONAL_TIPS_READING_WEB_EMAILS ->
-          PageConfig.builder(
-                  PAGE_ID_ADDITIONAL_TIPS_READING_WEB_EMAILS, R.string.reading_web_emails_title)
-              .setShowingPredicate(SUPPORT_GOOGLE_PLAY)
-              .addText(R.string.reading_web_emails_text)
-              .addButton(R.string.get_the_app_button, OPEN_READING_MODE_PAGE)
-              .addTipWithTtsSpan(
-                  R.string.reading_web_emails_tips, R.string.reading_web_emails_tips_tts);
-      case PAGE_ID_ADDITIONAL_TIPS_LOOKOUT ->
-          PageConfig.builder(PAGE_ID_ADDITIONAL_TIPS_LOOKOUT, R.string.lookout_title)
-              .setShowingPredicate(SUPPORT_GOOGLE_PLAY)
-              .addText(R.string.lookout_text)
-              .addButton(R.string.get_the_app_button, OPEN_LOOKOUT_PAGE)
-              .addTip(R.string.lookout_tips);
+              .addText(R.string.sending_messages_text);
       case PAGE_ID_ADDITIONAL_TIPS_CHECKING_NOTIFICATIONS ->
           PageConfig.builder(
                   PAGE_ID_ADDITIONAL_TIPS_CHECKING_NOTIFICATIONS,
@@ -850,17 +829,14 @@ final class TutorialConfigUtils {
         .addPages(getInitialPageBuilder(PAGE_ID_SCREEN_SEARCH))
         .addPageEndOfSection(getInitialPageBuilder(PAGE_ID_SCREEN_SEARCH_NAVIGATION));
     // Additional Tips
-    builder.addPages(
-        getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_MAKING_CALLS),
-        getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_SENDING_MESSAGES),
-        getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_READING_WEB_EMAILS));
+    builder.addPages(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_MAKING_CALLS));
     if (multiFingerGestureSupported) {
       builder
-          .addPages(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_LOOKOUT))
+          .addPages(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_SENDING_MESSAGES))
           .addPageEndOfSection(
               getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_CHECKING_NOTIFICATIONS));
     } else {
-      builder.addPageEndOfSection(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_LOOKOUT));
+      builder.addPageEndOfSection(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_SENDING_MESSAGES));
     }
     // Practice keyboard shortcuts page.
     if (FeatureFlagReader.enableKeyboardLearnModePage(context) && multiFingerGestureSupported) {
@@ -1050,17 +1026,14 @@ final class TutorialConfigUtils {
         .addPages(getInitialPageBuilder(PAGE_ID_SCREEN_SEARCH))
         .addPageEndOfSection(getInitialPageBuilder(PAGE_ID_SCREEN_SEARCH_NAVIGATION));
     // Additional Tips
-    builder.addPages(
-        getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_MAKING_CALLS),
-        getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_SENDING_MESSAGES),
-        getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_READING_WEB_EMAILS));
+    builder.addPages(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_MAKING_CALLS));
     if (multiFingerGestureSupported) {
       builder
-          .addPages(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_LOOKOUT))
+          .addPages(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_SENDING_MESSAGES))
           .addPageEndOfSection(
               getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_CHECKING_NOTIFICATIONS));
     } else {
-      builder.addPageEndOfSection(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_LOOKOUT));
+      builder.addPageEndOfSection(getInitialPageBuilder(PAGE_ID_ADDITIONAL_TIPS_SENDING_MESSAGES));
     }
     // Practice keyboard shortcuts page.
     if (FeatureFlagReader.enableKeyboardLearnModePage(context) && multiFingerGestureSupported) {
