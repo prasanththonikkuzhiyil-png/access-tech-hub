@@ -187,7 +187,9 @@ object SettingsSearch {
 
   /**
    * Returns what finds the rows of [fragment]'s screen that [include] accepts, by title, or
-   * [EXTRA_SEARCH_NAME], and summary. Choosing one calls [open] with the row.
+   * [EXTRA_SEARCH_NAME], and summary. Choosing one calls [open] with the row. A row inside a
+   * category is listed with the categories it is in, so that a result says where on the screen it
+   * is, as a result of the main settings screen names its screens.
    */
   @JvmStatic
   fun rowFinder(
@@ -197,12 +199,14 @@ object SettingsSearch {
   ): LiveSearch.Finder =
     LiveSearch.Finder { words ->
       val rows = mutableListOf<Preference>()
-      fragment.preferenceScreen?.let { collectRows(it, include, rows) }
+      val folders = mutableListOf<List<CharSequence>>()
+      fragment.preferenceScreen?.let { collectRows(it, include, rows, folders) }
       val candidates =
-        rows.map { row ->
+        rows.mapIndexed { index, row ->
           Candidate(
             row.peekExtras()?.getString(EXTRA_SEARCH_NAME) ?: row.title ?: "",
             listOf(row.summary),
+            folders[index].takeIf { it.isNotEmpty() }?.let { path(it) },
             alwaysShowDetails = true,
           )
         }
@@ -222,6 +226,8 @@ object SettingsSearch {
     group: PreferenceGroup,
     include: Predicate<Preference>,
     rows: MutableList<Preference>,
+    folders: MutableList<List<CharSequence>>? = null,
+    inGroup: List<CharSequence> = emptyList(),
   ) {
     for (i in 0 until group.preferenceCount) {
       val preference = group.getPreference(i)
@@ -232,9 +238,14 @@ object SettingsSearch {
         continue
       }
       if (preference is PreferenceGroup) {
-        collectRows(preference, include, rows)
+        // The title of a category the row is in, which a result lists to say where it is. The
+        // screen itself has no title, so the top of the screen adds nothing.
+        val title = preference.title
+        val groupPath = if (title.isNullOrEmpty()) inGroup else inGroup + title
+        collectRows(preference, include, rows, folders, groupPath)
       } else if (preference.isEnabled && !preference.title.isNullOrEmpty() && include.test(preference)) {
         rows += preference
+        folders?.add(inGroup)
       }
     }
   }

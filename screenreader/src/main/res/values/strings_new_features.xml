@@ -120,7 +120,11 @@
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
     <string name="new_features_0_8_0_cyrillic">Text recognition reads Russian, Ukrainian and other languages written in Cyrillic, with a model that you download. Go to Settings, Image and screen descriptions, Cyrillic text recognition.</string>
     <!-- Page title of this build's update notes, the page the New features row in Help and feedback opens. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_28_title">What changed in this update</string>
+    <string name="new_features_1_29_title">What changed in this update</string>
+    <!-- Heading of the update note about search on a settings screen. [CHAR_LIMIT=60] -->
+    <string name="new_features_1_29_search_heading">Search says where a result is</string>
+    <!-- Update note about search. "Screen reader menu" and "Reading controls" are names of screens in Settings. [CHAR_LIMIT=NONE] -->
+    <string name="new_features_1_29_search">A search inside a settings screen now lists the category each result is in, as a search on the main settings screen lists the screens it is under. On the Screen reader menu screen, for example, a result says whether it is under Reading or under Special features.</string>
     <!-- Heading of the update note about updates on watches. [CHAR_LIMIT=60] -->
     <string name="new_features_1_28_watch_updates_heading">Updates on watches</string>
     <!-- Update note about updates on watches. "Updates and installation" is a screen in Settings. [CHAR_LIMIT=NONE] -->
