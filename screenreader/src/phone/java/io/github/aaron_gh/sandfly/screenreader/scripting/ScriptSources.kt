@@ -66,10 +66,12 @@ enum class SourceKind(val prefs: String, private val extensions: List<String>) {
 object ScriptSources {
   private const val KEY_SOURCES = "sources"
   private const val KEY_OFFICIAL_ADDED = "official_added"
-  /** The scripts that SandFly's developer publishes. */
-  const val OFFICIAL_SCRIPTS = "https://github.com/aaron-gh/sandfly-scripts"
-  /** The sound themes that SandFly's developer publishes. */
-  const val OFFICIAL_SOUND_THEMES = "https://github.com/aaron-gh/sandfly-themes"
+  /** The scripts that this app publishes. */
+  const val OFFICIAL_SCRIPTS =
+    "https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-scripts"
+  /** The sound themes that this app publishes. */
+  const val OFFICIAL_SOUND_THEMES =
+    "https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-themes"
   private const val CONNECT_TIMEOUT_MS = 15_000
   private const val READ_TIMEOUT_MS = 30_000
   private const val MAX_REDIRECTS = 5
