@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">ಬ್ರೈಲ್ ಕೀಬೋರ್ಡ್: ಸ್ಪೇಸ್</string>
     <string name="theme_sound_braille_delete">ಬ್ರೈಲ್ ಕೀಬೋರ್ಡ್: ಅಳಿಸುವಿಕೆ</string>
     <string name="theme_sound_braille_new_line">ಬ್ರೈಲ್ ಕೀಬೋರ್ಡ್: ಹೊಸ ಸಾಲು</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">ಧ್ವನಿ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ</string>
     <string name="theme_sound_preview">ಆಲಿಸಿ</string>
     <string name="theme_sound_none">ಶಬ್ದವಿಲ್ಲ</string>

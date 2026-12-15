@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">Ikhibhodi ye-Braille: isikhala</string>
     <string name="theme_sound_braille_delete">Ikhibhodi ye-Braille: susa</string>
     <string name="theme_sound_braille_new_line">Ikhibhodi ye-Braille: umugqa omusha</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">Khetha ifayela lomsindo</string>
     <string name="theme_sound_preview">Lalela</string>
     <string name="theme_sound_none">Awukho umsindo</string>

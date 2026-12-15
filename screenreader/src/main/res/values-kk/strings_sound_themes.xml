@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">Брайль пернетақтасы: бос орын</string>
     <string name="theme_sound_braille_delete">Брайль пернетақтасы: жою</string>
     <string name="theme_sound_braille_new_line">Брайль пернетақтасы: жаңа жол</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">Дыбыс файлын таңдау</string>
     <string name="theme_sound_preview">Тыңдап көру</string>
     <string name="theme_sound_none">Дыбыссыз</string>

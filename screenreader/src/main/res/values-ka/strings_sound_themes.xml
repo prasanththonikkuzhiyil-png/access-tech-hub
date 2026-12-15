@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">ბრაილის კლავიატურა: ჰარი</string>
     <string name="theme_sound_braille_delete">ბრაილის კლავიატურა: წაშლა</string>
     <string name="theme_sound_braille_new_line">ბრაილის კლავიატურა: ახალი სტრიქონი</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">ხმის ფაილის არჩევა</string>
     <string name="theme_sound_preview">მოსმენა</string>
     <string name="theme_sound_none">ხმის გარეშე</string>

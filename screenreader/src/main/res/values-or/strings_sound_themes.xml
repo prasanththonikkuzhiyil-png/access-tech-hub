@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">ବ୍ରେଲି କୀବୋର୍ଡ୍: ସ୍ପେସ୍</string>
     <string name="theme_sound_braille_delete">ବ୍ରେଲି କୀବୋର୍ଡ୍: ଡିଲିଟ୍</string>
     <string name="theme_sound_braille_new_line">ବ୍ରେଲି କୀବୋର୍ଡ୍: ନୂଆ ଧାଡ଼ି</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">ଏକ ଧ୍ୱନି ଫାଇଲ୍ ବାଛନ୍ତୁ</string>
     <string name="theme_sound_preview">ଶୁଣନ୍ତୁ</string>
     <string name="theme_sound_none">କୌଣସି ଶବ୍ଦ ନାହିଁ</string>

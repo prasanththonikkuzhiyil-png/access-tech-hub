@@ -63,7 +63,6 @@
     <string name="theme_sound_braille_space">Брайлова клавиатура: интервал</string>
     <string name="theme_sound_braille_delete">Брайлова клавиатура: изтриване</string>
     <string name="theme_sound_braille_new_line">Брайлова клавиатура: нов ред</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">Избор на звуков файл</string>
     <string name="theme_sound_preview">Прослушване</string>
     <string name="theme_sound_none">Без звук</string>

@@ -517,7 +517,6 @@
   <string name="theme_sound_braille_space">Klawiatura brajlowska: spacja</string>
   <string name="theme_sound_braille_delete">Klawiatura brajlowska: usuwanie</string>
   <string name="theme_sound_braille_new_line">Klawiatura brajlowska: nowy wiersz</string>
-  <string xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
   <string name="theme_sound_choose">Wybierz plik dźwiękowy</string>
   <string name="theme_sound_preview">Odsłuchaj</string>
   <string name="theme_sound_use_default">Użyj dźwięku Access Tech Screen Reader</string>

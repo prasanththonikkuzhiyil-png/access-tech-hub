@@ -163,7 +163,7 @@ You can replace any sound of a theme with a sound file. To replace sounds withou
 
 1. Go to **Sound and vibration** > **Sound themes**.
 2. Choose a theme, then **Sounds**.
-3. Choose a sound. The dialog title shows the sound and its file name, such as "Click (tick)".
+3. Choose a sound. The dialog title shows the sound's name, such as "Click".
 4. Choose one of these:
    - **Choose a sound file**: opens the file picker. A sound can be up to 5 MB, in WAV, OGG, MP3 or FLAC format.
    - **Choose from folder**: lists the sound files and subfolders of a folder. The first time, the folder picker opens to choose the folder. See [](#sound-themes-folder).
@@ -214,7 +214,7 @@ To leave without saving, go back and choose **Discard**. **Keep editing** return
 
 A theme file is a ZIP file with a `theme.json` file and the sound files, in the same folder. The folder can also be inside one folder of the ZIP file, as in a ZIP file that GitHub makes of a repository, so a GitHub repository with `theme.json` and the sounds at the top is a theme. A ZIP file of sounds without `theme.json` also installs, with the name of the file.
 
-- Name each sound file after the sound it replaces, with the extension of its format, such as `focus.wav` or `tick.ogg`. The dialog of each sound in **Sounds** shows its file name. A theme needs only the sounds it changes.
+- Name each sound file after the sound it replaces, with the extension of its format, such as `focus.wav` or `tick.ogg`. **Save as a theme file** shows those names as the file names of the sounds the theme replaces. A theme needs only the sounds it changes.
 - WAV, OGG, MP3, FLAC, M4A, AAC and Opus files work, up to 5 MB each and 50 MB for the theme. A file Android can't play is left out at installation.
 - `theme.json` can set the name, author, description, license and website of the theme, its control sound settings, sounds set to no sound, and vibrations. A vibration can have up to three forms, for the three vibration types.
 - License and readme files, such as `LICENSE.txt` or `README.md`, are kept with the theme. Other files are left out.

@@ -75,7 +75,6 @@
     <string name="theme_sound_braille_space">Braillova tipkovnica: presledek</string>
     <string name="theme_sound_braille_delete">Braillova tipkovnica: brisanje</string>
     <string name="theme_sound_braille_new_line">Braillova tipkovnica: nova vrstica</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">Izberi zvočno datoteko</string>
     <string name="theme_sound_preview">Predvajaj</string>
     <string name="theme_sound_none">Brez zvoka</string>

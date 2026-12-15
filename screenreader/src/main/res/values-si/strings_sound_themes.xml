@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">බ්‍රේල් යතුරු පුවරුව: ඉඩ</string>
     <string name="theme_sound_braille_delete">බ්‍රේල් යතුරු පුවරුව: මැකීම</string>
     <string name="theme_sound_braille_new_line">බ්‍රේල් යතුරු පුවරුව: නව පේළිය</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">ශබ්ද ගොනුවක් තෝරන්න</string>
     <string name="theme_sound_preview">සවන් දෙන්න</string>
     <string name="theme_sound_none">ශබ්දයක් නැත</string>

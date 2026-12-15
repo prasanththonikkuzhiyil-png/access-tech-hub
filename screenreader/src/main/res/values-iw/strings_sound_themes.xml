@@ -72,7 +72,6 @@
     <string name="theme_sound_braille_space">מקלדת ברייל: רווח</string>
     <string name="theme_sound_braille_delete">מקלדת ברייל: מחיקה</string>
     <string name="theme_sound_braille_new_line">מקלדת ברייל: שורה חדשה</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">בחירת קובץ צליל</string>
     <string name="theme_sound_preview">השמעה</string>
     <string name="theme_sound_none">ללא צליל</string>

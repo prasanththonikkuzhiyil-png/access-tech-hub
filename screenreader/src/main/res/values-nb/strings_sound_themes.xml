@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">Punktskrifttastatur: mellomrom</string>
     <string name="theme_sound_braille_delete">Punktskrifttastatur: slett</string>
     <string name="theme_sound_braille_new_line">Punktskrifttastatur: ny linje</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">Velg en lydfil</string>
     <string name="theme_sound_preview">Spill av</string>
     <string name="theme_sound_none">Ingen lyd</string>

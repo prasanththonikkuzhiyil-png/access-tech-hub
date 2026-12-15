@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">બ્રેઇલ કીબોર્ડ: સ્પેસ</string>
     <string name="theme_sound_braille_delete">બ્રેઇલ કીબોર્ડ: ડિલીટ</string>
     <string name="theme_sound_braille_new_line">બ્રેઇલ કીબોર્ડ: નવી લાઇન</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">સાઉન્ડ ફાઇલ પસંદ કરો</string>
     <string name="theme_sound_preview">સાંભળો</string>
     <string name="theme_sound_none">કોઈ અવાજ નહીં</string>

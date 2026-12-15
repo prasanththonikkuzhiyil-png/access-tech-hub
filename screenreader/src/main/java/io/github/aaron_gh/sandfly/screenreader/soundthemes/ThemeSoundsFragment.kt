@@ -545,7 +545,7 @@ class ThemeSoundsFragment : SandFlyBaseFragment() {
           }
     }
     AlertDialog.Builder(context)
-      .setTitle(getString(R.string.theme_sound_dialog_title, getString(item.title), item.key))
+      .setTitle(getString(item.title))
       .setItems(choices.map { getString(it.first) }.toTypedArray()) { _, which ->
         choices[which].second()
       }

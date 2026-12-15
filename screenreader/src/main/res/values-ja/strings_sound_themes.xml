@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">点字キーボード: スペース</string>
     <string name="theme_sound_braille_delete">点字キーボード: 削除</string>
     <string name="theme_sound_braille_new_line">点字キーボード: 改行</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">サウンドファイルを選択</string>
     <string name="theme_sound_preview">試聴</string>
     <string name="theme_sound_none">音なし</string>

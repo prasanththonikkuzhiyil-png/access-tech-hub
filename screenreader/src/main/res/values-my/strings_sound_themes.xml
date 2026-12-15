@@ -69,7 +69,6 @@
     <string name="theme_sound_braille_space">မျက်မမြင်စာရေးစနစ် လက်ကွက်- နေရာလွတ်</string>
     <string name="theme_sound_braille_delete">မျက်မမြင်စာရေးစနစ် လက်ကွက်- ဖျက်ခြင်း</string>
     <string name="theme_sound_braille_new_line">မျက်မမြင်စာရေးစနစ် လက်ကွက်- စာကြောင်းအသစ်</string>
-    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
     <string name="theme_sound_choose">အသံဖိုင် ရွေးရန်</string>
     <string name="theme_sound_preview">နားထောင်ရန်</string>
     <string name="theme_sound_none">အသံမရှိ</string>
