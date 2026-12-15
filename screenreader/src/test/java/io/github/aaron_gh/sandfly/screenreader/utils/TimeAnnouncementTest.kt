@@ -23,7 +23,6 @@ import io.github.aaron_gh.sandfly.screenreader.individualfeedback.IndividualFeed
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import org.junit.After
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -93,9 +92,19 @@ class TimeAnnouncementTest {
 
   @Test
   fun theChoicesAreSoundsWithAFileOfTheirOwn() {
-    val choices = TimeAnnouncement.soundChoices(context).map { it.key }
-    assertTrue("focus" in choices)
-    assertTrue("complete" in choices)
-    assertFalse(IndividualFeedbackSettings.UNLOCK in choices)
+    val choices = TimeAnnouncement.soundChoices(context)
+    val keys = choices.map { it.key }
+    assertTrue("focus" in keys)
+    assertTrue("complete" in keys)
+    // Every choice has a file to play, whichever sound it is.
+    for (choice in choices) {
+      val name = choice.resourceNames.first()
+      assertTrue(
+        "$name has no sound file",
+        context.resources.getIdentifier(name, "raw", context.packageName) != 0,
+      )
+    }
+    // Unlock has a file of its own, so it can be chosen like any other sound.
+    assertTrue(IndividualFeedbackSettings.UNLOCK in keys)
   }
 }
