@@ -17,7 +17,9 @@
 package io.github.aaron_gh.sandfly.screenreader.scripting
 
 import io.github.aaron_gh.sandfly.screenreader.network.NetworkForeground
+import java.io.ByteArrayOutputStream
 import java.io.IOException
+import java.io.InputStream
 import java.net.HttpURLConnection
 import java.net.MalformedURLException
 import java.net.URL
@@ -127,4 +129,16 @@ object ScriptFetch {
       ?.trim('"', ' ')
       ?.let { runCatching { Charset.forName(it) }.getOrNull() }
       ?: Charsets.UTF_8
+}
+
+/** Reads at most [limit] bytes. */
+fun InputStream.readAtMost(limit: Int): ByteArray {
+  val out = ByteArrayOutputStream()
+  val buffer = ByteArray(16 * 1024)
+  while (out.size() < limit) {
+    val read = read(buffer, 0, minOf(buffer.size, limit - out.size()))
+    if (read < 0) break
+    out.write(buffer, 0, read)
+  }
+  return out.toByteArray()
 }

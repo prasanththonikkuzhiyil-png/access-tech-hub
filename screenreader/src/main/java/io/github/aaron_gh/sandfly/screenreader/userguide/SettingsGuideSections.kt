@@ -209,7 +209,6 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.scripting.ScriptReadFragment" to "scripts-builder-rules",
       "$SANDFLY.scripting.ScriptBuiltCommandFragment" to "scripts-builder-commands",
       "$SANDFLY.scripting.ScriptSpeechChangeFragment" to "scripts-builder-speech",
-      "$SANDFLY.scripting.DirectoryNotificationsFragment" to "scripts-directory-reviews",
       "$SANDFLY.labeling.LabelManagerSummaryActivity" to "scripts-labels-manage",
       "$SANDFLY.labeling.LabelManagerPackageActivity" to "scripts-labels-manage",
       // Pause, profiles, backup.
