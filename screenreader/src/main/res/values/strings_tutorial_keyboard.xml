@@ -3,7 +3,7 @@
     <!-- Name of SandFly's interactive keyboard tutorial, and the heading of its list of lessons. [CHAR LIMIT=40] -->
     <string name="sandfly_keyboard_tutorial_title">Access Tech Screen Reader keyboard tutorial</string>
     <!-- Instruction of a step whose command has no keyboard shortcut. [CHAR LIMIT=NONE] -->
-    <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="Next item">%1$s</xliff:g> has no keyboard shortcut. Assign one in Commands, or use Skip step.</string>
+    <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="Next item">%1$s</xliff:g> has no keyboard shortcut. Assign one in Menus and controls &gt; Commands, or use Skip step.</string>
     <!-- How the keys that turn browse mode on or off are named in an instruction: a key pressed twice. [CHAR LIMIT=40] -->
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Meta">%1$s</xliff:g> twice</string>
     <!-- Said when a lesson is done and focus moves to the button that starts the next lesson. [CHAR LIMIT=NONE] -->

@@ -63,7 +63,6 @@ import io.github.aaron_gh.sandfly.screenreader.gesture.AppShortcutActions
 import io.github.aaron_gh.sandfly.screenreader.gesture.OpenAppActions
 import io.github.aaron_gh.sandfly.screenreader.keyboard.ArrowKeyNav
 import io.github.aaron_gh.sandfly.screenreader.keyboard.KeyCombo
-import io.github.aaron_gh.sandfly.screenreader.keyboard.KeyComboModel
 import io.github.aaron_gh.sandfly.screenreader.keyboard.SandFlyKey
 import io.github.aaron_gh.sandfly.screenreader.keyboard.SandFlyPhysicalKeyboardShortcut
 import io.github.aaron_gh.sandfly.screenreader.quicksettings.TileCommands
@@ -562,17 +561,13 @@ class TutorialActivity : AppCompatActivity() {
     val model = manager.keyComboModel ?: return null
     val value = commandValue(action)
     if (value == getString(R.string.shortcut_value_toggle_browse_mode)) {
-      // Browse mode turns on and off with the SandFly key pressed twice, or with its own shortcut
-      // where the keymap has no double press.
+      // Browse mode turns on and off with the SandFly key pressed twice, or with the keymap's own
+      // shortcut where it has no double press. Both are the one shortcut, saved under _extra.
       if (!manager.isBrowseModeSupported) return null
-      val twice = model.getKeyComboForKey(getString(R.string.keycombo_shortcut_other_toggle_browse_mode))
-      if (twice.keyComboCode == KeyComboModel.KEY_COMBO_CODE_UNASSIGNED.toLong()) {
-        return CommandBindings.keyboardShortcutText(
-          manager,
-          getString(R.string.keycombo_shortcut_other_toggle_browse_mode_extra),
-        )
-      }
-      return manager.getKeyComboStringRepresentation(twice)
+      return CommandBindings.keyboardShortcutText(
+        manager,
+        getString(R.string.keycombo_shortcut_other_toggle_browse_mode_extra),
+      )
     }
     val key =
       Commands.keyboardActionFor(this, value)?.getKey(resources)?.takeIf {
