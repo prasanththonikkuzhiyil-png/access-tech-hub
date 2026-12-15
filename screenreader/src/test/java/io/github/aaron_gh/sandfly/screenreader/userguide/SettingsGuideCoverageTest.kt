@@ -17,7 +17,6 @@
 package io.github.aaron_gh.sandfly.screenreader.userguide
 
 import android.content.Context
-import io.github.aaron_gh.sandfly.screenreader.R
 import java.io.File
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -68,12 +67,18 @@ class SettingsGuideCoverageTest {
     val sections = guideSections()
     assertTrue("no headings were read from the English guide", sections.isNotEmpty())
 
-    val screens = screens(context)
-    assertTrue("only ${screens.size} screens were read from the preference XML", screens.size > 50)
+    val names = preferenceXmlNames()
+    val found = screens(context, names)
+    val rows = found.screens
+    assertTrue(
+      "looked for preference XML in ${preferenceXmlDirs().joinToString()}, found ${names.size} files, " +
+        "${found.inBuild} of them in this build, and ${rows.size} rows that open a screen",
+      rows.size > 50,
+    )
 
     val withoutHelp = mutableListOf<String>()
     val wrongName = mutableListOf<String>()
-    for (screen in screens) {
+    for (screen in rows) {
       if (screen.title in runtimeSections) continue
       if (screen.title.contains("%")) continue
       val name = "${screen.xml}: ${screen.fragment.substringAfterLast('.')} \"${screen.title}\""
@@ -95,22 +100,27 @@ class SettingsGuideCoverageTest {
     assertEquals(emptyList<String>(), wrongName)
   }
 
+  /** The rows that open a screen, and how many of the files were in this build. */
+  private class Found(val screens: List<Screen>, val inBuild: Int)
+
   /** The screens that a row of a preference XML opens, in the order of the XML files. */
-  private fun screens(context: Context): List<Screen> {
+  private fun screens(context: Context, names: List<String>): Found {
     val android = "http://schemas.android.com/apk/res/android"
     val screens = mutableListOf<Screen>()
-    for (name in R.xml::class.java.declaredFields.map { field -> field.name }) {
-      val id = R.xml::class.java.getField(name).getInt(null)
-      val parser =
-        try {
-          context.resources.getXml(id)
-        } catch (e: Exception) {
-          continue
-        }
+    var inBuild = 0
+    for (name in names) {
+      // A file of another build, such as the watch build, is not in this one's resources.
+      val id =
+        context.resources.getIdentifier(name, "xml", null)
+          .takeIf { it != 0 } ?: context.resources.getIdentifier(name, "xml", context.packageName)
+      if (id == 0) continue
+      inBuild++
+      val parser = context.resources.getXml(id)
       try {
         while (parser.next() != XmlPullParser.END_DOCUMENT) {
           if (parser.eventType != XmlPullParser.START_TAG) continue
-          val fragment = parser.getAttributeValue(null, "fragment") ?: continue
+          // android:fragment is in the android namespace, so a null namespace does not find it.
+          val fragment = parser.getAttributeValue(android, "fragment") ?: continue
           val title = parser.getAttributeResourceValue(android, "title", 0)
           if (title == 0) continue
           screens += Screen(name, fragment, context.getString(title))
@@ -119,8 +129,27 @@ class SettingsGuideCoverageTest {
         parser.close()
       }
     }
-    return screens
+    return Found(screens, inBuild)
   }
+
+  /** The names of the preference XML files of this module, from the res folders of its sources. */
+  private fun preferenceXmlNames(): List<String> =
+    preferenceXmlDirs()
+      .flatMap { dir -> dir.listFiles { file -> file.name.endsWith(".xml") }.orEmpty().map { it.nameWithoutExtension } }
+      .distinct()
+      .sorted()
+
+  /**
+   * The res/xml folders of this module's sources, whether the test runs in the module's folder or in
+   * the folder of the whole project.
+   */
+  private fun preferenceXmlDirs(): List<File> =
+    listOf(File("."), File("screenreader"))
+      .map { module -> File(module, "src") }
+      .filter { it.isDirectory }
+      .flatMap { src -> src.listFiles().orEmpty().toList() }
+      .map { sourceSet -> File(sourceSet, "res/xml") }
+      .filter { it.isDirectory }
 
   /** The text of each heading of the English guide and the headings under it, by heading ID. */
   private fun guideSections(): Map<String, String> {
