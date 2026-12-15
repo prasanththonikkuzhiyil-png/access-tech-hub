@@ -1,10 +1,10 @@
-# Taking keys from SandFly
+# Taking keys from Access Tech Screen Reader
 
-An app can take keys from SandFly: every key or only some, while it is in front or also while another app is. SandFly leaves the keys an app takes to Android without doing anything with them, so no SandFly command runs and speech doesn't stop. An app can declare this in its manifest, by activity and by a state it sets, and change it while it runs.
+An app can take keys from Access Tech Screen Reader: every key or only some, while it is in front or also while another app is. Access Tech Screen Reader leaves the keys an app takes to Android without doing anything with them, so no Access Tech Screen Reader command runs and speech doesn't stop. An app can declare this in its manifest, by activity and by a state it sets, and change it while it runs.
 
 ## Where the keys go
 
-Android gives each key to every accessibility service that filters keys, and then, if none of them handles it, to the window with input focus. Taking a key from SandFly means SandFly doesn't handle it. Then:
+Android gives each key to every accessibility service that filters keys, and then, if none of them handles it, to the window with input focus. Taking a key from Access Tech Screen Reader means Access Tech Screen Reader doesn't handle it. Then:
 
 *   While your app is in front, its focused window gets the key, unless another accessibility service handles it.
 *   While your app isn't in front, the key goes to the app in front, unless an accessibility service handles it. To get keys in the background, your app needs an accessibility service of its own that requests key filtering (`flagRequestFilterKeyEvents` and `canRequestFilterKeyEvents`) and handles the keys in `onKeyEvent`.
@@ -12,14 +12,14 @@ Android gives each key to every accessibility service that filters keys, and the
 ## What the user controls
 
 *   Every app that declares keyboard input or declares the permission below can take keys, until the user unchecks it in **Keyboard shortcuts** > **Keyboard input to apps**. Nothing your app declares or asks for has any effect then.
-*   The keys of **Turn SandFly keyboard input on or off** stay with SandFly. Pressed while your app takes every key, they stop your app from taking any key until it makes a request or sets its state again, or comes to the front again. Pressed again, they give the keys back.
+*   The keys of **Turn Access Tech Screen Reader keyboard input on or off** stay with Access Tech Screen Reader. Pressed while your app takes every key, they stop your app from taking any key until it makes a request or sets its state again, or comes to the front again. Pressed again, they give the keys back.
 *   While the device is locked, only an app in front takes keys.
-*   SandFly says "Keyboard input to" and your app's name when your app starts taking every key, and "SandFly keyboard input on" when it stops. Taking some keys says nothing.
-*   The volume keys stay with SandFly unless your app names them. Holding both volume keys to unlock touch always works.
+*   Access Tech Screen Reader says "Keyboard input to" and your app's name when your app starts taking every key, and "Access Tech Screen Reader keyboard input on" when it stops. Taking some keys says nothing.
+*   The volume keys stay with Access Tech Screen Reader unless your app names them. Holding both volume keys to unlock touch always works.
 
 ## Which keys apply
 
-For each app, SandFly uses the first of these that applies:
+For each app, Access Tech Screen Reader uses the first of these that applies:
 
 1.  The last request your app made while it runs, until it calls `reset`.
 2.  The rules in your manifest declaration that match the current activity and state.
@@ -57,16 +57,16 @@ In `res/xml/keyboard_input.xml`, each `<keys>` element inside `<keyboard-input>`
 
 | Attribute | Meaning |
 | --- | --- |
-| `codes` | The keys, separated by spaces or commas: names as `KeyEvent` writes them, with or without `KEYCODE_`, such as `F1` or `KEYCODE_F1`, or numbers. Without `codes`, every key except the volume keys. A name SandFly doesn't know skips the rule. |
+| `codes` | The keys, separated by spaces or commas: names as `KeyEvent` writes them, with or without `KEYCODE_`, such as `F1` or `KEYCODE_F1`, or numbers. Without `codes`, every key except the volume keys. A name Access Tech Screen Reader doesn't know skips the rule. |
 | `activity` | The activity in front, as the manifest writes it: `.RemoteActivity`, `RemoteActivity` or `com.example.remote.RemoteActivity`. `*` matches any activity. |
 | `state` | The state your app last set with `setState`. A rule with a state doesn't match until your app sets that state. |
 | `background` | `true`: the rule applies also while your app isn't in front. A rule with an `activity` applies only while your app is in front. |
 
-A rule without `activity` or `state` applies in every activity or every state. Matching rules add up. SandFly reads up to 64 rules, up to 256 keys in each, and skips elements it doesn't know.
+A rule without `activity` or `state` applies in every activity or every state. Matching rules add up. Access Tech Screen Reader reads up to 64 rules, up to 256 keys in each, and skips elements it doesn't know.
 
 An empty `<keyboard-input />` takes no keys until your app asks for them.
 
-SandFly learns which activity is in front when the activity opens. If SandFly starts while one of your activities is already open, rules that name an activity apply from the next activity that opens. SandFly reads the declaration again when your app is updated.
+Access Tech Screen Reader learns which activity is in front when the activity opens. If Access Tech Screen Reader starts while one of your activities is already open, rules that name an activity apply from the next activity that opens. Access Tech Screen Reader reads the declaration again when your app is updated.
 
 ## Asking while your app runs
 
@@ -76,9 +76,9 @@ Declare the permission in your manifest:
 <uses-permission android:name="io.github.aaron_gh.sandfly.permission.KEYBOARD_INPUT" />
 ```
 
-SandFly checks that your manifest declares the permission, not whether Android granted it: Android grants it only if SandFly was installed before your app was installed or last updated.
+Access Tech Screen Reader checks that your manifest declares the permission, not whether Android granted it: Android grants it only if Access Tech Screen Reader was installed before your app was installed or last updated.
 
-On Android 11 and later, also make SandFly visible to your app:
+On Android 11 and later, also make Access Tech Screen Reader visible to your app:
 
 ```xml
 <queries>
@@ -94,7 +94,7 @@ val intent =
 context.bindService(intent, connection, Context.BIND_AUTO_CREATE)
 ```
 
-Every call passes a client binder: any `Binder` your app creates once and keeps for as long as its process runs. When the process ends, SandFly drops your app's request and state.
+Every call passes a client binder: any `Binder` your app creates once and keeps for as long as its process runs. When the process ends, Access Tech Screen Reader drops your app's request and state.
 
 ```kotlin
 val client = Binder()
@@ -133,6 +133,6 @@ Each request replaces the one before it. Calls are one-way and return at once. A
 
 A key goes where its press went: when your app starts or stops taking a key while it is held down, its repeats and release still go where the press went.
 
-If SandFly restarts, the connection reports `onServiceDisconnected`, then `onServiceConnected` when SandFly is back. Send your request and state again in `onServiceConnected`.
+If Access Tech Screen Reader restarts, the connection reports `onServiceDisconnected`, then `onServiceConnected` when Access Tech Screen Reader is back. Send your request and state again in `onServiceConnected`.
 
-SandFly 0.8.0 and earlier have no keyboard input service: `bindService` returns false.
+Access Tech Screen Reader 0.8.0 and earlier have no keyboard input service: `bindService` returns false.
