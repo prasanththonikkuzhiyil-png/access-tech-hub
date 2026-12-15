@@ -245,7 +245,7 @@ object SpellDictionaries {
         val message =
           if (succeeded) R.string.sandfly_keyboard_dictionary_downloaded
           else R.string.sandfly_keyboard_dictionary_download_failed
-        Toast.makeText(app, message, Toast.LENGTH_SHORT).show()
+        Toast.makeText(app, app.getString(message, language.displayName), Toast.LENGTH_SHORT).show()
         listeners.toList().forEach { it(language, succeeded) }
       }
     }

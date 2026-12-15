@@ -5354,10 +5354,10 @@
     <string name="title_pref_sandfly_keyboard_delete_dictionary">Delete dictionary</string>
     <!-- Message of the Download dictionary dialog: the language and the download size, such as "English (UK), 555 kB". -->
     <string name="sandfly_keyboard_download_dictionary_message"><xliff:g id="language" example="English (UK)">%1$s</xliff:g>, <xliff:g id="size" example="555 kB">%2$s</xliff:g></string>
-    <!-- Shown when a spelling dictionary download ends. -->
-    <string name="sandfly_keyboard_dictionary_downloaded">Dictionary downloaded</string>
-    <!-- Shown when a spelling dictionary download fails. -->
-    <string name="sandfly_keyboard_dictionary_download_failed">Dictionary download failed</string>
+    <!-- Shown when a spelling dictionary download ends, with the language, such as "English (UK) dictionary downloaded". -->
+    <string name="sandfly_keyboard_dictionary_downloaded"><xliff:g id="language" example="English (UK)">%1$s</xliff:g> dictionary downloaded</string>
+    <!-- Shown when a spelling dictionary download fails, with the language and what to try. -->
+    <string name="sandfly_keyboard_dictionary_download_failed">Could not download the <xliff:g id="language" example="English (UK)">%1$s</xliff:g> dictionary. Check the internet connection.</string>
     <!-- Shown after Delete dictionary. -->
     <string name="sandfly_keyboard_dictionary_deleted">Dictionary deleted</string>
     <!-- Summary of Speak password characters. -->
@@ -7501,7 +7501,7 @@
     <!-- Title of the notification shown when a debuggable app, usually a developer's own build, uses a deprecated name of a SandFly API. The app's name is filled in. [CHAR LIMIT=NONE] -->
     <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> uses deprecated Access Tech Screen Reader API names</string>
     <!-- One line of that notification for each deprecated name the app used: the deprecated name, then the name to use instead. [CHAR LIMIT=NONE] -->
-    <string name="deprecated_api_replace">Replace <xliff:g id="deprecated_name" example="fyi.quin.backtalk.action.SPEAK">%1$s</xliff:g> with <xliff:g id="name" example="io.github.aaron_gh.sandfly.action.SPEAK">%2$s</xliff:g>.</string>
+    <string name="deprecated_api_replace">Replace <xliff:g id="deprecated_name" example="com.example.old.action.SPEAK">%1$s</xliff:g> with <xliff:g id="name" example="com.example.new.action.SPEAK">%2$s</xliff:g>.</string>
   <!-- Image and screen descriptions settings: title of the screen that lists the languages, such as Russian, Arabic, Hebrew, Greek and Thai, whose text recognition models can be downloaded and deleted there. [CHAR LIMIT=NONE] -->
   <string name="title_pref_text_recognition_models">Text recognition models</string>
   <!-- Spoken once after SandFly starts, when text in an image or on the screen is recognized for a language, such as Russian or Arabic, whose text recognition model isn't downloaded, so only Latin letters are read. The language's name is filled in. "Image and screen descriptions" and "Text recognition models" are the titles of the settings screens where the model is downloaded. [CHAR LIMIT=NONE] -->
