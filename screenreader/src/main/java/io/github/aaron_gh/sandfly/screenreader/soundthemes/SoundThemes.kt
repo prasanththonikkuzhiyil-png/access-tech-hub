@@ -811,12 +811,16 @@ object SoundThemes {
   private fun backtalk(context: Context): SoundTheme {
     val directory = File(themesDirectory(context), BACKTALK)
     val stored = read(directory)
-    val manifest = stored?.manifest ?: SoundThemeManifest(name = BACKTALK_NAME)
-    return SoundTheme(
-      BACKTALK,
-      manifest,
-      directory,
-    )
+    val theme =
+      SoundTheme(
+        BACKTALK,
+        stored?.manifest ?: SoundThemeManifest(name = BACKTALK_NAME),
+        directory,
+      )
+    // The sounds the built-in theme has none of, unless a sound of the person's own is there: a
+    // stored theme, which is one they changed, keeps every choice it has.
+    val silenced = SILENCED_SOUNDS - soundFiles(theme).keys
+    return theme.copy(manifest = theme.manifest.copy(sounds = silenced + theme.manifest.sounds))
   }
 
   private fun read(directory: File): SoundTheme? {
@@ -921,6 +925,61 @@ object SoundThemes {
 
   /** The name of Backtalk's theme in theme files, which the settings show translated. */
   private const val BACKTALK_NAME = "Backtalk"
+
+  /**
+   * The sounds the built-in theme has no sound for, so that they play nothing and the settings say
+   * so, rather than a sound that is only silence. A sound of the person's own, or a theme's, plays
+   * again as soon as one is chosen for it.
+   */
+  private val SILENCED_SOUNDS: Map<String, String> =
+    setOf(
+        "next_reading_control",
+        "previous_reading_control",
+        "edge_gesture_bottom",
+        "edge_gesture_middle",
+        "edge_gesture_top",
+        "insertion_point_moved",
+        "column_wrap",
+        "column_wrap_back",
+        "wrap_around",
+        "formatting",
+        "emoji",
+        "screen_hidden",
+        "screen_shown",
+        "loading",
+        "model_loading",
+        "browse_mode_on_v4_2",
+        "browse_mode_off_v4_2",
+        "keyboard_opened",
+        "keyboard_closed",
+        "sandfly_notification",
+        "full_charge",
+        "radial_menu",
+        "display_connected",
+        "display_disconnected",
+        "double_beep",
+        "turn_on",
+        "turn_off",
+        "calibration_done",
+        "control_button",
+        "control_checkbox",
+        "control_radio_button",
+        "control_edit_text",
+        "control_combo_box",
+        "control_slider",
+        "control_link",
+        "control_image",
+        "control_tab",
+        "control_menu_item",
+        "control_list_item",
+        "control_tree_item",
+        "agentic_interaction_start",
+        "agentic_interaction_complete",
+        "agentic_interaction_ask",
+        "agentic_interaction_sensitive_stop",
+        "agentic_interaction_fail",
+      )
+      .associateWith { SoundThemeManifest.NONE }
 }
 
 /**
