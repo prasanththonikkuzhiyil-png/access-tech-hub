@@ -64,7 +64,7 @@ class UserGuideTest {
     assertTrue(html.contains("href=\"?section=contents\""))
   }
 
-  /** Only the English chapters and the appendix are packaged; the other languages stay in the repo. */
+  /** Only the English chapters and the appendix are packaged. */
   @Test
   fun packagesOnlyTheEnglishGuide() {
     val context = RuntimeEnvironment.getApplication() as Context

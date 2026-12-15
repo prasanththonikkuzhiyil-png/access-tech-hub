@@ -127,7 +127,7 @@ abstract class UserGuideAssets extends DefaultTask {
         files.sync {
             into(output.get().asFile)
             from(guideDir) {
-                // English only, like the interface. The other languages stay in docs/user-guide.
+                // English only, like the interface.
                 include 'en/*.md'
                 into 'user-guide'
             }

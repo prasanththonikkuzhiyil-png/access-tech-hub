@@ -6,7 +6,7 @@ The Access Tech Screen Reader User Guide opens from **Help & feedback** > **User
 
 ## Files
 
-- `en/` holds the English guide. Each other language has a folder of its own, named like the Android resource folders (`de`, `pt-rBR`, `zh-rCN`), with files of the same names. A file missing from a language folder is shown in English.
+- `en/` holds the English guide. The guide is English only, like the interface, and Access Tech Screen Reader packages this folder alone.
 - Each file is one chapter. Chapters are in the order of their file names: files that start with a number (`01-getting-started.md`) are numbered chapters, files that start with `appendix-` are appendices, lettered A, B, C. The numbers in file names only set the order; the guide numbers chapters by their place.
 - To add a chapter, add a file. To move one, rename it.
 - The unit test `GuideMarkdownTest` checks the English guide for headings without IDs, IDs used twice and links to headings that don't exist.
@@ -14,7 +14,7 @@ The Access Tech Screen Reader User Guide opens from **Help & feedback** > **User
 ## Headings
 
 - A file starts with one level 2 heading (`##`), the chapter title. Sections are level 3 (`###`) and subsections level 4 (`####`). Don't use `#` or `#####`.
-- Every heading ends with an ID in braces: `### Change the speech rate {#speech-rate}`. IDs are lowercase words joined with hyphens. A section ID starts with the ID of its chapter (`speech-…` in the Speech chapter), so that IDs stay unique across files. Translations keep the IDs.
+- Every heading ends with an ID in braces: `### Change the speech rate {#speech-rate}`. IDs are lowercase words joined with hyphens. A section ID starts with the ID of its chapter (`speech-…` in the Speech chapter), so that IDs stay unique across files.
 - Don't number headings. Access Tech Screen Reader numbers them: 1, 1.1, 1.1.1 in chapters, A, A.1, A.1.1 in appendices.
 
 ## Links
@@ -35,7 +35,6 @@ The Access Tech Screen Reader User Guide opens from **Help & feedback** > **User
 - A paragraph that starts with `Note: ` is shown as a note.
 - `<!-- generate: name -->` on a line of its own inserts a list that Access Tech Screen Reader makes from its own defaults, in the language of the guide: `gestures` or `keyboard-shortcuts`.
 - `<!-- include: file.md -->` on a line of its own inserts a document from `docs/`, such as `scripting.md`. Its title is left out and its headings move one level down. Links inside it to its own headings and to the other included documents keep working. Documents that can be included are listed in the `userGuideAssets` task in `screenreader/build.gradle`.
-- A language folder can supply a translation of an included document under the same file name. Add `{#original-anchor}` to each translated heading so that it keeps the original link target. Use `#original-anchor` in links within the document.
 - Other HTML is shown as text.
 
 ## Style
