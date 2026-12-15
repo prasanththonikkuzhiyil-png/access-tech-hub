@@ -114,7 +114,7 @@ The update settings are in **Updates and installation**:
 - **Automatically check for updates** turns the automatic checks on or off.
 - **Development builds** also offers development builds, which are built from each change and tested less. SandFly then checks about once an hour and offers whichever build is newer. Development builds are on the [dev release](https://github.com/aaron-gh/SandFly/releases/tag/dev) page.
 
-`sandfly.apk` and `sandfly-wear.apk` each update to builds of their own kind. On a watch, updates download over Wi-Fi when it is available. See [Updates, Shizuku and root](docs/user-guide/en/24-updates.md).
+`AccessTechScreenReader.apk` and `sandfly-wear.apk` each update to builds of their own kind. On a watch, updates download over Wi-Fi when it is available. See [Updates, Shizuku and root](docs/user-guide/en/24-updates.md).
 
 ## SandFly Pro
 

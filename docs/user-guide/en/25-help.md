@@ -10,7 +10,7 @@
 - **User guide**: this guide. See [](#getting-started-user-guide).
 - **New features**: the pages that describe what an update changed, which also open by themselves after an update.
 - **Contact**: **Call, WhatsApp, or Telegram**.
-- **Community**: **Social media and groups**.
+- **Community**: **Social media and groups**. See [](#help-community).
 - **Share your feedback**: a survey about Access Tech Screen Reader, shown when one is available.
 - **Send feedback**: problem reports and suggestions to the Access Tech Screen Reader developer, which your email app sends. See [](#help-feedback).
 
@@ -77,6 +77,10 @@ To report a problem soon after it happens, open **Send feedback** before you do 
 #### Report an AI response {#help-feedback-ai-response}
 
 The **Report AI response** command opens a new report with the last text that an AI model gave, such as an image or screen description, or a live recognition result. Use it to report a response that is wrong or offensive. Access Tech Screen Reader keeps only the last response, until Access Tech Screen Reader stops. If there has been no AI response, Access Tech Screen Reader says so. Assign the command to a gesture or key in **Commands**. See [](#commands) and [](#descriptions).
+
+### Community {#help-community}
+
+**Community** has **Social media and groups**: **WhatsApp group**, **Telegram channel**, **YouTube**, **Facebook** and **Instagram**. Choosing a row opens that page in the browser. No address is shown on screen.
 
 ### Version history and privacy policy {#help-version-history}
 
