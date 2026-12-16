@@ -25,11 +25,16 @@ import org.json.JSONObject
 
 /**
  * Reading controls > Remember reading control in each app: the reading control the user last had
- * selected in each app, by package name, as the preference value of the reading control.
+ * selected in each app, by package name, as the preference value of the reading control. The web
+ * list's control is remembered apart from the standard list's, under the package name with
+ * [WEB_SUFFIX] after it.
  */
 object ReadingControlApps {
   /** Package name to reading control preference value, as a JSON object. */
   const val PREF_APPS = "pref_reading_control_apps"
+
+  /** After the package name of an app, for the reading control of the web list in that app. */
+  const val WEB_SUFFIX = "|web"
 
   /** Whether Remember reading control in each app is on. */
   @JvmStatic

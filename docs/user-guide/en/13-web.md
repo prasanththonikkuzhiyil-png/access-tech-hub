@@ -80,7 +80,7 @@ Every element reading control, gesture and keyboard shortcut also works in apps,
 
 When the next element is off screen, Access Tech Screen Reader scrolls the list it is in, up to 10 times.
 
-**Reading controls** > **Links and Controls only in web content**, off by default, leaves the **Links** and **Controls** reading controls out of the list outside web content. The gestures and keyboard shortcuts still work everywhere.
+**Reading controls** > **Links and Controls only in web content**, off by default, leaves the **Links** and **Controls** reading controls out of the standard list. The gestures and keyboard shortcuts still work everywhere.
 
 ### Tables on web pages {#web-tables}
 

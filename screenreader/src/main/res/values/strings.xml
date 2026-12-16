@@ -7482,4 +7482,7 @@
   <string name="saved_points_empty">No saved points</string>
   <!-- Spoken after the Saved points command tapped the screen at the point chosen. %1$s is the name of the point. [CHAR LIMIT=NONE] -->
   <string name="saved_point_tapped">Tapped <xliff:g id="name" example="Play">%1$s</xliff:g></string>
+    <!-- The reading control list in play: the standard interface of an app, or a web page. -->
+    <string name="reading_control_list_standard">Standard navigation</string>
+    <string name="reading_control_list_web">Web navigation</string>
 </resources>

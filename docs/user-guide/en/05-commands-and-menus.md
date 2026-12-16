@@ -215,7 +215,7 @@ When you change the reading control or its value with a gesture, Access Tech Scr
 - **Custom reading controls**: the reading controls that you make. See [](#commands-custom-reading-controls).
 - **Scripts**: the reading controls of turned on scripts that list actions for the focused item, named "Script name: control". Each is offered only while its script runs, for items it has actions for. With one selected, swipe up or down to choose an action, then double-tap to run it.
 
-By default, the list has **Actions**, **Proofread**, **Screen search**, **Characters**, **Words**, **Lines**, **Paragraphs**, **Headings**, **Links**, **Controls**, **Rows and columns**, **Speech rate**, **Live recognition**, **AI actions** and **Brightness**. Scripts can add reading controls of their own, which follow the list, except those under **Scripts**, which take their place in it.
+By default, the standard list has **Actions**, **Proofread**, **Screen search**, **Characters**, **Words**, **Lines**, **Paragraphs**, **Links**, **Controls**, **Rows and columns**, **Speech rate**, **Live recognition**, **AI actions** and **Brightness**. The web list has **Headings** and the reading controls that move by the elements of web pages, such as **Landmarks**, **Buttons** and **Tables**. Scripts can add reading controls of their own, which follow the list, except those under **Scripts**, which take their place in it.
 
 **Actions**, **Addresses and numbers**, **Clipboard history**, **Word suggestions**, **Live recognition**, **AI actions**, custom reading controls and the reading controls under **Scripts** need Android 11 or later.
 
@@ -251,7 +251,7 @@ The control screen lists its commands under **Current**, with the same actions a
 
 #### Reading control lists {#commands-reading-control-lists}
 
-A reading control list is a named list of reading controls, apart from the main list, with its own order. For example, a list with only the speech controls.
+A reading control list is a named list of reading controls, apart from the standard and web lists, with its own order. For example, a list with only the speech controls.
 
 1. Go to **Reading controls** > **Reading control lists**.
 2. Choose **Add list** and enter a name, or keep the suggested one, such as "List 1".

@@ -71,18 +71,20 @@ A reading control sets what a swipe up or swipe down does. Most reading controls
 
 - To select the next reading control, swipe down then up, swipe right or down with three fingers, or rotate clockwise with two fingers.
 - To select the previous reading control, swipe up then down, swipe left or up with three fingers, or rotate counterclockwise with two fingers.
-- To select the first reading control of the list in use, assign a gesture or keyboard shortcut to **First reading control**. It has none by default.
+- To select the first reading control of the list in play, assign a gesture or keyboard shortcut to **First reading control**. It has none by default.
 - To move by the selected reading control, swipe down to go forward and swipe up to go back. These are the **Move reading control down or forward** and **Move reading control up or backward** commands.
 - On reading controls that change a value, such as **Adjust slider**, **Adjust value** and **Speech rate**, the direction of the swipe sets the change, whichever of the two commands the swipe runs: a swipe up or right increases the value, a swipe down or left decreases it. This applies to straight swipes with one to four fingers. With a right-to-left language, a swipe left increases the value and a swipe right decreases it. With other gestures, keyboard shortcuts and braille display commands, **Move reading control up or backward** increases the value and **Move reading control down or forward** decreases it.
 - The **Scroll** reading control also follows the direction of a straight swipe: a swipe up or right scrolls forward, a swipe down or left scrolls back. With a right-to-left language, a swipe left scrolls forward and a swipe right scrolls back. With other gestures, keyboard shortcuts and braille display commands, **Move reading control up or backward** scrolls forward and **Move reading control down or forward** scrolls back.
 
 Access Tech Screen Reader reads the name of each reading control as you select it. Swiping right and left moves by item, whichever reading control is selected, except with **Rows and columns** in a table.
 
-Reading controls that go only with some items, such as **Actions** on an item with actions or **Rows and columns** in a table, appear in the list only where they apply. **Reading controls** > **Change reading control automatically**, on by default, selects such a reading control when focus moves onto an item that uses it, such as **Actions**, **Adjust slider**, **Adjust value** or **Proofread**, and selects the earlier reading control again when focus moves away. Turn it off to keep the reading control you selected. In tables, **Rows and columns** is selected this way only with **Navigation** > **Switch to table navigation in tables** on.
+Reading controls that go only with some items, such as **Actions** on an item with actions or **Rows and columns** in a table, appear in their list only where they apply. **Reading controls** > **Change reading control automatically**, on by default, selects such a reading control when focus moves onto an item that uses it, such as **Actions**, **Adjust slider**, **Adjust value** or **Proofread**, and selects the earlier reading control again when focus moves away. Turn it off to keep the reading control you selected. In tables, **Rows and columns** is selected this way only with **Navigation** > **Switch to table navigation in tables** on.
 
-The **Reading controls** screen sets which reading controls are in the list and in what order. It also has reading control lists, custom reading controls and the letters for **Write the letter of a reading control**, a command that selects a reading control by the letter you write on the screen, such as H for **Headings**. These are described in [](#commands).
+The **Reading controls** screen sets which reading controls are in the lists and in what order.
 
-By default, the list has these navigation reading controls: **Characters**, **Words**, **Lines**, **Paragraphs**, **Headings**, **Links**, **Controls**, **Screen search** and, in tables, **Rows and columns**. You can add the others on the **Reading controls** screen.
+The reading controls are in two lists. The standard list is for the standard interface of apps. The web list is for web pages, in a browser or in a WebView in an app. Swiping up or down moves through the list that goes with what has focus, and Access Tech Screen Reader says the list's name when it changes, such as **Web navigation**. Each list has its own order, and Remember reading control in each app remembers a control for each list in each app. It also has reading control lists, custom reading controls and the letters for **Write the letter of a reading control**, a command that selects a reading control by the letter you write on the screen, such as H for **Headings**. These are described in [](#commands).
+
+By default, the standard list has these navigation reading controls: **Characters**, **Words**, **Lines**, **Paragraphs**, **Links**, **Controls**, **Screen search** and, in tables, **Rows and columns**. The web list has **Headings** and the reading controls that move by the elements of web pages. You can add the others on the **Reading controls** screen.
 
 #### Read text in pieces {#reading-text}
 
@@ -111,9 +113,9 @@ These reading controls move to the next or previous item of one kind. Swipe down
 - **Screen search**: the results of the last screen search. See [](#reading-search).
 - **Scroll**: scrolls the list forward when you swipe up or right and back when you swipe down or left. When a list doesn't respond to scrolling, Access Tech Screen Reader sends a swipe to the list instead. Not in the list by default.
 
-The reading controls under **Element navigation** and **Heading levels** on the **Reading controls** screen, such as **Landmarks**, **Buttons**, **Edit fields**, **Lists** and **Tables**, move by the elements of web pages, and also work in apps. See [](#web).
+The reading controls under **Element navigation** and **Heading levels** on the **Reading controls** screen, such as **Landmarks**, **Buttons**, **Edit fields**, **Lists** and **Tables**, move by the elements of web pages, and are in the web list. See [](#web).
 
-**Reading controls** > **Links and Controls only in web content**, off by default, leaves **Links** and **Controls** out of the list outside web content. Gestures and keyboard shortcuts for the next or previous link or control still work everywhere.
+**Reading controls** > **Links and Controls only in web content**, off by default, leaves **Links** and **Controls** out of the standard list. Gestures and keyboard shortcuts for the next or previous link or control still work everywhere.
 
 #### Move by text or element without a reading control {#reading-navigation-commands}
 

@@ -352,11 +352,13 @@ public class SelectorController implements UserInputEventListener {
     ACTIONS(
         R.string.pref_selector_actions_key,
         R.string.selector_actions,
-        R.bool.pref_selector_actions_default),
+        R.bool.pref_selector_actions_default,
+        Side.BOTH),
     GRANULARITY_HEADINGS(
         R.string.pref_selector_granularity_headings_key,
         R.string.selector_granularity_headings,
-        R.bool.pref_selector_granularity_headings_default),
+        R.bool.pref_selector_granularity_headings_default,
+        Side.WEB),
     GRANULARITY_WORDS(
         R.string.pref_selector_granularity_words_key,
         R.string.selector_granularity_words,
@@ -380,99 +382,123 @@ public class SelectorController implements UserInputEventListener {
     GRANULARITY_LINKS(
         R.string.pref_selector_granularity_links_key,
         R.string.selector_granularity_links,
-        R.bool.pref_selector_granularity_links_default),
+        R.bool.pref_selector_granularity_links_default,
+        Side.BOTH),
     GRANULARITY_CONTROLS(
         R.string.pref_selector_granularity_controls_key,
         R.string.selector_granularity_controls,
-        R.bool.pref_selector_granularity_controls_default),
+        R.bool.pref_selector_granularity_controls_default,
+        Side.BOTH),
     GRANULARITY_ROW_COLUMN(
         R.string.pref_selector_granularity_row_column_key,
         R.string.selector_granularity_row_column,
-        R.bool.pref_selector_granularity_row_column_default),
+        R.bool.pref_selector_granularity_row_column_default,
+        Side.BOTH),
     GRANULARITY_ROW(
         R.string.pref_selector_granularity_row_key,
         R.string.selector_granularity_row,
-        R.bool.pref_selector_granularity_row_default),
+        R.bool.pref_selector_granularity_row_default,
+        Side.BOTH),
     GRANULARITY_COLUMN(
         R.string.pref_selector_granularity_column_key,
         R.string.selector_granularity_column,
-        R.bool.pref_selector_granularity_column_default),
+        R.bool.pref_selector_granularity_column_default,
+        Side.BOTH),
     GRANULARITY_WEB_LANDMARKS(
         R.string.pref_selector_granularity_landmarks_key,
         R.string.selector_granularity_landmarks,
-        R.bool.pref_selector_granularity_landmarks_default),
+        R.bool.pref_selector_granularity_landmarks_default,
+        Side.WEB),
     GRANULARITY_WEB_BUTTONS(
         R.string.pref_selector_granularity_buttons_key,
         R.string.selector_granularity_buttons,
-        R.bool.pref_selector_granularity_buttons_default),
+        R.bool.pref_selector_granularity_buttons_default,
+        Side.WEB),
     GRANULARITY_WEB_CHECKBOXES(
         R.string.pref_selector_granularity_checkboxes_key,
         R.string.selector_granularity_checkboxes,
-        R.bool.pref_selector_granularity_checkboxes_default),
+        R.bool.pref_selector_granularity_checkboxes_default,
+        Side.WEB),
     GRANULARITY_WEB_EDITFIELDS(
         R.string.pref_selector_granularity_editfields_key,
         R.string.selector_granularity_editfields,
-        R.bool.pref_selector_granularity_editfields_default),
+        R.bool.pref_selector_granularity_editfields_default,
+        Side.WEB),
     GRANULARITY_WEB_FOCUSABLES(
         R.string.pref_selector_granularity_focusables_key,
         R.string.selector_granularity_focusables,
-        R.bool.pref_selector_granularity_focusables_default),
+        R.bool.pref_selector_granularity_focusables_default,
+        Side.WEB),
     GRANULARITY_WEB_H1(
         R.string.pref_selector_granularity_h1_key,
         R.string.selector_granularity_h1,
-        R.bool.pref_selector_granularity_h1_default),
+        R.bool.pref_selector_granularity_h1_default,
+        Side.WEB),
     GRANULARITY_WEB_H2(
         R.string.pref_selector_granularity_h2_key,
         R.string.selector_granularity_h2,
-        R.bool.pref_selector_granularity_h2_default),
+        R.bool.pref_selector_granularity_h2_default,
+        Side.WEB),
     GRANULARITY_WEB_H3(
         R.string.pref_selector_granularity_h3_key,
         R.string.selector_granularity_h3,
-        R.bool.pref_selector_granularity_h3_default),
+        R.bool.pref_selector_granularity_h3_default,
+        Side.WEB),
     GRANULARITY_WEB_H4(
         R.string.pref_selector_granularity_h4_key,
         R.string.selector_granularity_h4,
-        R.bool.pref_selector_granularity_h4_default),
+        R.bool.pref_selector_granularity_h4_default,
+        Side.WEB),
     GRANULARITY_WEB_H5(
         R.string.pref_selector_granularity_h5_key,
         R.string.selector_granularity_h5,
-        R.bool.pref_selector_granularity_h5_default),
+        R.bool.pref_selector_granularity_h5_default,
+        Side.WEB),
     GRANULARITY_WEB_H6(
         R.string.pref_selector_granularity_h6_key,
         R.string.selector_granularity_h6,
-        R.bool.pref_selector_granularity_h6_default),
+        R.bool.pref_selector_granularity_h6_default,
+        Side.WEB),
     GRANULARITY_WEB_GRAPHICS(
         R.string.pref_selector_granularity_graphics_key,
         R.string.selector_granularity_graphics,
-        R.bool.pref_selector_granularity_graphics_default),
+        R.bool.pref_selector_granularity_graphics_default,
+        Side.WEB),
     GRANULARITY_WEB_LISTS(
         R.string.pref_selector_granularity_lists_key,
         R.string.selector_granularity_lists,
-        R.bool.pref_selector_granularity_lists_default),
+        R.bool.pref_selector_granularity_lists_default,
+        Side.WEB),
     GRANULARITY_WEB_LISTITEMS(
         R.string.pref_selector_granularity_listitems_key,
         R.string.selector_granularity_listitems,
-        R.bool.pref_selector_granularity_listitems_default),
+        R.bool.pref_selector_granularity_listitems_default,
+        Side.WEB),
     GRANULARITY_WEB_TABLES(
         R.string.pref_selector_granularity_tables_key,
         R.string.selector_granularity_tables,
-        R.bool.pref_selector_granularity_tables_default),
+        R.bool.pref_selector_granularity_tables_default,
+        Side.WEB),
     GRANULARITY_WEB_COMBOBOXES(
         R.string.pref_selector_granularity_comboboxes_key,
         R.string.selector_granularity_comboboxes,
-        R.bool.pref_selector_granularity_comboboxes_default),
+        R.bool.pref_selector_granularity_comboboxes_default,
+        Side.WEB),
     GRANULARITY_WEB_VISITED_LINKS(
         R.string.pref_selector_granularity_visited_links_key,
         R.string.selector_granularity_visited_links,
-        R.bool.pref_selector_granularity_visited_links_default),
+        R.bool.pref_selector_granularity_visited_links_default,
+        Side.WEB),
     GRANULARITY_WEB_UNVISITED_LINKS(
         R.string.pref_selector_granularity_unvisited_links_key,
         R.string.selector_granularity_unvisited_links,
-        R.bool.pref_selector_granularity_unvisited_links_default),
+        R.bool.pref_selector_granularity_unvisited_links_default,
+        Side.WEB),
     GRANULARITY_WEB_RADIOS(
         R.string.pref_selector_granularity_radios_key,
         R.string.selector_granularity_radios,
-        R.bool.pref_selector_granularity_radios_default),
+        R.bool.pref_selector_granularity_radios_default,
+        Side.WEB),
     GRANULARITY_WINDOWS(
         R.string.pref_selector_granularity_windows_key,
         R.string.selector_granularity_windows,
@@ -597,11 +623,32 @@ public class SelectorController implements UserInputEventListener {
     /** The setting is on or off in default. */
     final int defaultValueResId;
 
-    /** Constructor of a new Setting with the specific preference key and value. */
+    /** The reading control list a setting is in: the standard one, the web one, or both. */
+    enum Side {
+      STANDARD,
+      WEB,
+      BOTH
+    }
+
+    /** The list or lists the setting is in. */
+    final Side side;
+
+    /** Constructor of a new Setting in the standard list. */
     Setting(int prefKeyResId, int prefValueResId, int defaultValueResId) {
+      this(prefKeyResId, prefValueResId, defaultValueResId, Side.STANDARD);
+    }
+
+    /** Constructor of a new Setting in the given list or lists. */
+    Setting(int prefKeyResId, int prefValueResId, int defaultValueResId, Side side) {
       this.prefKeyResId = prefKeyResId;
       this.prefValueResId = prefValueResId;
       this.defaultValueResId = defaultValueResId;
+      this.side = side;
+    }
+
+    /** Returns whether the setting is in the list in play, the standard one or the web one. */
+    boolean inList(boolean webList) {
+      return side == Side.BOTH || (webList ? side == Side.WEB : side == Side.STANDARD);
     }
 
     /** Returns a Setting associated with the given preference value. */
@@ -1595,7 +1642,8 @@ public class SelectorController implements UserInputEventListener {
     }
 
     if (announceType != AnnounceType.SILENCE || showOverlay) {
-      String description = withValue(descriptionAndHint.description, settingValue(newSetting));
+      CharSequence description =
+          withListInPlay(withValue(descriptionAndHint.description, settingValue(newSetting)));
       if (announceType == AnnounceType.DESCRIPTION) {
         announceSetting(eventId, description, null, queueMode);
       } else if (announceType == AnnounceType.DESCRIPTION_AND_HINT) {
@@ -1612,6 +1660,26 @@ public class SelectorController implements UserInputEventListener {
     }
     // Update cursor granularity if the setting related to granularity.
     updateCursorGranularity(previousSetting, newSetting, eventId);
+  }
+
+  /**
+   * Says which list is in play before the reading control, once, when the list changed since the
+   * last announcement, such as when focus moved from an app into a web page.
+   */
+  private CharSequence withListInPlay(CharSequence description) {
+    boolean web = isWebList(accessibilityFocusMonitor.getAccessibilityFocus(false), null);
+    if (lastListWasWeb != null && lastListWasWeb == web) {
+      return description;
+    }
+    boolean announce = lastListWasWeb != null;
+    lastListWasWeb = web;
+    if (!announce) {
+      return description;
+    }
+    return context.getString(
+            web ? R.string.reading_control_list_web : R.string.reading_control_list_standard)
+        + ", "
+        + description;
   }
 
   private void updateCursorGranularity(
@@ -1800,8 +1868,12 @@ public class SelectorController implements UserInputEventListener {
         || !ReadingControlApps.isOn(context)) {
       return;
     }
-    String app = nodeInfo.getPackageName().toString();
-    if (app.equals(readingControlApp) || app.equals(context.getPackageName())) {
+    String packageName = nodeInfo.getPackageName().toString();
+    // Each list keeps its own reading control in each app, so a page in a WebView remembers the
+    // web list's control and the app around it remembers the standard list's.
+    boolean web = isWebList(AccessibilityNodeInfoCompat.wrap(nodeInfo), null);
+    String app = web ? packageName + ReadingControlApps.WEB_SUFFIX : packageName;
+    if (app.equals(readingControlApp) || packageName.equals(context.getPackageName())) {
       return;
     }
     if (AccessibilityNodeInfoUtils.getWindowType(AccessibilityNodeInfoCompat.wrap(nodeInfo))
@@ -1823,7 +1895,7 @@ public class SelectorController implements UserInputEventListener {
     Setting setting =
         remembered == null ? null : Setting.getSettingFromPrefValue(context, remembered);
     LogUtils.i(TAG, "Reading control remembered in %s: %s", app, setting);
-    if (setting == null || setting == current || !canRestore(setting)) {
+    if (setting == null || setting == current || !setting.inList(web) || !canRestore(setting)) {
       return;
     }
     // A reading control waiting for an item in the app focus left doesn't apply here.
@@ -2741,6 +2813,7 @@ public class SelectorController implements UserInputEventListener {
       return null;
     }
     NodeAvailability availability = new NodeAvailability(node);
+    boolean webList = isWebList(node, availability);
     Map<String, Setting> byKey = new HashMap<>();
     for (Setting setting : SELECTOR_SETTINGS) {
       byKey.put(context.getString(setting.prefKeyResId), setting);
@@ -2752,6 +2825,7 @@ public class SelectorController implements UserInputEventListener {
       @Nullable Setting setting = byKey.get(key);
       if (setting != null
           && !settings.contains(setting)
+          && setting.inList(webList)
           && !hiddenSettings.contains(setting)
           && availableHere(setting, node, availability)) {
         settings.add(setting);
@@ -2836,6 +2910,20 @@ public class SelectorController implements UserInputEventListener {
    * Filter settings based on device and the focused node. Filter out the settings turned off by
    * users in selector preferences.
    */
+  /**
+   * Whether the list in play is the web one: the focused item is in web content, such as a page in
+   * a browser or a WebView, rather than in the standard interface of an app.
+   */
+  private boolean isWebList(
+      @Nullable AccessibilityNodeInfoCompat node, @Nullable NodeAvailability availability) {
+    if (node == null) {
+      return actorState.getDirectionNavigation().hasNavigableWebContent();
+    }
+    NodeAvailability nodeAvailability =
+        availability != null ? availability : new NodeAvailability(node);
+    return nodeAvailability.hasWebContent();
+  }
+
   @VisibleForTesting
   ImmutableList<Setting> getFilteredSettings() {
     return getFilteredSettings(accessibilityFocusMonitor.getAccessibilityFocus(false));
@@ -2845,7 +2933,11 @@ public class SelectorController implements UserInputEventListener {
     ImmutableList.Builder<Setting> filteredSettingsBuilder = ImmutableList.builder();
     NodeAvailability availability = new NodeAvailability(node);
 
+    boolean webList = isWebList(node, availability);
     for (Setting setting : orderedSettings()) {
+      if (!setting.inList(webList)) {
+        continue;
+      }
       if (hiddenSettings.contains(setting)) {
         continue;
       }
@@ -2857,6 +2949,9 @@ public class SelectorController implements UserInputEventListener {
   }
 
   @Nullable private String orderedSettingsSource;
+
+  /** Whether the list in play at the last announcement was the web one, or null before any. */
+  private @Nullable Boolean lastListWasWeb;
   private ImmutableList<Setting> orderedSettings = SELECTOR_SETTINGS;
 
   /** Returns every reading control in the order the user gave them in Reading controls. */
