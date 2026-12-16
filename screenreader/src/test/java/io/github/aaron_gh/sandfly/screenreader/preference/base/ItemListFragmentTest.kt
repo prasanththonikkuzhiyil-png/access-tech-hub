@@ -48,7 +48,7 @@ class ItemListFragmentTest {
   private val context = RuntimeEnvironment.getApplication()
   private lateinit var controller: ActivityController<SandFlyPreferencesActivity.SandFlySubSettings>
   private lateinit var fragment: ItemListFragment
-  private val order = ItemOrder.READING_CONTROLS_KEY
+  private val order = ItemOrder.SANDFLY_MENU_KEY
   private val textEntities by lazy { context.getString(R.string.pref_selector_text_entities_key) }
   private val option by lazy { context.getString(R.string.pref_text_entities_key) }
 
@@ -56,7 +56,7 @@ class ItemListFragmentTest {
   fun setUp() {
     FormFactorUtils.initialize(context)
     SharedPreferencesUtils.getSharedPreferences(context).edit().clear().commit()
-    open(SelectorMenuFragment::class.java)
+    open(ContextMenuFragment::class.java)
   }
 
   private fun open(fragmentClass: Class<out ItemListFragment>) {
@@ -83,49 +83,26 @@ class ItemListFragmentTest {
 
   @Test
   fun anOptionFollowsItsItemAndGoesWithIt() {
-    // Addresses and numbers isn't in the list by default.
+    val item = context.getString(R.string.pref_show_context_menu_granularity_setting_key)
+    val option = context.getString(R.string.pref_show_context_menu_granularity_detail_setting_key)
+    // The detail setting isn't in the menu by default, so it is hidden with its item.
     assertNull(find(option))
-    find("${order}_available_$textEntities")!!.performClick()
+    find("${order}_available_$item")!!.performClick()
     shadowOf(Looper.getMainLooper()).idle()
     val rows = currentRows()
-    val row = "${order}_row_$textEntities"
+    val row = "${order}_row_$item"
     assertEquals(rows.indexOf(row) + 1, rows.indexOf(option))
 
     find(row)!!.performClick()
     val dialog = ShadowDialog.getLatestDialog() as AlertDialog
     val list = dialog.listView
-    val remove = (0 until list.adapter.count).first { list.adapter.getItem(it) == context.getString(R.string.quick_settings_remove) }
+    val remove =
+      (0 until list.adapter.count).first {
+        list.adapter.getItem(it) == context.getString(R.string.quick_settings_remove)
+      }
     shadowOf(list).performItemClick(remove)
     shadowOf(Looper.getMainLooper()).idle()
     assertNull(find(option))
-
-    find("${order}_available_$textEntities")!!.performClick()
-    shadowOf(Looper.getMainLooper()).idle()
-    val added = currentRows()
-    assertEquals(added.indexOf(row) + 1, added.indexOf(option))
-    assertEquals(row, added[added.size - 2])
-  }
-
-  /**
-   * The Reading controls screen shows the standard list and the web list, each with its own rows: a
-   * web control is only under the web list, and a control both lists can use has a row in each.
-   */
-  @Test
-  fun theTwoListsHaveTheirOwnRows() {
-    assertTrue(find("${order}_standard_list") is PreferenceGroup)
-    assertTrue(find("${order}_web_list") is PreferenceGroup)
-    assertTrue(find("${order}_web_current") is PreferenceGroup)
-
-    // Headings is a web control, so it has a row only in the web list.
-    val headings = context.getString(R.string.pref_selector_granularity_headings_key)
-    assertTrue(find("${order}_row_$headings") == null)
-    assertTrue(find("${order}_available_$headings") == null)
-    assertTrue(find("${order}_web_row_$headings") is Preference)
-
-    // Links is in both lists, so it has a row of its own in each.
-    val links = context.getString(R.string.pref_selector_granularity_links_key)
-    assertTrue(find("${order}_row_$links") is Preference)
-    assertTrue(find("${order}_web_row_$links|web") is Preference)
   }
 
   @Test

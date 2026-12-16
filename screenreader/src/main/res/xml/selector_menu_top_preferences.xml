@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="@string/pref_category_manage_selector_menu_key">
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="@bool/pref_selector_auto_switch_default"
+        android:key="@string/pref_selector_auto_switch_key"
+        android:title="@string/title_pref_selector_auto_switch"/>
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="@bool/pref_selector_per_app_default"
+        android:key="@string/pref_selector_per_app_key"
+        android:title="@string/title_pref_selector_per_app"/>
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:fragment="io.github.aaron_gh.sandfly.screenreader.selector.ReadingControlLettersFragment"
+        android:key="pref_reading_control_letters_screen"
+        android:title="@string/title_pref_reading_control_letters"/>
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:fragment="io.github.aaron_gh.sandfly.screenreader.commands.CustomReadingControlsFragment"
+        android:key="@string/pref_custom_reading_controls_key"
+        android:title="@string/title_pref_custom_reading_controls"/>
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:fragment="io.github.aaron_gh.sandfly.screenreader.selector.ReadingControlListsFragment"
+        android:key="pref_reading_control_lists_screen"
+        android:title="@string/title_pref_reading_control_lists"/>
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:fragment="io.github.aaron_gh.sandfly.screenreader.selector.StandardReadingControlScreen"
+        android:key="pref_reading_controls_standard_screen"
+        android:title="@string/reading_controls_standard_screen"/>
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:fragment="io.github.aaron_gh.sandfly.screenreader.selector.WebReadingControlScreen"
+        android:key="pref_reading_controls_web_screen"
+        android:title="@string/reading_controls_web_screen"/>
+</PreferenceScreen>

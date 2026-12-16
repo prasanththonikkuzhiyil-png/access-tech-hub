@@ -34,7 +34,6 @@ import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferen
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.preference.ItemOrder
 import io.github.aaron_gh.sandfly.screenreader.preference.search.SettingsSearch
-import io.github.aaron_gh.sandfly.screenreader.selector.SelectorController
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 
@@ -100,10 +99,6 @@ abstract class ItemListFragment(xmlResId: Int) :
   private val extraKeys = LinkedHashSet<String>()
   private var firstExtraGroup = -1
 
-  // The lists of a two-list screen, and the setting of each preference key.
-  private val sections = ArrayList<Section>()
-  private val settingsByKey = HashMap<String, SelectorController.Setting?>()
-
   override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
     super.onCreatePreferences(savedInstanceState, rootKey)
     val context = requireContext()
@@ -159,11 +154,6 @@ abstract class ItemListFragment(xmlResId: Int) :
     itemOptions.keys.forEach { it.parent?.removePreference(it) }
     // Options of items that this device hides go with them.
     itemOptions.entries.removeAll { (_, keys) -> keys.none { it in items } }
-
-    if (twoLists) {
-      buildTwoLists(context, groupTitles, options, enabled)
-      return
-    }
 
     fullOrder = ItemOrder.ordered(prefs, orderKey, defaults)
     current.clear()
@@ -226,8 +216,7 @@ abstract class ItemListFragment(xmlResId: Int) :
 
   override fun onResume() {
     super.onResume()
-    // The two-list screen builds its rows once; the controls it adds elsewhere come next time.
-    if (!FormFactorUtils.isAndroidWear() && extraGroupTitles().isNotEmpty() && !twoLists) {
+    if (!FormFactorUtils.isAndroidWear() && extraGroupTitles().isNotEmpty()) {
       syncExtraItems()
     }
   }
@@ -419,13 +408,9 @@ abstract class ItemListFragment(xmlResId: Int) :
   private fun availableKey(key: String) = "${orderKey}_available_$key"
 
   override fun foundKey(key: String): String =
-    when {
-      sections.any { key in it.current } ->
-        sections.first { key in it.current }.let { sectionRowKey(it, key) }
-      sections.any { key in it.items } ->
-        sections.first { key in it.items }.let { sectionAvailableKey(it, key) }
-      key in current -> rowKey(key)
-      key in items -> availableKey(key)
+    when (key) {
+      in current -> rowKey(key)
+      in items -> availableKey(key)
       else -> key
     }
 
@@ -484,441 +469,12 @@ abstract class ItemListFragment(xmlResId: Int) :
     }
   }
 
-  /** Whether the screen shows two lists, the standard one and the web one, with their own orders. */
-  protected open val twoLists: Boolean get() = false
-
-  /** One of the two lists of a two-list screen: its order, its rows and its groups. */
-  private inner class Section(val web: Boolean) {
-    val current = ArrayList<String>()
-    val groups = ArrayList<AccessibilitySuitePreferenceCategory>()
-    val items = LinkedHashMap<String, Item>()
-    lateinit var category: AccessibilitySuitePreferenceCategory
-    lateinit var currentCategory: AccessibilitySuitePreferenceCategory
-    lateinit var notInList: AccessibilitySuitePreferenceCategory
-
-    val listOrderKey: String
-      get() = if (web) orderKey + WEB_ORDER_SUFFIX else orderKey
-
-    fun sectionKey(): String = if (web) "${orderKey}_web_list" else "${orderKey}_standard_list"
-
-    fun groupKey(index: Int): String =
-      if (web) "${orderKey}_web_group_$index" else "${orderKey}_group_$index"
-  }
-
-  /** Builds the screen as the standard list and the web list, each with its own order. */
-  private fun buildTwoLists(
-    context: Context,
-    groupTitles: List<CharSequence?>,
-    options: List<Preference>,
-    enabled: Set<String>,
-  ) {
-    val screen = preferenceManager.createPreferenceScreen(context)
-    preferenceScreen = screen
-    for (web in listOf(false, true)) {
-      val section = Section(web)
-      sections += section
-      section.items.putAll(sectionItems(context, web))
-      val on = if (web) webEnabled(context, enabled) else enabled
-      val order =
-        if (web) webOrderSeeded(context)
-        else ItemOrder.ordered(prefs, section.listOrderKey, defaultOrder(context))
-      section.current.addAll(order.filter { it in section.items && it in on })
-      section.category =
-        AccessibilitySuitePreferenceCategory(context).apply {
-          key = section.sectionKey()
-          title =
-            getString(
-              if (web) R.string.reading_controls_web_list
-              else R.string.reading_controls_standard_list
-            )
-          isIconSpaceReserved = false
-        }
-      screen.addPreference(section.category)
-      section.currentCategory =
-        AccessibilitySuitePreferenceCategory(context).apply {
-          key = if (web) "${orderKey}_web_current" else "${orderKey}_current"
-          setTitle(R.string.item_list_current)
-          isIconSpaceReserved = false
-        }
-      section.category.addPreference(section.currentCategory)
-      section.current.forEachIndexed { index, key ->
-        section.currentCategory.addPreference(SectionCurrentRow(context, section, key, index))
-      }
-      if (!web && options.isNotEmpty()) {
-        val optionsCategory =
-          AccessibilitySuitePreferenceCategory(context).apply {
-            key = "${orderKey}_options"
-            setTitle(R.string.item_list_options)
-            isIconSpaceReserved = false
-          }
-        section.category.addPreference(optionsCategory)
-        options.forEach { optionsCategory.addPreference(it) }
-      }
-      section.notInList =
-        AccessibilitySuitePreferenceCategory(context).apply {
-          key = if (web) "${orderKey}_web_not_in_list" else "${orderKey}_not_in_list"
-          setTitle(notInListTitle)
-          isIconSpaceReserved = false
-        }
-      section.category.addPreference(section.notInList)
-      groupTitles.forEachIndexed { index, title ->
-        val group =
-          AccessibilitySuitePreferenceCategory(context).apply {
-            key = section.groupKey(index)
-            this.title = title
-            isIconSpaceReserved = false
-          }
-        section.groups += group
-        section.notInList.addPreference(group)
-      }
-      for (item in section.items.values) {
-        if (item.key !in section.current && item.group >= 0) {
-          section.groups[item.group].addPreference(SectionAvailableRow(context, section, item))
-        }
-      }
-      for (group in section.groups) {
-        group.setCollapsible(
-          getString(R.string.category_collapsed),
-          getString(R.string.category_expanded),
-        )
-      }
-      section.currentCategory.setCollapsible(
-        getString(R.string.category_collapsed),
-        getString(R.string.category_expanded),
-      )
-      section.category.setCollapsible(
-        getString(R.string.category_collapsed),
-        getString(R.string.category_expanded),
-      )
-      // The standard list is open the first time the screen is built with two lists.
-      if (!web && !prefs.getBoolean(SECTIONS_OPENED_KEY, false)) {
-        section.category.setCollapsed(false)
-        prefs.edit { putBoolean(SECTIONS_OPENED_KEY, true) }
-      }
-      placeSectionOptions(section)
-      updateSectionVisibility(section)
-    }
-  }
-
-  /** The items of the standard list or the web list, with the key each list uses for them. */
-  private fun sectionItems(context: Context, web: Boolean): Map<String, Item> {
-    val map = LinkedHashMap<String, Item>()
-    for ((key, item) in items) {
-      val setting = settingFor(context, key)
-      when {
-        setting == null -> if (!web) map[key] = item
-        SelectorController.inBothLists(setting) ->
-          if (web) {
-            val webKey = SelectorController.webSwitchKey(key)
-            map[webKey] = Item(webKey, item.title, item.summary, item.group, item.groupOrder)
-          } else {
-            map[key] = item
-          }
-        SelectorController.inWebList(setting) -> if (web) map[key] = item
-        else -> if (!web) map[key] = item
-      }
-    }
-    return map
-  }
-
-  /** The keys that are on in the web list, where a control in both lists has its own switch. */
-  private fun webEnabled(context: Context, enabled: Set<String>): Set<String> {
-    val on = HashSet<String>()
-    for (key in enabled) {
-      val setting = settingFor(context, key) ?: continue
-      when {
-        SelectorController.inBothLists(setting) -> {
-          if (SelectorController.switchOn(context, prefs, setting, true)) {
-            on += SelectorController.webSwitchKey(key)
-          }
-        }
-        SelectorController.inWebList(setting) -> on += key
-      }
-    }
-    return on
-  }
-
-  /** The setting whose switch has the preference key [key], or null for an item that isn't one. */
-  private fun settingFor(context: Context, key: String): SelectorController.Setting? {
-    if (!settingsByKey.containsKey(key)) {
-      settingsByKey[key] =
-        SelectorController.Setting.values().firstOrNull {
-          SelectorController.switchKeyOf(context, it) == key
-        }
-    }
-    return settingsByKey[key]
-  }
-
-  private fun baseKey(key: String): String =
-    if (key.endsWith(SelectorController.WEB_LIST_SUFFIX)) {
-      key.removeSuffix(SelectorController.WEB_LIST_SUFFIX)
-    } else {
-      key
-    }
-
-  private fun titleOf(section: Section, key: String): CharSequence =
-    section.items[key]?.title ?: items[baseKey(key)]?.title ?: key
-
-  private fun sectionRowKey(section: Section, key: String): String =
-    if (section.web) "${orderKey}_web_row_$key" else "${orderKey}_row_$key"
-
-  private fun sectionAvailableKey(section: Section, key: String): String =
-    if (section.web) "${orderKey}_web_available_$key" else "${orderKey}_available_$key"
-
-  private fun addRowTo(category: AccessibilitySuitePreferenceCategory, row: Preference) {
-    val collapsed = category.isCollapsed
-    if (collapsed) {
-      category.setCollapsed(false)
-    }
-    category.addPreference(row)
-    if (collapsed) {
-      category.setCollapsed(true)
-    }
-  }
-
-  private fun addToSection(section: Section, item: Item, row: Preference) {
-    val group = row.parent
-    val index =
-      group?.let { (0 until it.preferenceCount).indexOfFirst { i -> it.getPreference(i) == row } } ?: -1
-    group?.removePreference(row)
-    section.current += item.key
-    saveSection(section)
-    prefs.edit { putBoolean(item.key, true) }
-    val added = SectionCurrentRow(requireContext(), section, item.key, section.current.size - 1)
-    addRowTo(section.currentCategory, added)
-    placeSectionOptions(section)
-    updateSectionVisibility(section)
-    val announcement = getString(R.string.quick_settings_added, item.title)
-    val next =
-      group?.takeIf { it.preferenceCount > 0 }?.getPreference(minOf(index, group.preferenceCount - 1))
-    focusAfterChange(next ?: group?.takeIf { it.isVisible } ?: added, announcement)
-  }
-
-  private fun removeFromSection(section: Section, key: String) {
-    val index = section.current.indexOf(key)
-    if (index < 0) {
-      return
-    }
-    section.current.removeAt(index)
-    saveSection(section)
-    prefs.edit { putBoolean(key, false) }
-    section.currentCategory.findPreference<Preference>(sectionRowKey(section, key))?.let {
-      section.currentCategory.removePreference(it)
-    }
-    renumberSection(section)
-    section.items[key]?.let { item ->
-      if (item.group >= 0) {
-        addRowTo(section.groups[item.group], SectionAvailableRow(requireContext(), section, item))
-      }
-    }
-    placeSectionOptions(section)
-    updateSectionVisibility(section)
-    val announcement = getString(R.string.quick_settings_removed, titleOf(section, key))
-    val next =
-      section.current.getOrNull(minOf(index, section.current.size - 1))?.let {
-        section.currentCategory.findPreference<Preference>(sectionRowKey(section, it))
-      }
-    focusAfterChange(next ?: section.currentCategory, announcement)
-  }
-
-  private fun moveInSection(section: Section, key: String, offset: Int): Boolean {
-    val from = section.current.indexOf(key)
-    val to = from + offset
-    if (from < 0 || to !in section.current.indices) {
-      return false
-    }
-    section.current.add(to, section.current.removeAt(from))
-    saveSection(section)
-    renumberSection(section)
-    placeSectionOptions(section)
-    focusAfterChange(
-      section.currentCategory.findPreference(sectionRowKey(section, key)),
-      positionText(listView ?: return true, to, section.current.size),
-    )
-    return true
-  }
-
-  private fun saveSection(section: Section) {
-    val rest =
-      ItemOrder.ordered(prefs, section.listOrderKey, sectionDefaults(section))
-        .filter { it !in section.current }
-    ItemOrder.save(prefs, section.listOrderKey, section.current + rest)
-  }
-
-  /** The default order of the list, with the key each list uses for its controls. */
-  private fun sectionDefaults(section: Section): List<String> =
-    if (section.web) webDefaults(requireContext()) else defaultOrder(requireContext())
-
-  /** The default order of the web list: its controls only, with the web keys. */
-  private fun webDefaults(context: Context): List<String> =
-    defaultOrder(context).mapNotNull { webKeyFor(context, it) }.distinct()
-
-  /** The key the web list uses for {@code key}, or null when the control is not in the web list. */
-  private fun webKeyFor(context: Context, key: String): String? {
-    val setting = settingFor(context, key) ?: return null
-    return when {
-      SelectorController.inBothLists(setting) -> SelectorController.webSwitchKey(key)
-      SelectorController.inWebList(setting) -> key
-      else -> null
-    }
-  }
-
-  /**
-   * The order of the web list: his saved order for it, or, the first time it is needed, his saved
-   * standard order kept for the controls the web list has, saved under the web order key. A web
-   * control his order never named goes at the end, in the default order.
-   */
-  private fun webOrderSeeded(context: Context): List<String> {
-    val defaults = webDefaults(context)
-    val saved = prefs.getString(orderKey + WEB_ORDER_SUFFIX, null)
-    if (saved != null) {
-      return ItemOrder.ordered(prefs, orderKey + WEB_ORDER_SUFFIX, defaults)
-    }
-    val kept =
-      ItemOrder.ordered(prefs, orderKey, defaultOrder(context))
-        .mapNotNull { webKeyFor(context, it) }
-        .distinct()
-    val seeded = kept + defaults.filter { it !in kept }
-    ItemOrder.save(prefs, orderKey + WEB_ORDER_SUFFIX, seeded)
-    return seeded
-  }
-
-  private fun renumberSection(section: Section) {
-    section.current.forEachIndexed { index, key ->
-      section.currentCategory.findPreference<Preference>(sectionRowKey(section, key))?.order = index * ORDER_STEP
-    }
-  }
-
-  /**
-   * Puts each option after the first of its items in the section's Current, or hides it while none
-   * of them is there. Options belong to the standard list.
-   */
-  private fun placeSectionOptions(section: Section) {
-    if (section.web) {
-      return
-    }
-    itemOptions.entries.forEachIndexed { optionIndex, (option, keys) ->
-      val index = section.current.indexOfFirst { it in keys }
-      val shown = option.parent == section.currentCategory
-      if (index < 0) {
-        if (shown) {
-          section.currentCategory.removePreference(option)
-        }
-        return@forEachIndexed
-      }
-      option.order = index * ORDER_STEP + 1 + optionIndex
-      if (!shown) {
-        addRowTo(section.currentCategory, option)
-      }
-    }
-  }
-
-  private fun updateSectionVisibility(section: Section) {
-    for (group in section.groups) {
-      group.isVisible = group.preferenceCount > 0
-    }
-    section.notInList.isVisible = section.groups.any { it.isVisible }
-  }
-
-  private fun showSectionActions(section: Section, key: String) {
-    val index = section.current.indexOf(key)
-    val actions = ArrayList<Pair<Int, () -> Unit>>()
-    actions +=
-      moveOptions(requireContext(), index, section.current.size, { section.current.map { titleOf(section, it) } }) {
-        moveInSection(section, key, it)
-      }
-    actions += R.string.quick_settings_remove to { removeFromSection(section, key) }
-    AlertDialog.Builder(requireContext())
-      .setTitle(titleOf(section, key))
-      .setItems(actions.map { getString(it.first) }.toTypedArray()) { _, which ->
-        actions[which].second()
-      }
-      .setNegativeButton(android.R.string.cancel, null)
-      .show()
-  }
-
-  /** A control in one of the two lists, with Move up, Move down and Remove. */
-  private inner class SectionCurrentRow(
-    context: Context,
-    private val section: Section,
-    private val itemKey: String,
-    index: Int,
-  ) : Preference(context) {
-    init {
-      key = sectionRowKey(section, itemKey)
-      isPersistent = false
-      isIconSpaceReserved = false
-      order = index * ORDER_STEP
-      title = titleOf(section, itemKey)
-      summary = section.items[itemKey]?.summary
-      setOnPreferenceClickListener {
-        showSectionActions(section, itemKey)
-        true
-      }
-    }
-
-    override fun onBindViewHolder(holder: PreferenceViewHolder) {
-      super.onBindViewHolder(holder)
-      val row = holder.itemView
-      setMoveActions(
-        row,
-        section.current.indexOf(itemKey),
-        section.current.size,
-        { section.current.map { titleOf(section, it) } },
-      ) {
-        moveInSection(section, itemKey, it)
-      }
-      val removeText = getString(R.string.quick_settings_remove)
-      ViewCompat.replaceAccessibilityAction(
-        row,
-        AccessibilityActionCompat(R.id.accessibility_custom_action_2, removeText),
-        removeText,
-      ) { _, _ ->
-        removeFromSection(section, itemKey)
-        true
-      }
-    }
-  }
-
-  /** A control that is not in one of the two lists. */
-  private inner class SectionAvailableRow(
-    context: Context,
-    private val section: Section,
-    private val item: Item,
-  ) : Preference(context) {
-    init {
-      key = sectionAvailableKey(section, item.key)
-      isPersistent = false
-      isIconSpaceReserved = false
-      order = item.groupOrder
-      title = item.title
-      summary = item.summary
-      setOnPreferenceClickListener {
-        addToSection(section, item, this)
-        true
-      }
-    }
-
-    override fun onBindViewHolder(holder: PreferenceViewHolder) {
-      super.onBindViewHolder(holder)
-      (ITEM_ACTIONS + MOVE_ACTION_IDS).forEach {
-        ViewCompat.removeAccessibilityAction(holder.itemView, it)
-      }
-    }
-  }
-
   companion object {
     /** The extra of an option of items: the keys of its items, separated by commas. */
     const val OPTION_ITEMS = "items"
 
     // Leaves room after each row for its options.
     private const val ORDER_STEP = 100
-
-    /** After the order key, for the order of the web list. */
-    private const val WEB_ORDER_SUFFIX = "_web"
-
-    /** Whether the two lists have been shown once, so the standard one opens only the first time. */
-    private const val SECTIONS_OPENED_KEY = "pref_reading_controls_sections_shown"
 
     /** The keys of the items that [preference] is an option of, or null for other settings. */
     @JvmStatic

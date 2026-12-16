@@ -187,15 +187,11 @@ A custom menu added to another menu, or to the Access Tech Screen Reader menu, a
 
 ### Reading controls settings {#commands-reading-controls}
 
-Reading controls change what swipe up and swipe down do, such as moving by words or headings, or changing the speech rate. **Reading controls** in Access Tech Screen Reader settings sets which reading controls are in the two lists that you move through, and in what order. For how to use them, see [](#reading).
+Reading controls change what swipe up and swipe down do, such as moving by words or headings, or changing the speech rate. **Reading controls** in Access Tech Screen Reader settings sets which reading controls are in the list that you move through, and in what order. For how to use them, see [](#reading).
 
-The screen has **Standard** and **Web**, one for each list, and each of them has these groups:
+The screen has **Standard view navigation** and **Web navigation**. Each opens one flat list: every reading control that list can have, in its order, with a switch on each row that says whether the control is in the list. **Restore default order** at the top of the screen puts the controls back in their default order.
 
-- **Current**: the reading controls in the list, in order. Choose a control for **Move up**, **Move down**, **Move to top**, **Move to bottom**, **Move before…** and **Remove**, which are also accessibility actions on the control. **Move before…** lists the other controls and moves the control right before the one you choose.
-- **Options**: the settings of the screen. See [](#commands-reading-control-options).
-- **Not in reading controls**: the reading controls that aren't in the list, in groups. Double-tap a control to add it at the end of **Current**. Groups are collapsed until you double-tap them.
-
-A reading control that both lists can use, such as **Actions**, **Links**, **Controls**, **Rows and columns**, **Row** and **Column**, appears under both **Standard** and **Web**, with a switch of its own in each, so taking it out of one list leaves it in the other.
+A reading control is moved with **Move up**, **Move down**, **Move to top**, **Move to bottom** and **Move before…**, which are accessibility actions on its row. **Move before…** lists the other controls and moves the control before the one you choose.
 
 When you change the reading control or its value with a gesture, Access Tech Screen Reader also shows the change on the screen for about 3 seconds.
 
@@ -217,7 +213,7 @@ When you change the reading control or its value with a gesture, Access Tech Scr
 - **Custom reading controls**: the reading controls that you make. See [](#commands-custom-reading-controls).
 - **Scripts**: the reading controls of turned on scripts that list actions for the focused item, named "Script name: control". Each is offered only while its script runs, for items it has actions for. With one selected, swipe up or down to choose an action, then double-tap to run it.
 
-By default, the standard list has **Actions**, **Proofread**, **Screen search**, **Characters**, **Words**, **Lines**, **Paragraphs**, **Links**, **Controls**, **Rows and columns**, **Speech rate**, **Live recognition**, **AI actions** and **Brightness**. The web list has **Headings** and the reading controls that move by the elements of web pages, such as **Landmarks**, **Buttons** and **Tables**. Scripts can add reading controls of their own, which follow the list, except those under **Scripts**, which take their place in it.
+By default, the standard list has **Actions**, **Default navigation**, **Proofread**, **Screen search**, **Characters**, **Words**, **Lines**, **Sentences**, **Paragraphs**, **Controls**, **Links**, **Scroll**, **Wrap around**, **Containers**, **Windows**, **Rows and columns**, **Speech rate**, **Speak punctuation and symbols**, **Live recognition**, **AI actions**, **Brightness** and **Adjust slider and Adjust value**. The web list has **Actions**, **Default navigation**, **Characters**, **Words**, **Lines**, **Sentences**, **Paragraphs**, **Headings**, **Links**, **Controls**, **Buttons**, **Edit fields**, **Landmarks**, **Lists**, **List items**, **Tables**, **Images and videos** and **Rows and columns**. Scripts can add reading controls of their own, which follow the list, except those under **Scripts**, which take their place in it.
 
 **Actions**, **Addresses and numbers**, **Clipboard history**, **Word suggestions**, **Live recognition**, **AI actions**, custom reading controls and the reading controls under **Scripts** need Android 11 or later.
 

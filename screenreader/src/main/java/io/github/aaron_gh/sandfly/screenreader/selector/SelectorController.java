@@ -362,23 +362,28 @@ public class SelectorController implements UserInputEventListener {
     GRANULARITY_WORDS(
         R.string.pref_selector_granularity_words_key,
         R.string.selector_granularity_words,
-        R.bool.pref_selector_granularity_words_default),
+        R.bool.pref_selector_granularity_words_default,
+        Side.BOTH),
     GRANULARITY_PARAGRAPHS(
         R.string.pref_selector_granularity_paragraphs_key,
         R.string.selector_granularity_paragraphs,
-        R.bool.pref_selector_granularity_paragraphs_default),
+        R.bool.pref_selector_granularity_paragraphs_default,
+        Side.BOTH),
     GRANULARITY_CHARACTERS(
         R.string.pref_selector_granularity_characters_key,
         R.string.selector_granularity_characters,
-        R.bool.pref_selector_granularity_characters_default),
+        R.bool.pref_selector_granularity_characters_default,
+        Side.BOTH),
     GRANULARITY_LINES(
         R.string.pref_selector_granularity_lines_key,
         R.string.selector_granularity_lines,
-        R.bool.pref_selector_granularity_lines_default),
+        R.bool.pref_selector_granularity_lines_default,
+        Side.BOTH),
     GRANULARITY_SENTENCES(
         R.string.pref_selector_granularity_sentences_key,
         R.string.selector_granularity_sentences,
-        R.bool.pref_selector_granularity_sentences_default),
+        R.bool.pref_selector_granularity_sentences_default,
+        Side.BOTH),
     GRANULARITY_LINKS(
         R.string.pref_selector_granularity_links_key,
         R.string.selector_granularity_links,
@@ -514,7 +519,8 @@ public class SelectorController implements UserInputEventListener {
     GRANULARITY_DEFAULT(
         R.string.pref_selector_granularity_key,
         R.string.granularity_default,
-        R.bool.pref_show_navigation_menu_granularity_default),
+        R.bool.pref_selector_granularity_default_default,
+        Side.BOTH),
     ADJUSTABLE_WIDGET(
         R.string.pref_selector_special_widget_key,
         R.string.selector_special_widget,
