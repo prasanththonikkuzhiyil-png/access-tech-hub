@@ -109,9 +109,17 @@ The menus, macros and voice commands that this chapter describes have a **Gestur
 
 ### Access Tech Screen Reader menu {#commands-sandfly-menu}
 
-The Access Tech Screen Reader menu lists commands and settings for the focused item and for Access Tech Screen Reader. To open it, use the **Open Access Tech Screen Reader menu** command. In the Access Tech Screen Reader gesture layout, swipe up then right, swipe down then right, or tap with three fingers. See [](#appendix-gestures).
+The Access Tech Screen Reader menu lists commands and settings for the focused item and for Access Tech Screen Reader. To open it, use the **Open Access Tech Screen Reader menu** command. In the Access Tech Screen Reader gesture layout, swipe down then right, or tap with three fingers. See [](#appendix-gestures).
 
 The menu opens as a list. Swipe right or left to move through the items, and double-tap to choose one. An item that opens more items opens a submenu. To close the menu without choosing an item, use **Back**.
+
+#### Functions menu {#commands-functions-menu}
+
+The **Functions menu** puts the text editing and clipboard commands in one dialog over any screen. Open it with **Open functions menu**: in the Access Tech Screen Reader gesture layout, swipe up then right. Any command can have a gesture, so **Open functions menu** can be moved to another gesture on the **Gestures** screen.
+
+The menu opens with focus on its title. Below it are **Clear text**, **Copy**, **Add to clipboard**, **Paste**, **Clipboard history** and **Granular editing**, and at the bottom **Input**, **Cancel** and **Recognition**. Each is the command of the same name, and each can be given a gesture of its own. **Clear text**, **Paste** and **Input** are shown as unavailable while no text field has focus, because they act on the text field; the others work on the text of the item that has focus, such as the message you are reading.
+
+**Input** starts **Dictate**, and **Recognition** lists **Describe screen**, **Read text on screen**, **Ask about screen**, **Describe image**, **Read text in image** and **Ask about image**. **Cancel** closes the menu and leaves focus where it was.
 
 Some items appear only when they apply to the focused item or the screen:
 

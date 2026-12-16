@@ -621,6 +621,7 @@ object Commands {
           R.string.shortcut_sandfly_breakout,
           Key.SHOW_GLOBAL_CONTEXT_MENU,
         )
+        gesture(R.string.shortcut_value_functions_menu, R.string.shortcut_functions_menu)
         gesture(
           R.string.shortcut_value_pass_through_next_gesture,
           R.string.shortcut_pass_through_next,

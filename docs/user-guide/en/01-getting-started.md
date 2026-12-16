@@ -111,7 +111,8 @@ These are the gestures of the Access Tech Screen Reader layout. The VoiceOver la
 - **Scroll**: Swipe up or down with two fingers. Access Tech Screen Reader also scrolls a list when you swipe past the last item on the screen.
 - **Stop speech**: Tap with two fingers. Tap with two fingers again to continue. Double-tap with three fingers turns speech off and on.
 - **Reading controls**: Swipe down with three fingers, or turn two fingers clockwise on the screen, to choose the next reading control, such as **Words**, **Headings** or **Speech rate**. Swipe up with three fingers, or turn two fingers counterclockwise, for the previous one. Then swipe down or up to move by the chosen item or change the chosen setting. See [](#reading).
-- **Access Tech Screen Reader menu**: Tap with three fingers, swipe up then right, or swipe down then right. See [](#commands).
+- **Access Tech Screen Reader menu**: Tap with three fingers, or swipe down then right. See [](#commands).
+- **Functions menu**: Swipe up then right. See [](#commands-functions-menu).
 - **Back**: Swipe down then left, or scrub back and forth with two fingers.
 - **Home**: Swipe up then left, or swipe up from the bottom edge.
 - **Recent apps**: Swipe left then up.

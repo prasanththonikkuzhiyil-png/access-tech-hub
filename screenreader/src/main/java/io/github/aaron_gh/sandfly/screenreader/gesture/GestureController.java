@@ -180,6 +180,7 @@ import io.github.aaron_gh.sandfly.screenreader.speechhistory.SpeechHistoryFragme
 import io.github.aaron_gh.sandfly.screenreader.granularediting.CharacterCount;
 import io.github.aaron_gh.sandfly.screenreader.granularediting.TextFieldContents;
 import io.github.aaron_gh.sandfly.screenreader.granularediting.GranularEditing;
+import io.github.aaron_gh.sandfly.screenreader.functionsmenu.FunctionsMenu;
 import io.github.aaron_gh.sandfly.screenreader.applauncher.BrailleScreenInput;
 import io.github.aaron_gh.sandfly.screenreader.applauncher.BrailleScreenInputHost;
 import io.github.aaron_gh.sandfly.screenreader.braillecommands.BrailleCommands;
@@ -1161,6 +1162,12 @@ public class GestureController {
       result = menuManager.showMenu(SPLIT_SCREEN, eventId, R.string.split_screen_not_active);
     } else if (action.equals(service.getString(R.string.shortcut_value_editing_menu))) {
       result = menuManager.showMenu(EDITING, eventId);
+    } else if (action.equals(service.getString(R.string.shortcut_value_functions_menu))) {
+      AccessibilityNodeInfoCompat focus =
+          accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false);
+      AccessibilityNodeInfoCompat editing =
+          accessibilityFocusMonitor.getEditingNodeFromFocusedKeyboard(focus);
+      result = FunctionsMenu.show(service, editing != null ? editing : focus);
     } else if (action.equals(service.getString(R.string.shortcut_value_previous_voice_profile))) {
       selectorController.changeVoiceProfile(eventId, /* isNext= */ false);
     } else if (action.equals(service.getString(R.string.shortcut_value_next_voice_profile))) {

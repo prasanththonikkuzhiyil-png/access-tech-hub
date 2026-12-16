@@ -3583,6 +3583,11 @@
     <string name="title_clipboard_history">Clipboard history</string>
     <!-- Title of the menu of text editing commands, and of the gesture command that opens it. [CHAR_LIMIT=NONE] -->
     <string name="title_editing_menu">Editing menu</string>
+  <string name="title_functions_menu">Functions menu</string>
+  <string name="title_functions_menu_recognition">Recognition</string>
+  <string name="functions_menu_input">Input</string>
+  <string name="functions_menu_cancel">Cancel</string>
+  <string name="shortcut_functions_menu">Open functions menu</string>
     <!-- Switch in the Settings dialog of the clipboard history: copies made in other apps go into the history while Shizuku allows SandFly. -->
     <string name="title_clipboard_history_other_apps">Add copies from other apps</string>
     <!-- Shown in the clipboard history when nothing has been copied. [CHAR_LIMIT=NONE] -->
