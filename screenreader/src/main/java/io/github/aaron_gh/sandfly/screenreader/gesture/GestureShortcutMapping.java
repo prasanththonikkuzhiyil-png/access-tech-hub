@@ -2804,6 +2804,7 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
     COPY(R.string.shortcut_value_copy, android.R.string.copy),
     ADD_TO_CLIPBOARD(R.string.shortcut_value_add_to_clipboard, R.string.shortcut_add_to_clipboard),
     CLIPBOARD_HISTORY(R.string.shortcut_value_clipboard_history, R.string.title_clipboard_history),
+    FAVORITES(R.string.shortcut_value_favorites, R.string.title_favorites),
     EDITING_MENU(R.string.shortcut_value_editing_menu, R.string.title_editing_menu),
     FUNCTIONS_MENU(R.string.shortcut_value_functions_menu, R.string.shortcut_functions_menu),
     SELECT_TEXT(R.string.shortcut_value_select_text, R.string.title_select_text),

@@ -177,13 +177,25 @@ To open the history, run **Clipboard history**, from the **Text editing** comman
 
 - The search field at the top lists only the texts that contain what is typed in it, ignoring case, and Access Tech Screen Reader reads how many are found. Clear the field to list every text again. During a search, **Select** and **Export to file** use the texts found, and **Clear history** isn't shown.
 - Double-tap a text to paste it into the text field that the history was opened from. When the history was opened without a text field, double-tap opens the actions of the text.
-- Double-tap and hold a text to open its actions: **Paste**, **Copy** it again, **Add to clipboard**, **Edit** its text, **Export to file**, or **Remove** it. The actions are also in the **Actions** of each text.
+- Double-tap and hold a text to open its actions: **Paste**, **Copy** it again, **Add to clipboard**, **Add to favorites**, **Edit** its text, **Export to file**, or **Remove** it. The actions are also in the **Actions** of each text.
 - **Select** shows the texts as check boxes. Double-tap texts to check them, then choose **Remove** or **Export to file** for the checked texts. With more than one text checked, **Remove** asks you to confirm first.
 - **Export to file** saves the whole history as a text file. Several texts are separated by a line of three hyphens between blank lines.
 - **Clear history** removes all the texts, after you confirm when there is more than one.
 - **Settings** sets **Maximum texts**, from 1 to 5000, and **Days kept**. Texts copied more than that many days ago are deleted, even when the history holds fewer texts than the maximum. Copying a text again starts its days again. Leave **Days kept** empty to keep texts until they are removed. With Shizuku or root, **Settings** also has **Add copies from other apps**. **Save** applies the changes.
 
 To paste without opening the history, add the **Clipboard history** reading control, in the **Actions for current item** group of **Reading controls**. In a text field, swipe up or down to go through the texts in the history, and double-tap to paste the text that Access Tech Screen Reader read last. The reading control is off by default. See [](#commands).
+
+### Favorites {#typing-favorites}
+
+**Favorites** keeps the texts you want to use again: an address, an account number, a message you send often. A favorite is kept as it is saved, up to 200,000 characters, and the same text once. Favorites are kept in the settings, so a settings backup saves them with everything else.
+
+To open them, run **Favorites**, in the **Text editing** group of **Commands**, or double-tap **Favorites** in the **Functions menu**. The window opens over the current screen.
+
+- Double-tap a favorite to paste it into the text field the window was opened from. Opened without a text field, double-tap copies it and says what it copied.
+- Double-tap and hold a favorite for its actions: **Paste**, **Copy**, **Edit** and **Remove**. They are also in the **Actions** of each favorite.
+- **Add** types a new favorite, and **Save** keeps it. **Edit** changes the text of a favorite, and **Remove** deletes it.
+- **Clipboard history** can save a text it holds: **Add to favorites**, in the actions of the text.
+- Back closes the window and puts focus back where it was.
 
 ### Copy text from the screen {#typing-copy-from-screen}
 

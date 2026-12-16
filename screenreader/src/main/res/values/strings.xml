@@ -3581,6 +3581,13 @@
     <string name="shortcut_add_to_clipboard">Add to clipboard</string>
     <!-- Title of the window, command, SandFly menu item and reading control listing the texts copied, newest first. [CHAR_LIMIT=40] -->
     <string name="title_clipboard_history">Clipboard history</string>
+  <string name="title_favorites">Favorites</string>
+  <string name="favorites_add">Add</string>
+  <string name="favorites_add_title">Add favorite</string>
+  <string name="favorites_add_to">Add to favorites</string>
+  <string name="favorites_empty">No favorites yet</string>
+  <string name="favorites_search_hint">Search favorites</string>
+  <string name="favorites_already">already in favorites, <xliff:g id="text">%1$s</xliff:g></string>
     <!-- Title of the menu of text editing commands, and of the gesture command that opens it. [CHAR_LIMIT=NONE] -->
     <string name="title_editing_menu">Editing menu</string>
   <string name="title_functions_menu">Functions menu</string>
@@ -5953,6 +5960,8 @@
   <string name="template_text_copied">copied, <xliff:g id="text">%1$s</xliff:g></string>
   <!-- Spoken after the text was added to the end of the text on the clipboard. [CHAR_LIMIT=NONE] -->
   <string name="template_text_added_to_clipboard">added to clipboard, <xliff:g id="text">%1$s</xliff:g></string>
+  <!-- Spoken after the text was saved as a favorite. [CHAR_LIMIT=NONE] -->
+  <string name="template_text_added_to_favorites">added to favorites, <xliff:g id="text">%1$s</xliff:g></string>
 
   <!-- Names of buttons used in screen search -->
   <!-- Label for the button that will close screen search window -->

@@ -86,6 +86,7 @@ object FunctionsMenu {
       Item(R.string.shortcut_add_to_clipboard, R.string.shortcut_value_add_to_clipboard),
       Item(android.R.string.paste, R.string.shortcut_value_paste, needsTextField = true),
       Item(R.string.title_clipboard_history, R.string.shortcut_value_clipboard_history),
+      Item(R.string.title_favorites, R.string.shortcut_value_favorites),
       Item(R.string.granular_editing_title, R.string.shortcut_value_granular_editing),
     )
 

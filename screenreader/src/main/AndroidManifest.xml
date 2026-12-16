@@ -564,6 +564,17 @@
             android:theme="@style/NotificationReplyTheme"
             android:windowSoftInputMode="stateVisible|adjustResize" />
 
+        <!-- Add and Edit of a favorite, opened from the Favorites window. -->
+        <activity
+            android:name="io.github.aaron_gh.sandfly.screenreader.favorites.FavoritesActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode|fontScale"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:label="@string/title_favorites"
+            android:taskAffinity="io.github.aaron_gh.sandfly.screenreader.FavoritesAffinity"
+            android:theme="@style/NotificationReplyTheme"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+
         <!-- SandFly's gesture trainer. In the service's process, which tells it each touch. -->
         <activity
             android:name="io.github.aaron_gh.sandfly.screenreader.trainer.GestureTrainerActivity"

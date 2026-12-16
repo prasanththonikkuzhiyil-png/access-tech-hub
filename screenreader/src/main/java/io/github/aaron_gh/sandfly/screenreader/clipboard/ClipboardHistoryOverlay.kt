@@ -57,10 +57,12 @@ import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService
 import io.github.aaron_gh.sandfly.screenreader.actor.SystemActionPerformer
 import io.github.aaron_gh.sandfly.screenreader.backup.ItemFileLauncher
+import io.github.aaron_gh.sandfly.screenreader.favorites.FavoritesActivity
 import io.github.aaron_gh.sandfly.screenreader.preference.PreferencesActivityUtils
 import io.github.aaron_gh.sandfly.screenreader.preference.search.SettingsSearch
 import io.github.aaron_gh.sandfly.screenreader.shizuku.ShizukuClipboard
 import io.github.aaron_gh.sandfly.utils.ClipboardHistory
+import io.github.aaron_gh.sandfly.utils.Favorites
 import io.github.aaron_gh.sandfly.utils.Performance.EVENT_ID_UNTRACKED
 import io.github.aaron_gh.sandfly.utils.monitor.ScreenMonitor
 import io.github.aaron_gh.sandfly.utils.widget.KeyboardSafeEditText
@@ -96,6 +98,12 @@ object ClipboardHistoryOverlay {
   private const val PADDING_DP = 16
   private const val MIN_ROW_HEIGHT_DP = 48
   private const val SYSTEM_UI_PACKAGE = "com.android.systemui"
+
+  /** Which list the window shows: the texts copied, or the favorites. */
+  enum class Mode {
+    HISTORY,
+    FAVORITES,
+  }
 
   /** The accessibility action IDs of a row's actions, in order. */
   private val ROW_ACTION_IDS =
@@ -158,8 +166,11 @@ object ClipboardHistoryOverlay {
   /** The item with accessibility focus when the history opened, focused again when it closes. */
   private var focusBefore: AccessibilityNodeInfo? = null
 
-  /** The package of the screen the history was opened over, or null if not known. */
+  /** The package of the screen the window was opened over, or null if not known. */
   private var openedOver: CharSequence? = null
+
+  /** The list the window shows. */
+  private var mode = Mode.HISTORY
 
   /** The text of the search field; the list shows the texts that contain it. */
   private var query = ""
@@ -178,6 +189,7 @@ object ClipboardHistoryOverlay {
     val entry: String?,
     val exported: List<String>?,
     val query: String,
+    val mode: Mode,
   )
 
   private var suspended: Suspended? = null
@@ -228,19 +240,32 @@ object ClipboardHistoryOverlay {
   fun open(context: Context): Boolean =
     open(context, (context as? AccessibilityService)?.let(::editBoxWithFocus))
 
+  /** Opens the Favorites window from the service, for the edit box with focus, if there is one. */
+  @JvmStatic
+  fun openFavorites(context: Context): Boolean =
+    open(context, (context as? AccessibilityService)?.let(::editBoxWithFocus), Mode.FAVORITES)
+
   /**
    * Opens the clipboard history from the service, for [editBox], found before a SandFly window
    * took the focus. Opened again while open, it keeps the edit box it was opened for.
    */
   @JvmStatic
-  fun open(context: Context, editBox: AccessibilityNodeInfo?): Boolean {
+  fun open(context: Context, editBox: AccessibilityNodeInfo?): Boolean =
+    open(context, editBox, Mode.HISTORY)
+
+  /**
+   * Opens [mode]'s window from the service, for [editBox], found before a SandFly window took the
+   * focus. Opened again while open, it keeps the edit box it was opened for.
+   */
+  @JvmStatic
+  fun open(context: Context, editBox: AccessibilityNodeInfo?, mode: Mode): Boolean {
     val service = context as? AccessibilityService ?: return false
     // The history can hold private text.
     if (ScreenMonitor.isDeviceLocked(service)) return false
     // A paste from a history closed before stops once the history opens again.
     PasteAttempts.cancel()
     suspended = null
-    val wasShowing = isShowing
+    val wasShowing = isShowing && this.mode == mode
     val target = editBox?.takeIf { it.isEditable } ?: if (wasShowing) pasteTarget else null
     val before =
       if (wasShowing) focusBefore else service.findFocus(AccessibilityNodeInfo.FOCUS_ACCESSIBILITY)
@@ -252,7 +277,7 @@ object ClipboardHistoryOverlay {
       }
     val search = if (wasShowing) query else ""
     close(restoreFocus = false)
-    return show(service, target, before, over, search = search)
+    return show(service, target, before, over, search = search, mode = mode)
   }
 
   /**
@@ -290,7 +315,7 @@ object ClipboardHistoryOverlay {
     val service = SandFlyService.getInstance() ?: return
     if (isShowing || ScreenMonitor.isDeviceLocked(service)) return
     val target = state.target?.takeIf { it.refresh() }
-    show(service, target, state.before, state.over, state.query, focusText)
+    show(service, target, state.before, state.over, state.query, focusText, state.mode)
   }
 
   /** Forgets the window, which doesn't show again after [ClipboardHistoryActivity]. */
@@ -418,7 +443,7 @@ object ClipboardHistoryOverlay {
   fun isOwnWindow(context: Context, window: AccessibilityWindowInfo): Boolean =
     isShowing &&
       window.type == AccessibilityWindowInfo.TYPE_ACCESSIBILITY_OVERLAY &&
-      TextUtils.equals(window.title, context.getString(R.string.title_clipboard_history))
+      TextUtils.equals(window.title, context.getString(titleRes(mode)))
 
   /** The edit box with accessibility focus, or else with input focus. */
   @JvmStatic
@@ -433,6 +458,7 @@ object ClipboardHistoryOverlay {
     over: CharSequence?,
     search: String,
     focusText: String? = null,
+    mode: Mode = Mode.HISTORY,
   ): Boolean {
     val context = ContextThemeWrapper(service, R.style.SandFlySettings)
     val padding = dp(context, PADDING_DP)
@@ -470,7 +496,7 @@ object ClipboardHistoryOverlay {
             WindowManager.LayoutParams.SOFT_INPUT_STATE_HIDDEN
         width = WindowManager.LayoutParams.MATCH_PARENT
         height = WindowManager.LayoutParams.MATCH_PARENT
-        title = service.getString(R.string.title_clipboard_history)
+        title = service.getString(titleRes(mode))
       }
     try {
       service.getSystemService(WindowManager::class.java).addView(content, params)
@@ -479,6 +505,7 @@ object ClipboardHistoryOverlay {
       return false
     }
     this.service = service
+    this.mode = mode
     root = content
     windowParams = params
     query = search
@@ -486,7 +513,7 @@ object ClipboardHistoryOverlay {
     focusBefore = before
     openedOver = over
     shownConfig = Configuration(service.resources.configuration)
-    ClipboardHistory.addListener(onChange)
+    if (mode == Mode.FAVORITES) Favorites.addListener(onChange) else ClipboardHistory.addListener(onChange)
     content.viewTreeObserver.addOnWindowFocusChangeListener(onWindowFocus)
     recordClipboard()
     showList(focusText = focusText, focusDelayMs = WINDOW_FOCUS_DELAY_MS)
@@ -501,6 +528,7 @@ object ClipboardHistoryOverlay {
     handler.removeCallbacksAndMessages(focusToken)
     handler.removeCallbacksAndMessages(searchToken)
     ClipboardHistory.removeListener(onChange)
+    Favorites.removeListener(onChange)
     view.viewTreeObserver.removeOnWindowFocusChangeListener(onWindowFocus)
     root = null
     windowParams = null
@@ -513,6 +541,7 @@ object ClipboardHistoryOverlay {
     openedOver = null
     chosen = null
     confirmBack = null
+    mode = Mode.HISTORY
     entries = emptyList()
     historyEmpty = true
     listAdapter = null
@@ -533,6 +562,7 @@ object ClipboardHistoryOverlay {
 
   /** Adds the clipboard's text to the history, if SandFly may read it now. */
   private fun recordClipboard() {
+    if (mode == Mode.FAVORITES) return
     val service = service ?: return
     if (!ShizukuClipboard.isWatching()) ClipboardHistory.recordClipboard(service)
   }
@@ -559,7 +589,7 @@ object ClipboardHistoryOverlay {
     if (select) checked.forEach(selection::toggle)
     forgetButtons()
     page.removeAllViews()
-    val title = heading(page, context.getString(R.string.title_clipboard_history))
+    val title = heading(page, context.getString(titleRes(mode)))
     if (!select) searchField = addSearchField(page)
     // Each text's actions are also its row's accessibility actions.
     val adapter =
@@ -583,6 +613,7 @@ object ClipboardHistoryOverlay {
           updateButtons()
         }
         pasteTarget != null -> paste(text)
+        mode == Mode.FAVORITES -> copy(text)
         else -> showActions(text)
       }
     }
@@ -595,7 +626,7 @@ object ClipboardHistoryOverlay {
     }
     val empty =
       TextView(context).apply {
-        setText(R.string.clipboard_history_empty)
+        setText(emptyTextRes())
         setTextAppearance(android.R.style.TextAppearance_Material_Body1)
       }
     page.addView(list, fillHeight())
@@ -634,6 +665,9 @@ object ClipboardHistoryOverlay {
           }
       }
       button(page, android.R.string.cancel) { showList(focusText = null) }
+    } else if (mode == Mode.FAVORITES) {
+      button(page, R.string.favorites_add) { openFavoritesActivity(entry = null) }
+      button(page, R.string.close_string) { close(restoreFocus = true) }
     } else {
       selectButton =
         button(page, R.string.clipboard_history_select) { showList(focusText = null, select = true) }
@@ -686,7 +720,7 @@ object ClipboardHistoryOverlay {
   private fun refreshList(announce: Boolean = false) {
     val service = service ?: return
     val adapter = listAdapter ?: return
-    val all = ClipboardHistory.entries(service)
+    val all = if (mode == Mode.FAVORITES) Favorites.entries(service) else ClipboardHistory.entries(service)
     historyEmpty = all.isEmpty()
     entries = matching(all, query)
     selection.retain(entries)
@@ -694,7 +728,7 @@ object ClipboardHistoryOverlay {
     adapter.clear()
     adapter.addAll(entries.map(::shortened))
     adapter.notifyDataSetChanged()
-    emptyView?.setText(if (historyEmpty) R.string.clipboard_history_empty else R.string.keyboard_shortcuts_no_results)
+    emptyView?.setText(if (historyEmpty) emptyTextRes() else R.string.keyboard_shortcuts_no_results)
     updateButtons()
     if (announce && isSearching()) {
       PreferencesActivityUtils.announceText(
@@ -794,11 +828,25 @@ object ClipboardHistoryOverlay {
 
   /** What can be done with [text]: each action's title and what it does. */
   private fun entryActions(context: Context, text: String): List<Pair<Int, () -> Unit>> =
+    if (mode == Mode.FAVORITES) {
+      listOfNotNull(
+        pasteTarget?.let { android.R.string.paste to { paste(text) } },
+        android.R.string.copy to { copy(text) },
+        R.string.notification_edit to { openFavoritesActivity(entry = text) },
+        R.string.notification_remove to { done(text) { Favorites.remove(context, text) } },
+      )
+    } else {
+      historyActions(context, text)
+    }
+
+  /** What can be done with a text of the clipboard history, [text]. */
+  private fun historyActions(context: Context, text: String): List<Pair<Int, () -> Unit>> =
     listOfNotNull(
       pasteTarget?.let { android.R.string.paste to { paste(text) } },
       android.R.string.copy to { done(text) { ClipboardHistory.copy(context, text) } },
       // As the Add to clipboard command does, with the whole text rather than the shortened one.
       R.string.shortcut_add_to_clipboard to { done(text) { ClipboardHistory.append(context, text) } },
+      R.string.favorites_add_to to { done(text) { addFavorite(context, text) } },
       R.string.notification_edit to { openActivity(ClipboardHistoryActivity.MODE_EDIT, text) },
       // Watches have no file picker.
       if (ItemFileLauncher.isAvailable) {
@@ -817,6 +865,63 @@ object ClipboardHistoryOverlay {
     showList(focusText = text)
   }
 
+  /** Copies [text], closes the window and says that it copied it. */
+  private fun copy(text: String) {
+    val service = service ?: return
+    if (!ClipboardHistory.copy(service, text)) return
+    close(restoreFocus = true)
+    PreferencesActivityUtils.announceText(
+      service.getString(R.string.template_text_copied, shortened(text)),
+      service,
+    )
+  }
+
+  /** Saves [text] as a favorite, and says whether it was added or was one already. */
+  private fun addFavorite(context: Context, text: String) {
+    val service = service ?: return
+    val added = Favorites.add(context, text)
+    PreferencesActivityUtils.announceText(
+      service.getString(
+        if (added) R.string.template_text_added_to_favorites else R.string.favorites_already,
+        shortened(text),
+      ),
+      service,
+    )
+  }
+
+  /**
+   * Closes the window and opens [FavoritesActivity] to add a favorite, or to edit [entry]. The
+   * window shows again when the activity ends.
+   */
+  private fun openFavoritesActivity(entry: String?) {
+    val service = service ?: return
+    val state = Suspended(pasteTarget, focusBefore, openedOver, entry, null, query, Mode.FAVORITES)
+    close(restoreFocus = false)
+    suspended = state
+    try {
+      service.startActivity(
+        Intent(service, FavoritesActivity::class.java)
+          .putExtra(FavoritesActivity.EXTRA_TEXT, entry)
+          .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+      )
+    } catch (e: RuntimeException) {
+      LogUtils.e(TAG, "Could not open the favorites activity: %s", e)
+      resume(entry)
+    }
+  }
+
+  /** The title of the window, and the name of its list, for [mode]. */
+  private fun titleRes(mode: Mode): Int =
+    if (mode == Mode.FAVORITES) R.string.title_favorites else R.string.title_clipboard_history
+
+  /** What the list says while it is empty. */
+  private fun emptyTextRes(): Int =
+    if (mode == Mode.FAVORITES) R.string.favorites_empty else R.string.clipboard_history_empty
+
+  /** What the search field asks for. */
+  private fun searchHintRes(): Int =
+    if (mode == Mode.FAVORITES) R.string.favorites_search_hint else R.string.clipboard_history_search_hint
+
   /**
    * Closes the window and opens [ClipboardHistoryActivity] in [mode], for [entry] when it edits
    * one, and for [exported] when it exports those texts rather than the whole history. The window
@@ -824,7 +929,7 @@ object ClipboardHistoryOverlay {
    */
   private fun openActivity(mode: String, entry: String?, exported: List<String>? = null) {
     val service = service ?: return
-    val state = Suspended(pasteTarget, focusBefore, openedOver, entry, exported, query)
+    val state = Suspended(pasteTarget, focusBefore, openedOver, entry, exported, query, this.mode)
     close(restoreFocus = false)
     suspended = state
     try {
@@ -879,7 +984,7 @@ object ClipboardHistoryOverlay {
    */
   private fun addSearchField(page: LinearLayout): EditText =
     KeyboardSafeEditText(page.context).also { field ->
-      field.hint = page.context.getString(R.string.clipboard_history_search_hint)
+      field.hint = page.context.getString(searchHintRes())
       field.inputType = android.text.InputType.TYPE_CLASS_TEXT
       field.imeOptions = EditorInfo.IME_ACTION_SEARCH
       field.isSingleLine = true

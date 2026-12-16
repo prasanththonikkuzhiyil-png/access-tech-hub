@@ -2964,6 +2964,7 @@
         <item>@string/shortcut_value_copy</item>
         <item>@string/shortcut_value_add_to_clipboard</item>
         <item>@string/shortcut_value_clipboard_history</item>
+        <item>@string/shortcut_value_favorites</item>
         <item>@string/shortcut_value_editing_menu</item>
         <item>@string/shortcut_value_cut</item>
         <item>@string/shortcut_value_paste</item>
@@ -3223,6 +3224,7 @@
   <string name="shortcut_value_copy" translatable="false">COPY</string>
   <string name="shortcut_value_add_to_clipboard" translatable="false">ADD_TO_CLIPBOARD</string>
   <string name="shortcut_value_clipboard_history" translatable="false">CLIPBOARD_HISTORY</string>
+  <string name="shortcut_value_favorites" translatable="false">FAVORITES</string>
   <string name="shortcut_value_editing_menu" translatable="false">EDITING_MENU</string>
   <string name="shortcut_value_functions_menu" translatable="false">FUNCTIONS_MENU</string>
   <string name="shortcut_value_select_text" translatable="false">SELECT_TEXT</string>
