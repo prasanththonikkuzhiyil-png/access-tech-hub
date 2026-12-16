@@ -71,9 +71,28 @@ class FirstReadingControlTest {
     ItemOrder.save(
       prefs,
       ItemOrder.READING_CONTROLS_KEY,
+      listOf(key(Setting.GRANULARITY_WORDS), key(Setting.GRANULARITY_CHARACTERS)),
+    )
+    assertEquals(Setting.GRANULARITY_WORDS, controller.firstRotorEntry())
+  }
+
+  /**
+   * The standard list and the web list are separate: each has its own first reading control, and a
+   * control of one is not the first of the other.
+   */
+  @Test
+  fun standardListAndWebList_eachHaveTheirOwnFirst() {
+    mainList(Setting.GRANULARITY_CHARACTERS, Setting.GRANULARITY_WORDS, Setting.GRANULARITY_HEADINGS)
+    assertEquals(Setting.GRANULARITY_CHARACTERS, controller.firstRotorEntry(false))
+    assertEquals(Setting.GRANULARITY_HEADINGS, controller.firstRotorEntry(true))
+
+    ItemOrder.save(
+      prefs,
+      ItemOrder.READING_CONTROLS_KEY,
       listOf(key(Setting.GRANULARITY_HEADINGS), key(Setting.GRANULARITY_CHARACTERS)),
     )
-    assertEquals(Setting.GRANULARITY_HEADINGS, controller.firstRotorEntry())
+    assertEquals(Setting.GRANULARITY_CHARACTERS, controller.firstRotorEntry(false))
+    assertEquals(Setting.GRANULARITY_HEADINGS, controller.firstRotorEntry(true))
   }
 
   @Test

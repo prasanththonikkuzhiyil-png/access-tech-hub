@@ -2259,6 +2259,13 @@ public class SelectorController implements UserInputEventListener {
     return entries.isEmpty() ? null : entries.get(0);
   }
 
+  /** The first reading control of the standard list or the web list, or null if it has none. */
+  @VisibleForTesting
+  @Nullable Object firstRotorEntry(boolean webList) {
+    ImmutableList<Setting> settings = getFilteredSettings(null, webList);
+    return settings.isEmpty() ? null : settings.get(0);
+  }
+
   private void selectRotorEntry(
       EventId eventId, Object entry, AnnounceType announceType, boolean showOverlay) {
     if (entry instanceof Setting setting) {
@@ -2917,7 +2924,8 @@ public class SelectorController implements UserInputEventListener {
   private boolean isWebList(
       @Nullable AccessibilityNodeInfoCompat node, @Nullable NodeAvailability availability) {
     if (node == null) {
-      return actorState.getDirectionNavigation().hasNavigableWebContent();
+      // Nothing is focused, so there is no page in front of the user: the standard list.
+      return false;
     }
     NodeAvailability nodeAvailability =
         availability != null ? availability : new NodeAvailability(node);
@@ -2930,10 +2938,15 @@ public class SelectorController implements UserInputEventListener {
   }
 
   private ImmutableList<Setting> getFilteredSettings(@Nullable AccessibilityNodeInfoCompat node) {
+    return getFilteredSettings(node, isWebList(node, null));
+  }
+
+  /** The reading controls of the standard list or the web list that can be used for {@code node}. */
+  @VisibleForTesting
+  ImmutableList<Setting> getFilteredSettings(
+      @Nullable AccessibilityNodeInfoCompat node, boolean webList) {
     ImmutableList.Builder<Setting> filteredSettingsBuilder = ImmutableList.builder();
     NodeAvailability availability = new NodeAvailability(node);
-
-    boolean webList = isWebList(node, availability);
     for (Setting setting : orderedSettings()) {
       if (!setting.inList(webList)) {
         continue;
