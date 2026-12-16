@@ -1168,6 +1168,14 @@ public class GestureController {
       AccessibilityNodeInfoCompat editing =
           accessibilityFocusMonitor.getEditingNodeFromFocusedKeyboard(focus);
       result = FunctionsMenu.show(service, editing != null ? editing : focus);
+    } else if (action.equals(service.getString(R.string.shortcut_value_select_text))) {
+      AccessibilityNodeInfoCompat focus =
+          accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false);
+      AccessibilityNodeInfoCompat editing =
+          accessibilityFocusMonitor.getEditingNodeFromFocusedKeyboard(focus);
+      result =
+          WordSelectionDialog.showForFocusedText(
+              service, editing != null ? editing : focus, pipeline);
     } else if (action.equals(service.getString(R.string.shortcut_value_previous_voice_profile))) {
       selectorController.changeVoiceProfile(eventId, /* isNext= */ false);
     } else if (action.equals(service.getString(R.string.shortcut_value_next_voice_profile))) {

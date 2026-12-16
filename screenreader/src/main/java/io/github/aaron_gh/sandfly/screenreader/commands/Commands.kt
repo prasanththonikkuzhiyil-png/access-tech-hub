@@ -1022,6 +1022,7 @@ object Commands {
         gesture(R.string.shortcut_value_submit_text, R.string.shortcut_submit_text)
         gesture(R.string.shortcut_value_new_line, R.string.shortcut_new_line)
         gesture(R.string.shortcut_value_clear_text, R.string.shortcut_clear_text)
+        gesture(R.string.shortcut_value_select_text, R.string.title_select_text)
         gesture(
           R.string.shortcut_value_copy_to_start_of_document,
           R.string.shortcut_copy_to_start_of_document,

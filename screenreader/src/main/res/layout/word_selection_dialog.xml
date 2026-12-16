@@ -61,6 +61,12 @@
             android:text="@string/granularity_words"
             android:textAppearance="@style/A11yAlertDialogContentTextStyle"
             android:checked="true" />
+        <RadioButton
+            android:id="@+id/radio_lines"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/granularity_lines"
+            android:textAppearance="@style/A11yAlertDialogContentTextStyle" />
 
         <RadioButton
             android:id="@+id/radio_paragraphs"

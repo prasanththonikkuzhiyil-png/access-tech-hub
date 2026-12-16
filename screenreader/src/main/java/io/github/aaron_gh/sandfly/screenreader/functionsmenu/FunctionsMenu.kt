@@ -81,6 +81,7 @@ object FunctionsMenu {
   internal val ITEMS =
     listOf(
       Item(R.string.shortcut_clear_text, R.string.shortcut_value_clear_text, needsTextField = true),
+      Item(R.string.title_select_text, R.string.shortcut_value_select_text),
       Item(android.R.string.copy, R.string.shortcut_value_copy),
       Item(R.string.shortcut_add_to_clipboard, R.string.shortcut_value_add_to_clipboard),
       Item(android.R.string.paste, R.string.shortcut_value_paste, needsTextField = true),

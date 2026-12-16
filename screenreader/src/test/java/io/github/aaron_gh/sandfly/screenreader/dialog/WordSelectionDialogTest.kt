@@ -34,6 +34,96 @@ class WordSelectionDialogTest {
   }
 
   @Test
+  fun malayalamJoinedLettersStayWhole() {
+    // ക, virama, ഷ: one joined letter.
+    assertEquals(
+      listOf("\u0D15\u0D4D\u0D37"),
+      WordSelectionDialog.characterPieces("\u0D15\u0D4D\u0D37"),
+    )
+    // ന, virama, ത.
+    assertEquals(
+      listOf("\u0D28\u0D4D\u0D24"),
+      WordSelectionDialog.characterPieces("\u0D28\u0D4D\u0D24"),
+    )
+    // സ, virama, ത, virama, ര.
+    assertEquals(
+      listOf("\u0D38\u0D4D\u0D24\u0D4D\u0D30"),
+      WordSelectionDialog.characterPieces("\u0D38\u0D4D\u0D24\u0D4D\u0D30"),
+    )
+    // ക്ഷേത്രം: ക്ഷേ and ത്രം.
+    assertEquals(
+      listOf("\u0D15\u0D4D\u0D37\u0D47", "\u0D24\u0D4D\u0D30\u0D02"),
+      WordSelectionDialog.characterPieces("\u0D15\u0D4D\u0D37\u0D47\u0D24\u0D4D\u0D30\u0D02"),
+    )
+    // A joined letter, a space and another joined letter.
+    assertEquals(
+      listOf("\u0D15\u0D4D\u0D37", " ", "\u0D28\u0D4D\u0D24"),
+      WordSelectionDialog.characterPieces("\u0D15\u0D4D\u0D37 \u0D28\u0D4D\u0D24"),
+    )
+  }
+
+  @Test
+  fun malayalamVowelSignsAndChillusStayWhole() {
+    // ക with its vowel sign ാ.
+    assertEquals(listOf("\u0D15\u0D3E"), WordSelectionDialog.characterPieces("\u0D15\u0D3E"))
+    // ൻ is a chillu letter of its own.
+    assertEquals(listOf("\u0D7B"), WordSelectionDialog.characterPieces("\u0D7B"))
+    // A chillu beside a letter is two pieces.
+    assertEquals(listOf("\u0D7B", "\u0D2E"), WordSelectionDialog.characterPieces("\u0D7B\u0D2E"))
+    // ന, virama, zero width joiner: a chillu typed the other way, one piece.
+    assertEquals(
+      listOf("\u0D28\u0D4D\u200D"),
+      WordSelectionDialog.characterPieces("\u0D28\u0D4D\u200D"),
+    )
+  }
+
+  @Test
+  fun malayalamJoinerDoesNotStopAViramaBinding() {
+    // ക, virama, zero width joiner, ഷ: the virama still binds ഷ, so one piece.
+    assertEquals(
+      listOf("\u0D15\u0D4D\u200D\u0D37"),
+      WordSelectionDialog.characterPieces("\u0D15\u0D4D\u200D\u0D37"),
+    )
+  }
+
+  @Test
+  fun malayalamZwnjEndsTheCluster() {
+    // ക, virama, zero width non-joiner, ഷ: the non-joiner asks for the visible virama, so the
+    // first piece ends with it and ഷ starts the next.
+    assertEquals(
+      listOf("\u0D15\u0D4D\u200C", "\u0D37"),
+      WordSelectionDialog.characterPieces("\u0D15\u0D4D\u200C\u0D37"),
+    )
+  }
+
+  @Test
+  fun aPieceNeverStartsWithAVirama() {
+    // ക, zero width non-joiner, virama, ഷ: the non-joiner ends the first piece, and the virama
+    // then takes ഷ with it, so no piece is left starting with a virama alone.
+    assertEquals(
+      listOf("\u0D15\u200C", "\u0D4D\u0D37"),
+      WordSelectionDialog.characterPieces("\u0D15\u200C\u0D4D\u0D37"),
+    )
+  }
+
+  @Test
+  fun malayalamSignParaStandsAlone() {
+    // ക then the sign para: the sign is not a mark of ക, so two pieces.
+    assertEquals(
+      listOf("\u0D15", "\u0D4F"),
+      WordSelectionDialog.characterPieces("\u0D15\u0D4F"),
+    )
+  }
+
+  @Test
+  fun otherTextKeepsTheBreakIteratorsPieces() {
+    assertEquals(
+      listOf("H", "e", "l", "l", "o", " ", "w", "o", "r", "l", "d"),
+      WordSelectionDialog.characterPieces("Hello world"),
+    )
+  }
+
+  @Test
   fun charactersModeKeepsParagraphBreaks() {
     val input = listOf("Hello", "World")
     val tokens = WordSelectionDialog.extractTokens(input, Granularity.CHARACTERS).texts()

@@ -117,7 +117,7 @@ The menu opens as a list. Swipe right or left to move through the items, and dou
 
 The **Functions menu** puts the text editing and clipboard commands in one dialog over any screen. Open it with **Open functions menu**: in the Access Tech Screen Reader gesture layout, swipe up then right. Any command can have a gesture, so **Open functions menu** can be moved to another gesture on the **Gestures** screen.
 
-The menu opens with focus on its title. Below it are **Clear text**, **Copy**, **Add to clipboard**, **Paste**, **Clipboard history** and **Granular editing**, and at the bottom **Input**, **Cancel** and **Recognition**. Each is the command of the same name, and each can be given a gesture of its own. **Clear text**, **Paste** and **Input** are shown as unavailable while no text field has focus, because they act on the text field; the others work on the text of the item that has focus, such as the message you are reading.
+The menu opens with focus on its title. Below it are **Clear text**, **Select**, **Copy**, **Add to clipboard**, **Paste**, **Clipboard history** and **Granular editing**, and at the bottom **Input**, **Cancel** and **Recognition**. Each is the command of the same name, and each can be given a gesture of its own. **Clear text**, **Paste** and **Input** are shown as unavailable while no text field has focus, because they act on the text field; the others, **Select** included, work on the text of the item that has focus, such as the message you are reading.
 
 **Input** starts **Dictate**, and **Recognition** lists **Describe screen**, **Read text on screen**, **Ask about screen**, **Describe image**, **Read text in image** and **Ask about image**. **Cancel** closes the menu and leaves focus where it was.
 

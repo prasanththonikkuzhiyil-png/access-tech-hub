@@ -30,6 +30,7 @@ class FunctionsMenuTest {
     assertEquals(
       listOf(
         R.string.shortcut_clear_text,
+        R.string.title_select_text,
         android.R.string.copy,
         R.string.shortcut_add_to_clipboard,
         android.R.string.paste,
@@ -41,6 +42,7 @@ class FunctionsMenuTest {
     assertEquals(
       listOf(
         R.string.shortcut_value_clear_text,
+        R.string.shortcut_value_select_text,
         R.string.shortcut_value_copy,
         R.string.shortcut_value_add_to_clipboard,
         R.string.shortcut_value_paste,

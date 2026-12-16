@@ -3584,6 +3584,7 @@
     <!-- Title of the menu of text editing commands, and of the gesture command that opens it. [CHAR_LIMIT=NONE] -->
     <string name="title_editing_menu">Editing menu</string>
   <string name="title_functions_menu">Functions menu</string>
+  <string name="title_select_text">Select</string>
   <string name="title_functions_menu_recognition">Recognition</string>
   <string name="functions_menu_input">Input</string>
   <string name="functions_menu_cancel">Cancel</string>
@@ -7332,6 +7333,7 @@
   <string name="granularity_label" tools:ignore="MissingTranslation">Granularity</string>
   <string name="granularity_characters" tools:ignore="MissingTranslation">Characters</string>
   <string name="granularity_words" tools:ignore="MissingTranslation">Words</string>
+  <string name="granularity_lines" tools:ignore="MissingTranslation">Lines</string>
   <string name="granularity_paragraphs" tools:ignore="MissingTranslation">Paragraphs</string>
   <string name="button_select_all" tools:ignore="MissingTranslation">Select all</string>
   <string name="no_text_selected" tools:ignore="MissingTranslation">No text selected</string>

@@ -324,6 +324,16 @@ The **Addresses and numbers** reading control lists the web addresses, email add
 
 Phone numbers are found by the text classifier of Android, which also finds dates, times, street addresses and flight numbers. Digits in any of these, and digits joined to a word, a user name, a time or an amount, aren't listed as codes. Other numbers of 4 to 8 digits, such as a year in a headline, are listed as codes. The text is read when you swipe the reading control or open the Access Tech Screen Reader menu, which can take up to a second. On Android 8, and when the text classifier doesn't answer within a second, only web and email addresses are listed.
 
+### Select part of the text {#reading-select}
+
+**Select**, in the **Functions menu** and as a command in the **Text editing** group of **Commands**, opens a window with the text of the item that has focus, split into pieces. It works on any screen, not only in a text field, and in a text field it takes the text selected there when some is selected.
+
+- **Characters**, **Words**, **Lines** and **Paragraphs** at the top choose the pieces. **Words** is chosen to begin with, and Access Tech Screen Reader says which one is selected.
+- Double-tap a piece to tick it. Tick as many as you need, next to each other or not.
+- **Copy** copies the ticked pieces in the order of the text: characters with nothing between them, words with one space, lines on separate lines, and paragraphs with a blank line between them. It is unavailable until something is ticked. **Cancel** closes the window without copying, and focus goes back to the item it was on.
+
+A character is a whole letter, so a Malayalam vowel sign or a joined letter stays with its letter and is never cut in two.
+
 ### Copy text from screen {#reading-copy-text}
 
 **Copy text from screen**, a command in the **Text editing** category with no gesture by default, opens a window with the text on the screen as a list of check boxes.

@@ -47,6 +47,7 @@ import io.github.aaron_gh.sandfly.screenreader.SandFlyService;
 import io.github.aaron_gh.sandfly.screenreader.granularediting.RangeSelection;
 import io.github.aaron_gh.sandfly.screenreader.menurules.TextEntityMenu;
 import io.github.aaron_gh.sandfly.utils.ClipboardHistory;
+import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
 import io.github.aaron_gh.sandfly.utils.SpannableUtils;
 import io.github.aaron_gh.sandfly.utils.material.A11yAlertDialogWrapper;
@@ -102,6 +103,14 @@ public class WordSelectionDialog extends BaseDialog {
   @VisibleForTesting static final int MAX_TEXT_CHARS = 20_000;
   /** The longest item; longer paragraphs and words are split into several items. */
   @VisibleForTesting static final int MAX_ITEM_CHARS = 300;
+
+  /** The first and last code points of the Malayalam block. */
+  private static final int MALAYALAM_START = 0x0D00;
+  private static final int MALAYALAM_END = 0x0D7F;
+  /** The Malayalam virama, which joins the letter after it to the one before. */
+  private static final int MALAYALAM_VIRAMA = 0x0D4D;
+  private static final int ZERO_WIDTH_JOINER = 0x200D;
+  private static final int ZERO_WIDTH_NON_JOINER = 0x200C;
 
   // One thread, which ends when it has been idle for a while.
   private static final ThreadPoolExecutor EXECUTOR = createExecutor();
@@ -199,6 +208,9 @@ public class WordSelectionDialog extends BaseDialog {
   @Nullable private RecyclerView wordsRecyclerView;
   @Nullable private TokenAdapter adapter;
   private final boolean showGranularityOptions;
+
+  /** Whether this is the Select window: the four kinds of piece, and Copy only when something is ticked. */
+  private boolean selectMode;
   /** Whether every item starts checked, as the texts of Continuous copy do. */
   private boolean checkedAtFirst;
   /**
@@ -245,6 +257,11 @@ public class WordSelectionDialog extends BaseDialog {
     setNeutralButtonStringRes(R.string.button_select_all);
     setIncludePositiveButton(true);
     setIncludeNegativeButton(true);
+  }
+
+  /** Shows this window as the Select window: four kinds of piece, and Copy only with a tick. */
+  public void setSelectMode(boolean selectMode) {
+    this.selectMode = selectMode;
   }
 
   @Override
@@ -297,8 +314,13 @@ public class WordSelectionDialog extends BaseDialog {
       }
     } else if (radioGroup != null) {
       entitiesButton = radioGroup.findViewById(R.id.radio_entities);
-      if (entitiesButton != null && entities.isEmpty()) {
+      if (entitiesButton != null && (selectMode || entities.isEmpty())) {
         entitiesButton.setVisibility(View.GONE);
+      }
+      // Select offers Characters, Words, Lines and Paragraphs; the other windows have no Lines.
+      View linesButton = radioGroup.findViewById(R.id.radio_lines);
+      if (linesButton != null) {
+        linesButton.setVisibility(selectMode ? View.VISIBLE : View.GONE);
       }
       radioGroup.setOnCheckedChangeListener(
           (group, checkedId) -> {
@@ -306,6 +328,8 @@ public class WordSelectionDialog extends BaseDialog {
               setGranularity(Granularity.ENTITIES);
             } else if (checkedId == R.id.radio_characters) {
               setGranularity(Granularity.CHARACTERS);
+            } else if (checkedId == R.id.radio_lines) {
+              setGranularity(Granularity.LINES);
             } else if (checkedId == R.id.radio_paragraphs) {
               setGranularity(Granularity.PARAGRAPHS);
             } else {
@@ -527,7 +551,17 @@ public class WordSelectionDialog extends BaseDialog {
    */
   private void updateCounts() {
     @Nullable A11yAlertDialogWrapper dialog = shown;
-    if (lineTypes == null || dialog == null) {
+    if (dialog == null) {
+      return;
+    }
+    Button save = dialog.getButton(DialogInterface.BUTTON_POSITIVE);
+    if (selectMode) {
+      // The Select window has no count in its title, and its button is Copy, not the character
+      // count: only its availability is set, before anything else returns.
+      setCopyEnabled(save, checked.cardinality());
+      return;
+    }
+    if (lineTypes == null) {
       return;
     }
     // The title view only: a new window title would be announced as a window change.
@@ -538,7 +572,6 @@ public class WordSelectionDialog extends BaseDialog {
     } else {
       dialog.getDialog().setTitle(titleText());
     }
-    Button save = dialog.getButton(DialogInterface.BUTTON_POSITIVE);
     if (save != null) {
       int characters = selectedCharacters(tokens, checked);
       save.setText(
@@ -548,6 +581,18 @@ public class WordSelectionDialog extends BaseDialog {
                   R.plurals.continuous_copy_save_characters,
                   characters,
                   NumberFormat.getIntegerInstance().format(characters)));
+    }
+  }
+
+  /**
+   * Enables Copy, {@code save}, in the Select window only while {@code checkedCount} pieces are
+   * ticked, so that it is unavailable when the window opens with nothing ticked and as soon as the
+   * last tick goes. Other windows' Copy is always available, and keeps its count.
+   */
+  @VisibleForTesting
+  static void setCopyEnabled(@Nullable Button save, int checkedCount) {
+    if (save != null) {
+      save.setEnabled(checkedCount > 0);
     }
   }
 
@@ -621,16 +666,12 @@ public class WordSelectionDialog extends BaseDialog {
         }
         break;
       case CHARACTERS:
-        String fullText = String.join("\n\n", paragraphs);
-        BreakIterator boundary = BreakIterator.getCharacterInstance();
-        boundary.setText(fullText);
-        int start = boundary.first();
-        for (int end = boundary.next(); end != BreakIterator.DONE; start = end, end = boundary.next()) {
+        for (String piece : characterPieces(String.join("\n\n", paragraphs))) {
           if (tokens.isFull()) {
             tokens.truncated = true;
             break;
           }
-          tokens.items.add(new Token(fullText.substring(start, end), /* glue= */ null));
+          tokens.items.add(new Token(piece, /* glue= */ null));
         }
         break;
       case WORDS:
@@ -660,6 +701,133 @@ public class WordSelectionDialog extends BaseDialog {
         break;
     }
     return tokens;
+  }
+
+  /**
+   * The characters of {@code text} as whole letters. Malayalam is put together here from its code
+   * points, so that a vowel sign stays with its letter and a joined letter, such as ക്ഷ, ന്ത or
+   * സ്ത്ര, is never cut in two: the rules of the system's break iterator that keep a joined letter
+   * whole arrived with Android 11, and Access Tech Screen Reader runs on Android 8 and later. The
+   * rest of the text keeps the break iterator's characters, which keep an accent or an emoji
+   * together with what it belongs to.
+   */
+  @VisibleForTesting
+  static List<String> characterPieces(String text) {
+    List<String> pieces = new ArrayList<>();
+    int length = text.length();
+    int index = 0;
+    @Nullable BreakIterator boundary = null;
+    while (index < length) {
+      if (isMalayalam(text.codePointAt(index))) {
+        int end = malayalamClusterEnd(text, index);
+        pieces.add(text.substring(index, end));
+        index = end;
+        continue;
+      }
+      // Everything up to the next Malayalam letter is a run of the break iterator's own.
+      int runEnd = index;
+      while (runEnd < length) {
+        int codePoint = text.codePointAt(runEnd);
+        if (isMalayalam(codePoint)) {
+          break;
+        }
+        runEnd += Character.charCount(codePoint);
+      }
+      if (boundary == null) {
+        boundary = BreakIterator.getCharacterInstance();
+      }
+      boundary.setText(text.substring(index, runEnd));
+      int start = boundary.first();
+      for (int end = boundary.next();
+          end != BreakIterator.DONE;
+          start = end, end = boundary.next()) {
+        pieces.add(text.substring(index + start, index + end));
+      }
+      index = runEnd;
+    }
+    return pieces;
+  }
+
+  /**
+   * The end of the Malayalam cluster that starts at {@code start}: its letter, its vowel sign or
+   * other mark, and the letters a virama joins to it, with the zero width joiner of a chillu.
+   *
+   * <p>A virama always binds the letter after it, whether it comes inside the cluster or first: a
+   * cluster that starts with a virama, as one does after a zero width non-joiner, takes the letter
+   * after it, so no piece begins with a virama on its own. A zero width non-joiner ends the cluster
+   * instead, as it asks for the visible virama.
+   */
+  private static int malayalamClusterEnd(String text, int start) {
+    int index = start + Character.charCount(text.codePointAt(start));
+    // The last code point that is not a joiner, which decides whether a letter joins the cluster.
+    int significant = text.codePointAt(start);
+    while (index < text.length()) {
+      int codePoint = text.codePointAt(index);
+      if (isMalayalamMark(codePoint)) {
+        // A vowel sign or other mark belongs to the letter before it.
+        index += Character.charCount(codePoint);
+        significant = codePoint;
+      } else if (codePoint == ZERO_WIDTH_JOINER) {
+        // The joiner keeps a joined letter or a chillu whole, and decides nothing itself.
+        index += Character.charCount(codePoint);
+      } else if (codePoint == ZERO_WIDTH_NON_JOINER) {
+        // The non-joiner asks for the visible virama, so the letter after it is not joined.
+        return index + Character.charCount(codePoint);
+      } else if (isMalayalam(codePoint) && isVirama(significant)) {
+        // A virama joins the letter after it, through a joiner as well: ക്ഷ, and ന്‍.
+        index += Character.charCount(codePoint);
+        significant = codePoint;
+      } else {
+        break;
+      }
+    }
+    return index;
+  }
+
+  /** Whether {@code codePoint} is a Malayalam letter, mark or sign. */
+  private static boolean isMalayalam(int codePoint) {
+    return codePoint >= MALAYALAM_START && codePoint <= MALAYALAM_END;
+  }
+
+  /** Whether {@code codePoint} is the Malayalam virama, which joins the letter after it. */
+  private static boolean isVirama(int codePoint) {
+    return codePoint == MALAYALAM_VIRAMA;
+  }
+
+  /**
+   * Whether {@code codePoint} is a Malayalam mark that belongs to the letter before it. The marks
+   * are listed one by one: U+0D4E is a letter, and U+0D4F, the sign para, stands on its own, so
+   * neither may be taken in by the letter before it.
+   */
+  private static boolean isMalayalamMark(int codePoint) {
+    switch (codePoint) {
+      case 0x0D00: // combining anusvara above
+      case 0x0D01: // candrabindu
+      case 0x0D02: // anusvara
+      case 0x0D03: // visarga
+      case 0x0D3B: // vertical bar virama
+      case 0x0D3C: // circular virama
+      case 0x0D3E: // vowel sign aa
+      case 0x0D3F: // vowel sign i
+      case 0x0D40: // vowel sign ii
+      case 0x0D41: // vowel sign u
+      case 0x0D42: // vowel sign uu
+      case 0x0D43: // vowel sign vocalic r
+      case 0x0D44: // vowel sign vocalic rr
+      case 0x0D46: // vowel sign e
+      case 0x0D47: // vowel sign ee
+      case 0x0D48: // vowel sign ai
+      case 0x0D4A: // vowel sign o
+      case 0x0D4B: // vowel sign oo
+      case 0x0D4C: // vowel sign au
+      case 0x0D4D: // virama
+      case 0x0D57: // au length mark
+      case 0x0D62: // vowel sign vocalic l
+      case 0x0D63: // vowel sign vocalic ll
+        return true;
+      default:
+        return false;
+    }
   }
 
   /**
@@ -1081,6 +1249,42 @@ public class WordSelectionDialog extends BaseDialog {
    * Collects the text on the screen off the main thread, then shows the dialog, with Scroll up and
    * Scroll down when the screen has a list that scrolls.
    */
+  /**
+   * Opens the Select window for the text of {@code node}, or for the text selected in it: the pieces
+   * of one kind, ticked, and copied together in the order of the text. Works on any screen, not only
+   * in a text field.
+   */
+  public static boolean showForFocusedText(
+      SandFlyService service,
+      @Nullable AccessibilityNodeInfoCompat node,
+      @Nullable FeedbackReturner pipeline) {
+    if (node == null) {
+      return false;
+    }
+    CharSequence selected = AccessibilityNodeInfoUtils.getSelectedNodeText(node);
+    CharSequence text =
+        TextUtils.isEmpty(selected) ? AccessibilityNodeInfoUtils.getNodeText(node) : selected;
+    if (TextUtils.isEmpty(text)) {
+      if (pipeline != null) {
+        pipeline.returnFeedback(
+            EVENT_ID_UNTRACKED, Feedback.speech(service.getString(R.string.granular_editing_no_text)));
+      }
+      return false;
+    }
+    Collected collected = new Collected();
+    collected.add(text.toString());
+    WordSelectionDialog dialog =
+        new WordSelectionDialog(
+            service,
+            R.string.title_select_text,
+            collected,
+            pipeline,
+            /* showGranularityOptions= */ true);
+    dialog.setSelectMode(true);
+    dialog.showDialog();
+    return true;
+  }
+
   public static void showForScreen(SandFlyService service, @Nullable FeedbackReturner pipeline) {
     EXECUTOR.execute(
         () -> {
