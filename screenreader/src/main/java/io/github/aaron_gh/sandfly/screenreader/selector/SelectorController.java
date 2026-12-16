@@ -2587,15 +2587,49 @@ public class SelectorController implements UserInputEventListener {
       Setting setting,
       @Nullable AccessibilityNodeInfoCompat node,
       @Nullable NodeAvailability availability) {
-    String preferenceKey = context.getString(setting.prefKeyResId);
+    return allowedSetting(setting, node, availability, isWebList(node, availability));
+  }
 
-    // Check if the SwitchPreference is on for this setting.
-    if (!prefs.getBoolean(
-        preferenceKey, context.getResources().getBoolean(setting.defaultValueResId))) {
+  private boolean allowedSetting(
+      Setting setting,
+      @Nullable AccessibilityNodeInfoCompat node,
+      @Nullable NodeAvailability availability,
+      boolean webList) {
+    // Check if the switch of the list in play is on for this setting.
+    if (!switchOn(setting, webList)) {
       return false;
     }
     return availableHere(setting, node, availability);
   }
+
+  /**
+   * Whether the switch of the given list is on for {@code setting}. A control that is in both lists
+   * has a switch of its own in each; the web one starts as the standard one was the first time it
+   * is read, so nothing is lost when the second switch appears.
+   */
+  @VisibleForTesting
+  boolean switchOn(Setting setting, boolean webList) {
+    String key = context.getString(setting.prefKeyResId);
+    boolean byDefault = context.getResources().getBoolean(setting.defaultValueResId);
+    if (!webList || setting.side != Setting.Side.BOTH) {
+      return prefs.getBoolean(key, byDefault);
+    }
+    String webKey = webSwitchKey(key);
+    if (!prefs.contains(webKey)) {
+      boolean current = prefs.getBoolean(key, byDefault);
+      prefs.edit().putBoolean(webKey, current).apply();
+      return current;
+    }
+    return prefs.getBoolean(webKey, byDefault);
+  }
+
+  /** The key of the web list's switch, and of its group state, for {@code key}. */
+  public static String webSwitchKey(String key) {
+    return key + WEB_LIST_SUFFIX;
+  }
+
+  /** After a preference key, for what belongs to the web list rather than the standard one. */
+  public static final String WEB_LIST_SUFFIX = "|web";
 
   /** Returns whether {@code setting} can be used now, whether or not the main list includes it. */
   private boolean availableHere(Setting setting, @Nullable AccessibilityNodeInfoCompat node) {
@@ -2954,7 +2988,7 @@ public class SelectorController implements UserInputEventListener {
       if (hiddenSettings.contains(setting)) {
         continue;
       }
-      if (allowedSetting(setting, node, availability)) {
+      if (allowedSetting(setting, node, availability, webList)) {
         filteredSettingsBuilder.add(setting);
       }
     }
