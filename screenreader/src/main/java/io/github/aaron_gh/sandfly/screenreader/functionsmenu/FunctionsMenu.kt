@@ -134,19 +134,31 @@ object FunctionsMenu {
     val title = heading(context, R.string.title_functions_menu)
     column.addView(title)
     for (item in ITEMS) {
-      column.addView(row(context, item.title, enabled(item.needsTextField, hasTextField))) {
-        closeAndRun(item.command)
-      }
+      column.addView(
+        row(
+          context,
+          item.title,
+          enabled(item.needsTextField, hasTextField),
+          onClick = { closeAndRun(item.command) },
+        ),
+      )
     }
     for (button in BottomButton.entries) {
-      column.addView(row(context, button.title, enabled(button.needsTextField, hasTextField))) {
-        if (button.opensRecognition) {
-          alert?.dismiss()
-          showRecognition(service, context, hasTextField)
-        } else {
-          button.command?.let { closeAndRun(it) }
-        }
-      }
+      column.addView(
+        row(
+          context,
+          button.title,
+          enabled(button.needsTextField, hasTextField),
+          onClick = {
+            if (button.opensRecognition) {
+              alert?.dismiss()
+              showRecognition(service, context, hasTextField)
+            } else {
+              button.command?.let { closeAndRun(it) }
+            }
+          },
+        ),
+      )
     }
 
     alert = showDialog(context, title, column) ?: return false
@@ -159,12 +171,19 @@ object FunctionsMenu {
     val column = column(context)
     column.addView(heading(context, R.string.title_functions_menu_recognition))
     for (item in RECOGNITION) {
-      column.addView(row(context, item.title, enabled(item.needsTextField, hasTextField))) {
-        alert?.dismiss()
-        val value = service.getString(item.command)
-        Handler(Looper.getMainLooper())
-          .postDelayed({ service.performCommand(value) }, COMMAND_DELAY_MS)
-      }
+      column.addView(
+        row(
+          context,
+          item.title,
+          enabled(item.needsTextField, hasTextField),
+          onClick = {
+            alert?.dismiss()
+            val value = service.getString(item.command)
+            Handler(Looper.getMainLooper())
+              .postDelayed({ service.performCommand(value) }, COMMAND_DELAY_MS)
+          },
+        ),
+      )
     }
     alert = showDialog(context, null, column)
   }
