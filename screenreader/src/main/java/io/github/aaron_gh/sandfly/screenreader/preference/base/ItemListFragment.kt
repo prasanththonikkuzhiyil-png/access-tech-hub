@@ -595,6 +595,7 @@ abstract class ItemListFragment(xmlResId: Int) :
         section.category.setCollapsed(false)
         prefs.edit { putBoolean(SECTIONS_OPENED_KEY, true) }
       }
+      placeSectionOptions(section)
       updateSectionVisibility(section)
     }
   }
@@ -628,7 +629,7 @@ abstract class ItemListFragment(xmlResId: Int) :
       when {
         SelectorController.inBothLists(setting) -> {
           if (SelectorController.switchOn(context, prefs, setting, true)) {
-            on += key
+            on += SelectorController.webSwitchKey(key)
           }
         }
         SelectorController.inWebList(setting) -> on += key
@@ -685,6 +686,7 @@ abstract class ItemListFragment(xmlResId: Int) :
     prefs.edit { putBoolean(item.key, true) }
     val added = SectionCurrentRow(requireContext(), section, item.key, section.current.size - 1)
     addRowTo(section.currentCategory, added)
+    placeSectionOptions(section)
     updateSectionVisibility(section)
     val announcement = getString(R.string.quick_settings_added, item.title)
     val next =
@@ -709,6 +711,7 @@ abstract class ItemListFragment(xmlResId: Int) :
         addRowTo(section.groups[item.group], SectionAvailableRow(requireContext(), section, item))
       }
     }
+    placeSectionOptions(section)
     updateSectionVisibility(section)
     val announcement = getString(R.string.quick_settings_removed, titleOf(section, key))
     val next =
@@ -727,6 +730,7 @@ abstract class ItemListFragment(xmlResId: Int) :
     section.current.add(to, section.current.removeAt(from))
     saveSection(section)
     renumberSection(section)
+    placeSectionOptions(section)
     focusAfterChange(
       section.currentCategory.findPreference(sectionRowKey(section, key)),
       positionText(listView ?: return true, to, section.current.size),
@@ -782,6 +786,30 @@ abstract class ItemListFragment(xmlResId: Int) :
   private fun renumberSection(section: Section) {
     section.current.forEachIndexed { index, key ->
       section.currentCategory.findPreference<Preference>(sectionRowKey(section, key))?.order = index * ORDER_STEP
+    }
+  }
+
+  /**
+   * Puts each option after the first of its items in the section's Current, or hides it while none
+   * of them is there. Options belong to the standard list.
+   */
+  private fun placeSectionOptions(section: Section) {
+    if (section.web) {
+      return
+    }
+    itemOptions.entries.forEachIndexed { optionIndex, (option, keys) ->
+      val index = section.current.indexOfFirst { it in keys }
+      val shown = option.parent == section.currentCategory
+      if (index < 0) {
+        if (shown) {
+          section.currentCategory.removePreference(option)
+        }
+        return@forEachIndexed
+      }
+      option.order = index * ORDER_STEP + 1 + optionIndex
+      if (!shown) {
+        addRowTo(section.currentCategory, option)
+      }
     }
   }
 
