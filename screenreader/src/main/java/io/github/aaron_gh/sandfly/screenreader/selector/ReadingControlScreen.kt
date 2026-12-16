@@ -99,17 +99,29 @@ abstract class ReadingControlScreen : SandFlyBaseFragment(R.xml.selector_menu_pr
     )
     orderKeys.clear()
     orderKeys.addAll(savedOrder())
+    // An option is one of the switches read from the XML screen, so it still belongs to that screen,
+    // and to the screen this built last. It is taken out of whichever holds it before it is added
+    // here, and added once, after the first of its controls that is in the list.
+    val placed = HashSet<Preference>()
     orderKeys.forEachIndexed { index, key ->
       screen.addPreference(Row(context, key, index).apply { order = index * OPTION_STEP })
-      // An option follows the first of its controls, and only while that control is in the list.
-      if (!web && isOn(key)) {
-        val option = options.entries.firstOrNull { key in it.value }?.key
-        if (option != null) {
-          option.order = index * OPTION_STEP + 1
-          screen.addPreference(option)
-        }
-      }
+      if (web) return@forEachIndexed
+      val option = optionOf(key) ?: return@forEachIndexed
+      if (!placed.add(option)) return@forEachIndexed
+      option.order = index * OPTION_STEP + 1
+      option.parent?.removePreference(option)
+      screen.addPreference(option)
+      showOptionIfItsControlIsOn(option)
     }
+  }
+
+  /** The switch that is an option of the control [key], or null. */
+  private fun optionOf(key: String): Preference? =
+    options.entries.firstOrNull { key in it.value }?.key
+
+  /** Shows the option only while one of its controls is in the list and on. */
+  private fun showOptionIfItsControlIsOn(option: Preference) {
+    option.isVisible = (options[option] ?: emptyList()).any { it in orderKeys && isOn(it) }
   }
 
   /**
@@ -184,6 +196,10 @@ abstract class ReadingControlScreen : SandFlyBaseFragment(R.xml.selector_menu_pr
       isChecked = isOn(controlKey)
       setOnPreferenceChangeListener { _, value ->
         prefs.edit { putBoolean(switchKey(controlKey), value as Boolean) }
+        // An option goes with its control: it leaves the screen when its control is switched off.
+        if (!web) {
+          optionOf(controlKey)?.let { showOptionIfItsControlIsOn(it) }
+        }
         true
       }
     }
