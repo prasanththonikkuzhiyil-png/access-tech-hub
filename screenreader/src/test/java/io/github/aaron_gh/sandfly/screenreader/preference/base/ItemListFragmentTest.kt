@@ -106,6 +106,28 @@ class ItemListFragmentTest {
     assertEquals(row, added[added.size - 2])
   }
 
+  /**
+   * The Reading controls screen shows the standard list and the web list, each with its own rows: a
+   * web control is only under the web list, and a control both lists can use has a row in each.
+   */
+  @Test
+  fun theTwoListsHaveTheirOwnRows() {
+    assertTrue(find("${order}_standard_list") is PreferenceGroup)
+    assertTrue(find("${order}_web_list") is PreferenceGroup)
+    assertTrue(find("${order}_web_current") is PreferenceGroup)
+
+    // Headings is a web control, so it has a row only in the web list.
+    val headings = context.getString(R.string.pref_selector_granularity_headings_key)
+    assertTrue(find("${order}_row_$headings") == null)
+    assertTrue(find("${order}_available_$headings") == null)
+    assertTrue(find("${order}_web_row_$headings") is Preference)
+
+    // Links is in both lists, so it has a row of its own in each.
+    val links = context.getString(R.string.pref_selector_granularity_links_key)
+    assertTrue(find("${order}_row_$links") is Preference)
+    assertTrue(find("${order}_web_row_$links|web") is Preference)
+  }
+
   @Test
   fun anAddedItemsOptionIsEnabled() {
     controller.pause().stop().destroy()

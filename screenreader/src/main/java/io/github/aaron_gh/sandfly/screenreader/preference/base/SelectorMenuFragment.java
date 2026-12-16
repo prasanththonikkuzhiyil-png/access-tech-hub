@@ -52,6 +52,11 @@ public class SelectorMenuFragment extends ItemListFragment {
   }
 
   @Override
+  protected boolean getTwoLists() {
+    return true;
+  }
+
+  @Override
   protected int getNotInListTitle() {
     return R.string.item_list_not_in_reading_controls;
   }

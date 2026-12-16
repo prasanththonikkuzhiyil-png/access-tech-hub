@@ -2609,7 +2609,41 @@ public class SelectorController implements UserInputEventListener {
    */
   @VisibleForTesting
   boolean switchOn(Setting setting, boolean webList) {
-    String key = context.getString(setting.prefKeyResId);
+    return switchOn(context, prefs, setting, webList);
+  }
+
+  /** The key of the web list's switch, and of its group state, for {@code key}. */
+  public static String webSwitchKey(String key) {
+    return key + WEB_LIST_SUFFIX;
+  }
+
+  /** The preference key of the switch of {@code setting}. */
+  public static String switchKeyOf(Context context, Setting setting) {
+    return context.getString(setting.prefKeyResId);
+  }
+
+  /** Whether {@code setting} is in the web list, alone or with the standard list. */
+  public static boolean inWebList(Setting setting) {
+    return setting.side != Setting.Side.STANDARD;
+  }
+
+  /** Whether {@code setting} is in the standard list, alone or with the web list. */
+  public static boolean inStandardList(Setting setting) {
+    return setting.side != Setting.Side.WEB;
+  }
+
+  /** Whether {@code setting} is in both lists, with a switch of its own in each. */
+  public static boolean inBothLists(Setting setting) {
+    return setting.side == Setting.Side.BOTH;
+  }
+
+  /**
+   * Whether the switch of the given list is on for {@code setting}, reading {@code prefs}. The web
+   * switch of a control in both lists starts as the standard one was the first time it is read.
+   */
+  public static boolean switchOn(
+      Context context, SharedPreferences prefs, Setting setting, boolean webList) {
+    String key = switchKeyOf(context, setting);
     boolean byDefault = context.getResources().getBoolean(setting.defaultValueResId);
     if (!webList || setting.side != Setting.Side.BOTH) {
       return prefs.getBoolean(key, byDefault);
@@ -2621,11 +2655,6 @@ public class SelectorController implements UserInputEventListener {
       return current;
     }
     return prefs.getBoolean(webKey, byDefault);
-  }
-
-  /** The key of the web list's switch, and of its group state, for {@code key}. */
-  public static String webSwitchKey(String key) {
-    return key + WEB_LIST_SUFFIX;
   }
 
   /** After a preference key, for what belongs to the web list rather than the standard one. */

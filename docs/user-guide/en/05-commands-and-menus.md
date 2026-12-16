@@ -187,13 +187,15 @@ A custom menu added to another menu, or to the Access Tech Screen Reader menu, a
 
 ### Reading controls settings {#commands-reading-controls}
 
-Reading controls change what swipe up and swipe down do, such as moving by words or headings, or changing the speech rate. **Reading controls** in Access Tech Screen Reader settings sets which reading controls are in the list that you move through, and in what order. For how to use them, see [](#reading).
+Reading controls change what swipe up and swipe down do, such as moving by words or headings, or changing the speech rate. **Reading controls** in Access Tech Screen Reader settings sets which reading controls are in the two lists that you move through, and in what order. For how to use them, see [](#reading).
 
-The screen has these groups:
+The screen has **Standard** and **Web**, one for each list, and each of them has these groups:
 
 - **Current**: the reading controls in the list, in order. Choose a control for **Move up**, **Move down**, **Move to top**, **Move to bottom**, **Move before…** and **Remove**, which are also accessibility actions on the control. **Move before…** lists the other controls and moves the control right before the one you choose.
 - **Options**: the settings of the screen. See [](#commands-reading-control-options).
 - **Not in reading controls**: the reading controls that aren't in the list, in groups. Double-tap a control to add it at the end of **Current**. Groups are collapsed until you double-tap them.
+
+A reading control that both lists can use, such as **Actions**, **Links**, **Controls**, **Rows and columns**, **Row** and **Column**, appears under both **Standard** and **Web**, with a switch of its own in each, so taking it out of one list leaves it in the other.
 
 When you change the reading control or its value with a gesture, Access Tech Screen Reader also shows the change on the screen for about 3 seconds.
 

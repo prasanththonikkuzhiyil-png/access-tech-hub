@@ -80,7 +80,7 @@ Access Tech Screen Reader reads the name of each reading control as you select i
 
 Reading controls that go only with some items, such as **Actions** on an item with actions or **Rows and columns** in a table, appear in their list only where they apply. **Reading controls** > **Change reading control automatically**, on by default, selects such a reading control when focus moves onto an item that uses it, such as **Actions**, **Adjust slider**, **Adjust value** or **Proofread**, and selects the earlier reading control again when focus moves away. Turn it off to keep the reading control you selected. In tables, **Rows and columns** is selected this way only with **Navigation** > **Switch to table navigation in tables** on.
 
-The **Reading controls** screen sets which reading controls are in the lists and in what order.
+The **Reading controls** screen has **Standard** and **Web**, one for each list, and each sets which reading controls are in that list and in what order.
 
 The reading controls are in two lists. The standard list is for the standard interface of apps. The web list is for web pages, in a browser or in a WebView in an app. Swiping up or down moves through the list that goes with what has focus, and Access Tech Screen Reader says the list's name when it changes, such as **Web navigation**. Each list has its own order, and Remember reading control in each app remembers a control for each list in each app. It also has reading control lists, custom reading controls and the letters for **Write the letter of a reading control**, a command that selects a reading control by the letter you write on the screen, such as H for **Headings**. These are described in [](#commands).
 

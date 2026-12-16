@@ -7485,4 +7485,7 @@
     <!-- The reading control list in play: the standard interface of an app, or a web page. -->
     <string name="reading_control_list_standard">Standard navigation</string>
     <string name="reading_control_list_web">Web navigation</string>
+    <!-- The two lists of reading controls on the Reading controls screen. -->
+    <string name="reading_controls_standard_list">Standard</string>
+    <string name="reading_controls_web_list">Web</string>
 </resources>
