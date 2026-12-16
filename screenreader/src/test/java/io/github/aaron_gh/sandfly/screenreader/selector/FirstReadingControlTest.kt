@@ -63,13 +63,39 @@ class FirstReadingControlTest {
     editor.commit()
   }
 
-  /** Leaves only [settings] on in the web list. */
+  /**
+   * Leaves only [settings] on in the web list. A control in both lists keeps its web switch, which
+   * is the switch the web screen writes; a web only control has no second switch and keeps its own.
+   */
   private fun webList(vararg settings: Setting) {
     val editor = prefs.edit()
     for (setting in Setting.values()) {
-      editor.putBoolean(SelectorController.webSwitchKey(key(setting)), setting in settings)
+      if (!SelectorController.inWebList(setting)) continue
+      val switch =
+        if (SelectorController.inBothLists(setting)) SelectorController.webSwitchKey(key(setting))
+        else key(setting)
+      editor.putBoolean(switch, setting in settings)
     }
     editor.commit()
+  }
+
+  @Test
+  fun webList_followsTheOrderItsOwnScreenSaved() {
+    mainList(Setting.GRANULARITY_CHARACTERS, Setting.GRANULARITY_WORDS)
+    webList(Setting.GRANULARITY_CHARACTERS, Setting.GRANULARITY_WEB_LANDMARKS)
+    // The web screen keeps its own order; it is the one the web list follows.
+    ItemOrder.save(
+      prefs,
+      ItemOrder.READING_CONTROLS_WEB_KEY,
+      listOf(key(Setting.GRANULARITY_WEB_LANDMARKS), key(Setting.GRANULARITY_CHARACTERS)),
+    )
+    ItemOrder.save(
+      prefs,
+      ItemOrder.READING_CONTROLS_KEY,
+      listOf(key(Setting.GRANULARITY_CHARACTERS), key(Setting.GRANULARITY_WEB_LANDMARKS)),
+    )
+    assertEquals(Setting.GRANULARITY_CHARACTERS, controller.firstRotorEntry(false))
+    assertEquals(Setting.GRANULARITY_WEB_LANDMARKS, controller.firstRotorEntry(true))
   }
 
   @Test

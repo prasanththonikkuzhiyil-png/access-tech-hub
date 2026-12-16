@@ -38,8 +38,7 @@ abstract class ReadingControlScreen : SandFlyBaseFragment(R.xml.selector_menu_pr
 
   /** The setting that keeps the order of this list. */
   private val orderKey: String
-    get() =
-      if (web) ItemOrder.READING_CONTROLS_KEY + WEB_SUFFIX else ItemOrder.READING_CONTROLS_KEY
+    get() = if (web) ItemOrder.READING_CONTROLS_WEB_KEY else ItemOrder.READING_CONTROLS_KEY
 
   override fun getTitle(): CharSequence =
     getString(
@@ -205,9 +204,6 @@ abstract class ReadingControlScreen : SandFlyBaseFragment(R.xml.selector_menu_pr
   companion object {
     // Leaves room after each control for its options.
     private const val OPTION_STEP = 100
-
-    /** After the reading control order key, for the web list's order. */
-    const val WEB_SUFFIX = "_web"
 
     /** The setting of the control whose switch has the preference key [key], or null. */
     private fun settingFor(context: Context, key: String): SelectorController.Setting? =

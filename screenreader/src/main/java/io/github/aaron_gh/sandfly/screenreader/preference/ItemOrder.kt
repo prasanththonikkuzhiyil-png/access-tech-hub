@@ -27,6 +27,9 @@ object ItemOrder {
   /** Setting with the order of the reading controls. */
   const val READING_CONTROLS_KEY = "pref_reading_controls_order"
 
+  /** Setting with the order of the web reading controls, kept apart from the standard order. */
+  const val READING_CONTROLS_WEB_KEY = READING_CONTROLS_KEY + "_web"
+
   /** Setting with the order of the SandFly menu. */
   const val SANDFLY_MENU_KEY = "pref_sandfly_menu_order"
 

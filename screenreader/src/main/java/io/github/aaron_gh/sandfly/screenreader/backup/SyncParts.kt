@@ -177,6 +177,7 @@ object SyncParts {
       Part.READING_CONTROLS to { key ->
         key.startsWith("pref_selector_") ||
           key == ItemOrder.READING_CONTROLS_KEY ||
+          key == ItemOrder.READING_CONTROLS_WEB_KEY ||
           key == CommandMenus.CONTROLS_KEY ||
           key.startsWith(ReadingControlLetters.PREF_PREFIX)
       },

@@ -3016,7 +3016,7 @@ public class SelectorController implements UserInputEventListener {
       @Nullable AccessibilityNodeInfoCompat node, boolean webList) {
     ImmutableList.Builder<Setting> filteredSettingsBuilder = ImmutableList.builder();
     NodeAvailability availability = new NodeAvailability(node);
-    for (Setting setting : orderedSettings()) {
+    for (Setting setting : orderedSettings(webList)) {
       if (!setting.inList(webList)) {
         continue;
       }
@@ -3035,12 +3035,30 @@ public class SelectorController implements UserInputEventListener {
   /** Whether the list in play at the last announcement was the web one, or null before any. */
   private @Nullable Boolean lastListWasWeb;
   private ImmutableList<Setting> orderedSettings = SELECTOR_SETTINGS;
+  @Nullable private String webOrderedSettingsSource;
+  private ImmutableList<Setting> webOrderedSettings = SELECTOR_SETTINGS;
 
-  /** Returns every reading control in the order the user gave them in Reading controls. */
-  private ImmutableList<Setting> orderedSettings() {
-    String saved = prefs.getString(ItemOrder.READING_CONTROLS_KEY, null);
+  /**
+   * Returns every reading control in the order the user gave the list in play. The web list has an
+   * order of its own, saved by its own screen; until that screen has saved one, the web list keeps
+   * the standard order.
+   */
+  private ImmutableList<Setting> orderedSettings(boolean webList) {
+    String saved =
+        prefs.getString(
+            webList ? ItemOrder.READING_CONTROLS_WEB_KEY : ItemOrder.READING_CONTROLS_KEY, null);
+    if (saved == null && webList) {
+      saved = prefs.getString(ItemOrder.READING_CONTROLS_KEY, null);
+    }
     if (saved == null) {
       return SELECTOR_SETTINGS;
+    }
+    if (webList) {
+      if (!saved.equals(webOrderedSettingsSource)) {
+        webOrderedSettings = orderSettings(context, ItemOrder.stored(saved));
+        webOrderedSettingsSource = saved;
+      }
+      return webOrderedSettings;
     }
     if (!saved.equals(orderedSettingsSource)) {
       orderedSettings = orderSettings(context, ItemOrder.stored(saved));

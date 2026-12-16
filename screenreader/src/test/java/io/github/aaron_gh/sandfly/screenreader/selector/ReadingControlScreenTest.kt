@@ -11,8 +11,10 @@ import io.github.aaron_gh.sandfly.utils.FormFactorUtils
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import io.github.aaron_gh.sandfly.utils.preference.BasePreferencesActivity
 import org.junit.After
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -54,6 +56,20 @@ class ReadingControlScreenTest {
   }
 
   private fun key(resId: Int) = context.getString(resId)
+
+  @Test
+  fun standardScreenSavesTheStandardOrderOnly() {
+    open(StandardReadingControlScreen::class.java)
+    assertTrue(prefs.contains(ItemOrder.READING_CONTROLS_KEY))
+    assertFalse(prefs.contains(ItemOrder.READING_CONTROLS_WEB_KEY))
+  }
+
+  @Test
+  fun webScreenSavesTheWebOrderOnly() {
+    open(WebReadingControlScreen::class.java)
+    assertTrue(prefs.contains(ItemOrder.READING_CONTROLS_WEB_KEY))
+    assertFalse(prefs.contains(ItemOrder.READING_CONTROLS_KEY))
+  }
 
   @Test
   fun standardScreenHasTheStandardControlsAndNoWebOnes() {
