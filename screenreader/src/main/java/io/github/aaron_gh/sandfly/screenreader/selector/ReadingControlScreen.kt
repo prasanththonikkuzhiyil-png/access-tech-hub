@@ -41,6 +41,11 @@ abstract class ReadingControlScreen : SandFlyBaseFragment(R.xml.selector_menu_pr
     get() =
       if (web) ItemOrder.READING_CONTROLS_KEY + WEB_SUFFIX else ItemOrder.READING_CONTROLS_KEY
 
+  override fun getTitle(): CharSequence =
+    getString(
+      if (web) R.string.reading_controls_web_screen else R.string.reading_controls_standard_screen
+    )
+
   override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
     super.onCreatePreferences(savedInstanceState, rootKey)
     prefs = SharedPreferencesUtils.getSharedPreferences(requireContext())
