@@ -63,6 +63,15 @@ class FirstReadingControlTest {
     editor.commit()
   }
 
+  /** Leaves only [settings] on in the web list. */
+  private fun webList(vararg settings: Setting) {
+    val editor = prefs.edit()
+    for (setting in Setting.values()) {
+      editor.putBoolean(SelectorController.webSwitchKey(key(setting)), setting in settings)
+    }
+    editor.commit()
+  }
+
   @Test
   fun mainList_firstIsTheFirstReadingControlInTheUsersOrder() {
     mainList(Setting.GRANULARITY_CHARACTERS, Setting.GRANULARITY_WORDS, Setting.GRANULARITY_HEADINGS)
@@ -82,17 +91,35 @@ class FirstReadingControlTest {
    */
   @Test
   fun standardListAndWebList_eachHaveTheirOwnFirst() {
-    mainList(Setting.GRANULARITY_CHARACTERS, Setting.GRANULARITY_WORDS, Setting.GRANULARITY_HEADINGS)
-    assertEquals(Setting.GRANULARITY_CHARACTERS, controller.firstRotorEntry(false))
-    assertEquals(Setting.GRANULARITY_HEADINGS, controller.firstRotorEntry(true))
+    // Words is only on in the standard list; Landmarks is only on in the web list. Characters is on
+    // in both, each list with its own switch, so the two lists still show themselves apart.
+    mainList(Setting.GRANULARITY_CHARACTERS, Setting.GRANULARITY_WORDS)
+    webList(Setting.GRANULARITY_CHARACTERS, Setting.GRANULARITY_WEB_LANDMARKS)
+
+    // One saved order, read by both lists; each takes its first control from its own entries.
+    ItemOrder.save(
+      prefs,
+      ItemOrder.READING_CONTROLS_KEY,
+      listOf(
+        key(Setting.GRANULARITY_WORDS),
+        key(Setting.GRANULARITY_CHARACTERS),
+        key(Setting.GRANULARITY_WEB_LANDMARKS),
+      ),
+    )
+    assertEquals(Setting.GRANULARITY_WORDS, controller.firstRotorEntry(false))
+    assertEquals(Setting.GRANULARITY_CHARACTERS, controller.firstRotorEntry(true))
 
     ItemOrder.save(
       prefs,
       ItemOrder.READING_CONTROLS_KEY,
-      listOf(key(Setting.GRANULARITY_HEADINGS), key(Setting.GRANULARITY_CHARACTERS)),
+      listOf(
+        key(Setting.GRANULARITY_WEB_LANDMARKS),
+        key(Setting.GRANULARITY_WORDS),
+        key(Setting.GRANULARITY_CHARACTERS),
+      ),
     )
-    assertEquals(Setting.GRANULARITY_CHARACTERS, controller.firstRotorEntry(false))
-    assertEquals(Setting.GRANULARITY_HEADINGS, controller.firstRotorEntry(true))
+    assertEquals(Setting.GRANULARITY_WORDS, controller.firstRotorEntry(false))
+    assertEquals(Setting.GRANULARITY_WEB_LANDMARKS, controller.firstRotorEntry(true))
   }
 
   @Test

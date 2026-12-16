@@ -70,8 +70,12 @@ class ReadingControlScreenTest {
   fun webScreenHasTheWebControlsAndTheSharedOnesUnderTheirOwnKey() {
     val fragment = open(WebReadingControlScreen::class.java)
     val links = key(R.string.pref_selector_granularity_links_key)
+    val characters = key(R.string.pref_selector_granularity_characters_key)
     assertNotNull(fragment.findPreference<Preference>(key(R.string.pref_selector_granularity_headings_key)))
     assertNotNull(fragment.findPreference<Preference>(SelectorController.webSwitchKey(links)))
-    assertNull(fragment.findPreference<Preference>(key(R.string.pref_selector_granularity_characters_key)))
+    // The text controls are in both lists now, each with its own switch here.
+    assertNotNull(fragment.findPreference<Preference>(SelectorController.webSwitchKey(characters)))
+    // A control that is standard only stays off this screen.
+    assertNull(fragment.findPreference<Preference>(key(R.string.pref_selector_speech_rate_key)))
   }
 }
