@@ -109,6 +109,8 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.commands.CustomReadingControlsFragment" to "commands-custom-reading-controls",
       "$SANDFLY.selector.ReadingControlListsFragment" to "commands-reading-control-lists",
       "$SANDFLY.selector.ReadingControlListFragment" to "commands-reading-control-lists",
+      "$SANDFLY.selector.StandardReadingControlScreen" to "commands-reading-control-standard",
+      "$SANDFLY.selector.WebReadingControlScreen" to "commands-reading-control-web",
       "$SANDFLY.commands.CommandMenuFragment" to "commands-edit-menu",
       "$SANDFLY.commands.MenuAddCommandFragment" to "commands-edit-menu",
       "$SANDFLY.preference.base.ContextMenuFragment" to "commands-edit-menu",

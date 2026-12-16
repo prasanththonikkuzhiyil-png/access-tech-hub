@@ -195,6 +195,23 @@ A reading control is moved with **Move up**, **Move down**, **Move to top**, **M
 
 When you change the reading control or its value with a gesture, Access Tech Screen Reader also shows the change on the screen for about 3 seconds.
 
+#### Standard view navigation {#commands-reading-control-standard}
+
+**Reading controls** > **Standard view navigation** is the standard list: every reading control it can have, in your order, for the standard interface of apps. Each row is one reading control with a switch.
+
+On means the control is in the standard list, and a swipe up or down reaches it. Off leaves it out of the list, and the setting it changes keeps the value it had. A control that goes only with some items, such as **Actions**, is in the list only where it applies. An option of a control, such as **AI actions to include**, follows the control and is hidden while the control is off.
+
+**Move up**, **Move down**, **Move to top**, **Move to bottom** and **Move before…** are accessibility actions on a row and move that control in the list. **Restore default order** at the top puts the controls back in the default order. The standard list and the web list are ordered separately.
+
+#### Web navigation {#commands-reading-control-web}
+
+**Reading controls** > **Web navigation** is the web list: every reading control it can have, in its order, for web pages in a browser or in a WebView in an app. Each row is one reading control with a switch.
+
+On means the control is in the web list, and a swipe up or down reaches it on a web page. Off leaves it out of the web list. A control that is in both lists has a switch of its own here, so turning it off here keeps it in the standard list. Controls that belong only to web pages, such as **Landmarks** and **Edit fields**, are here and not in the standard list.
+
+**Move up**, **Move down**, **Move to top**, **Move to bottom** and **Move before…** are accessibility actions on a row and move that control in the list. **Restore default order** at the top puts the controls back in the default order. Until you change the order here, the web list keeps the order of the standard list.
+
+
 #### Reading controls you can add {#commands-reading-control-groups}
 
 - **Actions for current item**: **Actions**, **Addresses and numbers**, **Clipboard history**, **Word suggestions**, which moves through the suggestions for the word typed with the Access Tech Screen Reader keyboard, and **Proofread**, which moves between spelling and grammar suggestions. See [](#keyboards-word-suggestions). With **Actions** selected, swipe up or down to choose a command for the focused item, then double-tap to run it. Apps can offer commands such as **Reply** or **Archive**.
