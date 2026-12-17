@@ -29,6 +29,7 @@ import androidx.preference.ListPreference;
 import androidx.preference.Preference.OnPreferenceChangeListener;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory;
@@ -90,6 +91,11 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
 
   private String keymap;
   private SharedPreferences prefs;
+  /** The key of the folder of shortcuts this screen shows, or null for the whole screen. */
+  private @Nullable String folderKey;
+
+  // The key of the folder of shortcuts that was opened, focused again on return from it.
+  private @Nullable String openedFolder;
   /** The lists of Keymap behavior on the screen, by setting. */
   private Map<KeymapSetting, ListPreference> behaviorLists = Collections.emptyMap();
   private PreferenceScreen resetKeymapPreference;
@@ -108,7 +114,13 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
 
   @Override
   public CharSequence getTitle() {
-    return getText(R.string.title_pref_manage_keyboard_shortcuts);
+    // A folder of shortcuts says its own name in the app bar, not the name of the screen.
+    Bundle args = getArguments();
+    CharSequence folderTitle =
+        args == null ? null : args.getCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE);
+    return folderTitle != null
+        ? folderTitle
+        : getText(R.string.title_pref_manage_keyboard_shortcuts);
   }
 
   @Override
@@ -303,20 +315,22 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
 
   @Override
   public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
-    super.onCreatePreferences(savedInstanceState, rootKey);
+    // The folders of shortcuts are made here rather than in the XML, so the whole screen is read
+    // first and the folder is shown once it has been made.
+    folderKey = rootKey;
+    super.onCreatePreferences(savedInstanceState, null);
 
     keymap = getKeymap();
-    int preferenceResourceId = getPreferenceResourceId();
-    if (preferenceResourceId == RESOURCE_ID_NULL) {
+    if (getPreferenceResourceId() == RESOURCE_ID_NULL) {
       LogUtils.w(TAG, "Preference resource id is null, can't create preferences.");
       return;
     }
-    setPreferencesFromResource(preferenceResourceId, rootKey);
 
     prefs = SharedPreferencesUtils.getSharedPreferences(getContext());
     prefs.registerOnSharedPreferenceChangeListener(sharedPreferenceChangeListener);
 
     updatePreference();
+    showFolder();
     // Shizuku's app shortcuts can change the App shortcuts category.
     AppShortcutActions.refresh(
         requireContext(),
@@ -331,6 +345,19 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
   private void updateFragment() {
     PreferenceSettingsUtils.setPreferencesFromResource(this, getPreferenceResourceId(), null);
     updatePreference();
+    showFolder();
+  }
+
+  /** Shows the folder of shortcuts [folderKey] as the whole screen, or the whole screen. */
+  private void showFolder() {
+    @Nullable String key = folderKey;
+    if (key == null) {
+      return;
+    }
+    @Nullable Preference folder = findPreference(key);
+    if (folder instanceof PreferenceScreen screen) {
+      setPreferenceScreen(screen);
+    }
   }
 
   /** Updates preference, including UI, by KeyComboModel. */
@@ -347,8 +374,12 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
     addCustomKeymapActions();
     addSandFlyKeyPreference();
 
+    // A screen that shows one folder of shortcuts has only that folder's rows, so every row the
+    // screen sets up is looked for, not assumed.
     resetKeymapPreference = findPreference(getString(R.string.pref_reset_keymap_key));
-    resetKeymapPreference.setOnPreferenceClickListener(resetKeymapPreferenceClickListener);
+    if (resetKeymapPreference != null) {
+      resetKeymapPreference.setOnPreferenceClickListener(resetKeymapPreferenceClickListener);
+    }
     Preference viewSystemKeyboardShortcutsPreference =
         findPreference(getString(R.string.pref_view_system_keyboard_shortcuts_key));
     if (viewSystemKeyboardShortcutsPreference != null) {
@@ -592,6 +623,30 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
     super.onResume();
     refreshArrowKeys();
     refreshKeymapBehavior();
+    showOpenedFolder();
+  }
+
+  /**
+   * Opens the shortcuts of {@code pref}, a folder of shortcuts, and remembers it, so that Back from
+   * it leaves focus on the folder rather than at the top of the screen.
+   */
+  @Override
+  public boolean onPreferenceStartScreen(PreferenceFragmentCompat caller, PreferenceScreen pref) {
+    openedFolder = pref.getKey();
+    return super.onPreferenceStartScreen(caller, pref);
+  }
+
+  /** After Back from a folder, focuses the folder it was opened from. */
+  private void showOpenedFolder() {
+    @Nullable String key = openedFolder;
+    openedFolder = null;
+    if (key == null) {
+      return;
+    }
+    @Nullable Preference folder = findPreference(key);
+    if (folder != null) {
+      SettingsSearch.showRow(this, folder);
+    }
   }
 
   /** Adds every command, by category, each with its keyboard shortcut. */
@@ -612,44 +667,58 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
     Set<String> keys = new HashSet<>();
     collectKeys(getPreferenceScreen(), keys);
     for (Commands.Category category : Commands.categories(context)) {
-      AccessibilitySuitePreferenceCategory group = new AccessibilitySuitePreferenceCategory(context);
-      group.setKey("pref_keyboard_commands_" + category.getTitleRes());
-      group.setTitle(category.getTitleRes());
-      group.setIconSpaceReserved(false);
-      getPreferenceScreen().addPreference(group);
+      // Each category is a folder that opens onto its shortcuts. A screen that shows one folder
+      // makes only that folder's shortcuts.
+      String key = "pref_keyboard_commands_" + category.getTitleRes();
+      if (folderKey != null && !folderKey.equals(key)) {
+        continue;
+      }
+      PreferenceScreen folder = getPreferenceManager().createPreferenceScreen(context);
+      folder.setKey(key);
+      folder.setTitle(category.getTitleRes());
+      folder.setIconSpaceReserved(false);
+      getPreferenceScreen().addPreference(folder);
       List<Commands.GroupCommands> parts = category.getGroups();
       if (parts.isEmpty()) {
         addShortcutPreferences(
             context,
             model,
-            group,
+            folder,
             category.getCommands(),
             /* inGroup= */ false,
             browseModeOnlyCommands,
             browseModeTitle,
             keys);
-        continue;
+      } else {
+        // A category with groups, such as Scripts, lists each group under its own heading.
+        for (Commands.GroupCommands part : parts) {
+          AccessibilitySuitePreferenceCategory sub =
+              new AccessibilitySuitePreferenceCategory(context);
+          sub.setKey(
+              "pref_keyboard_commands_" + category.getTitleRes() + "_" + part.getGroup().getId());
+          sub.setTitle(part.getGroup().getTitle());
+          sub.setIconSpaceReserved(false);
+          folder.addPreference(sub);
+          addShortcutPreferences(
+              context,
+              model,
+              sub,
+              part.getCommands(),
+              /* inGroup= */ true,
+              browseModeOnlyCommands,
+              browseModeTitle,
+              keys);
+          if (sub.getPreferenceCount() == 0) {
+            // A heading whose group this keymap has no shortcut for is not shown.
+            folder.removePreference(sub);
+          }
+        }
       }
-      // A category with groups, such as Scripts, lists a collapsible group for each.
-      for (Commands.GroupCommands part : parts) {
-        AccessibilitySuitePreferenceCategory sub = new AccessibilitySuitePreferenceCategory(context);
-        sub.setKey(
-            "pref_keyboard_commands_" + category.getTitleRes() + "_" + part.getGroup().getId());
-        sub.setTitle(part.getGroup().getTitle());
-        sub.setIconSpaceReserved(false);
-        group.addPreference(sub);
-        addShortcutPreferences(
-            context,
-            model,
-            sub,
-            part.getCommands(),
-            /* inGroup= */ true,
-            browseModeOnlyCommands,
-            browseModeTitle,
-            keys);
+      if (folder.getPreferenceCount() == 0) {
+        // A category whose shortcuts this keymap has none of is not shown at all.
+        getPreferenceScreen().removePreference(folder);
       }
     }
-    collapseCategories();
   }
 
   /**
@@ -659,17 +728,18 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
   private void addShortcutPreferences(
       Context context,
       KeyComboModel model,
-      AccessibilitySuitePreferenceCategory group,
+      PreferenceGroup group,
       List<Commands.Command> commands,
       boolean inGroup,
       Set<String> browseModeOnlyCommands,
       String browseModeTitle,
       Set<String> keys) {
     KeyComboManager keyComboManager = getKeyComboManager();
+    Map<String, KeyCombo> keyComboMap = model.getKeyComboMap();
     for (Commands.Command command : commands) {
       String key = CommandBindings.keyboardKey(context, model, command);
-      if (!keys.add(key)) {
-        // A keymap without a key of its own for this command keeps it under the command.
+      if (!keyComboMap.containsKey(key) || !keys.add(key)) {
+        // This keymap has no shortcut for the command, or another command has its key.
         continue;
       }
       KeyboardShortcutDialogPreference preference =
@@ -721,7 +791,7 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
   private KeyboardShortcutDialogPreference addShortcutPreference(
       Context context,
       KeyComboManager keyComboManager,
-      AccessibilitySuitePreferenceCategory group,
+      PreferenceGroup group,
       String key,
       String label,
       Set<String> browseModeOnlyCommands,
@@ -954,6 +1024,9 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
   /** Updates select keymap preference with available keymaps. */
   private void updateSelectKeymapPreferenceWithAvailableKeymaps() {
     ListPreference keymapPreference = findPreference(getString(R.string.pref_select_keymap_key));
+    if (keymapPreference == null) {
+      return;
+    }
     List<CharSequence> entries = new ArrayList<>();
     List<CharSequence> entryValues = new ArrayList<>();
     for (Keymap available : Keymap.values()) {
@@ -1024,7 +1097,9 @@ public class SandFlyKeyboardShortcutPreferenceFragment extends SandFlyBaseFragme
   }
 
   private void updateDialogAndResetKeymapPreference() {
-    resetKeymapPreference.setEnabled(isServiceActive());
+    if (resetKeymapPreference != null) {
+      resetKeymapPreference.setEnabled(isServiceActive());
+    }
     setUpDialogPreference(
         preference ->
             preference.setEnabled(isServiceActive()));

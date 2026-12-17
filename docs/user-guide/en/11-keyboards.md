@@ -98,7 +98,7 @@ These aren't available on watches. For the file format, see [](#api-item-files).
 - **Keymap behavior**: how the keys of the keymap in use work, and **Defaults for all keymaps**. See [](#keyboards-keymap-behavior).
 - **Arrow key navigation**: the switch and the command of each arrow key. See [](#keyboards-arrow-keys).
 - **Fast search**: **Fast search key** and **Wrap around**. See [](#keyboards-fast-search).
-- The commands, by category, each with its shortcut. Each category opens and closes. A command whose shortcut works only in browse mode has "in browse mode" after its name, such as "Navigate to next heading in browse mode".
+- The commands, by category, each with its shortcut. Each category is a folder that opens onto its commands, and Back returns to the screen of folders with focus on the one you opened. A category with sections, such as **Scripts**, lists each section under its own heading. A category, or a section in one, whose shortcuts the keymap in use doesn't have is not shown at all. A command whose shortcut works only in browse mode has "in browse mode" after its name, such as "Navigate to next heading in browse mode".
 
 You can change shortcuts and reset the keymap only while Access Tech Screen Reader is on.
 
