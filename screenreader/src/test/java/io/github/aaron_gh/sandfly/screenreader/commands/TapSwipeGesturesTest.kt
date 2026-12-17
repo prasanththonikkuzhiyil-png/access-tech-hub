@@ -20,6 +20,7 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.view.ContextThemeWrapper
 import androidx.preference.Preference
+import androidx.preference.PreferenceGroup
 import androidx.preference.PreferenceManager
 import androidx.preference.PreferenceScreen
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
@@ -33,6 +34,7 @@ import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
@@ -41,7 +43,7 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
 
-/** Checks the four categories inside Tap, then swipe on the Gestures screen. */
+/** Checks the four groups inside the Tap, then swipe folder of the Gestures screen. */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
 class TapSwipeGesturesTest {
@@ -68,8 +70,9 @@ class TapSwipeGesturesTest {
   private fun s(id: Int): String = context.getString(id)
 
   @Test
-  fun tapSwipeHasFourCategoriesOfTwelveGestures() {
-    val categories = CommandBindings.gestureCategories(context, gesturesScreen(), false)
+  fun tapSwipeHasFourGroupsOfTwelveGesturesInItsFolder() {
+    val screen = gesturesScreen()
+    val categories = CommandBindings.gestureCategories(context, screen, false)
     val tapSwipe = categories.single { it.key == s(R.string.pref_category_tap_swipe_shortcuts_key) }
     assertEquals(emptyList<CommandBindings.GestureSlot>(), tapSwipe.gestures)
     assertEquals(
@@ -81,14 +84,21 @@ class TapSwipeGesturesTest {
       ),
       tapSwipe.subcategories.map { it.title.toString() },
     )
-    for (category in tapSwipe.subcategories) {
-      assertEquals(12, category.gestures.size)
+    for (group in tapSwipe.subcategories) {
+      assertEquals(12, group.gestures.size)
+      // The group is a heading in the folder, so the gestures are its rows, not groups of their own.
+      assertTrue(group.subcategories.isEmpty())
     }
     assertTrue(
       tapSwipe.subcategories[3].gestures.all { it.baseKey.contains("_one_finger_swipe_") }
     )
-    // The other categories have no categories inside them.
-    assertTrue(categories.filter { it !== tapSwipe }.all { it.subcategories.isEmpty() })
+    // Tap, then swipe is a folder opened from the Gestures screen, and the four headings with their
+    // forty-eight rows are all inside it.
+    val folder =
+      screen.findPreference<PreferenceScreen>(s(R.string.pref_category_tap_swipe_shortcuts_key))!!
+    val groups =
+      (0 until folder.preferenceCount).map { folder.getPreference(it) as PreferenceGroup }
+    assertEquals(List(4) { 12 }, groups.map { it.preferenceCount })
   }
 
   @Test
@@ -125,33 +135,32 @@ class TapSwipeGesturesTest {
   }
 
   @Test
-  fun searchOnTheScreenFindsRowsOfCollapsedCategories() {
+  fun searchOnTheScreenFindsRowsInsideFolders() {
     val screen = gesturesScreen()
-    val tapSwipe =
-      screen.findPreference<AccessibilitySuitePreferenceCategory>(
-        s(R.string.pref_category_tap_swipe_shortcuts_key)
-      )!!
+    val folder =
+      screen.findPreference<PreferenceScreen>(s(R.string.pref_category_tap_swipe_shortcuts_key))!!
     val twoFingers =
-      screen.findPreference<AccessibilitySuitePreferenceCategory>(
+      folder.findPreference<AccessibilitySuitePreferenceCategory>(
         s(R.string.pref_category_tap_swipe_2finger_shortcuts_key)
       )!!
-    twoFingers.setCollapsible("Collapsed", "Expanded")
-    tapSwipe.setCollapsible("Collapsed", "Expanded")
     val row = screen.findPreference<Preference>(s(R.string.pref_shortcut_2finger_1tap_swipe_up_key))!!
-    assertFalse(twoFingers.isVisible)
-    assertFalse(row.isVisible)
-    assertTrue(tapSwipe.isHiddenByCollapse(twoFingers))
-    assertTrue(twoFingers.isHiddenByCollapse(row))
+    // The row is a row of a heading inside the folder, not of the Gestures screen itself, so
+    // finding it means the search reads into the folder.
+    assertSame(twoFingers, row.parent)
+    assertSame(folder, twoFingers.parent)
 
     val rows = mutableListOf<Preference>()
-    SettingsSearch.collectRows(screen, { it is GestureListPreference }, rows)
-    assertTrue(row in rows)
+    val folders = mutableListOf<List<CharSequence>>()
+    SettingsSearch.collectRows(screen, { it is GestureListPreference }, rows, folders)
+    val index = rows.indexOf(row)
+    assertTrue(index >= 0)
+    assertEquals(
+      listOf(s(R.string.tap_swipe_gestures_title), s(R.string.two_finger_gestures_title)),
+      folders[index],
+    )
 
     // A row hidden for another reason is still left out.
-    twoFingers.setCollapsed(false)
     row.isVisible = false
-    twoFingers.setCollapsed(true)
-    assertFalse(twoFingers.isHiddenByCollapse(row))
     rows.clear()
     SettingsSearch.collectRows(screen, { it is GestureListPreference }, rows)
     assertFalse(row in rows)
