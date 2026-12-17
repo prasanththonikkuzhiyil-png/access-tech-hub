@@ -1264,6 +1264,9 @@
     <string name="title_pref_category_manage_focus_indicator">Focus indicator</string>
     <!-- Label for the PreferenceScreen used to manage TalkBack's gesture mapping. [CHAR LIMIT=40] -->
     <string name="title_pref_category_manage_gestures">Gestures</string>
+  <string name="gesture_tools_title">Gesture tools</string>
+  <string name="gesture_default_marker">%1$s (Default)</string>
+  <string name="gesture_swipes_and_taps_title">Swipes and taps</string>
     <!-- Label for the button to launch an activity for managing TalkBack's custom view labels. [CHAR LIMIT=70] -->
     <string name="title_pref_manage_labels">Manage custom labels</string>
     <!-- Label for the button to launch an activity for managing TalkBack's custom menus. [CHAR LIMIT=100] -->

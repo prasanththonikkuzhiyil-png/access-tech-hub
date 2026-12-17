@@ -126,22 +126,26 @@ object UserGuide {
   // -----------------------------------------------------------------------------------------------
   // Generated lists.
 
+  /** Whether [name] is an element whose title heads a group of gestures: a folder or a heading. */
+  private fun isGestureGroup(name: String): Boolean =
+    name.endsWith("PreferenceCategory") || name.endsWith("PreferenceScreen")
+
   /** The default gestures of each gesture layout, by the groups of the Gestures screen. */
   private fun gestures(context: Context): String {
     val android = "http://schemas.android.com/apk/res/android"
     class Gesture(val key: String, val title: String, val sandFlyDefault: String?)
     val groups = mutableListOf<Pair<String, MutableList<Gesture>>>()
-    // The titles of the categories that the parser is in, such as Tap, then swipe and 2 fingers.
+    // The titles of the folders and headings that the parser is in, such as 1 finger and Angles.
     val categories = ArrayDeque<String>()
     context.resources.getXml(R.xml.gesture_preferences).use { parser ->
       while (parser.next() != XmlPullParser.END_DOCUMENT) {
-        if (parser.eventType == XmlPullParser.END_TAG && parser.name.endsWith("PreferenceCategory")) {
+        if (parser.eventType == XmlPullParser.END_TAG && isGestureGroup(parser.name)) {
           categories.removeLastOrNull()
           continue
         }
         if (parser.eventType != XmlPullParser.START_TAG) continue
         val title = parser.getAttributeResourceValue(android, "title", 0)
-        if (parser.name.endsWith("PreferenceCategory")) {
+        if (isGestureGroup(parser.name)) {
           categories.addLast(if (title == 0) "" else context.getString(title))
           groups += SettingsSearch.path(categories.filter { it.isNotEmpty() }) to mutableListOf()
           continue

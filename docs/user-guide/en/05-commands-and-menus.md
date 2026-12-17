@@ -113,14 +113,6 @@ The Access Tech Screen Reader menu lists commands and settings for the focused i
 
 The menu opens as a list. Swipe right or left to move through the items, and double-tap to choose one. An item that opens more items opens a submenu. To close the menu without choosing an item, use **Back**.
 
-#### Functions menu {#commands-functions-menu}
-
-The **Functions menu** puts the text editing and clipboard commands in one dialog over any screen. Open it with **Open functions menu**: in the Access Tech Screen Reader gesture layout, swipe up then right. Any command can have a gesture, so **Open functions menu** can be moved to another gesture on the **Gestures** screen.
-
-The menu opens with focus on its title. Below it are **Clear text**, **Select**, **Copy**, **Add to clipboard**, **Paste**, **Clipboard history**, **Favorites** and **Granular editing**, and at the bottom **Input**, **Cancel** and **Recognition**. Each is the command of the same name, and each can be given a gesture of its own. **Clear text**, **Paste** and **Input** are shown as unavailable while no text field has focus, because they act on the text field; the others, **Select** included, work on the text of the item that has focus, such as the message you are reading.
-
-**Input** starts **Dictate**, and **Recognition** lists **Describe screen**, **Read text on screen**, **Ask about screen**, **Describe image**, **Read text in image** and **Ask about image**. **Cancel** closes the menu and leaves focus where it was.
-
 Some items appear only when they apply to the focused item or the screen:
 
 - **Spelling / grammar suggestions**: when the cursor is on a typo.
@@ -140,6 +132,14 @@ Some items appear only when they apply to the focused item or the screen:
 The middle of the circle is where the gesture that opened the menu ended; for a gesture with more than one finger, the point between the fingers. Near an edge of the screen, the circle moves only as far as needed to stay clear of the status bar, the navigation bar and the camera cutout. A menu opened with a keyboard, a braille display or a voice command, or on Android 12 and earlier, opens in the middle of the screen.
 
 If you open the menu with a gesture that ends with your fingers on the screen, such as a double-tap and hold, slide those fingers to an item and lift them. The place where your fingers were is the middle of the circle.
+
+### Functions menu {#commands-functions-menu}
+
+The **Functions menu** puts the text editing and clipboard commands in one dialog over any screen. Open it with **Open functions menu**: in the Access Tech Screen Reader gesture layout, swipe up then right. Any command can have a gesture, so **Open functions menu** can be moved to another gesture on the **Gestures** screen.
+
+The menu opens with focus on its title. Below it are **Clear text**, **Select**, **Copy**, **Add to clipboard**, **Paste**, **Clipboard history**, **Favorites** and **Granular editing**, and at the bottom **Input**, **Cancel** and **Recognition**. Each is the command of the same name, and each can be given a gesture of its own. **Clear text**, **Paste** and **Input** are shown as unavailable while no text field has focus, because they act on the text field; the others, **Select** included, work on the text of the item that has focus, such as the message you are reading.
+
+**Input** starts **Dictate**, and **Recognition** lists **Describe screen**, **Read text on screen**, **Ask about screen**, **Describe image**, **Read text in image** and **Ask about image**. **Cancel** closes the menu and leaves focus where it was.
 
 ### Change the Access Tech Screen Reader menu {#commands-edit-menu}
 

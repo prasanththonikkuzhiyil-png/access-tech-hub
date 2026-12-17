@@ -198,19 +198,15 @@ On phones whose fingerprint sensor reports swipes, the **Fingerprint gestures** 
 **Gestures** in Access Tech Screen Reader settings has, from the top:
 
 - **Search**: a field that stays at the top while the list scrolls. As you type, it lists the gestures that have each word you typed in their names or in the commands they run, in place of the screen's list, and Access Tech Screen Reader says how many it found. Choosing a gesture opens its list of commands. Clear the field to see the screen's list again. See [](#getting-started-search).
-- **Perform gesture**: opens the list of commands of the gesture you make. See [](#gestures-perform).
-- **Practice gestures**: opens a page where Access Tech Screen Reader says what each gesture you make does. See [](#gestures-practice).
-- **Gesture trainer**: see [](#gestures-trainer).
-- **Reset gesture settings**: see [](#gestures-reset).
-- **Export to file** and **Import from file**: see [](#gestures-files).
-- **Gesture layout** and **Handle two-finger swipes in Access Tech Screen Reader**: see [](#gestures-layout) and [](#gestures-two-finger-swipes).
+- **Gesture tools**: **Perform gesture**, **Practice gestures**, **Gesture trainer**, **Gesture layout**, **Reset gesture settings**, **Export to file** and **Import from file**, each described below. See [](#gestures-perform), [](#gestures-practice), [](#gestures-trainer), [](#gestures-layout), [](#gestures-reset) and [](#gestures-files).
+- **Handle two-finger swipes in Access Tech Screen Reader**: see [](#gestures-two-finger-swipes).
 - The timing settings: see [](#gestures-timing).
 - **Recognize swipes before lifting**: see [](#gestures-swipes-before-lift).
 - **Use Android navigation gestures**: see [](#gestures-android-navigation).
 - **Gestures in apps**, **Gesture profiles**, **Quick Tasks** and **App shortcuts**: see [](#gestures-in-apps), [](#gestures-profiles), [](#gestures-quick-tasks) and [](#gestures-app-shortcuts).
-- The gesture categories: **1 finger**, **1 finger back-and-forth**, **1 finger angle**, **Edges**, **Corners**, **2 fingers**, **2 finger angle**, **3 fingers**, **4 fingers**, **Tap, then swipe** (with **2 fingers**, **3 fingers**, **4 fingers** and **2-finger tap, 1-finger swipe** inside it), **Fingerprint gestures**, **Back tap**, **Shake**, **Three-part swipes**, **Two-stroke swipes**, **Two-stroke swipes ending with back-and-forth or angle** and a **Two-stroke swipes starting with** category for each back-and-forth and angle swipe.
+- The folders of gestures: **1 finger**, **2 fingers**, **3 fingers**, **4 fingers**, **Edges**, **Corners**, **Tap, then swipe**, **Back tap**, **Fingerprint gestures** and **Shake**.
 
-The categories are collapsed each time the screen opens. Activate a category to expand it. Each gesture in a category shows the command it runs. On return from a gesture's list of commands, also one opened with **Perform gesture**, the gesture's category is expanded and focus is on the gesture. On return to the gestures that **Search** found, focus is on the gesture you chose.
+Activate a folder to open its gestures, in place of the screen of folders. Each gesture shows the command it runs, and **(Default)** after it while it still runs the command it started with. A folder that holds more than one group of gestures opens onto one list, with a heading for each group: **1 finger** has **Swipes and taps**, **1 finger back-and-forth**, **1 finger angle**, **Three-part swipes**, **Two-stroke swipes** and a heading for each kind of two-stroke swipe, and **Tap, then swipe** has a heading for each set of fingers. Swipe past a heading to reach the gestures under it. **Back** returns to the screen of folders, with focus on the folder you opened. The **Search** field finds a gesture inside a folder by its name or by the command it runs and opens its list of commands; on return, focus is on the gesture you chose.
 
 On a watch, the screen also has **Reserve gestures for Vibration Watch**; see [](#devices).
 
@@ -276,7 +272,7 @@ These settings need gesture recognition by Access Tech Screen Reader; see [](#ge
 
 #### Recognize swipes before lifting {#gestures-swipes-before-lift}
 
-With **Recognize swipes before lifting** on, a one-finger swipe runs its command once the finger has moved 1 cm, before you lift it. Back-and-forth and angle gestures start like a single swipe, so this setting turns off and hides the **1 finger back-and-forth**, **1 finger angle**, **Three-part swipes** and **2 finger angle** categories and the two-stroke swipe categories with back-and-forth and angle swipes. A swipe still waits for the lift when the swipe and hold of its direction has a command, or when an edge gesture is still possible. It's off by default.
+With **Recognize swipes before lifting** on, a one-finger swipe runs its command once the finger has moved 1 cm, before you lift it. Back-and-forth and angle gestures start like a single swipe, so this setting turns off and hides the **1 finger back-and-forth**, **1 finger angle**, **Three-part swipes** and **2 finger angle** headings and the two-stroke swipe headings with back-and-forth and angle swipes. A swipe still waits for the lift when the swipe and hold of its direction has a command, or when an edge gesture is still possible. It's off by default.
 
 With it off, a swipe also runs before the lift when no gesture that starts in its direction has a command: no back-and-forth or angle gesture, no swipe and hold of either, and no three-part swipe. With **Access Tech Screen Reader gestures**, the back-and-forth gestures have commands; with **VoiceOver gestures**, none of these gestures do.
 
@@ -286,12 +282,12 @@ Each gesture profile can turn this setting on or off for itself; see [](#gesture
 
 With **Use Android navigation gestures** on, touches that start in Android's gesture navigation areas at the bottom, left and right edges of the screen go to Android without touch exploration. Android's navigation gestures then work in every app, Access Tech Screen Reader included: swipe up from the bottom for **Home**, swipe up from the bottom and hold for **Recent apps**, and swipe in from the left or right edge for **Back**. A tap in these areas can activate what is under the finger without focusing it first. Android sets the size of the areas.
 
-The setting turns off and hides the **Edges** and **Corners** categories, and the edge and corner groups of the gesture trainer. It applies whatever navigation mode Android uses; with three-button navigation, taps on the navigation bar go to Android without touch exploration. It's off by default. Needs Android 11 or later. Not on watches or TVs.
+The setting turns off and hides the **Edges** and **Corners** folders, and the edge and corner groups of the gesture trainer. It applies whatever navigation mode Android uses; with three-button navigation, taps on the navigation bar go to Android without touch exploration. It's off by default. Needs Android 11 or later. Not on watches or TVs.
 
 ### Change what a gesture does {#gestures-change}
 
 1. Go to **Gestures**.
-2. Activate the category of the gesture, such as **3 fingers**, to expand it.
+2. Activate the folder of the gesture, such as **3 fingers**.
 3. Activate the gesture. A list of commands opens.
 4. Choose a command. **Unassigned** makes the gesture do nothing.
 
@@ -301,13 +297,13 @@ You can also give a command a gesture from the **Commands** screen; see [](#comm
 
 ### Reset gestures {#gestures-reset}
 
-**Navigation and gestures** > **Gestures** > **Reset gesture settings** sets every gesture of the gesture layout in use back to its default command, after the **Reset gestures?** dialog. Choose **Reset** to confirm. Gestures in apps, gesture profiles and the other settings on the screen don't change.
+**Navigation and gestures** > **Gestures** > **Gesture tools** > **Reset gesture settings** sets every gesture of the gesture layout in use back to its default command, after the **Reset gestures?** dialog. Choose **Reset** to confirm. Gestures in apps, gesture profiles and the other settings on the screen don't change.
 
 ### Export and import gestures {#gestures-files}
 
-**Gestures** > **Export to file** saves every gesture of the gesture layout in use to an item file, as a gesture profile named after the layout, such as **Access Tech Screen Reader gestures**. Every gesture in the file has its command, so the file can be shared, or imported on **Gestures** > **Gesture profiles** as a profile.
+**Gestures** > **Gesture tools** > **Export to file** saves every gesture of the gesture layout in use to an item file, as a gesture profile named after the layout, such as **Access Tech Screen Reader gestures**. Every gesture in the file has its command, so the file can be shared, or imported on **Gestures** > **Gesture profiles** as a profile.
 
-**Gestures** > **Import from file** opens the **Replace gestures?** dialog. Choose **Import from file**, then choose the file. The gestures of the first gesture profile in the file replace those of the gesture layout in use. Gestures that the file leaves out, or sets to **Default**, don't change. Other gesture profiles in the file aren't imported; other items, such as macros, are. See [](#profiles-item-files).
+**Gestures** > **Gesture tools** > **Import from file** opens the **Replace gestures?** dialog. Choose **Import from file**, then choose the file. The gestures of the first gesture profile in the file replace those of the gesture layout in use. Gestures that the file leaves out, or sets to **Default**, don't change. Other gesture profiles in the file aren't imported; other items, such as macros, are. See [](#profiles-item-files).
 
 ### Gestures in apps {#gestures-in-apps}
 
@@ -382,11 +378,11 @@ The shortcut is added to the list, where you can rename or delete it. See [](#co
 
 ### Practice gestures {#gestures-practice}
 
-**Gestures** > **Practice gestures** opens a page where you can try any gesture. Access Tech Screen Reader says what the gesture does instead of running it. The **Practice gestures** command opens the same page.
+**Gestures** > **Gesture tools** > **Practice gestures** opens a page where you can try any gesture. Access Tech Screen Reader says what the gesture does instead of running it. The **Practice gestures** command opens the same page.
 
 ### Gesture trainer {#gestures-trainer}
 
-**Navigation and gestures** > **Gestures** > **Gesture trainer** and **Help and feedback** > **Gesture trainer** measure gestures against the limits Access Tech Screen Reader uses with your settings. It needs Android 13 or later, and isn't on watches or TVs.
+**Navigation and gestures** > **Gestures** > **Gesture tools** > **Gesture trainer** and **Help and feedback** > **Gesture trainer** measure gestures against the limits Access Tech Screen Reader uses with your settings. It needs Android 13 or later, and isn't on watches or TVs.
 
 1. Choose a group, such as **One finger**, **Edge menus** or **Back tap**.
 2. Read the description of the gesture, and choose **Start**.

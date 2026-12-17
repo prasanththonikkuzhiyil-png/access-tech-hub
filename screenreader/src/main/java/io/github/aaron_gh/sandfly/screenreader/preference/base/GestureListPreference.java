@@ -277,8 +277,26 @@ public final class GestureListPreference extends AccessibilitySuiteDialogPrefere
         (label != null) ? label : context.getString(R.string.shortcut_unassigned));
   }
 
-  /** Returns the text of the action for the current preference value. */
+  /**
+   * Returns the text of the action for the current preference value, marked as the default when the
+   * gesture runs the command it started with.
+   */
   private String getCurrentActionText() {
+    String text = currentActionText();
+    @Nullable String value = getCurrentValue();
+    if (!isEnabled() || initialValue == null || value == null) {
+      return text;
+    }
+    if (TextUtils.equals(value, GestureProfiles.DEFAULT_VALUE)) {
+      return text;
+    }
+    return TextUtils.equals(value, initialValue)
+        ? getContext().getString(R.string.gesture_default_marker, text)
+        : text;
+  }
+
+  /** Returns the text of the action for the current preference value. */
+  private String currentActionText() {
     if (!isEnabled() && summaryWhenDisabled != null) {
       return summaryWhenDisabled;
     }

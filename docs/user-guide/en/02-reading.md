@@ -2,7 +2,7 @@
 
 Access Tech Screen Reader reads the item that has Access Tech Screen Reader focus. You move focus by touching the screen, by swiping, with a keyboard or a braille display, and Access Tech Screen Reader reads each item it moves to. This chapter describes how to move through the screen, read text in pieces, read continuously and scroll, and lists the settings on the **Navigation** screen.
 
-The gestures in this chapter are those of the default gesture layout, **Access Tech Screen Reader gestures**. With **Gestures** > **Gesture layout** set to **VoiceOver gestures**, some gestures differ. For every default gesture, see [](#appendix-gestures). To change gestures, see [](#gestures).
+The gestures in this chapter are those of the default gesture layout, **Access Tech Screen Reader gestures**. With **Gestures** > **Gesture tools** > **Gesture layout** set to **VoiceOver gestures**, some gestures differ. For every default gesture, see [](#appendix-gestures). To change gestures, see [](#gestures).
 
 ### Access Tech Screen Reader focus {#reading-focus}
 

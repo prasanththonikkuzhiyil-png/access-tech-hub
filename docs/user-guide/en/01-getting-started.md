@@ -63,7 +63,7 @@ The **Choose gestures** dialog has two buttons:
 
 Closing the dialog without a choice selects Access Tech Screen Reader gestures. If you leave the dialog with Home, it opens again the next time Access Tech Screen Reader starts. The tutorial opens after the choice and teaches the gestures of the layout you chose.
 
-To change the layout later, go to **Gestures** > **Gesture layout**. See [](#gestures).
+To change the layout later, go to **Gestures** > **Gesture tools** > **Gesture layout**. See [](#gestures).
 
 #### The Access Tech Screen Reader tutorial {#getting-started-tutorial}
 

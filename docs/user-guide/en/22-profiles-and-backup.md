@@ -19,7 +19,7 @@ A profile can hold the main Access Tech Screen Reader settings, the braille keyb
 
 **BlackBerry mode**, at the bottom of **Settings profiles**, makes Access Tech Screen Reader work similarly to the BlackBerry 10 Screen Reader. Its gestures, keys and sounds are likely to be unfamiliar if you haven't used BlackBerry 10. Turning it on opens the **Turn on BlackBerry mode?** dialog; select **Turn on** to confirm. The first time, Access Tech Screen Reader makes a settings profile, **BlackBerry mode**, and uses it now. The profile sets:
 
-- **Gestures** > **Gesture layout** to **BlackBerry gestures**, with **Handle two-finger swipes in Access Tech Screen Reader** on. See [](#gestures-layout).
+- **Gestures** > **Gesture tools** > **Gesture layout** to **BlackBerry gestures**, with **Handle two-finger swipes in Access Tech Screen Reader** on. See [](#gestures-layout).
 - On keyboard phones, the **BlackBerry keymap**. See [](#keyboards-phones).
 - The **BlackBerry** sound theme, which Access Tech Screen Reader installs. The theme has Access Tech Screen Reader sounds, not BlackBerry 10 sounds: no sound when focus moves, and sounds for screen changes, clicks, scrolling, the end of a list, errors and the keyboard showing or hiding. **Control sounds and vibrations** are off. See [](#sound).
 - No usage hints, list and grid positions, actions available or keyboard shown and hidden announcements. Kinds of control are still said, and pitch changes are on.

@@ -32,9 +32,10 @@ import androidx.preference.ListPreference;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceDialogFragmentCompat;
+import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceGroup;
+import androidx.preference.PreferenceScreen;
 import androidx.preference.TwoStatePreference;
-import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory;
 import io.github.aaron_gh.sandfly.screenreader.preference.SandFlyPreferencesActivity.SandFlySubSettings;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.backup.ItemFileLauncher;
@@ -80,6 +81,9 @@ public class SandFlyGestureShortcutPreferenceFragment extends SandFlyBaseFragmen
 
   // The base key of the gesture whose list of commands was opened, shown again on return from it.
   private @Nullable String openedGesture;
+
+  // The key of the folder of gestures that was opened, focused again on return from it.
+  private @Nullable String openedFolder;
 
   // Import from file gives a file's gesture profile to the gestures of this screen.
   private final ItemFileLauncher files =
@@ -212,14 +216,9 @@ public class SandFlyGestureShortcutPreferenceFragment extends SandFlyBaseFragmen
       }
     }
     getCustomizationMap().forEach(this::runPreferencesCustomization);
-    if (savedInstanceState == null) {
-      // The categories start collapsed each time the screen opens, and keep their state while it is
-      // open.
-      forgetExpandedCategories();
-    } else {
+    if (savedInstanceState != null) {
       openedGesture = savedInstanceState.getString(STATE_OPENED_GESTURE);
     }
-    collapseCategories();
   }
 
   /** Finds a gesture by its name or the command it runs, and opens its list of commands. */
@@ -274,6 +273,30 @@ public class SandFlyGestureShortcutPreferenceFragment extends SandFlyBaseFragmen
     // Android's navigation mode can change while the screen is in the background.
     updateAndroidGestureNavigation();
     showOpenedGesture();
+    showOpenedFolder();
+  }
+
+  /**
+   * Opens the rows of [pref], a folder of gestures, and remembers it, so that Back from it leaves
+   * focus on the folder rather than at the top of the screen.
+   */
+  @Override
+  public boolean onPreferenceStartScreen(PreferenceFragmentCompat caller, PreferenceScreen pref) {
+    openedFolder = pref.getKey();
+    return super.onPreferenceStartScreen(caller, pref);
+  }
+
+  /** After Back from a folder, focuses the folder it was opened from. */
+  private void showOpenedFolder() {
+    @Nullable String key = openedFolder;
+    openedFolder = null;
+    if (key == null) {
+      return;
+    }
+    @Nullable Preference folder = findPreference(key);
+    if (folder != null) {
+      SettingsSearch.showRow(this, folder);
+    }
   }
 
   @Override
@@ -302,18 +325,12 @@ public class SandFlyGestureShortcutPreferenceFragment extends SandFlyBaseFragmen
     }
   }
 
-  /**
-   * Whether {@code preference} and the categories holding it are visible, or hidden only because a
-   * category is collapsed.
-   */
+  /** Whether {@code preference} and the groups holding it are visible. */
   private static boolean isShownWhenExpanded(Preference preference) {
     Preference child = preference;
     @Nullable PreferenceGroup parent = preference.getParent();
     while (parent != null) {
-      boolean hiddenByCollapse =
-          parent instanceof AccessibilitySuitePreferenceCategory category
-              && category.isHiddenByCollapse(child);
-      if (!child.isVisible() && !hiddenByCollapse) {
+      if (!child.isVisible()) {
         return false;
       }
       child = parent;
