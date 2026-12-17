@@ -151,7 +151,13 @@ public class SandFlyGestureShortcutPreferenceFragment extends SandFlyBaseFragmen
 
   @Override
   public CharSequence getTitle() {
-    return getText(R.string.title_pref_category_manage_gestures);
+    // A folder of gestures says its own name in the app bar, not the name of the screen.
+    Bundle args = getArguments();
+    CharSequence folderTitle =
+        args == null ? null : args.getCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE);
+    return folderTitle != null
+        ? folderTitle
+        : getText(R.string.title_pref_category_manage_gestures);
   }
 
   @Override
@@ -202,9 +208,14 @@ public class SandFlyGestureShortcutPreferenceFragment extends SandFlyBaseFragmen
     updatePreferenceKeys();
     setUpGestureFiles();
 
-    Preference resetGesturePreferenceScreen =
-        (Preference) findPreference(getString(R.string.pref_reset_gesture_settings_key));
-    resetGesturePreferenceScreen.setOnPreferenceClickListener(resetGesturePreferenceClickListener);
+    // A screen that shows one folder of gestures has only that folder's rows, so every row the
+    // screen sets up is looked for, not assumed.
+    @Nullable Preference resetGesturePreferenceScreen =
+        findPreference(getString(R.string.pref_reset_gesture_settings_key));
+    if (resetGesturePreferenceScreen != null) {
+      resetGesturePreferenceScreen.setOnPreferenceClickListener(
+          resetGesturePreferenceClickListener);
+    }
 
     updateTwoFingerSwipeRows();
     updateAndroidGestureNavigation();
@@ -283,6 +294,9 @@ public class SandFlyGestureShortcutPreferenceFragment extends SandFlyBaseFragmen
   @Override
   public boolean onPreferenceStartScreen(PreferenceFragmentCompat caller, PreferenceScreen pref) {
     openedFolder = pref.getKey();
+    // The layout, the set and Reset gesture settings are inside a folder of their own, and each
+    // changes the keys and the summaries of this screen's rows.
+    shouldUpdatePreferenceOnResume = true;
     return super.onPreferenceStartScreen(caller, pref);
   }
 

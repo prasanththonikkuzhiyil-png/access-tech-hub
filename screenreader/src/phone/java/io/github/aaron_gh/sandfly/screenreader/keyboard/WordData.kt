@@ -69,12 +69,21 @@ internal object WordData {
   private var loading: WordLanguage? = null
 
   /**
+   * The language asked for last, counted: a list read for a language asked for before another one
+   * is dropped, not loaded over the list of the language asked for last. Main thread.
+   */
+  private var requested = 0
+
+  /**
    * The suggester for [language], with the spell checker of [spelling], or null while its list is
    * read; starts reading it. Main thread.
    */
   fun suggester(context: Context, language: WordLanguage, spelling: SpellChoice): WordSuggester? {
     loaded?.let {
       if (it.language == language) {
+        // This language's list is in use, so a list being read for another language is no longer
+        // wanted.
+        requested++
         it.spellCheck = spellCheck(context.applicationContext, spelling)
         readContextIfNew(context.applicationContext, it)
         return it
@@ -82,6 +91,8 @@ internal object WordData {
     }
     if (loading == language) return null
     loading = language
+    requested++
+    val request = requested
     val app = context.applicationContext
     Thread(
         {
@@ -114,15 +125,13 @@ internal object WordData {
               null
             }
           main.post {
-            if (loading == language) {
-              loading = null
-              if (suggester != null) {
-                suggester.spellCheck = spellCheck(app, spelling)
-                loaded = suggester
-                listSha256 = readSha256
-                contextModified = readModified
-                SandFlyKeyboardHost.learnedWordsDeleter = ::deleteLearned
-              }
+            if (loading == language) loading = null
+            if (request == requested && suggester != null) {
+              suggester.spellCheck = spellCheck(app, spelling)
+              loaded = suggester
+              listSha256 = readSha256
+              contextModified = readModified
+              SandFlyKeyboardHost.learnedWordsDeleter = ::deleteLearned
             }
           }
         },
