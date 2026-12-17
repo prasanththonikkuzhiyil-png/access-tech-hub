@@ -44,7 +44,7 @@ class CommandsFragment : SandFlyBaseFragment() {
   override fun createLiveSearch(): LiveSearch =
     LiveSearch(this, getString(R.string.commands_search_hint), R.plurals.commands_search_results) {
       words ->
-      CommandSearch.find(categories, words.joinToString(" ")).map { result ->
+      CommandSearch.find(categories, words.joinToString(" ")) { getString(it) }.map { result ->
         LiveSearch.Result(
           result.command.value,
           result.command.label,
@@ -126,7 +126,7 @@ class CommandCategoryFragment : SandFlyBaseFragment() {
   /**
    * Adds a row for each command the first time, and updates what runs each command after. Rows of
    * commands no longer in the category, such as a removed app shortcut, are removed. A category
-   * with groups, such as Scripts, lists a collapsible group for each, with its commands.
+   * with groups, such as Scripts, lists each group under its own heading, with its commands.
    */
   private fun fill() {
     val context = requireContext()
@@ -135,7 +135,6 @@ class CommandCategoryFragment : SandFlyBaseFragment() {
     val commands = category?.commands.orEmpty()
     val parents = HashMap<String, PreferenceGroup>()
     val groupKeys = HashSet<String>()
-    val newGroups = mutableListOf<AccessibilitySuitePreferenceCategory>()
     for ((index, part) in category?.groups.orEmpty().withIndex()) {
       val key = "pref_command_group_${part.group.id}"
       val group: PreferenceGroup =
@@ -144,7 +143,6 @@ class CommandCategoryFragment : SandFlyBaseFragment() {
             this.key = key
             isIconSpaceReserved = false
             screen.addPreference(this)
-            newGroups += this
           }
       group.title = part.group.title
       group.order = index
@@ -183,9 +181,6 @@ class CommandCategoryFragment : SandFlyBaseFragment() {
       keys += key
     }
     remove(screen, keys, groupKeys)
-    for (group in newGroups) {
-      group.setCollapsible(getString(R.string.category_collapsed), getString(R.string.category_expanded))
-    }
   }
 
   /** Removes the rows of [group] whose keys aren't in [keys], and groups not in [groupKeys]. */

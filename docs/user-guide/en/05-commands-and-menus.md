@@ -6,9 +6,9 @@ For gestures and gesture profiles, see [](#gestures). For keyboard shortcuts and
 
 ### Commands {#commands-list}
 
-**Commands** in Access Tech Screen Reader settings lists every command, in categories. Each category opens the list of its commands. Under the name of a command, Access Tech Screen Reader lists the gestures and the keyboard shortcut that run it.
+**Commands** in Access Tech Screen Reader settings lists every command, in categories. Each category opens the list of its commands, and Back returns to the list of categories with focus on the one you opened. Under the name of a command, Access Tech Screen Reader lists the gestures and the keyboard shortcut that run it. A category with sections, such as **Scripts**, lists each section under its own heading.
 
-**Search commands**, at the top of the screen, stays in place while the list scrolls. As you type, the list shows the commands of every category that have each word you typed in their names, also inside a word, with the category under each name. Names that start with what you typed come first. Case and accents are ignored. Access Tech Screen Reader says how many commands it found. The **Search** key of the keyboard closes the keyboard. Clear the field to see the categories again.
+**Search commands**, at the top of the screen, stays in place while the list scrolls. As you type, the list shows the commands of every category that have each word you typed in their names, also inside a word, or in the name of their category, with the category under each name. Names that start with what you typed come first. Case and accents are ignored. Access Tech Screen Reader says how many commands it found. The **Search** key of the keyboard closes the keyboard. Clear the field to see the categories again.
 
 The list holds only the commands that the device supports. For example, commands that need Android 11 or later, a vibrator or a braille display aren't listed on devices without them.
 

@@ -41,8 +41,8 @@ class CommandSearchTest {
     Commands.Category(3, listOf(command("app", "Café Menü"), command("history", "Speech history")))
   private val categories = listOf(reading, speech, other)
 
-  private fun values(query: String?) =
-    CommandSearch.find(categories, query).map { it.command.value }
+  private fun values(query: String?, titles: Map<Int, String> = emptyMap()) =
+    CommandSearch.find(categories, query) { titles[it] ?: "" }.map { it.command.value }
 
   @Test
   fun emptyQueryFindsNothing() {
@@ -68,6 +68,13 @@ class CommandSearchTest {
   @Test
   fun caseAndAccentsAreIgnored() {
     assertEquals(listOf("app"), values("CAFE menu"))
+  }
+
+  @Test
+  fun aCategoryNameFindsItsCommands() {
+    val titles = mapOf(1 to "Reading", 2 to "Speech", 3 to "Other")
+    // The commands of the category named Speech, and the one whose own name says speech.
+    assertEquals(listOf("history", "rate", "top"), values("speech", titles))
   }
 
   @Test

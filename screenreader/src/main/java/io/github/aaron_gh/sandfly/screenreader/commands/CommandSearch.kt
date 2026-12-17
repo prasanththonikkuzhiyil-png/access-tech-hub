@@ -26,11 +26,16 @@ object CommandSearch {
 
   /**
    * Returns the commands of [categories] whose names have every word of [query], also inside a
-   * word, ignoring case and accents: first those whose names start with the query, then the rest,
-   * each in the order of [categories]. A command in several categories is listed once, with the
-   * first. An empty query finds nothing.
+   * word, ignoring case and accents, and every command of a category whose name, as [categoryTitle]
+   * gives it, has them: first those whose names start with the query, then the rest, each in the
+   * order of [categories]. A command in several categories is listed once, with the first. An empty
+   * query finds nothing.
    */
-  fun find(categories: List<Commands.Category>, query: CharSequence?): List<Found> {
+  fun find(
+    categories: List<Commands.Category>,
+    query: CharSequence?,
+    categoryTitle: (Int) -> CharSequence = { "" },
+  ): List<Found> {
     val words = SettingsSearch.words(query)
     if (words.isEmpty()) {
       return emptyList()
@@ -40,8 +45,13 @@ object CommandSearch {
     val other = mutableListOf<Found>()
     val seen = HashSet<String>()
     for (category in categories) {
+      // A category's name finds the commands in it, so that Speech lists the commands of Speech.
+      val byCategory = SettingsSearch.matches(words, listOf(categoryTitle(category.titleRes)))
       for (command in category.commands) {
-        if (command.value in seen || !SettingsSearch.matches(words, listOf(command.label))) {
+        if (command.value in seen) {
+          continue
+        }
+        if (!byCategory && !SettingsSearch.matches(words, listOf(command.label))) {
           continue
         }
         seen += command.value
