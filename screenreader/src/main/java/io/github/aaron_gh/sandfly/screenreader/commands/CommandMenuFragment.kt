@@ -18,18 +18,24 @@ package io.github.aaron_gh.sandfly.screenreader.commands
 
 import android.content.Context
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import androidx.core.view.ViewCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
 import androidx.preference.Preference
+import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.PreferenceGroup
+import androidx.preference.PreferenceScreen
 import androidx.preference.PreferenceViewHolder
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 import io.github.aaron_gh.sandfly.screenreader.R
+import io.github.aaron_gh.sandfly.screenreader.SandFlyService
 import io.github.aaron_gh.sandfly.screenreader.commands.CommandMenus.Place
 import io.github.aaron_gh.sandfly.screenreader.gesture.AppShortcutActions
 import io.github.aaron_gh.sandfly.screenreader.notifications.NotificationCodeFragment
 import io.github.aaron_gh.sandfly.screenreader.preference.PreferencesActivityUtils
 import io.github.aaron_gh.sandfly.screenreader.preference.base.ItemListFragment
+import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
 import io.github.aaron_gh.sandfly.screenreader.preference.base.announce
 import io.github.aaron_gh.sandfly.screenreader.preference.base.focusAfterLayout
 import io.github.aaron_gh.sandfly.screenreader.preference.base.positionText
@@ -464,13 +470,101 @@ class CustomReadingControlsFragment :
  */
 abstract class AddCommandFragment : NotificationCodeFragment(R.string.edge_menu_add_command) {
 
+  /** The key of the folder of commands this screen shows, or null for the list of folders. */
+  private var folderKey: String? = null
+
+  /** The list of folders, which a folder screen keeps in place of the folder it shows. */
+  private var rootScreen: PreferenceScreen? = null
+
+  // The key of the folder of commands that was opened, and its place in the list, focused again on
+  // return from it.
+  private var openedFolder: String? = null
+  private var openedFolderIndex = -1
+
   override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
+    folderKey = rootKey
     super.onCreatePreferences(savedInstanceState, rootKey)
-    if (savedInstanceState == null) {
-      // The categories start collapsed each time the list opens, and keep their state while it is open.
-      AccessibilitySuitePreferenceCategory.forgetExpanded(requireContext(), CATEGORY_KEY_PREFIX)
-    }
+    rootScreen = preferenceScreen
     AppShortcutActions.refresh(requireContext()) { if (isAdded) rebuild() }
+  }
+
+  /** A folder says its own name in the app bar, not the name of the list of folders. */
+  override fun getTitle(): CharSequence =
+    arguments?.getCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE) ?: super.getTitle()
+
+  override fun onResume() {
+    // The screen is built again on the list of folders, not on the folder it shows.
+    rootScreen?.let { preferenceScreen = it }
+    super.onResume()
+    showFolder()
+    showOpenedFolder()
+  }
+
+  /**
+   * Opens the commands of [pref], a folder of commands, with the menu they are added to, and
+   * remembers the folder and its place in the list, so that Back from it leaves focus on the folder.
+   */
+  override fun onPreferenceStartScreen(
+    caller: PreferenceFragmentCompat,
+    pref: PreferenceScreen,
+  ): Boolean {
+    openedFolder = pref.key
+    openedFolderIndex =
+      rootScreen?.let { screen ->
+        (0 until screen.preferenceCount).indexOfFirst { screen.getPreference(it) === pref }
+      } ?: -1
+    val args =
+      Bundle(arguments ?: Bundle()).apply {
+        putString(SandFlyBaseFragment.ARG_ROOT_KEY, pref.key)
+        putCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE, pref.title)
+      }
+    return SandFlyBaseFragment.showFolder(this, args)
+  }
+
+  /**
+   * After Back from a folder, focuses the folder it was opened from. A folder that is no longer in
+   * the list, because its last command was added and the list came back by itself, is not there to
+   * focus: the row that took its place is, and what the folder would have said is said here, as the
+   * folder had no row left to say it on. When no category is left to add from, the picker closes
+   * instead, and the screen it shows again says what the folder would have said.
+   */
+  private fun showOpenedFolder() {
+    val key = openedFolder ?: return
+    val index = openedFolderIndex
+    val announcement = returningAnnouncement
+    openedFolder = null
+    openedFolderIndex = -1
+    returningAnnouncement = null
+    val screen = rootScreen ?: return
+    val folder = screen.findPreference<Preference>(key)
+    if (folder != null) {
+      SettingsSearch.showRow(this, folder)
+      return
+    }
+    if (screen.preferenceCount == 0) {
+      // No category is left to add from, so the picker has nothing to show and closes, and the
+      // screen it shows again says what the folder would have said.
+      afterTheClick {
+        if (announcement != null) NotificationCodeFragment.pendingAnnouncement = announcement
+        // The Back the screen runs itself, noted as the activity notes the Backs it runs, so that
+        // focus returns to the row that opened the picker.
+        SandFlyService.onBackInOwnScreen()
+        activity?.onBackPressedDispatcher?.onBackPressed()
+      }
+      return
+    }
+    val row =
+      if (index >= 0) screen.getPreference(minOf(index, screen.preferenceCount - 1)) else null
+    listView?.let { focusAfterLayout(it, row, announcement) }
+  }
+
+  /** Shows the folder of commands [folderKey] as the whole screen, or the list of folders. */
+  private fun showFolder() {
+    val key = folderKey ?: return
+    val folder = rootScreen?.findPreference<Preference>(key)
+    if (folder is PreferenceScreen) {
+      preferenceScreen = folder
+    }
   }
 
   /** The values of the commands that aren't listed. */
@@ -483,31 +577,39 @@ abstract class AddCommandFragment : NotificationCodeFragment(R.string.edge_menu_
     val context = requireContext()
     val leftOut = leftOut(context)
     for (category in Commands.categories(context)) {
-      val group =
-        AccessibilitySuitePreferenceCategory(context).apply {
-          key = "$CATEGORY_KEY_PREFIX${category.titleRes}"
+      // Each category is a folder that opens onto its commands. A screen that shows one folder
+      // makes only that folder's commands.
+      val key = "$CATEGORY_KEY_PREFIX${category.titleRes}"
+      if (folderKey != null && folderKey != key) continue
+      val folder =
+        preferenceManager.createPreferenceScreen(context).apply {
+          this.key = key
           setTitle(category.titleRes)
           isIconSpaceReserved = false
         }
-      screen.addPreference(group)
+      screen.addPreference(folder)
       if (category.groups.isEmpty()) {
-        addRows(group, category.commands, leftOut, inGroup = false)
+        addRows(folder, category.commands, leftOut, inGroup = false)
       } else {
-        // A category with groups, such as Scripts, lists a collapsible group for each.
+        // A category with groups, such as Scripts, lists each group under its own heading.
         for (part in category.groups) {
           if (part.commands.all { it.value in leftOut }) continue
           val sub =
             AccessibilitySuitePreferenceCategory(context).apply {
-              key = "$CATEGORY_KEY_PREFIX${category.titleRes}_${part.group.id}"
-              title = part.group.title
+              // Named with this: key is also the name of the folder's key above.
+              this.key = "$CATEGORY_KEY_PREFIX${category.titleRes}_${part.group.id}"
+              setTitle(part.group.title)
               isIconSpaceReserved = false
             }
-          group.addPreference(sub)
+          folder.addPreference(sub)
           addRows(sub, part.commands, leftOut, inGroup = true)
-          sub.setCollapsible(getString(R.string.category_collapsed), getString(R.string.category_expanded))
+          if (sub.preferenceCount == 0) folder.removePreference(sub)
         }
       }
-      group.setCollapsible(getString(R.string.category_collapsed), getString(R.string.category_expanded))
+      if (folder.preferenceCount == 0) {
+        // A category whose commands are all in the menu already is not shown at all.
+        screen.removePreference(folder)
+      }
     }
   }
 
@@ -525,11 +627,21 @@ abstract class AddCommandFragment : NotificationCodeFragment(R.string.edge_menu_
   /**
    * Removes [row] of [group], the row of a command just added, moves focus to the row after it, or
    * to [group] when it was the last, and says [announcement]. While the search field lists commands,
-   * focus moves to the command found after it.
+   * focus moves to the command found after it. When the folder this screen shows has no command
+   * left, the list of folders is shown again instead, as Back shows it.
    */
   protected fun removeRow(group: PreferenceGroup, row: Preference, announcement: String) {
     val index = (0 until group.preferenceCount).indexOfFirst { group.getPreference(it) == row }
     group.removePreference(row)
+    if (folderIsEmpty()) {
+      // The folder this screen shows has no command left, so the list of folders is shown again, as
+      // Back shows it, and says what the folder would have said.
+      afterTheClick {
+        returningAnnouncement = announcement
+        activity?.onBackPressedDispatcher?.onBackPressed()
+      }
+      return
+    }
     val search = liveSearch
     if (search != null && search.isShowingResults) {
       search.refresh(announcement)
@@ -537,6 +649,36 @@ abstract class AddCommandFragment : NotificationCodeFragment(R.string.edge_menu_
     }
     val next = group.takeIf { it.preferenceCount > 0 }?.getPreference(minOf(index, group.preferenceCount - 1))
     listView?.let { focusAfterLayout(it, next ?: group, announcement) }
+  }
+
+  /**
+   * Runs [action] once the click that asks for it has finished, on the next loop of the main thread.
+   * A Back run inside the click re-enters the fragment manager while it is still running the click's
+   * transaction, so the screens this picker leaves go on the next loop, and not at all when this
+   * screen has gone by then.
+   */
+  private fun afterTheClick(action: () -> Unit) {
+    Handler(Looper.getMainLooper()).post { if (isAdded) action() }
+  }
+
+  /**
+   * Whether the folder this screen shows has no command left, so that the list of folders is shown
+   * again in its place. A folder screen always has the list of folders behind it.
+   */
+  private fun folderIsEmpty(): Boolean {
+    if (folderKey == null) return false
+    val folder = preferenceScreen ?: return false
+    return rowCount(folder) == 0 && parentFragmentManager.backStackEntryCount > 0
+  }
+
+  /** The rows [group] shows, which are its commands and not its headings. */
+  private fun rowCount(group: PreferenceGroup): Int {
+    var rows = 0
+    for (index in 0 until group.preferenceCount) {
+      val preference = group.getPreference(index)
+      rows += if (preference is PreferenceGroup) rowCount(preference) else 1
+    }
+    return rows
   }
 
   /**
@@ -576,6 +718,13 @@ abstract class AddCommandFragment : NotificationCodeFragment(R.string.edge_menu_
 
     /** The start of the keys of the commands' rows. */
     const val ROW_KEY_PREFIX = "pref_menu_add_row_"
+
+    /**
+     * What a folder screen has to say when it returns to the list of folders by itself, because its
+     * last command was added, for the list to say instead: the folder it would have said it on is
+     * gone by then.
+     */
+    var returningAnnouncement: String? = null
   }
 }
 

@@ -55,6 +55,8 @@ import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.commands.CommandPicker
 import io.github.aaron_gh.sandfly.screenreader.commands.Commands
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
+import io.github.aaron_gh.sandfly.screenreader.preference.base.announce
+import io.github.aaron_gh.sandfly.screenreader.preference.base.focusAfterLayout
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import io.github.aaron_gh.sandfly.utils.output.VoiceProfiles
 import io.github.aaron_gh.sandfly.utils.widget.KeyboardFirstClose
@@ -137,6 +139,22 @@ abstract class NotificationCodeFragment(@StringRes private val title: Int) : San
   override fun onResume() {
     super.onResume()
     rebuild()
+    sayPendingAnnouncement()
+  }
+
+  /**
+   * Says what the screen before this one had to say but could not, because it closed by itself:
+   * said here, once this screen's list is laid out, so that the change of screen does not cut it off.
+   */
+  private fun sayPendingAnnouncement() {
+    val text = pendingAnnouncement ?: return
+    pendingAnnouncement = null
+    val list = listView
+    if (list != null) {
+      focusAfterLayout(list, null, text)
+    } else {
+      view?.let { announce(it, text) }
+    }
   }
 
   override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -585,6 +603,12 @@ abstract class NotificationCodeFragment(@StringRes private val title: Int) : San
   }
 
   companion object {
+    /**
+     * Words a screen that closes by itself has for the screen shown again in its place, which says
+     * them because the screen that had them is gone.
+     */
+    internal var pendingAnnouncement: String? = null
+
     private val APP_LOADER = Executors.newSingleThreadExecutor()
 
     /**

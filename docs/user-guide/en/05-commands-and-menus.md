@@ -146,8 +146,8 @@ The menu opens with focus on its title. Below it are **Clear text**, **Select**,
 The Access Tech Screen Reader menu is a list of commands and submenus. Any command can be in it.
 
 1. In Access Tech Screen Reader settings, choose **Screen reader menu**.
-2. Choose **Add command**. The commands are listed by category. Categories are collapsed; double-tap a category to expand it. To find a command by name, type in the **Search** field at the top.
-3. Double-tap a command. Access Tech Screen Reader adds it at the end of the menu and announces "added". The command leaves the list, and focus stays in the category, or, among the commands that **Search** found, moves to the next one.
+2. Choose **Add command**. The commands are listed by category. Choose a category to open its commands as a screen of its own, and Back returns to the list of categories with focus on the one you opened. A category with sections, such as **Scripts**, lists each section under its own heading, and a category whose commands are all in the menu already is not listed. To find a command by name, type in the **Search** field at the top.
+3. Double-tap a command. Access Tech Screen Reader adds it at the end of the menu and announces "added". The command leaves the list, and focus stays in the category, or, among the commands that **Search** found, moves to the next one. When the last command in a category is added, the list of categories comes back, with focus on the category next to the one that left; when nothing is left to add, the picker closes.
 
 You can also add a command from its screen in **Commands**, with **Add to Access Tech Screen Reader menu**. See [](#commands-assign).
 
