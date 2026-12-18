@@ -278,7 +278,7 @@ A reading control list is a named list of reading controls, apart from the stand
 
 1. Go to **Reading controls** > **Reading control lists**.
 2. Choose **Add list** and enter a name, or keep the suggested one, such as "List 1".
-3. Choose the list. Under **Not in**, double-tap the reading controls to add. Under **Current**, choose a control to move or remove it.
+3. Choose the list. Under **Current** are the reading controls in it: choose one to move or remove it. Under **Not in**, the reading controls are listed by group, and each group opens as a screen of its own: double-tap a control to add it. Back returns to the list with focus on the group you opened. A group whose controls are all in the list is not listed, and when the last control of a group is added, the list comes back.
 
 The list screen also has **Rename** and **Delete list**.
 
