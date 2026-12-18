@@ -17,8 +17,12 @@
 package io.github.aaron_gh.sandfly.screenreader.commands
 
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import androidx.preference.Preference
+import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.PreferenceGroup
+import androidx.preference.PreferenceScreen
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
 import io.github.aaron_gh.sandfly.screenreader.R
@@ -28,6 +32,8 @@ import io.github.aaron_gh.sandfly.screenreader.gesture.GestureProfiles
 import io.github.aaron_gh.sandfly.screenreader.gesture.SwipesBeforeLift
 import io.github.aaron_gh.sandfly.screenreader.notifications.NotificationCodeFragment
 import io.github.aaron_gh.sandfly.screenreader.preference.base.GestureListPreference
+import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
+import io.github.aaron_gh.sandfly.screenreader.preference.search.SettingsSearch
 
 /** Gestures > Gesture profiles: the profile in use, and the profiles to add, change or delete. */
 class GestureProfilesFragment : NotificationCodeFragment(R.string.title_pref_gesture_profiles) {
@@ -84,7 +90,10 @@ class GestureProfilesFragment : NotificationCodeFragment(R.string.title_pref_ges
   }
 }
 
-/** One gesture profile: its name, its place in the list, and what each gesture runs in it. */
+/**
+ * One gesture profile: its name, its place in the list, and what each gesture runs in it, in the
+ * categories of the Gestures screen, each a folder that opens onto its gestures.
+ */
 class GestureProfileFragment : NotificationCodeFragment(R.string.title_pref_gesture_profiles) {
 
   private val files = ItemFileLauncher(this) { rebuild() }
@@ -94,24 +103,98 @@ class GestureProfileFragment : NotificationCodeFragment(R.string.title_pref_gest
   // The gestures that can be assigned, named, grouped and in order as on the Gestures screen.
   private var categories: List<CommandBindings.GestureCategory> = emptyList()
 
+  /** The key of the folder of gestures this screen shows, or null for the screen of folders. */
+  private var folderKey: String? = null
+
+  /** The screen of folders, which a folder screen keeps in place of the folder it shows. */
+  private var rootScreen: PreferenceScreen? = null
+
+  // The key of the folder that was opened, focused again on return from it.
+  private var openedFolder: String? = null
+
   override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
     preferenceManager.setStorageDeviceProtected()
     // Read from the Gestures screen, which the screen built in code then replaces. All of them,
     // since the profile's own Recognize swipes before lifting decides which are shown.
     categories = readGestureCategories(this, swipesBeforeLift = false)
+    folderKey = rootKey
     super.onCreatePreferences(savedInstanceState, rootKey)
+    rootScreen = preferenceScreen
   }
 
   private val profile: GestureProfiles.Profile?
     get() = GestureProfiles.read(prefs).firstOrNull { it.id == id }
 
-  override fun getTitle(): CharSequence = profile?.name ?: getText(R.string.title_pref_gesture_profiles)
+  /** A folder says the name of its category in the app bar, not the name of the profile. */
+  override fun getTitle(): CharSequence =
+    arguments?.getCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE)
+      ?: profile?.name
+      ?: getText(R.string.title_pref_gesture_profiles)
+
+  override fun onResume() {
+    // The screen is built again on the screen of folders, not on the folder it shows.
+    rootScreen?.let { preferenceScreen = it }
+    super.onResume()
+    showFolder()
+    showOpenedFolder()
+  }
+
+  /**
+   * Opens the gestures of [pref], a folder of one category, and remembers the folder, so that Back
+   * from it leaves focus on the folder.
+   */
+  override fun onPreferenceStartScreen(
+    caller: PreferenceFragmentCompat,
+    pref: PreferenceScreen,
+  ): Boolean {
+    openedFolder = pref.key
+    val args =
+      Bundle(arguments ?: Bundle()).apply {
+        putString(SandFlyBaseFragment.ARG_ROOT_KEY, pref.key)
+        putCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE, pref.title)
+      }
+    return SandFlyBaseFragment.showFolder(this, args)
+  }
+
+  /** After Back from a folder, focuses the folder it was opened from. */
+  private fun showOpenedFolder() {
+    val key = openedFolder ?: return
+    openedFolder = null
+    val folder = rootScreen?.findPreference<Preference>(key) ?: return
+    SettingsSearch.showRow(this, folder)
+  }
+
+  /** Shows the folder [folderKey] as the whole screen, or the screen of folders. */
+  private fun showFolder() {
+    val key = folderKey ?: return
+    val folder = rootScreen?.findPreference<Preference>(key)
+    if (folder is PreferenceScreen) {
+      preferenceScreen = folder
+    }
+  }
+
+  /**
+   * Runs [action] once the screen has finished building, on the next loop of the main thread. A Back
+   * run inside the build re-enters the fragment manager while it is still running, so the screen
+   * this one leaves goes on the next loop, and not at all when this screen has gone by then.
+   */
+  private fun afterTheClick(action: () -> Unit) {
+    Handler(Looper.getMainLooper()).post { if (isAdded) action() }
+  }
 
   override fun build(screen: PreferenceGroup) {
     val profile = profile
     if (profile == null) {
-      // Deleted, or restored settings without it.
-      activity?.onBackPressedDispatcher?.onBackPressed()
+      // Deleted, or restored settings without it: Back, once the screen that got here has finished.
+      afterTheClick { activity?.onBackPressedDispatcher?.onBackPressed() }
+      return
+    }
+    val key = folderKey
+    if (key != null) {
+      // A folder shows the gestures of one category as the whole screen, each group inside it under
+      // its own heading.
+      val category = categories.firstOrNull { it.key == key } ?: return
+      addGestures(screen, category)
       return
     }
     val all = GestureProfiles.read(prefs)
@@ -161,22 +244,27 @@ class GestureProfileFragment : NotificationCodeFragment(R.string.title_pref_gest
       )
     }
 
-    // The categories and rows of the Gestures screen, with the list of commands it opens.
+    // The categories of the Gestures screen, each a folder that opens onto its gestures.
     for (category in categories) {
       // Back-and-forth and angle gestures are off while swipes run before the finger lifts.
       if (SwipesBeforeLift.hidesCategory(context, category.key, swipesBeforeLift)) continue
-      addCategory(screen, category)
+      val folder =
+        preferenceManager.createPreferenceScreen(context).apply {
+          this.key = category.key
+          setTitle(category.title)
+          isIconSpaceReserved = false
+        }
+      addGestures(folder, category)
+      screen.addPreference(folder)
     }
-    collapseCategories()
   }
 
-  private fun addCategory(parent: PreferenceGroup, category: CommandBindings.GestureCategory) {
+  /**
+   * Adds the gestures of [category] to [group], and those of each group inside it under a heading of
+   * its own.
+   */
+  private fun addGestures(group: PreferenceGroup, category: CommandBindings.GestureCategory) {
     val context = requireContext()
-    val group = AccessibilitySuitePreferenceCategory(context)
-    // The Gestures screen's key, which keeps whether it is expanded.
-    group.key = category.key
-    group.title = category.title
-    parent.addPreference(group)
     for (slot in category.gestures) {
       val key = GestureProfiles.rowKey(id, slot.baseKey)
       GestureListPreference(context, key, slot.name, GestureProfiles.DEFAULT_VALUE).also {
@@ -187,7 +275,14 @@ class GestureProfileFragment : NotificationCodeFragment(R.string.title_pref_gest
       }
     }
     for (subcategory in category.subcategories) {
-      addCategory(group, subcategory)
+      val heading =
+        AccessibilitySuitePreferenceCategory(context).also {
+          it.key = subcategory.key
+          it.title = subcategory.title
+          it.isIconSpaceReserved = false
+          group.addPreference(it)
+        }
+      addGestures(heading, subcategory)
     }
   }
 
