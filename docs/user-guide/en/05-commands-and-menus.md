@@ -166,7 +166,7 @@ To add a submenu, choose **Add submenu** and enter its name. Choose the submenu 
 Some items have options, which follow the item in **Current** and are hidden while the item isn't in the menu:
 
 - **Addresses and numbers to include**, after **Addresses and numbers**: which of **Web addresses**, **Email addresses**, **Phone numbers** and **Codes** the item lists. All by default.
-- **Edit navigation options**, after **Navigation**: which navigation settings the **Navigation** submenu offers.
+- **Edit navigation options**, after **Navigation**: which navigation settings the **Navigation** submenu offers. The settings are in **Basic navigation** and **Element navigation**, each a screen of its own; Back returns to the list with focus on the one you opened.
 
 **Circle menu** follows the list. See [](#commands-circle-menu).
 

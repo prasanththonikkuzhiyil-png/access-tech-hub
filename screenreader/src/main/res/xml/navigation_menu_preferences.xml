@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:key="@string/pref_category_navigation_options_menu_key">
-  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
+  <PreferenceScreen
       android:key="@string/pref_show_context_menu_basic_navigation_category_key"
       android:title="@string/menu_category_basic_navigation">
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
@@ -82,8 +82,8 @@
         android:layout="@layout/listitem_2texts"
         android:summary="@string/summary_granularity_default"
         android:title="@string/title_granularity_default" />
-  </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
-  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
+  </PreferenceScreen>
+  <PreferenceScreen
       android:key="@string/pref_show_context_menu_web_navigation_category_key"
       android:title="@string/menu_category_web_navigation">
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
@@ -200,5 +200,5 @@
         android:layout="@layout/listitem_2texts"
         android:summary="@string/summary_unvisited_links"
         android:title="@string/granularity_web_unvisited_link" />
-  </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
+  </PreferenceScreen>
 </PreferenceScreen>
