@@ -1282,8 +1282,6 @@
   <string name="close_string">Zavřít</string>
   <string name="sandfly_label">Access Tech Screen Reader</string>
     <string name="speech_engine_unavailable_with_profile">Při používání hlasového profilu není hlasový modul k dispozici</string>
-    <string name="category_collapsed">Sbaleno</string>
-    <string name="category_expanded">Rozbaleno</string>
     <string name="title_pref_category_apps">Aplikace</string>
     <string name="title_pref_touch_activation">Dotyk a aktivace</string>
     <string name="title_pref_navigation">Navigace</string>

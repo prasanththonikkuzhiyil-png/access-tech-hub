@@ -1332,8 +1332,6 @@
     <string name="summary_pref_mute_speech_while_recording">ヘッドフォンが接続されていない状態でアプリが録音している間、Access Tech Screen Reader はジェスチャー、キー、入力に応じて話すだけで、通知などの場合は沈黙を保つため、録音されません。</string>
     <string name="title_pref_switch_languages">言語を自動的に切り替える</string>
     <string name="title_pref_switch_dialects">自動的に方言を切り替える</string>
-    <string name="category_collapsed">折りたたみ済み</string>
-    <string name="category_expanded">展開済み</string>
     <string name="title_pref_speak_nav_bar_buttons">ナビゲーション バーのボタンを読み上げる</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">バッテリー <xliff:g id="battery_level" example="73">%1$s</xliff:g> パーセント</string>

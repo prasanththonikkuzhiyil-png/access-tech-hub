@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">Ngenkathi uhlelo lokusebenza lurekhoda ngaphandle kwama-headphone axhunyiwe, Access Tech Screen Reader ikhuluma kuphela ngokuphendula ukunyakaza kwakho, okhiye nokuthayipha, futhi lihlala lithule ezintweni ezifana nezaziso, ukuze zingarekhodwa.</string>
     <string name="title_pref_switch_languages">Shintsha ulimi ngokuzenzakalelayo</string>
     <string name="title_pref_switch_dialects">Shintsha ulimi lwesigodi ngokuzenzakalelayo</string>
-    <string name="category_collapsed">Isigaba esigoqiwe</string>
-    <string name="category_expanded">Isigaba esinwetshiwe</string>
     <string name="title_pref_speak_nav_bar_buttons">Khuluma izinkinobho zebha yokuzulazula</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Ibhethri <xliff:g id="battery_level" example="73">%1$s</xliff:g> iphesenti</string>

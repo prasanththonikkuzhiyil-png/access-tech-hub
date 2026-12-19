@@ -60,7 +60,6 @@ class TapSwipeGesturesTest {
   @After
   fun forget() {
     SharedPreferencesUtils.getSharedPreferences(context).edit().clear().commit()
-    context.getSharedPreferences("collapsible_categories", Context.MODE_PRIVATE).edit().clear().commit()
   }
 
   @SuppressLint("RestrictedApi")

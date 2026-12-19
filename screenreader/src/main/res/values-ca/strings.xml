@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Mentre una aplicació grava sense auriculars connectats, Access Tech Screen Reader només parla en resposta als teus gestos, tecles i escriptura, i no enuncia elements com ara les notificacions, perquè no es gravin.</string>
     <string name="title_pref_switch_languages">Canvia d\'idioma automàticament</string>
     <string name="title_pref_switch_dialects">Canvia de dialecte automàticament</string>
-    <string name="category_collapsed">Replegat</string>
-    <string name="category_expanded">Desplegat</string>
     <string name="title_pref_speak_nav_bar_buttons">Enuncia els botons de la barra de navegació</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Bateria al <xliff:g id="battery_level" example="73">%1$s</xliff:g> per cent</string>

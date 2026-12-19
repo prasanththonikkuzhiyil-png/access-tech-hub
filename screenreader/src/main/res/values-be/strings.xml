@@ -1319,8 +1319,6 @@
     <string name="summary_pref_mute_speech_while_recording">Калі праграма запісвае гук без падключаных навушнікаў, Access Tech Screen Reader агучвае толькі вынікі вашых жэстаў, націсканняў клавіш і ўводу тэксту і не агучвае, напрыклад, апавяшчэнні, каб яны не трапілі ў запіс.</string>
     <string name="title_pref_switch_languages">Аўтаматычна пераключаць мову</string>
     <string name="title_pref_switch_dialects">Аўтаматычна пераключаць дыялект</string>
-    <string name="category_collapsed">Згорнута</string>
-    <string name="category_expanded">Разгорнута</string>
     <string name="title_pref_speak_nav_bar_buttons">Агучваць кнопкі панэлі навігацыі</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Акумулятар: <xliff:g id="battery_level" example="73">%1$s</xliff:g> працэнтаў</string>

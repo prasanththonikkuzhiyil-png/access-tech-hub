@@ -1336,8 +1336,6 @@
     <string name="summary_pref_mute_speech_while_recording">ในขณะที่แอปบันทึกโดยไม่ต้องเชื่อมต่อหูฟัง Access Tech Screen Reader พูดเฉพาะตอบรับท่าทางสัมผัส แป้น และการพิมพ์ของคุณเท่านั้น และเงียบไว้สำหรับสิ่งต่างๆ เช่น การแจ้งเตือน เพื่อไม่ให้มีการบันทึก</string>
     <string name="title_pref_switch_languages">สลับภาษาโดยอัตโนมัติ</string>
     <string name="title_pref_switch_dialects">สลับสำเนียงโดยอัตโนมัติ</string>
-    <string name="category_collapsed">ส่วนที่ยุบ</string>
-    <string name="category_expanded">ส่วนที่ขยาย</string>
     <string name="title_pref_speak_nav_bar_buttons">พูดปุ่มแถบนำทาง</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">แบตเตอรี่ <xliff:g id="battery_level" example="73">%1$s</xliff:g> เปอร์เซ็นต์</string>

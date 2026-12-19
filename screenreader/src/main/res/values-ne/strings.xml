@@ -1336,8 +1336,6 @@
     <string name="summary_pref_mute_speech_while_recording">जब कुनै एपले हेडफोन जडान नगरी रेकर्ड गर्छ, Access Tech Screen Reader ले तपाईंको जेस्चर, कुञ्जी र टाइपिङको जवाफमा मात्र बोल्छ, र सूचनाहरू जस्ता कुराहरूको लागि चुपचाप रहन्छ, ताकि ती रेकर्ड हुँदैनन्।</string>
     <string name="title_pref_switch_languages">स्वचालित रूपमा भाषा बदल्नुहोस्</string>
     <string name="title_pref_switch_dialects">स्वचालित रूपमा बोली स्विच गर्नुहोस्</string>
-    <string name="category_collapsed">संक्षिप्त गरिएको खण्ड</string>
-    <string name="category_expanded">विस्तारित खण्ड</string>
     <string name="title_pref_speak_nav_bar_buttons">नेभिगेसन बार बटनहरू बोल्नुहोस्</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">ब्याट्री <xliff:g id="battery_level" example="73">%1$s</xliff:g> प्रतिशत</string>

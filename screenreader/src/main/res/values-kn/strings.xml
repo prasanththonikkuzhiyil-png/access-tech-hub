@@ -1336,8 +1336,6 @@
     <string name="summary_pref_mute_speech_while_recording">ಹೆಡ್‌ಫೋನ್‌ಗಳನ್ನು ಸಂಪರ್ಕಿಸದೆಯೇ ಅಪ್ಲಿಕೇಶನ್ ರೆಕಾರ್ಡ್ ಮಾಡುವಾಗ, Access Tech Screen Reader ನಿಮ್ಮ ಗೆಸ್ಚರ್‌ಗಳು, ಕೀಗಳು ಮತ್ತು ಟೈಪಿಂಗ್‌ಗೆ ಉತ್ತರವಾಗಿ ಮಾತ್ರ ಮಾತನಾಡುತ್ತದೆ ಮತ್ತು ಅಧಿಸೂಚನೆಗಳಂತಹ ವಿಷಯಗಳಿಗೆ ಶಾಂತವಾಗಿರುತ್ತದೆ, ಇದರಿಂದ ಅವುಗಳನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗುವುದಿಲ್ಲ.</string>
     <string name="title_pref_switch_languages">ಭಾಷೆಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬದಲಾಯಿಸಿ</string>
     <string name="title_pref_switch_dialects">ಉಪಭಾಷೆಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬದಲಿಸಿ</string>
-    <string name="category_collapsed">ಕುಗ್ಗಿಸಿದ ವಿಭಾಗ</string>
-    <string name="category_expanded">ವಿಸ್ತೃತ ವಿಭಾಗ</string>
     <string name="title_pref_speak_nav_bar_buttons">ನ್ಯಾವಿಗೇಶನ್ ಬಾರ್ ಬಟನ್‌ಗಳನ್ನು ಹೇಳಿ</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">ಬ್ಯಾಟರಿ <xliff:g id="battery_level" example="73">%1$s</xliff:g> ಶೇಕಡಾ</string>

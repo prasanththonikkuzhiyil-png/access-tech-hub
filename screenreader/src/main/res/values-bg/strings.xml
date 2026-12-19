@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Докато приложение записва без свързани слушалки, Access Tech Screen Reader говори само в отговор на вашите жестове, клавиши и въвеждане, а за неща като известията не говори, за да не бъдат записани.</string>
     <string name="title_pref_switch_languages">Автоматично превключване на езика</string>
     <string name="title_pref_switch_dialects">Автоматично превключване на диалекта</string>
-    <string name="category_collapsed">Свито</string>
-    <string name="category_expanded">Разгънато</string>
     <string name="title_pref_speak_nav_bar_buttons">Изговаряне на бутоните в лентата за навигация</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Батерия <xliff:g id="battery_level" example="73">%1$s</xliff:g> процента</string>

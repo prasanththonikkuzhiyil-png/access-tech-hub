@@ -1326,8 +1326,6 @@
     <string name="summary_pref_mute_speech_while_recording">హెడ్‌ఫోన్‌లు కనెక్ట్ చేయకుండా యాప్ రికార్డ్ చేస్తున్నప్పుడు, Access Tech Screen Reader మీ సంజ్ఞలు, కీలు మరియు టైపింగ్‌లకు సమాధానంగా మాత్రమే మాట్లాడుతుంది మరియు నోటిఫికేషన్‌ల వంటి వాటి కోసం నిశ్శబ్దంగా ఉంటుంది, తద్వారా అవి రికార్డ్ చేయబడవు.</string>
     <string name="title_pref_switch_languages">స్వయంచాలకంగా భాషను మార్చండి</string>
     <string name="title_pref_switch_dialects">మాండలికాన్ని స్వయంచాలకంగా మార్చండి</string>
-    <string name="category_collapsed">కుదించబడిన విభాగం</string>
-    <string name="category_expanded">విస్తరించిన విభాగం</string>
     <string name="title_pref_speak_nav_bar_buttons">నావిగేషన్ బార్ బటన్‌లను చెప్పు</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">బ్యాటరీ <xliff:g id="battery_level" example="73">%1$s</xliff:g> శాతం</string>

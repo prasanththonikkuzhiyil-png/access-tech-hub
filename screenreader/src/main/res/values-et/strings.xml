@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Kui rakendus salvestab ilma ühendatud kõrvaklappideta, esitab Access Tech Screen Reader kõnet ainult teie liigutuste, klahvide ja sisestamise korral ning ei loe ette näiteks märguandeid, et neid ei salvestataks.</string>
     <string name="title_pref_switch_languages">Vaheta keelt automaatselt</string>
     <string name="title_pref_switch_dialects">Vaheta murret automaatselt</string>
-    <string name="category_collapsed">Ahendatud</string>
-    <string name="category_expanded">Laiendatud</string>
     <string name="title_pref_speak_nav_bar_buttons">Loe ette navigeerimisriba nupud</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Aku <xliff:g id="battery_level" example="73">%1$s</xliff:g> protsenti</string>

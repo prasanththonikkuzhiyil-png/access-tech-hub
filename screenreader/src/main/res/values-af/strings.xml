@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Terwyl ’n app opneem sonder dat oorfone gekoppel is, praat Access Tech Screen Reader net in antwoord op jou gebare, sleutels en tik, en bly stil vir dinge soos kennisgewings, sodat dit nie opgeneem word nie.</string>
     <string name="title_pref_switch_languages">Wissel taal outomaties</string>
     <string name="title_pref_switch_dialects">Wissel dialek outomaties</string>
-    <string name="category_collapsed">Ingevou</string>
-    <string name="category_expanded">Uitgevou</string>
     <string name="title_pref_speak_nav_bar_buttons">Sê navigasiebalkknoppies hardop</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Battery <xliff:g id="battery_level" example="73">%1$s</xliff:g> persent</string>

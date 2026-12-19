@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Habang nagre-record ang isang app nang walang nakakonektang headphones, nagsasalita lang ang Access Tech Screen Reader bilang tugon sa iyong mga galaw, key at pag-type, at hindi nagsasalita para sa mga bagay gaya ng mga notification, para hindi ma-record ang mga ito.</string>
     <string name="title_pref_switch_languages">Awtomatikong magpalit ng wika</string>
     <string name="title_pref_switch_dialects">Awtomatikong magpalit ng dialect</string>
-    <string name="category_collapsed">Naka-collapse</string>
-    <string name="category_expanded">Naka-expand</string>
     <string name="title_pref_speak_nav_bar_buttons">Sabihin ang mga button ng navigation bar</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Baterya <xliff:g id="battery_level" example="73">%1$s</xliff:g> porsyento</string>

@@ -2036,8 +2036,6 @@
         <item>@string/speech_stream_ring</item>
         <item>@string/speech_stream_call</item>
     </string-array>
-    <string name="category_collapsed">已收起</string>
-    <string name="category_expanded">已展开</string>
     <string name="title_pref_notification_list">使用Access Tech Screen Reader的通知列表</string>
     <string name="title_pref_notification_parts">通知详情</string>
     <string name="title_pref_play_installer">显示为从 Google Play 安装</string>

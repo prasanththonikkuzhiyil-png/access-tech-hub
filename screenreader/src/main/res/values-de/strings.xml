@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Während eine App ohne verbundene Kopfhörer aufnimmt, spricht Access Tech Screen Reader nur als Reaktion auf deine Gesten, Tasten und Eingaben und bleibt bei Dingen wie Benachrichtigungen stumm, damit sie nicht aufgenommen werden.</string>
     <string name="title_pref_switch_languages">Sprache automatisch wechseln</string>
     <string name="title_pref_switch_dialects">Dialekt automatisch wechseln</string>
-    <string name="category_collapsed">Eingeklappt</string>
-    <string name="category_expanded">Ausgeklappt</string>
     <string name="title_pref_speak_nav_bar_buttons">Schaltflächen der Navigationsleiste ansagen</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Akku <xliff:g id="battery_level" example="73">%1$s</xliff:g> Prozent</string>

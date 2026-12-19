@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">হেডফোন কানেক্ট না থাকা অবস্থায় কোনও অ্যাপ রেকর্ড করলে, Access Tech Screen Reader শুধু আপনার জেসচার, কী ও টাইপিংয়ের উত্তরে স্পিচ আউটপুট দেয় এবং বিজ্ঞপ্তির মতো জিনিস বলে না, যাতে সেগুলি রেকর্ড না হয়।</string>
     <string name="title_pref_switch_languages">অটোমেটিক ভাষা পরিবর্তন করুন</string>
     <string name="title_pref_switch_dialects">অটোমেটিক উপভাষা পরিবর্তন করুন</string>
-    <string name="category_collapsed">সংকুচিত</string>
-    <string name="category_expanded">প্রসারিত</string>
     <string name="title_pref_speak_nav_bar_buttons">নেভিগেশন বারের বোতাম বলুন</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">ব্যাটারি <xliff:g id="battery_level" example="73">%1$s</xliff:g> শতাংশ</string>

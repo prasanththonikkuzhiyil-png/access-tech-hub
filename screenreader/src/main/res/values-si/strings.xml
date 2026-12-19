@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">යෙදුමක් හෙඩ්ෆෝන් සම්බන්ධ නොවී පටිගත කරන අතර, Access Tech Screen Reader ඔබේ ඉංගිත, යතුරු සහ ටයිප් කිරීම සඳහා පිළිතුරු පමණක් කථා කරයි, සහ ඒවා පටිගත නොවන පරිදි දැනුම්දීම් වැනි දේවල් සඳහා නිහඬව සිටියි.</string>
     <string name="title_pref_switch_languages">භාෂාව ස්වයංක්‍රීයව මාරු කරන්න</string>
     <string name="title_pref_switch_dialects">උපභාෂාව ස්වයංක්‍රීයව මාරු කරන්න</string>
-    <string name="category_collapsed">හකුළන ලද කොටස</string>
-    <string name="category_expanded">පුළුල් කරන ලද කොටස</string>
     <string name="title_pref_speak_nav_bar_buttons">සංචාලන තීරු බොත්තම් කියන්න</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">බැටරිය සියයට <xliff:g id="battery_level" example="73">%1$s</xliff:g></string>

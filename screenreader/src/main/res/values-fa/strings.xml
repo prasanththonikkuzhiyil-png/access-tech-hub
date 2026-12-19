@@ -1326,8 +1326,6 @@
   <string name="summary_pref_mute_speech_while_recording">‏وقتی برنامه‌ای بدون هدفون متصل ضبط می‌کند، Access Tech Screen Reader فقط در پاسخ به اشاره‌ها، کلیدها و تایپ شما گفتار پخش می‌کند و برای مواردی مانند اعلان‌ها بی‌صدا می‌ماند تا ضبط نشوند.</string>
   <string name="title_pref_switch_languages">تغییر خودکار زبان</string>
   <string name="title_pref_switch_dialects">تغییر خودکار گویش</string>
-  <string name="category_collapsed">کوچک‌شده</string>
-  <string name="category_expanded">بزرگ‌شده</string>
   <string name="title_pref_speak_nav_bar_buttons">گفتن دکمه‌های نوار پیمایش</string>
   <string name="template_setting_limit">‏<ns0:g id="limit" example="Minimum">%1$s</ns0:g>، <ns0:g id="value" example="0.15 seconds">%2$s</ns0:g>
   </string>

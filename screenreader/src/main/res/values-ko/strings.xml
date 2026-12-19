@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">헤드폰이 연결되지 않은 상태에서 앱이 녹음하는 동안 Access Tech Screen Reader는 동작, 키 및 입력에만 응답하고 알림 등의 내용은 녹음되지 않도록 조용히 유지됩니다.</string>
     <string name="title_pref_switch_languages">자동으로 언어 전환</string>
     <string name="title_pref_switch_dialects">자동으로 방언 전환</string>
-    <string name="category_collapsed">접힌 섹션</string>
-    <string name="category_expanded">확장된 섹션</string>
     <string name="title_pref_speak_nav_bar_buttons">탐색 메뉴 버튼 말하기</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">배터리 <xliff:g id="battery_level" example="73">%1$s</xliff:g>퍼센트</string>

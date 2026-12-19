@@ -1300,8 +1300,6 @@
     </string-array>
     <string name="battery_optimization_notification_title">Optymalizacja baterii może zatrzymać Access Tech Screen Reader</string>
     <string name="battery_optimization_notification_text">Na tym telefonie oszczędzanie baterii może zatrzymać Access Tech Screen Reader po wyłączeniu ekranu. Czytnik przestanie wtedy mówić do czasu ponownego uruchomienia. Kliknij, aby otworzyć optymalizację baterii. Wybierz „Wszystkie aplikacje”, znajdź Access Tech Screen Reader i wybierz „Nie optymalizuj”.</string>
-    <string name="category_collapsed">Zwinięta</string>
-    <string name="category_expanded">Rozwinięta</string>
     <string name="title_pref_category_apps">Aplikacje</string>
     <string name="title_pref_touch_activation">Dotyk i aktywowanie</string>
     <string name="title_pref_navigation">Nawigacja</string>

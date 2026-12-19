@@ -1336,8 +1336,6 @@
     <string name="summary_pref_mute_speech_while_recording">Kamēr lietotne ieraksta bez pievienotām austiņām, Access Tech Screen Reader runā tikai, reaģējot uz jūsu žestiem, taustiņiem un rakstīšanu, un nenolasa, piemēram, paziņojumus, lai tie netiktu ierakstīti.</string>
     <string name="title_pref_switch_languages">Automātiski pārslēgt valodu</string>
     <string name="title_pref_switch_dialects">Automātiski pārslēgt dialektu</string>
-    <string name="category_collapsed">Sakļauta sadaļa</string>
-    <string name="category_expanded">Izvērsta sadaļa</string>
     <string name="title_pref_speak_nav_bar_buttons">Izrunāt navigācijas joslas pogas</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Akumulators <xliff:g id="battery_level" example="73">%1$s</xliff:g> procenti</string>

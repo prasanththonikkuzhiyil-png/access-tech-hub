@@ -99,11 +99,10 @@ object SyncParts {
 
   /**
    * Preference files that hold content or state rather than settings: clipboard history, hidden
-   * screen brightness, which settings categories are collapsed, scripts (their own part), script
-   * updates and sound theme drafts.
+   * screen brightness, scripts (their own part), script updates and sound theme drafts.
    */
   private val SKIPPED_FILES =
-    setOf("clipboard_history", "hidden_screen_brightness", "collapsible_categories")
+    setOf("clipboard_history", "hidden_screen_brightness")
   private val SKIPPED_FILE_PREFIXES = listOf("backtalk_script", "theme_editor_")
 
   /**

@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Qulaqlıq qoşulmadan tətbiq qeydə aldıqda Access Tech Screen Reader yalnız jestlərinizə, düymələrinizə və yazınıza cavab olaraq danışır, bildirişlər kimi şeyləri isə qeydə alınmasın deyə səsləndirmir.</string>
     <string name="title_pref_switch_languages">Dili avtomatik dəyişin</string>
     <string name="title_pref_switch_dialects">Dialekti avtomatik dəyişin</string>
-    <string name="category_collapsed">Yığcamlaşdırılıb</string>
-    <string name="category_expanded">Genişləndirilib</string>
     <string name="title_pref_speak_nav_bar_buttons">Naviqasiya paneli düymələrini səsləndir</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Batareya <xliff:g id="battery_level" example="73">%1$s</xliff:g> faiz</string>

@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">ഹെഡ്‌ഫോണുകൾ കണക്റ്റ് ചെയ്യാതെ ഒരു ആപ്പ് റെക്കോർഡ് ചെയ്യുമ്പോൾ, Access Tech Screen Reader നിങ്ങളുടെ ജെസ്‌ച്ചറുകൾ, കീകൾ, ടൈപ്പിംഗ് എന്നിവയ്‌ക്ക് മറുപടിയായി മാത്രമേ സംസാരിക്കൂ, അറിയിപ്പുകൾ പോലുള്ള കാര്യങ്ങൾക്കായി നിശ്ശബ്ദത പാലിക്കുന്നു, അങ്ങനെ അവ റെക്കോർഡ് ചെയ്യപ്പെടില്ല.</string>
     <string name="title_pref_switch_languages">ഭാഷ സ്വയമേവ മാറ്റുക</string>
     <string name="title_pref_switch_dialects">പ്രാദേശിക ഭാഷ സ്വയമേവ മാറ്റുക</string>
-    <string name="category_collapsed">ചുരുക്കിയ വിഭാഗം</string>
-    <string name="category_expanded">വിപുലീകരിച്ച വിഭാഗം</string>
     <string name="title_pref_speak_nav_bar_buttons">നാവിഗേഷൻ ബാർ ബട്ടണുകൾ പറയുക</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">ബാറ്ററി <xliff:g id="battery_level" example="73">%1$s</xliff:g> ശതമാനം</string>

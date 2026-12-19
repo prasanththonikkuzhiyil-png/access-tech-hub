@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">Bir uygulama, kulaklık bağlı olmadan kayıt yaparken, Access Tech Screen Reader yalnızca hareketlerinize, tuşlarınıza ve yazmanıza yanıt olarak konuşur ve bildirimler gibi şeyler için sessiz kalır, böylece kaydedilmez.</string>
     <string name="title_pref_switch_languages">Dili otomatik olarak değiştir</string>
     <string name="title_pref_switch_dialects">Lehçeyi otomatik olarak değiştir</string>
-    <string name="category_collapsed">Daraltılmış bölüm</string>
-    <string name="category_expanded">Genişletilmiş bölüm</string>
     <string name="title_pref_speak_nav_bar_buttons">Gezinme çubuğu düğmelerini seslendir</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Pil yüzde <xliff:g id="battery_level" example="73">%1$s</xliff:g></string>

@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Khi một ứng dụng ghi âm mà không kết nối tai nghe, Access Tech Screen Reader chỉ đọc để phản hồi cử chỉ, phím và nội dung nhập của bạn, và im lặng với những nội dung như thông báo, để chúng không bị ghi lại.</string>
     <string name="title_pref_switch_languages">Tự động chuyển ngôn ngữ</string>
     <string name="title_pref_switch_dialects">Tự động chuyển phương ngữ</string>
-    <string name="category_collapsed">Đã thu gọn</string>
-    <string name="category_expanded">Đã mở rộng</string>
     <string name="title_pref_speak_nav_bar_buttons">Đọc các nút trên thanh điều hướng</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Pin <xliff:g id="battery_level" example="73">%1$s</xliff:g> phần trăm</string>

@@ -30,7 +30,6 @@ import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.PreferenceGroup
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 import io.github.aaron_gh.sandfly.screenreader.preference.SandFlyPreferencesActivity.SandFlySubSettings
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
 import io.github.aaron_gh.sandfly.utils.preference.BasePreferencesActivity.FRAGMENT_ARGS
@@ -231,10 +230,7 @@ object SettingsSearch {
   ) {
     for (i in 0 until group.preferenceCount) {
       val preference = group.getPreference(i)
-      // Rows of a collapsed category are found too; showing one expands the category.
-      val hiddenByCollapse =
-        group is AccessibilitySuitePreferenceCategory && group.isHiddenByCollapse(preference)
-      if (!preference.isVisible && !hiddenByCollapse) {
+      if (!preference.isVisible) {
         continue
       }
       if (preference is PreferenceGroup) {
@@ -364,42 +360,20 @@ object SettingsSearch {
   private fun show(fragment: PreferenceFragmentCompat, key: String) {
     val preference =
       fragment.findPreference<Preference>((fragment as? FoundKey)?.foundKey(key) ?: key) ?: return
-    var parent = preference.parent
-    while (parent != null) {
-      if (parent is AccessibilitySuitePreferenceCategory) {
-        parent.setCollapsed(false)
-      }
-      parent = parent.parent
-    }
     val list = fragment.listView ?: return
-    // After the list shows the rows that expanding the categories showed.
     list.post { scrollToAndFocus(list, preference, SHOW_TRIES) }
   }
 
-  /**
-   * Expands the categories holding [preference] and focuses its row: at once when the row is on the
-   * screen and no category was expanded, otherwise after scrolling to it.
-   */
+  /** Focuses the row of [preference]: at once when it is on the screen, otherwise after scrolling. */
   @JvmStatic
   fun showRow(fragment: PreferenceFragmentCompat, preference: Preference) {
-    var expanded = false
-    var parent = preference.parent
-    while (parent != null) {
-      if (parent is AccessibilitySuitePreferenceCategory && parent.isCollapsed) {
-        parent.setCollapsed(false)
-        expanded = true
-      }
-      parent = parent.parent
-    }
     val list = fragment.listView ?: return
-    if (!expanded) {
-      val adapter = list.adapter as? PreferenceGroup.PreferencePositionCallback
-      val position = adapter?.getPreferenceAdapterPosition(preference) ?: -1
-      val row = if (position >= 0) list.findViewHolderForAdapterPosition(position)?.itemView else null
-      if (row != null && row.isAttachedToWindow) {
-        row.performAccessibilityAction(AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS, null)
-        return
-      }
+    val adapter = list.adapter as? PreferenceGroup.PreferencePositionCallback
+    val position = adapter?.getPreferenceAdapterPosition(preference) ?: -1
+    val row = if (position >= 0) list.findViewHolderForAdapterPosition(position)?.itemView else null
+    if (row != null && row.isAttachedToWindow) {
+      row.performAccessibilityAction(AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS, null)
+      return
     }
     list.post { scrollToAndFocus(list, preference, SHOW_TRIES) }
   }

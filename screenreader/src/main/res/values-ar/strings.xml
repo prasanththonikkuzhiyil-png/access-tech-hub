@@ -1455,8 +1455,6 @@
     <string name="battery_optimization_notification_text">على هذا الهاتف، يمكن لميزة توفير شحن البطارية إيقاف Access Tech Screen Reader بعد إيقاف الشاشة، فيتوقف عن النطق إلى أن تتم إعادة تشغيله. انقر لفتح \"تحسين استخدام البطارية\"، واختَر \"كل التطبيقات\"، وابحث عن Access Tech Screen Reader واختَر \"عدم التحسين\".</string>
     <string name="title_pref_mute_speech_while_recording">كتم الكلام أثناء التسجيل</string>
     <string name="summary_pref_mute_speech_while_recording">عندما يسجّل تطبيق بدون توصيل سماعات رأس، لا ينطق Access Tech Screen Reader إلا استجابةً لإيماءاتك ومفاتيحك وكتابتك، ولا ينطق أشياء مثل الإشعارات، لكي لا يتم تسجيلها.</string>
-    <string name="category_collapsed">تم التصغير</string>
-    <string name="category_expanded">تم التوسيع</string>
     <string name="title_pref_category_apps">التطبيقات</string>
     <string name="title_pref_touch_activation">اللمس والتفعيل</string>
     <string name="title_pref_navigation">التنقّل</string>

@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">ஹெட்ஃபோன்கள் இணைக்கப்படாமல் ஆப்ஸ் ரெக்கார்டு செய்யும் போது, Access Tech Screen Reader உங்கள் சைகைகள், விசைகள் மற்றும் தட்டச்சு ஆகியவற்றிற்கு மட்டுமே பதிலளிக்கும், மேலும் அவை பதிவு செய்யப்படாமல் இருக்க, அறிவிப்புகள் போன்றவற்றில் அமைதியாக இருக்கும்.</string>
     <string name="title_pref_switch_languages">மொழியை தானாக மாற்றவும்</string>
     <string name="title_pref_switch_dialects">பேச்சுவழக்கை தானாக மாற்றவும்</string>
-    <string name="category_collapsed">சுருக்கப்பட்ட பகுதி</string>
-    <string name="category_expanded">விரிவாக்கப்பட்ட பகுதி</string>
     <string name="title_pref_speak_nav_bar_buttons">வழிசெலுத்தல் பட்டி பொத்தான்களைப் பேசு</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">பேட்டரி <xliff:g id="battery_level" example="73">%1$s</xliff:g> சதவீதம்</string>

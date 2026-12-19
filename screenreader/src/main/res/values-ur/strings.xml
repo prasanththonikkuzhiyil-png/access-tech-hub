@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">جب کوئی ایپ ہیڈ فون منسلک کیے بغیر ریکارڈ کر رہی ہو، تو Access Tech Screen Reader صرف آپ کے اشاروں، کلیدوں اور ٹائپنگ کے جواب میں بولتا ہے، اور اطلاعات جیسی چیزوں کے لیے خاموش رہتا ہے، تاکہ وہ ریکارڈ نہ ہوں۔</string>
     <string name="title_pref_switch_languages">زبان کو خود بخود تبدیل کریں</string>
     <string name="title_pref_switch_dialects">بولی خود بخود تبدیل کریں</string>
-    <string name="category_collapsed">سکیڑا ہوا سیکشن</string>
-    <string name="category_expanded">توسیع شدہ سیکشن</string>
     <string name="title_pref_speak_nav_bar_buttons">نیویگیشن بار کے بٹن بولیں</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">بیٹری <xliff:g id="battery_level" example="73">%1$s</xliff:g> فیصد</string>

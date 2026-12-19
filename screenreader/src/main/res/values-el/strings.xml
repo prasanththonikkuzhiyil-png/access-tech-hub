@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Όταν μια εφαρμογή εγγράφει χωρίς συνδεδεμένα ακουστικά, το Access Tech Screen Reader εκφωνεί μόνο ως απόκριση σε κινήσεις, πλήκτρα και πληκτρολόγηση, και δεν εκφωνεί στοιχεία όπως ειδοποιήσεις, ώστε να μην εγγράφονται.</string>
     <string name="title_pref_switch_languages">Αυτόματη αλλαγή γλώσσας</string>
     <string name="title_pref_switch_dialects">Αυτόματη αλλαγή διαλέκτου</string>
-    <string name="category_collapsed">Συμπτυγμένο</string>
-    <string name="category_expanded">Αναπτυγμένο</string>
     <string name="title_pref_speak_nav_bar_buttons">Εκφώνηση κουμπιών γραμμής πλοήγησης</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Μπαταρία <xliff:g id="battery_level" example="73">%1$s</xliff:g> τοις εκατό</string>

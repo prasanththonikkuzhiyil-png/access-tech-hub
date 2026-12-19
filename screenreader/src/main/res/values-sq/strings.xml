@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">Ndërsa një aplikacion regjistron pa kufje të lidhura, Access Tech Screen Reader flet vetëm në përgjigje të gjesteve, tasteve dhe shkrimit tuaj dhe qëndron i heshtur për gjëra të tilla si njoftimet, në mënyrë që ato të mos regjistrohen.</string>
     <string name="title_pref_switch_languages">Ndërro gjuhën automatikisht</string>
     <string name="title_pref_switch_dialects">Ndërro automatikisht dialektin</string>
-    <string name="category_collapsed">Seksioni i palosur</string>
-    <string name="category_expanded">Seksioni i zgjeruar</string>
     <string name="title_pref_speak_nav_bar_buttons">Thuaj butonat e shiritit të navigimit</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Bateria <xliff:g id="battery_level" example="73">%1$s</xliff:g> përqind</string>

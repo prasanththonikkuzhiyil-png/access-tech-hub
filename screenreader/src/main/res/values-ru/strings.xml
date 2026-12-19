@@ -1479,8 +1479,6 @@
         <item>@string/speech_stream_ring</item>
         <item>@string/speech_stream_call</item>
     </string-array>
-    <string name="category_collapsed">Свернутый раздел</string>
-    <string name="category_expanded">Развернутый раздел</string>
     <string name="title_pref_category_apps">Приложения</string>
     <string name="title_pref_touch_activation">Касание и активация</string>
     <string name="title_pref_navigation">Навигация</string>

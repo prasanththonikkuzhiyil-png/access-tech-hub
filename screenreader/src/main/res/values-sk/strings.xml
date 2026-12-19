@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">Zatiaľ čo aplikácia nahráva bez pripojených slúchadiel, Access Tech Screen Reader hovorí iba ako odpoveď na vaše gestá, klávesy a písanie a zostáva potichu pri veciach, ako sú upozornenia, takže sa nenahrávajú.</string>
     <string name="title_pref_switch_languages">Automaticky prepínať jazyk</string>
     <string name="title_pref_switch_dialects">Automaticky prepínať dialekt</string>
-    <string name="category_collapsed">Zbalená sekcia</string>
-    <string name="category_expanded">Rozbalená sekcia</string>
     <string name="title_pref_speak_nav_bar_buttons">Vysloviť tlačidlá navigačnej lišty</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Batéria <xliff:g id="battery_level" example="73">%1$s</xliff:g> percent</string>

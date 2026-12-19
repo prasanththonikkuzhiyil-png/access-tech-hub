@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">Terwijl een app opneemt zonder dat er een koptelefoon is aangesloten, spreekt Access Tech Screen Reader alleen als reactie op jouw gebaren, toetsen en typen, en blijft hij stil bij zaken als meldingen, zodat deze niet worden opgenomen.</string>
     <string name="title_pref_switch_languages">Automatisch van taal wisselen</string>
     <string name="title_pref_switch_dialects">Automatisch van dialect wisselen</string>
-    <string name="category_collapsed">Samengevouwen sectie</string>
-    <string name="category_expanded">Uitgevouwen sectie</string>
     <string name="title_pref_speak_nav_bar_buttons">Spreek navigatiebalkknoppen uit</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Batterij <xliff:g id="battery_level" example="73">%1$s</xliff:g> procent</string>

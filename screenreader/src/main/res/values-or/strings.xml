@@ -1334,8 +1334,6 @@
     <string name="summary_pref_mute_speech_while_recording">ହେଡଫୋନ୍ ସଂଯୋଗ ନଥିବାବେଳେ କୌଣସି ଆପ୍ ରେକର୍ଡ କରୁଥିଲେ, Access Tech Screen Reader କେବଳ ଆପଣଙ୍କ ଅଙ୍ଗଭଙ୍ଗୀ, କୀ ଏବଂ ଟାଇପିଂର ଉତ୍ତରରେ କହେ, ଏବଂ ବିଜ୍ଞପ୍ତି ପରି ଜିନିଷ ପାଇଁ ଚୁପ୍ ରହେ, ଯାହାଫଳରେ ସେଗୁଡ଼ିକ ରେକର୍ଡ ହୁଏ ନାହିଁ।</string>
     <string name="title_pref_switch_languages">ଭାଷା ସ୍ୱୟଂଚାଳିତ ଭାବରେ ସୁଇଚ୍ କରନ୍ତୁ</string>
     <string name="title_pref_switch_dialects">ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଉପଭାଷା ସୁଇଚ୍ କରନ୍ତୁ</string>
-    <string name="category_collapsed">ସଙ୍କୁଚିତ ବିଭାଗ</string>
-    <string name="category_expanded">ବିସ୍ତାରିତ ବିଭାଗ</string>
     <string name="title_pref_speak_nav_bar_buttons">ନାଭିଗେସନ୍ ବାର୍ ବଟନ୍ କୁହନ୍ତୁ</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">ବ୍ୟାଟେରୀ <xliff:g id="battery_level" example="73">%1$s</xliff:g> ପ୍ରତିଶତ</string>

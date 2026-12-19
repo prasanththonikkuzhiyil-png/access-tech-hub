@@ -1321,8 +1321,6 @@
     <string name="summary_pref_mute_speech_while_recording">Mentres unha aplicación grava sen auriculares conectados, Access Tech Screen Reader só le en resposta aos teus xestos, teclas e escritura, e non le elementos como as notificacións, para que non se graven.</string>
     <string name="title_pref_switch_languages">Cambiar idioma automaticamente</string>
     <string name="title_pref_switch_dialects">Cambiar dialecto automaticamente</string>
-    <string name="category_collapsed">Contraído</string>
-    <string name="category_expanded">Despregado</string>
     <string name="title_pref_speak_nav_bar_buttons">Ler botóns da barra de navegación</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">Batería ao <xliff:g id="battery_level" example="73">%1$s</xliff:g> por cento</string>

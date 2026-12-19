@@ -31,7 +31,6 @@ import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 import androidx.preference.SeekBarPreference;
 import androidx.preference.TwoStatePreference;
-import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.preference.SandFlyPreferenceFilter;
 import io.github.aaron_gh.sandfly.screenreader.preference.search.LiveSearch;
@@ -242,53 +241,6 @@ public abstract class SandFlyBaseFragment extends BasePreferencesFragment
       liveSearch.destroyView();
     }
     super.onDestroyView();
-  }
-
-  /**
-   * Collapses every category of the screen, and the categories inside them. Call after the
-   * preferences have their final visibility.
-   */
-  protected void collapseCategories() {
-    PreferenceScreen screen = getPreferenceScreen();
-    Context context = getContext();
-    if (screen == null || context == null) {
-      return;
-    }
-    collapseCategories(
-        screen,
-        context.getString(R.string.category_collapsed),
-        context.getString(R.string.category_expanded));
-  }
-
-  /**
-   * Forgets which categories of the screen, and the categories inside them, the user expanded, so
-   * that {@link #collapseCategories()} collapses them all. Call before it.
-   */
-  protected void forgetExpandedCategories() {
-    PreferenceScreen screen = getPreferenceScreen();
-    if (screen != null) {
-      forgetExpandedCategories(screen);
-    }
-  }
-
-  private static void forgetExpandedCategories(PreferenceGroup group) {
-    for (int i = 0; i < group.getPreferenceCount(); i++) {
-      if (group.getPreference(i) instanceof AccessibilitySuitePreferenceCategory category) {
-        forgetExpandedCategories(category);
-        category.forgetExpanded();
-      }
-    }
-  }
-
-  private static void collapseCategories(
-      PreferenceGroup group, CharSequence collapsed, CharSequence expanded) {
-    for (int i = 0; i < group.getPreferenceCount(); i++) {
-      Preference preference = group.getPreference(i);
-      if (preference instanceof AccessibilitySuitePreferenceCategory category) {
-        collapseCategories(category, collapsed, expanded);
-        category.setCollapsible(collapsed, expanded);
-      }
-    }
   }
 
   /** Turns a preference on or off, selecting the preference by key-resource-ID. */

@@ -1318,8 +1318,6 @@
     <string name="summary_pref_mute_speech_while_recording">হেডফ’ন সংযোগ নোহোৱাকৈ কোনো এপে ৰেকৰ্ড কৰি থাকোঁতে, Access Tech Screen Readerএ কেৱল আপোনাৰ নিৰ্দেশ, কী আৰু টাইপিঙৰ উত্তৰত কথা কয়, আৰু জাননীৰ দৰে বস্তুৰ বাবে নীৰৱ হৈ থাকে, যাতে সেইবোৰ ৰেকৰ্ড নহয়।</string>
     <string name="title_pref_switch_languages">স্বয়ংক্ৰিয়ভাৱে ভাষা সলনি কৰক</string>
     <string name="title_pref_switch_dialects">স্বয়ংক্ৰিয়ভাৱে উপভাষা সলনি কৰক</string>
-    <string name="category_collapsed">সংকুচিত কৰা আছে</string>
-    <string name="category_expanded">বিস্তাৰিত কৰা আছে</string>
     <string name="title_pref_speak_nav_bar_buttons">নেভিগেশ্বনৰ দণ্ডৰ বুটাম কওক</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">বেটাৰী <xliff:g id="battery_level" example="73">%1$s</xliff:g> শতাংশ</string>

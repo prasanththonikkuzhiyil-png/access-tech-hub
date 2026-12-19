@@ -1335,8 +1335,6 @@
     <string name="summary_pref_mute_speech_while_recording">בעוד אפליקציה מקליטה ללא אוזניות מחוברות, Access Tech Screen Reader מדבר רק בתגובה לתנועות, למקשים ולהקלדה שלך, ונשאר שקט לדברים כמו התראות, כך שהם לא מוקלטים.</string>
     <string name="title_pref_switch_languages">החלפת שפה אוטומטית</string>
     <string name="title_pref_switch_dialects">החלפת ניב אוטומטית</string>
-    <string name="category_collapsed">קטע מכווץ</string>
-    <string name="category_expanded">קטע מורחב</string>
     <string name="title_pref_speak_nav_bar_buttons">הקראת לחצני סרגל הניווט</string>
     <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
     <string name="template_battery_level">סוללה <xliff:g id="battery_level" example="73">%1$s</xliff:g> אחוז</string>
