@@ -89,7 +89,7 @@ The tutorial opens by itself only the first time Access Tech Screen Reader start
 
 In **Gesture practice**, each gesture says its name and the command assigned to it, without running the command. Moving to the next and previous item and activating still work, so that you can reach **End practice**. To open this lesson directly, use **Help and feedback** > **Practice gestures**, or **Practice gestures** at the top of the **Gestures** screen.
 
-Note: The tutorial only takes gestures that Access Tech Screen Reader recognizes. If **Handle gestures in Access Tech Screen Reader** is off in **Developer settings**, Android recognizes the gestures, and the navigation gestures of Android can leave the tutorial. The lessons on sliders and actions need **Reading and verbosity** > **Reading controls** > **Change reading control automatically**, which is on by default.
+Note: The tutorial only takes gestures that Access Tech Screen Reader recognizes. If **Handle gestures in Access Tech Screen Reader** is off in **Developer settings**, Android recognizes the gestures, and the navigation gestures of Android can leave the tutorial. The lessons on sliders and actions need **Reading and verbosity** > **Reading controls** > **Change reading control automatically**, which is off by default; turn it on for those lessons.
 
 #### Keyboard tutorial {#getting-started-keyboard-tutorial}
 

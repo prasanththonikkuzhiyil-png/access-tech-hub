@@ -3856,7 +3856,7 @@
     <bool name="pref_selector_lift_to_activate_default">false</bool>
     <bool name="pref_selector_wrap_around_default">true</bool>
     <bool name="pref_selector_links_controls_web_only_default">false</bool>
-    <bool name="pref_selector_auto_switch_default">true</bool>
+    <bool name="pref_selector_auto_switch_default">false</bool>
     <bool name="pref_selector_per_app_default">false</bool>
     <bool name="pref_selector_tablet_held_up_faces_away_default">false</bool>
     <bool name="pref_selector_live_recognition_default">true</bool>
