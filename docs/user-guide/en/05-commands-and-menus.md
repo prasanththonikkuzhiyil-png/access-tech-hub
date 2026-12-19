@@ -168,6 +168,8 @@ Some items have options, which follow the item in **Current** and are hidden whi
 - **Addresses and numbers to include**, after **Addresses and numbers**: which of **Web addresses**, **Email addresses**, **Phone numbers** and **Codes** the item lists. All by default.
 - **Edit navigation options**, after **Navigation**: which navigation settings the **Navigation** submenu offers. The settings are in **Basic navigation** and **Element navigation**, each a screen of its own; Back returns to the list with focus on the one you opened.
 
+The items that aren't in the menu are in a folder for each group, such as **Reading**, **Special features** or **Other**, below **Not in Access Tech Screen Reader menu**. Activate a folder to open its items; Back returns to the list with focus on the folder you opened. **Current** and **Options** stay on the list.
+
 **Circle menu** follows the list. See [](#commands-circle-menu).
 
 **Reset to default** restores the default items and order of the Access Tech Screen Reader menu, after you confirm.

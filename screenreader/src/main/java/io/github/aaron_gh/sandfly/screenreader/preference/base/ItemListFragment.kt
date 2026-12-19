@@ -19,6 +19,8 @@ package io.github.aaron_gh.sandfly.screenreader.preference.base
 import android.content.Context
 import android.content.SharedPreferences
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import androidx.annotation.StringRes
 import androidx.appcompat.app.AlertDialog
 import androidx.core.content.edit
@@ -26,6 +28,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
+import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.PreferenceGroup
 import androidx.preference.PreferenceScreen
 import androidx.preference.PreferenceViewHolder
@@ -92,7 +95,18 @@ abstract class ItemListFragment(xmlResId: Int) :
   private var fullOrder: List<String> = emptyList()
   private lateinit var currentCategory: AccessibilitySuitePreferenceCategory
   private lateinit var notInListCategory: PreferenceCategory
-  private val groups = ArrayList<AccessibilitySuitePreferenceCategory>()
+  private val groups = ArrayList<PreferenceScreen>()
+
+  /** The key of the folder of items this screen shows, or null for the screen of the list. */
+  private var folderKey: String? = null
+
+  /** The screen of the list, which a folder screen keeps in place of the folder it shows. */
+  private var rootScreen: PreferenceScreen? = null
+
+  // The key of the folder of items that was opened, and its place in the screen, focused again on
+  // return from it.
+  private var openedFolder: String? = null
+  private var openedFolderIndex = -1
   // The options of items, each with the keys of its items.
   private val itemOptions = LinkedHashMap<Preference, List<String>>()
   // The items that aren't in the XML screen, and the index of the first of their groups.
@@ -100,15 +114,106 @@ abstract class ItemListFragment(xmlResId: Int) :
   private var firstExtraGroup = -1
 
   override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
-    super.onCreatePreferences(savedInstanceState, rootKey)
+    // The folder this screen shows is built in code below, so the XML screen is read whole and the
+    // folder is picked out of it afterwards. A folder key names no PreferenceScreen in the XML, so
+    // asking the XML for it as the root screen would fail.
+    super.onCreatePreferences(savedInstanceState, null)
+    folderKey = rootKey
+    buildScreen()
+    rootScreen = preferenceScreen
+    showFolder()
+  }
+
+  /**
+   * Opens the items of [pref], a folder of one group, and remembers the folder and its place, so
+   * that Back from it leaves focus on the folder.
+   */
+  override fun onPreferenceStartScreen(
+    caller: PreferenceFragmentCompat,
+    pref: PreferenceScreen,
+  ): Boolean {
+    openedFolder = pref.key
+    openedFolderIndex =
+      rootScreen?.let { screen ->
+        (0 until screen.preferenceCount).indexOfFirst { screen.getPreference(it) === pref }
+      } ?: -1
+    val args =
+      Bundle(arguments ?: Bundle()).apply {
+        putString(SandFlyBaseFragment.ARG_ROOT_KEY, pref.key)
+        putCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE, pref.title)
+      }
+    return SandFlyBaseFragment.showFolder(this, args)
+  }
+
+  /** Shows the folder of items [folderKey] as the whole screen, or the screen of the list. */
+  private fun showFolder() {
+    val key = folderKey ?: return
+    val folder = rootScreen?.findPreference<Preference>(key)
+    if (folder is PreferenceScreen) {
+      preferenceScreen = folder
+    }
+  }
+
+  /**
+   * After Back from a folder, focuses the folder it was opened from. A folder that is no longer on
+   * the screen, because its last item was added and the screen came back by itself, is not there to
+   * focus: the row that took its place is, and what the folder would have said is said here, as the
+   * folder had no row left to say it on.
+   */
+  private fun showOpenedFolder() {
+    val key = openedFolder ?: return
+    val index = openedFolderIndex
+    val announcement = returningAnnouncement
+    openedFolder = null
+    openedFolderIndex = -1
+    returningAnnouncement = null
+    val screen = rootScreen ?: return
+    val folder = screen.findPreference<Preference>(key)
+    if (folder != null) {
+      SettingsSearch.showRow(this, folder)
+      return
+    }
+    val row =
+      if (index >= 0) screen.getPreference(minOf(index, screen.preferenceCount - 1)) else null
+    listView?.let { focusAfterLayout(it, row, announcement) }
+  }
+
+  /**
+   * Runs [action] once the click that asks for it has finished, on the next loop of the main thread.
+   * A Back run inside the click re-enters the fragment manager while it is still running, so the
+   * screen this one leaves goes on the next loop, and not at all when this screen has gone by then.
+   */
+  private fun afterTheClick(action: () -> Unit) {
+    Handler(Looper.getMainLooper()).post { if (isAdded) action() }
+  }
+
+  /**
+   * Builds the screen again from the XML screen: Current, Options and the heading of the groups on
+   * this screen, each group a folder that opens onto the items that aren't in the list.
+   */
+  private fun rebuild() {
+    setPreferencesFromResource(getXmlResId(), null)
+    buildScreen()
+    rootScreen = preferenceScreen
+    showFolder()
+  }
+
+  /**
+   * Builds the screen of the list, or of the folder of items it shows: Current, Options and the
+   * groups. The watch keeps the switches of the XML screen, in the default order.
+   */
+  private fun buildScreen() {
     val context = requireContext()
     val xmlScreen = preferenceScreen
     hideUnavailable(xmlScreen)
     if (FormFactorUtils.isAndroidWear()) {
-      // A watch keeps the switches, in the default order.
-      collapseCategories()
       return
     }
+    items.clear()
+    itemOptions.clear()
+    groups.clear()
+    extraKeys.clear()
+    firstExtraGroup = -1
     prefs = SharedPreferencesUtils.getSharedPreferences(context)
     val defaults = defaultOrder(context)
     val known = defaults.toSet()
@@ -190,10 +295,11 @@ abstract class ItemListFragment(xmlResId: Int) :
       }
     screen.addPreference(notInListCategory)
     groupTitles.forEachIndexed { index, title ->
+      // Each group of items is a folder that opens onto its items.
       val group =
-        AccessibilitySuitePreferenceCategory(context).apply {
+        preferenceManager.createPreferenceScreen(context).apply {
           key = "${orderKey}_group_$index"
-          this.title = title
+          setTitle(title)
           isIconSpaceReserved = false
         }
       groups += group
@@ -204,21 +310,24 @@ abstract class ItemListFragment(xmlResId: Int) :
         groups[item.group].addPreference(AvailableRow(context, item))
       }
     }
-    for (group in groups) {
-      group.setCollapsible(getString(R.string.category_collapsed), getString(R.string.category_expanded))
-    }
     updateGroupVisibility()
-    currentCategory.setCollapsible(
-      getString(R.string.category_collapsed),
-      getString(R.string.category_expanded),
-    )
   }
 
   override fun onResume() {
     super.onResume()
-    if (!FormFactorUtils.isAndroidWear() && extraGroupTitles().isNotEmpty()) {
+    if (FormFactorUtils.isAndroidWear()) {
+      return
+    }
+    if (changedInFolder) {
+      // An item was added on the screen of a folder, which keeps rows of its own: the screen is
+      // built again, with the item in Current and out of its group.
+      changedInFolder = false
+      rebuild()
+    }
+    if (extraGroupTitles().isNotEmpty()) {
       syncExtraItems()
     }
+    showOpenedFolder()
   }
 
   private data class ExtraEntry(val key: String, val title: CharSequence, val group: Int, val index: Int)
@@ -297,8 +406,19 @@ abstract class ItemListFragment(xmlResId: Int) :
     updateGroupVisibility()
     onMembershipChanged(item.key, true)
     val announcement = getString(R.string.quick_settings_added, item.title)
-    // Focus stays in the group, on the item that took the added one's place. A group left empty is
-    // hidden, so focus moves to the added item in Current.
+    if (folderKey != null) {
+      changedInFolder = true
+      if (group == null || group.preferenceCount == 0) {
+        // The folder this screen shows has no item left, so the screen of the list is shown again,
+        // as Back shows it, and says what the folder would have said.
+        afterTheClick {
+          returningAnnouncement = announcement
+          activity?.onBackPressedDispatcher?.onBackPressed()
+        }
+        return
+      }
+    }
+    // Focus stays in the group, on the item that took the added one's place.
     val next = group?.takeIf { it.preferenceCount > 0 }?.getPreference(minOf(index, group.preferenceCount - 1))
     focusAfterChange(next ?: group?.takeIf { it.isVisible } ?: added, announcement)
   }
@@ -344,16 +464,9 @@ abstract class ItemListFragment(xmlResId: Int) :
     return true
   }
 
-  /** Adds [row] to [category], hidden if the category is collapsed. */
-  private fun addRow(category: AccessibilitySuitePreferenceCategory, row: Preference) {
-    val collapsed = category.isCollapsed
-    if (collapsed) {
-      category.setCollapsed(false)
-    }
-    category.addPreference(row)
-    if (collapsed) {
-      category.setCollapsed(true)
-    }
+  /** Adds [row] to [group], Current or a folder of items. */
+  private fun addRow(group: PreferenceGroup, row: Preference) {
+    group.addPreference(row)
   }
 
   private fun renumber() {
@@ -472,6 +585,15 @@ abstract class ItemListFragment(xmlResId: Int) :
   companion object {
     /** The extra of an option of items: the keys of its items, separated by commas. */
     const val OPTION_ITEMS = "items"
+
+    // An item was added on the screen of a folder, so the screen of the list builds again.
+    private var changedInFolder = false
+
+    /**
+     * What a folder screen has to say when it returns to the list by itself, because its last item
+     * was added, for the list to say instead: the folder it would have said it on is gone by then.
+     */
+    private var returningAnnouncement: String? = null
 
     // Leaves room after each row for its options.
     private const val ORDER_STEP = 100

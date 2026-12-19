@@ -36,6 +36,7 @@ import androidx.annotation.NonNull;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.CollectionInfoCompat;
 import androidx.preference.Preference;
 import androidx.preference.Preference.OnPreferenceClickListener;
+import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference;
@@ -80,10 +81,25 @@ public class GesturePreferenceFragmentCompat extends SandFlyBaseFragment {
   /** The tag given with {@link #commandSettingArguments}, in the fragment result. */
   public static final String RESULT_TAG = "tag";
 
+  /** Argument of the list: the key of the row of the gesture it assigns a command to. */
+  private static final String ARG_ROW_KEY = "command_row_key";
+
+  /** The start of the keys of the categories of commands, each a folder. */
+  private static final String FOLDER_KEY_PREFIX = "pref_folder_command_";
+
   private Parcelable[] items;
   private CharSequence title;
   private String initialValue;
   private String preferenceKey;
+
+  /** The key of the folder of commands this screen shows, or null for the list of folders. */
+  private @Nullable String folderKey;
+
+  /** The list of folders, which a folder screen keeps in place of the folder it shows. */
+  private @Nullable PreferenceScreen rootScreen;
+
+  // The key of the folder of commands that was opened, focused again on return from it.
+  private @Nullable String openedFolder;
 
   // The gesture's preference key without a layout, set or profile, for Try gesture, or null for a
   // script's command setting.
@@ -179,8 +195,6 @@ public class GesturePreferenceFragmentCompat extends SandFlyBaseFragment {
     return results;
   }
 
-  private int selectedPosition;
-
   /** Creates the fragment from given {@link GestureListPreference}. */
   @Nullable
   public static GesturePreferenceFragmentCompat create(GestureListPreference preference) {
@@ -190,7 +204,7 @@ public class GesturePreferenceFragmentCompat extends SandFlyBaseFragment {
 
   public static Bundle createBundleForFragmentArguments(GestureListPreference preference) {
     Bundle bundle = new Bundle();
-    bundle.putString(ARG_PREFERENCE_ROOT, preference.getKey());
+    bundle.putString(ARG_ROW_KEY, preference.getKey());
     bundle.putCharSequence(GESTURE_TITLE, preference.getTitle());
     bundle.putString(GESTURE_INITIAL_VALUE, preference.getCurrentValue());
     // The command list is rebuilt in the fragment: it is too large to keep in saved state.
@@ -222,15 +236,6 @@ public class GesturePreferenceFragmentCompat extends SandFlyBaseFragment {
     return bundle;
   }
 
-  @Override
-  public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
-    super.onViewCreated(view, savedInstanceState);
-    if (savedInstanceState == null) {
-      // We post a runnable to scroll to the selected position in the 1st time.
-      scrollToSelectedPosition();
-    }
-  }
-
   @NonNull
   @Override
   public LayoutManager onCreateLayoutManager() {
@@ -256,9 +261,59 @@ public class GesturePreferenceFragmentCompat extends SandFlyBaseFragment {
     }
   }
 
+  /** A folder says the name of its category in the app bar, not the name of the gesture. */
   @Override
   protected CharSequence getTitle() {
-    return title;
+    Bundle args = getArguments();
+    CharSequence folderTitle =
+        args == null ? null : args.getCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE);
+    return folderTitle != null ? folderTitle : title;
+  }
+
+  /**
+   * Opens the commands of {@code pref}, a folder of one category, and remembers the folder, so that
+   * Back from it leaves focus on the folder.
+   */
+  @Override
+  public boolean onPreferenceStartScreen(PreferenceFragmentCompat caller, PreferenceScreen pref) {
+    openedFolder = pref.getKey();
+    Bundle args = getArguments() == null ? new Bundle() : new Bundle(getArguments());
+    args.putString(SandFlyBaseFragment.ARG_ROOT_KEY, pref.getKey());
+    args.putCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE, pref.getTitle());
+    return SandFlyBaseFragment.showFolder(this, args);
+  }
+
+  @Override
+  public void onResume() {
+    super.onResume();
+    showOpenedFolder();
+  }
+
+  /** After Back from a folder, focuses the folder it was opened from. */
+  private void showOpenedFolder() {
+    @Nullable String key = openedFolder;
+    openedFolder = null;
+    if (key == null) {
+      return;
+    }
+    PreferenceScreen root = rootScreen;
+    @Nullable Preference folder = root == null ? null : root.findPreference(key);
+    if (folder != null) {
+      SettingsSearch.showRow(this, folder);
+    }
+  }
+
+  /** Shows the folder of commands {@code folderKey} as the whole screen, or the list of folders. */
+  private void showFolder() {
+    PreferenceScreen root = rootScreen;
+    @Nullable String key = folderKey;
+    if (root == null || key == null) {
+      return;
+    }
+    @Nullable Preference folder = root.findPreference(key);
+    if (folder instanceof PreferenceScreen) {
+      PreferenceSettingsUtils.setPreferenceScreen(this, (PreferenceScreen) folder);
+    }
   }
 
   @Override
@@ -269,7 +324,8 @@ public class GesturePreferenceFragmentCompat extends SandFlyBaseFragment {
     }
     title = bundle.getCharSequence(GESTURE_TITLE);
     initialValue = bundle.getString(GESTURE_INITIAL_VALUE);
-    preferenceKey = rootKey;
+    preferenceKey = bundle.getString(ARG_ROW_KEY, "");
+    folderKey = rootKey;
     gestureKey = bundle.getString(GESTURE_KEY);
     resultKey = bundle.getString(COMMAND_SETTING_RESULT_KEY);
     resultTag = bundle.getString(COMMAND_SETTING_TAG);
@@ -303,46 +359,51 @@ public class GesturePreferenceFragmentCompat extends SandFlyBaseFragment {
                     context, choiceLabels, choiceValues, ScriptRuntime.runnableCommands(context))
                 : GestureListPreference.buildActionItems(context, defaultRowText))
             .toArray(new ActionItem[0]);
-    PreferenceSettingsUtils.setPreferenceScreen(this, createPreferenceScreen());
+    PreferenceScreen screen = createPreferenceScreen();
+    rootScreen = screen;
+    PreferenceSettingsUtils.setPreferenceScreen(this, screen);
+    showFolder();
   }
 
   private PreferenceScreen createPreferenceScreen() {
     PreferenceScreen preferenceScreen = getPreferenceManager().createPreferenceScreen(getContext());
     Context context = getContext();
-    AccessibilitySuitePreferenceCategory category = null;
-    @Nullable Preference tryGesture = createTryGesture(context);
-    if (tryGesture != null) {
-      // Above Unassigned, in the category without a title that starts the list.
-      category = new AccessibilitySuitePreferenceCategory(context);
-      preferenceScreen.addPreference(category);
-      category.addPreference(tryGesture);
-    }
-    @Nullable AccessibilitySuitePreferenceCategory selectedCategory = null;
-    @Nullable AccessibilitySuitePreferenceCategory selectedTitled = null;
-    // The category of the last title, which holds the categories of its groups.
-    @Nullable AccessibilitySuitePreferenceCategory titled = null;
-    List<AccessibilitySuitePreferenceCategory> titledCategories = new ArrayList<>();
-    List<AccessibilitySuitePreferenceCategory> groupCategories = new ArrayList<>();
+    // The rows before the first category, such as Try gesture and Unassigned.
+    @Nullable AccessibilitySuitePreferenceCategory leading = null;
+    // The folder of the category of commands being read, and the heading of its group.
+    @Nullable PreferenceScreen folder = null;
+    @Nullable AccessibilitySuitePreferenceCategory heading = null;
+    // The folder that holds the command in use, which says in its summary which one it is.
+    @Nullable PreferenceScreen inUseFolder = null;
+    @Nullable CharSequence inUseText = null;
     ActionItem item;
     for (int order = 0; order < items.length; order++) {
       item = (ActionItem) items[order];
       switch (item.viewType) {
         case TYPE_TITLE -> {
-          category = new AccessibilitySuitePreferenceCategory(getContext());
-          category.setTitle(item.text);
-          preferenceScreen.addPreference(category);
-          titledCategories.add(category);
-          titled = category;
+          // A category of commands is a folder that opens onto its commands, with a heading for
+          // each group of them.
+          PreferenceScreen added = getPreferenceManager().createPreferenceScreen(context);
+          added.setKey(FOLDER_KEY_PREFIX + order);
+          added.setTitle(item.text);
+          added.setIconSpaceReserved(false);
+          added.setOrder(order);
+          preferenceScreen.addPreference(added);
+          folder = added;
+          heading = null;
         }
         case TYPE_GROUP -> {
-          category = new AccessibilitySuitePreferenceCategory(getContext());
-          category.setTitle(item.text);
-          if (titled != null) {
-            titled.addPreference(category);
+          AccessibilitySuitePreferenceCategory added =
+              new AccessibilitySuitePreferenceCategory(context);
+          added.setTitle(item.text);
+          added.setIconSpaceReserved(false);
+          added.setOrder(order);
+          if (folder != null) {
+            folder.addPreference(added);
           } else {
-            preferenceScreen.addPreference(category);
+            preferenceScreen.addPreference(added);
           }
-          groupCategories.add(category);
+          heading = added;
         }
         case TYPE_ACTION_ITEM -> {
           AccessibilitySuiteRadioButtonPreference radioButtonPreference =
@@ -353,45 +414,33 @@ public class GesturePreferenceFragmentCompat extends SandFlyBaseFragment {
           radioButtonPreference.setOnPreferenceClickListener(onPreferenceClickListener);
           radioButtonPreference.setOrder(order);
           radioButtonPreference.setSingleLineTitle(false);
-          if (category == null) {
-            // We create a category without title to add the beginning preference (e.g., "Tap to
-            // assign").
-            category = new AccessibilitySuitePreferenceCategory(getContext());
-            preferenceScreen.addPreference(category);
+          PreferenceGroup group = heading != null ? heading : folder;
+          if (group == null) {
+            // The rows before the first category, such as "Tap to assign", go in a category without
+            // a title above the folders.
+            if (leading == null) {
+              leading = new AccessibilitySuitePreferenceCategory(context);
+              leading.setOrder(-1);
+              preferenceScreen.addPreference(leading);
+            }
+            group = leading;
           }
           // No key: a row with a key keeps its state in the saved state of the activity, a few
           // hundred kilobytes for the whole list, and saves its check box under its command's name.
-          category.addPreference(radioButtonPreference);
+          group.addPreference(radioButtonPreference);
           if (checked) {
-            selectedCategory = category;
-            selectedTitled = titled;
+            inUseFolder = folder;
+            inUseText = item.text;
           }
           radioButtonPreference.setRequestInitialAccessibilityFocus(checked);
         }
         default -> {}
       }
     }
-
-    // Each category and group of actions starts collapsed, except those with the action in use.
-    // Groups first: a category hides the groups in it while it is collapsed.
-    for (AccessibilitySuitePreferenceCategory group : groupCategories) {
-      group.setCollapsible(
-          context.getString(R.string.category_collapsed),
-          context.getString(R.string.category_expanded));
-      if (group == selectedCategory) {
-        group.setCollapsed(false);
-      }
+    if (inUseFolder != null && inUseText != null) {
+      // The folder with the command in use says which one it is, so the list of folders does too.
+      inUseFolder.setSummary(context.getString(R.string.voice_profile_in_use, inUseText));
     }
-    for (AccessibilitySuitePreferenceCategory titledCategory : titledCategories) {
-      titledCategory.setCollapsible(
-          context.getString(R.string.category_collapsed),
-          context.getString(R.string.category_expanded));
-      if (titledCategory == selectedCategory || titledCategory == selectedTitled) {
-        titledCategory.setCollapsed(false);
-      }
-    }
-    selectedPosition = findSelectedPosition(preferenceScreen);
-
     return preferenceScreen;
   }
 
@@ -416,50 +465,5 @@ public class GesturePreferenceFragmentCompat extends SandFlyBaseFragment {
     preference.setOrder(-1);
     preference.setIntent(GestureTrainerActivity.intent(context, gestureKey));
     return preference;
-  }
-
-  /** Returns the position in the list of the action in use, among the rows shown, or 0. */
-  private static int findSelectedPosition(PreferenceScreen preferenceScreen) {
-    int[] position = {0};
-    return findSelected(preferenceScreen, position) ? position[0] : 0;
-  }
-
-  /**
-   * Counts in {@code position} the rows shown in {@code group}, also those of the groups in it, up
-   * to the action in use. Returns whether the action is in {@code group}.
-   */
-  private static boolean findSelected(PreferenceGroup group, int[] position) {
-    for (int i = 0; i < group.getPreferenceCount(); i++) {
-      Preference preference = group.getPreference(i);
-      if (!preference.isVisible()) {
-        continue;
-      }
-      if (preference instanceof AccessibilitySuiteRadioButtonPreference radioButton
-          && radioButton.isChecked()) {
-        return true;
-      }
-      position[0]++;
-      if (preference instanceof PreferenceGroup child && findSelected(child, position)) {
-        return true;
-      }
-    }
-    return false;
-  }
-
-  private int getSelectedPositionInAdapter() {
-    return selectedPosition;
-  }
-
-  private void scrollToSelectedPosition() {
-    RecyclerView recyclerView = getListView();
-    if (recyclerView == null) {
-      LogUtils.w(TAG, "RecyclerView has been cleared.");
-      return;
-    }
-
-    LinearLayoutManager linearLayoutManager = (LinearLayoutManager) recyclerView.getLayoutManager();
-    if (linearLayoutManager != null) {
-      linearLayoutManager.scrollToPositionWithOffset(getSelectedPositionInAdapter(), 0);
-    }
   }
 }

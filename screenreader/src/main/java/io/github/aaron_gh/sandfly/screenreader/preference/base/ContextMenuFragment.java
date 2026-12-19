@@ -42,9 +42,15 @@ public class ContextMenuFragment extends ItemListFragment {
     super(R.xml.context_menu_preferences);
   }
 
+  /** A folder says the name of its group in the app bar, not the name of the screen. */
   @Override
   public CharSequence getTitle() {
-    return getText(R.string.title_pref_category_context_menu);
+    Bundle args = getArguments();
+    CharSequence folderTitle =
+        args == null ? null : args.getCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE);
+    return folderTitle != null
+        ? folderTitle
+        : getText(R.string.title_pref_category_context_menu);
   }
 
   @Override
