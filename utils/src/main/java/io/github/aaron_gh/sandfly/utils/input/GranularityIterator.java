@@ -240,7 +240,8 @@ public final class GranularityIterator {
       if (end == BreakIterator.DONE) {
         return null;
       }
-      return getRange(start, end);
+      int[] range = wholeMalayalamCluster(getRange(start, end));
+      return (range == null || range[1] <= offset) ? null : range;
     }
 
     @Override
@@ -266,6 +267,31 @@ public final class GranularityIterator {
       final int start = breakIterator.preceding(end);
       if (start == BreakIterator.DONE) {
         return null;
+      }
+      int[] range = wholeMalayalamCluster(getRange(start, end));
+      return (range == null || range[1] > offset) ? null : range;
+    }
+
+    /**
+     * Widens the character {@code range} so that it neither ends nor starts inside a Malayalam
+     * cluster: the system's break iterator cuts a joined Malayalam letter, such as ക്ഷ, in two
+     * before Android 11. Words have their own iterator, which does not go through this.
+     */
+    @Nullable
+    private int[] wholeMalayalamCluster(@Nullable int[] range) {
+      if (range == null) {
+        return null;
+      }
+      String text = getIteratorText();
+      int start = range[0];
+      int end = range[1];
+      int clusterStart = MalayalamClusters.start(text, end);
+      if (clusterStart < end) {
+        end = MalayalamClusters.end(text, clusterStart);
+      }
+      int startOfStart = MalayalamClusters.start(text, start);
+      if (startOfStart < start) {
+        start = startOfStart;
       }
       return getRange(start, end);
     }

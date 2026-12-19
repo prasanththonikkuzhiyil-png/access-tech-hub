@@ -17,6 +17,7 @@
 package io.github.aaron_gh.sandfly.screenreader;
 
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import io.github.aaron_gh.sandfly.utils.input.MalayalamClusters;
 import java.text.BreakIterator;
 import java.util.Locale;
 import org.checkerframework.checker.nullness.qual.Nullable;
@@ -70,6 +71,28 @@ final class FrameworkTextSegments {
     };
   }
 
+  /**
+   * Widens the character {@code range} so that it neither ends nor starts inside a Malayalam
+   * cluster: the system's break iterator cuts a joined Malayalam letter, such as ക്ഷ, in two before
+   * Android 11.
+   */
+  private static int @Nullable [] wholeMalayalamCluster(String text, int @Nullable [] range) {
+    if (range == null) {
+      return null;
+    }
+    int start = range[0];
+    int end = range[1];
+    int clusterStart = MalayalamClusters.start(text, end);
+    if (clusterStart < end) {
+      end = MalayalamClusters.end(text, clusterStart);
+    }
+    int startOfStart = MalayalamClusters.start(text, start);
+    if (startOfStart < start) {
+      start = startOfStart;
+    }
+    return range(start, end);
+  }
+
   private static int @Nullable [] range(int start, int end) {
     if (start < 0 || end < 0 || start == end) {
       return null;
@@ -90,7 +113,7 @@ final class FrameworkTextSegments {
       }
     }
     int end = characters.following(start);
-    return (end == BreakIterator.DONE) ? null : range(start, end);
+    return (end == BreakIterator.DONE) ? null : wholeMalayalamCluster(text, range(start, end));
   }
 
   private static int @Nullable [] precedingCharacter(
@@ -106,7 +129,11 @@ final class FrameworkTextSegments {
       }
     }
     int start = characters.preceding(end);
-    return (start == BreakIterator.DONE) ? null : range(start, end);
+    if (start == BreakIterator.DONE) {
+      return null;
+    }
+    int @Nullable [] character = wholeMalayalamCluster(text, range(start, end));
+    return (character == null || character[1] > offset) ? null : character;
   }
 
   private static int @Nullable [] followingWord(BreakIterator words, String text, int offset) {

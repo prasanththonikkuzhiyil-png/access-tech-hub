@@ -49,6 +49,7 @@ import io.github.aaron_gh.sandfly.screenreader.menurules.TextEntityMenu;
 import io.github.aaron_gh.sandfly.utils.ClipboardHistory;
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
+import io.github.aaron_gh.sandfly.utils.input.MalayalamClusters;
 import io.github.aaron_gh.sandfly.utils.SpannableUtils;
 import io.github.aaron_gh.sandfly.utils.material.A11yAlertDialogWrapper;
 import io.github.aaron_gh.sandfly.utils.output.EmojiSpeech;
@@ -103,14 +104,6 @@ public class WordSelectionDialog extends BaseDialog {
   @VisibleForTesting static final int MAX_TEXT_CHARS = 20_000;
   /** The longest item; longer paragraphs and words are split into several items. */
   @VisibleForTesting static final int MAX_ITEM_CHARS = 300;
-
-  /** The first and last code points of the Malayalam block. */
-  private static final int MALAYALAM_START = 0x0D00;
-  private static final int MALAYALAM_END = 0x0D7F;
-  /** The Malayalam virama, which joins the letter after it to the one before. */
-  private static final int MALAYALAM_VIRAMA = 0x0D4D;
-  private static final int ZERO_WIDTH_JOINER = 0x200D;
-  private static final int ZERO_WIDTH_NON_JOINER = 0x200C;
 
   // One thread, which ends when it has been idle for a while.
   private static final ThreadPoolExecutor EXECUTOR = createExecutor();
@@ -704,12 +697,10 @@ public class WordSelectionDialog extends BaseDialog {
   }
 
   /**
-   * The characters of {@code text} as whole letters. Malayalam is put together here from its code
-   * points, so that a vowel sign stays with its letter and a joined letter, such as ക്ഷ, ന്ത or
-   * സ്ത്ര, is never cut in two: the rules of the system's break iterator that keep a joined letter
-   * whole arrived with Android 11, and Access Tech Screen Reader runs on Android 8 and later. The
-   * rest of the text keeps the break iterator's characters, which keep an accent or an emoji
-   * together with what it belongs to.
+   * The characters of {@code text} as whole letters. Malayalam is put together by {@link
+   * MalayalamClusters}, so that a vowel sign stays with its letter and a joined letter, such as ക്ഷ,
+   * ന്ത or സ്ത്ര, is never cut in two. The rest of the text keeps the break iterator's characters,
+   * which keep an accent or an emoji together with what it belongs to.
    */
   @VisibleForTesting
   static List<String> characterPieces(String text) {
@@ -718,8 +709,8 @@ public class WordSelectionDialog extends BaseDialog {
     int index = 0;
     @Nullable BreakIterator boundary = null;
     while (index < length) {
-      if (isMalayalam(text.codePointAt(index))) {
-        int end = malayalamClusterEnd(text, index);
+      if (MalayalamClusters.isMalayalam(text.codePointAt(index))) {
+        int end = MalayalamClusters.end(text, index);
         pieces.add(text.substring(index, end));
         index = end;
         continue;
@@ -728,7 +719,7 @@ public class WordSelectionDialog extends BaseDialog {
       int runEnd = index;
       while (runEnd < length) {
         int codePoint = text.codePointAt(runEnd);
-        if (isMalayalam(codePoint)) {
+        if (MalayalamClusters.isMalayalam(codePoint)) {
           break;
         }
         runEnd += Character.charCount(codePoint);
@@ -746,88 +737,6 @@ public class WordSelectionDialog extends BaseDialog {
       index = runEnd;
     }
     return pieces;
-  }
-
-  /**
-   * The end of the Malayalam cluster that starts at {@code start}: its letter, its vowel sign or
-   * other mark, and the letters a virama joins to it, with the zero width joiner of a chillu.
-   *
-   * <p>A virama always binds the letter after it, whether it comes inside the cluster or first: a
-   * cluster that starts with a virama, as one does after a zero width non-joiner, takes the letter
-   * after it, so no piece begins with a virama on its own. A zero width non-joiner ends the cluster
-   * instead, as it asks for the visible virama.
-   */
-  private static int malayalamClusterEnd(String text, int start) {
-    int index = start + Character.charCount(text.codePointAt(start));
-    // The last code point that is not a joiner, which decides whether a letter joins the cluster.
-    int significant = text.codePointAt(start);
-    while (index < text.length()) {
-      int codePoint = text.codePointAt(index);
-      if (isMalayalamMark(codePoint)) {
-        // A vowel sign or other mark belongs to the letter before it.
-        index += Character.charCount(codePoint);
-        significant = codePoint;
-      } else if (codePoint == ZERO_WIDTH_JOINER) {
-        // The joiner keeps a joined letter or a chillu whole, and decides nothing itself.
-        index += Character.charCount(codePoint);
-      } else if (codePoint == ZERO_WIDTH_NON_JOINER) {
-        // The non-joiner asks for the visible virama, so the letter after it is not joined.
-        return index + Character.charCount(codePoint);
-      } else if (isMalayalam(codePoint) && isVirama(significant)) {
-        // A virama joins the letter after it, through a joiner as well: ക്ഷ, and ന്‍.
-        index += Character.charCount(codePoint);
-        significant = codePoint;
-      } else {
-        break;
-      }
-    }
-    return index;
-  }
-
-  /** Whether {@code codePoint} is a Malayalam letter, mark or sign. */
-  private static boolean isMalayalam(int codePoint) {
-    return codePoint >= MALAYALAM_START && codePoint <= MALAYALAM_END;
-  }
-
-  /** Whether {@code codePoint} is the Malayalam virama, which joins the letter after it. */
-  private static boolean isVirama(int codePoint) {
-    return codePoint == MALAYALAM_VIRAMA;
-  }
-
-  /**
-   * Whether {@code codePoint} is a Malayalam mark that belongs to the letter before it. The marks
-   * are listed one by one: U+0D4E is a letter, and U+0D4F, the sign para, stands on its own, so
-   * neither may be taken in by the letter before it.
-   */
-  private static boolean isMalayalamMark(int codePoint) {
-    switch (codePoint) {
-      case 0x0D00: // combining anusvara above
-      case 0x0D01: // candrabindu
-      case 0x0D02: // anusvara
-      case 0x0D03: // visarga
-      case 0x0D3B: // vertical bar virama
-      case 0x0D3C: // circular virama
-      case 0x0D3E: // vowel sign aa
-      case 0x0D3F: // vowel sign i
-      case 0x0D40: // vowel sign ii
-      case 0x0D41: // vowel sign u
-      case 0x0D42: // vowel sign uu
-      case 0x0D43: // vowel sign vocalic r
-      case 0x0D44: // vowel sign vocalic rr
-      case 0x0D46: // vowel sign e
-      case 0x0D47: // vowel sign ee
-      case 0x0D48: // vowel sign ai
-      case 0x0D4A: // vowel sign o
-      case 0x0D4B: // vowel sign oo
-      case 0x0D4C: // vowel sign au
-      case 0x0D4D: // virama
-      case 0x0D57: // au length mark
-      case 0x0D62: // vowel sign vocalic l
-      case 0x0D63: // vowel sign vocalic ll
-        return true;
-      default:
-        return false;
-    }
   }
 
   /**
