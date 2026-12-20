@@ -57,6 +57,12 @@ public interface SpeechController {
   /** Indicates that this {@link FeedbackItem} won't be interrupted in any case. */
   int QUEUE_MODE_BIT_GLOBALLY_UNINTERRUPTED = 1 << 4;
 
+  /**
+   * Indicates that new speech in this same mode interrupts this {@link FeedbackItem}, though new
+   * speech in any other mode does not.
+   */
+  int QUEUE_MODE_BIT_INTERRUPTIBLE_BY_SAME_MODE = 1 << 5;
+
   // Queue modes.
   int QUEUE_MODE_INTERRUPT = QUEUE_MODE_BIT_INTERRUPT;
 
@@ -108,6 +114,18 @@ public interface SpeechController {
   int QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH =
       QUEUE_MODE_BIT_INTERRUPT | QUEUE_MODE_BIT_UNINTERRUPTIBLE_BY_NEW_SPEECH;
 
+  /**
+   * FeedbackItems in this mode have the properties of both QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH
+   * and one more: new speech in this mode takes the place of everything speaking or queued, even an
+   * announcement that resists other speech. This is for speech that follows the user's own moves,
+   * such as the item a swipe lands on: nothing holds it back, and once it is speaking nothing the app
+   * says cuts it off, only the user's next move.
+   */
+  int QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_EXCEPT_BY_SAME_MODE =
+      QUEUE_MODE_BIT_INTERRUPT
+          | QUEUE_MODE_BIT_UNINTERRUPTIBLE_BY_NEW_SPEECH
+          | QUEUE_MODE_BIT_INTERRUPTIBLE_BY_SAME_MODE;
+
   /** Enumeration of queue-mode values. */
   @IntDef({
     QUEUE_MODE_INTERRUPT,
@@ -117,6 +135,7 @@ public interface SpeechController {
     QUEUE_MODE_CAN_IGNORE_INTERRUPTS,
     QUEUE_MODE_UNINTERRUPTIBLE_BY_NEW_SPEECH_CAN_IGNORE_INTERRUPTS,
     QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH,
+    QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_EXCEPT_BY_SAME_MODE,
     QUEUE_MODE_GLOBALLY_UNINTERRUPTED
   })
   @Retention(RetentionPolicy.SOURCE)
@@ -458,6 +477,9 @@ public interface SpeechController {
     buffer.append(hasQueueModeFlagSet(mode, QUEUE_MODE_BIT_INTERRUPT) ? "INTERRUPT" : "QUEUE");
     if (hasQueueModeFlagSet(mode, QUEUE_MODE_BIT_UNINTERRUPTIBLE_BY_NEW_SPEECH)) {
       buffer.append("/UNINTERRUPTIBLE");
+    }
+    if (hasQueueModeFlagSet(mode, QUEUE_MODE_BIT_INTERRUPTIBLE_BY_SAME_MODE)) {
+      buffer.append("/INTERRUPTIBLE_BY_SAME_MODE");
     }
     if (hasQueueModeFlagSet(mode, QUEUE_MODE_BIT_CAN_IGNORE_INTERRUPTS)) {
       buffer.append("/CAN_IGNORE_INTERRUPTS");

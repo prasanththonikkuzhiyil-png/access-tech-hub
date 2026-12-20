@@ -102,4 +102,37 @@ class InterruptedSpeechTest {
 
     assertEquals(listOf("2 selected" to false), tts.spoken)
   }
+
+  @Test
+  fun aFastSwipeInterruptsTheItemBeforeIt() {
+    speak("Home, button", MOVE)
+    speak("Back, button", MOVE)
+
+    assertEquals(listOf("Home, button" to false, "Back, button" to true), tts.spoken)
+  }
+
+  @Test
+  fun whatTheAppSaysDoesNotCutOffTheItemTheUserMovedTo() {
+    speak("Home, button", MOVE)
+    speak("Home", SpeechController.QUEUE_MODE_INTERRUPT)
+
+    assertEquals(listOf("Home, button" to false), tts.spoken)
+  }
+
+  @Test
+  fun aFastSwipeTakesThePlaceOfAnAnnouncementThatResistsOtherSpeech() {
+    speak("Announcement", SpeechController.QUEUE_MODE_GLOBALLY_UNINTERRUPTED)
+    speak("Home, button", MOVE)
+    speak("Back, button", MOVE)
+
+    assertEquals(
+      listOf("Announcement" to false, "Home, button" to true, "Back, button" to true),
+      tts.spoken,
+    )
+  }
+
+  private companion object {
+    /** The mode of the item a swipe or a touch lands on. */
+    const val MOVE = SpeechController.QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_EXCEPT_BY_SAME_MODE
+  }
 }
