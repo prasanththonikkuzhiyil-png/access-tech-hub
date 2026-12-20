@@ -81,10 +81,7 @@ object Updater {
   private val CONFIRM_NOTIFICATION_TIMEOUT_MS = TimeUnit.MINUTES.toMillis(10)
   internal const val PREF_LAST_CHECK_TIME = "update_last_check_time"
   internal const val PREF_LAST_NOTIFIED_BUILD = "update_last_notified_build"
-  private const val APK_FILE_NAME = "AccessTechScreenReader.apk"
-  private const val PART_SUFFIX = ".part"
   private const val PROGRESS_INTERVAL_MS = 1_000L
-  private const val DOWNLOAD_DIRECTORY = "update"
   /** How long to wait for the shell install before falling back; SandFly usually restarts first. */
   private const val INSTALL_TIMEOUT_SECONDS = 150L
   private val DAILY_CHECK_INTERVAL_MS = TimeUnit.DAYS.toMillis(1)
@@ -92,6 +89,8 @@ object Updater {
   private val POLL_INTERVAL_MS = TimeUnit.MINUTES.toMillis(15)
   // Gives the network time to come up when the service starts at boot.
   private val STARTUP_DELAY_MS = TimeUnit.SECONDS.toMillis(30)
+  // A minute past the three days an update is kept for, so the file is past its age when this runs.
+  private const val CLEANUP_GRACE_MS = 60_000L
   // Lets the screen that opens be announced before the toast.
   private const val TOAST_AFTER_SCREEN_DELAY_MS = 1500L
   // Settings.ACTION_ACCESSIBILITY_DETAILS_SETTINGS and its permission, which the SDK hides.
@@ -119,10 +118,24 @@ object Updater {
     object : Runnable {
       override fun run() {
         val context = serviceContext ?: return
+        // Once every quarter of an hour, so an update that is too old to keep does not outlive its
+        // three days on a phone whose service stays up.
+        if (!isBusy) deleteExpiredUpdate(context)
         checkAutomatically(context, false)
         mainHandler.postDelayed(this, POLL_INTERVAL_MS)
       }
     }
+
+  /**
+   * Deletes the downloaded update, and the copy of it in Downloads, once it is too old to keep.
+   * Called when the service starts, every quarter of an hour with the automatic check, and once
+   * three days after a download, so that neither file outlives the three days an update is kept for.
+   */
+  private fun deleteExpiredUpdate(context: Context) {
+    // The update itself is deleted elsewhere when the installed app is at least as new, and the
+    // copy goes with it there.
+    UpdateFiles.deleteExpired(context)
+  }
 
   /** Starts automatic checks. Called when the service starts. */
   @JvmStatic
@@ -141,6 +154,7 @@ object Updater {
           UpdateApk.expired(file.lastModified(), System.currentTimeMillis())
         ) {
           file.delete()
+          UpdateDownloads.deleteAll(context)
         }
       }
     }
@@ -406,6 +420,20 @@ object Updater {
           }
         // The file stays, so that an install whose prompt is cancelled can be installed again
         // without downloading it. It is deleted once the installed app is at least as new.
+        if (!FormFactorUtils.isAndroidWear()) {
+          val name = publishedName(appContext, apk, build)
+          if (UpdateDownloads.publish(appContext, apk, name) != null) {
+            mainHandler.post {
+              toast(appContext, R.string.update_saved_to_downloads, Toast.LENGTH_LONG)
+            }
+            // The check every quarter of an hour covers this too, but this deletes on time even
+            // when nothing else asks about updates.
+            mainHandler.postDelayed(
+              { deleteExpiredUpdate(appContext) },
+              UpdateApk.KEEP_MS + CLEANUP_GRACE_MS,
+            )
+          }
+        }
         installApk(appContext, apk)
       } catch (e: WrongPackageException) {
         LogUtils.e(TAG, "Refused the update: %s", e.message)
@@ -428,8 +456,13 @@ object Updater {
    * the same build. A watch downloads over its own Wi-Fi when it comes up, not through the phone.
    */
   /** The APK of the update, in the app's own storage, kept until it is installed. */
-  private fun apkFile(context: Context): File =
-    File(File(context.filesDir, DOWNLOAD_DIRECTORY), APK_FILE_NAME)
+  private fun apkFile(context: Context): File = UpdateFiles.apkFile(context)
+
+  /** The name of the copy in Downloads: the version it installs, so builds can be told apart. */
+  private fun publishedName(context: Context, apk: File, build: Int): String {
+    val version = readArchive(context, apk)?.versionName?.takeIf { it.isNotBlank() }
+    return "AccessTechScreenReader-" + (version ?: build.toString()) + ".apk"
+  }
 
   /** The version code of the installed app. */
   private fun installedVersionCode(context: Context): Long =
@@ -461,6 +494,7 @@ object Updater {
       UpdateApk.expired(file.lastModified(), System.currentTimeMillis())
     ) {
       file.delete()
+      UpdateDownloads.deleteAll(context)
       return null
     }
     return if (action == UpdateApk.Action.INSTALL) file else null
@@ -469,15 +503,15 @@ object Updater {
   private fun download(context: Context, url: String, apiUrl: String?, size: Long): File {
     // Not the cache directory: with little free storage, Android deletes cache files to make room
     // for the install session, which would delete this APK before it is copied there.
-    val directory = File(context.filesDir, DOWNLOAD_DIRECTORY)
+    val directory = UpdateFiles.directory(context)
     directory.mkdirs()
-    val file = File(directory, APK_FILE_NAME)
+    val file = UpdateFiles.apkFile(context)
     file.delete()
     val fast = if (FormFactorUtils.isAndroidWear()) FastNetwork.request(context) else null
     val progress = ProgressNotifier(context)
     val download =
       ResumableDownload(
-        File(directory, APK_FILE_NAME + PART_SUFFIX),
+        UpdateFiles.partFile(context),
         ResumableDownload.identity(url, size),
         size,
         { UpdateChecker.openConnection(context, it, fast?.network) },
@@ -639,7 +673,7 @@ object Updater {
     val sessionId = installer.createSession(params)
     try {
       installer.openSession(sessionId).use { session ->
-        session.openWrite(APK_FILE_NAME, 0, apk.length()).use { output ->
+        session.openWrite(UpdateFiles.APK_FILE_NAME, 0, apk.length()).use { output ->
           apk.inputStream().use { it.copyTo(output) }
           session.fsync(output)
         }

@@ -69,11 +69,11 @@ object UpdateApk {
    * cancels the install and comes back soon installs it without downloading it again, and after
    * that the space is worth more than the download.
    */
-  const val KEEP_MS = 3L * 24 * 60 * 60 * 1000
+  const val KEEP_MS = UpdateFiles.KEEP_MS
 
   /**
    * Whether a downloaded APK is too old to keep, measured from when its download finished. Nothing
    * reads the file in a way that changes that time, so a check cannot keep it alive.
    */
-  fun expired(finishedAt: Long, now: Long): Boolean = now - finishedAt > KEEP_MS
+  fun expired(finishedAt: Long, now: Long): Boolean = UpdateFiles.expired(finishedAt, now)
 }

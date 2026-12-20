@@ -35,6 +35,7 @@ import io.github.aaron_gh.sandfly.screenreader.training.TrainingSectionLoggerImp
 import io.github.aaron_gh.sandfly.screenreader.training.content.TutorialContentSupplierImpl;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TrainingActivityInterfaceInjector;
 import io.github.aaron_gh.sandfly.screenreader.trainingcommon.content.TutorialContentInterfaceInjector;
+import io.github.aaron_gh.sandfly.screenreader.update.UpdateFiles;
 import io.github.aaron_gh.sandfly.screenreader.userguide.SettingsGuideSections;
 import io.github.aaron_gh.sandfly.screenreader.userguide.UserGuideActivity;
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
@@ -50,6 +51,9 @@ public class SandFlyApplication extends Application {
     super.onCreate();
     ProblemLog.install(this);
     CrashLog.install(this);
+    // Every process starts here, so an update that is too old to keep is deleted even when the
+    // screen reader's service is not running.
+    UpdateFiles.deleteExpired(this);
     // The processes Android stopped since the app last started, which leave nothing in its own log.
     ExitReasons.recordNew(this);
 
