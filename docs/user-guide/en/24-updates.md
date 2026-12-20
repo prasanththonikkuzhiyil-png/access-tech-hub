@@ -45,6 +45,8 @@ Turn off **Auto-check for updates** to check only with **Check for updates**.
 
 If you cancel the Android prompt, the update stays downloaded. Choosing the update again installs that file instead of downloading it again, and its button says **Install**; the file is deleted once the update is installed, or when a newer build is offered.
 
+From Android 10, a copy of the downloaded update is also saved in **Downloads**, in the folder **Access Tech Screen Reader**, named after the version, such as `AccessTechScreenReader-1.62.apk`, so that you can pass it to someone else. Access Tech Screen Reader installs from its own copy, not from this one. The copy is deleted with the downloaded file, once the update is installed or after three days. On a watch, no copy is saved.
+
 Access Tech Screen Reader restarts with the new build, with the same settings. If the install prompt doesn't open, such as when the screen turned off during the download, tap the notification **Access Tech Screen Reader update downloaded**. The notification goes away after 10 minutes.
 
 Access Tech Screen Reader installs only builds of Access Tech Screen Reader signed with the Access Tech Screen Reader key. If the download is something else, Access Tech Screen Reader shows "The download is not a build of this app, so it was not installed". When the connection drops, Access Tech Screen Reader retries up to five times, and continues the download where it stopped. If the download still fails, Access Tech Screen Reader shows "Could not download the update. Check the internet connection, then try again". Installing the same build again, before Access Tech Screen Reader restarts, continues the download.

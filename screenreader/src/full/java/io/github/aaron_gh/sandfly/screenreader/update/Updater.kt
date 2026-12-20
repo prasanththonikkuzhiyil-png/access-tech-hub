@@ -141,6 +141,7 @@ object Updater {
           UpdateApk.expired(file.lastModified(), System.currentTimeMillis())
         ) {
           file.delete()
+          UpdateDownloads.deleteAll(context)
         }
       }
     }
@@ -406,6 +407,14 @@ object Updater {
           }
         // The file stays, so that an install whose prompt is cancelled can be installed again
         // without downloading it. It is deleted once the installed app is at least as new.
+        if (!FormFactorUtils.isAndroidWear()) {
+          val name = publishedName(appContext, apk, build)
+          if (UpdateDownloads.publish(appContext, apk, name) != null) {
+            mainHandler.post {
+              toast(appContext, R.string.update_saved_to_downloads, Toast.LENGTH_LONG)
+            }
+          }
+        }
         installApk(appContext, apk)
       } catch (e: WrongPackageException) {
         LogUtils.e(TAG, "Refused the update: %s", e.message)
@@ -430,6 +439,12 @@ object Updater {
   /** The APK of the update, in the app's own storage, kept until it is installed. */
   private fun apkFile(context: Context): File =
     File(File(context.filesDir, DOWNLOAD_DIRECTORY), APK_FILE_NAME)
+
+  /** The name of the copy in Downloads: the version it installs, so builds can be told apart. */
+  private fun publishedName(context: Context, apk: File, build: Int): String {
+    val version = readArchive(context, apk)?.versionName?.takeIf { it.isNotBlank() }
+    return "AccessTechScreenReader-" + (version ?: build.toString()) + ".apk"
+  }
 
   /** The version code of the installed app. */
   private fun installedVersionCode(context: Context): Long =
@@ -461,6 +476,7 @@ object Updater {
       UpdateApk.expired(file.lastModified(), System.currentTimeMillis())
     ) {
       file.delete()
+      UpdateDownloads.deleteAll(context)
       return null
     }
     return if (action == UpdateApk.Action.INSTALL) file else null
