@@ -21,7 +21,7 @@ import static io.github.aaron_gh.sandfly.screenreader.compositor.CompositorUtils
 import static io.github.aaron_gh.sandfly.screenreader.compositor.SandFlyFeedbackProvider.EMPTY_FEEDBACK;
 import static io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils.WINDOW_TYPE_PICTURE_IN_PICTURE;
 import static io.github.aaron_gh.sandfly.utils.output.SpeechController.QUEUE_MODE_FLUSH_ALL;
-import static io.github.aaron_gh.sandfly.utils.output.SpeechController.QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH;
+import static io.github.aaron_gh.sandfly.utils.output.SpeechController.QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_EXCEPT_BY_SAME_MODE;
 import static io.github.aaron_gh.sandfly.utils.output.SpeechController.QUEUE_MODE_QUEUE;
 
 import android.content.Context;
@@ -529,14 +529,14 @@ public final class EventTypeViewAccessibilityFocusedFeedbackRule {
 
   /**
    * How the focus is spoken. An item the user moved to, by a swipe or by touch, interrupts what is
-   * speaking and is not cut off by anything that speaks after it, until the user moves the focus
-   * again or interrupts; the first item of a screen waits its turn; anything else cuts off what is
-   * speaking.
+   * speaking and is not cut off by anything the app says after it. The next item the user moves to
+   * does interrupt it, so that fast swipes keep up with the user instead of waiting their turn. The
+   * first item of a screen waits its turn; anything else cuts off what is speaking.
    */
   private static int queueMode(
       boolean isInitialFocus, boolean isDeviceScreenNoTouch, boolean isEventNavigateByUser) {
     if (isEventNavigateByUser) {
-      return QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH;
+      return QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_EXCEPT_BY_SAME_MODE;
     }
     return (isInitialFocus
             && !isDeviceScreenNoTouch
