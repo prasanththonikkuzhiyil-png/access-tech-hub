@@ -3709,7 +3709,7 @@
     <bool name="pref_typing_swipes_through_keys_default">false</bool>
     <bool name="pref_keypad_letter_keys_default">true</bool>
     <bool name="pref_enter_sends_messages_default">false</bool>
-    <bool name="pref_double_tap_moves_cursor_default">false</bool>
+    <bool name="pref_double_tap_moves_cursor_default">true</bool>
     <bool name="pref_vibration_default">true</bool>
     <bool name="pref_soundback_default">true</bool>
     <bool name="pref_use_audio_focus_default">true</bool>
