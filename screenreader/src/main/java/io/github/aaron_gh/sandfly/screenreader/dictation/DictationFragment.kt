@@ -50,10 +50,10 @@ import java.util.Locale
 class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
   private lateinit var prefs: SharedPreferences
   private lateinit var models: WhisperModels
-  private lateinit var recognitionPref: Preference
-  private lateinit var aiServicePref: Preference
-  private lateinit var languagesPref: Preference
-  private lateinit var googleDownloadPref: Preference
+  private var recognitionPref: Preference? = null
+  private var aiServicePref: Preference? = null
+  private var languagesPref: Preference? = null
+  private var googleDownloadPref: Preference? = null
   private val modelPrefs = mutableMapOf<Model, Preference>()
   private var whisperProcessorPref: Preference? = null
   private var announcedMilestone = -1
@@ -123,7 +123,7 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
       }.addPreference(row)
       modelPrefs[model] = row
     }
-    customModelPref =
+    val custom =
       AccessibilitySuitePreference(context).apply {
         key = "pref_dictation_whisper_custom"
         isPersistent = false
@@ -133,10 +133,11 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
           true
         }
       }
-    category.addPreference(customModelPref!!)
+    customModelPref = custom
+    category.addPreference(custom)
     // Only phones whose GPU Whisper can use have a choice.
     if (WhisperEngines.gpuAvailable()) {
-      whisperProcessorPref =
+      val processor =
         AccessibilitySuitePreference(context).apply {
           key = "pref_dictation_whisper_processor"
           isPersistent = false
@@ -146,7 +147,8 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
             true
           }
         }
-      category.addPreference(whisperProcessorPref!!)
+      whisperProcessorPref = processor
+      category.addPreference(processor)
     }
   }
 
@@ -280,8 +282,8 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
 
   private fun refresh() {
     val context = requireContext()
-    recognitionPref.summary = recognitionSummary(context)
-    googleDownloadPref.title =
+    recognitionPref?.summary = recognitionSummary(context)
+    googleDownloadPref?.title =
       getString(R.string.dictation_google_download, Locale.getDefault().displayLanguage)
     // Only with a Gemini API key, which Rambler needs.
     findPreference<Preference>(DictationSettings.PREF_RAMBLER_LIVE)?.isVisible =
@@ -292,7 +294,7 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
         DictationSettings.googleInstalled(context)
     findPreference<Preference>(DictationSettings.PREF_PUNCTUATION)?.isVisible = google
     findPreference<Preference>(DictationSettings.PREF_BLOCK_OFFENSIVE)?.isVisible = google
-    googleDownloadPref.isVisible =
+    googleDownloadPref?.isVisible =
       Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
         DictationSettings.googleInstalled(context) &&
         GoogleSpeechLanguages.hasPhoneLanguage() == false
@@ -319,9 +321,9 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
           "${models.customName()}, " +
             Formatter.formatShortFileSize(context, models.customFile().length())
       }
-    aiServicePref.summary = aiServiceSummary(context)
+    aiServicePref?.summary = aiServiceSummary(context)
     val languages = DictationSettings.languages(prefs)
-    languagesPref.summary =
+    languagesPref?.summary =
       if (languages.isEmpty()) getString(R.string.translation_untranslated_none)
       else
         ListFormatter.getInstance()
@@ -540,8 +542,8 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
       ModelFiles.Failure.TIME_LIMIT -> R.string.on_device_ai_error_time_limit
     }
 
-  private fun onClick(key: String, action: () -> Unit): Preference =
-    findPreference<Preference>(key)!!.apply {
+  private fun onClick(key: String, action: () -> Unit): Preference? =
+    findPreference<Preference>(key)?.apply {
       setOnPreferenceClickListener {
         action()
         true

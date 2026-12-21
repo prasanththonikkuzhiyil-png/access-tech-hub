@@ -129,12 +129,4 @@
     <string name="new_features_1_30_sources_heading">Getting a script or a theme</string>
     <!-- Update note about the ways to install a script, a sound theme and items. "Script sources", "Export to file" and "Import from file" are names of screens and actions. [CHAR_LIMIT=NONE] -->
     <string name="new_features_1_30_sources">A script installs from a file, from a link, or from a script source, which is a public repository of scripts. A sound theme installs from a theme file, from a link, or from a theme source. Macros, gesture profiles, keymaps and the gestures of an app move between phones in item files, with Export to file and Import from file.</string>
-    <!-- Heading of the update note about updates on watches. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_28_watch_updates_heading">Updates on watches</string>
-    <!-- Update note about updates on watches. "Updates and installation" is a screen in Settings. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_28_watch_updates">A watch updates itself again. Every release carries the watch build as well as the phone build, so a watch finds new builds and installs them the way it did before.</string>
-    <!-- Heading of the update note about arrow key navigation. [CHAR_LIMIT=60] -->
-    <string name="new_features_1_28_arrow_keys_heading">Arrow key navigation</string>
-    <!-- Update note about the arrow key navigation switch. "Arrow key navigation" is the name of a group on the Keyboard shortcuts screen. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_1_28_arrow_keys">On Keyboard shortcuts, the switch that turns arrow key navigation on and off is named Turn arrow key navigation on or off, instead of repeating the name of the group it is in.</string>
 </resources>

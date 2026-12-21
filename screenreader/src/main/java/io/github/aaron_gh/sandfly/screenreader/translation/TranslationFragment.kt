@@ -72,7 +72,7 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
     onClick("pref_translation_auto_service_choice") { chooseAutoService() }
     onClick("pref_translation_untranslated_choice") { chooseUntranslated() }
     for (key in listOf(TranslationSettings.PREF_AUTO, TranslationSettings.PREF_NOTIFICATIONS)) {
-      findPreference<Preference>(key)!!.setOnPreferenceChangeListener { _, _ ->
+      findPreference<Preference>(key)?.setOnPreferenceChangeListener { _, _ ->
         // After the switch has saved its value.
         view?.post { refresh() }
         true
@@ -114,29 +114,29 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
     if (!isAdded) return
     val service = service()
     val source = TranslationSettings.source(prefs)
-    find("pref_translation_service_choice").summary = serviceSummary(service)
+    find("pref_translation_service_choice")?.summary = serviceSummary(service)
     // Automatic translation never uses the AI service.
-    find(KEY_AI_SERVICE).apply {
+    find(KEY_AI_SERVICE)?.apply {
       isVisible = service == TranslationService.AI
       AiUsePreference.refresh(this, AiUse.TRANSLATION)
     }
-    find("pref_translation_source_choice").summary = source?.let { TranslationLanguages.name(it) } ?: getString(R.string.translation_detect)
-    find("pref_translation_target_choice").summary = targetLabel()
-    find(KEY_SECOND_TARGET).apply {
+    find("pref_translation_source_choice")?.summary = source?.let { TranslationLanguages.name(it) } ?: getString(R.string.translation_detect)
+    find("pref_translation_target_choice")?.summary = targetLabel()
+    find(KEY_SECOND_TARGET)?.apply {
       isVisible = source == null
       summary = TranslationSettings.secondTarget(prefs)?.let { TranslationLanguages.name(it) }
         ?: getString(R.string.translation_second_none)
     }
-    find(KEY_SWAP).isVisible = source != null
-    find(KEY_FIELD_TARGET).summary =
+    find(KEY_SWAP)?.isVisible = source != null
+    find(KEY_FIELD_TARGET)?.summary =
       TranslationSettings.fieldTarget(prefs)?.let { TranslationLanguages.name(it) }
         ?: getString(R.string.translation_field_ask)
 
-    findPreference<Preference>("pref_translation_auto_service_choice")!!.apply {
+    findPreference<Preference>("pref_translation_auto_service_choice")?.apply {
       isEnabled = autoServiceUsed()
       summary = serviceSummary(autoService())
     }
-    findPreference<Preference>("pref_translation_untranslated_choice")!!.apply {
+    findPreference<Preference>("pref_translation_untranslated_choice")?.apply {
       isEnabled = autoServiceUsed()
       val untranslated = TranslationSettings.untranslated(prefs)
       summary =
@@ -588,7 +588,7 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
     }
   }
 
-  private fun find(key: String): Preference = findPreference(key)!!
+  private fun find(key: String): Preference? = findPreference(key)
 
   companion object {
     /** Second language, shown while the source language is detected. */
@@ -604,7 +604,7 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
   }
 
   private fun onClick(key: String, action: () -> Unit) {
-    find(key).setOnPreferenceClickListener {
+    find(key)?.setOnPreferenceClickListener {
       action()
       true
     }
