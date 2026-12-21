@@ -637,7 +637,6 @@
     <string name="pref_selector_per_app_key" translatable="false">pref_selector_per_app</string>
     <string name="pref_touch_activation_key" translatable="false">pref_touch_activation</string>
     <string name="pref_navigation_settings_key" translatable="false">pref_navigation_settings</string>
-    <string name="pref_category_apps_key" translatable="false">pref_category_apps</string>
     <string name="pref_wrap_around_key" translatable="false">pref_wrap_around_key</string>
     <string name="pref_stop_before_wrap_key" translatable="false">pref_stop_before_wrap</string>
     <string name="pref_wrap_around_reading_controls_key" translatable="false">pref_wrap_around_reading_controls</string>

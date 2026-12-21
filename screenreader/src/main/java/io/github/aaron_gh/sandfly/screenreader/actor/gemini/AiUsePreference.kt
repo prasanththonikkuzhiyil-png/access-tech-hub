@@ -47,10 +47,11 @@ object AiUsePreference {
   @JvmStatic
   fun setUp(
     fragment: PreferenceFragmentCompat,
-    preference: Preference,
+    preference: Preference?,
     use: AiUse,
     @StringRes title: Int,
   ) {
+    preference ?: return
     preference.setOnPreferenceClickListener {
       chooseService(fragment, preference, use, title)
       true

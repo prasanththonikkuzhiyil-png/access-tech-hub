@@ -387,7 +387,7 @@ object SettingsSearch {
     val adapter = list.adapter as? PreferenceGroup.PreferencePositionCallback ?: return
     val position = adapter.getPreferenceAdapterPosition(preference)
     if (position < 0) {
-      // The rows of the expanded categories are not in the list yet.
+      // The list has not built the row yet, as on a screen whose rows are added as it opens.
       if (triesLeft > 1) list.post { scrollToAndFocus(list, preference, triesLeft - 1) }
       return
     }

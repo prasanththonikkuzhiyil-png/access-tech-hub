@@ -1755,7 +1755,6 @@
     <!-- Announce reset the keymap -->
     <string name="keycombo_menu_announce_reset_keymap">The keymap has been reset.</string>
     <!-- Announce toggle sound feedback on or off -->
-    <string name="keycombo_menu_global_announce_toggle_sound_feedback" translatable="false">@string/shortcut_toggle_sound_feedback</string>
     <!-- Announce that pressed keyboard shortcut is not supported on the current focused item. -->
     <string name="keycombo_announce_shortcut_not_supported">Shortcut not supported</string>
     <!-- Name of SandFly's own keymap. [CHAR LIMIT=40] -->
@@ -1867,37 +1866,25 @@
     <!-- Keyboard key combination assignment for toggling pass through once mode [CHAR LIMIT=80] -->
     <string name="keycombo_menu_global_toggle_key_combo_pass_through_once">Pass through to system</string>
     <!-- Keyboard key combination assignment for increasing speech rate [CHAR LIMIT=40]-->
-    <string name="keycombo_menu_global_speech_rate_increase" translatable="false">@string/shortcut_speech_rate_increase</string>
     <!-- Keyboard key combination assignment for decreasing speech rate [CHAR LIMIT=40]-->
-    <string name="keycombo_menu_global_speech_rate_decrease" translatable="false">@string/shortcut_speech_rate_decrease</string>
     <!-- Keyboard key combination assignment for increasing speech volume [CHAR LIMIT=40]-->
     <string name="keycombo_menu_global_speech_volume_increase">Increase speech volume</string>
     <!-- Keyboard key combination assignment for decreasing speech volume [CHAR LIMIT=40]-->
     <string name="keycombo_menu_global_speech_volume_decrease">Decrease speech volume</string>
     <!-- Keyboard key combination assignment for increasing speech pitch [CHAR LIMIT=40]-->
-    <string name="keycombo_menu_global_speech_pitch_increase" translatable="false">@string/shortcut_speech_pitch_increase</string>
     <!-- Keyboard key combination assignment for decreasing speech pitch [CHAR LIMIT=40]-->
-    <string name="keycombo_menu_global_speech_pitch_decrease" translatable="false">@string/shortcut_speech_pitch_decrease</string>
     <!-- Keyboard key combination assignment for reset speech settings [CHAR LIMIT=40]-->
-    <string name="keycombo_menu_global_reset_speech_settings" translatable="false">@string/shortcut_reset_speech_settings</string>
     <!-- Keyboard key combination assignment for toggling voice feedback [CHAR LIMIT=80]-->
-    <string name="keycombo_menu_global_toggle_voice_feedback" translatable="false">@string/shortcut_toggle_voice_feedback</string>
     <!-- Keyboard key combination assignment for describe image [CHAR LIMIT=40]-->
     <string name="keycombo_menu_global_describe_image" translatable="false">@string/title_image_caption</string>
     <!-- Keyboard key combination assignment for announcing current time and date [CHAR LIMIT=60]-->
-    <string name="keycombo_menu_global_announce_current_time_and_date" translatable="false">@string/shortcut_announce_current_time_and_date</string>
     <!-- Keyboard key combination assignment for announcing battery state [CHAR LIMIT=80]-->
-    <string name="keycombo_menu_global_announce_battery_state" translatable="false">@string/shortcut_announce_battery_state</string>
     <!-- Keyboard key combination assignment for announcing current title [CHAR LIMIT=80]-->
-    <string name="keycombo_menu_global_announce_current_title" translatable="false">@string/shortcut_announce_current_title</string>
     <!-- Keyboard key combination assignment for announcing phonetic pronunciation [CHAR LIMIT=80]-->
-    <string name="keycombo_menu_global_announce_phonetic_pronunciation" translatable="false">@string/shortcut_announce_phonetic_pronunciation</string>
     <!-- Keyboard key combination assignment for screen overview [CHAR LIMIT=40] -->
     <string name="keycombo_menu_global_screen_overview" translatable="false">@string/title_summarize_view</string>
     <!-- Keyboard key combination assignment for showing the Learn Mode page [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_global_show_learn_mode_page" translatable="false">@string/shortcut_show_learn_mode_page</string>
     <!-- Keyboard key combination assignment for cycling the punctuation verbosity [CHAR LIMIT=40]-->
-    <string name="keycombo_menu_global_cycle_punctuation_verbosity" translatable="false">@string/shortcut_cycle_punctuation_verbosity</string>
     <!-- Keyboard key combination assignment for refocus current node [CHAR LIMIT=40] -->
     <string name="keycombo_menu_global_refocus_current_node">Speak current focus</string>
     <!-- Keyboard key combination assignment for next navigation action [CHAR LIMIT=40] -->
@@ -1936,18 +1923,14 @@
     <!-- Keyboard key combination assignment for copying the last spoken phrase. [CHAR LIMIT=60] -->
     <string name="keycombo_menu_other_copy_last_spoken_phrase">Copy last spoken phrase</string>
     <!-- Keyboard key combination assignment for toggle selection [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_other_toggle_selection" translatable="false">@string/shortcut_toggle_selection</string>
     <!-- Keyboard key combination assignment for opening the TTS settings. [CHAR LIMIT=60] -->
     <string name="keycombo_menu_other_open_tts_settings">Open text-to-speech settings</string>
     <!-- Keyboard key combination assignment for opening TalkBack settings. [CHAR LIMIT=60] -->
     <string name="keycombo_menu_other_open_sandfly_settings">Open Access Tech Screen Reader settings</string>
     <string name="keycombo_menu_other_open_keyboard_shortcuts">Open keyboard shortcuts settings</string>
     <!-- Keyboard key combination assignment for opening the Tutorial page. [CHAR LIMIT=60] -->
-    <string name="keycombo_menu_other_show_tutorial" translatable="false">@string/shortcut_show_tutorial</string>
     <!-- Keyboard key combination assignment for toggle braille contracted mode. [CHAR LIMIT=60] -->
-    <string name="keycombo_menu_other_toggle_braille_contracted_mode" translatable="false">@string/shortcut_toggle_braille_contracted_mode</string>
     <!-- Keyboard key combination assignment for toggle braille on screen overlay. [CHAR LIMIT=60] -->
-    <string name="keycombo_menu_other_toggle_braille_on_screen_overlay" translatable="false">@string/shortcut_toggle_braille_on_screen_overlay</string>
     <!-- Keyboard key combination assignment for reporting an issue. [CHAR LIMIT=60] -->
     <string name="keycombo_menu_other_report_issue" >Send feedback</string>
     <!-- Keyboard key combination assignment for cycling among the available character/word echo levels when typing. [CHAR LIMIT=60] -->
