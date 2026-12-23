@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-  <string name="sandfly_service_intro">Access Tech Screen Reader จะอธิบายและอ่านออกเสียงเพื่อให้คุณใช้อุปกรณ์ได้โดยไม่ต้องมองหน้าจอ Access Tech Screen Reader จะเป็นประโยชน์สำหรับบุคคลที่ประสบปัญหาในการมองเห็นหน้าจอ</string>
-  <string name="sandfly_service_html_description"><![CDATA[<b>วิธีใช้ Access Tech Screen Reader</b><br>• ปัดไปทางขวาหรือซ้ายเพื่อย้ายไปมาระหว่างรายการ<br>• แตะสองครั้งเพื่อเปิดใช้งานรายการ<br>• ใช้ 2 นิ้วลากเพื่อเลื่อน<br><br><b>วิธีปิด Access Tech Screen Reader</b><br>1. ในการตั้งค่า ให้แตะ<b>ใช้ Access Tech Screen Reader</b> เส้นขอบจะปรากฏขึ้น แตะสองครั้ง<br>2. ในข้อความยืนยัน ให้แตะ<b>หยุด</b> เส้นขอบจะปรากฏขึ้น แตะสองครั้ง]]></string>
-</resources>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-  <string name="sandfly_service_intro">Access Tech Screen Reader memberikan respons lisan sehingga Anda dapat menggunakan perangkat tanpa melihat layar. Access Tech Screen Reader dapat berguna bagi orang yang kesulitan melihat layar atau orang yang mengalami gangguan penglihatan.</string>
-  <string name="sandfly_service_html_description"><![CDATA[<b>Cara menggunakan Access Tech Screen Reader</b><br>• Geser ke kanan atau kiri untuk berpindah antar-item<br>• Ketuk dua kali untuk mengaktifkan item<br>• Tarik dengan 2 jari untuk menggulir<br><br><b>Cara menonaktifkan Access Tech Screen Reader</b><br>1. Di Setelan, ketuk <b>Gunakan Access Tech Screen Reader</b>. Anda akan melihat garis batas. Ketuk garis batas dua kali.<br>2. Pada pesan konfirmasi, ketuk <b>Berhenti</b>. Anda akan melihat garis batas. Ketuk garis batas dua kali.]]></string>
-</resources>

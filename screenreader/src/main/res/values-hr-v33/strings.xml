@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-  <string name="sandfly_service_intro">Access Tech Screen Reader pruža govorne povratne informacije kako biste mogli upotrebljavati uređaj bez gledanja u zaslon. Access Tech Screen Reader može biti koristan za osobe koje imaju poteškoća s vidom.</string>
-  <string name="sandfly_service_html_description"><![CDATA[<b>Kako se upotrebljava Access Tech Screen Reader</b><br>• Prijeđite prstom udesno ili ulijevo da biste se pomicali između stavki.<br>• Dvaput dodirnite da biste aktivirali stavku.<br>• Povucite dva prsta da biste se pomicali.<br><br><b>Kako se isključuje Access Tech Screen Reader</b><br>1. U Postavkama dodirnite <b>Koristi Access Tech Screen Reader</b>. Prikazat će se obris. Dodirnite ga dvaput.<br>2. U poruci za potvrdu dodirnite <b>Zaustavi</b>. Prikazat će se obris. Dodirnite ga dvaput.]]></string>
-</resources>

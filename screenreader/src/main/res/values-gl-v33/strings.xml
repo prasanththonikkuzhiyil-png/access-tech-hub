@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-  <string name="sandfly_service_intro">Access Tech Screen Reader ofréceche comentarios de voz para que poidas usar o dispositivo sen mirar a pantalla. Esta función pode ser útil para as persoas que teñen dificultades para ver a pantalla.</string>
-  <string name="sandfly_service_html_description"><![CDATA[<b>Como se utiliza Access Tech Screen Reader?</b><br>• Pasa o dedo cara á dereita ou cara á esquerda para ir dun elemento a outro.<br>• Toca dúas veces un elemento para activalo.<br>• Arrastra dous dedos para desprazarte.<br><br><b>Como se desactiva Access Tech Screen Reader?</b><br>1. En Configuración, toca <b>Utilizar Access Tech Screen Reader</b>. Aparecerá un recadro. Tócao dúas veces.<br>2. Na mensaxe de confirmación, toca <b>Deter</b>. Aparecerá un recadro. Tócao dúas veces.]]></string>
-</resources>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-  <string name="sandfly_service_intro">Access Tech Screen Reader нь аман тайлбар хийх боломжтой бөгөөд ингэснээр та төхөөрөмжөө дэлгэц рүү харалгүйгээр ашиглах боломжтой. Access Tech Screen Reader нь дэлгэцийг харахад хүндрэлтэй хүмүүст хэрэгтэй байж болно.</string>
-  <string name="sandfly_service_html_description"><![CDATA[<b>Access Tech Screen Reader-г хэрхэн ашиглах вэ?</b><br>• Зүйлүүдийн хооронд шилжихийн тулд баруун эсвэл зүүн тийш шударна уу<br>• Зүйлийг идэвхжүүлэхийн тулд хоёр товшино уу<br>• Гүйлгэхийн тулд 2 хуруугаа чирнэ үү<br><br><b>Access Tech Screen Reader-г хэрхэн унтраах вэ?</b><br>1. Тохиргоонд <b>Access Tech Screen Reader-г ашиглахыг</b> товшино уу. Гадна хүрээ харагдана. Үүнийг хоёр товшино уу.<br>2. Баталгаажуулах мессеж дээрх <b>Зогсоох</b> дээр товшино уу. Гадна хүрээ харагдана. Үүнийг хоёр товшино уу.]]></string>
-</resources>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-  <string name="sandfly_service_intro">Funkcija Access Tech Screen Reader posreduje glasovni odziv, da lahko napravo uporabljate, ne da bi gledali na njen zaslon. Funkcija Access Tech Screen Reader je lahko uporabna za osebe s težavami pri razločevanju vsebine zaslona.</string>
-  <string name="sandfly_service_html_description"><![CDATA[<b>Kako uporabljati Access Tech Screen Reader</b><br>• S prstom povlecite v desno ali levo za pomikanje med elementi.<br>• Dvakrat se dotaknite za aktiviranje elementa.<br>• Vlecite z dvema prstoma za pomikanje po vsebini.<br><br><b>Kako izklopiti Access Tech Screen Reader</b><br>1. V nastavitvah se dotaknite <b>Uporabi funkcijo Access Tech Screen Reader</b>. Prikazala se bo obroba. Dvakrat se je dotaknite.<br>2. V potrditvenem sporočilu se dotaknite <b>Ustavi</b>. Prikazala se bo obroba. Dvakrat se je dotaknite.]]></string>
-</resources>
