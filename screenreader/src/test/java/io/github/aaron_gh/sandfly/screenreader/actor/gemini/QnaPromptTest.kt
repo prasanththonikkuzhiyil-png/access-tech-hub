@@ -45,9 +45,12 @@ class QnaPromptTest {
   fun thePromptHasTheInstructionsTheConversationAndTheQuestion() {
     assertEquals(
       context.getString(R.string.image_qna_with_history) +
-        "\nМОДЕЛЬ: Кот на диване.\nПОЛЬЗОВАТЕЛЬ: Какого он цвета?\nМОДЕЛЬ: Рыжий.\n" +
+        "\n" + context.getString(R.string.image_qna_answer_prefix, "Кот на диване.") +
+        "\n" + context.getString(R.string.image_qna_question_prefix, "Какого он цвета?") +
+        "\n" + context.getString(R.string.image_qna_answer_prefix, "Рыжий.") + "\n" +
         context.getString(R.string.image_qna_with_history_postfix) +
-        "\nПОЛЬЗОВАТЕЛЬ: Он спит?\nМОДЕЛЬ: ",
+        "\n" + context.getString(R.string.image_qna_question_prefix, "Он спит?") +
+        "\n" + context.getString(R.string.image_qna_answer_prefix, ""),
       QnaPrompt.build(context, GeminiActor.Action.IMAGE_QNA, "Он спит?", history),
     )
   }

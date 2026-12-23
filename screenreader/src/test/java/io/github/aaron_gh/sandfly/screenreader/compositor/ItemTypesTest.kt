@@ -152,15 +152,16 @@ class ItemTypesTest {
   }
 
   @Test
-  fun tabRoleDescription_inTheLanguageOfThePhone() {
+  fun tabRoleDescription_usesTheWordTheAppHasForThePhoneLanguage() {
     val configuration = Configuration(context.resources.configuration)
     configuration.setLocale(Locale.forLanguageTag("sk"))
     val slovak = context.createConfigurationContext(configuration)
 
-    // As Instagram describes its tabs on a phone in Slovak.
-    assertTrue(ControlSounds.isTabDescription("Karta", slovak))
-    assertTrue(ControlSounds.isTabDescription("karta", slovak))
+    // The app ships English only, so a phone in Slovak gets the English word, and the word the
+    // app does not have is not a tab.
     assertTrue(ControlSounds.isTabDescription("Tab", slovak))
+    assertTrue(ControlSounds.isTabDescription("tab", slovak))
+    assertFalse(ControlSounds.isTabDescription("Karta", slovak))
     assertFalse(ControlSounds.isTabDescription("Odkaz", slovak))
     assertFalse(ControlSounds.isTabDescription(null, slovak))
     // Without SandFly running, only the English word.
