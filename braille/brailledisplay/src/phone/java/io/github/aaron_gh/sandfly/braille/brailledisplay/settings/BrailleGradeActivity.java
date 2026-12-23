@@ -21,11 +21,11 @@ import static io.github.aaron_gh.sandfly.braille.common.BrailleUserPreferences.B
 import android.content.SharedPreferences;
 import android.content.SharedPreferences.OnSharedPreferenceChangeListener;
 import android.os.Bundle;
-import androidx.preference.CheckBoxPreference;
 import androidx.preference.Preference;
-import androidx.preference.Preference.OnPreferenceClickListener;
+import androidx.preference.Preference.OnPreferenceChangeListener;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceFragmentCompat;
+import androidx.preference.SwitchPreference;
 import io.github.aaron_gh.sandfly.braille.brailledisplay.R;
 import io.github.aaron_gh.sandfly.braille.common.BrailleUserPreferences;
 import io.github.aaron_gh.sandfly.utils.PreferenceSettingsUtils;
@@ -41,8 +41,8 @@ public class BrailleGradeActivity extends PreferencesActivity {
 
   /** Fragment of BrailleGradeActivity. */
   public static final class BrailleGradeFragment extends PreferenceFragmentCompat {
-    private CheckBoxPreference contractedPref;
-    private CheckBoxPreference uncontractedPref;
+    /** On for contracted braille, off for uncontracted: the whole of the setting. */
+    private SwitchPreference contractedPref;
     private PreferenceCategory tipsPref;
 
     @Override
@@ -52,29 +52,24 @@ public class BrailleGradeActivity extends PreferencesActivity {
           .registerOnSharedPreferenceChangeListener(onSharedPreferenceChangeListener);
       PreferenceSettingsUtils.addPreferencesFromResource(this, R.xml.braille_grade);
       contractedPref = findPreference(getString(R.string.pref_key_braille_grade_contracted));
-      contractedPref.setOnPreferenceClickListener(
-          new OnPreferenceClickListener() {
-            @Override
-            public boolean onPreferenceClick(Preference preference) {
-              BrailleUserPreferences.writeContractedMode(
-                  getContext(), ((CheckBoxPreference) preference).isChecked());
-              return true;
-            }
-          });
-      uncontractedPref = findPreference(getString(R.string.pref_key_braille_grade_uncontracted));
-      uncontractedPref.setOnPreferenceClickListener(
-          new OnPreferenceClickListener() {
-            @Override
-            public boolean onPreferenceClick(Preference preference) {
-              BrailleUserPreferences.writeContractedMode(
-                  getContext(), !((CheckBoxPreference) preference).isChecked());
-              return true;
-            }
-          });
+      if (contractedPref != null) {
+        contractedPref.setOnPreferenceChangeListener(
+            new OnPreferenceChangeListener() {
+              @Override
+              public boolean onPreferenceChange(Preference preference, Object newValue) {
+                // The switch shows the setting rather than holding a copy of it, so the one
+                // stored value stays the only one.
+                BrailleUserPreferences.writeContractedMode(getContext(), (Boolean) newValue);
+                return true;
+              }
+            });
+      }
       tipsPref = findPreference(getString(R.string.pref_key_braille_grade_tips));
-      Preference preference = new Preference(getContext());
-      preference.setSummary(R.string.bd_braille_grade_tips);
-      tipsPref.addPreference(preference);
+      if (tipsPref != null) {
+        Preference preference = new Preference(getContext());
+        preference.setSummary(R.string.bd_braille_grade_tips);
+        tipsPref.addPreference(preference);
+      }
 
       onModelChanged();
     }
@@ -87,9 +82,9 @@ public class BrailleGradeActivity extends PreferencesActivity {
     }
 
     private void onModelChanged() {
-      boolean contractedMode = BrailleUserPreferences.readContractedMode(getContext());
-      contractedPref.setChecked(contractedMode);
-      uncontractedPref.setChecked(!contractedMode);
+      if (contractedPref != null) {
+        contractedPref.setChecked(BrailleUserPreferences.readContractedMode(getContext()));
+      }
     }
 
     private final OnSharedPreferenceChangeListener onSharedPreferenceChangeListener =

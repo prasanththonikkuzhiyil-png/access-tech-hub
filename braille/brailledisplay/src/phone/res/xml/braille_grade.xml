@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto" >
-  <CheckBoxPreference
+  <SwitchPreference
       android:key="@string/pref_key_braille_grade_contracted"
+      android:persistent="false"
       android:title="@string/bd_preference_braille_contracted" />
-  <CheckBoxPreference
-      android:key="@string/pref_key_braille_grade_uncontracted"
-      android:title="@string/bd_preference_braille_uncontracted" />
   <io.github.aaron_gh.sandfly.utils.preference.AccessibilitySuitePreferenceCategory
       android:key="@string/pref_key_braille_grade_tips"
       app:icon="@drawable/gs_info_vd_theme_24"/>
