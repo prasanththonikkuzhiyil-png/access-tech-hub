@@ -44,6 +44,12 @@
     <string name="sandfly_service_summary">Use a screen reader to hear items spoken aloud</string>
 
     <!--
+      Source: The intro of TalkBack, shown on Android 13 and later in the accessibility settings.
+      Description: This is presented to the user before the service is turned on. [CHAR_LIMIT=NONE]
+    -->
+    <string name="sandfly_service_intro">Access Tech Screen Reader provides spoken feedback so that you can use your device without looking at the screen. Access Tech Screen Reader can be helpful for people who have difficulty seeing the screen.</string>
+
+    <!--
       Source: Title for the activity that manages TalkBack settings.
       Description: This is presented to the user when managing TalkBack settings. [CHAR_LIMIT=NONE]
     -->
