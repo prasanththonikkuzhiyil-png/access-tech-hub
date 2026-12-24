@@ -87,6 +87,11 @@ object UpdateChecker {
   @VisibleForTesting const val PHONE_APK_NAME = "AccessTechScreenReader.apk"
   /** The watch build, so that a watch never installs the phone app. */
   @VisibleForTesting const val WATCH_APK_NAME = "AccessTechScreenReader-wear.apk"
+  /**
+   * The name the watch build had before. A release that does not carry the new name still carries
+   * this one, and a watch takes it rather than be left on an old build.
+   */
+  @VisibleForTesting const val LEGACY_WATCH_APK_NAME = "sandfly-wear.apk"
   /** Our phone and watch builds, for the move from Backtalk Aaron. */
   @VisibleForTesting const val MOVE_PHONE_APK_NAME = PHONE_APK_NAME
   @VisibleForTesting const val MOVE_WATCH_APK_NAME = WATCH_APK_NAME
@@ -145,9 +150,9 @@ object UpdateChecker {
     currentHash: String,
     apkName: String = PHONE_APK_NAME,
   ): UpdateInfo? =
-    releases.mapNotNull { parseRelease(it, currentBuild, currentHash, apkName) }.maxByOrNull {
-      it.build
-    }
+    releases
+      .mapNotNull { parseRelease(it, currentBuild, currentHash, apkName, otherApkName(apkName)) }
+      .maxByOrNull { it.build }
 
   /**
    * Returns our latest release, whatever its build number, since our app is always the way
@@ -212,6 +217,10 @@ object UpdateChecker {
   private fun apkName(): String =
     if (FormFactorUtils.isAndroidWear()) WATCH_APK_NAME else PHONE_APK_NAME
 
+  /** The other name a release may carry the same build under, or null when there is none. */
+  private fun otherApkName(apkName: String): String? =
+    if (apkName == WATCH_APK_NAME) LEGACY_WATCH_APK_NAME else null
+
   private fun moveApkName(): String =
     if (FormFactorUtils.isAndroidWear()) MOVE_WATCH_APK_NAME else MOVE_PHONE_APK_NAME
 
@@ -221,6 +230,7 @@ object UpdateChecker {
     currentBuild: Int,
     currentHash: String,
     apkName: String = PHONE_APK_NAME,
+    fallbackApkName: String? = null,
   ): UpdateInfo? {
     val release = JSONObject(json)
     val lines = release.optString("body").lines().map { it.trim() }
@@ -232,11 +242,11 @@ object UpdateChecker {
     }
 
     val assets = release.getJSONArray("assets")
+    val assetsByName = (0 until assets.length()).map { assets.getJSONObject(it) }
     val asset =
-      (0 until assets.length())
-        .map { assets.getJSONObject(it) }
-        .firstOrNull { it.optString("name") == apkName }
-        ?: throw ApkMissingException("The release has no $apkName")
+      listOfNotNull(apkName, fallbackApkName).firstNotNullOfOrNull { name ->
+        assetsByName.firstOrNull { it.optString("name") == name }
+      } ?: throw ApkMissingException("The release has no $apkName")
     val downloadUrl = asset.getString("browser_download_url")
     val apiDownloadUrl = asset.optString("url").takeIf { it.isNotEmpty() }
     val size = asset.optLong("size", -1L).takeIf { it > 0 } ?: -1L

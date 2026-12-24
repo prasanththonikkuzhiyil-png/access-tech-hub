@@ -158,6 +158,32 @@ class UpdateCheckerTest {
     )
   }
 
+  @Test
+  fun aWatchTakesTheOldNameWhenTheReleaseCarriesOnlyThat() {
+    val json = release(11, apk = UpdateChecker.LEGACY_WATCH_APK_NAME)
+    assertEquals(
+      "https://example.com/${UpdateChecker.LEGACY_WATCH_APK_NAME}",
+      UpdateChecker.newest(listOf(json), 10, "", UpdateChecker.WATCH_APK_NAME)!!.downloadUrl,
+    )
+  }
+
+  @Test
+  fun aWatchPrefersTheNewNameWhenTheReleaseCarriesBoth() {
+    val release = JSONObject(release(11, apk = UpdateChecker.LEGACY_WATCH_APK_NAME))
+    release
+      .getJSONArray("assets")
+      .put(
+        JSONObject()
+          .put("name", UpdateChecker.WATCH_APK_NAME)
+          .put("browser_download_url", "https://example.com/${UpdateChecker.WATCH_APK_NAME}")
+      )
+    assertEquals(
+      "https://example.com/${UpdateChecker.WATCH_APK_NAME}",
+      UpdateChecker.newest(listOf(release.toString()), 10, "", UpdateChecker.WATCH_APK_NAME)!!
+        .downloadUrl,
+    )
+  }
+
   @Test(expected = JSONException::class)
   fun aWatchNeverTakesThePhoneBuild() {
     UpdateChecker.parseRelease(release(11), 10, "", UpdateChecker.WATCH_APK_NAME)
