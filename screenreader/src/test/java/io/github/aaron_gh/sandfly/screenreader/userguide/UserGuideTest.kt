@@ -46,7 +46,9 @@ class UserGuideTest {
     assertTrue(html.contains("<h3 id=\"appendix-gestures-sandfly\">A.1 "))
     assertTrue(html.contains("<h3 id=\"appendix-gestures-voiceover\">A.2 "))
     assertTrue(html.contains("<h3 id=\"appendix-keyboard-shortcuts-sandfly\">B.1 "))
-    assertTrue(html.contains("<h3 id=\"api-scripting-the-manifest\"") || html.contains("id=\"scripting-the-manifest\""))
+    // The developer API is in docs/developer/api.md, not in the guide.
+    assertFalse(html.contains("id=\"api-scripting\""))
+    assertFalse(html.contains("id=\"api-item-files\""))
     // Gestures and shortcuts are listed with their commands.
     assertTrue(Regex("<td>[^<]+</td><td>[^<]+</td>").findAll(html).count() > 200)
   }
