@@ -64,7 +64,7 @@ class UserGuideTest {
     assertTrue(html.contains("href=\"?section=contents\""))
   }
 
-  /** Only the English chapters and the appendix are packaged. */
+  /** Only the English chapters are packaged: the developer API is a repository document. */
   @Test
   fun packagesOnlyTheEnglishGuide() {
     val context = RuntimeEnvironment.getApplication() as Context
@@ -72,7 +72,7 @@ class UserGuideTest {
     val listed = context.assets.list("user-guide")!!
     assertEquals(
       "assets=${listed.toList()}",
-      setOf("api", "en"),
+      setOf("en"),
       listed.map { it.substringBefore('/') }.toSet(),
     )
   }

@@ -34,7 +34,7 @@ The Access Tech Screen Reader User Guide opens from **Help & feedback** > **User
 - Blocks of code start and end with a line of three backticks.
 - A paragraph that starts with `Note: ` is shown as a note.
 - `<!-- generate: name -->` on a line of its own inserts a list that Access Tech Screen Reader makes from its own defaults, in the language of the guide: `gestures` or `keyboard-shortcuts`.
-- `<!-- include: file.md -->` on a line of its own inserts a document from `docs/`, such as `scripting.md`. Its title is left out and its headings move one level down. Links inside it to its own headings and to the other included documents keep working. Documents that can be included are listed in the `userGuideAssets` task in `screenreader/build.gradle`.
+- `<!-- include: file.md -->` on a line of its own inserts a document from `docs/`. Its title is left out and its headings move one level down. The guide includes no documents at present: the interfaces for other apps and for script writers are in [docs/developer/api.md](../developer/api.md), which is not part of the guide.
 - Other HTML is shown as text.
 
 ## Style

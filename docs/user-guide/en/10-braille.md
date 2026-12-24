@@ -164,7 +164,7 @@ To change to the next language while you type, hold dots 4, 5 and 6 and swipe do
 3. Enter the **Dots** of each cell, with cells separated by hyphens, such as `2356` or `456-2356`.
 4. Choose the **Braille table**.
 
-Entering a character again for the same table replaces the earlier entry. Rules of the table that cover more cells, such as contractions, and rules for characters within numbers, can still take precedence. **Export to file** and **Import from file** save and read the list as an item file; see [](#api-item-files).
+Entering a character again for the same table replaces the earlier entry. Rules of the table that cover more cells, such as contractions, and rules for characters within numbers, can still take precedence. **Export to file** and **Import from file** save and read the list as an item file; see [the item file format](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files).
 
 #### Search emoji {#braille-keyboard-emoji}
 
@@ -372,7 +372,7 @@ Access Tech Screen Reader uses a display from an app only after you allow it. Wh
 
 A display connected through Bluetooth or USB comes first. Access Tech Screen Reader uses a display from an app only while no other display is connected.
 
-For developers, the API is described in [](#api-braille-display).
+For developers, the API is described in [the braille display API](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-braille-display).
 
 #### Apps that use the braille display {#braille-display-for-apps}
 

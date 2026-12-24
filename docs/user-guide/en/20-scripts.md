@@ -6,7 +6,7 @@ A custom label is a name that you give to an item that has no name, or a wrong o
 
 Scripts run on phones and tablets only. On watches and TVs, Access Tech Screen Reader says "Scripts are not available on this device".
 
-To write scripts in Lua, see [](#api-scripting).
+To write scripts in Lua, see [the scripting API](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-scripting).
 
 ### Scripts {#scripts-overview}
 
@@ -109,7 +109,7 @@ If the code can't be installed, **Script not saved** shows the reason, and the c
 
 With **Update scripts automatically** on, a newer version from the source of the script replaces code changed with **Edit code**. See [](#scripts-updates).
 
-To write scripts, see [](#api-scripting).
+To write scripts, see [the scripting API](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-scripting).
 
 #### Script permissions {#scripts-permissions}
 

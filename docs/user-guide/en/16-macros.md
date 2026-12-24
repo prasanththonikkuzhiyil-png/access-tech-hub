@@ -22,7 +22,7 @@ The **Macros** screen has:
 - **Add macro**: makes a macro for all apps.
 - **Add folder**: makes a folder for macros and opens it. See [](#macros-folders).
 - **Add app**: chooses an app and opens the list of its macros, where **Add macro** makes a macro that runs only in that app.
-- **Import from file** and **Export to file**: read macros from a file, or save all macros to one. On the list of an app, **Export to file** saves the macros of that app. See [](#api-item-files).
+- **Import from file** and **Export to file**: read macros from a file, or save all macros to one. On the list of an app, **Export to file** saves the macros of that app. See [the item file format](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files).
 - **Folders**: the folders of the macros for all apps, with the number of macros in each.
 - **All apps**: the macros for all apps that aren't in a folder.
 - **Apps**: each app that has macros, with the number of its macros. Choose an app to open its list.
@@ -40,7 +40,7 @@ To put a macro in a folder, choose **Folder** on the screen of the macro, then t
 The screen of a folder has:
 
 - **Add macro**: makes a macro in the folder.
-- **Export to file**: saves the macros in the folder. See [](#api-item-files).
+- **Export to file**: saves the macros in the folder. See [the item file format](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files).
 - **Rename**: renames the folder. Renaming it to the name of another folder of the list moves its macros into that folder.
 - **Delete folder**: deletes the folder, after you confirm. Its macros aren't deleted; they move out of the folder.
 - The macros in the folder.

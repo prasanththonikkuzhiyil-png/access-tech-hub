@@ -30,6 +30,10 @@ Do not report a security vulnerability in a public issue. Use **Help & feedback*
 
 ## Security and privacy
 
+The interfaces the app offers to other apps and to script writers, the scripting API, the speech
+API, the braille display API, direct touch, keyboard input and the item file format, are in
+[docs/developer/api.md](docs/developer/api.md).
+
 Access Tech Screen Reader is an accessibility service. It reads every screen, acts in every app, and holds permissions for calls, contacts, the microphone, the camera, location and secure settings. With Shizuku or root it gets adb permissions. A change must not give any of this to another app, a script, a file or a server without the user's choice.
 
 ### Other apps

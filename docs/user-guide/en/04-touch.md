@@ -127,7 +127,7 @@ A keyboard that speaks by itself, such as a braille keyboard app, needs touches 
 
 #### Apps that choose where they get direct touch {#touch-direct-touch-areas}
 
-An app can declare that it needs direct touch. Access Tech Screen Reader turns on such an app the first time it comes to the front; you can turn it off in the **Apps** list. An app can also take direct touch only on parts of its screen, such as a game board, while explore by touch works on the rest, and can stop direct touch for itself. These apps work only while they are turned on in the **Apps** list. For developers, the interface is described in [](#api-direct-touch).
+An app can declare that it needs direct touch. Access Tech Screen Reader turns on such an app the first time it comes to the front; you can turn it off in the **Apps** list. An app can also take direct touch only on parts of its screen, such as a game board, while explore by touch works on the rest, and can stop direct touch for itself. These apps work only while they are turned on in the **Apps** list. For developers, the interface is described in [the direct touch API](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-direct-touch).
 
 ### Screen grid {#touch-screen-grid}
 

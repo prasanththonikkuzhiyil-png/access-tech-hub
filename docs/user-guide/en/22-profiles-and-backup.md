@@ -171,4 +171,4 @@ After an import, Access Tech Screen Reader lists what it left out, such as unkno
 
 **System backup and updates** > **Backup and restore** > **Export file format reference** saves a document, `access-tech-file-format.md`, that describes item files, followed by the gestures, commands and settings of this phone, with the value each setting has now. To have an AI chat write items for you, give it this file with a description of the items, save the reply as a file, and import it with **Import from file**.
 
-The format is described in [](#api-item-files).
+The format is described in [the item file format](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files).

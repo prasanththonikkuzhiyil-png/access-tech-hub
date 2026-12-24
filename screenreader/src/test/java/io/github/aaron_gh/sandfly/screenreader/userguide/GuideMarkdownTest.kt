@@ -308,9 +308,8 @@ class GuideMarkdownTest {
         GuideMarkdown.Chapter(it.name, it.readText(), "en")
       }
     assertTrue(chapters.isNotEmpty())
-    val included =
-      listOf("scripting.md", "speech-api.md", "braille-display-api.md", "direct-touch-api.md", "keyboard-input-api.md", "reference/item-files.md")
-        .associate { it.substringAfterLast('/') to File(root, it).readText() }
+    // The guide includes no documents of the repository: the interfaces live in docs/developer.
+    val included = emptyMap<String, String>()
     // Generated lists come from the device; any text stands in for them.
     val sources =
       Files(included, mapOf("gestures" to "Gestures.", "keyboard-shortcuts" to "Shortcuts."))

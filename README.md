@@ -170,13 +170,13 @@ The user guide is in English only, and shows in English in every language. Its l
 ## For developers
 
 - [Contributing](CONTRIBUTING.md): what Access Tech Screen Reader accepts, and what a pull request must include.
-- [Writing Access Tech Screen Reader scripts](docs/scripting.md): the Lua script API, with examples in [docs/scripting/examples](docs/scripting/examples).
-- [Speaking through Access Tech Screen Reader from another app](docs/speech-api.md): other apps can speak with the Access Tech Screen Reader voice, once the user allows each app.
-- [Providing a braille display from another app](docs/braille-display-api.md): an app, such as a notetaker app, can give Access Tech Screen Reader a braille display that Access Tech Screen Reader can't reach on its own.
-- [Choosing where your app gets direct touch](docs/direct-touch-api.md): games can take direct touch on the whole screen or only in some areas.
-- [Taking keys from Access Tech Screen Reader](docs/keyboard-input-api.md): apps can take every key or some keys, while they are in front or also while they aren't.
+- [Writing Access Tech Screen Reader scripts](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-scripting): the Lua script API, with examples in [docs/scripting/examples](docs/scripting/examples).
+- [Speaking through Access Tech Screen Reader from another app](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-speech): other apps can speak with the Access Tech Screen Reader voice, once the user allows each app.
+- [Providing a braille display from another app](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-braille-display): an app, such as a notetaker app, can give Access Tech Screen Reader a braille display that Access Tech Screen Reader can't reach on its own.
+- [Choosing where your app gets direct touch](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-direct-touch): games can take direct touch on the whole screen or only in some areas.
+- [Taking keys from Access Tech Screen Reader](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-keyboard-input): apps can take every key or some keys, while they are in front or also while they aren't.
 - [Using the braille display from another app](docs/braille-display-access-api.md): an app can drive the connected braille display with a BRLTTY of its own, and gets the display's own keys.
-- [Access Tech Screen Reader item files](docs/reference/item-files.md): the file format of exported macros, gesture profiles, keymaps, settings profiles and dictionaries, for writing them by hand or with an AI chat.
+- [Access Tech Screen Reader item files](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files): the file format of exported macros, gesture profiles, keymaps, settings profiles and dictionaries, for writing them by hand or with an AI chat.
 
 ## Move from Backtalk Aaron
 

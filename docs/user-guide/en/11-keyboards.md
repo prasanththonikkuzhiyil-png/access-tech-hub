@@ -79,7 +79,7 @@ While a keymap that you made is in use, **Keyboard shortcuts** also has:
 - **Export to file**: saves the keymap in use, with its shortcuts and Access Tech Screen Reader key, to a file that you choose.
 - **Import from file**: adds a keymap from a file.
 
-These aren't available on watches. For the file format, see [](#api-item-files).
+These aren't available on watches. For the file format, see [the item file format](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files).
 
 #### Reset a keymap {#keyboards-reset-keymap}
 
@@ -376,7 +376,7 @@ Access Tech Screen Reader says "Keyboard input to" and the name of the app when 
 - **Turn Access Tech Screen Reader keyboard input on or off** stays with Access Tech Screen Reader. Pressed while an app takes every key, it takes the keys back until the app asks again or comes to the front again. Pressed again, it gives them back to the app.
 - **Keyboard shortcuts** > **Keyboard input to apps** lists the apps that ask for keys. Uncheck an app to keep keys from it.
 
-For the API, see [](#api-keyboard-input).
+For the API, see [the keyboard input API](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-keyboard-input).
 
 ### Hold a touch {#keyboards-touch-hold}
 

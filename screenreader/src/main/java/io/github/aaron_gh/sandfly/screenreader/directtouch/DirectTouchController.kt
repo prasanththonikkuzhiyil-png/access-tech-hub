@@ -80,7 +80,7 @@ import io.github.aaron_gh.sandfly.utils.output.ThemeVibrations
  * method window alone, the region its service sets stays.
  *
  * An app can also choose where it gets direct touch: in its manifest, by activity and by a state
- * it sets, and while it runs through [DirectTouchService]. See docs/direct-touch-api.md. Areas that
+ * it sets, and while it runs through [DirectTouchService]. See docs/developer/api.md. Areas that
  * follow views are looked up again when the app's content changes.
  *
  * Everything else comes from Backtalk's own window, screen and display monitors, so there is no

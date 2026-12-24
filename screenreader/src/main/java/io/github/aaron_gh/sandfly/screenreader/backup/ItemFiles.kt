@@ -56,7 +56,7 @@ import org.xmlpull.v1.XmlPullParser
 /**
  * Files of SandFly items, such as macros and gesture profiles, to share or to write by hand: a JSON
  * object with "format": "sandfly-items" and a list for each kind of item. The format is described
- * in docs/reference/item-files.md, which the file reference starts with.
+ * in docs/developer/api.md, which the file reference starts with.
  *
  * Importing adds the items, or replaces those with the same name, and leaves the others. Commands,
  * gestures, keys and settings that SandFly doesn't have are left out and listed.

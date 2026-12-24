@@ -415,7 +415,7 @@ class ManifestParser(private val strict: Boolean) {
       val gestures = command.stringList("gesture").distinct()
       gestures
         .firstOrNull { !ScriptInput.isGesture(it) }
-        ?.let { manifestError("Unknown gesture $it. docs/scripting.md lists the gestures.") }
+        ?.let { manifestError("Unknown gesture $it. docs/developer/api.md lists the gestures.") }
       ScriptCommand(
           id = id,
           title = command.requiredString("title"),

@@ -321,7 +321,7 @@ Each gesture on the screen of the app shows its command in the app. Activate it 
 
 The **Gestures for this app** command opens the screen of the app in front, so you can add a gesture while you use the app.
 
-**Export to file** and **Import from file** save the gestures of apps to a file and read them back; see [](#api-item-files). A gesture profile comes before gestures in apps; see [](#gestures-profiles).
+**Export to file** and **Import from file** save the gestures of apps to a file and read them back; see [the item file format](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files). A gesture profile comes before gestures in apps; see [](#gestures-profiles).
 
 ### Gesture profiles {#gestures-profiles}
 

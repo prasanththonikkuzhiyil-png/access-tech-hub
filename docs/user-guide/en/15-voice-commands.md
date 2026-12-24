@@ -129,7 +129,7 @@ A custom voice command is a phrase that runs a command. Custom voice commands co
 
 Choose a custom voice command for **Change phrase**, **Change command** and **Delete**. Two custom voice commands can't have the same phrase.
 
-**Export to file** saves the custom voice commands to a file, and **Import from file** adds them from one. See [](#api-item-files).
+**Export to file** saves the custom voice commands to a file, and **Import from file** adds them from one. See [the item file format](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files).
 
 A custom voice command can run any command, including a macro or a custom menu. To run several steps from one phrase, make a macro and give the macro a phrase. See [](#macros).
 

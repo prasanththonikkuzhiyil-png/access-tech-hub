@@ -780,7 +780,7 @@ With **After the letter, no delay** and **Instead of the letter**, SandFly speak
 
 **Speech** > **Pronunciation** > **Symbol dictionary** replaces symbols and sequences of symbols, in speech and on a braille display, such as a period replaced by a space. An entry matches its exact text anywhere, including directly after a word, and applies after the speech dictionary. An empty replacement removes the symbol. A symbol read alone, such as during navigation by character, is still spoken by its name. Up to 500 entries.
 
-Both dictionaries have **Import from file** and **Export to file**. See the [item file reference](docs/reference/item-files.md).
+Both dictionaries have **Import from file** and **Export to file**. See the [item file reference](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files).
 
 **Speech** > **Pronunciation** > **Use speech dictionary**, on by default, turns the entries of the speech dictionary off without removing them. The **Turn speech dictionary on or off** command, in the **Speech** category, turns it on or off and announces "Speech dictionary on" or "Speech dictionary off". The symbol dictionary still applies while it is off.
 
@@ -1375,7 +1375,7 @@ These commands, in the **Activation** category, leave keys to the app:
 - **Pass keys without the SandFly key to this app**: the app shown receives every key pressed without the SandFly key, such as the arrow keys and the browse mode letters, until you run the command again in that app. SandFly keeps the choice for each app.
 - **Turn SandFly keyboard input on or off**: every key goes to Android, shortcuts with the SandFly key too, until you press the shortcut of this command again. Keyboard input is on again when SandFly restarts.
 
-Apps can also take keys from SandFly, every key or only some, while they are in front or also while another app is, such as a remote desktop app that sends keys to a computer. They declare the keys in their manifest for each activity and for states that they set, or ask for them while they run. SandFly leaves those keys to Android untouched and says "Keyboard input to" and the app when an app takes every key. **Keyboard shortcuts** > **Keyboard input to apps** lists the apps, and the keys of **Turn SandFly keyboard input on or off** take the keys back. [Taking keys from SandFly](docs/keyboard-input-api.md) describes the API.
+Apps can also take keys from SandFly, every key or only some, while they are in front or also while another app is, such as a remote desktop app that sends keys to a computer. They declare the keys in their manifest for each activity and for states that they set, or ask for them while they run. SandFly leaves those keys to Android untouched and says "Keyboard input to" and the app when an app takes every key. **Keyboard shortcuts** > **Keyboard input to apps** lists the apps, and the keys of **Turn SandFly keyboard input on or off** take the keys back. [Taking keys from SandFly](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-keyboard-input) describes the API.
 
 ### Keyboard practice
 
@@ -1457,7 +1457,7 @@ The braille languages include Mongolian, uncontracted and contracted, from the l
 
 ### Custom braille characters
 
-**Custom braille characters** lists characters or text typed with braille cells of your choice, each for one braille table. Choose **Add character** and enter the character or text, the dots of each cell with cells separated by hyphens, such as `2356` or `456-2356`, and the braille table. An entry takes precedence over the rules of the table on the braille keyboard and on a braille display, both for typing and for the braille shown. Entering a character again for the same table replaces the earlier entry. Rules of the table that cover more cells, such as contractions, and rules for characters within numbers, can still take precedence. **Export to file** and **Import from file** save and read the list as an [item file](docs/reference/item-files.md).
+**Custom braille characters** lists characters or text typed with braille cells of your choice, each for one braille table. Choose **Add character** and enter the character or text, the dots of each cell with cells separated by hyphens, such as `2356` or `456-2356`, and the braille table. An entry takes precedence over the rules of the table on the braille keyboard and on a braille display, both for typing and for the braille shown. Entering a character again for the same table replaces the earlier entry. Rules of the table that cover more cells, such as contractions, and rules for characters within numbers, can still take precedence. **Export to file** and **Import from file** save and read the list as an [item file](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files).
 
 ### Typing sounds
 
@@ -1567,7 +1567,7 @@ On Android 15 and later, TalkBack connects to braille displays that use the HID 
 
 Apps can give SandFly a braille display that SandFly can't connect to on its own, such as the built-in keys and cells of a braille notetaker. SandFly uses it as a display connected through Bluetooth or USB: its keys navigate and type with the same commands, and its cells show what SandFly shows. A display with keys and no cells works too.
 
-SandFly uses a display from an app only after you allow it, after a warning that the app will be able to read the screen and control the device. SandFly shows the dialog when it finds such an app, and **Braille** > **Braille display** > **Displays from other apps** lists these apps, to allow or stop allowing each one. A notification shows which app is in use. A display connected through Bluetooth or USB comes first, and one from an app waits while it's connected. [Providing a braille display from another app](docs/braille-display-api.md) describes the API for app developers.
+SandFly uses a display from an app only after you allow it, after a warning that the app will be able to read the screen and control the device. SandFly shows the dialog when it finds such an app, and **Braille** > **Braille display** > **Displays from other apps** lists these apps, to allow or stop allowing each one. A notification shows which app is in use. A display connected through Bluetooth or USB comes first, and one from an app waits while it's connected. [Providing a braille display from another app](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-braille-display) describes the API for app developers.
 
 ### Braille dictionary
 
@@ -1765,7 +1765,7 @@ If you develop a game, add this `<meta-data>` element inside your `<application>
     android:value="true" />
 ```
 
-A game can also take direct touch only on parts of the screen, such as its board, while explore by touch works on the rest. It can declare the areas in its manifest for each activity and for states that it sets, request areas or the whole screen while it runs, and stop direct touch for itself. [Choosing where your app gets direct touch](docs/direct-touch-api.md) describes the API.
+A game can also take direct touch only on parts of the screen, such as its board, while explore by touch works on the rest. It can declare the areas in its manifest for each activity and for states that it sets, request areas or the whole screen while it runs, and stop direct touch for itself. [Choosing where your app gets direct touch](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-direct-touch) describes the API.
 
 ## Image and screen descriptions
 
@@ -1869,7 +1869,7 @@ The sounds and vibrations of an utterance play at once; its words follow when th
 
 ## Scripts and other apps
 
-For scripts, see the user guide chapter [Scripts and custom labels](docs/user-guide/en/20-scripts.md) and [Writing SandFly scripts](docs/scripting.md).
+For scripts, see the user guide chapter [Scripts and custom labels](docs/user-guide/en/20-scripts.md) and [Writing SandFly scripts](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-scripting).
 
 ### Lua scripts and plugins
 
@@ -1900,7 +1900,7 @@ Once a day, SandFly checks installed scripts for a newer version in the source t
 
 Apps can send text to SandFly to speak in your SandFly voice and settings, for example a game, an automation app such as Tasker, or a remote-access tool. To allow this, turn on **Speech** > **Other apps** > **Let other apps speak**. It's off by default.
 
-The first time an app tries to speak, SandFly posts a notification with **Allow** and **Don't allow**, and nothing from the app is spoken until you choose **Allow**. You can allow or block each app later in **Let other apps speak**. To hear a short sound before each text from another app, turn on **Play a sound before other apps speak**. Nothing is spoken while the device is locked unless the app declares that it speaks while locked and you allow that separately, with the "while the device is locked" check box of the app or the first notification. An app can speak only a few times in a row, and apps can never stop or cut off SandFly speech. The keyboard in use can speak without being in the list. [Speaking through SandFly from another app](docs/speech-api.md) describes the API for app developers.
+The first time an app tries to speak, SandFly posts a notification with **Allow** and **Don't allow**, and nothing from the app is spoken until you choose **Allow**. You can allow or block each app later in **Let other apps speak**. To hear a short sound before each text from another app, turn on **Play a sound before other apps speak**. Nothing is spoken while the device is locked unless the app declares that it speaks while locked and you allow that separately, with the "while the device is locked" check box of the app or the first notification. An app can speak only a few times in a row, and apps can never stop or cut off SandFly speech. The keyboard in use can speak without being in the list. [Speaking through SandFly from another app](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-speech) describes the API for app developers.
 
 ## Tutorial
 
@@ -2021,7 +2021,7 @@ While SandFly is on, it checks for replies and status changes every hour, and wh
 
 ### Item files
 
-An item file holds SandFly items of one or more kinds, without other settings, to share them or move them to another phone. **Export to file** and **Import from file** are on the screens of macros, gesture profiles, gestures in apps, keyboard shortcuts in apps, keymaps, settings profiles, the speech, symbol and braille dictionaries, custom braille characters and custom voice commands. An imported item replaces the item of the same kind with the same name. **Back up and restore** > **Export file format reference** saves a document that describes item files, with the gestures, commands and settings of the phone, so that an AI chat can write items. See the [item file reference](docs/reference/item-files.md). Not on watches.
+An item file holds SandFly items of one or more kinds, without other settings, to share them or move them to another phone. **Export to file** and **Import from file** are on the screens of macros, gesture profiles, gestures in apps, keyboard shortcuts in apps, keymaps, settings profiles, the speech, symbol and braille dictionaries, custom braille characters and custom voice commands. An imported item replaces the item of the same kind with the same name. **Back up and restore** > **Export file format reference** saves a document that describes item files, with the gestures, commands and settings of the phone, so that an AI chat can write items. See the [item file reference](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files). Not on watches.
 
 ### Settings profiles
 

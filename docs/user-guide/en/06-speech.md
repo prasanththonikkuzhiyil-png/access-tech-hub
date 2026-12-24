@@ -252,7 +252,7 @@ Choose an entry for **Edit**, **Choose an app** and **Remove**. **Choose an app*
 
 An entry for one text-to-speech engine applies only to text that engine says: as Access Tech Screen Reader's engine, as the engine Access Tech Screen Reader switches to when an engine fails, or as the engine of a voice profile that says it, such as one chosen in **Voice for command feedback and text editing**, **Emoji voice** or **Voices by language**. For that engine, it replaces the entries for **All engines** that find the same text. Entries for one engine apply after the entries for all engines.
 
-**Import from file** and **Export to file** load and save the entries as a file. See [](#api-item-files).
+**Import from file** and **Export to file** load and save the entries as a file. See [the item file format](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-item-files).
 
 To speak text without the entries, such as to hear how the speech engine pronounces a word, turn off **Speech** > **Use speech dictionary**. The entries are kept. The **Turn speech dictionary on or off** command, in the **Speech** category, turns the setting on or off and announces "Speech dictionary on" or "Speech dictionary off". The symbol dictionary still applies while the speech dictionary is off.
 
@@ -325,7 +325,7 @@ The first time an app tries to speak, Access Tech Screen Reader shows a notifica
 
 The keyboard in use can speak without being in the list, and can turn off the Access Tech Screen Reader keyboard echo of its own typing.
 
-For developers, see [](#api-speech).
+For developers, see [the speech API](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/docs/developer/api.md#api-speech).
 
 ### Speech commands and reading controls {#speech-commands}
 

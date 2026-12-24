@@ -1,12 +1,25 @@
-# Writing Access Tech Screen Reader scripts
+# Access Tech Screen Reader developer API
 
-This document is the reference for the Access Tech Screen Reader script API, version 8. A script is a Lua program that changes how Access Tech Screen Reader works in one app or in every app, or adds commands to Access Tech Screen Reader. To install and manage scripts, or to make one without code in the script builder, see the [Scripts and custom labels](user-guide/en/20-scripts.md) chapter of the Access Tech Screen Reader User Guide.
+This document describes the interfaces Access Tech Screen Reader offers to other apps and to script
+writers. It is not part of the user guide: the user guide covers what a user does, and links here for
+the interfaces their apps and scripts use.
 
-## Overview
+- [Scripting API](#api-scripting): The Lua script API for writing scripts, version 8.
+- [Speech API](#api-speech): How another app speaks through Access Tech Screen Reader.
+- [Braille display API](#api-braille-display): How another app provides a braille display.
+- [Direct touch API](#api-direct-touch): How an app takes direct touch, on the whole screen or on parts of it.
+- [Keyboard input API](#api-keyboard-input): How an app takes keys from Access Tech Screen Reader.
+- [Item file format](#api-item-files): The file format of exported macros, gesture profiles, keymaps, profiles and dictionaries.
+
+## Scripting API {#api-scripting}
+
+This document is the reference for the Access Tech Screen Reader script API, version 8. A script is a Lua program that changes how Access Tech Screen Reader works in one app or in every app, or adds commands to Access Tech Screen Reader. To install and manage scripts, or to make one without code in the script builder, see the [Scripts and custom labels](../user-guide/en/20-scripts.md) chapter of the Access Tech Screen Reader User Guide.
+
+### Overview
 
 Scripts run on phones and tablets. Watches and TVs don't run scripts.
 
-### What a script can do
+#### What a script can do
 
 *   Change items without code, with [rules](#rules): relabel or hide an item, read a row as one item, change the reading order, read only some parts of an item, add entries to the Actions menu of an item.
 *   Change what Access Tech Screen Reader says for an item, an announcement, a notification or all speech, with [speech hooks](#speech-hooks).
@@ -16,7 +29,7 @@ Scripts run on phones and tablets. Watches and TVs don't run scripts.
 *   Speak, play sounds and tones, vibrate, show text on a braille display.
 *   Show dialogs and full-screen windows, keep data and settings, fetch from the internet, translate text, run macros and Access Tech Screen Reader commands, open apps, links and settings pages, and change device settings such as Wi-Fi or the volume.
 
-### What a script can't do
+#### What a script can't do
 
 *   Use anything its manifest doesn't ask for. The user sees the [permissions](#permissions) before installing, and can turn each one off.
 *   Change Access Tech Screen Reader screens, such as Access Tech Screen Reader settings. See [Access Tech Screen Reader screens](#access-tech-screen-reader-screens).
@@ -25,11 +38,11 @@ Scripts run on phones and tablets. Watches and TVs don't run scripts.
 *   Run for long: each call into a script has 2 seconds. See [Limits](#limits).
 *   Run while Access Tech Screen Reader is paused, while **Turn off all scripts** is on, or while the screen is off, unless the user allows it. See [With the screen off](#with-the-screen-off).
 
-### API versions
+#### API versions
 
 This document describes script API version 8. `sf.apiVersion` gives the version of the Access Tech Screen Reader a script runs in. Items added after version 1 are marked with the version that added them, such as *Version 2*. Set `minApiVersion` in the manifest to the highest version marked on anything the script uses. Versions 2 to 8 only add to version 1; nothing a version 1 script uses has changed.
 
-## Write your first script
+### Write your first script
 
 This script says "Hello from a script" when the Android Settings app opens, and adds a command that says how it was run.
 
@@ -71,7 +84,7 @@ To change the script, edit the file, raise `version`, and import it again. A scr
 
 The rest of this document is the reference. [Testing and debugging](#testing-and-debugging) describes the log, errors and reloading. [Example scripts](#example-scripts) lists longer scripts to start from.
 
-## Script files
+### Script files
 
 A script is one of these:
 
@@ -82,7 +95,7 @@ The name of the file must end in `.lua` or `.zip`. In a zip, code reaches the ot
 
 To install a script, go to **Scripts** > **Import script**, or open or share a `.lua` or `.zip` file, or an `https` link to one, with **Install Access Tech Screen Reader script**. The install dialog shows where the script came from, whether Access Tech Screen Reader signed it, its permissions and its commands. **Scripts** > **New script from code** installs a `main.lua` entered in a text field, checked in the same way.
 
-### The Lua environment
+#### The Lua environment
 
 Scripts run in [Lua 5.4](https://www.lua.org/manual/5.4/) through [LuaJava](https://github.com/gudzpoz/luajava). Access Tech Screen Reader loads only Lua text, not compiled Lua. A script has:
 
@@ -102,7 +115,7 @@ Some of these work differently:
 
 There is no `io`, `debug`, `package`, `dofile` or `loadfile`, and no other `os` function.
 
-## The manifest
+### The manifest
 
 `main.lua` must contain `local manifest = { ... }` before its code. Access Tech Screen Reader reads the table without running the script, so it can hold only plain values: text, numbers, `true`, `false`, `nil` and tables. Variables, function calls and `..` aren't allowed. Comments are.
 
@@ -134,7 +147,7 @@ Access Tech Screen Reader ignores other fields. It refuses a manifest with unkno
 
 If `minApiVersion` is higher than the API version of this Access Tech Screen Reader, the install dialog, the page of the script and the log say that parts may not work, and the script can still be installed.
 
-### Where a script runs
+#### Where a script runs
 
 `apps` is a package name, or a list. Each entry is a package name or a record:
 
@@ -155,7 +168,7 @@ A script without `apps` runs in every app, and stays loaded while it is on, unle
 
 All scripts are unloaded while Access Tech Screen Reader is paused, while **Turn off all scripts** is on, and while the screen is off, except scripts kept running with the screen off. Timers, requests, dialogs and windows end when a script unloads.
 
-### Access Tech Screen Reader screens
+#### Access Tech Screen Reader screens
 
 Scripts never change Access Tech Screen Reader screens, so that **Scripts** in Access Tech Screen Reader settings always works, whatever a script does. While an Access Tech Screen Reader screen is in front:
 
@@ -167,13 +180,13 @@ Scripts never change Access Tech Screen Reader screens, so that **Scripts** in A
 
 A script can't name Access Tech Screen Reader in `apps`. Scripts for all apps stay loaded, so their settings still work. A script with the `java` permission can get past all of this.
 
-### With the screen off
+#### With the screen off
 
 *Version 5.* A script with `keepLoaded = true`, such as a talking clock or reminders, can stay loaded while the screen is off. The user turns this on with **Keep running with the screen off** on the page of the script; it is off when the script is installed, and a script can't turn it on. Only scripts without `apps` and without `onDemand` can have `keepLoaded`.
 
 While the screen is off, timers, requests and `sf.speak` work, and hooks for the screen, such as `onFocus`, don't run. Timers don't wake the phone, so they can run late while the phone sleeps.
 
-### Scripts loaded on demand
+#### Scripts loaded on demand
 
 *Version 4.* With `onDemand = true`, a script uses no memory until one of its commands runs. Access Tech Screen Reader loads the script, runs the command, and unloads the script about 2 seconds after it has no dialog or window open, no timer set, nothing it waits for, and no [`java.proxy` object](#java) still to be called.
 
@@ -183,9 +196,9 @@ Variables are lost when the script unloads, so use [`sf.storage`](#storage) for 
 *   Can't have `apps`, `rules`, `navigation`, `readingControls` or button settings.
 *   Can't call `sf.bind` or `sf.unbind`.
 
-[examples/wikipedia-search.lua](scripting/examples/wikipedia-search.lua) is a script loaded on demand.
+[examples/wikipedia-search.lua](../scripting/examples/wikipedia-search.lua) is a script loaded on demand.
 
-### Permissions
+#### Permissions
 
 A script can use only the permissions in its manifest. The install dialog lists them, and the user can turn each one off on the page of the script. Installing grants every permission in the manifest; an update keeps the permissions the user turned off, and grants new ones after the install dialog lists them.
 
@@ -211,7 +224,7 @@ These need no permission: sounds, tones and vibration, `sf.speech.isSpeaking`, r
 
 Access Tech Screen Reader marks `passwords`, `network`, `clipboard`, `system`, `notifications`, `events`, `dialogs`, `files` and `java` as permissions to allow only for trusted scripts. Access Tech Screen Reader refuses a manifest that has `navigation` or `readingControls`, or commands with their own `gesture`, `keys`, `menu` or `control`, without `input`.
 
-### Java
+#### Java
 
 With the `java` permission, a script gets the [`java` module](https://luajava.iroiro.party/api.html) of LuaJava: `java.import`, `java.new`, `java.proxy` and the rest. It can call any Java class in Access Tech Screen Reader, with all the access Access Tech Screen Reader has, in every app, and no other permission limits it. Anything `sf` doesn't offer needs this permission, such as saving a screenshot to a file or sharing a file with another app.
 
@@ -226,7 +239,7 @@ Calls into the script hold its Lua state, so a Java object made with `java.proxy
 
 In a script [loaded on demand](#scripts-loaded-on-demand), each object made with `java.proxy` keeps the script loaded until the first call to one of its methods has finished, or for 30 seconds, for up to 100 objects at once. A listener that stays registered needs a script without `onDemand`. A table or function passed straight to a Java method doesn't count, so use `java.proxy` for those.
 
-## Rules
+### Rules
 
 A rule changes an item without running code. Rules are the cheapest way to fix an app, and they keep working while the code of the script is busy. Rules that change an item need the `speech` permission; rules with actions need `input`.
 
@@ -287,7 +300,7 @@ When several rules match an item, the first rule that sets a field wins for that
 
 A manifest can have up to 500 rules, 100 of them with `match`.
 
-### Actions in rules
+#### Actions in rules
 
 ```lua
 {
@@ -333,7 +346,7 @@ Access Tech Screen Reader looks for the item inside the item the Actions menu is
 } }
 ```
 
-### Find the details of an item
+#### Find the details of an item
 
 To write a rule or query, you need the id, class, role and texts of the item. These commands, in the **Developer settings** group of **Commands**, show them; assign them to a gesture or add them to the Access Tech Screen Reader menu:
 
@@ -341,7 +354,7 @@ To write a rule or query, you need the id, class, role and texts of the item. Th
 *   **Copy item details** copies the same details as text.
 *   **Copy screen tree** copies every item of the window, after lines with the app, activity and window title: one line for each item, in order, each item before the items in it. A line has the level (0 for the top item of the window), class, id, role, states, texts, named actions and the script rules that apply, such as `level 5: Button; id: send; clickable, focusable; description: Send`. An item belongs to the nearest line above it with a lower level.
 
-## Queries
+### Queries
 
 A query finds items, in rules, navigation entries and code. It is an id as text, or a record with any of these fields; an item must match all of them.
 
@@ -366,7 +379,7 @@ A query finds items, in rules, navigation entries and code. It is an id as text,
 
 Text fields match the text of the item without trimming, except `contains` and `matches`, which trim it. A query in a manifest needs at least one field. Queries in code are checked when they are used; an unknown `kind` or `field`, or a regular expression Access Tech Screen Reader can't use, raises an error.
 
-## Items
+### Items
 
 Hooks, commands, actions and `sf.screen` give items. An item is a snapshot: its fields don't change when the screen does. Call `item:refresh()` for a new one. A field the item doesn't have is `nil`.
 
@@ -394,7 +407,7 @@ Hooks, commands, actions and `sf.screen` give items. An item is a snapshot: its 
 
 `a == b` is true when two snapshots are the same item. `tostring(item)` gives its text, description, id or class, the first it has.
 
-### Reading around an item
+#### Reading around an item
 
 These need the `screen` permission.
 
@@ -405,7 +418,7 @@ These need the `screen` permission.
 *   `item:labeledBy()` and `item:labelFor()` *Version 2* give the item that labels this one, or that this one labels, or `nil`.
 *   `item:recognizeText()` *Version 2* [recognizes text](#recognizing-text) in the part of the screen the item covers.
 
-### Acting on an item
+#### Acting on an item
 
 These need the `actions` permission. They [wait](#waiting) for the result and give `true` or `false`; where the script can't wait, such as in a speech hook, they still act and give `nil`.
 
@@ -433,7 +446,7 @@ end
 
 Access Tech Screen Reader keeps the 500 items a script used last. Using an older one raises the error "That item is no longer available".
 
-## Waiting
+### Waiting
 
 Some calls wait for an answer: dialogs, `sf.fetch`, `sf.sleep`, the actions of items, touches and keys, `sf.commands.run`, `sf.screen.waitFor`, recognizing text, `sf.translate`, `sf.speech.last`, `sf.device.set`, `sf.system.openApp`, the system actions, `sf.playSound` and `sf.speak` with `wait`.
 
@@ -454,7 +467,7 @@ Where the script can't wait, such as in `onFocus`, which must answer at once:
 
 Start a task with `sf.run(function() ... end)` to do something that waits.
 
-## Hooks
+### Hooks
 
 Each hook takes a function and returns a function that removes it again. A script can add several functions to one hook.
 
@@ -498,7 +511,7 @@ sf.onActions(function(row)
 end)
 ```
 
-### Speech hooks
+#### Speech hooks
 
 `onFocus`, `onSpeech`, `onNotification` and `onAnnouncement` can change what Access Tech Screen Reader says. Return:
 
@@ -519,7 +532,7 @@ Changing speech needs the `speech` permission. When several functions or scripts
 
 Access Tech Screen Reader waits 30 milliseconds for all speech hooks together, then speaks without them, so keep them fast. They can't [wait](#waiting). They run ahead of other work queued for scripts, but can't interrupt Lua already running: if a script is in the middle of something longer, such as a command, Access Tech Screen Reader doesn't wait at all. [`sf.text.edit`](#text) applies the edits of the speech changes of the script builder.
 
-## Commands
+### Commands
 
 A command is something the user runs: with a gesture, keys, the Access Tech Screen Reader menu, a reading control, or an assignment in **Commands**. Declare each command in the manifest, then handle it in code:
 
@@ -567,13 +580,13 @@ While a script runs, its gestures and keys come before those of Access Tech Scre
 
 If a command runs while its script is off, in an app the script doesn't run in, or on an Access Tech Screen Reader screen, Access Tech Screen Reader says "Script not running on this screen".
 
-### Over the braille keyboard
+#### Over the braille keyboard
 
 *Version 7.* While the on-screen braille keyboard, braille screen input or handwriting is shown, a command assigned in **Commands** doesn't run, and Access Tech Screen Reader only plays a sound, because a window opened over the keyboard would hide it. With `overKeyboard = true`, the command runs over the on-screen braille keyboard; over braille screen input and handwriting it still doesn't. Use it only for commands that open no dialog, such as pressing a button. The `gesture` and `keys` of the manifest aren't held back this way, with or without `overKeyboard`.
 
 A touch of an `overKeyboard` command, from `sf.touch` or `item:tap()`, passes through the braille keyboard to the app under it, instead of typing a dot, until the touch ends. Only touches made by the command's own handler pass, also after it [waits](#waiting); touches of hooks, rules, timers and `sf.run` tasks it starts type dots, as do touches of other commands.
 
-### Keys
+#### Keys
 
 Keys are one combination, or two after each other separated by a comma. A combination is modifiers and a key joined by `+`:
 
@@ -585,7 +598,7 @@ Examples: `'sf+shift+n'`, `'sf+t, s'`, `'k'`, `'shift+n'`, `'space'`, `'t, s'`. 
 
 *Version 2.* Keys without `sf` don't apply while an edit field has input focus. For them, Access Tech Screen Reader waits up to 30 milliseconds for the command. If it returns `false` in that time, before waiting for anything, the keys go to the app. Otherwise they don't, and returning `false` later does nothing. Holding the keys down runs the command again for each key repeat. Arrow key navigation, while on, takes the arrow keys before scripts.
 
-### Assign gestures and keys from code
+#### Assign gestures and keys from code
 
 `sf.bind(command, assignment)` adds a gesture or keys to a declared command, and `sf.unbind(command, assignment)` removes one. `assignment` is `{ gesture = name }` or `{ keys = keys }`. The change is kept, and shown on the page of the script. They need the `input` permission, and raise an error in a script loaded on demand, for an undeclared command and for an unknown gesture or keys.
 
@@ -593,7 +606,7 @@ Examples: `'sf+shift+n'`, `'sf+t, s'`, `'k'`, `'shift+n'`, `'space'`, `'t, s'`. 
 sf.bind('unread', { gesture = 'twoFingerSwipeUpThenRight' })
 ```
 
-## Navigation
+### Navigation
 
 ```lua
 navigation = {
@@ -604,7 +617,7 @@ navigation = {
 
 Each entry becomes a reading control with its `title`. Swiping up or down with it selected moves Access Tech Screen Reader focus to the next or previous shown item in the window that matches `id`, `match`, or both, and plays a sound when there is none. Navigation needs the `input` permission. A manifest can have up to 20 entries.
 
-## Reading controls with actions
+### Reading controls with actions
 
 *Version 8.* A reading control with actions works like the **Actions** reading control, with actions that the script gives for the focused item. Use one to keep groups of actions apart, such as playback controls for a voice message, instead of adding them all to Actions. Declare each control in the manifest, then give its actions in code:
 
@@ -643,7 +656,7 @@ end)
 
 Reading controls with actions need the `input` permission. A manifest can have up to 20. They need Android 11 or later.
 
-## Speech, sound and vibration
+### Speech, sound and vibration
 
 **`sf.speak(text, options)`** says `text`. `options` is a record with any of:
 
@@ -696,7 +709,7 @@ if list then
 end
 ```
 
-## Screen
+### Screen
 
 These need the `screen` permission. They search the active window, and raise an error while an Access Tech Screen Reader screen is in front.
 
@@ -727,7 +740,7 @@ sf.run(function()
 end)
 ```
 
-### Recognizing text
+#### Recognizing text
 
 *Version 2.* `sf.screen.recognizeText()` and `item:recognizeText()` take a screenshot and recognize the text in it, on the device. Access Tech Screen Reader uses the recognizer for the script of the speech language and the device languages: Latin, Chinese, Japanese, Korean, Devanagari, or another script, such as Cyrillic or Arabic, once the model of the language is downloaded in **Image and screen descriptions** > **Text recognition models**. They [wait](#waiting), need `screen` and Android 11 or later, and give `{ text, blocks }`. Each block is `{ text, bounds, lines }`, and each line `{ text, bounds }`, in screen pixels, so a script can tap a line with `sf.touch.tap`.
 
@@ -747,11 +760,11 @@ for _, block in ipairs(result.blocks) do
 end
 ```
 
-## Touch and keys
+### Touch and keys
 
 *Version 2.* These need the `actions` permission. They [wait](#waiting) for the result where they can, and give whether it worked.
 
-### Touch the screen
+#### Touch the screen
 
 Touching the screen needs Android 11 or later. Points are in screen pixels, 0 or more. While a touch of a script is under way, touches on the screen pass through to apps, so that Access Tech Screen Reader doesn't take the touches of the script as gestures. A touch of a command with `overKeyboard` also passes through the on-screen braille keyboard; see [Over the braille keyboard](#over-the-braille-keyboard).
 
@@ -771,7 +784,7 @@ sf.touch.gesture({
 
 *Version 6.* `sf.touch.lock(ms)` locks touch for `ms` milliseconds, at most 10,000: touches and gestures of the user on the screen do nothing and don't reach the app, while `sf.touch` gestures of the script still go to the app. It gives a handle whose `release()` ends the lock, and `sf.touch.unlock()` ends a lock the script started. The lock also ends when the script unloads or raises an error, when the app it started in leaves the screen, and when the user presses both volume keys together or runs **Lock or unlock touch**. A new script lock, of this script or another, replaces the one before. Scripts can't lock touch on Access Tech Screen Reader screens. Touch lock needs Android 13 or later and **Handle gestures in Access Tech Screen Reader**; elsewhere, nothing is locked.
 
-### Type and press keys
+#### Type and press keys
 
 *   `sf.keys.type(text)` types up to 2,000 characters where the cursor is in the edit field with input focus, replacing any selection. Into a password field, or with no edit field, it types through Shizuku: line breaks and tabs become Enter and Tab presses, and other control characters are left out.
 *   `sf.keys.press(keys)` presses keys through Shizuku, one after another. `keys` is a list, or names separated by spaces: 1 to 100 Android key names with or without `KEYCODE_`, in any case, such as `'enter'`, `'tab'` or `'KEYCODE_MEDIA_PLAY_PAUSE'`, and `up`, `down`, `left`, `right`, `center`, `backspace`, `delete`, `esc`, `return`, `home`, `end`, `pageup`, `pagedown`, `playpause`, `next`, `previous`, `volumeup` and `volumedown`. `home` and `end` move the cursor to the start or end of the line; for the Home button, use `sf.system.home()`.
@@ -783,7 +796,7 @@ sf.keys.type('Meeting at 3')
 sf.keys.press('enter')
 ```
 
-### Pass every key to the app
+#### Pass every key to the app
 
 *Version 3.* `sf.keys.passAll(on)` sends every key to Android and the app in front, as **Turn Access Tech Screen Reader keyboard input on or off** does: the Access Tech Screen Reader key and its shortcuts, browse mode keys, arrow key navigation, the review cursor, and the keys of scripts, this one too. Only the keys of **Turn Access Tech Screen Reader keyboard input on or off** still work. `sf.keys.passAll()` or `sf.keys.passAll(true)` starts it, and `sf.keys.passAll(false)` stops it. Needs `input`.
 
@@ -802,9 +815,9 @@ sf.keys.passAll()
 sf.message('Keys go to the game')
 ```
 
-## Macros
+### Macros
 
-*Version 6.* **`sf.macros.run(file, values, opts)`** runs the macro in a file of the script, such as `'macros/reply.json'`, as Access Tech Screen Reader runs the macros of the user. The file is up to 1 MB, in the format of the macros in **Export to file**, and Access Tech Screen Reader runs the first macro in it. See Macros in the [item files reference](reference/item-files.md#macros).
+*Version 6.* **`sf.macros.run(file, values, opts)`** runs the macro in a file of the script, such as `'macros/reply.json'`, as Access Tech Screen Reader runs the macros of the user. The file is up to 1 MB, in the format of the macros in **Export to file**, and Access Tech Screen Reader runs the first macro in it. See Macros in the [item files reference](#macros).
 
 *   It stops the macro that is running, if any, and gives `true` at once. The steps run after the script carries on, so it can be called from any hook.
 *   *Version 8.* With `opts.ifNoneRunning = true` and a macro running, it leaves that macro running, runs nothing and gives `false`. Use it in hooks that a step can cause, such as `sf.onFocus` and `sf.onWindowChange`: without it, a step that moves focus or opens a window runs the hook, which stops the macro after that step.
@@ -817,7 +830,7 @@ The script needs the permissions of the steps: `screen` for steps and tests that
 
 The script builder keeps the steps of each command and trigger in a file in `macros/`, and runs it with `sf.macros.run`. Triggers, other than a button setting, run it with `ifNoneRunning`.
 
-## Run Access Tech Screen Reader commands
+### Run Access Tech Screen Reader commands
 
 *Version 2.* A script can run any command that a gesture or keys can be assigned to in Access Tech Screen Reader, such as moving to the next heading, reading from the top or changing the reading control.
 
@@ -833,7 +846,7 @@ sf.commands.run('NEXT')          -- Next item
 sf.commands.run('READ_FROM_TOP') -- Read from top
 ```
 
-## Rules from code
+### Rules from code
 
 These need the `speech` permission.
 
@@ -847,7 +860,7 @@ Added rules last while the script is loaded, and come before the rules of the ma
 local rule = sf.rules.add({ id = 'promo_banner', hide = 'all' })
 ```
 
-## Storage
+### Storage
 
 `sf.storage` keeps data while the script is installed, between loads and updates. Values are text, numbers, `true`, `false` and tables of them. Keys are 1 to 200 characters.
 
@@ -864,7 +877,7 @@ local count = sf.storage.get('count', 0) + 1
 sf.storage.set('count', count)
 ```
 
-## Settings
+### Settings
 
 Settings are on the **Settings** screen of the page of the script.
 
@@ -908,7 +921,7 @@ A button has no value. Pressing it calls [`sf.onButton`](#hooks) with its key; w
 *   **`sf.settings.setOptions(key, options)`** replaces the options of a list: 1 to 500 options, up to 16,384 characters together.
 *   **`sf.settings.setTitle(key, text)`** and **`sf.settings.setSummary(key, text)`** *Version 3* change the title or summary that a setting shows, such as "Slot 1: Rewind, YouTube" on a button, up to 500 characters. `nil` goes back to the text of the manifest.
 
-## Dialogs and windows
+### Dialogs and windows
 
 These need the `dialogs` permission. The title of every dialog and window starts with the name of the script, as "*name*: *title*", so that it can't be taken for a dialog of the app or the system. Texts are cut at 20,000 characters.
 
@@ -922,7 +935,7 @@ These need the `dialogs` permission. The title of every dialog and window starts
 
 All but `dialog` and `window` [wait](#waiting). *Version 2:* dialogs and windows open over the ones already open, so a script can call `sf.ui.confirm` from a window and the window stays open under it. Up to 8 are open at once; opening another closes the oldest. They close when the script unloads, such as when its app leaves the screen, so keep what the user typed in [`sf.storage`](#storage).
 
-### Windows in an activity
+#### Windows in an activity
 
 *Version 8.* A form with `activity = true` opens in an activity of the script, for both `sf.ui.window` and `sf.ui.dialog`. The activity has its own entry in the recent apps, with the name of the script. Links, settings and apps that the script opens cover it, and it can be opened again from the recent apps.
 
@@ -945,7 +958,7 @@ sf.ui.window({
 *   The windows close when the script unloads: when the screen turns off, unless the script is [kept running](#with-the-screen-off), and when Access Tech Screen Reader is paused or turned off. Rotating the device doesn't close them.
 *   A script with `apps` can't use it.
 
-### Forms
+#### Forms
 
 A form is `{ title, items, onClose, activity }`. `items` is a list of 1 to 50 items; `onClose` is called with the values when the form closes; `activity` is described in [Windows in an activity](#windows-in-an-activity). Each item has a `type`, an `id` (unique in the form; `item1`, `item2` and so on if left out), and usually a `label`. Any item can have `enabled = false` or `visible = false`.
 
@@ -985,16 +998,16 @@ local form = sf.ui.dialog({
 local values = form:wait()
 ```
 
-[examples/notepad.lua](scripting/examples/notepad.lua) is a notepad: a window lists the notes, double-tapping one opens it in a window of its own, and the Actions menu copies or deletes one.
+[examples/notepad.lua](../scripting/examples/notepad.lua) is a notepad: a window lists the notes, double-tapping one opens it in a window of its own, and the Actions menu copies or deletes one.
 
-## Clipboard
+### Clipboard
 
 These need the `clipboard` permission.
 
 *   **`sf.clipboard.get()`** gives the text on the clipboard, or `nil`.
 *   **`sf.clipboard.set(text)`** puts text on the clipboard. An empty text empties the clipboard.
 
-## System
+### System
 
 These need the `system` permission.
 
@@ -1040,7 +1053,7 @@ sf.system.startActivity({
 
 **`sf.resume()`** resumes Access Tech Screen Reader when it is paused.
 
-## Network
+### Network
 
 These need the `network` permission.
 
@@ -1064,11 +1077,11 @@ if ok and response.ok then
 end
 ```
 
-### Translating text
+#### Translating text
 
 *Version 2.* **`sf.translate(text, options)`** [waits](#waiting), and gives `{ text, from, to }`, translated with the service chosen in **Translation** in Access Tech Screen Reader settings. `options.from` and `options.to` are language tags such as `'fr'`. Without `from`, the service finds the language; without `to`, the text is translated into the language chosen there. It raises an error if the service isn't set up or fails. With on-device translation, it waits for the languages to download. Needs `network`.
 
-## Device
+### Device
 
 *Version 2.* Reading these needs no permission.
 
@@ -1084,7 +1097,7 @@ These need the `system` permission:
 *   **`sf.device.setRingerMode(mode)`** sets the ringer mode. Android refuses some changes while Do Not Disturb is on, and the call raises an error then.
 *   **`sf.device.media(key)`** *Version 6* presses a media key for the app that plays media: `'playPause'`, `'play'`, `'pause'`, `'next'`, `'previous'`, `'stop'`, `'rewind'` or `'fastForward'`.
 
-### Device controls
+#### Device controls
 
 *Version 6.* These reach the controls of the Access Tech Screen Reader quick settings panel by name: `wifi`, `bluetooth`, `mobileData`, `hotspot`, `airplaneMode`, `dataSaver`, `doNotDisturb`, `soundMode`, `flashlight`, `flashlightBrightness`, `location`, `autoRotate`, `batterySaver`, `darkTheme`, `nightLight`, `extraDim`, `colorInversion`, `colorCorrection`, `nfc`, `microphoneAccess`, `cameraAccess`, `brightness`, `adaptiveBrightness`, `screenTimeout`, `fontSize`, `displaySize`, and the volumes `mediaVolume`, `callVolume`, `ringVolume`, `notificationVolume`, `alarmVolume`, `accessibilityVolume` and `systemVolume`.
 
@@ -1101,7 +1114,7 @@ sf.run(function()
 end)
 ```
 
-## Translations
+### Translations
 
 Put a JSON file for each language in the `locales` folder of the zip, named by language tag: `locales/de.json`, `locales/pt-BR.json`. Each maps the English text to the translation. A text with plural forms maps to a record of forms: `zero`, `one`, `two`, `few`, `many` and `other`, as the language uses them.
 
@@ -1123,7 +1136,7 @@ local n = 3
 sf.speak(sf.ngettext('{count} message', '{count} messages', n)) -- '3 messages'
 ```
 
-## Text
+### Text
 
 *Version 6.* These need no permission. Regular expressions are Java regular expressions, found ignoring case, as in macros. Repeated groups can't contain repetition or `|`. Texts are cut at 10,000 characters.
 
@@ -1149,7 +1162,7 @@ sf.onNotification(function(n, said)
 end)
 ```
 
-## Logs, timers, files and JSON
+### Logs, timers, files and JSON
 
 *   **`print(...)`** and **`sf.log(...)`** write their arguments, joined by spaces, to the **Log** of the script at the info level. **`sf.log.debug`**, **`sf.log.info`**, **`sf.log.warn`** and **`sf.log.error`** write at a level. Tables without a metatable are written as JSON. See [Testing and debugging](#testing-and-debugging).
 *   **`sf.setTimeout(fn, ms, ...)`** runs `fn` once after `ms` milliseconds, with the other arguments, and **`sf.setInterval(fn, ms, ...)`** runs it every `ms` milliseconds, at least 10. Both give a number for **`sf.clearTimer(number)`**. A script can have 100 timers at once. Timers run as tasks.
@@ -1159,13 +1172,13 @@ end)
 *   **`sf.apiVersion`** is the script API version of this Access Tech Screen Reader.
 *   **`sf.manifest()`** gives the manifest of the script.
 
-### Lua and files
+#### Lua and files
 
 *   **`require(name)`** loads another Lua file of the package, once, and gives what it returns: `require('lib.words')` loads `lib/words.lua`. Names are letters, digits, `_`, `-` and dots.
 *   **`sf.readFile(path)`** *Version 2* gives the text of a file of the package, such as `'data/words.txt'`, up to 1 MB, or `nil` if there is none.
 *   **`json.encode(value)`** and **`json.decode(text)`**, also as `sf.json`, convert between Lua values and JSON text. An empty table is encoded as `[]`, a table with only listed values as a list, and `json.null` stands for `null`. `json.decode` gives `nil` for `null`.
 
-### Shared storage
+#### Shared storage
 
 *Version 8.* `sf.files` reads and changes text files in shared storage, where folders such as Documents and Download are. It needs the `files` permission, and All files access for Access Tech Screen Reader in Android settings. Without that access, a call raises an error. If the call comes from a command, an entry of the Actions menu that the script added or an item of a form, Access Tech Screen Reader also shows a dialog with **Open settings**, which opens the Android setting. Run the command again after allowing the access.
 
@@ -1183,7 +1196,7 @@ sf.files.write('Documents/log.txt', os.date() .. '\n', { append = true })
 
 Shared storage needs Android 11 or later. The Google Play build of Access Tech Screen Reader doesn't have it.
 
-## Gestures
+### Gestures
 
 These are the names for `gesture` in commands and `sf.bind`.
 
@@ -1191,9 +1204,9 @@ These are the names for `gesture` in commands and `sf.bind`.
 
 Access Tech Screen Reader gestures, which Access Tech Screen Reader recognizes only while a command or a script uses them: `tripleTap`, `quadrupleTap`, `edgeSwipeUpFromBottom`, `edgeLongSwipeUpFromBottom`, `edgeSwipeDownFromTopLeft`, `edgeLongSwipeDownFromTopLeft`, `edgeSwipeDownFromTopRight`, `edgeLongSwipeDownFromTopRight`, `edgeSwipeRightFromLeftTop`, `edgeLongSwipeRightFromLeftTop`, `edgeSwipeRightFromLeftBottom`, `edgeLongSwipeRightFromLeftBottom`, `edgeSwipeLeftFromRightTop`, `edgeLongSwipeLeftFromRightTop`, `edgeSwipeLeftFromRightBottom`, `edgeLongSwipeLeftFromRightBottom`, `edgeSwipeUpAlongLeft`, `edgeSwipeDownAlongLeft`, `edgeSwipeUpAlongRight`, `edgeSwipeDownAlongRight`, `edgeSwipeLeftAlongTop`, `edgeSwipeRightAlongTop`, `edgeSwipeLeftAlongBottom`, `edgeSwipeRightAlongBottom`, `cornerTapTopLeft`, `cornerDoubleTapTopLeft`, `cornerTripleTapTopLeft`, `cornerDoubleTapAndHoldTopLeft`, `cornerTripleTapAndHoldTopLeft`, `cornerTapTopRight`, `cornerDoubleTapTopRight`, `cornerTripleTapTopRight`, `cornerDoubleTapAndHoldTopRight`, `cornerTripleTapAndHoldTopRight`, `cornerTapBottomLeft`, `cornerDoubleTapBottomLeft`, `cornerTripleTapBottomLeft`, `cornerDoubleTapAndHoldBottomLeft`, `cornerTripleTapAndHoldBottomLeft`, `cornerTapBottomRight`, `cornerDoubleTapBottomRight`, `cornerTripleTapBottomRight`, `cornerDoubleTapAndHoldBottomRight`, `cornerTripleTapAndHoldBottomRight`, `twoFingerTapThenSwipeUp`, `twoFingerTapThenSwipeDown`, `twoFingerTapThenSwipeLeft`, `twoFingerTapThenSwipeRight`, `twoFingerDoubleTapThenSwipeUp`, `twoFingerDoubleTapThenSwipeDown`, `twoFingerDoubleTapThenSwipeLeft`, `twoFingerDoubleTapThenSwipeRight`, `twoFingerTripleTapThenSwipeUp`, `twoFingerTripleTapThenSwipeDown`, `twoFingerTripleTapThenSwipeLeft`, `twoFingerTripleTapThenSwipeRight`, `threeFingerTapThenSwipeUp`, `threeFingerTapThenSwipeDown`, `threeFingerTapThenSwipeLeft`, `threeFingerTapThenSwipeRight`, `threeFingerDoubleTapThenSwipeUp`, `threeFingerDoubleTapThenSwipeDown`, `threeFingerDoubleTapThenSwipeLeft`, `threeFingerDoubleTapThenSwipeRight`, `threeFingerTripleTapThenSwipeUp`, `threeFingerTripleTapThenSwipeDown`, `threeFingerTripleTapThenSwipeLeft`, `threeFingerTripleTapThenSwipeRight`, `fourFingerTapThenSwipeUp`, `fourFingerTapThenSwipeDown`, `fourFingerTapThenSwipeLeft`, `fourFingerTapThenSwipeRight`, `fourFingerDoubleTapThenSwipeUp`, `fourFingerDoubleTapThenSwipeDown`, `fourFingerDoubleTapThenSwipeLeft`, `fourFingerDoubleTapThenSwipeRight`, `fourFingerTripleTapThenSwipeUp`, `fourFingerTripleTapThenSwipeDown`, `fourFingerTripleTapThenSwipeLeft`, `fourFingerTripleTapThenSwipeRight`, `twoFingerTapThenOneFingerSwipeUp`, `twoFingerTapThenOneFingerSwipeDown`, `twoFingerTapThenOneFingerSwipeLeft`, `twoFingerTapThenOneFingerSwipeRight`, `twoFingerDoubleTapThenOneFingerSwipeUp`, `twoFingerDoubleTapThenOneFingerSwipeDown`, `twoFingerDoubleTapThenOneFingerSwipeLeft`, `twoFingerDoubleTapThenOneFingerSwipeRight`, `twoFingerTripleTapThenOneFingerSwipeUp`, `twoFingerTripleTapThenOneFingerSwipeDown`, `twoFingerTripleTapThenOneFingerSwipeLeft`, `twoFingerTripleTapThenOneFingerSwipeRight`, `twoFingerPinch`, `twoFingerSpread`, `threeFingerPinch`, `threeFingerSpread`, `fourFingerPinch`, `fourFingerSpread`, `twoFingerScrub`, and the swipe-and-hold gestures `swipeUpAndHold`, `swipeDownAndHold`, `swipeLeftAndHold`, `swipeRightAndHold`, `swipeUpThenDownAndHold`, `swipeDownThenUpAndHold`, `swipeLeftThenRightAndHold`, `swipeRightThenLeftAndHold`, `swipeUpThenLeftAndHold`, `swipeUpThenRightAndHold`, `swipeDownThenLeftAndHold`, `swipeDownThenRightAndHold`, `swipeLeftThenUpAndHold`, `swipeLeftThenDownAndHold`, `swipeRightThenUpAndHold` and `swipeRightThenDownAndHold`, and the three-part swipes, named in the same way, such as `swipeRightThenUpThenRight` and `swipeUpThenDownThenUp`, and the two-stroke swipes, such as `swipeRightLiftSwipeUp`, `swipeDownLiftSwipeDown`, `swipeUpThenLeftLiftSwipeRight` and `swipeUpLiftSwipeRightThenDown`, which also need **Time between two-stroke swipes** set. Slides along an edge that is an edge menu go to the menu instead, and so do slides in from that edge while its menu goes in from the edge, with **Slide in from the edge** on.
 
-## Testing and debugging
+### Testing and debugging
 
-### The log
+#### The log
 
 **Log**, on the page of the script, lists what the script wrote with `print` and `sf.log`, every error, and warnings from Access Tech Screen Reader, newest first, with the time and level of each. It keeps the last 300 entries of each script, up to 4,000 characters each, from the time Access Tech Screen Reader started. **Copy log** copies it, oldest first; **Clear log** empties it.
 
@@ -1206,7 +1219,7 @@ Access Tech Screen Reader also writes to the log:
 
 Log entries reach the Android system log, with the tag `SandFlyScript`, only at the level set in **Developer settings** > **Log output level**. They can hold what is on screen, so the log of the script always has them and the system log doesn't by default.
 
-### Errors
+#### Errors
 
 An error in a hook, command, timer or callback goes to the log with where it happened, such as `onFocus:` or `command unread:`, the message and a traceback. The script stays loaded, and other hooks keep running. An error while `main.lua` runs as the script loads starts with `Loading:`, and the script isn't loaded.
 
@@ -1214,14 +1227,14 @@ The import refuses a script whose manifest Access Tech Screen Reader can't read,
 
 Access Tech Screen Reader turns a script off after 5 errors in a minute, or after it runs out of time 3 times in 5 minutes, says "*name* turned off after repeated errors. See its log in Scripts.", and writes "Turned off after repeated errors" to the log. It also turns off a script when one call holds up all scripts for more than 20 seconds, and starts the other scripts again. Turn the script on again on its page after fixing it.
 
-### Reload a script
+#### Reload a script
 
 *   Import the file again with **Import script**. The new code replaces the old, and stored data, settings and permission choices stay.
 *   Change the code with **Edit code** on the page of the script, and select **Save**. The same parts stay as with **Import script**.
 *   Turn the script off and on with **Turn on** on its page. The script loads again, and its variables start again.
 *   A script with `apps` loads again each time its app comes to the front.
 
-### Tips
+#### Tips
 
 *   Before you try a script you don't trust yet, assign **Turn all scripts on or off** to a gesture. Scripts can't take the gesture it is assigned to. **Scripts** > **Turn off all scripts** does the same.
 *   Use **Inspect focused item**, **Copy item details** and **Copy screen tree** to find ids and texts for queries. See [Find the details of an item](#find-the-details-of-an-item).
@@ -1229,7 +1242,7 @@ Access Tech Screen Reader turns a script off after 5 errors in a minute, or afte
 *   Wrap calls that can fail, such as `sf.fetch` and `sf.device.set`, in `pcall`.
 *   Keep speech hooks short. Do the slow parts in `onAppEnter` or a timer, and keep the results in variables.
 
-## Limits
+### Limits
 
 *   A script has 2 seconds to load its main file, and 2 seconds for each call into it, such as a hook or a command. Speech hooks share 30 milliseconds. `onActions` and `sf.onReadingControl` functions have 250 milliseconds, and their actions are used only if they answer within 50. Searching the screen counts toward that time, and a search stops when the time is up.
 *   A task that waits doesn't use its time while it waits; each part between waits has 2 seconds.
@@ -1240,7 +1253,7 @@ Access Tech Screen Reader turns a script off after 5 errors in a minute, or afte
 *   Text for speech and dialogs is cut at 20,000 characters, braille text at 1,000, log messages at 4,000, and texts for `sf.text` at 10,000. Keys in `sf.storage` are 1 to 200 characters; keys of settings and ids of commands up to 64.
 *   A `.lua` file is up to 1 MB; a `.zip` file up to 5 MB, 5 MB unpacked, and 200 files. `sf.readFile`, `sf.files` and macro files read up to 1 MB.
 
-## Publish a script
+### Publish a script
 
 To share a script, put the `.lua` or `.zip` file in a public repository on GitHub, GitLab, Codeberg, Gitea (gitea.com) or Bitbucket. Users add the repository, or a branch or folder in it, as a script source in **Scripts** > **Script sources** > **Add source**:
 
@@ -1256,9 +1269,9 @@ Access Tech Screen Reader checks installed scripts for a newer `version` once a 
 
 Access Tech Screen Reader signs the scripts in its own repository, [access-tech-hub-scripts](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-scripts). The signature is the last line of `main.lua`, starting with `-- SandFly signature:`, and covers every file of the script. The install dialog shows **Signed by Access Tech Screen Reader.** for a signed script, that the signature doesn't match for a signed script changed after signing, and **Not signed by Access Tech Screen Reader.** for other scripts. A newer version from the Access Tech Screen Reader repository installs without asking only if Access Tech Screen Reader signed it.
 
-## The script builder
+### The script builder
 
-**Scripts** > **New script** makes a script without code, with apps, rules, reading controls, commands, triggers, speech changes, settings and Lua code. The [Scripts and custom labels](user-guide/en/20-scripts.md) chapter of the Access Tech Screen Reader User Guide describes it, in **Build a script**. For script writers:
+**Scripts** > **New script** makes a script without code, with apps, rules, reading controls, commands, triggers, speech changes, settings and Lua code. The [Scripts and custom labels](../user-guide/en/20-scripts.md) chapter of the Access Tech Screen Reader User Guide describes it, in **Build a script**. For script writers:
 
 *   A built script is an ordinary script. The builder writes `main.lua` with the manifest, a line of Lua for each command, trigger and speech change, and the text of **Code** > **Lua code** at the end. It keeps the steps of each command and trigger in a file in `macros/`, run with [`sf.macros.run`](#macros).
 *   The builder adds the permissions its parts need to the manifest. **Code** > **Extra permissions** adds others, such as `java`. Lua code is checked for syntax errors before it is saved.
@@ -1267,11 +1280,862 @@ Access Tech Screen Reader signs the scripts in its own repository, [access-tech-
 *   **Export script** saves a built script as a `.zip` file, which **Import script** installs, still editable in the builder.
 *   **Build a script with AI** and **Change with AI** write a built script from a description. Until the user selects **Accept**, the script runs without the `network` and `java` permissions.
 
-## Example scripts
+### Example scripts
 
-The examples are in [docs/scripting/examples](scripting/examples):
+The examples are in [docs/scripting/examples](../scripting/examples):
 
-*   [example-plugin.lua](scripting/examples/example-plugin.lua): says the name of each app you switch to, and counts how often each app opens. It shows `onAppEnter`, `sf.storage` and switch settings. It comes with Access Tech Screen Reader: **Scripts** > **Add the example script** installs it.
-*   [notepad.lua](scripting/examples/notepad.lua): a notepad in Access Tech Screen Reader windows, opened from the Access Tech Screen Reader menu or with the screen reader modifier key and N. It shows `sf.ui.window`, `items` lists with actions, `sf.ui.confirm` over a window, and storage.
-*   [wikipedia-search.lua](scripting/examples/wikipedia-search.lua): searches Wikipedia and opens the chosen article. It shows a script loaded on demand, `sf.ui.prompt`, `sf.fetch` with JSON, `sf.ui.choose` and `sf.system.openUrl`.
-*   [talking-clock.lua](scripting/examples/talking-clock.lua): says the time every hour or half hour, and on a command. It shows `keepLoaded`, list settings, `onSettingChange` and timers.
+*   [example-plugin.lua](../scripting/examples/example-plugin.lua): says the name of each app you switch to, and counts how often each app opens. It shows `onAppEnter`, `sf.storage` and switch settings. It comes with Access Tech Screen Reader: **Scripts** > **Add the example script** installs it.
+*   [notepad.lua](../scripting/examples/notepad.lua): a notepad in Access Tech Screen Reader windows, opened from the Access Tech Screen Reader menu or with the screen reader modifier key and N. It shows `sf.ui.window`, `items` lists with actions, `sf.ui.confirm` over a window, and storage.
+*   [wikipedia-search.lua](../scripting/examples/wikipedia-search.lua): searches Wikipedia and opens the chosen article. It shows a script loaded on demand, `sf.ui.prompt`, `sf.fetch` with JSON, `sf.ui.choose` and `sf.system.openUrl`.
+*   [talking-clock.lua](../scripting/examples/talking-clock.lua): says the time every hour or half hour, and on a command. It shows `keepLoaded`, list settings, `onSettingChange` and timers.
+
+## Speech API {#api-speech}
+
+An app can ask Access Tech Screen Reader to say text in the user's own Access Tech Screen Reader voice, with their speech engine, rate, pitch and volume. This suits games, automation apps such as Tasker, and remote-access tools that want to talk to a blind user without a speech engine of their own.
+
+### What the user controls
+
+Nothing your app sends is said until the user allows it:
+
+1.  The user turns on **Speech** > **Let other apps speak** in Access Tech Screen Reader. It's off by default.
+2.  The first time your app asks to speak, Access Tech Screen Reader posts a notification that asks the user whether to allow it. Until they choose **Allow**, nothing your app sends is said, and requests aren't saved for later.
+3.  Once your app has called the service or sent a broadcast, it is listed in **Speech** > **Let other apps speak**, with or without the notification. The user can allow or block it there at any time.
+
+Even for an allowed app:
+
+*   If the user turns on **Play a sound before other apps speak**, Access Tech Screen Reader plays a short sound before each thing your app says, so they can tell it apart from Access Tech Screen Reader's own speech.
+*   Nothing is said while Access Tech Screen Reader is off or paused.
+*   Nothing is said while the device is locked, unless your app declares that it speaks while locked and the user allows that too. See [Speaking while the device is locked](#speaking-while-the-device-is-locked).
+*   Each app can speak a few times at once, then about once a second. Requests beyond that are dropped.
+*   Text is said as plain text, without styling.
+*   Interrupting and stopping only affect speech from other apps. Your app can never cut off Access Tech Screen Reader's own speech.
+
+Access Tech Screen Reader doesn't tell your app whether the user allowed it, or whether the text was said.
+
+### Permission
+
+Declare Access Tech Screen Reader's permission in your manifest:
+
+```xml
+<uses-permission android:name="io.github.aaron_gh.sandfly.permission.SPEAK" />
+```
+
+Access Tech Screen Reader checks that your manifest declares the permission, not whether Android granted it: Android grants it only if Access Tech Screen Reader was installed before your app was installed or last updated.
+
+On Android 11 and later, also make Access Tech Screen Reader visible to your app:
+
+```xml
+<queries>
+    <package android:name="io.github.aaron_gh.sandfly" />
+</queries>
+```
+
+### Speaking while the device is locked
+
+An app that needs to speak while the device is locked, such as one that reads new messages aloud with the screen off, declares a second permission:
+
+```xml
+<uses-permission android:name="io.github.aaron_gh.sandfly.permission.SPEAK_WHEN_LOCKED" />
+```
+
+Declaring it allows nothing by itself. It's a separate choice from **Allow**:
+
+1.  Allowing your app to speak doesn't allow it while the device is locked.
+2.  The first time your app asks to speak while the device is locked, Access Tech Screen Reader posts a second notification that asks whether to allow that. **Allow** needs the device unlocked first, so that someone holding a locked phone can't choose it. Until the user allows it, nothing your app sends while the device is locked is said.
+3.  The user can turn it on or off at any time with the app's **while the device is locked** switch in **Speech** > **Let other apps speak**. The switch is listed only for apps that declare the permission.
+
+Apps that don't declare the permission never speak while the device is locked. The rate limit and sound apply as at any other time. A device whose Access Tech Screen Reader is older than this feature has no such permission, and says nothing from other apps while it's locked.
+
+### Binding to the service
+
+The service works on every Android version, and is the most reliable way. Copy `screenreader/src/main/aidl/io/github/aaron_gh/sandfly/speech/ISpeechControl.aidl` into your app, keeping the package `io.github.aaron_gh.sandfly.speech`, then bind to it:
+
+```kotlin
+val intent =
+  Intent("io.github.aaron_gh.sandfly.action.SPEECH_CONTROL").setPackage("io.github.aaron_gh.sandfly")
+context.bindService(intent, connection, Context.BIND_AUTO_CREATE)
+```
+
+Once connected:
+
+```kotlin
+val speech = ISpeechControl.Stub.asInterface(binder)
+// Text, interrupt, rate, pitch, volume.
+speech.speak("Level 3", false, 1f, 1f, 1f)
+speech.stop()
+```
+
+| Method | What it does |
+| --- | --- |
+| `speak(text, interrupt, rate, pitch, volume)` | Says `text`. `rate` and `pitch` are multiples of the user's own, from 0.25 to 4. `volume` is from 0 to 1. With `interrupt`, it replaces anything other apps were saying instead of waiting for it. |
+| `stop()` | Stops anything other apps are saying. |
+| `setTypingSpoken(spoken)` | For keyboards, see below. |
+
+Both calls are one-way, so they return at once.
+
+### Keyboards
+
+The app that is the current keyboard speaks as Access Tech Screen Reader's own keyboard echo does. It needs no permission from the user and isn't listed in **Let other apps speak**. It has no rate limit or sound, still speaks while the device is locked, and with `interrupt` it stops all speech, Access Tech Screen Reader's own included. Without `interrupt`, its speech waits for what is being said. Only the service gives this; broadcasts from a keyboard are handled as from any other app.
+
+A keyboard that says what is typed with it calls `setTypingSpoken(true)` when it opens, so that Access Tech Screen Reader doesn't speak that typing too, and `setTypingSpoken(false)` when it stops speaking typing. Access Tech Screen Reader then leaves out what it would say about the on-screen keyboard's changes to the field: typed, deleted and replaced text, and cursor moves and selections. It still speaks its own text navigation and editing, and typing and cursor keys on a physical keyboard or braille display. When the user switches to another keyboard, Access Tech Screen Reader echoes typing again; the keyboard calls `setTypingSpoken(true)` again the next time it is the current keyboard.
+
+### Sending a broadcast
+
+A broadcast is simpler to send, for example from an automation app, but Access Tech Screen Reader has to know which app sent it. So broadcasts work only on Android 14 and later, and only when the sender shares its identity:
+
+```kotlin
+val intent =
+  Intent("io.github.aaron_gh.sandfly.action.SPEAK")
+    .setPackage("io.github.aaron_gh.sandfly")
+    .putExtra("text", "Download finished")
+    .putExtra("interrupt", false)
+val options = BroadcastOptions.makeBasic().setShareIdentityEnabled(true)
+context.sendBroadcast(intent, null, options.toBundle())
+```
+
+| Action | Extras |
+| --- | --- |
+| `io.github.aaron_gh.sandfly.action.SPEAK` | `text` (string, required), `interrupt` (boolean), `rate`, `pitch`, `volume` (numbers, as for `speak`) |
+| `io.github.aaron_gh.sandfly.action.STOP_SPEECH` | None |
+
+Access Tech Screen Reader ignores broadcasts that don't share their identity.
+
+### Scripts
+
+Access Tech Screen Reader scripts don't need any of this. They speak with `sf.speak`, as described in [Writing Access Tech Screen Reader scripts](#api-scripting).
+
+### Deprecated names
+
+These names, from Backtalk, are deprecated:
+
+| Deprecated | Use |
+| --- | --- |
+| `fyi.quin.backtalk.action.SPEECH_CONTROL` | `io.github.aaron_gh.sandfly.action.SPEECH_CONTROL` |
+| `fyi.quin.backtalk.speech.ISpeechControl` | `io.github.aaron_gh.sandfly.speech.ISpeechControl` |
+| `fyi.quin.backtalk.action.SPEAK` | `io.github.aaron_gh.sandfly.action.SPEAK` |
+| `fyi.quin.backtalk.action.STOP_SPEECH` | `io.github.aaron_gh.sandfly.action.STOP_SPEECH` |
+
+The deprecated action binds the deprecated interface, so change both together.
+
+Access Tech Screen Reader 0.8.0 and later still take these names from apps built against them, and log a warning with the tag `SandFlyApi` the first time each app uses one while Access Tech Screen Reader runs. To see the warnings:
+
+```sh
+adb logcat -s SandFlyApi
+```
+
+If your app is a debuggable build, Access Tech Screen Reader also posts a notification that lists the deprecated names it used.
+
+The deprecated names will be removed in a later release. Access Tech Screen Reader 0.7.0 and earlier take only the deprecated names. To work with those too, bind with the new action first and with the deprecated one when `bindService` returns false.
+
+## Braille display API {#api-braille-display}
+
+An app can give Access Tech Screen Reader a braille display that Access Tech Screen Reader can't reach on its own, such as the built-in keys and cells of a braille notetaker, or a display behind its maker's own software. Access Tech Screen Reader then works with it as it does with a display connected through Bluetooth or USB: the keys navigate and type, and the cells show what Access Tech Screen Reader shows.
+
+### What the user controls
+
+A display can read everything Access Tech Screen Reader shows, which can be anything on the screen, and its keys can do anything that a braille display's keys can, so it can control the device. Access Tech Screen Reader only uses displays from apps that the user allows in Access Tech Screen Reader, after a warning that says so:
+
+- When Access Tech Screen Reader finds an app that can be a display and the user hasn't answered for it yet, it asks with a notification, which opens the warning.
+- An app can also open the warning itself (see below).
+- **Displays from other apps** in Access Tech Screen Reader's braille display settings lists every app that can be a display, and the user can allow or stop allowing each one there. Allowing one there shows the warning too.
+
+While a display from an app is in use, Access Tech Screen Reader shows a notification that says which app it is. Access Tech Screen Reader doesn't limit what an allowed display sends or how quickly.
+
+### Your app's manifest
+
+Declare the permission, which only lets your app ask to be a display, and provide a service that only Access Tech Screen Reader can bind:
+
+```xml
+<uses-permission android:name="io.github.aaron_gh.sandfly.permission.BRAILLE_DISPLAY" />
+
+<application>
+    <service
+        android:name=".DisplayService"
+        android:exported="true"
+        android:permission="io.github.aaron_gh.sandfly.permission.BIND_BRAILLE_DISPLAY">
+        <intent-filter>
+            <action android:name="io.github.aaron_gh.sandfly.action.BRAILLE_DISPLAY" />
+        </intent-filter>
+    </service>
+</application>
+```
+
+Access Tech Screen Reader checks that your manifest declares the permission, not whether Android granted it: Android grants it only if Access Tech Screen Reader was installed before your app was installed or last updated.
+
+On Android 11 and later, also make Access Tech Screen Reader visible to your app, so that you can reach it:
+
+```xml
+<queries>
+    <package android:name="io.github.aaron_gh.sandfly" />
+</queries>
+```
+
+Access Tech Screen Reader binds your service once the user allows your app, and keeps it bound while it's running, so your app keeps running while Access Tech Screen Reader does; it binds it again if it stops. Access Tech Screen Reader looks for displays when it starts, when an app is installed or updated, and when the user allows or stops allowing one.
+
+To ask the user straight away, rather than waiting for the notification from Access Tech Screen Reader, open the warning:
+
+```kotlin
+context.startActivity(
+  Intent("io.github.aaron_gh.sandfly.action.ASK_BRAILLE_DISPLAY")
+    .setPackage("io.github.aaron_gh.sandfly")
+    .putExtra("io.github.aaron_gh.sandfly.extra.PACKAGE", context.packageName)
+    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+```
+
+It does nothing if your app is allowed already. To have Access Tech Screen Reader look for displays again, such as after your app's hardware appears, send:
+
+```kotlin
+context.sendBroadcast(
+  Intent("io.github.aaron_gh.sandfly.action.BRAILLE_DISPLAYS_CHANGED").setPackage("io.github.aaron_gh.sandfly"))
+```
+
+### The interface
+
+Copy `braille/brailledisplay/src/phone/aidl/io/github/aaron_gh/sandfly/braille/IBrailleDisplay.aidl` and `IBrailleDisplayHost.aidl` into your app, keeping the package `io.github.aaron_gh.sandfly.braille`. Your service returns an `IBrailleDisplay`, and Access Tech Screen Reader gives it an `IBrailleDisplayHost` to call:
+
+```kotlin
+class DisplayService : Service() {
+  private var host: IBrailleDisplayHost? = null
+
+  private val display =
+    object : IBrailleDisplay.Stub() {
+      override fun onHostConnected(host: IBrailleDisplayHost) {
+        this@DisplayService.host = host
+        // When your hardware is ready: its name and number of text cells.
+        host.start("Example display", 40)
+      }
+
+      override fun showCells(cells: ByteArray) {
+        // Show cells on the hardware.
+      }
+    }
+
+  override fun onBind(intent: Intent): IBinder = display
+}
+```
+
+| `IBrailleDisplayHost` method | What it does |
+| --- | --- |
+| `start(name, cellCount)` | The display is ready, with this name and number of text cells. Use 0 for a display that only has keys. Call it again if either changes. |
+| `stop()` | The display can't be used any more, for example because its hardware went away. Call `start` when it's back. |
+| `brailleKeys(dots, space)` | Braille keys pressed together, with bit 0 for dot 1 up to bit 7 for dot 8, and whether the space bar was one of them. They run the same command as on any other braille display, and otherwise type. Send `brailleKeys(0, true)` for the space bar alone. |
+| `command(name, argument)` | Runs a braille display command for one of your other keys. `name` is the name of a command in Access Tech Screen Reader's `BrailleInputEvent` without its `CMD_` prefix, such as `NAV_ITEM_NEXT`, `NAV_PAN_DOWN`, `ACTIVATE_CURRENT` or `GLOBAL_BACK`. For `ROUTE`, `argument` is the cell, counting from 0; otherwise it's 0. |
+
+`showCells(cells)` gives your display what to show, one byte per cell, with the same bits as `brailleKeys`.
+
+All of these calls are one-way, so they return at once.
+
+### One display at a time
+
+Access Tech Screen Reader uses one display at a time. A display connected through Bluetooth or USB comes first: while one is connected, displays from apps wait, and one that is in use steps aside when it connects and comes back when it disconnects. If several allowed apps start a display, Access Tech Screen Reader uses the first, and the others wait until it stops.
+
+### Deprecated names
+
+These names, from Backtalk, are deprecated:
+
+| Deprecated | Use |
+| --- | --- |
+| `fyi.quin.backtalk.action.BRAILLE_DISPLAY` | `io.github.aaron_gh.sandfly.action.BRAILLE_DISPLAY` |
+| `fyi.quin.backtalk.braille.IBrailleDisplay` | `io.github.aaron_gh.sandfly.braille.IBrailleDisplay` |
+| `fyi.quin.backtalk.braille.IBrailleDisplayHost` | `io.github.aaron_gh.sandfly.braille.IBrailleDisplayHost` |
+| `fyi.quin.backtalk.action.ASK_BRAILLE_DISPLAY` | `io.github.aaron_gh.sandfly.action.ASK_BRAILLE_DISPLAY` |
+| `fyi.quin.backtalk.extra.PACKAGE` | `io.github.aaron_gh.sandfly.extra.PACKAGE` |
+| `fyi.quin.backtalk.action.BRAILLE_DISPLAYS_CHANGED` | `io.github.aaron_gh.sandfly.action.BRAILLE_DISPLAYS_CHANGED` |
+
+Access Tech Screen Reader binds a service with the deprecated action through the deprecated interfaces, so change the action and both interfaces together. A service with both actions is bound through the new interfaces. For `BRAILLE_DISPLAYS_CHANGED`, the warning names your app only on Android 14 and later, when the broadcast shares its identity.
+
+Access Tech Screen Reader 0.8.0 and later still take these names from apps built against them, and log a warning with the tag `SandFlyApi` the first time each app uses one while Access Tech Screen Reader runs. To see the warnings:
+
+```sh
+adb logcat -s SandFlyApi
+```
+
+If your app is a debuggable build, Access Tech Screen Reader also posts a notification that lists the deprecated names it used.
+
+The deprecated names will be removed in a later release. Access Tech Screen Reader 0.7.0 and earlier take only the deprecated names. To work with those too, declare both actions, and in `onBind` return the interface that matches the action of the intent.
+
+## Direct touch API {#api-direct-touch}
+
+With direct touch, touches go straight to your app instead of to Access Tech Screen Reader's explore by touch. An app can take direct touch on the whole screen or only on parts of it, such as a game board, while explore by touch keeps working on the rest of the screen. It can declare this in its manifest, by activity and by a state it sets, and change it while it runs.
+
+### What the user controls
+
+*   Direct touch is turned on for your app the first time Access Tech Screen Reader sees it, if your app declares where it wants direct touch or declares the permission below. The user can turn it off for your app at any time in **Touch** > **Direct touch**, and nothing your app declares or asks for has any effect then.
+*   Access Tech Screen Reader takes touch back when a dialog appears, another app opens on top of yours, the notification shade or quick settings open, a text field takes focus, or the screen turns off. Touch goes back to your app's areas when they're gone.
+*   System windows, such as the status bar, stay with Access Tech Screen Reader. So does the keyboard, unless the user turns on direct typing for your app. The navigation bar takes touches directly only when the user turns on **Tap to activate navigation bar buttons**.
+*   Access Tech Screen Reader says "Direct touch on" when your app's areas start taking touches, and "Direct touch off" when they stop, unless the user turned off **Speak when direct touch changes**.
+
+### Which areas apply
+
+While your app is in front, Access Tech Screen Reader uses the first of these that applies:
+
+1.  The last request your app made while it runs, until it calls `reset`.
+2.  The rules in your manifest declaration that match the current activity and state.
+3.  No direct touch, for an app that has a declaration or declares the permission.
+4.  The whole screen, for an app with neither, such as a game the user turned on in the **Apps** list or one that declares `dev.nvgt.capability.DIRECT_TOUCH`.
+
+### Declaring areas in the manifest
+
+Add a `<meta-data>` element inside your `<application>` element that names an XML resource:
+
+```xml
+<meta-data
+    android:name="io.github.aaron_gh.sandfly.direct_touch"
+    android:resource="@xml/direct_touch" />
+```
+
+In `res/xml/direct_touch.xml`, each element inside `<direct-touch>` is a rule:
+
+```xml
+<direct-touch>
+    <!-- The whole screen in GameActivity. -->
+    <screen activity=".GameActivity" />
+
+    <!-- The board view in MainActivity while the state is "playing". -->
+    <area activity=".MainActivity" state="playing" view="@id/board" />
+
+    <!-- The bottom half of the window in MainActivity while the state is "playing". -->
+    <area activity=".MainActivity" state="playing" top="50%" />
+
+    <!-- A strip 200 dp tall along the bottom of the window while the state is "racing". -->
+    <area state="racing" bottom="100%" height="200dp" />
+
+    <!-- The whole screen in any activity while the state is "racing". -->
+    <screen state="racing" />
+</direct-touch>
+```
+
+| Element | What it gives |
+| --- | --- |
+| `<screen>` | The whole screen. |
+| `<area>` with `view` | The view with that resource ID, wherever it is on screen, while it's shown. Write `@id/board`, `board` or `com.example.game:id/board`. |
+| `<area>` with edges | Part of your app's window, described in [Areas of the window](#areas-of-the-window). |
+
+Each rule can have these conditions. A rule without one applies in every activity or every state.
+
+| Attribute | Matches |
+| --- | --- |
+| `activity` | The activity in front, as the manifest writes it: `.GameActivity`, `GameActivity` or `com.example.game.GameActivity`. `*` matches any activity. |
+| `state` | The state your app last set with `setState`. A rule with a state doesn't match until your app sets that state. |
+
+#### Areas of the window
+
+An `<area>` without `view` takes these attributes, all optional:
+
+| Attribute | Meaning |
+| --- | --- |
+| `left`, `right` | Distance from the window's left edge. |
+| `top`, `bottom` | Distance from the window's top edge. |
+| `width`, `height` | Size, for an area that has only one edge on that axis, or none. |
+
+Each value is a fraction of the window's width or height, as `30%` or `0.3`, a size in dp, as `48dp`, or a size in pixels, as `120px`. Fractions above 100% count as 100%, and values can't be negative.
+
+Every edge is measured from the window's top left corner, not from the opposite side, and an edge that is left out is the window's own edge:
+
+| Declaration | Area |
+| --- | --- |
+| `top="30%"` | From 30% of the way down to the bottom. |
+| `bottom="30%"` | The top 30%. |
+| `left="30%" right="70%"` | The middle 40% of the width, the full height. |
+| `bottom="100%" height="200dp"` | A strip 200 dp tall along the bottom. |
+| `left="100%" width="80dp"` | Nothing: the area starts at the right edge. Use `right="100%" width="80dp"` for a strip along the right side. |
+| `width="150px" height="150px"` | A square of 150 pixels in the top left corner. |
+
+With an edge on each side of an axis, `width` or `height` is ignored. Measurements are from your app's window, which can start below the status bar, not from the screen. Areas are cut off at the window's edges. dp scale with the display's density, and pixels don't, so pixels suit only a known screen size.
+
+When rules for the whole screen and for areas both match, the whole screen applies. Otherwise the matching areas add up. Access Tech Screen Reader reads up to 64 rules and skips elements it doesn't know.
+
+An empty `<direct-touch />` gives no direct touch until your app asks for it.
+
+Access Tech Screen Reader learns which activity is in front when the activity opens. If Access Tech Screen Reader starts while one of your activities is already open, rules that name an activity apply from the next activity that opens. Access Tech Screen Reader reads the declaration again when your app is updated.
+
+### Asking while your app runs
+
+Declare the permission in your manifest:
+
+```xml
+<uses-permission android:name="io.github.aaron_gh.sandfly.permission.DIRECT_TOUCH" />
+```
+
+Access Tech Screen Reader checks that your manifest declares the permission, not whether Android granted it: Android grants it only if Access Tech Screen Reader was installed before your app was installed or last updated.
+
+On Android 11 and later, also make Access Tech Screen Reader visible to your app:
+
+```xml
+<queries>
+    <package android:name="io.github.aaron_gh.sandfly" />
+</queries>
+```
+
+Copy `screenreader/src/main/aidl/io/github/aaron_gh/sandfly/directtouch/IDirectTouch.aidl` into your app, keeping the package `io.github.aaron_gh.sandfly.directtouch`, and bind to the service:
+
+```kotlin
+val intent =
+  Intent("io.github.aaron_gh.sandfly.action.DIRECT_TOUCH").setPackage("io.github.aaron_gh.sandfly")
+context.bindService(intent, connection, Context.BIND_AUTO_CREATE)
+```
+
+Every call passes a client binder: any `Binder` your app creates once and keeps for as long as its process runs. When the process ends, Access Tech Screen Reader drops your app's request and state.
+
+```kotlin
+val client = Binder()
+val directTouch = IDirectTouch.Stub.asInterface(service)
+
+// The whole screen.
+directTouch.requestScreen(client)
+
+// The top half of the screen, and the joystick view wherever it is.
+val board = Rect(0, 0, screenWidth, screenHeight / 2)
+directTouch.requestAreas(client, arrayOf(board), arrayOf("joystick"))
+
+// No direct touch, whatever the manifest declares, until the next request.
+directTouch.stop(client)
+
+// Back to what the manifest declares.
+directTouch.reset(client)
+
+// The state that the manifest's rules match.
+directTouch.setState(client, "playing")
+directTouch.setState(client, null)
+```
+
+| Method | What it does |
+| --- | --- |
+| `requestScreen(client)` | Direct touch on the whole screen. |
+| `requestAreas(client, areas, viewIds)` | Direct touch in `areas`, rectangles in screen pixels, and on the views with the resource IDs in `viewIds`. A bare name, such as `joystick`, is a view in your package. Either array can be empty. Up to 32 of each. |
+| `stop(client)` | No direct touch for your app, even when the user turned it on or the manifest declares it, until your app makes another request or calls `reset`. |
+| `reset(client)` | Drops the request, so that the manifest declaration applies again. |
+| `setState(client, state)` | Sets the state that the declaration's rules match. `null` clears it. |
+
+Each request replaces the one before it. Calls are one-way and return at once. They apply only while your app is in front; a request made in the background applies when your app comes to the front. Areas are limited to your app's window. Rectangles in screen pixels don't follow your layout, so send them again when it changes, or use view IDs, which Access Tech Screen Reader looks up again as your content changes.
+
+If Access Tech Screen Reader restarts, the connection reports `onServiceDisconnected`, then `onServiceConnected` when Access Tech Screen Reader is back. Send your request and state again in `onServiceConnected`.
+
+### Keyboards in an accessibility overlay
+
+A keyboard that has an accessibility service of its own and draws its keys in an accessibility overlay sets the touch exploration pass-through region for that overlay itself. Android keeps one region for all accessibility services, so any region Access Tech Screen Reader set would replace the region of the keyboard. While such a keyboard is the default keyboard, its accessibility service is on and its overlay is on screen, Access Tech Screen Reader adds the bounds of the overlay to every pass-through region it sets, such as for direct touch or the navigation bar. A Access Tech Screen Reader feature that takes the whole pass-through region for a moment, such as the circle menu, still gets it alone, and locking touch still clears it.
+
+To check whether the installed Access Tech Screen Reader does this, read the `io.github.aaron_gh.sandfly.keeps_keyboard_region` meta-data of its direct touch service. It needs no permission, only the `<queries>` element above:
+
+```kotlin
+val keepsKeyboardRegion =
+  context.packageManager
+    .queryIntentServices(
+      Intent("io.github.aaron_gh.sandfly.action.DIRECT_TOUCH").setPackage("io.github.aaron_gh.sandfly"),
+      PackageManager.GET_META_DATA,
+    )
+    .firstOrNull()
+    ?.serviceInfo
+    ?.metaData
+    ?.getBoolean("io.github.aaron_gh.sandfly.keeps_keyboard_region") == true
+```
+
+Access Tech Screen Reader 0.7.0 and earlier have no such meta-data, and can replace the region of the keyboard.
+
+### Deprecated names
+
+These names are deprecated:
+
+| Deprecated | Use |
+| --- | --- |
+| `fyi.quin.backtalk.direct_touch` | `io.github.aaron_gh.sandfly.direct_touch` |
+| `fyi.quin.backtalk.action.DIRECT_TOUCH` | `io.github.aaron_gh.sandfly.action.DIRECT_TOUCH` |
+| `fyi.quin.backtalk.directtouch.IDirectTouch` | `io.github.aaron_gh.sandfly.directtouch.IDirectTouch` |
+
+The deprecated action binds the deprecated interface, so change both together. A manifest with both meta-data keys is read with the new one.
+
+Access Tech Screen Reader 0.8.0 and later still take these names from apps built against them, and log a warning with the tag `SandFlyApi` the first time each app uses one while Access Tech Screen Reader runs. To see the warnings:
+
+```sh
+adb logcat -s SandFlyApi
+```
+
+If your app is a debuggable build, Access Tech Screen Reader also posts a notification that lists the deprecated names it used.
+
+The deprecated names will be removed in a later release. Access Tech Screen Reader 0.7.0 and earlier take only the deprecated names. To work with those too, bind with the new action first and with the deprecated one when `bindService` returns false.
+
+## Keyboard input API {#api-keyboard-input}
+
+An app can take keys from Access Tech Screen Reader: every key or only some, while it is in front or also while another app is. Access Tech Screen Reader leaves the keys an app takes to Android without doing anything with them, so no Access Tech Screen Reader command runs and speech doesn't stop. An app can declare this in its manifest, by activity and by a state it sets, and change it while it runs.
+
+### Where the keys go
+
+Android gives each key to every accessibility service that filters keys, and then, if none of them handles it, to the window with input focus. Taking a key from Access Tech Screen Reader means Access Tech Screen Reader doesn't handle it. Then:
+
+*   While your app is in front, its focused window gets the key, unless another accessibility service handles it.
+*   While your app isn't in front, the key goes to the app in front, unless an accessibility service handles it. To get keys in the background, your app needs an accessibility service of its own that requests key filtering (`flagRequestFilterKeyEvents` and `canRequestFilterKeyEvents`) and handles the keys in `onKeyEvent`.
+
+### What the user controls
+
+*   Every app that declares keyboard input or declares the permission below can take keys, until the user unchecks it in **Keyboard shortcuts** > **Keyboard input to apps**. Nothing your app declares or asks for has any effect then.
+*   The keys of **Turn Access Tech Screen Reader keyboard input on or off** stay with Access Tech Screen Reader. Pressed while your app takes every key, they stop your app from taking any key until it makes a request or sets its state again, or comes to the front again. Pressed again, they give the keys back.
+*   While the device is locked, only an app in front takes keys.
+*   Access Tech Screen Reader says "Keyboard input to" and your app's name when your app starts taking every key, and "Access Tech Screen Reader keyboard input on" when it stops. Taking some keys says nothing.
+*   The volume keys stay with Access Tech Screen Reader unless your app names them. Holding both volume keys to unlock touch always works.
+
+### Which keys apply
+
+For each app, Access Tech Screen Reader uses the first of these that applies:
+
+1.  The last request your app made while it runs, until it calls `reset`.
+2.  The rules in your manifest declaration that match the current activity and state.
+3.  No keys.
+
+The keys of every app add up: a key goes to Android when any app takes it.
+
+### Declaring keys in the manifest
+
+Add a `<meta-data>` element inside your `<application>` element that names an XML resource:
+
+```xml
+<meta-data
+    android:name="io.github.aaron_gh.sandfly.keyboard_input"
+    android:resource="@xml/keyboard_input" />
+```
+
+In `res/xml/keyboard_input.xml`, each `<keys>` element inside `<keyboard-input>` is a rule:
+
+```xml
+<keyboard-input>
+    <!-- Every key while RemoteActivity is in front. -->
+    <keys activity=".RemoteActivity" />
+
+    <!-- Every key, also while another app is in front, while the state is "connected". -->
+    <keys state="connected" background="true" />
+
+    <!-- The arrow keys and Space while GameActivity is in front. -->
+    <keys activity=".GameActivity" codes="DPAD_UP DPAD_DOWN DPAD_LEFT DPAD_RIGHT SPACE" />
+
+    <!-- F5 and the volume keys, whatever is in front. -->
+    <keys codes="F5 VOLUME_UP VOLUME_DOWN" background="true" />
+</keyboard-input>
+```
+
+| Attribute | Meaning |
+| --- | --- |
+| `codes` | The keys, separated by spaces or commas: names as `KeyEvent` writes them, with or without `KEYCODE_`, such as `F1` or `KEYCODE_F1`, or numbers. Without `codes`, every key except the volume keys. A name Access Tech Screen Reader doesn't know skips the rule. |
+| `activity` | The activity in front, as the manifest writes it: `.RemoteActivity`, `RemoteActivity` or `com.example.remote.RemoteActivity`. `*` matches any activity. |
+| `state` | The state your app last set with `setState`. A rule with a state doesn't match until your app sets that state. |
+| `background` | `true`: the rule applies also while your app isn't in front. A rule with an `activity` applies only while your app is in front. |
+
+A rule without `activity` or `state` applies in every activity or every state. Matching rules add up. Access Tech Screen Reader reads up to 64 rules, up to 256 keys in each, and skips elements it doesn't know.
+
+An empty `<keyboard-input />` takes no keys until your app asks for them.
+
+Access Tech Screen Reader learns which activity is in front when the activity opens. If Access Tech Screen Reader starts while one of your activities is already open, rules that name an activity apply from the next activity that opens. Access Tech Screen Reader reads the declaration again when your app is updated.
+
+### Asking while your app runs
+
+Declare the permission in your manifest:
+
+```xml
+<uses-permission android:name="io.github.aaron_gh.sandfly.permission.KEYBOARD_INPUT" />
+```
+
+Access Tech Screen Reader checks that your manifest declares the permission, not whether Android granted it: Android grants it only if Access Tech Screen Reader was installed before your app was installed or last updated.
+
+On Android 11 and later, also make Access Tech Screen Reader visible to your app:
+
+```xml
+<queries>
+    <package android:name="io.github.aaron_gh.sandfly" />
+</queries>
+```
+
+Copy `screenreader/src/main/aidl/io/github/aaron_gh/sandfly/keyboardinput/IKeyboardInput.aidl` into your app, keeping the package `io.github.aaron_gh.sandfly.keyboardinput`, and bind to the service:
+
+```kotlin
+val intent =
+  Intent("io.github.aaron_gh.sandfly.action.KEYBOARD_INPUT").setPackage("io.github.aaron_gh.sandfly")
+context.bindService(intent, connection, Context.BIND_AUTO_CREATE)
+```
+
+Every call passes a client binder: any `Binder` your app creates once and keeps for as long as its process runs. When the process ends, Access Tech Screen Reader drops your app's request and state.
+
+```kotlin
+val client = Binder()
+val keyboardInput = IKeyboardInput.Stub.asInterface(service)
+
+// Every key, also while another app is in front.
+keyboardInput.requestAllKeys(client, true)
+
+// F1 to F4 while your app is in front.
+keyboardInput.requestKeys(
+  client,
+  intArrayOf(KeyEvent.KEYCODE_F1, KeyEvent.KEYCODE_F2, KeyEvent.KEYCODE_F3, KeyEvent.KEYCODE_F4),
+  false,
+)
+
+// No keys, whatever the manifest declares, until the next request.
+keyboardInput.stop(client)
+
+// Back to what the manifest declares.
+keyboardInput.reset(client)
+
+// The state that the manifest's rules match.
+keyboardInput.setState(client, "connected")
+keyboardInput.setState(client, null)
+```
+
+| Method | What it does |
+| --- | --- |
+| `requestAllKeys(client, background)` | Every key except the volume keys. With `background` true, also while your app isn't in front. |
+| `requestKeys(client, keyCodes, background)` | The keys with the key codes in `keyCodes`, up to 256, the volume keys too when listed. With `background` true, also while your app isn't in front. |
+| `stop(client)` | No keys for your app, even when the manifest declares them, until your app makes another request or calls `reset`. |
+| `reset(client)` | Drops the request, so that the manifest declaration applies again. |
+| `setState(client, state)` | Sets the state that the declaration's rules match. `null` clears it. |
+
+Each request replaces the one before it. Calls are one-way and return at once. A request without `background` applies only while your app is in front; made in the background, it applies when your app comes to the front.
+
+A key goes where its press went: when your app starts or stops taking a key while it is held down, its repeats and release still go where the press went.
+
+If Access Tech Screen Reader restarts, the connection reports `onServiceDisconnected`, then `onServiceConnected` when Access Tech Screen Reader is back. Send your request and state again in `onServiceConnected`.
+
+Access Tech Screen Reader 0.8.0 and earlier have no keyboard input service: `bindService` returns false.
+
+## Item file format {#api-item-files}
+
+An item file holds Access Tech Screen Reader items: macros, gesture profiles, keymaps, gestures and keyboard shortcuts in apps, settings profiles, dictionary entries, custom braille characters and custom voice commands. Item files can be exported, shared, edited, written by hand or written by an AI chat, and imported on any phone with Access Tech Screen Reader.
+
+An item file is not a settings file. Back up and restore > Export settings writes every setting; an item file holds only the items in it.
+
+### Export and import
+
+Each screen of items has Export to file and Import from file. Export to file on a list screen writes every item in the list; Export to file on an item's screen writes that item alone.
+
+| Items | Screen |
+| --- | --- |
+| Macros | Settings > Macros |
+| Gestures | Settings > Gestures (exports the gesture layout in use as a gesture profile) |
+| Gesture profiles | Settings > Gestures > Gesture profiles |
+| Gestures in apps | Settings > Gestures > Gestures in apps |
+| Keyboard shortcuts in apps | Settings > Keyboard shortcuts > Keyboard shortcuts in apps |
+| Keymaps | Settings > Keyboard shortcuts (exports the keymap in use) |
+| Settings profiles | Settings > Settings profiles |
+| Speech dictionary | Settings > Speech > Speech dictionary |
+| Symbol dictionary | Settings > Speech > Symbol dictionary |
+| Braille dictionary | Settings > Braille > Braille dictionary |
+| Custom braille characters | Settings > Braille > Braille keyboard > Custom braille characters |
+| Custom voice commands | Settings > Voice commands |
+
+Import from file on any of these screens imports everything in the file. An imported item replaces the item of the same kind with the same name, ignoring case; other items stay. Dictionary entries replace entries with the same text to find in the same app. Custom braille characters replace those with the same text in the same braille table. Custom voice commands replace those with the same phrase.
+
+After an import, Access Tech Screen Reader lists what it left out: unknown commands, gestures, keys and settings, entries without a name, and regular expressions it refuses.
+
+Back up and restore > Export file format reference writes this document followed by the gestures, commands and settings of the phone, with the value each setting has now. Give that file to an AI chat together with a description of the items to write.
+
+### The file
+
+An item file is a JSON object. `format` is `"sandfly-items"` and `version` is `1`. Each kind of item is a list under its own name. A file can hold any of the lists, in any order. A file uploaded to the Access Tech Screen Reader directory can also have a `description` text, which the directory shows; importing ignores it.
+
+```json
+{
+  "format": "sandfly-items",
+  "version": 1,
+  "macros": [],
+  "gestureProfiles": [],
+  "keymaps": [],
+  "apps": [],
+  "settingsProfiles": [],
+  "speechDictionary": [],
+  "symbolDictionary": [],
+  "brailleDictionary": [],
+  "brailleCharacters": [],
+  "voiceCommands": []
+}
+```
+
+Text before the first `{` and after the last `}` is ignored, so a reply copied from an AI chat with its code fence can be saved and imported as it is. Comments starting with `//` or `#` are allowed. A file can be at most 2 MB, with at most 1,000 items in each list.
+
+### Commands
+
+Gestures, keyboard shortcuts, macro steps and voice commands run commands. A command is written as its value, such as `"READ_FROM_TOP"` or `"NEXT"`. The file format reference lists the value and name of every command on the phone. `"UNASSIGNED"` runs nothing, so that a gesture or keys do nothing in an app or profile.
+
+An Open app command is `"OPEN_APP:"` followed by the app's package name, such as `"OPEN_APP:com.google.android.gm"`, or by the component the file format reference lists. The app must be installed when the file is imported.
+
+A macro's command is `"MACRO:"` followed by the macro's `id` in the file, or by its name: `"MACRO:Open mail"`. A gesture profile's command is `"GESTURE_PROFILE:"` followed by its `id` or name; `"GESTURE_PROFILE:"` alone changes to Default. Exported files use IDs and include the macros that their items run.
+
+### Gestures
+
+A gesture is written as its key, such as `"pref_shortcut_up"` for Swipe up. The file format reference lists the key and name of every gesture.
+
+### Keyboard shortcuts
+
+A keyboard shortcut is written as its keys joined with `+`, such as `"Access Tech Screen Reader+Shift+Right"` or `"Ctrl+Alt+H"`. `Access Tech Screen Reader` is the keymap's Access Tech Screen Reader key. Modifiers are `Shift`, `Ctrl`, `Alt`, `Meta`, `Sym` and `Fn`. A key is a letter, a digit, or a name: `Left`, `Right`, `Up`, `Down`, `Enter`, `Space`, `Backspace`, `Delete`, `Escape`, `Tab`, `PageUp`, `PageDown`, `Home`, `End`, `Insert`, `Menu`, `Grave`, `Minus`, `Equals`, `LeftBracket`, `RightBracket`, `Backslash`, `Semicolon`, `Apostrophe`, `Comma`, `Period`, `Slash`, or Android's name for the key without `KEYCODE_`, such as `F5` or `Numpad_5`. Names are not case-sensitive.
+
+A sequence, as in the Access Tech Screen Reader keymap, has its first keys, a comma and the second key: `"Access Tech Screen Reader+O, H"`. The Access Tech Screen Reader key pressed twice is `"Access Tech Screen Reader twice"`.
+
+The keyboard phone keymap also takes presses. Modifier keys pressed on their own end with `alone`: `"Access Tech Screen Reader alone"`, `"Access Tech Screen Reader+Shift alone"`. A key or modifier keys pressed twice in a row end with `twice`: `"Enter twice"`, `"Alt alone twice"`. Keys held down end with `held`: modifier keys on their own, `"Alt+Shift held"`, or a key, `"K held"`, which outside typing runs its shortcut when held and the key's own shortcut when pressed briefly.
+
+### Macros
+
+```json
+{
+  "id": "open-mail",
+  "name": "Open mail",
+  "condition": [{ "test": "keyboard", "not": true }],
+  "steps": [
+    { "type": "open_app", "app": "OPEN_APP:com.google.android.gm" },
+    { "type": "tap", "label": "Compose", "timeout": 5000 },
+    { "type": "wait", "ms": 500 },
+    { "type": "command", "command": "READ_FROM_TOP" }
+  ]
+}
+```
+
+`id` is optional; other items in the file can name the macro by it. `condition` is optional; without it the macro always runs. `app` is optional: the package name of the app the macro runs in, such as `"com.whatsapp"`; without it the macro runs in all apps. A macro without `app` whose `condition` has an `app` test that isn't reversed, and no `"or"`, gets that test's package as its `app`. `"actions": true` lists the macro in the Actions menu of the items of its app, or of all apps. `actionsCondition` is optional, a condition like `condition`: with it, the macro is listed in the Actions menu only while the condition is met, such as `[{ "test": "focused", "label": "Send", "not": true }]`. `"silentStop": true` stops the macro without speech when the item of a step isn't found or a `wait_until` times out. `folder` is optional: the name of the folder that lists the macro on the **Macros** screen, among the folders of its app or of all apps, such as `"Messages"`. A macro without `folder` stays in the folder of the macro it replaces.
+
+Steps, by `type`:
+
+| Type | Fields | What it does |
+| --- | --- | --- |
+| `command` | `command` | Runs a command |
+| `wait` | `ms` | Waits, up to 600000 ms |
+| `tap` | `label`, `timeout`, `regex`, `field`, `kind` | Taps the item whose text contains `label` |
+| `tap_position` | `x`, `y` | Taps the screen at `x`, `y` in pixels from the top left |
+| `touch_hold` | `label`, `hold`, `slide`, `distance`, `timeout`, `regex`, `field`, `kind` | Touches the centre of the item and holds for `hold` ms, then slides `distance` dp towards `slide` if set, and lifts |
+| `focus_item` | `label`, `timeout`, `regex`, `field`, `kind` | Moves accessibility focus to the item |
+| `speak_item` | `label`, `timeout`, `regex`, `field`, `kind` | Speaks the item |
+| `act_item` | `act`, `label`, `times`, `timeout`, `regex`, `field`, `kind` | Long-presses or scrolls the item `times` times: `act` is `"long_press"`, `"scroll_forward"` or `"scroll_backward"`. A scroll without `label` scrolls the largest list on screen |
+| `speak_text` | `text` | Speaks the text |
+| `open_app` | `app` | Opens an app: its Open app command |
+| `type_text` | `text`, `replace` | Types the text in the focused field; `replace` replaces its text |
+| `if` | `condition` | Runs the steps up to the next `else_if`, `else` or `end_if` when the condition is met |
+| `else_if` | `condition` | |
+| `else` | | |
+| `end_if` | | |
+| `repeat` | `count` | Repeats the steps up to `end_repeat`, up to 1000 times |
+| `repeat_while` | `condition` | Repeats the steps up to `end_repeat` while the condition is met |
+| `end_repeat` | | |
+| `exit_loop` | | Leaves the repeat |
+| `stop` | | Stops the macro |
+| `wait_until` | `condition`, `timeout` | Waits until the condition is met; the macro stops after `timeout` ms |
+
+`timeout` of `tap`, `touch_hold`, `focus_item`, `speak_item` and `act_item` is how long to wait for the item, from 500 to 60000 ms; 3000 by default. `label` is found anywhere in the item's text, description, hint, state or tooltip, ignoring case. With `"regex": true` it is a regular expression. `field` limits the search to `"text"`, `"description"`, `"hint"`, `"state"`, `"tooltip"` or `"id"` (the resource ID). `kind` limits it to items of that type, as `kind` of the `item` test does; without it, any type. `x` and `y` of `tap_position` are from 0 to 10000; the step fails when the position is outside the screen. `hold` of `touch_hold` is from 100 to 600000 ms; 1000 by default. `slide` is `"up"`, `"down"`, `"left"` or `"right"`; without it the touch lifts where it is. `distance` is from 1 to 1000 dp; 100 by default; the end of the slide is kept on the screen. The Speak coordinates command speaks and copies the position of the centre of the focused item. A macro has at most 200 steps.
+
+A condition is a list of tests. Tests are joined with "and"; a test with `"or": true` starts a new group joined with "or". `"not": true` reverses a test. A condition has at most 20 tests.
+
+| Test | Fields | Met when |
+| --- | --- | --- |
+| `item` | `label`, `kind`, `regex`, `field` | An item on screen contains `label` |
+| `focused` | `label`, `kind`, `regex`, `field` | The focused item contains `label`; an empty `label` matches any |
+| `app` | `package` | The app of the active window is `package` |
+| `keyboard` | | The on-screen keyboard is shown |
+| `locked` | | The lock screen is shown |
+
+`kind` is optional: `clickable`, `long_clickable`, `editable`, `scrollable`, `adjustable`, `checkable`, `checked`, `selected`, `heading` or `enabled`. `clickable`, `long_clickable` and `checked` also count an item a few levels around the one with the text; `checked` also counts a checked switch or check box in the row the text is in.
+
+### Gesture profiles
+
+```json
+{
+  "name": "Reading",
+  "swipesBeforeLift": false,
+  "gestures": {
+    "pref_shortcut_up": "READ_FROM_TOP",
+    "pref_shortcut_down": "READ_FROM_CURRENT",
+    "pref_shortcut_right_and_down": "MACRO:Open mail"
+  }
+}
+```
+
+A gesture left out of `gestures` runs what it runs without the profile. `swipesBeforeLift` is optional: Recognize swipes before lifting in this profile. The name Default is taken.
+
+Export to file on the Gestures screen writes the gesture layout in use as one gesture profile, named after the layout, with every gesture. Import from file on the Gestures screen gives the gestures of the file's first gesture profile to the gesture layout in use, instead of adding a profile; gestures left out keep their commands, and `swipesBeforeLift` and the other profiles are not read.
+
+### Keymaps
+
+```json
+{
+  "name": "My keymap",
+  "sandFlyKey": "Insert",
+  "sequences": false,
+  "arrowsNavigate": false,
+  "plainKeys": false,
+  "shortcuts": {
+    "NEXT": "Access Tech Screen Reader+Right",
+    "PREVIOUS": "Access Tech Screen Reader+Left",
+    "READ_FROM_TOP": "Access Tech Screen Reader+A"
+  }
+}
+```
+
+An imported keymap is a custom keymap; choose it in Settings > Keyboard shortcuts > Choose a keymap. Commands left out of `shortcuts` have no keyboard shortcut in it, so start from an exported keymap to change a few shortcuts. Each command has one shortcut, and two commands can't have the same keys.
+
+`sandFlyKey` is `Meta`, `Alt`, `Ctrl+Alt`, `Ctrl+Meta`, `Insert`, `Numpad Insert`, `Sym`, `Right Alt`, `Ctrl`, `Right Shift` or `Fn`; `Meta` by default. `sequences` is whether shortcuts can be sequences. `arrowsNavigate` is whether arrow keys and other shortcuts without the Access Tech Screen Reader key work outside browse mode, as in NVDA. `plainKeys` is optional, `false` by default: whether the Access Tech Screen Reader key with a shortcut without it runs that shortcut anywhere, text fields too, as in the keyboard phone keymap. These three are the defaults of the keymap; export writes the values in use.
+
+`behavior` is optional: the settings in **Keymap behavior** that the keymap has of its own. Settings left out take **Defaults for all keymaps**. Its fields are:
+
+- `text_fields`: **Start editing text fields**, `on_reaching`, `on_tab_or_activation` or `on_activation`.
+- `keys`: **Keys without the Access Tech Screen Reader key**, `browse_mode`, `outside_editing`, `desktop` or `keyboard_phone`.
+- `sequences`: **Shortcuts of two keys in a row**, `on` or `off`.
+- `presses`: **Double presses and held keys**, `on` or `off`.
+
+```json
+"behavior": { "text_fields": "on_activation", "keys": "desktop" }
+```
+
+### Gestures and keyboard shortcuts in apps
+
+```json
+{
+  "package": "org.telegram.messenger",
+  "name": "Telegram",
+  "gestures": { "pref_shortcut_up": "MACRO:Open mail" },
+  "keys": { "Ctrl+Enter": "UNASSIGNED", "Access Tech Screen Reader+M": "READ_FROM_TOP" }
+}
+```
+
+Each item is one app, by its package name, and replaces what that app had. In `keys`, keys without `Access Tech Screen Reader` work without the Access Tech Screen Reader key.
+
+### Settings profiles
+
+```json
+{
+  "name": "Reading",
+  "apps": ["com.amazon.kindle"],
+  "web": false,
+  "reading": true,
+  "editing": false,
+  "selection": false,
+  "keyboards": ["com.example.keyboard/.KeyboardService"],
+  "settings": {
+    "pref_vibration": false,
+    "pref_soundback": true
+  }
+}
+```
+
+`apps`, `web`, `reading`, `editing`, `selection` and `keyboards` are when the profile is used without being chosen: in those apps, in web content, during continuous reading, while text is edited, while selection mode is on and while one of those keyboards is shown. Keyboards are input method IDs, as the list of keyboards of this phone shows them.
+
+`settings` holds each setting the profile sets, by its key, with a value of the type the file format reference shows for it now: `true` or `false`, a number, text in quotes, or a list of texts. A setting saved as text, such as a choice in a list, takes text: `"1.5"`, not `1.5`. `null` sets a setting back to its default while the profile is used. Settings of the braille keyboard and braille display have their file before the key, as the reference shows them: `"braille_keyboard/key"`.
+
+API keys and the state of the phone, such as which tutorials were shown, can't be in a profile.
+
+### Dictionaries
+
+`speechDictionary`, `symbolDictionary` and `brailleDictionary` are lists of entries:
+
+```json
+{ "find": "btw", "replace": "by the way", "regex": false, "wholeWord": true, "app": "", "appName": "" }
+```
+
+`replace` can be empty, which removes the text. `regex` and `wholeWord` are optional, and the symbol dictionary has neither. `app` is a package name, for an entry used in one app; empty for every app. In the speech dictionary, `engine` is the package name of a text-to-speech engine, for an entry used only with that engine; missing or empty for every engine. Regular expressions that repeat a group with repetition or alternatives in it, such as `(a+)+`, are refused. The symbol dictionary holds at most 500 entries, the speech and braille dictionaries at most 5000 after an import.
+
+### Custom braille characters
+
+`brailleCharacters` is a list of text typed with braille cells of your choice, each in one braille table:
+
+```json
+{ "text": ")", "cells": "56-2356", "table": "POLISH" }
+```
+
+`text` is 1 to 50 characters. `cells` is the dot numbers of each cell, 1 to 8, with cells separated by hyphens; at most 20 cells. `table` is the braille table's code name, such as `"POLISH"`, `"POLISH_COMP8"`, `"UEB"` or `"GERMAN"`; a file exported from Custom braille characters shows the code names of the tables in use. At most 500 custom braille characters are kept.
+
+### Custom voice commands
+
+```json
+{ "phrase": "open mail", "command": "MACRO:Open mail" }
+```
+
+At most 500 custom voice commands are kept.
