@@ -57,7 +57,7 @@ import java.util.concurrent.Executors
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 
 /**
- * A row for each of Backtalk's sounds in a theme, where the user can choose a sound file to play in
+ * A row for each of the built-in theme's sounds in a theme, where the user can choose a sound file to play in
  * its place. The theme is a draft ([ARG_DRAFT]), an installed theme ([ARG_THEME]), which stays out
  * of use while it is changed, or else the theme in use. Files are copied in on a background thread.
  */

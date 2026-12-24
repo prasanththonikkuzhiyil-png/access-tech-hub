@@ -814,7 +814,8 @@ object SoundThemes {
     val theme =
       SoundTheme(
         BACKTALK,
-        stored?.manifest ?: SoundThemeManifest(name = BACKTALK_NAME),
+        // Ours, whatever name an older stored manifest carries.
+        stored?.manifest?.copy(name = BACKTALK_NAME) ?: SoundThemeManifest(name = BACKTALK_NAME),
         directory,
       )
     // The sounds the built-in theme has none of, unless a sound of the person's own is there: a
@@ -924,7 +925,7 @@ object SoundThemes {
   }
 
   /** The name of Backtalk's theme in theme files, which the settings show translated. */
-  private const val BACKTALK_NAME = "Backtalk"
+  private const val BACKTALK_NAME = "Access Tech"
 
   /**
    * The sounds the built-in theme has no sound for, so that they play nothing and the settings say

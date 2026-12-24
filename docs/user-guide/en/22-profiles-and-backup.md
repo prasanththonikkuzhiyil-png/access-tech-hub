@@ -103,7 +103,7 @@ The .zip file holds every Access Tech Screen Reader setting, and:
 - Custom labels.
 - Settings profiles. The settings are saved as they are without profiles, and the profiles separately.
 - Installed scripts.
-- Sound themes, and the sounds you changed in the Backtalk theme.
+- Sound themes, and the sounds you changed in the Access Tech theme.
 - The wallpaper image.
 
 It leaves out:
