@@ -1918,13 +1918,6 @@ public class SpeechControllerImpl implements SpeechController {
     FeedbackItemFilter filter = new FeedbackItemFilter();
     if (SpeechController.hasQueueModeFlagSet(queueMode, QUEUE_MODE_BIT_INTERRUPT)) {
       filter.addFeedbackItemPredicate(new FeedbackItemInterruptiblePredicate());
-      // Speech that follows the user's own move takes the place of whatever is speaking or queued,
-      // including an announcement that resists other speech, so that the item the user landed on is
-      // never held back. Speech in this mode is itself uninterruptible by everything else.
-      if (SpeechController.hasQueueModeFlagSet(
-          queueMode, QUEUE_MODE_BIT_INTERRUPTIBLE_BY_SAME_MODE)) {
-        filter.addFeedbackItemPredicate(new FeedbackItemAnyPredicate());
-      }
       // SandFly: notifications resist new speech, so that an app's own speech doesn't cut them
       // off. Speech that follows a gesture or key the user made after a notification was handed
       // to speech does, as the user has moved on.
@@ -3700,14 +3693,6 @@ public class SpeechControllerImpl implements SpeechController {
       }
 
       return item.isInterruptibleByNewSpeech();
-    }
-  }
-
-  /** Accepts every item, so that new speech takes the place of whatever is speaking or queued. */
-  private static class FeedbackItemAnyPredicate implements FeedbackItemPredicate {
-    @Override
-    public boolean accept(FeedbackItem item) {
-      return true;
     }
   }
 

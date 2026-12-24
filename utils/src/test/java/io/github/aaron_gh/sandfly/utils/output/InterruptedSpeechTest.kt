@@ -76,28 +76,6 @@ class InterruptedSpeechTest {
       /* removeUnnecessarySpans= */ false,
     )
 
-  /** The text of each item handed to the queue, in order. */
-  private val queued = mutableListOf<String>()
-
-  /** The text of each item that started speaking, in order, so a queued item is not among them. */
-  private val started = mutableListOf<String>()
-
-  init {
-    controller.setSpeechListener(
-      object : SpeechController.SpeechControllerListener {
-        override fun onUtteranceQueued(utterance: FeedbackItem) {
-          queued += utterance.firstSpokenText?.toString() ?: ""
-        }
-
-        override fun onUtteranceStarted(utterance: FeedbackItem) {
-          started += utterance.firstSpokenText?.toString() ?: ""
-        }
-
-        override fun onUtteranceCompleted(utteranceIndex: Int, status: Int) {}
-      }
-    )
-  }
-
   private fun speak(text: String, queueMode: Int) {
     controller.speak(text, queueMode, /* flags= */ 0, /* speechParams= */ null, /* eventId= */ null)
   }
@@ -123,42 +101,5 @@ class InterruptedSpeechTest {
     speak("Next message", SpeechController.QUEUE_MODE_INTERRUPT)
 
     assertEquals(listOf("2 selected" to false), tts.spoken)
-  }
-
-  @Test
-  fun aFastSwipeInterruptsTheItemBeforeIt() {
-    speak("Home, button", MOVE)
-    speak("Back, button", MOVE)
-
-    // Both items started, so the item he swiped to did not wait its turn behind the one before.
-    assertEquals(listOf("Home, button", "Back, button"), started)
-    assertEquals(listOf("Home, button", "Back, button"), queued)
-  }
-
-  @Test
-  fun whatTheAppSaysDoesNotCutOffTheItemTheUserMovedTo() {
-    speak("Home, button", MOVE)
-    speak("Home", SpeechController.QUEUE_MODE_INTERRUPT)
-
-    // The window name waits behind the item, so it never starts and never cuts it off.
-    assertEquals(listOf("Home, button"), started)
-    assertEquals(listOf("Home, button", "Home"), queued)
-  }
-
-  @Test
-  fun aFastSwipeTakesThePlaceOfAnAnnouncementThatResistsOtherSpeech() {
-    speak("Announcement", SpeechController.QUEUE_MODE_GLOBALLY_UNINTERRUPTED)
-    speak("Home, button", MOVE)
-    speak("Back, button", MOVE)
-
-    assertEquals(
-      listOf("Announcement" to false, "Home, button" to true, "Back, button" to true),
-      tts.spoken,
-    )
-  }
-
-  private companion object {
-    /** The mode of the item a swipe or a touch lands on. */
-    const val MOVE = SpeechController.QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_EXCEPT_BY_SAME_MODE
   }
 }

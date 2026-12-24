@@ -21,7 +21,6 @@ import static io.github.aaron_gh.sandfly.screenreader.compositor.CompositorUtils
 import static io.github.aaron_gh.sandfly.screenreader.compositor.SandFlyFeedbackProvider.EMPTY_FEEDBACK;
 import static io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils.WINDOW_TYPE_PICTURE_IN_PICTURE;
 import static io.github.aaron_gh.sandfly.utils.output.SpeechController.QUEUE_MODE_FLUSH_ALL;
-import static io.github.aaron_gh.sandfly.utils.output.SpeechController.QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_EXCEPT_BY_SAME_MODE;
 import static io.github.aaron_gh.sandfly.utils.output.SpeechController.QUEUE_MODE_QUEUE;
 
 import android.content.Context;
@@ -253,7 +252,7 @@ public final class EventTypeViewAccessibilityFocusedFeedbackRule {
 
     return EventFeedback.builder()
         .setTtsOutput(Optional.of(ttsOutput))
-        .setQueueMode(queueMode(isInitialFocus, isDeviceScreenNoTouch, isEventNavigateByUser))
+        .setQueueMode(queueMode(isInitialFocus, isDeviceScreenNoTouch))
         .setTtsAddToHistory(true)
         .setAdvanceContinuousReading(true)
         .setForceFeedbackEvenIfAudioPlaybackActive(
@@ -527,17 +526,7 @@ public final class EventTypeViewAccessibilityFocusedFeedbackRule {
     return "";
   }
 
-  /**
-   * How the focus is spoken. An item the user moved to, by a swipe or by touch, interrupts what is
-   * speaking and is not cut off by anything the app says after it. The next item the user moves to
-   * does interrupt it, so that fast swipes keep up with the user instead of waiting their turn. The
-   * first item of a screen waits its turn; anything else cuts off what is speaking.
-   */
-  private static int queueMode(
-      boolean isInitialFocus, boolean isDeviceScreenNoTouch, boolean isEventNavigateByUser) {
-    if (isEventNavigateByUser) {
-      return QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_EXCEPT_BY_SAME_MODE;
-    }
+  private static int queueMode(boolean isInitialFocus, boolean isDeviceScreenNoTouch) {
     return (isInitialFocus
             && !isDeviceScreenNoTouch
             && !ScreenFeedbackManager.firstItemInterruptsWindowName())
