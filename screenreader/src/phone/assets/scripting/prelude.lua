@@ -67,7 +67,7 @@ end
 sethook(hook, '', HOOK_COUNT)
 
 ---------------------------------------------------------------------------------------------------
--- JSON. Only text crosses to SandFly.
+-- JSON. Only text crosses to Access Tech Screen Reader.
 
 local json = {}
 
@@ -297,7 +297,7 @@ end
 json.null = setmetatable({}, { __tostring = function() return 'null' end, __metatable = false })
 
 ---------------------------------------------------------------------------------------------------
--- Calls to SandFly.
+-- Calls to Access Tech Screen Reader.
 
 local function call(method, args)
   local ok, result = host_call(method, args ~= nil and json.encode(args) or nil)
@@ -340,13 +340,13 @@ local function log(level, ...)
 end
 
 ---------------------------------------------------------------------------------------------------
--- Tasks. Calls that wait for SandFly, such as sf.ui.confirm, yield the task's coroutine with WAIT
--- and a key, and the task goes on when the answer comes.
+-- Tasks. Calls that wait for Access Tech Screen Reader, such as sf.ui.confirm, yield the
+-- task's coroutine with WAIT and a key, and the task goes on when the answer comes.
 
 local WAIT = setmetatable({}, { __metatable = false })
 local waiting = {}
--- The task running now, and the command each task was started for, so that SandFly lets only the
--- touches of an overKeyboard command's own task through the braille keyboard.
+-- The task running now, and the command each task was started for, so that Access Tech Screen
+-- Reader lets only the touches of an overKeyboard command's own task through the braille keyboard.
 local running_task
 local command_of_task = setmetatable({}, { __mode = 'k' })
 -- The tasks started by something the user did in the script, and those they started.
@@ -604,8 +604,8 @@ end
 
 -- Every proxy is guarded, so that a call after the script has unloaded does nothing. In an onDemand
 -- script, each proxy also keeps the script loaded until it has been called once, or for a time,
--- since SandFly can't tell whether a Java object still holds it. A proxy from a table or a function
--- passed straight to a Java method is neither guarded nor counted.
+-- since Access Tech Screen Reader can't tell whether a Java object still holds it. A proxy from a
+-- table or a function passed straight to a Java method is neither guarded nor counted.
 local function safe_java(watch)
   local watched = {}
   for key, value in next, java do
@@ -983,8 +983,8 @@ local function run_command(data)
 end
 
 -- Offers from the Actions menu, the last MAX_OFFERS of them, and the last offer of each reading
--- control with actions, by control: SandFly keeps each control's last list for a while, however
--- many offers come after it.
+-- control with actions, by control: Access Tech Screen Reader keeps each control's last list for
+-- a while, however many offers come after it.
 local MAX_OFFERS = 10
 local offers = {}
 local offer_order = {}
@@ -1914,7 +1914,8 @@ end
 env.sf = sf
 
 ---------------------------------------------------------------------------------------------------
--- Entry points that SandFly calls. They are in the prelude's globals, which the script can't see.
+-- Entry points that Access Tech Screen Reader calls. They are in the prelude's globals, which the
+-- script can't see.
 
 local function with_info(name)
   return function(data)

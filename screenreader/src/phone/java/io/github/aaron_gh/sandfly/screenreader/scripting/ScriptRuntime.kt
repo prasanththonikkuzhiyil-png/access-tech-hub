@@ -213,7 +213,7 @@ class ScriptRuntime(
   override fun isOvertime(): Boolean = SystemClock.uptimeMillis() > deadline
 
   override fun call(method: String, json: String?): String? {
-    val call = calls[method] ?: apiError("SandFly has no $method")
+    val call = calls[method] ?: apiError("Access Tech Screen Reader has no $method")
     call.permission?.let(::requirePermission)
     // Otherwise a script could keep Backtalk's settings from being used, or turn its own
     // permissions back on there.
@@ -909,7 +909,7 @@ class ScriptRuntime(
           unsettled--
         }
         val outcome =
-          if (ok) "value" to value else "error" to (value as? String ?: "SandFly could not do it")
+          if (ok) "value" to value else "error" to (value as? String ?: "Access Tech Screen Reader could not do it")
         dispatch("settle", jsonObject("id" to promiseId, "ok" to ok, outcome))
       }
     }
