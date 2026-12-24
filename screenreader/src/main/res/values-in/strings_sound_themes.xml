@@ -3,8 +3,8 @@
     <string name="title_pref_sound_themes">Tema suara</string>
     <string name="summary_pref_sound_themes">Instal dan pilih kumpulan suara dan getaran, ganti suara tertentu dengan suara Anda sendiri, serta aktifkan suara dan getaran kontrol dan audio 3D.</string>
     <string name="sound_themes_installed_category">Tema terinstal</string>
-    <string name="sound_theme_backtalk">Access Tech Screen Reader</string>
-    <string name="sound_theme_backtalk_description">Suara dan getaran bawaan Access Tech Screen Reader, serta suara Anda sendiri.</string>
+    <string name="sound_theme_backtalk">Access Tech</string>
+    <string name="sound_theme_backtalk_description">Suara dan getaran bawaan Access Tech, serta suara Anda sendiri.</string>
     <string name="sound_theme_in_use">Digunakan</string>
     <string name="sound_theme_by">Oleh <xliff:g id="author" example="Bryan Smart">%1$s</xliff:g></string>
     <string name="sound_theme_license">Lisensi: <xliff:g id="license" example="GPL-2.0">%1$s</xliff:g></string>

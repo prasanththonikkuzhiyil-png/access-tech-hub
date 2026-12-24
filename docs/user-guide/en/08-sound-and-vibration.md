@@ -117,7 +117,7 @@ The **Vibrations** list also has switches for vibrations without a sound: **Anno
 
 ### Sound themes {#sound-themes}
 
-A sound theme is a set of sounds and vibrations that replace the built-in ones. Each theme also has its own **Control sounds and vibrations**, **3D audio** and **Still say the kind of control** settings. The built-in sounds are the **Access Tech Screen Reader** theme, which can't be removed.
+A sound theme is a set of sounds and vibrations that replace the built-in ones. Each theme also has its own **Control sounds and vibrations**, **3D audio** and **Still say the kind of control** settings. The built-in sounds are the **Access Tech** theme, which can't be removed.
 
 **Sound and vibration** > **Sound themes** has these parts:
 

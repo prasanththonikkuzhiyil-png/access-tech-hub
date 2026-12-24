@@ -3,8 +3,8 @@
     <string name="title_pref_sound_themes">Sound themes</string>
     <string name="summary_pref_sound_themes">Install and choose sets of sounds and vibrations, replace single sounds with your own, and turn on control sounds and vibrations and 3D audio.</string>
     <string name="sound_themes_installed_category">Installed themes</string>
-    <string name="sound_theme_backtalk">Access Tech Screen Reader</string>
-    <string name="sound_theme_backtalk_description">Access Tech Screen Reader\'s own sounds and vibrations, and any sounds of your own.</string>
+    <string name="sound_theme_backtalk">Access Tech</string>
+    <string name="sound_theme_backtalk_description">Access Tech\'s own sounds and vibrations, and any sounds of your own.</string>
     <string name="sound_theme_in_use">In use</string>
     <string name="sound_theme_by">By <xliff:g id="author" example="Bryan Smart">%1$s</xliff:g></string>
     <string name="sound_theme_license">Licence: <xliff:g id="license" example="GPL-2.0">%1$s</xliff:g></string>

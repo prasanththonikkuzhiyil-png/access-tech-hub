@@ -7,9 +7,9 @@
     <!-- Sound themes: heading above the installed themes. [CHAR LIMIT=50] -->
     <string name="sound_themes_installed_category">Installed themes</string>
     <!-- Sound themes: name of the theme of SandFly's own sounds and vibrations. [CHAR LIMIT=50] -->
-    <string name="sound_theme_backtalk">Access Tech Screen Reader</string>
+    <string name="sound_theme_backtalk">Access Tech</string>
     <!-- Sound themes: description of the theme of SandFly's own sounds and vibrations. [CHAR LIMIT=NONE] -->
-    <string name="sound_theme_backtalk_description">Access Tech Screen Reader\'s own sounds and vibrations, and any sounds of your own.</string>
+    <string name="sound_theme_backtalk_description">Access Tech\'s own sounds and vibrations, and any sounds of your own.</string>
     <!-- Sound themes: said of the theme that is in use. [CHAR LIMIT=50] -->
     <string name="sound_theme_in_use">In use</string>
     <!-- Sound themes: who made a theme, such as "By Bryan Smart". [CHAR LIMIT=NONE] -->

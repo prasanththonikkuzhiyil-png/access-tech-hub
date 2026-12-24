@@ -2,7 +2,7 @@
 
 A sound theme is a set of sounds and vibrations that replace Access Tech Screen Reader's own, with its own settings
 for control sounds and 3D audio. Install as many as you like and switch between them. Access Tech Screen Reader's
-own sounds are the **Access Tech Screen Reader** theme, which is always there.
+own sounds are the **Access Tech** theme, which is always there.
 
 Sound themes are in Access Tech Screen Reader settings, under **Sound and vibration** > **Sound themes**.
 
@@ -47,7 +47,7 @@ Under **Settings of** the theme in use:
     plays the focus sound with its own vibration, and Access Tech Screen Reader says what kind of control it is.
 *   **3D audio** sets when control sounds play in 3D: with headphones, always, never, or with headphones and centred otherwise.
 *   **Still say the kind of control** says the kind of control, such as "button", after its
-    sound. It is on by default for Access Tech Screen Reader's theme and off for others.
+    sound. It is on by default for the Access Tech theme and off for others.
 *   **Sounds** lists every sound, where you can replace any of them with a sound file of your own,
     preview it, or go back to Access Tech Screen Reader's sound.
 
@@ -55,7 +55,7 @@ Each theme remembers its own **Control sounds and vibrations**, **3D audio** and
 kind of control** settings, so switching themes switches them too. A theme starts with the
 settings in its `theme.json`.
 
-To replace a few sounds without installing anything, use **Sounds** with the Access Tech Screen Reader theme in use.
+To replace a few sounds without installing anything, use **Sounds** with the Access Tech theme in use.
 To share your sounds, select the theme and choose **Save as a theme file**.
 
 ## Creating a theme in Access Tech Screen Reader
