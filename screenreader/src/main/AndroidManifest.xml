@@ -298,7 +298,7 @@
             android:name="io.github.aaron_gh.sandfly.screenreader.ipc.IpcService"
             android:enabled="true"
             android:exported="false"
-            android:label="TalkBackIpcService" />
+            android:label="Access Tech IPC service" />
 
         <!-- Direct touch quick settings tile -->
         <service
