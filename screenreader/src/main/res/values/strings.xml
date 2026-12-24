@@ -1331,6 +1331,8 @@
     <string name="title_pref_category_about">About</string>
     <!-- Title of the About row that shows the app's version and build number. [CHAR LIMIT=40] -->
     <string name="title_pref_about_version">Version</string>
+    <!-- Shown on About, under the version: who makes the app. [CHAR LIMIT=60] -->
+    <string name="title_pref_about_made_by">Made by Access Tech Hub</string>
     <!-- Title of the About row that copies the app's version and the phone's details. [CHAR LIMIT=40] -->
     <string name="title_pref_about_copy_version">Copy version details</string>
     <!-- Summary of the About row that shows the version: the version name, then the build number,

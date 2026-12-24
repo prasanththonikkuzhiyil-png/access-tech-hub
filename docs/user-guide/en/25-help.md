@@ -14,7 +14,7 @@
 - **Share your feedback**: a survey about Access Tech Screen Reader, shown when one is available.
 - **Send feedback**: problem reports and suggestions to the Access Tech Screen Reader developer, which your email app sends. See [](#help-feedback).
 
-**About**, the last row of the main settings screen, opens a screen of its own. It has **Version**, then **Copy version details**, then **Version history**: the release notes of every Access Tech Screen Reader release. See [](#help-version-history). After them are **Licenses and credits**: the licence of Access Tech Screen Reader, the projects it was built from, and the libraries it ships with, and the **Privacy policy**. See [](#help-licences).
+**About**, the last row of the main settings screen, opens a screen of its own. It has **Version**, then **Made by Access Tech Hub**, then **Copy version details**, then **Version history**: the release notes of every Access Tech Screen Reader release. See [](#help-version-history). After them are **Licenses and credits**: the licence of Access Tech Screen Reader, the projects it was built from, and the libraries it ships with, and the **Privacy policy**. See [](#help-licences).
 
 The settings for developers and for finding problems are in **Developer settings**. See [](#help-developer).
 
