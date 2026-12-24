@@ -373,7 +373,7 @@ internal class ScreenOverviewRequester(
 - "potentiallyMatchingNodes": a list of objects like {"uniqueId": 12}, with the numbers of the nodes that match the control, most likely first."""
 
     private const val OVERVIEW_INSTRUCTIONS =
-      """You help a blind person who uses the TalkBack screen reader understand their phone screen. You get a screenshot and a numbered list of the accessibility nodes on the screen.
+      """You help a blind person who uses Access Tech Screen Reader understand their phone screen. You get a screenshot and a numbered list of the accessibility nodes on the screen.
 
 Reply with only a JSON object with these fields:
 - "summary": 2 to 4 sentences about what the screen is for and what is on it. Mention important content that the node list does not describe, such as images, charts, or text in images. Do not list every element.
@@ -383,7 +383,7 @@ Reply with only a JSON object with these fields:
 $UI_ELEMENT_FORMAT"""
 
     private const val QUERY_INSTRUCTIONS =
-      """You help a blind person who uses the TalkBack screen reader understand their phone screen. You get a screenshot, a numbered list of the accessibility nodes on the screen, the conversation so far, and a question.
+      """You help a blind person who uses Access Tech Screen Reader understand their phone screen. You get a screenshot, a numbered list of the accessibility nodes on the screen, the conversation so far, and a question.
 
 Reply with only a JSON object with these fields:
 - "answer": the answer to the question, in plain text.
@@ -394,7 +394,7 @@ $UI_ELEMENT_FORMAT"""
     // For a model on the phone. The result screen shows only the summary, the images and the
     // answer, so nothing else is asked for. The example helps small models keep to the format.
     private const val ON_DEVICE_OVERVIEW_INSTRUCTIONS =
-      """You help a blind person who uses the TalkBack screen reader understand their phone screen. You get a screenshot and a numbered list of the accessibility nodes on the screen.
+      """You help a blind person who uses Access Tech Screen Reader understand their phone screen. You get a screenshot and a numbered list of the accessibility nodes on the screen.
 
 Reply with only a JSON object with these fields:
 - "summary": 2 to 4 sentences about what the screen is for and what is on it. Mention important content that the node list does not describe, such as images, charts, or text in images. Do not list every element.
@@ -403,7 +403,7 @@ Reply with only a JSON object with these fields:
 Example: {"summary": "A chat with Sam. The last message asks about dinner.", "top_images": ["A photo of a dog on a beach"]}"""
 
     private const val ON_DEVICE_QUERY_INSTRUCTIONS =
-      """You help a blind person who uses the TalkBack screen reader understand their phone screen. You get a screenshot, a numbered list of the accessibility nodes on the screen, the conversation so far, and a question.
+      """You help a blind person who uses Access Tech Screen Reader understand their phone screen. You get a screenshot, a numbered list of the accessibility nodes on the screen, the conversation so far, and a question.
 
 Reply with only a JSON object with one field, "answer": the answer to the question, in plain text.
 
