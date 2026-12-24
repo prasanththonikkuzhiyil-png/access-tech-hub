@@ -4,19 +4,19 @@ Access Tech Screen Reader runs on Wear OS watches and on Android TV and Google T
 
 ### Wear OS watches {#devices-watch}
 
-Watches have a Access Tech Screen Reader build of their own, `sandfly-wear.apk`. It has the same settings as phones, except settings for features that watches don't support.
+Watches have a Access Tech Screen Reader build of their own, `AccessTechScreenReader-wear.apk`. It has the same settings as phones, except settings for features that watches don't support.
 
 #### Install Access Tech Screen Reader on a watch {#devices-watch-install}
 
-You install `sandfly-wear.apk` from a computer with adb.
+You install `AccessTechScreenReader-wear.apk` from a computer with adb.
 
-1. Download `sandfly-wear.apk` from the [latest release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/latest) to the computer.
+1. Download `AccessTechScreenReader-wear.apk` from the [latest release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/latest) to the computer.
 2. On the watch, turn on the developer options, then turn on **ADB debugging** and wireless debugging. The steps depend on the watch. On most watches, tap the build number in the **About** settings seven times to show the developer options.
 3. On the computer, connect to the watch with `adb connect` and the address that the wireless debugging setting of the watch shows. Some watches first need to be paired with `adb pair`.
 4. Run:
 
    ```
-   adb install sandfly-wear.apk
+   adb install AccessTechScreenReader-wear.apk
    ```
 
 5. On the watch, turn on Access Tech Screen Reader in the accessibility settings.
@@ -58,7 +58,7 @@ For notifications on Samsung watches, see [](#notifications).
 
 #### Updates on watches {#devices-watch-updates}
 
-A watch updates to new builds of `sandfly-wear.apk`, as described in [](#updates). The watch downloads the update over its own Wi-Fi when Wi-Fi is available, not through the phone, and shows the progress in a notification. If the install prompt doesn't open, such as when the screen turned off during the download, tap the notification **Access Tech Screen Reader update downloaded**.
+A watch updates to new builds of `AccessTechScreenReader-wear.apk`, as described in [](#updates). The watch downloads the update over its own Wi-Fi when Wi-Fi is available, not through the phone, and shows the progress in a notification. If the install prompt doesn't open, such as when the screen turned off during the download, tap the notification **Access Tech Screen Reader update downloaded**.
 
 ### Android TV {#devices-tv}
 

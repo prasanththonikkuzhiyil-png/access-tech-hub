@@ -14,7 +14,7 @@ Some features need a later version of Android, and some need Shizuku or root, wh
 
 ### Install Access Tech Screen Reader {#getting-started-install}
 
-Access Tech Screen Reader is published as an APK file on the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/latest). `AccessTechScreenReader.apk` is for phones, tablets and TVs, and `sandfly-wear.apk` is for watches.
+Access Tech Screen Reader is published as an APK file on the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/latest). `AccessTechScreenReader.apk` is for phones, tablets and TVs, and `AccessTechScreenReader-wear.apk` is for watches.
 
 To install Access Tech Screen Reader on a phone or tablet:
 

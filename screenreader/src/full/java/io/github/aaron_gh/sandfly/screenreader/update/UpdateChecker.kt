@@ -86,7 +86,7 @@ object UpdateChecker {
   /** The phone build. */
   @VisibleForTesting const val PHONE_APK_NAME = "AccessTechScreenReader.apk"
   /** The watch build, so that a watch never installs the phone app. */
-  @VisibleForTesting const val WATCH_APK_NAME = "sandfly-wear.apk"
+  @VisibleForTesting const val WATCH_APK_NAME = "AccessTechScreenReader-wear.apk"
   /** Our phone and watch builds, for the move from Backtalk Aaron. */
   @VisibleForTesting const val MOVE_PHONE_APK_NAME = PHONE_APK_NAME
   @VisibleForTesting const val MOVE_WATCH_APK_NAME = WATCH_APK_NAME

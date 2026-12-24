@@ -139,8 +139,8 @@ class UpdateCheckerTest {
       .getJSONArray("assets")
       .put(
         JSONObject()
-          .put("name", "sandfly-wear.apk")
-          .put("browser_download_url", "https://example.com/sandfly-wear.apk")
+          .put("name", "AccessTechScreenReader-wear.apk")
+          .put("browser_download_url", "https://example.com/AccessTechScreenReader-wear.apk")
       )
     return release.toString()
   }
@@ -153,7 +153,7 @@ class UpdateCheckerTest {
       UpdateChecker.parseRelease(json, 10, "", UpdateChecker.PHONE_APK_NAME)!!.downloadUrl,
     )
     assertEquals(
-      "https://example.com/sandfly-wear.apk",
+      "https://example.com/AccessTechScreenReader-wear.apk",
       UpdateChecker.parseRelease(json, 10, "", UpdateChecker.WATCH_APK_NAME)!!.downloadUrl,
     )
   }
