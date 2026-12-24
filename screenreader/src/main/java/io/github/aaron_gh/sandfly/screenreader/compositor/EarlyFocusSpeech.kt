@@ -108,20 +108,22 @@ class EarlyFocusSpeech(clock: () -> Long = SystemClock::uptimeMillis) {
   }
 
   /** Whether the state that follows focus has already been updated for [event], or it is stale. */
-  fun isHandled(event: AccessibilityEvent): Boolean = match(event) != EarlyFocusMatch.NONE
+  fun isHandled(event: AccessibilityEvent): Boolean =
+    match(event, consume = false) != EarlyFocusMatch.NONE
 
   /**
-   * Returns what was already done for [event]. The node stays remembered until its record expires
-   * or [forget] drops it, so that every focus event the app sends for a node whose focus was spoken
-   * early is dropped, not spoken again after its speech.
+   * Returns what was already done for [event], and forgets the node it matched, so that a later
+   * focus event for the same node is handled as usual.
    */
-  fun match(event: AccessibilityEvent): EarlyFocusMatch {
+  fun consume(event: AccessibilityEvent): EarlyFocusMatch = match(event, consume = true)
+
+  private fun match(event: AccessibilityEvent, consume: Boolean): EarlyFocusMatch {
     if (event.eventType != AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED) {
       return EarlyFocusMatch.NONE
     }
     // Only ask the event for its source, a round trip to the app, when a node could match it.
     val source = if (records.isEmpty()) null else AccessibilityEventUtils.sourceCompat(event)
-    return records.match(source, event.eventTime)
+    return records.match(source, event.eventTime, consume)
   }
 
   companion object {
@@ -229,19 +231,18 @@ class EarlyFocusRecords<T>(
 
   /**
    * Returns what was already done for the focus event of [item] (null when not looked up) sent at
-   * [eventTime]. The entry stays, so that a repeat focus event for the node is answered the same
-   * way; [forget], [clear] and a new focus of the node remove it.
+   * [eventTime], and, if [consume], forgets the entry it matched.
    *
    * The app sends its focus event while Backtalk performs the focus action, so after the action
    * started. An event sent before the latest focus action handled early started is stale: that
    * action took the focus away from its node. An [eventTime] of 0 is unknown.
    */
-  fun match(item: T?, eventTime: Long): EarlyFocusMatch {
+  fun match(item: T?, eventTime: Long, consume: Boolean): EarlyFocusMatch {
     if (item != null) {
       val matches: (Entry<T>) -> Boolean = {
         it.item == item && (eventTime <= 0 || eventTime >= it.actionTime)
       }
-      val entry = entries.find(matches)
+      val entry = if (consume) entries.removeFirst(matches) else entries.find(matches)
       if (entry != null) {
         return if (entry.spoken) EarlyFocusMatch.SPOKEN else EarlyFocusMatch.STATE_UPDATED
       }

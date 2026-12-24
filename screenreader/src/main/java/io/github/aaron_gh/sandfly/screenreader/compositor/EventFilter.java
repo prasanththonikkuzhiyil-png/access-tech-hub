@@ -251,7 +251,7 @@ public class EventFilter {
   }
 
   public void sendEvent(AccessibilityEvent event, @Nullable EventId eventId) {
-    EarlyFocusMatch earlyFocus = earlyFocusSpeech.match(event);
+    EarlyFocusMatch earlyFocus = earlyFocusSpeech.consume(event);
     if (earlyFocus == EarlyFocusMatch.SPOKEN) {
       // Spoken as soon as the focus was set, so this event only goes to the interpreter, which
       // passes it on for other uses, such as image captions.

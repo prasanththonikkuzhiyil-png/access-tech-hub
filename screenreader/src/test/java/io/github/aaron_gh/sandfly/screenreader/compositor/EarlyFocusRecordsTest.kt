@@ -30,27 +30,26 @@ class EarlyFocusRecordsTest {
   private val records = EarlyFocusRecords<String>(maxItems = 4, maxAgeMs = 2_000L, clock = { now })
 
   @Test
-  fun everyFocusEventOfASpokenFocusIsDropped() {
+  fun theEventOfASpokenFocusIsConsumedOnce() {
     records.addSpoken("a", actionTime = 1_000L)
-    assertEquals(SPOKEN, records.match("a", eventTime = 1_001L))
-    // An app that sends the focus event more than once: each repeat is dropped, not spoken again
-    // after the node's speech.
-    assertEquals(SPOKEN, records.match("a", eventTime = 1_500L))
-    assertEquals(SPOKEN, records.match("a", eventTime = 1_900L))
+    assertEquals(SPOKEN, records.match("a", eventTime = 1_001L, consume = false))
+    assertEquals(SPOKEN, records.match("a", eventTime = 1_001L, consume = true))
+    // A later focus of the same node, such as by touch, is spoken.
+    assertEquals(NONE, records.match("a", eventTime = 1_500L, consume = true))
   }
 
   @Test
   fun aFailedEarlySpeechOnlySkipsTheStateUpdate() {
     records.addStateUpdated("a", actionTime = 1_000L)
-    assertEquals(STATE_UPDATED, records.match("a", eventTime = 1_001L))
-    assertEquals(STATE_UPDATED, records.match("a", eventTime = 1_002L))
+    assertEquals(STATE_UPDATED, records.match("a", eventTime = 1_001L, consume = true))
+    assertEquals(NONE, records.match("a", eventTime = 1_002L, consume = true))
   }
 
   @Test
   fun forgettingANodeLetsItsNextFocusBeSpoken() {
     records.addSpoken("a", actionTime = 1_000L)
     records.forget("a")
-    assertEquals(NONE, records.match("a", eventTime = 1_500L))
+    assertEquals(NONE, records.match("a", eventTime = 1_500L, consume = true))
   }
 
   @Test
@@ -58,26 +57,26 @@ class EarlyFocusRecordsTest {
     records.addSpoken("a", actionTime = 1_000L)
     records.addSpoken("b", actionTime = 1_010L)
     records.clear()
-    assertEquals(NONE, records.match("b", eventTime = 1_011L))
+    assertEquals(NONE, records.match("b", eventTime = 1_011L, consume = true))
   }
 
   @Test
   fun entriesExpire() {
     records.addSpoken("a", actionTime = 1_000L)
     now = 3_001L
-    assertEquals(NONE, records.match("a", eventTime = 1_001L))
+    assertEquals(NONE, records.match("a", eventTime = 1_001L, consume = true))
   }
 
   @Test
   fun focusEventsOlderThanTheLatestEarlyFocusAreStale() {
     records.addSpoken("b", actionTime = 1_000L)
-    assertEquals(STALE, records.match("slider", eventTime = 999L))
-    assertEquals(STALE, records.match(null, eventTime = 999L))
-    assertEquals(NONE, records.match("slider", eventTime = 1_000L))
+    assertEquals(STALE, records.match("slider", eventTime = 999L, consume = true))
+    assertEquals(STALE, records.match(null, eventTime = 999L, consume = true))
+    assertEquals(NONE, records.match("slider", eventTime = 1_000L, consume = true))
     // Time unknown.
-    assertEquals(NONE, records.match("slider", eventTime = 0L))
+    assertEquals(NONE, records.match("slider", eventTime = 0L, consume = true))
     // The entry is still there for its own event.
-    assertEquals(SPOKEN, records.match("b", eventTime = 1_002L))
+    assertEquals(SPOKEN, records.match("b", eventTime = 1_002L, consume = true))
   }
 
   @Test
@@ -86,19 +85,17 @@ class EarlyFocusRecordsTest {
     records.addSpoken("b", actionTime = 1_100L)
     records.addSpoken("a", actionTime = 1_200L)
     // The first focus of a, then b, then the second focus of a, each spoken once.
-    assertEquals(STALE, records.match("a", eventTime = 1_001L))
-    assertEquals(SPOKEN, records.match("b", eventTime = 1_101L))
-    assertEquals(SPOKEN, records.match("a", eventTime = 1_201L))
-    // The record stays while it lives, so every event the app sends for that focus of a is dropped
-    // from speech, and still reaches the interpreter, until the record expires.
-    assertEquals(SPOKEN, records.match("a", eventTime = 1_500L))
+    assertEquals(STALE, records.match("a", eventTime = 1_001L, consume = true))
+    assertEquals(SPOKEN, records.match("b", eventTime = 1_101L, consume = true))
+    assertEquals(SPOKEN, records.match("a", eventTime = 1_201L, consume = true))
+    assertEquals(NONE, records.match("a", eventTime = 1_500L, consume = true))
   }
 
   @Test
   fun anEventOfANodeNotLookedUpIsNotMatched() {
     records.addSpoken("a", actionTime = 1_000L)
-    assertEquals(NONE, records.match(null, eventTime = 1_001L))
-    assertEquals(SPOKEN, records.match("a", eventTime = 1_001L))
+    assertEquals(NONE, records.match(null, eventTime = 1_001L, consume = true))
+    assertEquals(SPOKEN, records.match("a", eventTime = 1_001L, consume = true))
   }
 
   @Test
@@ -111,7 +108,7 @@ class EarlyFocusRecordsTest {
     assertFalse(records.consumeReactionToSpokenFocus("a", eventTime = 0L))
     assertFalse(records.consumeReactionToSpokenFocus(null, eventTime = 1_003L))
     // After the focus event used the entry.
-    assertEquals(SPOKEN, records.match("a", eventTime = 1_003L))
+    assertEquals(SPOKEN, records.match("a", eventTime = 1_003L, consume = true))
     assertTrue(records.consumeReactionToSpokenFocus("a", eventTime = 1_050L))
   }
 
