@@ -4813,6 +4813,10 @@ public class FailoverTextToSpeech {
 
     ttsFailures++;
 
+    for (FailoverTtsListener mListener : listeners) {
+      mListener.onEngineRestarted(failedEngine);
+    }
+
     // If there is only one installed engine, or if the current engine
     // hasn't failed enough times, just restart the current engine.
     if ((installedTtsEngines.size() <= 1) || (ttsFailures < MAX_TTS_FAILURES)) {
@@ -6160,6 +6164,9 @@ public class FailoverTextToSpeech {
   public interface FailoverTtsListener {
     /** Called after the class has initialized with a tts engine. */
     default void onTtsInitialized(boolean wasSwitchingEngines, String enginePackageName) {}
+
+    /** Called when the engine in use has gone, and one, perhaps the same, is started again. */
+    default void onEngineRestarted(String enginePackageName) {}
 
     /** Called before an utterance is sent to the TTS engine. */
     default void onBeforeUtteranceRequested(

@@ -62,6 +62,7 @@ object CrashLog {
           "$time pid ${Process.myPid()} thread ${thread.name}\n" + throwable.stackTraceToString()
         file(storage).writeText(text.take(MAX_CHARS))
         saveCopy(context, time, thread, throwable)
+        ProblemLogFile.record("Crash", throwable.javaClass.name)
         // One line in the problems kept for reports: the exception and where it was thrown. Its
         // message is left out, since a message can carry text from a document that failed to read.
         ProblemLog.record(

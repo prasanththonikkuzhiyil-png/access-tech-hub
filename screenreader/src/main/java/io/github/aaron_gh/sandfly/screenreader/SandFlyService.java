@@ -342,6 +342,7 @@ import io.github.aaron_gh.sandfly.screenreader.trainingcommon.TutorialShortcuts;
 import io.github.aaron_gh.sandfly.screenreader.tutorial.TutorialHooks;
 import io.github.aaron_gh.sandfly.screenreader.report.PreferenceChangeLog;
 import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile;
 import io.github.aaron_gh.sandfly.screenreader.report.ProblemReportSender;
 import io.github.aaron_gh.sandfly.screenreader.report.ReportNotes;
 import io.github.aaron_gh.sandfly.screenreader.report.StallLog;
@@ -1071,6 +1072,7 @@ public class SandFlyService extends AccessibilityServiceCompat
     bootReceiver = new BootReceiver();
     ContextCompat.registerReceiver(this, bootReceiver, BootReceiver.getFilter(), RECEIVER_EXPORTED);
     super.onCreate();
+    ProblemLogFile.record("Service created");
 
     this.setTheme(R.style.SandFlyBaseTheme);
 
@@ -1165,6 +1167,7 @@ public class SandFlyService extends AccessibilityServiceCompat
   @Override
   public boolean onUnbind(Intent intent) {
     LogUtils.d(TAG, "onUnbind start");
+    ProblemLogFile.record("Service unbound");
     StallLog.stop();
     stopNodeQueries();
     // First, while Android may still be connected to SandFly.
@@ -1216,6 +1219,7 @@ public class SandFlyService extends AccessibilityServiceCompat
 
   @Override
   public void onDestroy() {
+    ProblemLogFile.record("Service destroyed");
     unlockedBootHandler.removeCallbacks(checkUnlockedBoot);
     AppGestures.setFrontAppRefresh(null);
     AppGestures.setSystemUiActive(null);
@@ -2987,6 +2991,7 @@ public class SandFlyService extends AccessibilityServiceCompat
 
   @Override
   public void onInterrupt() {
+    ProblemLogFile.record("Service interrupted");
     if (ringerModeAndScreenMonitor != null) {
       ringerModeAndScreenMonitor.onSystemInterrupt(
           () -> interruptAllFeedback(/* stopTtsSpeechCompletely= */ false));
@@ -3151,6 +3156,7 @@ public class SandFlyService extends AccessibilityServiceCompat
   protected void onServiceConnected() {
     ExitAfterTurnOff.cancel();
     super.onServiceConnected();
+    ProblemLogFile.record("Service connected");
     // A report sent after the screen reader is turned off, from a new process, includes its log.
     ProblemReportSender.rememberProcess(this, "screen reader");
     StallLog.start(this);

@@ -174,6 +174,7 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
     AdvancedSettingFragment.setUpHelp(this);
     setUpHelpAndFeedback();
     setUpContact();
+    setUpProblemLog();
   }
 
   /**
@@ -212,6 +213,29 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
     contact.setOnPreferenceClickListener(
         clicked -> {
           showContact();
+          return true;
+        });
+  }
+
+  /** Saves the record of what the screen reader ran into to Downloads, and says where it went. */
+  private void setUpProblemLog() {
+    Preference save = findPreference("pref_save_problem_log");
+    if (save == null) {
+      return;
+    }
+    save.setOnPreferenceClickListener(
+        clicked -> {
+          Context context = getContext();
+          if (context == null) {
+            return true;
+          }
+          android.net.Uri saved =
+              io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile.saveToDownloads(context);
+          String message =
+              saved != null
+                  ? getString(R.string.problem_log_saved, "Downloads/Access Tech Screen Reader")
+                  : getString(R.string.problem_log_save_failed);
+          android.widget.Toast.makeText(context, message, android.widget.Toast.LENGTH_LONG).show();
           return true;
         });
   }

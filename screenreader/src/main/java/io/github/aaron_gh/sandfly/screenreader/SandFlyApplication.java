@@ -24,6 +24,7 @@ import io.github.aaron_gh.sandfly.screenreader.braille.BrailleDisplayCommands;
 import io.github.aaron_gh.sandfly.screenreader.report.CrashLog;
 import io.github.aaron_gh.sandfly.screenreader.report.ExitReasons;
 import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile;
 import io.github.aaron_gh.sandfly.screenreader.report.ProblemReportSender;
 import io.github.aaron_gh.sandfly.screenreader.migration.SettingsImporter;
 import io.github.aaron_gh.sandfly.screenreader.network.NetworkForeground;
@@ -50,6 +51,7 @@ public class SandFlyApplication extends Application {
   public void onCreate() {
     super.onCreate();
     ProblemLog.install(this);
+    ProblemLogFile.install(this);
     CrashLog.install(this);
     // Every process starts here, so an update that is too old to keep is deleted even when the
     // screen reader's service is not running.
@@ -98,5 +100,19 @@ public class SandFlyApplication extends Application {
         || getPackageName().equals(Application.getProcessName())) {
       LeftTaskRemover.install(this);
     }
+  }
+
+  @Override
+  public void onTrimMemory(int level) {
+    super.onTrimMemory(level);
+    if (level >= android.content.ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW) {
+      ProblemLogFile.record("Memory low", "level " + level);
+    }
+  }
+
+  @Override
+  public void onLowMemory() {
+    super.onLowMemory();
+    ProblemLogFile.record("Memory low", "onLowMemory");
   }
 }
