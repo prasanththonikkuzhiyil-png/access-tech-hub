@@ -39,6 +39,7 @@ import io.github.aaron_gh.sandfly.screenreader.labeling.SandFlyLabelManager;
 import io.github.aaron_gh.sandfly.screenreader.focusmanagement.PictureInPictureItem;
 import io.github.aaron_gh.sandfly.screenreader.screenelements.ScreenElements;
 import io.github.aaron_gh.sandfly.screenreader.scripting.Scripts;
+import io.github.aaron_gh.sandfly.screenreader.blacklist.ContentBlacklist;
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils;
 import io.github.aaron_gh.sandfly.utils.BuildVersionUtils;
 import io.github.aaron_gh.sandfly.utils.Filter;
@@ -269,6 +270,10 @@ public class AccessibilityNodeFeedbackUtils {
    * <p>Note: The content should be non-copyable text for "copy last spoken phrase"
    */
   public static CharSequence getNodeHint(AccessibilityNodeInfoCompat node) {
+    // A hint the app blacklisted for this app is not said; the item keeps its name and its type.
+    if (ContentBlacklist.isHintSilenced(node)) {
+      return "";
+    }
     return SpannableUtils.wrapWithNonCopyableTextSpan(AccessibilityNodeInfoUtils.getHintText(node));
   }
 

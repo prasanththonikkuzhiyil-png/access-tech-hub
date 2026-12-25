@@ -309,6 +309,7 @@ import io.github.aaron_gh.sandfly.screenreader.pause.PauseController;
 import io.github.aaron_gh.sandfly.screenreader.preference.PreferencesActivityUtils;
 import io.github.aaron_gh.sandfly.screenreader.quicksettings.SystemPanelClicker;
 import io.github.aaron_gh.sandfly.screenreader.recognition.LiveRecognition;
+import io.github.aaron_gh.sandfly.screenreader.blacklist.ContentBlacklist;
 import io.github.aaron_gh.sandfly.screenreader.scripting.ScriptHost;
 import io.github.aaron_gh.sandfly.screenreader.scripting.ScriptHostFactory;
 import io.github.aaron_gh.sandfly.screenreader.scripting.ScriptServices;
@@ -5484,6 +5485,7 @@ public class SandFlyService extends AccessibilityServiceCompat
     WordLanguageGuesser.update(prefs);
     SymbolDictionary.load(prefs);
     SpeechDictionary.load(this, prefs);
+    ContentBlacklist.load(prefs);
     SpeechControllerImpl.setLineBreaksAsSpaces(
         getBooleanPref(
             R.string.pref_line_breaks_as_spaces_key, R.bool.pref_line_breaks_as_spaces_default));

@@ -37,6 +37,7 @@ class FunctionsMenuTest {
         R.string.title_clipboard_history,
         R.string.title_favorites,
         R.string.granular_editing_title,
+        R.string.shortcut_content_blacklist_add,
       ),
       FunctionsMenu.ITEMS.map { it.title },
     )
@@ -50,6 +51,7 @@ class FunctionsMenuTest {
         R.string.shortcut_value_clipboard_history,
         R.string.shortcut_value_favorites,
         R.string.shortcut_value_granular_editing,
+        R.string.shortcut_value_content_blacklist_add,
       ),
       FunctionsMenu.ITEMS.map { it.command },
     )

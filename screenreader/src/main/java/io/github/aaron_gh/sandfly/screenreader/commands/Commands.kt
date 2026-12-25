@@ -638,6 +638,10 @@ object Commands {
           available = FeatureSupport.supportPassthrough(),
         )
         gesture(
+          R.string.shortcut_value_content_blacklist_add,
+          R.string.shortcut_content_blacklist_add,
+        )
+        gesture(
           R.string.shortcut_value_screen_grid,
           R.string.screen_grid_title,
           available = ScreenGrid.isSupported() && !wear,

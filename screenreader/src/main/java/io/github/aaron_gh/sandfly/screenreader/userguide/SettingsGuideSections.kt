@@ -58,6 +58,7 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.preference.base.LanguageVoicesFragment" to "speech-voices-by-language",
       "$SANDFLY.speechdictionary.SpeechDictionaryFragment" to "speech-dictionary",
       "$SANDFLY.speechdictionary.SymbolDictionaryFragment" to "speech-symbol-dictionary",
+      "$SANDFLY.blacklist.ContentBlacklistFragment" to "content-blacklist",
       "$SANDFLY.speechcontrol.SpeechControlFragment" to "speech-other-apps",
       "$SANDFLY.speechhistory.SpeechHistoryFragment" to "speech-history",
       // Verbosity.
