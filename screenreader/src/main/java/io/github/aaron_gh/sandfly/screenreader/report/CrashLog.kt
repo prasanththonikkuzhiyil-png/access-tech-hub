@@ -16,8 +16,17 @@
 
 package io.github.aaron_gh.sandfly.screenreader.report
 
+import android.content.ContentResolver
+import android.content.ContentUris
+import android.content.ContentValues
 import android.content.Context
+import android.net.Uri
+import android.os.Build
+import android.os.Environment
 import android.os.Process
+import android.provider.MediaStore
+import androidx.annotation.RequiresApi
+import io.github.aaron_gh.sandfly.screenreader.BuildConfig
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -29,6 +38,14 @@ import java.util.Locale
  */
 object CrashLog {
   private const val FILE_NAME = "last_crash.txt"
+
+  /** The folder in Downloads that holds the records, the one the update copy goes to. */
+  private const val FOLDER = "Access Tech Screen Reader"
+
+  /** The records kept there. Older ones are deleted as a new one is written. */
+  private const val KEEP = 5
+
+  private const val PREFIX = "crash-"
   private const val MAX_CHARS = 20_000
   /** A crash older than this is left out of reports. */
   private const val MAX_AGE_MS = 7L * 24 * 60 * 60 * 1000
@@ -44,6 +61,7 @@ object CrashLog {
         val text =
           "$time pid ${Process.myPid()} thread ${thread.name}\n" + throwable.stackTraceToString()
         file(storage).writeText(text.take(MAX_CHARS))
+        saveCopy(context, time, thread, throwable)
         // One line in the problems kept for reports: the exception and where it was thrown. Its
         // message is left out, since a message can carry text from a document that failed to read.
         ProblemLog.record(
@@ -54,6 +72,91 @@ object CrashLog {
         // Nothing more can be done while the process is crashing.
       }
       earlier?.uncaughtException(thread, throwable)
+    }
+  }
+
+  /**
+   * Writes a copy of the crash in Downloads, where a person can find it and send it, and keeps the
+   * last few. A copy that cannot be written is left out: the record for a problem report is the one
+   * that matters, and a crash must not be made worse by trying.
+   */
+  private fun saveCopy(context: Context, time: String, thread: Thread, throwable: Throwable) {
+    val text =
+      buildString {
+        append("Access Tech Screen Reader stopped\n")
+        append("time: ").append(time).append('\n')
+        append("version: ").append(BuildConfig.SANDFLY_VERSION).append('\n')
+        append("build: ").append(BuildConfig.COMMIT_COUNT).append('\n')
+        append("device: ").append(Build.MANUFACTURER).append(' ').append(Build.MODEL)
+        append(", Android ").append(Build.VERSION.RELEASE).append('\n')
+        append("thread: ").append(thread.name).append('\n')
+        append('\n')
+        append(throwable.stackTraceToString())
+      }
+    val name = PREFIX + SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(Date()) + ".txt"
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+      saveInDownloads(context, name, text)
+    } else {
+      saveInAppFiles(context, name, text)
+    }
+  }
+
+  /** Writes the copy where a file manager shows it, on Android 10 and later. */
+  @RequiresApi(Build.VERSION_CODES.Q)
+  private fun saveInDownloads(context: Context, name: String, text: String) {
+    val resolver: ContentResolver = context.contentResolver
+    val collection: Uri = MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
+    val values =
+      ContentValues().apply {
+        put(MediaStore.Downloads.DISPLAY_NAME, name)
+        put(MediaStore.Downloads.MIME_TYPE, "text/plain")
+        put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/" + FOLDER)
+        put(MediaStore.Downloads.IS_PENDING, 1)
+      }
+    val uri = resolver.insert(collection, values) ?: return
+    try {
+      resolver.openOutputStream(uri)?.use { it.write(text.toByteArray()) }
+      resolver.update(uri, ContentValues().apply { put(MediaStore.Downloads.IS_PENDING, 0) }, null, null)
+    } catch (t: Throwable) {
+      // A half-written copy is worse than none.
+      resolver.delete(uri, null, null)
+      throw t
+    }
+    deleteOldCopies(resolver, collection)
+  }
+
+  /** Writes the copy in the app's own files, where Android before 10 lets it be written. */
+  private fun saveInAppFiles(context: Context, name: String, text: String) {
+    val folder = context.getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS) ?: return
+    folder.mkdirs()
+    File(folder, name).writeText(text)
+    folder
+      .listFiles()
+      .orEmpty()
+      .filter { it.name.startsWith(PREFIX) }
+      .sortedByDescending { it.name }
+      .drop(KEEP)
+      .forEach { it.delete() }
+  }
+
+  /** Deletes the oldest copies this app wrote, keeping the last [KEEP]. */
+  @RequiresApi(Build.VERSION_CODES.Q)
+  private fun deleteOldCopies(resolver: ContentResolver, collection: Uri) {
+    val copies = mutableListOf<Pair<String, Uri>>()
+    val columns = arrayOf(MediaStore.Downloads._ID, MediaStore.Downloads.DISPLAY_NAME)
+    resolver
+      .query(collection, columns, null, null, null)
+      ?.use { cursor ->
+        val idColumn = cursor.getColumnIndexOrThrow(MediaStore.Downloads._ID)
+        val nameColumn = cursor.getColumnIndexOrThrow(MediaStore.Downloads.DISPLAY_NAME)
+        while (cursor.moveToNext()) {
+          val copyName = cursor.getString(nameColumn) ?: continue
+          if (!copyName.startsWith(PREFIX)) continue
+          copies += copyName to ContentUris.withAppendedId(collection, cursor.getLong(idColumn))
+        }
+      }
+    copies.sortedByDescending { it.first }.drop(KEEP).forEach {
+      resolver.delete(it.second, null, null)
     }
   }
 
