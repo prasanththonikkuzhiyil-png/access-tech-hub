@@ -1,0 +1,276 @@
+/*
+ * Copyright 2026 SandFly contributors
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License"); you may not
+ * use this file except in compliance with the License. You may obtain a copy of
+ * the License at
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
+ * WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
+ * License for the specific language governing permissions and limitations under
+ * the License.
+ */
+
+package io.github.aaron_gh.sandfly.screenreader.blacklist
+
+import android.content.Context
+import android.content.SharedPreferences
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
+import io.github.aaron_gh.sandfly.screenreader.macros.Macros
+import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils
+import org.json.JSONArray
+import org.json.JSONObject
+
+/**
+ * Speech > Content blacklist: announcements that are not made in one app, added from the item
+ * itself. An entry for an item's hint drops only the hint, so the item keeps its name and its type;
+ * an entry for an item's own text drops that item's announcement. Nothing here changes what takes
+ * focus or what navigation moves to, so a page still scrolls and nothing can be stranded.
+ */
+object ContentBlacklist {
+
+  const val KEY = "pref_content_blacklist"
+
+  /** An entry for the item's hint: only the hint is dropped. */
+  private const val KIND_HINT = "hint"
+
+  /** An entry for the item's own text: the whole announcement is dropped. */
+  private const val KIND_ITEM = "item"
+
+  /** An entry typed by hand: it drops the hint when it matches the hint, and the announcement when
+   * it matches the item's own text. */
+  private const val KIND_ANY = "any"
+
+  /** How an entry matches: the whole text, its beginning, its end, or any part of it. */
+  const val MODE_EXACT = "exact"
+  const val MODE_START = "start"
+  const val MODE_END = "end"
+  const val MODE_CONTAINS = "contains"
+
+  /** The modes, in the order they are offered. */
+  @JvmField val MODES: List<String> = listOf(MODE_EXACT, MODE_START, MODE_END, MODE_CONTAINS)
+
+  private const val MAX_ENTRIES = 500
+  private const val MAX_TEXT = 400
+
+  /** One entry: what it matches, the app it applies in, and what the item said when it was added. */
+  data class Entry(
+    val kind: String,
+    val app: String,
+    val appName: String,
+    val match: String,
+    val mode: String,
+    val announcement: String,
+  ) {
+    val isHint: Boolean
+      get() = kind == KIND_HINT
+  }
+
+  @Volatile private var entries: List<Entry> = emptyList()
+
+  /** Reads the list into memory, so that a check while speaking costs no file access. */
+  @JvmStatic
+  fun load(prefs: SharedPreferences) {
+    entries = read(prefs)
+  }
+
+  @JvmStatic
+  fun read(prefs: SharedPreferences): List<Entry> {
+    val text = prefs.getString(KEY, null) ?: return emptyList()
+    return try {
+      val array = JSONArray(text)
+      (0 until array.length()).mapNotNull { index ->
+        val item = array.optJSONObject(index) ?: return@mapNotNull null
+        val app = item.optString("app")
+        val match = item.optString("match")
+        if (app.isEmpty() || match.isEmpty()) {
+          return@mapNotNull null
+        }
+        Entry(
+          kind = item.optString("kind", KIND_ITEM),
+          app = app,
+          appName = item.optString("appName", app),
+          match = match,
+          mode = item.optString("mode", MODE_EXACT),
+          announcement = item.optString("announcement", match),
+        )
+      }
+    } catch (t: Throwable) {
+      emptyList()
+    }
+  }
+
+  @JvmStatic
+  fun write(prefs: SharedPreferences, list: List<Entry>) {
+    val kept = list.take(MAX_ENTRIES)
+    val array = JSONArray()
+    kept.forEach { entry ->
+      array.put(
+        JSONObject()
+          .put("kind", entry.kind)
+          .put("app", entry.app)
+          .put("appName", entry.appName)
+          .put("match", entry.match)
+          .put("mode", entry.mode)
+          .put("announcement", entry.announcement)
+      )
+    }
+    prefs.edit().putString(KEY, array.toString()).apply()
+    entries = kept
+  }
+
+  /** The apps with entries, each with the name to show, in the order they were added. */
+  @JvmStatic
+  fun apps(prefs: SharedPreferences): List<Pair<String, String>> =
+    read(prefs)
+      .groupBy { it.app }
+      .map { (app, list) -> app to (list.firstOrNull()?.appName ?: app) }
+
+  @JvmStatic
+  fun forApp(prefs: SharedPreferences, app: String): List<Entry> = read(prefs).filter { it.app == app }
+
+  /**
+   * Adds the item under focus to the list for the app it is in, and returns what was added, or null
+   * when the item has nothing to remember. A hint is remembered on its own, so that only the hint is
+   * dropped and the item keeps its name and its type.
+   */
+  @JvmStatic
+  fun add(prefs: SharedPreferences, node: AccessibilityNodeInfoCompat?, context: Context): Entry? {
+    if (node == null) {
+      return null
+    }
+    val app = node.packageName?.toString() ?: return null
+    val hint = normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString())
+    val text = normalize(itemText(node))
+    val kind =
+      when {
+        !hint.isNullOrEmpty() -> KIND_HINT
+        !text.isNullOrEmpty() -> KIND_ITEM
+        else -> return null
+      }
+    val match = (if (kind == KIND_HINT) hint else text)?.take(MAX_TEXT) ?: return null
+    val entry =
+      Entry(
+        kind = kind,
+        app = app,
+        appName = Macros.appName(context, app),
+        match = match,
+        mode = MODE_EXACT,
+        announcement = announcementOf(node, hint, text),
+      )
+    write(
+      prefs,
+      read(prefs).filterNot { it.app == app && it.kind == kind && it.match == match } + entry,
+    )
+    return entry
+  }
+
+  /**
+   * Adds an entry typed by hand for [app], with [mode], and returns it, or null when [text] is
+   * blank. A typed entry drops the hint when it matches the item's hint, and the item's own
+   * announcement when it matches the item's text.
+   */
+  @JvmStatic
+  fun addTyped(
+    prefs: SharedPreferences,
+    app: String,
+    appName: String,
+    text: String,
+    mode: String,
+  ): Entry? {
+    val match = normalize(text)?.take(MAX_TEXT) ?: return null
+    if (app.isEmpty()) {
+      return null
+    }
+    val entry = Entry(KIND_ANY, app, appName, match, mode, match)
+    write(
+      prefs,
+      read(prefs)
+        .filterNot { it.app == app && it.kind == KIND_ANY && it.match == match && it.mode == mode } +
+        entry,
+    )
+    return entry
+  }
+
+  @JvmStatic
+  fun remove(prefs: SharedPreferences, entry: Entry) {
+    write(prefs, read(prefs).filterNot { it == entry })
+  }
+
+  @JvmStatic
+  fun removeAll(prefs: SharedPreferences, app: String) {
+    write(prefs, read(prefs).filterNot { it.app == app })
+  }
+
+  /** Whether this item's hint is not to be said in its app. */
+  @JvmStatic
+  fun isHintSilenced(node: AccessibilityNodeInfoCompat?): Boolean {
+    if (node == null || entries.isEmpty()) {
+      return false
+    }
+    val app = node.packageName?.toString() ?: return false
+    val hint = normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString()) ?: return false
+    return entries.any {
+      it.app == app && (it.kind == KIND_HINT || it.kind == KIND_ANY) && matches(it.mode, it.match, hint)
+    }
+  }
+
+  /** Whether this item's own announcement is not to be made in its app. */
+  @JvmStatic
+  fun isItemSilenced(node: AccessibilityNodeInfoCompat?): Boolean {
+    if (node == null || entries.isEmpty()) {
+      return false
+    }
+    val app = node.packageName?.toString() ?: return false
+    val text = normalize(itemText(node)) ?: return false
+    return entries.any {
+      it.app == app && (it.kind == KIND_ITEM || it.kind == KIND_ANY) && matches(it.mode, it.match, text)
+    }
+  }
+
+  /** Whether [text] matches the stored text [stored] the way [mode] says. */
+  private fun matches(mode: String, stored: String, text: String): Boolean =
+    when (mode) {
+      MODE_START -> text.startsWith(stored, ignoreCase = true)
+      MODE_END -> text.endsWith(stored, ignoreCase = true)
+      MODE_CONTAINS -> text.contains(stored, ignoreCase = true)
+      else -> text.equals(stored, ignoreCase = true)
+    }
+
+  /** The item's own text, or its content description when it has none. */
+  private fun itemText(node: AccessibilityNodeInfoCompat): String? {
+    val text = node.text?.toString()?.takeIf { it.isNotBlank() }
+    if (text != null) {
+      return text
+    }
+    return node.contentDescription?.toString()?.takeIf { it.isNotBlank() }
+  }
+
+  /** What the item said when it was added, kept so that the entry is recognised in the list. */
+  private fun announcementOf(
+    node: AccessibilityNodeInfoCompat,
+    hint: String?,
+    text: String?,
+  ): String {
+    val parts = ArrayList<String>()
+    val label = normalize(itemText(node))
+    if (!label.isNullOrEmpty()) {
+      parts.add(label)
+    }
+    if (!hint.isNullOrEmpty() && hint != text) {
+      parts.add(hint)
+    }
+    return parts.joinToString(". ").take(MAX_TEXT)
+  }
+
+  private fun normalize(text: String?): String? {
+    val trimmed = text?.trim() ?: return null
+    if (trimmed.isEmpty()) {
+      return null
+    }
+    return trimmed.replace(Regex("\\s+"), " ")
+  }
+}

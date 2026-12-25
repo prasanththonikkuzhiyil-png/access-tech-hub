@@ -45,6 +45,9 @@ import io.github.aaron_gh.sandfly.utils.widget.DialogUtils
  * Recognition, one under the other so that a large font makes them taller instead of cutting their
  * names. Recognition offers the commands that describe the screen or an image.
  *
+ * The last item adds the focused item to the content blacklist for the app in front, so that an
+ * announcement that is not wanted can be dropped without giving the command a gesture of its own.
+ *
  * The menu closes before it runs an item, and the command runs once focus is back on the screen
  * under it, as the editing menu does. Back closes it without running anything, and focus stays on
  * the item it was on.
@@ -88,6 +91,7 @@ object FunctionsMenu {
       Item(R.string.title_clipboard_history, R.string.shortcut_value_clipboard_history),
       Item(R.string.title_favorites, R.string.shortcut_value_favorites),
       Item(R.string.granular_editing_title, R.string.shortcut_value_granular_editing),
+      Item(R.string.shortcut_content_blacklist_add, R.string.shortcut_value_content_blacklist_add),
     )
 
   /** The commands Recognition offers, in the order the chooser shows them. */
