@@ -18,6 +18,7 @@ package io.github.aaron_gh.sandfly.screenreader.blacklist
 
 import android.content.Context
 import android.content.SharedPreferences
+import androidx.annotation.VisibleForTesting
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import io.github.aaron_gh.sandfly.screenreader.macros.Macros
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils
@@ -50,6 +51,9 @@ object ContentBlacklist {
   const val MODE_END = "end"
   const val MODE_CONTAINS = "contains"
 
+  /** Runs of white space in an item's text, matched as one space. Compiled once, not per item. */
+  private val WHITESPACE = Regex("\\s+")
+
   /** The modes, in the order they are offered. */
   @JvmField val MODES: List<String> = listOf(MODE_EXACT, MODE_START, MODE_END, MODE_CONTAINS)
 
@@ -72,13 +76,26 @@ object ContentBlacklist {
       get() = kind == KIND_HINT
   }
 
-  @Volatile private var entries: List<Entry> = emptyList()
+  /**
+   * The entries in memory, by app, so that an item costs a lookup by its own app rather than a look
+   * at every entry. Kept in step with what is stored by [remember].
+   */
+  @Volatile private var entriesByApp: Map<String, List<Entry>> = emptyMap()
 
   /** Reads the list into memory, so that a check while speaking costs no file access. */
   @JvmStatic
   fun load(prefs: SharedPreferences) {
-    entries = read(prefs)
+    remember(read(prefs))
   }
+
+  /** Keeps [list] as the entries in memory, indexed by app. */
+  private fun remember(list: List<Entry>) {
+    entriesByApp = list.groupBy { it.app }
+  }
+
+  /** The entries of [app], or none. */
+  @VisibleForTesting
+  internal fun entriesFor(app: String): List<Entry> = entriesByApp[app].orEmpty()
 
   /**
    * Drops what cannot be used from the stored list, and saves the list again when it dropped
@@ -143,7 +160,7 @@ object ContentBlacklist {
       )
     }
     prefs.edit().putString(KEY, array.toString()).apply()
-    entries = kept
+    remember(kept)
   }
 
   /** The apps with entries, each with the name to show, in the order they were added. */
@@ -259,26 +276,42 @@ object ContentBlacklist {
   /** Whether this item's hint is not to be said in its app. */
   @JvmStatic
   fun isHintSilenced(node: AccessibilityNodeInfoCompat?): Boolean {
-    if (node == null || entries.isEmpty()) {
+    if (node == null) {
       return false
     }
     val app = node.packageName?.toString() ?: return false
-    val hint = normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString()) ?: return false
-    return entries.any {
-      it.app == app && (it.kind == KIND_HINT || it.kind == KIND_ANY) && matches(it.mode, it.match, hint)
+    return isSilenced(app, /* hint= */ true) {
+      AccessibilityNodeInfoUtils.getHintText(node)?.toString()
     }
   }
 
   /** Whether this item's own announcement is not to be made in its app. */
   @JvmStatic
   fun isItemSilenced(node: AccessibilityNodeInfoCompat?): Boolean {
-    if (node == null || entries.isEmpty()) {
+    if (node == null) {
       return false
     }
     val app = node.packageName?.toString() ?: return false
-    val text = normalize(itemText(node)) ?: return false
-    return entries.any {
-      it.app == app && (it.kind == KIND_ITEM || it.kind == KIND_ANY) && matches(it.mode, it.match, text)
+    return isSilenced(app, /* hint= */ false) { itemText(node) }
+  }
+
+  /**
+   * Whether [text], an item's hint or its own text, is not to be said in [app]. The app's entries
+   * are looked at first, so an app with no entries costs a lookup and nothing else: [text] is not
+   * read from the item and not normalized.
+   */
+  @VisibleForTesting
+  internal fun isSilenced(app: String, hint: Boolean, text: () -> String?): Boolean {
+    val appEntries = entriesByApp[app] ?: return false
+    val normalized = normalize(text()) ?: return false
+    return appEntries.any { entry ->
+      val kindMatches =
+        if (hint) {
+          entry.kind == KIND_HINT || entry.kind == KIND_ANY
+        } else {
+          entry.kind == KIND_ITEM || entry.kind == KIND_ANY
+        }
+      kindMatches && matches(entry.mode, entry.match, normalized)
     }
   }
 
@@ -318,6 +351,6 @@ object ContentBlacklist {
     if (trimmed.isEmpty()) {
       return null
     }
-    return trimmed.replace(Regex("\\s+"), " ")
+    return trimmed.replace(WHITESPACE, " ")
   }
 }

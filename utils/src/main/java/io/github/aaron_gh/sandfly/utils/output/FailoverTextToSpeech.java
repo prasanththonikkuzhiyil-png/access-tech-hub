@@ -2044,6 +2044,15 @@ public class FailoverTextToSpeech {
   }
 
   /**
+   * Whether the engine is known to still hold speech of ours: one held for a pause, or one given to
+   * it and not reported finished. False once everything given to it has ended, when stopping it
+   * would be a call to the engine and nothing more.
+   */
+  private boolean hasSpeechStillInEngine() {
+    return heldUtteranceId != null || !unfinishedUtterances.isEmpty();
+  }
+
+  /**
    * Unregisters receivers, observers, and shuts down the text-to-speech engine. No calls should be
    * made to this object after calling this method.
    */
@@ -3438,10 +3447,10 @@ public class FailoverTextToSpeech {
         unplayed.putInt(SpeechParam.RATE, engineRate);
         unplayed.putInt(SpeechParam.PITCH, enginePitch);
       }
-      if (queueMode != QUEUE_ADD && !engineStoppedAndIdle()) {
-        // Making speech has no queue mode: it always waits for the engine's earlier speech. An
-        // engine stopped with nothing given to it since, as by the interrupt before this speech,
-        // has none.
+      if (queueMode != QUEUE_ADD && !engineStoppedAndIdle() && hasSpeechStillInEngine()) {
+        // Making speech has no queue mode: it always waits for the engine's earlier speech, so the
+        // engine is stopped first, but only when it is known to still hold speech of ours: stopping
+        // it is a call to it on the main thread, before the speech is given.
         stopEngine();
       }
       engineRequests.incrementAndGet();

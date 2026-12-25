@@ -137,6 +137,55 @@ class ContentBlacklistTest {
   }
 
   @Test
+  fun theEntriesInMemoryAreIndexedByApp() {
+    ContentBlacklist.add(prefs, ContentBlacklist.Focused("com.example.chat", null, "Record"), context)
+    ContentBlacklist.add(prefs, ContentBlacklist.Focused("com.example.mail", null, "Inbox"), context)
+
+    ContentBlacklist.load(prefs)
+
+    assertEquals(1, ContentBlacklist.entriesFor("com.example.chat").size)
+    assertEquals("Record", ContentBlacklist.entriesFor("com.example.chat")[0].match)
+    assertEquals(1, ContentBlacklist.entriesFor("com.example.mail").size)
+    assertTrue(ContentBlacklist.entriesFor("com.example.none").isEmpty())
+  }
+
+  @Test
+  fun anEntryIsIndexedWhenItIsAdded() {
+    ContentBlacklist.load(prefs)
+    assertTrue(ContentBlacklist.entriesFor("com.example.chat").isEmpty())
+
+    ContentBlacklist.add(prefs, ContentBlacklist.Focused("com.example.chat", null, "Record"), context)
+
+    assertEquals(1, ContentBlacklist.entriesFor("com.example.chat").size)
+  }
+
+  @Test
+  fun anAppWithNoEntriesDoesNotReadTheTextAtAll() {
+    ContentBlacklist.load(prefs)
+    var read = false
+
+    val silenced =
+      ContentBlacklist.isSilenced("com.example.none", hint = true) {
+        read = true
+        "Record"
+      }
+
+    assertFalse(silenced)
+    // The early return is the point: an app with no entries never reaches the item's text.
+    assertFalse(read)
+  }
+
+  @Test
+  fun anAppWithEntriesReadsTheTextAndMatchesIt() {
+    ContentBlacklist.add(prefs, ContentBlacklist.Focused("com.example.chat", null, "Record"), context)
+
+    assertTrue(ContentBlacklist.isSilenced("com.example.chat", hint = false) { "Record" })
+    assertFalse(ContentBlacklist.isSilenced("com.example.chat", hint = false) { "Something else" })
+    // A hint entry says nothing about the item's own text.
+    assertFalse(ContentBlacklist.isSilenced("com.example.chat", hint = true) { "Record" })
+  }
+
+  @Test
   fun pruneDropsAnEntryWithNothingToShow() {
     ContentBlacklist.write(
       prefs,

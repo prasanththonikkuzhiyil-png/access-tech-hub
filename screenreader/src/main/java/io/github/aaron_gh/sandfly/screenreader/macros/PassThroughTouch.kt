@@ -50,7 +50,10 @@ import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 object PassThroughTouch {
   private const val TAG = "PassThroughTouch"
 
-  /** How long Android takes to apply the pass-through region. */
+  /**
+   * How long Android may take to apply the pass-through region. The region is set before a touch is
+   * sent, so a touch waits for this only when Android doesn't take it at all.
+   */
   private const val PASS_THROUGH_WAIT_MS = 350L
 
   /** The length of each part of a touch held by [hold]. */
@@ -279,8 +282,17 @@ object PassThroughTouch {
     var downTime = 0L
     // The parts dispatched so far.
     var parts = 0
+    // Whether the touch was sent again after Android didn't take it, which is done once.
+    var retried = false
+    // Sends the part at an index, and the next part when Android ends it; assigned below.
+    lateinit var dispatch: (Int) -> Unit
     val end = { ending: Ending ->
-      if (!ended) {
+      if (!ended && ending == Ending.NOT_DISPATCHED && parts == 0 && !retried) {
+        // Android took nothing at all, as when the pass-through region is not in place yet: the
+        // touch is sent again once the region has had the time it used to be given first.
+        retried = true
+        main.postDelayed({ dispatch(0) }, PASS_THROUGH_WAIT_MS)
+      } else if (!ended) {
         ended = true
         release(pipeline)
         LogUtils.w(
@@ -296,7 +308,6 @@ object PassThroughTouch {
     // The stroke and part, as dispatched, that ended last, which the next one continues.
     var previous: GestureDescription.StrokeDescription? = null
     var previousPart: TouchSegment? = null
-    lateinit var dispatch: (Int) -> Unit
     dispatch = dispatch@{ i ->
       val stop = stopped()
       val last = previousPart
@@ -366,8 +377,9 @@ object PassThroughTouch {
         end(Ending.NOT_DISPATCHED)
       }
     }
-    // Android applies the pass-through region a moment later.
-    main.postDelayed({ dispatch(0) }, PASS_THROUGH_WAIT_MS)
+    // The region is set by now, so the touch goes on the next main-thread message rather than after
+    // a fixed wait; only a touch Android doesn't take at all waits, and it is sent again then.
+    main.post { dispatch(0) }
     return true
   }
 }
