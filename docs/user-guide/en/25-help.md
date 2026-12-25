@@ -14,6 +14,7 @@
 - **Share your feedback**: a survey about Access Tech Screen Reader, shown when one is available.
 - **Send feedback**: problem reports and suggestions to the Access Tech Screen Reader developer, which your email app sends. See [](#help-feedback).
 - **Save the problem log**: saves the record of what the screen reader ran into, such as the service stopping or the speech engine failing, to Downloads, so that you can send it to us.
+- **Detailed problem log**: off by default. While it is on, the record also holds each gesture and key the screen reader handles, each item it focuses with its text and type, each thing it says, and each screen change, which explains a fault that leaves no error behind. Its summary says when it is on, and turning it on says so. Turn it off when you have sent the record: while it is on the record fills faster and the screen reader does more work.
 
 **About**, the last row of the main settings screen, opens a screen of its own. It has **Version**, then **Made by Access Tech Hub**, then **Copy version details**, then **Version history**: the release notes of every Access Tech Screen Reader release. See [](#help-version-history). After them are **Licenses and credits**: the licence of Access Tech Screen Reader, the projects it was built from, and the libraries it ships with, and the **Privacy policy**. See [](#help-licences).
 

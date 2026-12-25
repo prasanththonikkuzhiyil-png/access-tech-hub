@@ -1,5 +1,6 @@
 package io.github.aaron_gh.sandfly.screenreader;
 
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile;
 import static android.accessibilityservice.AccessibilityService.GESTURE_DOUBLE_TAP;
 import static android.accessibilityservice.AccessibilityService.GESTURE_DOUBLE_TAP_AND_HOLD;
 import static android.accessibilityservice.AccessibilityService.GESTURE_SWIPE_DOWN;
@@ -2057,6 +2058,9 @@ public class TouchInteractionMonitor
 
   @Override
   public void onGestureCompleted(AccessibilityGestureEvent gestureEvent) {
+    ProblemLogFile.detail(
+        "Gesture",
+        AccessibilityServiceCompatUtils.gestureIdToString(gestureEvent.getGestureId()));
     if (GestureLog.getEnabled()) {
       Log.d(
           DEBUG_GESTURE_TAG,

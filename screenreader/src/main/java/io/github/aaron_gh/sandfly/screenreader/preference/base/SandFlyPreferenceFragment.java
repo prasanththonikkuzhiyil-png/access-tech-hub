@@ -238,6 +238,44 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
           android.widget.Toast.makeText(context, message, android.widget.Toast.LENGTH_LONG).show();
           return true;
         });
+    Preference detailed = findPreference("pref_detailed_problem_log");
+    if (detailed != null) {
+      showDetailedLogState(detailed);
+      detailed.setOnPreferenceClickListener(
+          clicked -> {
+            Context context = getContext();
+            if (context == null) {
+              return true;
+            }
+            boolean on =
+                !io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile.isDetailed(context);
+            io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile.setDetailed(context, on);
+            showDetailedLogState(detailed);
+            android.widget.Toast.makeText(
+                    context,
+                    getString(
+                        on
+                            ? R.string.detailed_problem_log_on
+                            : R.string.detailed_problem_log_off),
+                    android.widget.Toast.LENGTH_LONG)
+                .show();
+            return true;
+          });
+    }
+  }
+
+  /** Says whether the detailed problem log is on, so that it is never on without being seen. */
+  private void showDetailedLogState(Preference detailed) {
+    Context context = getContext();
+    if (context == null) {
+      return;
+    }
+    boolean on = io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile.isDetailed(context);
+    detailed.setSummary(
+        getString(
+            on
+                ? R.string.summary_pref_detailed_problem_log_on
+                : R.string.summary_pref_detailed_problem_log_off));
   }
 
   /** A dialog of the three ways of reaching us: a call, WhatsApp or Telegram. */

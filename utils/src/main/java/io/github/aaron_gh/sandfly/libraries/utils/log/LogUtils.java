@@ -242,6 +242,19 @@ public class LogUtils {
 
     String prefixedTag = logTagPrefix + tag;
 
+    ErrorSink sink = errorSink;
+    if (sink != null && priority >= Log.WARN) {
+      try {
+        String message =
+            format == null
+                ? ""
+                : (args == null || args.length == 0 ? format : String.format(format, args));
+        sink.onLogged(priority == Log.ERROR, tag, message);
+      } catch (Throwable ignored) {
+        // A record must never change what the app does.
+      }
+    }
+
     // For each argument... replace with custom text.
     if (parameterCustomizer != null) {
       for (int a = 0; a < args.length; ++a) {
@@ -280,6 +293,19 @@ public class LogUtils {
   public static void log(
       String tag, int priority, @Nullable String format, @Nullable Object... args) {
     log(tag, priority, null, format, args);
+  }
+
+  /** Receives the tag and the message of every error and warning logged, wherever it comes from. */
+  public interface ErrorSink {
+    void onLogged(boolean error, String tag, String message);
+  }
+
+  /** Where errors and warnings are also sent, such as the running problem log, or null. */
+  private static volatile ErrorSink errorSink;
+
+  /** Sets where errors and warnings are also sent, or null to stop sending them. */
+  public static void setErrorSink(@Nullable ErrorSink sink) {
+    errorSink = sink;
   }
 
   /** Sets customizer for log parameters. */

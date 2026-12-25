@@ -20,6 +20,7 @@ import io.github.aaron_gh.sandfly.screenreader.actor.SpeechRateAndPitchActor;
 import io.github.aaron_gh.sandfly.screenreader.report.ProblemLog;
 import io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile;
 import io.github.aaron_gh.sandfly.screenreader.analytics.SandFlyAnalytics;
+import io.github.aaron_gh.sandfly.utils.output.FailoverTextToSpeech;
 import io.github.aaron_gh.sandfly.utils.output.FailoverTextToSpeech.FailoverTtsListener;
 
 /**
@@ -45,6 +46,12 @@ public class TtsLogger implements FailoverTtsListener {
   @Override
   public void onUtteranceStarted(String utteranceId, long delay) {
     // Empty.
+  }
+
+  @Override
+  public void onBeforeUtteranceRequested(
+      String utteranceId, FailoverTextToSpeech.UtteranceInfoCombo utteranceInfoCombo) {
+    ProblemLogFile.detail("Speech", utteranceInfoCombo.text().toString());
   }
 
   @Override

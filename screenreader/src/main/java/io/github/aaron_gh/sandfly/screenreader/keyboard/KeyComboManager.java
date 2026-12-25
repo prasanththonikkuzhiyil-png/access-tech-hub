@@ -16,6 +16,7 @@
 
 package io.github.aaron_gh.sandfly.screenreader.keyboard;
 
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile;
 import static android.content.res.Configuration.HARDKEYBOARDHIDDEN_NO;
 import static android.content.res.Configuration.HARDKEYBOARDHIDDEN_UNDEFINED;
 import static android.content.res.Configuration.KEYBOARDHIDDEN_YES;
@@ -587,6 +588,7 @@ public class KeyComboManager
    */
   @Override
   public boolean onKeyEvent(KeyEvent event, EventId eventId) {
+    ProblemLogFile.detail("Key", event.getKeyCode() + " " + event.getAction());
     @Nullable KeyEvent outer = handlingKeyEvent;
     handlingKeyEvent = event;
     try {

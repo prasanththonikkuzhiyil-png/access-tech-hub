@@ -61,6 +61,14 @@ object ProblemLogFile {
 
   @Volatile private var context: Context? = null
 
+  /** Whether the detailed level is on, read here so that a check costs a field read. */
+  @Volatile private var detailed = false
+
+  private const val PREFS = "problem_log"
+
+  /** The switch that turns the detailed level on. */
+  const val PREF_DETAILED = "pref_detailed_problem_log"
+
   /** The line written last, and how many times it has happened since. */
   private var last: String? = null
   private var repeats = 0
@@ -68,10 +76,45 @@ object ProblemLogFile {
   /** Starts recording. Called once, as the app starts. */
   @JvmStatic
   fun install(context: Context) {
-    this.context = context.applicationContext.createDeviceProtectedStorageContext()
+    val storage = context.applicationContext.createDeviceProtectedStorageContext()
+    this.context = storage
+    detailed = storage.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(PREF_DETAILED, false)
+    // Every error and warning the app logs, from any part of it, is recorded here.
+    LogUtils.setErrorSink(
+        LogUtils.ErrorSink { error, tag, message ->
+          record(if (error) "Error" else "Warning", tag + ": " + message)
+        }
+    )
   }
 
-  /** Records one problem: what happened, and a short detail that never holds what was on screen. */
+  /** Whether the detailed level is on: the ordinary stream, for a fault that leaves no error. */
+  @JvmStatic
+  fun isDetailed(context: Context): Boolean =
+    context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(PREF_DETAILED, false)
+
+  /** Turns the detailed level on or off, and records which. */
+  @JvmStatic
+  fun setDetailed(context: Context, on: Boolean) {
+    context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(PREF_DETAILED, on).apply()
+    detailed = on
+    record(if (on) "Detailed log on" else "Detailed log off")
+  }
+
+  /**
+   * Records the ordinary stream while the detailed level is on: each gesture and key handled, each
+   * focus change, each speech request and each screen change. Costs a field read when it is off.
+   */
+  @JvmStatic
+  @JvmOverloads
+  fun detail(kind: String, detail: String = "") {
+    if (!detailed) return
+    record("Detail: " + kind, detail)
+  }
+
+  /**
+   * Records one problem: what happened, and a short detail. At the detailed level the detail can
+   * hold what was on screen, which is why that level is off unless it is turned on.
+   */
   @JvmStatic
   @JvmOverloads
   fun record(kind: String, detail: String = "") {

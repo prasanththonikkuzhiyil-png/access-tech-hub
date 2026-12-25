@@ -16,6 +16,7 @@
 
 package io.github.aaron_gh.sandfly.screenreader.eventprocessor;
 
+import io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile;
 import static io.github.aaron_gh.sandfly.screenreader.eventprocessor.EventState.EVENT_SKIP_FOCUS_SYNC_FROM_VIEW_FOCUSED;
 
 import android.content.Context;
@@ -286,7 +287,21 @@ public class AccessibilityEventProcessor implements DisplayStateChangedListener 
     handler.setAccessibilityEventIdleListener(listener);
   }
 
+  /** What a focus change or a screen change was, for the detailed problem log. */
+  private static String describeForDetail(AccessibilityEvent event) {
+    String text = event.getText().isEmpty() ? "" : String.valueOf(event.getText().get(0));
+    String className = event.getClassName() == null ? "" : String.valueOf(event.getClassName());
+    return className + (text.isEmpty() ? "" : " " + text);
+  }
+
   public void onAccessibilityEvent(AccessibilityEvent event, EventId eventId) {
+
+    int detailType = event.getEventType();
+    if (detailType == AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED) {
+      ProblemLogFile.detail("Focus", describeForDetail(event));
+    } else if (detailType == AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED) {
+      ProblemLogFile.detail("Screen", describeForDetail(event));
+    }
 
     if (testingListener != null) {
       testingListener.onAccessibilityEvent(event);
