@@ -234,7 +234,7 @@
         android:persistent="false"
         android:summary="@string/summary_pref_save_problem_log"
         android:title="@string/title_pref_save_problem_log" />
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
         android:key="pref_detailed_problem_log"
         android:persistent="false"
         android:summary="@string/summary_pref_detailed_problem_log_off"

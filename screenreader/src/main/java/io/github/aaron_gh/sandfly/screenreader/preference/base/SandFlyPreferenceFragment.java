@@ -28,6 +28,7 @@ import androidx.annotation.StringRes;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
+import androidx.preference.SwitchPreferenceCompat;
 import androidx.preference.Preference.OnPreferenceChangeListener;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
@@ -238,17 +239,16 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
           android.widget.Toast.makeText(context, message, android.widget.Toast.LENGTH_LONG).show();
           return true;
         });
-    Preference detailed = findPreference("pref_detailed_problem_log");
+    SwitchPreferenceCompat detailed = findPreference("pref_detailed_problem_log");
     if (detailed != null) {
       showDetailedLogState(detailed);
-      detailed.setOnPreferenceClickListener(
-          clicked -> {
+      detailed.setOnPreferenceChangeListener(
+          (changed, value) -> {
             Context context = getContext();
             if (context == null) {
-              return true;
+              return false;
             }
-            boolean on =
-                !io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile.isDetailed(context);
+            boolean on = Boolean.TRUE.equals(value);
             io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile.setDetailed(context, on);
             showDetailedLogState(detailed);
             android.widget.Toast.makeText(
@@ -265,12 +265,13 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
   }
 
   /** Says whether the detailed problem log is on, so that it is never on without being seen. */
-  private void showDetailedLogState(Preference detailed) {
+  private void showDetailedLogState(SwitchPreferenceCompat detailed) {
     Context context = getContext();
     if (context == null) {
       return;
     }
     boolean on = io.github.aaron_gh.sandfly.screenreader.report.ProblemLogFile.isDetailed(context);
+    detailed.setChecked(on);
     detailed.setSummary(
         getString(
             on
