@@ -17,6 +17,7 @@
 package io.github.aaron_gh.sandfly.screenreader.update
 
 import android.content.ContentResolver
+import android.content.ContentUris
 import android.content.ContentValues
 import android.content.Context
 import android.net.Uri
@@ -34,8 +35,10 @@ import java.io.IOException
  *
  * Android 10 and later let an app write there with no permission. The copy is a convenience only:
  * the update is installed from the file in the app's own storage, so a copy that cannot be made, or
- * that is deleted, never affects installing. The copies live in their own folder, so only the ones
- * this app wrote are ever deleted.
+ * that is deleted, never affects installing. A copy stays after the update is installed, so that it
+ * can be passed on, and is replaced by the next update's copy: only the newest one sits in the
+ * folder. Only files named the way this app names them are ever deleted; anything else the user
+ * keeps in that folder is left alone.
  */
 object UpdateDownloads {
   private const val TAG = "UpdateDownloads"
@@ -44,6 +47,9 @@ object UpdateDownloads {
   private const val FOLDER = "Access Tech Screen Reader"
 
   private const val MIME_TYPE = "application/vnd.android.package-archive"
+
+  /** Only the files this app publishes are matched: AccessTechScreenReader-<version>.apk. */
+  private const val PUBLISHED_NAME_PATTERN = UpdateFiles.PUBLISHED_PREFIX + "%.apk"
 
   private fun relativePath(): String = Environment.DIRECTORY_DOWNLOADS + "/" + FOLDER
 
@@ -57,18 +63,6 @@ object UpdateDownloads {
     return publishToDownloads(context, apk, name)
   }
 
-  /** Deletes the copy called [name], if this app wrote one. */
-  fun delete(context: Context, name: String) {
-    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return
-    deleteFromDownloads(context, name)
-  }
-
-  /** Deletes every copy this app wrote, as when the update file itself is no longer kept. */
-  fun deleteAll(context: Context) {
-    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return
-    deleteAllFromDownloads(context)
-  }
-
   @RequiresApi(Build.VERSION_CODES.Q)
   private fun collection(): Uri =
     MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
@@ -79,8 +73,6 @@ object UpdateDownloads {
   @RequiresApi(Build.VERSION_CODES.Q)
   private fun publishToDownloads(context: Context, apk: File, name: String): Uri? {
     val resolver = resolver(context)
-    // A copy of the same build from an earlier attempt is replaced, not added to.
-    deleteFromDownloads(context, name)
     val values =
       ContentValues().apply {
         put(MediaStore.Downloads.DISPLAY_NAME, name)
@@ -96,45 +88,48 @@ object UpdateDownloads {
         LogUtils.e(TAG, "Cannot make room for the update in Downloads: %s", e)
         null
       } ?: return null
-    return try {
-      resolver.openOutputStream(uri)?.use { output ->
-        apk.inputStream().use { input -> input.copyTo(output) }
-      } ?: throw IOException("No way to write $uri")
-      val done = ContentValues().apply { put(MediaStore.Downloads.IS_PENDING, 0) }
-      resolver.update(uri, done, null, null)
-      uri
-    } catch (e: Exception) {
-      LogUtils.e(TAG, "Cannot copy the update to Downloads: %s", e)
-      runCatching { resolver.delete(uri, null, null) }
-      null
-    }
+    val written =
+      try {
+        resolver.openOutputStream(uri)?.use { output ->
+          apk.inputStream().use { input -> input.copyTo(output) }
+        } ?: throw IOException("No way to write $uri")
+        val done = ContentValues().apply { put(MediaStore.Downloads.IS_PENDING, 0) }
+        resolver.update(uri, done, null, null)
+        true
+      } catch (e: Exception) {
+        LogUtils.e(TAG, "Cannot copy the update to Downloads: %s", e)
+        runCatching { resolver.delete(uri, null, null) }
+        false
+      }
+    if (!written) return null
+    // Only the newest update is kept: the copy of an older one goes now, whatever its version, so
+    // that one file sits in the folder.
+    deleteOtherCopies(context, uri)
+    return uri
   }
 
+  /**
+   * Deletes the older copies this app published, so that one file sits in the folder. Only files
+   * named the way this app names them are matched, so anything else the user keeps in the folder
+   * stays.
+   */
   @RequiresApi(Build.VERSION_CODES.Q)
-  private fun deleteFromDownloads(context: Context, name: String) {
+  private fun deleteOtherCopies(context: Context, keep: Uri) {
+    val id =
+      try {
+        ContentUris.parseId(keep)
+      } catch (e: Exception) {
+        return
+      }
     try {
       resolver(context)
         .delete(
           collection(),
-          "${MediaStore.Downloads.DISPLAY_NAME} = ? AND ${MediaStore.Downloads.RELATIVE_PATH} LIKE ?",
-          arrayOf(name, relativePath() + "%"),
+          "${MediaStore.Downloads.RELATIVE_PATH} LIKE ? AND ${MediaStore.Downloads.DISPLAY_NAME} LIKE ? AND ${MediaStore.Downloads._ID} != $id",
+          arrayOf(relativePath() + "%", PUBLISHED_NAME_PATTERN),
         )
     } catch (e: Exception) {
-      LogUtils.w(TAG, "Cannot delete the copy of the update: %s", e)
-    }
-  }
-
-  @RequiresApi(Build.VERSION_CODES.Q)
-  private fun deleteAllFromDownloads(context: Context) {
-    try {
-      resolver(context)
-        .delete(
-          collection(),
-          "${MediaStore.Downloads.RELATIVE_PATH} LIKE ?",
-          arrayOf(relativePath() + "%"),
-        )
-    } catch (e: Exception) {
-      LogUtils.w(TAG, "Cannot delete the copies of the update: %s", e)
+      LogUtils.w(TAG, "Cannot delete the older copy of the update: %s", e)
     }
   }
 }

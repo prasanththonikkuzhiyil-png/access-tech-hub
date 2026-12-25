@@ -132,8 +132,6 @@ object Updater {
    * three days after a download, so that neither file outlives the three days an update is kept for.
    */
   private fun deleteExpiredUpdate(context: Context) {
-    // The update itself is deleted elsewhere when the installed app is at least as new, and the
-    // copy goes with it there.
     UpdateFiles.deleteExpired(context)
   }
 
@@ -153,8 +151,9 @@ object Updater {
           !UpdateApk.keep(installed, PackageInfoCompat.getLongVersionCode(info)) ||
           UpdateApk.expired(file.lastModified(), System.currentTimeMillis())
         ) {
+          // Only the app's own copy: the copy in Downloads stays until he deletes it, so that he
+          // can pass the update on at any time.
           file.delete()
-          UpdateDownloads.deleteAll(context)
         }
       }
     }
@@ -461,7 +460,7 @@ object Updater {
   /** The name of the copy in Downloads: the version it installs, so builds can be told apart. */
   private fun publishedName(context: Context, apk: File, build: Int): String {
     val version = readArchive(context, apk)?.versionName?.takeIf { it.isNotBlank() }
-    return "AccessTechScreenReader-" + (version ?: build.toString()) + ".apk"
+    return UpdateFiles.PUBLISHED_PREFIX + (version ?: build.toString()) + ".apk"
   }
 
   /** The version code of the installed app. */
@@ -494,7 +493,6 @@ object Updater {
       UpdateApk.expired(file.lastModified(), System.currentTimeMillis())
     ) {
       file.delete()
-      UpdateDownloads.deleteAll(context)
       return null
     }
     return if (action == UpdateApk.Action.INSTALL) file else null

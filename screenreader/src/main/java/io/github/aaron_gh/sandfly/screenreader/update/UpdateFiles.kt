@@ -28,6 +28,12 @@ object UpdateFiles {
   /** The name of the downloaded update in the app's own storage. */
   const val APK_FILE_NAME = "AccessTechScreenReader.apk"
 
+  /**
+   * What the copy this app publishes into Downloads is called, before the version. Only files named
+   * this way are ever deleted there, so nothing the user put in the folder is touched.
+   */
+  const val PUBLISHED_PREFIX = "AccessTechScreenReader-"
+
   /** The suffix of the part file a download writes before it is complete. */
   const val PART_SUFFIX = ".part"
 
@@ -54,9 +60,9 @@ object UpdateFiles {
   fun partFile(context: Context): File = File(directory(context), APK_FILE_NAME + PART_SUFFIX)
 
   /**
-   * Deletes the downloaded update, and the copy of it in Downloads, once it is too old to keep.
-   * Called when any process starts, and while the screen reader runs, so that neither file outlives
-   * the three days an update is kept for.
+   * Deletes the downloaded update once it is too old to keep. Called when any process starts, and
+   * while the screen reader runs. Only the app's own copy goes: the copy in Downloads stays until
+   * the user deletes it, so that an update can be passed on at any time.
    */
   @JvmStatic
   fun deleteExpired(context: Context) {
@@ -64,7 +70,5 @@ object UpdateFiles {
     if (!file.isFile) return
     if (!expired(file.lastModified(), System.currentTimeMillis())) return
     file.delete()
-    // Nothing is left to install, so a copy of it is of no use either.
-    UpdateDownloads.deleteAll(context)
   }
 }
