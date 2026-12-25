@@ -22,8 +22,10 @@ import android.content.Context
 import android.net.Uri
 import android.os.Build
 import android.os.Environment
+import android.os.SystemClock
 import android.provider.MediaStore
 import androidx.annotation.RequiresApi
+import androidx.annotation.VisibleForTesting
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import io.github.aaron_gh.sandfly.screenreader.BuildConfig
 import java.io.File
@@ -36,23 +38,31 @@ import java.util.Locale
  * starting and stopping, the speech engine starting, failing and being restarted, speech refused or
  * said again, a crash, and the system saying memory is low.
  *
- * The record is cheap and bounded: a line is appended as the problem happens, the file is rotated at
- * [MAX_BYTES] and [KEEP] older files are kept, so the whole record never passes [MAX_BYTES] times
- * three. A line that repeats the one before it is counted instead of written again, so a fault that
- * happens on every utterance cannot fill the file or cost anything to write. Nothing here throws:
- * a record that cannot be written is logged and dropped.
+ * Nothing is written to a file while the screen reader is in use. A line is kept in memory, in a
+ * ring of [MAX_LINES] lines and [MAX_AGE_MS], so that a warning on a focus, key, gesture or speech
+ * path costs a format and a memory write and never touches the storage. A line that repeats the one
+ * before it is counted instead of kept again, so a fault that happens on every utterance cannot fill
+ * the ring. The record is written out only when it is asked for: by [saveToDownloads], which is the
+ * Save the problem log row, by the problem test, and by [writeOnStop] when the screen reader stops,
+ * which keeps the last lines for the next start. Nothing here throws.
  */
 object ProblemLogFile {
   private const val TAG = "ProblemLogFile"
 
-  /** The file written now. */
-  private const val NAME = "problem-log.txt"
+  /** The most lines kept in memory. */
+  const val MAX_LINES = 1000
 
-  /** The rotated files, the newest first. */
-  private val OLDER = listOf("problem-log.1.txt", "problem-log.2.txt")
+  /** How long a line is kept, in milliseconds. */
+  const val MAX_AGE_MS = 10 * 60 * 1000L
 
-  /** The most one file holds before it is rotated, about 1,000 lines. */
-  const val MAX_BYTES = 64 * 1024
+  /** The most characters of a line's detail, so that one line cannot hold a screen of text. */
+  private const val MAX_DETAIL = 200
+
+  /** Where the lines kept are left when the screen reader stops, in the app's own files. */
+  private const val BEFORE_STOP = "problem-log-before-stop.txt"
+
+  /** The heading above what was kept before the screen reader was last stopped. */
+  private const val BEFORE_STOP_HEADING = "Recorded before the screen reader was last stopped"
 
   /** The folder in Downloads that holds the copy, the one the update and crash copies go to. */
   private const val FOLDER = "Access Tech Screen Reader"
@@ -68,9 +78,19 @@ object ProblemLogFile {
    */
   @Volatile private var detailed = false
 
-  /** The line written last, and how many times it has happened since. */
+  /** One line kept, and when it was recorded, in uptime. */
+  private class Line(val at: Long, val text: String)
+
+  /** The lines kept, oldest first. Changed and read with [lock] held. */
+  private val lines = ArrayDeque<Line>()
+
+  /** The line kept last, and how many times it has happened since. Guarded by [lock]. */
   private var last: String? = null
   private var repeats = 0
+
+  /** The time on a line, and the run of spaces a detail is cut down to. Used with [lock] held. */
+  private val time = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.ROOT)
+  private val spaces = Regex("\\s+")
 
   /** Starts recording. Called once, as the app starts. */
   @JvmStatic
@@ -106,31 +126,38 @@ object ProblemLogFile {
   /**
    * Records one problem: what happened, and a short detail. At the detailed level the detail can
    * hold what was on screen, which is why that level is off unless it is turned on.
+   *
+   * The line is kept in memory: it is formatted, cut to [MAX_DETAIL] characters and put in the ring,
+   * which costs no file access, so a warning on a focus, key or gesture path stays cheap.
    */
   @JvmStatic
   @JvmOverloads
   fun record(kind: String, detail: String = "") {
+    if (context == null) return
+    val same = if (detail.isEmpty()) kind else kind + ": " + detail
     try {
-      val context = context ?: return
-      val same = kind + ": " + detail
       synchronized(lock) {
         if (same == last) {
           repeats++
           return
         }
         if (repeats > 0) {
-          append(context, "  and ${repeats} more like it")
+          add("  and $repeats more like it")
           repeats = 0
         }
         last = same
-        append(context, buildLine(kind, detail))
+        add(buildLine(kind, detail))
       }
     } catch (t: Throwable) {
-      LogUtils.w(TAG, "Could not record %s: %s", kind, t)
+      // Logged below the level that comes back here, so that a fault in the record cannot repeat.
+      LogUtils.d(TAG, "Could not keep a record of %s: %s", kind, t)
     }
   }
 
-  /** Copies the record, and the older files, to Downloads, and returns where it went, or null. */
+  /**
+   * Writes the lines kept, and what was kept before the last stop, to Downloads, and returns where
+   * it went, or null when there is nothing to write. This is the Save the problem log row.
+   */
   @JvmStatic
   fun saveToDownloads(context: Context): Uri? {
     return try {
@@ -143,16 +170,58 @@ object ProblemLogFile {
     }
   }
 
-  /** The whole record, newest file first, or null when nothing has been recorded yet. */
+  /**
+   * The lines kept, oldest first, then what was kept before the screen reader was last stopped, or
+   * null when there is nothing. [context] is used to read what the last stop left.
+   */
   @JvmStatic
   fun allText(context: Context): String? {
-    val files = files(context).filter { it.isFile }
-    if (files.isEmpty()) return null
+    // The lines that have aged out go before the record is read, so that the ten minutes it covers
+    // holds whenever it is asked for, not only when something new was recorded last.
+    val kept = synchronized(lock) {
+      prune()
+      lines.map { it.text }
+    }
+    val before = beforeStopText(context)
+    if (kept.isEmpty() && before == null) return null
     return buildString {
-      files.forEachIndexed { index, file ->
-        if (index > 0) append("\n\n")
-        append(file.readText())
+      if (kept.isNotEmpty()) append(kept.joinToString("\n"))
+      if (before != null) {
+        if (isNotEmpty()) append("\n\n")
+        append(BEFORE_STOP_HEADING).append('\n').append(before)
       }
+    }
+  }
+
+  /**
+   * Leaves the lines kept in the app's own files, so that a stop of the screen reader, or the
+   * process going, does not lose what happened before it. Called as the screen reader stops.
+   */
+  @JvmStatic
+  fun writeOnStop(context: Context) {
+    try {
+      val text = synchronized(lock) {
+        prune()
+        lines.joinToString("\n") { it.text }
+      }
+      val file = File(context.createDeviceProtectedStorageContext().filesDir, BEFORE_STOP)
+      if (text.isEmpty()) {
+        file.delete()
+      } else {
+        file.writeText(text)
+      }
+    } catch (t: Throwable) {
+      LogUtils.w(TAG, "Could not keep the record of the last stop: %s", t)
+    }
+  }
+
+  /** Empties the lines kept and what the last stop left, so that a test starts from nothing. */
+  @VisibleForTesting
+  internal fun clear() {
+    synchronized(lock) {
+      lines.clear()
+      last = null
+      repeats = 0
     }
   }
 
@@ -171,39 +240,46 @@ object ProblemLogFile {
     }
   }
 
-  /** The record and its older files, newest first. */
-  private fun files(context: Context): List<File> {
-    val storage = context.createDeviceProtectedStorageContext()
-    return (listOf(NAME) + OLDER).map { File(storage.filesDir, it) }
+  /** What the last stop left in the app's own files, or null when it left nothing. */
+  private fun beforeStopText(context: Context): String? {
+    return try {
+      val file = File(context.createDeviceProtectedStorageContext().filesDir, BEFORE_STOP)
+      if (!file.isFile) return null
+      file.readText().ifEmpty { null }
+    } catch (t: Throwable) {
+      null
+    }
   }
 
+  /** Builds the line for [kind] and [detail], with the time and the build. Called with [lock] held. */
   private fun buildLine(kind: String, detail: String): String {
-    val time = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.ROOT).format(Date())
+    val stamp = time.format(Date())
     return if (detail.isEmpty()) {
-      "$time  build ${BuildConfig.COMMIT_COUNT}  $kind"
+      "$stamp  build ${BuildConfig.COMMIT_COUNT}  $kind"
     } else {
-      "$time  build ${BuildConfig.COMMIT_COUNT}  $kind: ${detail.replace(Regex("\\s+"), " ").take(200)}"
+      val cut = detail.replace(spaces, " ").take(MAX_DETAIL)
+      "$stamp  build ${BuildConfig.COMMIT_COUNT}  $kind: $cut"
     }
   }
 
-  /** Appends one line, rotating the file when it is full. Called with [lock] held. */
-  private fun append(context: Context, line: String) {
-    val file = File(context.filesDir, NAME)
-    val bytes = (line + "\n").toByteArray()
-    if (file.length() + bytes.size > MAX_BYTES) {
-      rotate(context)
+  /**
+   * Puts [text] at the end of the lines kept and drops the ones that are too old or too many.
+   * Called with [lock] held.
+   */
+  private fun add(text: String) {
+    lines.addLast(Line(SystemClock.uptimeMillis(), text))
+    prune()
+    while (lines.size > MAX_LINES) {
+      lines.removeFirst()
     }
-    file.appendBytes(bytes)
   }
 
-  /** Makes the file written now the newest older file, dropping the oldest. */
-  private fun rotate(context: Context) {
-    val storage = context.filesDir
-    File(storage, OLDER.last()).delete()
-    for (index in OLDER.size - 1 downTo 1) {
-      File(storage, OLDER[index - 1]).renameTo(File(storage, OLDER[index]))
+  /** Drops the lines that are older than [MAX_AGE_MS]. Called with [lock] held. */
+  private fun prune() {
+    val oldest = SystemClock.uptimeMillis() - MAX_AGE_MS
+    while (lines.isNotEmpty() && lines.first().at < oldest) {
+      lines.removeFirst()
     }
-    File(storage, NAME).renameTo(File(storage, OLDER.first()))
   }
 
   /** Writes the copy where a file manager shows it, on Android 10 and later. */

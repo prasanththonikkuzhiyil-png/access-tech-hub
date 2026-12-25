@@ -12,6 +12,14 @@
   <string name="content_blacklist_added">Added to the content blacklist for %1$s</string>
   <!-- Said when there is no item to add. [CHAR LIMIT=NONE] -->
   <string name="content_blacklist_nothing">Nothing to add. Focus an item in another app first.</string>
+  <!-- Title of the dialog that confirms adding an item, with the name of the app. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_confirm_title">Add to the content blacklist for %1$s</string>
+  <!-- Button of the confirmation dialog that adds the item. [CHAR LIMIT=40] -->
+  <string name="content_blacklist_confirm_add">Add</string>
+  <!-- Button of the confirmation dialog that adds nothing. [CHAR LIMIT=40] -->
+  <string name="content_blacklist_confirm_cancel">Cancel</string>
+  <!-- Said when the confirmation was cancelled, so that nothing was added. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_cancelled">Nothing added</string>
   <!-- Said when an entry or an app's entries were removed. [CHAR LIMIT=NONE] -->
   <string name="content_blacklist_removed">Removed</string>
   <!-- Summary of an entry that drops only the item's hint. [CHAR LIMIT=NONE] -->
@@ -26,8 +34,10 @@
   <string name="content_blacklist_remove_all_confirm">Activate again to remove every entry for this app</string>
   <!-- Row that starts a new entry, by choosing an app. [CHAR LIMIT=40] -->
   <string name="content_blacklist_new">New entry</string>
-  <!-- Title of the dialog that asks what an entry says. [CHAR LIMIT=40] -->
-  <string name="content_blacklist_edit_content">Edit content</string>
+  <!-- Summary of the New entry row: what choosing it does. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_new_summary">Choose the app, then the text it should not say, and how it matches</string>
+  <!-- Title of the dialog that asks what an entry matches: the text the app should not say. [CHAR LIMIT=40] -->
+  <string name="content_blacklist_edit_content">The text it should not say</string>
   <!-- Hint of the field that asks what an entry says. [CHAR LIMIT=NONE] -->
   <string name="content_blacklist_edit_hint">The text to match</string>
   <!-- Said when the text to match is left empty. [CHAR LIMIT=NONE] -->

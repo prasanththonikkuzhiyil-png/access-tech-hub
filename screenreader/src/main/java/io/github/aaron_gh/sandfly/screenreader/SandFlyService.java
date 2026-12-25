@@ -101,6 +101,7 @@ import androidx.core.content.ContextCompat;
 import androidx.core.os.UserManagerCompat;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import io.github.aaron_gh.sandfly.utils.ConcurrentNodeQueries;
+import io.github.aaron_gh.sandfly.utils.DisplayUtils;
 import io.github.aaron_gh.sandfly.utils.Filter;
 import io.github.aaron_gh.sandfly.screenreader.actor.search.SearchScreenNodeStrategy;
 import io.github.aaron_gh.sandfly.screenreader.applauncher.BrailleScreenInput;
@@ -276,6 +277,7 @@ import io.github.aaron_gh.sandfly.screenreader.listreading.ListReader;
 import io.github.aaron_gh.sandfly.screenreader.logging.EventLatencyLogger;
 import io.github.aaron_gh.sandfly.screenreader.macros.MacroRecorder;
 import io.github.aaron_gh.sandfly.screenreader.macros.MacroRunner;
+import io.github.aaron_gh.sandfly.screenreader.macros.Macros;
 import io.github.aaron_gh.sandfly.screenreader.menurules.NodeMenuRuleCreator;
 import io.github.aaron_gh.sandfly.screenreader.menurules.NodeMenuRuleProcessor;
 import io.github.aaron_gh.sandfly.screenreader.monitor.BatteryMonitor;
@@ -411,6 +413,7 @@ import io.github.aaron_gh.sandfly.utils.input.TextEventHistory;
 import io.github.aaron_gh.sandfly.utils.input.TextEventInterpreter;
 import io.github.aaron_gh.sandfly.utils.input.WindowEventInterpreter;
 import io.github.aaron_gh.sandfly.utils.material.A11yAlertDialogWrapper;
+import io.github.aaron_gh.sandfly.utils.widget.DialogUtils;
 import io.github.aaron_gh.sandfly.utils.monitor.AudioPlaybackMonitor;
 import io.github.aaron_gh.sandfly.utils.monitor.CollectionState;
 import io.github.aaron_gh.sandfly.utils.monitor.DisplayMonitor;
@@ -1221,6 +1224,9 @@ public class SandFlyService extends AccessibilityServiceCompat
   @Override
   public void onDestroy() {
     ProblemLogFile.record("Service destroyed");
+    // The lines kept are left in the app's own files, so that what happened before the stop is in
+    // the next record. Nothing else about the record is written while the screen reader is in use.
+    ProblemLogFile.writeOnStop(this);
     unlockedBootHandler.removeCallbacks(checkUnlockedBoot);
     AppGestures.setFrontAppRefresh(null);
     AppGestures.setSystemUiActive(null);
@@ -6649,6 +6655,56 @@ public class SandFlyService extends AccessibilityServiceCompat
       return false;
     }
     gestureController.performAction(value, EVENT_ID_UNTRACKED);
+    return true;
+  }
+
+  /**
+   * Shows the item {@code focused} describes with Add and Cancel, and adds it to the content
+   * blacklist of its app only when Add is chosen. The item is what was focused when the command
+   * ran: the Functions menu keeps it, since the focus goes with the menu, and a gesture passes what
+   * is focused now. An item that said nothing opens no dialog, since there would be nothing to show,
+   * and nothing is written for Cancel, so a cancelled confirmation leaves no app behind.
+   */
+  public boolean addToContentBlacklist(@Nullable ContentBlacklist.Focused focused) {
+    if (gestureController == null) {
+      return false;
+    }
+    if (focused == null || !focused.hasSomething()) {
+      // Said rather than shown: there is nothing to put in a dialog.
+      return gestureController.addToContentBlacklist(null);
+    }
+    CharSequence message =
+        focused.match()
+            + "\n\n"
+            + getString(
+                focused.isHint()
+                    ? R.string.content_blacklist_kind_hint
+                    : R.string.content_blacklist_kind_item);
+    A11yAlertDialogWrapper.Builder builder =
+        A11yAlertDialogWrapper.materialDialogBuilder(
+                DisplayUtils.getDisplayContextByWindow(
+                    this, AccessibilityServiceCompatUtils.getActiveWidow(this)))
+            .setTitle(
+                getString(
+                    R.string.content_blacklist_confirm_title,
+                    Macros.appName(this, focused.getApp())))
+            .setMessage(message)
+            .setPositiveButton(
+                R.string.content_blacklist_confirm_add,
+                (dialog, which) -> gestureController.addToContentBlacklist(focused))
+            .setNegativeButton(
+                R.string.content_blacklist_confirm_cancel,
+                (dialog, which) -> gestureController.sayNothingAdded());
+    A11yAlertDialogWrapper alert;
+    try {
+      alert = builder.create();
+    } catch (RuntimeException e) {
+      // No dialog can be shown here, so the item is not added: nothing is written without a yes.
+      LogUtils.e(TAG, e, "Content blacklist confirmation could not be shown");
+      return false;
+    }
+    DialogUtils.setWindowTypeToDialog(alert.getWindow());
+    alert.show();
     return true;
   }
 
