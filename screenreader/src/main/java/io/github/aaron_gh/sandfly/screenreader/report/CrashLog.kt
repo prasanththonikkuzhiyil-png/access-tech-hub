@@ -47,6 +47,9 @@ object CrashLog {
 
   private const val PREFIX = "crash-"
   private const val MAX_CHARS = 20_000
+
+  /** The most of the record kept before the crash that the copy holds. */
+  private const val MAX_RECORD_CHARS = 12_000
   /** A crash older than this is left out of reports. */
   private const val MAX_AGE_MS = 7L * 24 * 60 * 60 * 1000
 
@@ -59,9 +62,10 @@ object CrashLog {
       try {
         val time = SimpleDateFormat("MM-dd HH:mm:ss.SSS", Locale.ROOT).format(Date())
         val text = "$time pid ${Process.myPid()} thread ${thread.name}\n" + stackTrace(throwable)
+        // The crash itself goes into the record first, so that the copy made below ends with it.
+        ProblemLogFile.record("Crash", throwable.javaClass.name)
         file(storage).writeText(text.take(MAX_CHARS))
         saveCopy(context, time, thread, throwable)
-        ProblemLogFile.record("Crash", throwable.javaClass.name)
         // One line in the problems kept for reports: the exception and where it was thrown. Its
         // message is left out, since a message can carry text from a document that failed to read.
         ProblemLog.record(
@@ -92,6 +96,11 @@ object CrashLog {
         append("thread: ").append(thread.name).append('\n')
         append('\n')
         append(stackTrace(throwable))
+        // What the record kept before the crash, which the process cannot report afterwards.
+        ProblemLogFile.allText(context)?.let { record ->
+          append("\n\nWhat the screen reader recorded before it stopped\n")
+          append(record.take(MAX_RECORD_CHARS))
+        }
       }
     val name = PREFIX + SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(Date()) + ".txt"
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {

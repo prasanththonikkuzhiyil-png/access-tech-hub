@@ -17,37 +17,36 @@
 package io.github.aaron_gh.sandfly.screenreader.report
 
 import android.content.Context
-import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import io.github.aaron_gh.sandfly.screenreader.R
-import io.github.aaron_gh.sandfly.screenreader.utils.FileReplace
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
-import java.io.File
-import java.io.IOException
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
 /**
- * Keeps the last problems SandFly had, newest first, in a file beside the crash and turn-off logs, so
- * that a report can list them: at most [MAX_ENTRIES] entries and at most [MAX_CHARS] characters, cut
- * down as each entry is added, so that the file can never grow past that.
+ * Keeps the last problems SandFly had, newest first, in memory for this process: at most
+ * [MAX_ENTRIES] entries and at most [MAX_CHARS] characters, cut down as each entry is added.
+ *
+ * Nothing is written to a file. The record that goes into a report is the one [ProblemLogFile] keeps,
+ * which covers what happened before a problem was reported and is written when it is asked for; this
+ * one is the short list of problems, kept so that anything that wants to name them can, and a problem
+ * on a focus, key, gesture or speech path must not cost a file write. A problem that repeats the one
+ * before it is counted instead of added again, so a fault that happens on every utterance cannot
+ * fill the list.
  *
  * An entry is one line: when it happened, what kind of problem it was, and a short detail. No entry
  * holds text from the screen, from a notification, or a password. The kinds of problem that would
  * say what SandFly was reading record a length instead of the text, and [record] keeps one line and
- * cuts it to [MAX_DETAIL], so that one long error cannot fill the file.
+ * cuts it to [MAX_DETAIL], so that one long error cannot fill the list.
  *
  * Nothing is recorded while the Record problems switch is off, and nothing is recorded before
  * [install], which the application does as it starts.
  */
 object ProblemLog {
-  private const val TAG = "ProblemLog"
-  private const val FILE_NAME = "problem_log.txt"
-
   /** The most entries kept. */
   const val MAX_ENTRIES = 20
 
-  /** The most characters the file holds, however long the entries are. */
+  /** The most characters the entries hold, however long they are. */
   const val MAX_CHARS = 64 * 1024
 
   /** The most characters of one entry's detail. */
@@ -58,19 +57,19 @@ object ProblemLog {
   private val entries = ArrayDeque<String>()
 
   @Volatile private var context: Context? = null
-  private var file: File? = null
-  private var loaded = false
 
-  /** Starts recording in this process, keeping the file in device-protected storage. */
+  /** The problem kept last, and how many times it has happened since. */
+  private var last: String? = null
+  private var repeats = 0
+
+  /** Starts recording in this process. */
   @JvmStatic
   fun install(context: Context) {
-    val storage = context.applicationContext.createDeviceProtectedStorageContext()
     synchronized(this) {
       this.context = context.applicationContext
-      file = File(storage.filesDir, FILE_NAME)
-      loaded = false
       entries.clear()
-      load()
+      last = null
+      repeats = 0
     }
   }
 
@@ -94,33 +93,40 @@ object ProblemLog {
     if (!isEnabled(application)) {
       return
     }
+    val text = detail?.toString()?.replace(SPACES, " ")?.trim().orEmpty()
+    val same = if (text.isEmpty()) kind else "$kind: $text"
     synchronized(this) {
-      load()
+      if (same == last) {
+        repeats++
+        return
+      }
+      if (repeats > 0) {
+        val time = SimpleDateFormat("MM-dd HH:mm:ss.SSS", Locale.ROOT).format(Date())
+        entries.addFirst("$time   and $repeats more like it")
+        repeats = 0
+      }
+      last = same
       val time = SimpleDateFormat("MM-dd HH:mm:ss.SSS", Locale.ROOT).format(Date())
       entries.addFirst(line(time, kind, detail))
       trim()
-      save()
     }
   }
 
   /** The problems kept, newest first, as they are written. */
   @JvmStatic
-  fun read(): List<String> =
-    synchronized(this) {
-      load()
-      entries.toList()
-    }
+  fun read(): List<String> = synchronized(this) { entries.toList() }
 
   /** The problems kept, newest first, one per line, or an empty string without any. */
   @JvmStatic
   fun text(): String = read().joinToString("\n")
 
-  /** Forgets every problem kept, so that a report carries none of them. */
+  /** Forgets every problem kept. */
   @JvmStatic
   fun clear() {
     synchronized(this) {
       entries.clear()
-      save()
+      last = null
+      repeats = 0
     }
   }
 
@@ -139,34 +145,4 @@ object ProblemLog {
   }
 
   private fun length(): Int = entries.sumOf { it.length + 1 }
-
-  private fun load() {
-    if (loaded) {
-      return
-    }
-    loaded = true
-    val target = file ?: return
-    if (!target.isFile) {
-      return
-    }
-    try {
-      target.readLines().filter { it.isNotBlank() }.forEach { entries.addLast(it) }
-    } catch (e: IOException) {
-      LogUtils.e(TAG, "Cannot read the problems: %s", e)
-    }
-    trim()
-  }
-
-  private fun save() {
-    val target = file ?: return
-    val temporary = File(target.parentFile, "${target.name}.tmp")
-    try {
-      temporary.writeText(entries.joinToString("\n"))
-      if (!FileReplace.replace(temporary, target)) {
-        throw IOException("Cannot replace ${target.name}")
-      }
-    } catch (e: IOException) {
-      LogUtils.e(TAG, "Cannot save the problems: %s", e)
-    }
-  }
 }
