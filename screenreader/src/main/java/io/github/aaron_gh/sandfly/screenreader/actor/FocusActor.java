@@ -284,7 +284,23 @@ public class FocusActor implements UserInputEventListener {
         return true;
       }
     }
-    // When none of the preceding conditions are met, the last resort is simulating click event.
+    // One real tap on the item, a single touch down and up, is what a button that acts on a touch
+    // needs. The simulation below presses twice, so such a button starts and then undoes itself: a
+    // record button begins recording on the first tap and stops on the second.
+    if (service instanceof SandFlyService) {
+      SandFlyService sandFly = (SandFlyService) service;
+      Rect bounds = new Rect();
+      node.getBoundsInScreen(bounds);
+      if (AccessibilityWindowInfoUtils.getDisplayId(node.getWindow()) == Display.DEFAULT_DISPLAY
+          && PassThroughTouch.isSupported()
+          && !PassThroughTouch.isLockedElsewhere(sandFly)
+          && PassThroughTouch.visibleCentre(sandFly, bounds) != null
+          && PassThroughTouch.tap(sandFly, bounds)) {
+        noteActivation("Activate with a real tap on the item, no click action", node, true);
+        return true;
+      }
+    }
+    // Where a real tap cannot be made, the last resort is simulating click event.
     boolean simulated = simulateClickOnNode(service, node);
     noteActivation("Activate with a simulated click, no click action", node, simulated);
     return simulated;
