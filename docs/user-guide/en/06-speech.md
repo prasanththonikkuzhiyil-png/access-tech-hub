@@ -244,11 +244,13 @@ The two phonetic letter settings each have four choices:
 2. Run **Add this item to the content blacklist**, from the menu, a gesture or a key. See [](#commands).
 3. The reader says **Added to the content blacklist for** and the name of the app.
 
+Run from the **Functions menu**, the command adds the item that had focus when the menu opened, because the menu takes the app's focus with it.
+
 To add an entry without an item in front of you, open **Content blacklist** and choose **New entry**. It asks which app the entry is for, with a search box, and then what the entry says and how it matches: **Exact text match**, **Beginning of text match**, **End of text match**, or **Unrestricted match**, which matches the entry anywhere in the text. Capital letters do not matter. An entry typed by hand drops an item's hint when it matches the hint, and drops an item's announcement when it matches the item's own text.
 
 An item's hint is the sentence an app gives about how to use the item, such as **double tap and hold to record** on a voice message button. When the item has a hint, only the hint is dropped: the item still says its name and its type, and it still works. When the item has no hint, that item's announcement is not made at all. Neither changes what takes focus, what a swipe moves to, or scrolling, so nothing becomes unreachable.
 
-**Content blacklist** lists the apps that have entries. Opening an app lists its entries, each saying whether the hint or the whole announcement is dropped. To remove an entry, activate it twice: the first activation says **Activate again to remove this entry**, and the second removes it. **Remove all for this app** removes every entry for that app, and it also waits for a second activation. The list is included in the settings backup.
+**Content blacklist** lists the apps that have entries. Opening an app lists its entries, each saying whether the hint or the whole announcement is dropped. To remove an entry, activate it twice: the first activation says **Activate again to remove this entry**, and the second removes it. **Remove all for this app** removes every entry for that app, and it also waits for a second activation. An app goes off the list with its last entry, since the list shows only the apps that have one. The list is included in the settings backup.
 
 ### Speech dictionary {#speech-dictionary}
 

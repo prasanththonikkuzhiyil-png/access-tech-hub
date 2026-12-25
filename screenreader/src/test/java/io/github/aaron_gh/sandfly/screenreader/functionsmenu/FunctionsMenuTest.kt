@@ -58,6 +58,15 @@ class FunctionsMenuTest {
   }
 
   @Test
+  fun theBlacklistItemActsOnTheItemTheMenuOpenedOn() {
+    // The menu takes the app's focus, so this item is given what the menu kept, not the command.
+    assertEquals(
+      listOf(R.string.shortcut_value_content_blacklist_add),
+      FunctionsMenu.ITEMS.filter { it.usesMenuFocus }.map { it.command },
+    )
+  }
+
+  @Test
   fun onlyTheItemsThatActOnATextFieldNeedOne() {
     val needsField = FunctionsMenu.ITEMS.filter { it.needsTextField }.map { it.title }
     assertEquals(listOf(R.string.shortcut_clear_text, android.R.string.paste), needsField)

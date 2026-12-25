@@ -84,6 +84,7 @@ import static io.github.aaron_gh.sandfly.utils.Performance.EVENT_ID_UNTRACKED;
 import static io.github.aaron_gh.sandfly.utils.gestures.GestureManifold.GESTURE_FAKED_SPLIT_TYPING_AND_HOLD;
 import static io.github.aaron_gh.sandfly.utils.input.CursorGranularity.DEFAULT;
 import static io.github.aaron_gh.sandfly.utils.monitor.InputModeTracker.INPUT_MODE_TOUCH;
+import static io.github.aaron_gh.sandfly.utils.output.SpeechController.QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH;
 import static io.github.aaron_gh.sandfly.utils.output.SpeechController.QUEUE_MODE_UNINTERRUPTIBLE_BY_NEW_SPEECH;
 import static io.github.aaron_gh.sandfly.utils.traversal.TraversalStrategy.SEARCH_FOCUS_BACKWARD;
 import static io.github.aaron_gh.sandfly.utils.traversal.TraversalStrategy.SEARCH_FOCUS_FORWARD;
@@ -1424,16 +1425,10 @@ public class GestureController {
       }
     } else if (action.equals(
         service.getString(R.string.shortcut_value_content_blacklist_add))) {
-      AccessibilityNodeInfoCompat focusedItem =
-          accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false);
-      ContentBlacklist.Entry added =
-          ContentBlacklist.add(
-              SharedPreferencesUtils.getSharedPreferences(service), focusedItem, service);
-      if (added == null) {
-        speak(service.getString(R.string.content_blacklist_nothing));
-      } else {
-        speak(service.getString(R.string.content_blacklist_added, added.getAppName()));
-      }
+      addToContentBlacklist(
+          ContentBlacklist.focusedItem(
+              accessibilityFocusMonitor.getAccessibilityFocus(
+                  /* useInputFocusIfEmpty= */ false)));
     } else if (action.equals(service.getString(R.string.shortcut_value_screen_grid))) {
       result = ScreenGrid.toggle(service);
     } else if (action.equals(service.getString(R.string.shortcut_value_saved_points))) {
@@ -2656,6 +2651,36 @@ public class GestureController {
       case FAILED -> pipeline.returnFeedback(EVENT_ID_UNTRACKED, Feedback.sound(R.raw.complete));
       case DONE -> {}
     }
+  }
+
+  /**
+   * Adds the item that {@code focused} describes to the content blacklist of its app, and says what
+   * happened. The Functions menu passes what it kept when it opened, since the app's focus has gone
+   * with the menu by the time one of its items runs; a gesture passes what is focused now.
+   */
+  public boolean addToContentBlacklist(@Nullable ContentBlacklist.Focused focused) {
+    ContentBlacklist.Entry added =
+        ContentBlacklist.add(
+            SharedPreferencesUtils.getSharedPreferences(service), focused, service);
+    if (added == null) {
+      speakUninterruptibly(service.getString(R.string.content_blacklist_nothing));
+      return false;
+    }
+    speakUninterruptibly(service.getString(R.string.content_blacklist_added, added.getAppName()));
+    return true;
+  }
+
+  /**
+   * Says [text] and lets nothing cut it off: what has already happened is said even as the app
+   * speaks the item it came back to, as a menu closing on an item that was added to the blacklist
+   * does.
+   */
+  private void speakUninterruptibly(String text) {
+    SpeakOptions speakOptions =
+        SpeakOptions.create()
+            .setFlags(FeedbackItem.FLAG_NO_HISTORY | FeedbackItem.FLAG_FORCE_FEEDBACK_ALL)
+            .setQueueMode(QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH);
+    pipeline.returnFeedback(EVENT_ID_UNTRACKED, Feedback.speech(text, speakOptions));
   }
 
   /** voice feedback function */

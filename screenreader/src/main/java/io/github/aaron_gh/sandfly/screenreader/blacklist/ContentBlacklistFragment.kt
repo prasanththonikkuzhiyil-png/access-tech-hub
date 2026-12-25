@@ -16,6 +16,7 @@
 
 package io.github.aaron_gh.sandfly.screenreader.blacklist
 
+import android.os.Bundle
 import android.text.InputType
 import android.widget.Toast
 import androidx.preference.Preference
@@ -23,24 +24,59 @@ import androidx.preference.PreferenceGroup
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.notifications.NotificationCodeFragment
+import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
+import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 
 /**
- * Speech > Content blacklist: a new entry, then the apps with entries, each app opening its own
- * entries. An entry is removed by activating it twice, so that a removal is confirmed without a
- * dialog, and each app has a row that removes all of its entries the same way.
+ * Speech > Content blacklist: a new entry, then the apps with entries, each app opening a screen of
+ * its own with its entries. An entry is removed by activating it twice, so that a removal is
+ * confirmed without a dialog, and each app has a row that removes all of its entries the same way.
+ * An app is listed only while it has an entry, so the list can never hold an app with nothing in it,
+ * and removing an app's last entry takes the app off the list.
  */
 class ContentBlacklistFragment : NotificationCodeFragment(R.string.title_pref_content_blacklist) {
 
   /** What has been activated once and is waiting for the second activation to happen. */
   private val waiting = mutableSetOf<String>()
 
+  /** The app whose entries this screen shows, or null for the list of apps. */
+  private var shownApp: String? = null
+
+  override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
+    preferenceManager.setStorageDeviceProtected()
+    prefs = SharedPreferencesUtils.getSharedPreferences(requireContext())
+    preferenceScreen = preferenceManager.createPreferenceScreen(requireContext())
+    // The screen an app's row opened shows that app's entries: the row's key names the app, and the
+    // screen that lists the apps is the one with no key.
+    shownApp =
+      rootKey?.takeIf { it.startsWith(APP_KEY_PREFIX) }?.removePrefix(APP_KEY_PREFIX)
+  }
+
+  /** An app's screen says the app's name in the app bar, not the name of the list. */
+  override fun getTitle(): CharSequence =
+    arguments?.getCharSequence(SandFlyBaseFragment.ARG_SCREEN_TITLE)
+      ?: getText(R.string.title_pref_content_blacklist)
+
   override fun build(screen: PreferenceGroup) {
+    // An entry the app cannot use is dropped and saved away here, so that an app left with nothing
+    // in it by an older version goes away as soon as the screen is opened.
+    ContentBlacklist.prune(prefs)
+    val app = shownApp
+    if (app == null) {
+      buildList(screen)
+    } else {
+      buildApp(screen, app)
+    }
+  }
+
+  /** The apps with entries, each opening onto its entries, under the row that starts a new entry. */
+  private fun buildList(screen: PreferenceGroup) {
     val context = requireContext()
     screen.addPreference(
       AccessibilitySuitePreference(context).apply {
-        key = "content_blacklist_new"
+        key = KEY_NEW
         title = getString(R.string.content_blacklist_new)
-        summary = getString(R.string.summary_pref_content_blacklist)
+        summary = getString(R.string.content_blacklist_new_summary)
         isIconSpaceReserved = false
         setOnPreferenceClickListener {
           newEntry()
@@ -50,29 +86,56 @@ class ContentBlacklistFragment : NotificationCodeFragment(R.string.title_pref_co
     )
     val apps = ContentBlacklist.apps(prefs)
     if (apps.isEmpty()) {
-      screen.addPreference(
-        AccessibilitySuitePreference(context).apply {
-          key = "content_blacklist_empty"
-          title = getString(R.string.content_blacklist_empty)
-          isIconSpaceReserved = false
-        }
-      )
+      screen.addPreference(emptyRow())
+      return
     }
     for ((app, name) in apps) {
       val appScreen = preferenceManager.createPreferenceScreen(context)
       appScreen.title = name
-      appScreen.key = "content_blacklist_app_$app"
-      for (entry in ContentBlacklist.forApp(prefs, app)) {
-        appScreen.addPreference(entryRow(app, entry))
-      }
-      appScreen.addPreference(removeAllRow(app))
+      appScreen.key = APP_KEY_PREFIX + app
+      appScreen.isIconSpaceReserved = false
+      // The entries are in the row's own screen as well, so that the row opens onto them whether
+      // the screen under it is this one or the screen of its own that the row opens.
+      fillApp(appScreen, app)
       screen.addPreference(appScreen)
     }
   }
 
+  /** One app's entries, under the row that removes them all. */
+  private fun buildApp(screen: PreferenceGroup, app: String) {
+    if (!fillApp(screen, app)) {
+      // Nothing is left for the app: the list is the screen to be on, and it no longer shows it.
+      backToList()
+    }
+  }
+
+  /**
+   * Adds one app's entries and the row that removes them all, and returns false when it has none.
+   */
+  private fun fillApp(screen: PreferenceGroup, app: String): Boolean {
+    val entries = ContentBlacklist.forApp(prefs, app)
+    if (entries.isEmpty()) {
+      return false
+    }
+    for (entry in entries) {
+      screen.addPreference(entryRow(app, entry))
+    }
+    screen.addPreference(removeAllRow(app))
+    return true
+  }
+
+  /** Shown in place of the apps when nothing is in the list. */
+  private fun emptyRow(): Preference =
+    AccessibilitySuitePreference(requireContext()).apply {
+      key = KEY_EMPTY
+      title = getString(R.string.content_blacklist_empty)
+      isIconSpaceReserved = false
+    }
+
   /** Asks which app the new entry is for, then what it says and how it matches. */
   private fun newEntry() {
     chooseApp { packageName, name ->
+      // Nothing is saved until the text is: a cancelled dialog leaves no app behind.
       if (packageName.isEmpty()) {
         return@chooseApp
       }
@@ -123,7 +186,12 @@ class ContentBlacklistFragment : NotificationCodeFragment(R.string.title_pref_co
       if (waiting.remove(mark)) {
         ContentBlacklist.remove(prefs, entry)
         say(getString(R.string.content_blacklist_removed))
-        rebuild()
+        if (ContentBlacklist.forApp(prefs, app).isEmpty()) {
+          // The app has no entry left, so it is no longer in the list: go back to the list.
+          backToList()
+        } else {
+          rebuild()
+        }
       } else {
         waiting.add(mark)
         row.summary = getString(R.string.content_blacklist_remove_confirm)
@@ -144,7 +212,7 @@ class ContentBlacklistFragment : NotificationCodeFragment(R.string.title_pref_co
       if (waiting.remove(mark)) {
         ContentBlacklist.removeAll(prefs, app)
         say(getString(R.string.content_blacklist_removed))
-        rebuild()
+        backToList()
       } else {
         waiting.add(mark)
         row.summary = getString(R.string.content_blacklist_remove_all_confirm)
@@ -153,6 +221,11 @@ class ContentBlacklistFragment : NotificationCodeFragment(R.string.title_pref_co
       true
     }
     return row
+  }
+
+  /** Leaves an app's screen for the list of apps, which no longer shows an app with no entries. */
+  private fun backToList() {
+    parentFragmentManager.popBackStack()
   }
 
   private fun modeLabel(mode: String): Int =
@@ -166,5 +239,16 @@ class ContentBlacklistFragment : NotificationCodeFragment(R.string.title_pref_co
   /** Says what happened, and shows it, so that it is heard as well as read. */
   private fun say(text: String) {
     Toast.makeText(requireContext(), text, Toast.LENGTH_SHORT).show()
+  }
+
+  private companion object {
+    /** The key of the row that starts a new entry. */
+    const val KEY_NEW = "content_blacklist_new"
+
+    /** The key of the row shown when nothing is in the list. */
+    const val KEY_EMPTY = "content_blacklist_empty"
+
+    /** The key of an app's screen is this and the app's package, which names the app it shows. */
+    const val APP_KEY_PREFIX = "content_blacklist_app_"
   }
 }

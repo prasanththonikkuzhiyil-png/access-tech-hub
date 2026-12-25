@@ -1,0 +1,164 @@
+/*
+ * Copyright 2026 SandFly contributors
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License"); you may not
+ * use this file except in compliance with the License. You may obtain a copy of
+ * the License at
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
+ * WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
+ * License for the specific language governing permissions and limitations under
+ * the License.
+ */
+
+package io.github.aaron_gh.sandfly.screenreader.blacklist
+
+import android.content.Context
+import androidx.preference.PreferenceManager
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.annotation.Config
+
+/**
+ * An entry is added from what the item said when the Functions menu opened, not from what is focused
+ * when the menu closes, since the menu takes the app's focus with it.
+ */
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [34])
+class ContentBlacklistTest {
+
+  private val context: Context = RuntimeEnvironment.getApplication()
+  private val prefs = PreferenceManager.getDefaultSharedPreferences(context)
+
+  // Every test starts and ends with an empty list, so that no test depends on another one's order.
+  @Before
+  fun setUp() {
+    prefs.edit().clear().commit()
+  }
+
+  @After
+  fun tearDown() {
+    prefs.edit().clear().commit()
+  }
+
+  @Test
+  fun anItemKeptWhenTheMenuOpenedIsAddedAfterItCloses() {
+    val focused =
+      ContentBlacklist.Focused("com.example.chat", "Double tap and hold to record", "Record")
+
+    val entry = ContentBlacklist.add(prefs, focused, context)
+
+    assertNotNull(entry)
+    val kept = ContentBlacklist.read(prefs)
+    assertEquals(1, kept.size)
+    assertEquals("com.example.chat", kept[0].app)
+    assertEquals("Double tap and hold to record", kept[0].match)
+    assertTrue(kept[0].isHint)
+  }
+
+  @Test
+  fun anItemWithNoHintIsRememberedAsItsOwnText() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Record")
+
+    val entry = ContentBlacklist.add(prefs, focused, context)
+
+    assertNotNull(entry)
+    val kept = ContentBlacklist.read(prefs)
+    assertEquals("Record", kept[0].match)
+    assertFalse(kept[0].isHint)
+  }
+
+  @Test
+  fun anItemThatSaidNothingAddsNothing() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, null)
+
+    assertNull(ContentBlacklist.add(prefs, focused, context))
+    assertEquals(0, ContentBlacklist.read(prefs).size)
+  }
+
+  @Test
+  fun nothingFocusedAddsNothing() {
+    assertNull(ContentBlacklist.add(prefs, ContentBlacklist.focusedItem(null), context))
+    assertEquals(0, ContentBlacklist.read(prefs).size)
+  }
+
+  @Test
+  fun aFailedAddLeavesTheAppsThatHaveEntries() {
+    assertNotNull(
+      ContentBlacklist.add(
+        prefs, ContentBlacklist.Focused("com.example.chat", null, "Record"), context))
+
+    assertNull(
+      ContentBlacklist.add(
+        prefs, ContentBlacklist.Focused("com.example.mail", null, null), context))
+
+    val apps = ContentBlacklist.apps(prefs)
+    assertEquals(1, apps.size)
+    assertEquals("com.example.chat", apps[0].first)
+  }
+
+  @Test
+  fun pruneDropsAnEntryWithNothingToShow() {
+    ContentBlacklist.write(
+      prefs,
+      listOf(
+        ContentBlacklist.Entry(
+          "item", "com.example.chat", "Chat", "Record", ContentBlacklist.MODE_EXACT, ""),
+        ContentBlacklist.Entry(
+          "item", "com.example.mail", "Mail", "Inbox", ContentBlacklist.MODE_EXACT, "Inbox"),
+      ),
+    )
+
+    ContentBlacklist.prune(prefs)
+
+    val kept = ContentBlacklist.read(prefs)
+    assertEquals(1, kept.size)
+    assertEquals("com.example.mail", kept[0].app)
+  }
+
+  @Test
+  fun pruneLeavesAUsableListAsItIs() {
+    ContentBlacklist.add(prefs, ContentBlacklist.Focused("com.example.chat", null, "Record"), context)
+    val stored = prefs.getString(ContentBlacklist.KEY, null)
+
+    ContentBlacklist.prune(prefs)
+
+    assertEquals(stored, prefs.getString(ContentBlacklist.KEY, null))
+  }
+
+  @Test
+  fun pruneClearsAListThatCannotBeRead() {
+    prefs.edit().putString(ContentBlacklist.KEY, "not a list").commit()
+
+    ContentBlacklist.prune(prefs)
+
+    // The value that cannot be read is written over, not left where it was.
+    assertEquals("[]", prefs.getString(ContentBlacklist.KEY, null))
+    assertTrue(ContentBlacklist.read(prefs).isEmpty())
+  }
+
+  @Test
+  fun anAppGoesAwayWithItsLastEntry() {
+    val entry =
+      ContentBlacklist.add(
+        prefs, ContentBlacklist.Focused("com.example.chat", null, "Record"), context)
+    assertNotNull(entry)
+    assertEquals(1, ContentBlacklist.apps(prefs).size)
+
+    ContentBlacklist.remove(prefs, entry!!)
+
+    assertTrue(ContentBlacklist.apps(prefs).isEmpty())
+  }
+}

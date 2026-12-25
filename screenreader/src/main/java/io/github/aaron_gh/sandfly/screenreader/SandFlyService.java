@@ -1221,6 +1221,9 @@ public class SandFlyService extends AccessibilityServiceCompat
   @Override
   public void onDestroy() {
     ProblemLogFile.record("Service destroyed");
+    // The lines kept are left in the app's own files, so that what happened before the stop is in
+    // the next record. Nothing else about the record is written while the screen reader is in use.
+    ProblemLogFile.writeOnStop(this);
     unlockedBootHandler.removeCallbacks(checkUnlockedBoot);
     AppGestures.setFrontAppRefresh(null);
     AppGestures.setSystemUiActive(null);
@@ -6650,6 +6653,18 @@ public class SandFlyService extends AccessibilityServiceCompat
     }
     gestureController.performAction(value, EVENT_ID_UNTRACKED);
     return true;
+  }
+
+  /**
+   * Adds the item that was focused when the Functions menu opened to the content blacklist of its
+   * app, and says what happened. The menu keeps what the item said, since the focus goes with the
+   * menu, so this is the path its item takes rather than the command.
+   */
+  public boolean addToContentBlacklist(ContentBlacklist.Focused focused) {
+    if (gestureController == null) {
+      return false;
+    }
+    return gestureController.addToContentBlacklist(focused);
   }
 
   /** Runs the command saved as {@code value} for a script or macro. */

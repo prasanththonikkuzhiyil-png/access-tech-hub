@@ -54,6 +54,9 @@ object ContentBlacklist {
   @JvmField val MODES: List<String> = listOf(MODE_EXACT, MODE_START, MODE_END, MODE_CONTAINS)
 
   private const val MAX_ENTRIES = 500
+
+  /** What [prune] reads for a stored list it cannot parse: not a count of anything. */
+  private const val UNREADABLE = -1
   private const val MAX_TEXT = 400
 
   /** One entry: what it matches, the app it applies in, and what the item said when it was added. */
@@ -75,6 +78,27 @@ object ContentBlacklist {
   @JvmStatic
   fun load(prefs: SharedPreferences) {
     entries = read(prefs)
+  }
+
+  /**
+   * Drops what cannot be used from the stored list, and saves the list again when it dropped
+   * anything: an entry with no app or no text to match, one with nothing to show in the list, and a
+   * list that cannot be read at all. Called where the list is shown, so that an app left with
+   * nothing in it by an older version goes away when the screen is opened.
+   */
+  @JvmStatic
+  fun prune(prefs: SharedPreferences) {
+    val stored =
+      try {
+        prefs.getString(KEY, null)?.let { JSONArray(it).length() } ?: return
+      } catch (t: Throwable) {
+        // A list that cannot be read cannot be used, so what is stored is written over.
+        UNREADABLE
+      }
+    val usable = read(prefs).filter { it.announcement.isNotBlank() }
+    if (stored == UNREADABLE || usable.size != stored) {
+      write(prefs, usable)
+    }
   }
 
   @JvmStatic
@@ -133,37 +157,57 @@ object ContentBlacklist {
   fun forApp(prefs: SharedPreferences, app: String): List<Entry> = read(prefs).filter { it.app == app }
 
   /**
-   * Adds the item under focus to the list for the app it is in, and returns what was added, or null
-   * when the item has nothing to remember. A hint is remembered on its own, so that only the hint is
-   * dropped and the item keeps its name and its type.
+   * What the item under focus said: the app, its hint and its own text, which is all an entry needs.
+   * Kept when the Functions menu opens, because the focus goes with the menu, so that the item that
+   * adds an entry can work on the item that was focused rather than on what is focused afterwards.
    */
+  class Focused(val app: String, val hint: String?, val text: String?)
+
+  /** What [node] said, or null when it says nothing that an entry can hold. */
   @JvmStatic
-  fun add(prefs: SharedPreferences, node: AccessibilityNodeInfoCompat?, context: Context): Entry? {
+  fun focusedItem(node: AccessibilityNodeInfoCompat?): Focused? {
     if (node == null) {
       return null
     }
     val app = node.packageName?.toString() ?: return null
-    val hint = normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString())
-    val text = normalize(itemText(node))
+    return Focused(
+      app,
+      normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString()),
+      normalize(itemText(node)),
+    )
+  }
+
+  /**
+   * Adds [focused] to the list for the app it is in, and returns what was added, or null when it has
+   * nothing to remember. A hint is remembered on its own, so that only the hint is dropped and the
+   * item keeps its name and its type.
+   */
+  @JvmStatic
+  fun add(prefs: SharedPreferences, focused: Focused?, context: Context): Entry? {
+    if (focused == null) {
+      return null
+    }
     val kind =
       when {
-        !hint.isNullOrEmpty() -> KIND_HINT
-        !text.isNullOrEmpty() -> KIND_ITEM
+        !focused.hint.isNullOrEmpty() -> KIND_HINT
+        !focused.text.isNullOrEmpty() -> KIND_ITEM
         else -> return null
       }
-    val match = (if (kind == KIND_HINT) hint else text)?.take(MAX_TEXT) ?: return null
+    val match =
+      (if (kind == KIND_HINT) focused.hint else focused.text)?.take(MAX_TEXT) ?: return null
     val entry =
       Entry(
         kind = kind,
-        app = app,
-        appName = Macros.appName(context, app),
+        app = focused.app,
+        appName = Macros.appName(context, focused.app),
         match = match,
         mode = MODE_EXACT,
-        announcement = announcementOf(node, hint, text),
+        announcement = announcementOf(focused.hint, focused.text),
       )
     write(
       prefs,
-      read(prefs).filterNot { it.app == app && it.kind == kind && it.match == match } + entry,
+      read(prefs).filterNot { it.app == focused.app && it.kind == kind && it.match == match } +
+        entry,
     )
     return entry
   }
@@ -250,13 +294,9 @@ object ContentBlacklist {
   }
 
   /** What the item said when it was added, kept so that the entry is recognised in the list. */
-  private fun announcementOf(
-    node: AccessibilityNodeInfoCompat,
-    hint: String?,
-    text: String?,
-  ): String {
+  private fun announcementOf(hint: String?, text: String?): String {
     val parts = ArrayList<String>()
-    val label = normalize(itemText(node))
+    val label = text
     if (!label.isNullOrEmpty()) {
       parts.add(label)
     }
