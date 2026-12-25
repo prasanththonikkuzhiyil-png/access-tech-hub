@@ -137,33 +137,58 @@ object ContentBlacklist {
    * when the item has nothing to remember. A hint is remembered on its own, so that only the hint is
    * dropped and the item keeps its name and its type.
    */
+  /**
+   * What the item under focus said: the app, its hint and its own text, which is all an entry needs.
+   * Kept when the Functions menu opens, because the focus goes with the menu, so that the item that
+   * adds an entry can work on the item that was focused rather than on what is focused afterwards.
+   */
+  class Focused(val app: String, val hint: String?, val text: String?)
+
+  /** What [node] said, or null when it says nothing that an entry can hold. */
   @JvmStatic
-  fun add(prefs: SharedPreferences, node: AccessibilityNodeInfoCompat?, context: Context): Entry? {
+  fun focusedItem(node: AccessibilityNodeInfoCompat?): Focused? {
     if (node == null) {
       return null
     }
     val app = node.packageName?.toString() ?: return null
-    val hint = normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString())
-    val text = normalize(itemText(node))
+    return Focused(
+      app,
+      normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString()),
+      normalize(itemText(node)),
+    )
+  }
+
+  /**
+   * Adds [focused] to the list for the app it is in, and returns what was added, or null when it has
+   * nothing to remember. A hint is remembered on its own, so that only the hint is dropped and the
+   * item keeps its name and its type.
+   */
+  @JvmStatic
+  fun add(prefs: SharedPreferences, focused: Focused?, context: Context): Entry? {
+    if (focused == null) {
+      return null
+    }
     val kind =
       when {
-        !hint.isNullOrEmpty() -> KIND_HINT
-        !text.isNullOrEmpty() -> KIND_ITEM
+        !focused.hint.isNullOrEmpty() -> KIND_HINT
+        !focused.text.isNullOrEmpty() -> KIND_ITEM
         else -> return null
       }
-    val match = (if (kind == KIND_HINT) hint else text)?.take(MAX_TEXT) ?: return null
+    val match =
+      (if (kind == KIND_HINT) focused.hint else focused.text)?.take(MAX_TEXT) ?: return null
     val entry =
       Entry(
         kind = kind,
-        app = app,
-        appName = Macros.appName(context, app),
+        app = focused.app,
+        appName = Macros.appName(context, focused.app),
         match = match,
         mode = MODE_EXACT,
-        announcement = announcementOf(node, hint, text),
+        announcement = announcementOf(focused.hint, focused.text),
       )
     write(
       prefs,
-      read(prefs).filterNot { it.app == app && it.kind == kind && it.match == match } + entry,
+      read(prefs).filterNot { it.app == focused.app && it.kind == kind && it.match == match } +
+        entry,
     )
     return entry
   }
@@ -250,13 +275,9 @@ object ContentBlacklist {
   }
 
   /** What the item said when it was added, kept so that the entry is recognised in the list. */
-  private fun announcementOf(
-    node: AccessibilityNodeInfoCompat,
-    hint: String?,
-    text: String?,
-  ): String {
+  private fun announcementOf(hint: String?, text: String?): String {
     val parts = ArrayList<String>()
-    val label = normalize(itemText(node))
+    val label = text
     if (!label.isNullOrEmpty()) {
       parts.add(label)
     }

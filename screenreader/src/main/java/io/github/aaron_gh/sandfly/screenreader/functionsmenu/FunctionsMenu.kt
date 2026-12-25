@@ -31,6 +31,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService
+import io.github.aaron_gh.sandfly.screenreader.blacklist.ContentBlacklist
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils
 import io.github.aaron_gh.sandfly.utils.AccessibilityServiceCompatUtils
 import io.github.aaron_gh.sandfly.utils.DisplayUtils
@@ -45,8 +46,10 @@ import io.github.aaron_gh.sandfly.utils.widget.DialogUtils
  * Recognition, one under the other so that a large font makes them taller instead of cutting their
  * names. Recognition offers the commands that describe the screen or an image.
  *
- * The last item adds the focused item to the content blacklist for the app in front, so that an
- * announcement that is not wanted can be dropped without giving the command a gesture of its own.
+ * The last item adds the item that was focused when the menu opened to the content blacklist for
+ * its app, so that an announcement that is not wanted can be dropped without giving the command a
+ * gesture of its own. It is given what the menu kept at that moment, because the menu takes the
+ * app's focus and the item runs after the menu closes.
  *
  * The menu closes before it runs an item, and the command runs once focus is back on the screen
  * under it, as the editing menu does. Back closes it without running anything, and focus stays on
@@ -54,11 +57,16 @@ import io.github.aaron_gh.sandfly.utils.widget.DialogUtils
  */
 object FunctionsMenu {
 
-  /** One item of the menu: its title, the command it runs, and whether it needs a text field. */
+  /**
+   * One item of the menu: its title, the command it runs, whether it needs a text field, and whether
+   * it acts on the item that was focused when the menu opened. The menu takes the app's focus, so an
+   * item that needs the focused item is given what the menu kept when it opened, not the command.
+   */
   internal class Item(
     @StringRes val title: Int,
     @StringRes val command: Int,
     val needsTextField: Boolean = false,
+    val usesMenuFocus: Boolean = false,
   )
 
   /** The three buttons at the bottom of the menu, in the order it shows them. */
@@ -91,7 +99,11 @@ object FunctionsMenu {
       Item(R.string.title_clipboard_history, R.string.shortcut_value_clipboard_history),
       Item(R.string.title_favorites, R.string.shortcut_value_favorites),
       Item(R.string.granular_editing_title, R.string.shortcut_value_granular_editing),
-      Item(R.string.shortcut_content_blacklist_add, R.string.shortcut_value_content_blacklist_add),
+      Item(
+        R.string.shortcut_content_blacklist_add,
+        R.string.shortcut_value_content_blacklist_add,
+        usesMenuFocus = true,
+      ),
     )
 
   /** The commands Recognition offers, in the order the chooser shows them. */
@@ -128,6 +140,9 @@ object FunctionsMenu {
         AccessibilityServiceCompatUtils.getActiveWidow(service),
       )
     val hasTextField = node != null && AccessibilityNodeInfoUtils.isEditField(node)
+    // What the focused item said, for the item that adds it to the content blacklist: the app's
+    // focus has gone with the menu by the time that item runs.
+    val focused = ContentBlacklist.focusedItem(node)
     var alert: A11yAlertDialogWrapper? = null
 
     fun closeAndRun(command: Int) {
@@ -145,7 +160,15 @@ object FunctionsMenu {
           context,
           item.title,
           enabled(item.needsTextField, hasTextField),
-          onClick = { closeAndRun(item.command) },
+          onClick = {
+            if (item.usesMenuFocus) {
+              // No wait for the focus to come back: this item needs none, and it is said at once.
+              alert?.dismiss()
+              service.addToContentBlacklist(focused)
+            } else {
+              closeAndRun(item.command)
+            }
+          },
         ),
       )
     }

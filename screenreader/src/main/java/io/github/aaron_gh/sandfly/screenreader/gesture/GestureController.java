@@ -1424,16 +1424,11 @@ public class GestureController {
       }
     } else if (action.equals(
         service.getString(R.string.shortcut_value_content_blacklist_add))) {
-      AccessibilityNodeInfoCompat focusedItem =
-          accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false);
-      ContentBlacklist.Entry added =
-          ContentBlacklist.add(
-              SharedPreferencesUtils.getSharedPreferences(service), focusedItem, service);
-      if (added == null) {
-        speak(service.getString(R.string.content_blacklist_nothing));
-      } else {
-        speak(service.getString(R.string.content_blacklist_added, added.getAppName()));
-      }
+      result =
+          addToContentBlacklist(
+              ContentBlacklist.focusedItem(
+                  accessibilityFocusMonitor.getAccessibilityFocus(
+                      /* useInputFocusIfEmpty= */ false)));
     } else if (action.equals(service.getString(R.string.shortcut_value_screen_grid))) {
       result = ScreenGrid.toggle(service);
     } else if (action.equals(service.getString(R.string.shortcut_value_saved_points))) {
@@ -2656,6 +2651,23 @@ public class GestureController {
       case FAILED -> pipeline.returnFeedback(EVENT_ID_UNTRACKED, Feedback.sound(R.raw.complete));
       case DONE -> {}
     }
+  }
+
+  /**
+   * Adds the item that {@code focused} describes to the content blacklist of its app, and says what
+   * happened. The Functions menu passes what it kept when it opened, since the app's focus has gone
+   * with the menu by the time one of its items runs; a gesture passes what is focused now.
+   */
+  public boolean addToContentBlacklist(@Nullable ContentBlacklist.Focused focused) {
+    ContentBlacklist.Entry added =
+        ContentBlacklist.add(
+            SharedPreferencesUtils.getSharedPreferences(service), focused, service);
+    if (added == null) {
+      speak(service.getString(R.string.content_blacklist_nothing));
+      return false;
+    }
+    speak(service.getString(R.string.content_blacklist_added, added.getAppName()));
+    return true;
   }
 
   /** voice feedback function */
