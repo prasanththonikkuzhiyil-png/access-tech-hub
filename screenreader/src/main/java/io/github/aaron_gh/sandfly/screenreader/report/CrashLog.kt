@@ -58,8 +58,7 @@ object CrashLog {
     Thread.setDefaultUncaughtExceptionHandler { thread, throwable ->
       try {
         val time = SimpleDateFormat("MM-dd HH:mm:ss.SSS", Locale.ROOT).format(Date())
-        val text =
-          "$time pid ${Process.myPid()} thread ${thread.name}\n" + throwable.stackTraceToString()
+        val text = "$time pid ${Process.myPid()} thread ${thread.name}\n" + stackTrace(throwable)
         file(storage).writeText(text.take(MAX_CHARS))
         saveCopy(context, time, thread, throwable)
         ProblemLogFile.record("Crash", throwable.javaClass.name)
@@ -92,7 +91,7 @@ object CrashLog {
         append(", Android ").append(Build.VERSION.RELEASE).append('\n')
         append("thread: ").append(thread.name).append('\n')
         append('\n')
-        append(throwable.stackTraceToString())
+        append(stackTrace(throwable))
       }
     val name = PREFIX + SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(Date()) + ".txt"
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
@@ -161,12 +160,35 @@ object CrashLog {
     }
   }
 
-  /** The last crash, if it was in the last week, or null. */
+  /**
+   * The stack trace without any message text, since a message can quote what a document or a screen
+   * said: the exception class, the thread and the frames are what a report needs.
+   */
+  private fun stackTrace(throwable: Throwable): String =
+    throwable.stackTraceToString().lines().joinToString("\n") { withoutMessage(it) }
+
+  /** One line of a stack trace with the message after the exception class removed. */
+  private fun withoutMessage(line: String): String {
+    if (line.startsWith("\t") || line.startsWith("at ")) return line
+    val prefix = if (line.startsWith("Caused by: ")) "Caused by: " else ""
+    val body = line.removePrefix(prefix)
+    val colon = body.indexOf(": ")
+    if (colon <= 0) return line
+    val head = body.substring(0, colon)
+    val exception = head.contains('.') && head.contains("Exception") || head.endsWith("Error")
+    return if (exception) prefix + head else line
+  }
+
+  /** The last crash, if it was in the last week, or null, with any message text taken out. */
   @JvmStatic
   fun read(context: Context): String? {
     val file = file(context.applicationContext.createDeviceProtectedStorageContext())
     if (!file.isFile || System.currentTimeMillis() - file.lastModified() > MAX_AGE_MS) return null
-    return runCatching { file.readText() }.getOrNull()?.takeIf { it.isNotBlank() }
+    return runCatching { file.readText() }
+      .getOrNull()
+      ?.lines()
+      ?.joinToString("\n") { withoutMessage(it) }
+      ?.takeIf { it.isNotBlank() }
   }
 
   /** Forgets the last crash, once a report has carried it. */

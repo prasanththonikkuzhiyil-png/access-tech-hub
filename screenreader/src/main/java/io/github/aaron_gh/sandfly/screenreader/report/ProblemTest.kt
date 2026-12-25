@@ -16,6 +16,7 @@
 
 package io.github.aaron_gh.sandfly.screenreader.report
 
+import android.app.ActivityManager
 import android.content.ContentValues
 import android.content.Context
 import android.content.res.Configuration
@@ -71,6 +72,11 @@ object ProblemTest {
   /** One thing the test looked at, with pass or fail and a one-line reason. */
   private data class Check(val name: String, val passed: Boolean, val reason: String)
 
+  /** The speech engine in use, for the device section of the report. */
+  private data class SpeechFacts(val engine: String, val voice: String, val languages: Int)
+
+  private const val MB = 1024L * 1024L
+
   @JvmStatic
   fun run(context: Context, listener: Listener) {
     val app = context.applicationContext
@@ -80,9 +86,12 @@ object ProblemTest {
     ProblemLogFile.record(marker)
     Thread {
       val checks = ArrayList<Check>()
+      var speechFacts: SpeechFacts? = null
       try {
         checks.add(checkService(app))
-        checks.add(checkSpeech(app))
+        val speech = checkSpeech(app)
+        checks.add(speech.first)
+        speechFacts = speech.second
         checks.add(checkSoundAndVibration(app))
         checks.add(checkStorage(app))
         checks.add(checkNetwork(app))
@@ -97,7 +106,7 @@ object ProblemTest {
       var saved: Uri? = null
       try {
         // The report reads the log, so it is built before the detailed level goes off again.
-        val report = buildReport(app, checks, marker)
+        val report = buildReport(app, checks, marker, speechFacts)
         saved = ProblemLogFile.saveText(app, "problem-test-" + stamp() + ".txt", report)
       } finally {
         // Only the test's window: nothing leaves the detailed level on.
@@ -114,31 +123,40 @@ object ProblemTest {
     }.start()
   }
 
-  private fun checkService(context: Context): Check {
-    val resolver = context.contentResolver
+  /** Whether this app's accessibility service is turned on in Settings. */
+  private fun serviceListed(context: Context): Boolean {
     val enabled =
-      Settings.Secure.getString(resolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES) ?: ""
+      Settings.Secure.getString(
+        context.contentResolver,
+        Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES,
+      ) ?: ""
     val ours = context.packageName.lowercase(Locale.ROOT) + "/"
-    val listed =
-      enabled.split(':').any {
-        val entry = it.lowercase(Locale.ROOT)
-        entry.startsWith(ours) && entry.contains("sandflyservice")
-      }
-    val running = SandFlyService.getInstance() != null
-    val active = SandFlyService.isServiceActive()
-    val paused = PauseController.isPaused()
-    val reason =
-      when {
-        !listed -> "not enabled in Settings"
-        !running -> "enabled in Settings but not running"
-        paused -> "running, paused"
-        active -> "running"
-        else -> "running, not active"
-      }
-    return Check("Accessibility service", listed && running, reason)
+    return enabled.split(':').any {
+      val entry = it.lowercase(Locale.ROOT)
+      entry.startsWith(ours) && entry.contains("sandflyservice")
+    }
   }
 
-  private fun checkSpeech(context: Context): Check {
+  /** Whether the service is enabled and running, in one line. */
+  private fun serviceState(context: Context): String {
+    val listed = serviceListed(context)
+    val running = SandFlyService.getInstance() != null
+    return when {
+      !listed -> "not enabled in Settings"
+      !running -> "enabled in Settings but not running"
+      PauseController.isPaused() -> "enabled and running, paused"
+      SandFlyService.isServiceActive() -> "enabled and running"
+      else -> "enabled and running, not active"
+    }
+  }
+
+  private fun checkService(context: Context): Check {
+    val listed = serviceListed(context)
+    val running = SandFlyService.getInstance() != null
+    return Check("Accessibility service", listed && running, serviceState(context))
+  }
+
+  private fun checkSpeech(context: Context): Pair<Check, SpeechFacts?> {
     var engine: TextToSpeech? = null
     val started = CountDownLatch(1)
     val spoken = CountDownLatch(1)
@@ -152,12 +170,12 @@ object ProblemTest {
           started.countDown()
         }
       if (!started.await(8, TimeUnit.SECONDS)) {
-        return Check("Speech engine", false, "the engine did not start within 8 seconds")
+        return (Check("Speech engine", false, "the engine did not start within 8 seconds")) to null
       }
       if (!startedOk) {
-        return Check("Speech engine", false, "the engine failed to start")
+        return (Check("Speech engine", false, "the engine failed to start")) to null
       }
-      val tts = engine ?: return Check("Speech engine", false, "the engine could not be made")
+      val tts = engine ?: return (Check("Speech engine", false, "the engine could not be made")) to null
       val voice = tts.defaultVoice
       val languages = tts.availableLanguages?.size ?: 0
       tts.setOnUtteranceProgressListener(
@@ -184,20 +202,16 @@ object ProblemTest {
       val queued =
         tts.speak("Access Tech Screen Reader test", TextToSpeech.QUEUE_FLUSH, null, "problem-test")
       if (queued != TextToSpeech.SUCCESS) {
-        return Check("Speech engine", false, "the engine refused the test phrase")
+        return (Check("Speech engine", false, "the engine refused the test phrase")) to null
       }
       if (!spoken.await(12, TimeUnit.SECONDS)) {
-        return Check("Speech engine", false, "the test phrase did not finish within 12 seconds")
+        return (Check("Speech engine", false, "the test phrase did not finish within 12 seconds")) to null
       }
-      val what =
-        "engine " +
-          (tts.defaultEngine ?: "unknown") +
-          ", voice " +
-          (voice?.name ?: "default") +
-          ", $languages languages"
-      return Check("Speech engine", saidOk, if (saidOk) what else "$what, $error")
+      val facts = SpeechFacts(tts.defaultEngine ?: "unknown", voice?.name ?: "default", languages)
+      val what = "engine ${facts.engine}, voice ${facts.voice}, ${facts.languages} languages"
+      return Check("Speech engine", saidOk, if (saidOk) what else "$what, $error") to facts
     } catch (t: Throwable) {
-      return Check("Speech engine", false, t.toString())
+      return (Check("Speech engine", false, t.toString())) to null
     } finally {
       try {
         engine?.shutdown()
@@ -407,16 +421,20 @@ object ProblemTest {
     return Check("Keyboard", true, reason)
   }
 
-  private fun buildReport(context: Context, checks: List<Check>, marker: String): String {
+  private fun buildReport(
+    context: Context,
+    checks: List<Check>,
+    marker: String,
+    speech: SpeechFacts?,
+  ): String {
     val text = StringBuilder()
     text.append("Access Tech Screen Reader problem test\n")
-    text.append("Version: ").append(versionName(context))
-    text.append(", build ").append(BuildConfig.COMMIT_COUNT).append("\n")
-    text.append("Device: ").append(Build.MANUFACTURER).append(" ").append(Build.MODEL)
-    text.append(", Android ").append(Build.VERSION.RELEASE)
-    text.append(" (API ").append(Build.VERSION.SDK_INT).append(")\n")
-    text.append("Test finished: ").append(now()).append("\n\n")
-    text.append("RESULTS\n")
+    text.append("Test finished: ").append(now()).append("\n")
+    text.append(
+      "No screen text is included: this report holds check results, events and item types only.\n\n"
+    )
+    text.append(deviceSection(context, speech))
+    text.append("\nRESULTS\n")
     checks.forEach {
       text
         .append(if (it.passed) "PASS  " else "FAIL  ")
@@ -446,6 +464,49 @@ object ProblemTest {
     text.append("\nLAST CRASH\n")
     text.append(CrashLog.read(context) ?: "No crash record.\n")
     return text.toString()
+  }
+
+  /** The phone and the reader, so that a report can be read on its own without asking him anything. */
+  private fun deviceSection(context: Context, speech: SpeechFacts?): String {
+    val text = StringBuilder()
+    text.append("DEVICE\n")
+    text.append("Phone: ").append(Build.MANUFACTURER).append(' ').append(Build.MODEL).append('\n')
+    text.append("Android: ").append(Build.VERSION.RELEASE)
+    text.append(" (API ").append(Build.VERSION.SDK_INT).append(")\n")
+    text.append("Firmware build: ").append(firmwareBuild()).append('\n')
+    val activity = context.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager
+    if (activity != null) {
+      val memory = ActivityManager.MemoryInfo()
+      activity.getMemoryInfo(memory)
+      text.append("Memory: ").append(memory.totalMem / MB).append(" MB total, ")
+      text.append(memory.availMem / MB).append(" MB free\n")
+    }
+    val metrics = context.resources.displayMetrics
+    text.append("Screen: ").append(metrics.widthPixels).append('x').append(metrics.heightPixels)
+    text.append(" pixels, ").append(metrics.densityDpi).append(" dpi, font scale ")
+    text.append(context.resources.configuration.fontScale).append('\n')
+    text.append("System language: ").append(Locale.getDefault().toLanguageTag()).append('\n')
+    text.append("Speech: ")
+    text.append(
+      if (speech == null) {
+        "not checked"
+      } else {
+        "${speech.engine}, voice ${speech.voice}, ${speech.languages} languages"
+      }
+    )
+    text.append('\n')
+    text.append("Accessibility service: ").append(serviceState(context)).append('\n')
+    text.append("Reader: version ").append(versionName(context))
+    text.append(", build ").append(BuildConfig.COMMIT_COUNT).append('\n')
+    return text.toString()
+  }
+
+  /** The phone's own firmware build, when the phone reports one. */
+  private fun firmwareBuild(): String {
+    val display = Build.DISPLAY
+    if (!display.isNullOrBlank()) return display
+    val id = Build.ID
+    return if (id.isNullOrBlank()) "not reported" else id
   }
 
   private fun versionName(context: Context): String {

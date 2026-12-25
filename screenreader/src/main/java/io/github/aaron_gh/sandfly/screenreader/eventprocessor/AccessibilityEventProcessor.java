@@ -287,11 +287,12 @@ public class AccessibilityEventProcessor implements DisplayStateChangedListener 
     handler.setAccessibilityEventIdleListener(listener);
   }
 
-  /** What a focus change or a screen change was, for the detailed problem log. */
+  /**
+   * What a focus change or a screen change was, for the detailed problem log: the kind of item only.
+   * The item's own text is never recorded, so that a record can be sent without what was on screen.
+   */
   private static String describeForDetail(AccessibilityEvent event) {
-    String text = event.getText().isEmpty() ? "" : String.valueOf(event.getText().get(0));
-    String className = event.getClassName() == null ? "" : String.valueOf(event.getClassName());
-    return className + (text.isEmpty() ? "" : " " + text);
+    return event.getClassName() == null ? "" : String.valueOf(event.getClassName());
   }
 
   public void onAccessibilityEvent(AccessibilityEvent event, EventId eventId) {

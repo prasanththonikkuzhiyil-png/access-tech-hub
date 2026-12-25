@@ -51,7 +51,8 @@ public class TtsLogger implements FailoverTtsListener {
   @Override
   public void onBeforeUtteranceRequested(
       String utteranceId, FailoverTextToSpeech.UtteranceInfoCombo utteranceInfoCombo) {
-    ProblemLogFile.detail("Speech", utteranceInfoCombo.text().toString());
+    // That something was said, never what was said: a record can be sent without screen text.
+    ProblemLogFile.detail("Speech");
   }
 
   @Override
