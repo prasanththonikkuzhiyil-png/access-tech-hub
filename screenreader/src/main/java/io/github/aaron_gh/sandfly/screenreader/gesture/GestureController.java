@@ -229,6 +229,7 @@ import io.github.aaron_gh.sandfly.utils.labeling.LabelManager;
 import io.github.aaron_gh.sandfly.utils.Performance;
 import io.github.aaron_gh.sandfly.utils.Performance.EventId;
 import io.github.aaron_gh.sandfly.utils.Role;
+import io.github.aaron_gh.sandfly.screenreader.blacklist.ContentBlacklist;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
 import io.github.aaron_gh.sandfly.utils.StringBuilderUtils;
 import io.github.aaron_gh.sandfly.utils.TreeDebug;
@@ -1420,6 +1421,18 @@ public class GestureController {
         boolean on =
             DoubleTapTapsApps.toggle(SharedPreferencesUtils.getSharedPreferences(service), pkg);
         speak(service.getString(on ? R.string.double_tap_taps_on : R.string.double_tap_taps_off));
+      }
+    } else if (action.equals(
+        service.getString(R.string.shortcut_value_content_blacklist_add))) {
+      AccessibilityNodeInfoCompat focusedItem =
+          accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false);
+      ContentBlacklist.Entry added =
+          ContentBlacklist.add(
+              SharedPreferencesUtils.getSharedPreferences(service), focusedItem, service);
+      if (added == null) {
+        speak(service.getString(R.string.content_blacklist_nothing));
+      } else {
+        speak(service.getString(R.string.content_blacklist_added, added.getAppName()));
       }
     } else if (action.equals(service.getString(R.string.shortcut_value_screen_grid))) {
       result = ScreenGrid.toggle(service);

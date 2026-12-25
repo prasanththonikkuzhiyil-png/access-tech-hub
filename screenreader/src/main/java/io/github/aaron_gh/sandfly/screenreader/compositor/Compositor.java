@@ -36,6 +36,7 @@ import io.github.aaron_gh.sandfly.screenreader.eventprocessor.ProcessorPhoneticL
 import io.github.aaron_gh.sandfly.screenreader.feedbackpolicy.AppSpeechFilter;
 import io.github.aaron_gh.sandfly.screenreader.imagecaption.ImageContents;
 import io.github.aaron_gh.sandfly.screenreader.report.ReportNotes;
+import io.github.aaron_gh.sandfly.screenreader.blacklist.ContentBlacklist;
 import io.github.aaron_gh.sandfly.screenreader.scripting.Scripts;
 import io.github.aaron_gh.sandfly.screenreader.soundthemes.EventSounds;
 import io.github.aaron_gh.sandfly.utils.AccessibilityEventUtils;
@@ -895,7 +896,8 @@ public class Compositor {
     }
     boolean speaks =
         feedback.ttsOutput().isPresent() && !TextUtils.isEmpty(feedback.ttsOutput().get());
-    return (speaks || feedback.earcon() != -1) && Scripts.isSilenced(source);
+    return (speaks || feedback.earcon() != -1)
+        && (Scripts.isSilenced(source) || ContentBlacklist.isItemSilenced(source));
   }
 
   private void addSpeech(
