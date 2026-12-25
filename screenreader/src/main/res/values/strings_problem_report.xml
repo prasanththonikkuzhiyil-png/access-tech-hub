@@ -5,7 +5,7 @@
     <!-- Title of the row that saves the record of what the screen reader ran into, to send to us. [CHAR LIMIT=40] -->
     <string name="title_pref_save_problem_log">Save the problem log</string>
     <!-- Summary of that row. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_save_problem_log">Saves the record of what the screen reader ran into to Downloads, so that you can send it to us.</string>
+    <string name="summary_pref_save_problem_log">Saves the last ten minutes of what the screen reader ran into, and what was kept when it last stopped, to Downloads, so that you can send it to us.</string>
     <!-- Said when the problem log has been saved, with the folder it is in. [CHAR LIMIT=NONE] -->
     <string name="problem_log_saved">Problem log saved in %1$s</string>
     <!-- Said when the problem log could not be saved. [CHAR LIMIT=NONE] -->
