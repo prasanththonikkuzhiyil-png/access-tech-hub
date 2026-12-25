@@ -24,16 +24,6 @@
     <string name="problem_test_all_passed">Everything passed.</string>
     <!-- Said when some checks failed. [CHAR LIMIT=NONE] -->
     <string name="problem_test_some_failed">%1$d of %2$d checks failed.</string>
-    <!-- Title of the row that turns the detailed problem log on and off. [CHAR LIMIT=40] -->
-    <string name="title_pref_detailed_problem_log">Detailed problem log</string>
-    <!-- Summary while the detailed problem log is off. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_detailed_problem_log_off">Off. The problem log records only errors and warnings.</string>
-    <!-- Summary while the detailed problem log is on. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_detailed_problem_log_on">On. Also records each gesture, focus change, speech request and screen change, until you turn it off.</string>
-    <!-- Said when the detailed problem log is turned on. [CHAR LIMIT=NONE] -->
-    <string name="detailed_problem_log_on">Detailed problem log on. It records each gesture, focus change, speech request and screen change until you turn it off.</string>
-    <!-- Said when the detailed problem log is turned off. [CHAR LIMIT=NONE] -->
-    <string name="detailed_problem_log_off">Detailed problem log off.</string>
     <!-- Help & feedback item that opens SandFly's privacy policy in the browser. [CHAR LIMIT=40] -->
     <string name="title_pref_privacy_policy">Privacy policy</string>
     <!-- Title of the list that sets the type of feedback in a problem report. [CHAR LIMIT=40] -->

@@ -74,10 +74,9 @@ object ProblemTest {
   @JvmStatic
   fun run(context: Context, listener: Listener) {
     val app = context.applicationContext
-    val wasDetailed = ProblemLogFile.isDetailed(app)
     val marker = "Test start: " + stamp()
     // The detailed log is on for the window of the test, so the report shows what the reader did.
-    ProblemLogFile.setDetailed(app, true)
+    ProblemLogFile.setDetailed(true)
     ProblemLogFile.record(marker)
     Thread {
       val checks = ArrayList<Check>()
@@ -95,11 +94,14 @@ object ProblemTest {
       } catch (t: Throwable) {
         checks.add(Check("The test itself", false, t.toString()))
       }
-      val report = buildReport(app, checks, marker)
-      val saved = ProblemLogFile.saveText(app, "problem-test-" + stamp() + ".txt", report)
-      // Back to what it was: the test never leaves the detailed level on.
-      if (!wasDetailed) {
-        ProblemLogFile.setDetailed(app, false)
+      var saved: Uri? = null
+      try {
+        // The report reads the log, so it is built before the detailed level goes off again.
+        val report = buildReport(app, checks, marker)
+        saved = ProblemLogFile.saveText(app, "problem-test-" + stamp() + ".txt", report)
+      } finally {
+        // Only the test's window: nothing leaves the detailed level on.
+        ProblemLogFile.setDetailed(false)
       }
       val failed = checks.count { !it.passed }
       val summary =

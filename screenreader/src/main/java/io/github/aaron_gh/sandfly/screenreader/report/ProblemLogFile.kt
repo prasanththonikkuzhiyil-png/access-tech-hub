@@ -61,13 +61,12 @@ object ProblemLogFile {
 
   @Volatile private var context: Context? = null
 
-  /** Whether the detailed level is on, read here so that a check costs a field read. */
+  /**
+   * Whether the detailed level is on, read here so that a check costs a field read. Only the problem
+   * test turns it on, and only for its own window: it is kept in memory, never saved, so nothing can
+   * leave it on across a start.
+   */
   @Volatile private var detailed = false
-
-  private const val PREFS = "problem_log"
-
-  /** The switch that turns the detailed level on. */
-  const val PREF_DETAILED = "pref_detailed_problem_log"
 
   /** The line written last, and how many times it has happened since. */
   private var last: String? = null
@@ -78,7 +77,6 @@ object ProblemLogFile {
   fun install(context: Context) {
     val storage = context.applicationContext.createDeviceProtectedStorageContext()
     this.context = storage
-    detailed = storage.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(PREF_DETAILED, false)
     // Every error and warning the app logs, from any part of it, is recorded here.
     LogUtils.setErrorSink(
         LogUtils.ErrorSink { error, tag, message ->
@@ -87,15 +85,9 @@ object ProblemLogFile {
     )
   }
 
-  /** Whether the detailed level is on: the ordinary stream, for a fault that leaves no error. */
+  /** Turns the detailed level on or off, and records which. The problem test calls this. */
   @JvmStatic
-  fun isDetailed(context: Context): Boolean =
-    context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(PREF_DETAILED, false)
-
-  /** Turns the detailed level on or off, and records which. */
-  @JvmStatic
-  fun setDetailed(context: Context, on: Boolean) {
-    context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(PREF_DETAILED, on).apply()
+  fun setDetailed(on: Boolean) {
     detailed = on
     record(if (on) "Detailed log on" else "Detailed log off")
   }

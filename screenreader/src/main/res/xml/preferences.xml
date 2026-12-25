@@ -234,11 +234,6 @@
         android:persistent="false"
         android:summary="@string/summary_pref_save_problem_log"
         android:title="@string/title_pref_save_problem_log" />
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
-        android:key="pref_detailed_problem_log"
-        android:persistent="false"
-        android:summary="@string/summary_pref_detailed_problem_log_off"
-        android:title="@string/title_pref_detailed_problem_log" />
   </PreferenceScreen>
   <!-- About: the app's name, version and device details, and the version history, the licences and
        the privacy policy, which used to be in Help and feedback. The row opens a screen of its own,
