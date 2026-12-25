@@ -156,18 +156,23 @@ object ProblemTest {
     val listed = serviceListed(context)
     val running = SandFlyService.getInstance() != null
     return when {
-      !listed -> "not enabled in Settings"
-      !running -> "enabled in Settings but not running"
+      !running -> if (listed) "enabled in Settings but not running" else "not enabled in Settings"
+      !listed -> "running, and not listed by the accessibility manager"
       PauseController.isPaused() -> "enabled and running, paused"
       SandFlyService.isServiceActive() -> "enabled and running"
       else -> "enabled and running, not active"
     }
   }
 
+  /**
+   * Whether our accessibility service is on. It is running that decides: Android does not run a
+   * service that is turned off, and the manager's list has been seen to leave out a service that is
+   * running, which reported a working reader as off. The list is still asked, and a service it does
+   * not list says so.
+   */
   private fun checkService(context: Context): Check {
-    val listed = serviceListed(context)
     val running = SandFlyService.getInstance() != null
-    return Check("Accessibility service", listed && running, serviceState(context))
+    return Check("Accessibility service", running, serviceState(context))
   }
 
   private fun checkSpeech(context: Context): Pair<Check, SpeechFacts?> {

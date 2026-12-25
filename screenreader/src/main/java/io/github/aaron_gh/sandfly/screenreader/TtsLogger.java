@@ -63,6 +63,9 @@ public class TtsLogger implements FailoverTtsListener {
   /** Utterances stopped to make way for newer speech, which are not failures. */
   private final java.util.Set<String> stopped = new java.util.HashSet<>();
 
+  /** The code the engine gave for each utterance it reported as failed, by utterance. */
+  private final java.util.Map<String, Integer> failed = new java.util.HashMap<>();
+
   @Override
   public void onUtteranceStopped(String utteranceId) {
     synchronized (stopped) {
@@ -72,7 +75,19 @@ public class TtsLogger implements FailoverTtsListener {
       }
       stopped.add(String.valueOf(utteranceId));
     }
-    ProblemLogFile.detail("Speech stopped");
+    // Speech interrupted to say something newer: normal, and recorded as what it is.
+    ProblemLogFile.record("Speech stopped");
+  }
+
+  @Override
+  public void onUtteranceFailed(String utteranceId, int errorCode) {
+    synchronized (stopped) {
+      // Bounded, as the set above is, so that an id whose end never comes cannot grow this.
+      if (failed.size() > 32) {
+        failed.clear();
+      }
+      failed.put(String.valueOf(utteranceId), errorCode);
+    }
   }
 
   @Override
@@ -86,9 +101,18 @@ public class TtsLogger implements FailoverTtsListener {
         // Stopped before it finished because newer speech replaced it, which is normal.
         return;
       }
-      // What was to be said is left out: a report leaves the app, and the text can be a message.
-      ProblemLog.record("Speech failed");
-      ProblemLogFile.record("Speech failed");
+      Integer errorCode;
+      synchronized (stopped) {
+        errorCode = failed.remove(String.valueOf(utteranceId));
+      }
+      if (errorCode != null) {
+        // What was to be said is left out: a report leaves the app, and the text can be a message.
+        ProblemLog.record("Speech failed", "engine error " + errorCode);
+        ProblemLogFile.record("Speech failed", "engine error " + errorCode);
+      } else {
+        // Nothing said it failed, so speech ended without reaching its end.
+        ProblemLogFile.record("Speech stopped");
+      }
     }
   }
 }

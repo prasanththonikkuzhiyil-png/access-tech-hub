@@ -4666,7 +4666,7 @@ public class FailoverTextToSpeech {
               speakAgainWithoutLowLatency(utteranceId, stream, /* engineAtFault= */ true);
             }
           } else {
-            utteranceProgressCallback.onError(reported);
+            utteranceProgressCallback.onError(reported, TextToSpeech.ERROR_OUTPUT);
           }
         }
 
@@ -6034,11 +6034,33 @@ public class FailoverTextToSpeech {
       if (speechCacheManager != null && speechCacheManager.handleOnStop(utteranceId, interrupted)) {
         return;
       }
+      if (interrupted) {
+        // Stopped to make way for newer speech, or by a stop command: nothing failed.
+        for (FailoverTtsListener listener : listeners) {
+          listener.onUtteranceStopped(utteranceId);
+        }
+      }
       reportUtteranceCompleted(utteranceId, /* success= */ !interrupted);
+    }
+
+    /**
+     * Tells the listeners the engine reported a failure, with its code, then reports the end of the
+     * utterance as any other end is reported.
+     */
+    private void reportUtteranceFailed(String utteranceId, int errorCode) {
+      for (FailoverTtsListener listener : listeners) {
+        listener.onUtteranceFailed(utteranceId, errorCode);
+      }
+      reportUtteranceCompleted(utteranceId, /* success= */ false);
     }
 
     @Override
     public void onError(String utteranceId) {
+      onError(utteranceId, TextToSpeech.ERROR_OUTPUT);
+    }
+
+    /** The same, with the code the engine gave. */
+    public void onError(String utteranceId, int errorCode) {
       progressEstimator.onFinished(utteranceId, SystemClock.uptimeMillis(), /* completed= */ false);
       SpeechChunk chunk = toOriginal(utteranceId);
       if (chunk != null) {
@@ -6051,7 +6073,7 @@ public class FailoverTextToSpeech {
       if (speechCacheManager != null && speechCacheManager.handleOnError(utteranceId)) {
         return;
       }
-      reportUtteranceCompleted(utteranceId, /* success= */ false);
+      reportUtteranceFailed(utteranceId, errorCode);
     }
 
     @Override
@@ -6217,6 +6239,12 @@ public class FailoverTextToSpeech {
      * failed, so this is not reported as a failure.
      */
     default void onUtteranceStopped(String utteranceId) {}
+
+    /**
+     * Called when the engine reported that an utterance failed, with the code it gave. Nothing is
+     * said about what the speech was: a record can leave the app.
+     */
+    default void onUtteranceFailed(String utteranceId, int errorCode) {}
 
     default void onUtteranceStarted(String utteranceId, long delay) {
       onUtteranceStarted(utteranceId);
