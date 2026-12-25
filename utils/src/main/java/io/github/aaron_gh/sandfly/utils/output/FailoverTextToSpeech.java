@@ -386,6 +386,26 @@ public class FailoverTextToSpeech {
   private final Set<String> enginesWithoutFileAudio = ConcurrentHashMap.newKeySet();
 
   /**
+   * How long the engine must have been quiet before it is asked, as speech is sent, whether it is
+   * still there. Android does not say when an engine it started has been stopped, and a stopped
+   * connection fails everything sent to it, so the app would go silent with nothing to show for it.
+   */
+  private static final long ENGINE_IDLE_CHECK_MS = 5000;
+
+  /**
+   * How long the engine that replaces a failed one has to start before the speech it failed is said
+   * again. Speech waits for it rather than being dropped, so that a dead engine costs a moment
+   * instead of the rest of the session.
+   */
+  private static final long ENGINE_RESTART_RETRY_MS = 700;
+
+  /** When speech was last sent to the engine in use, in {@link SystemClock#uptimeMillis}. */
+  private long lastSpeakAt;
+
+  /** The utterances said again after their speech failed, so that none of them is said twice. */
+  private final Set<String> respokenAfterFailure = ConcurrentHashMap.newKeySet();
+
+  /**
    * Utterances sent to the engine to synthesize for {@link LowLatencyAudio}, by ID, until the
    * engine finishes with them. The engine's callbacks for these go to their streams, and the streams
    * report the utterance's progress as it plays.
@@ -1459,6 +1479,31 @@ public class FailoverTextToSpeech {
       mHandler.onUtteranceCompleted(params.get(Engine.KEY_PARAM_UTTERANCE_ID), /* success= */ true);
       return;
     }
+    long now = SystemClock.uptimeMillis();
+    boolean quiet = now - lastSpeakAt >= ENGINE_IDLE_CHECK_MS;
+    lastSpeakAt = now;
+    if (quiet && flushGlobalTtsQueue && utteranceId != null && tts != null
+        && !isConnected(tts)) {
+      // The engine went while it was quiet, as Android does when it stops an engine it started:
+      // start it again and say this once it is up, rather than send it to a connection that fails
+      // everything. Nothing of ours is playing after that long, and this speech flushes the rest.
+      LogUtils.e(TAG, "TTS engine %s has gone while it was quiet, so it is started again", ttsEngine);
+      respokenAfterFailure.add(utteranceId);
+      attemptTtsFailover(ttsEngine);
+      speakAgainAfterRestart(
+          text,
+          locale,
+          pitch,
+          rate,
+          params,
+          customFlags,
+          stream,
+          volume,
+          preventDeviceSleep,
+          flushGlobalTtsQueue,
+          eventId);
+      return;
+    }
     // For every voice, the emoji and language voices too.
     speechOutput.speechStarted();
 
@@ -1533,6 +1578,24 @@ public class FailoverTextToSpeech {
 
     if (result == TextToSpeech.ERROR) {
       attemptTtsFailover(ttsEngine);
+      if (utteranceId != null && respokenAfterFailure.add(utteranceId)) {
+        // The engine took nothing, so it has gone. Said again once the engine that replaces it has
+        // started, rather than reported as done and lost.
+        LogUtils.w(TAG, "Speech %s failed on %s, so it is said again", utteranceId, ttsEngine);
+        speakAgainAfterRestart(
+            text,
+            locale,
+            pitch,
+            rate,
+            params,
+            customFlags,
+            stream,
+            volume,
+            preventDeviceSleep,
+            flushGlobalTtsQueue,
+            eventId);
+        return;
+      }
     }
 
     if ((result != TextToSpeech.SUCCESS) && params.containsKey(Engine.KEY_PARAM_UTTERANCE_ID)) {
@@ -4705,6 +4768,40 @@ public class FailoverTextToSpeech {
    *
    * @param failedEngine The package name of the engine to switch from.
    */
+  /**
+   * Says speech again once the engine that replaces a failed one has had time to start. Speech that
+   * fails is said once more, so an engine that has gone costs a moment rather than everything after
+   * it, and an engine that comes back is used again without the person touching the reader.
+   */
+  private void speakAgainAfterRestart(
+      CharSequence text,
+      @Nullable Locale locale,
+      float pitch,
+      float rate,
+      Map<String, String> params,
+      Map<String, Integer> customFlags,
+      int stream,
+      float volume,
+      boolean preventDeviceSleep,
+      boolean flushGlobalTtsQueue,
+      EventId eventId) {
+    mHandler.postDelayed(
+        () ->
+            speakNow(
+                text,
+                locale,
+                pitch,
+                rate,
+                params,
+                customFlags,
+                stream,
+                volume,
+                preventDeviceSleep,
+                flushGlobalTtsQueue,
+                eventId),
+        ENGINE_RESTART_RETRY_MS);
+  }
+
   private void attemptTtsFailover(String failedEngine) {
     LogUtils.logWithLimit(
         TAG,
@@ -4788,6 +4885,8 @@ public class FailoverTextToSpeech {
       boolean forVoiceProfile,
       boolean forSettingsProfile,
       @Nullable Set<Voice> voices) {
+    // A new engine gets its own chance to say what failed on the one before.
+    respokenAfterFailure.clear();
     final Set<Voice> oldVoices;
     synchronized (ttsLock) {
       oldVoices = engineVoices;
