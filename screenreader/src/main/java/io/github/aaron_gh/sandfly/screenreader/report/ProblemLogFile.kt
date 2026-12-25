@@ -142,24 +142,39 @@ object ProblemLogFile {
   @JvmStatic
   fun saveToDownloads(context: Context): Uri? {
     return try {
-      val files = files(context).filter { it.isFile }
-      if (files.isEmpty()) return null
-      val text =
-        buildString {
-          files.forEachIndexed { index, file ->
-            if (index > 0) append("\n\n")
-            append(file.readText())
-          }
-        }
+      val text = allText(context) ?: return null
       val stamp = SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(Date())
-      val name = "problem-log-$stamp.txt"
+      saveText(context, "problem-log-$stamp.txt", text)
+    } catch (t: Throwable) {
+      LogUtils.w(TAG, "Could not save the problem log: %s", t)
+      null
+    }
+  }
+
+  /** The whole record, newest file first, or null when nothing has been recorded yet. */
+  @JvmStatic
+  fun allText(context: Context): String? {
+    val files = files(context).filter { it.isFile }
+    if (files.isEmpty()) return null
+    return buildString {
+      files.forEachIndexed { index, file ->
+        if (index > 0) append("\n\n")
+        append(file.readText())
+      }
+    }
+  }
+
+  /** Saves one text file in the problem folder in Downloads, and returns where it went, or null. */
+  @JvmStatic
+  fun saveText(context: Context, name: String, text: String): Uri? {
+    return try {
       if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
         saveInDownloads(context, name, text)
       } else {
         saveInAppFiles(context, name, text)
       }
     } catch (t: Throwable) {
-      LogUtils.w(TAG, "Could not save the problem log: %s", t)
+      LogUtils.w(TAG, "Could not save %s: %s", name, t)
       null
     }
   }

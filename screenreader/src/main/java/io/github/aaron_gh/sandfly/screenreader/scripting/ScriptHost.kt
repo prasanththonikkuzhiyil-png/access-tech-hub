@@ -231,6 +231,9 @@ object Scripts {
   @Volatile private var host: ScriptHost? = null
   @Volatile private var capture: ((String) -> Unit)? = null
 
+  /** Whether a script engine is loaded, so that a test can say so. */
+  @JvmStatic fun isLoaded(): Boolean = host != null
+
   @JvmStatic
   fun setHost(newHost: ScriptHost?) {
     host = newHost
