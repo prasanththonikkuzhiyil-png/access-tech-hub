@@ -16,6 +16,7 @@
 
 package io.github.aaron_gh.sandfly.screenreader.report
 
+import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.ActivityManager
 import android.content.ContentValues
 import android.content.Context
@@ -31,9 +32,10 @@ import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
 import android.provider.MediaStore
-import android.provider.Settings
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.view.accessibility.AccessibilityManager
+import android.view.inputmethod.InputMethodManager
 import androidx.preference.PreferenceManager
 import io.github.aaron_gh.sandfly.screenreader.BuildConfig
 import io.github.aaron_gh.sandfly.screenreader.R
@@ -87,22 +89,28 @@ object ProblemTest {
     Thread {
       val checks = ArrayList<Check>()
       var speechFacts: SpeechFacts? = null
-      try {
-        checks.add(checkService(app))
-        val speech = checkSpeech(app)
-        checks.add(speech.first)
-        speechFacts = speech.second
-        checks.add(checkSoundAndVibration(app))
-        checks.add(checkStorage(app))
-        checks.add(checkNetwork(app))
-        checks.add(checkTheme(app))
-        checks.add(checkScripts(app))
-        checks.add(checkSettingsAndBackup(app))
-        checks.add(checkBraille(app))
-        checks.add(checkKeyboard(app))
-      } catch (t: Throwable) {
-        checks.add(Check("The test itself", false, t.toString()))
+      // Each check stands alone: one that throws is reported as itself, and the rest still run.
+      fun add(check: () -> Check) {
+        try {
+          checks.add(check())
+        } catch (t: Throwable) {
+          checks.add(Check("A check could not run", false, t.toString()))
+        }
       }
+      add { checkService(app) }
+      add {
+        val speech = checkSpeech(app)
+        speechFacts = speech.second
+        speech.first
+      }
+      add { checkSoundAndVibration(app) }
+      add { checkStorage(app) }
+      add { checkNetwork(app) }
+      add { checkTheme(app) }
+      add { checkScripts(app) }
+      add { checkSettingsAndBackup(app) }
+      add { checkBraille(app) }
+      add { checkKeyboard(app) }
       var saved: Uri? = null
       try {
         // The report reads the log, so it is built before the detailed level goes off again.
@@ -123,18 +131,24 @@ object ProblemTest {
     }.start()
   }
 
-  /** Whether this app's accessibility service is turned on in Settings. */
+  /**
+   * Whether this app's accessibility service is turned on. Asked of the accessibility manager, not
+   * of a Settings key: Android 14 and later refuse those keys to an app at our target SDK, which
+   * would report a service that is running as off.
+   */
   private fun serviceListed(context: Context): Boolean {
-    val enabled =
-      Settings.Secure.getString(
-        context.contentResolver,
-        Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES,
-      ) ?: ""
-    val ours = context.packageName.lowercase(Locale.ROOT) + "/"
-    return enabled.split(':').any {
-      val entry = it.lowercase(Locale.ROOT)
-      entry.startsWith(ours) && entry.contains("sandflyservice")
+    return enabledServices(context).any { info ->
+      info.packageName == context.packageName && info.name.contains("SandFlyService")
     }
+  }
+
+  /** The services the phone has turned on, as the accessibility manager reports them. */
+  private fun enabledServices(context: Context): List<android.content.pm.ServiceInfo> {
+    val manager =
+      context.getSystemService(Context.ACCESSIBILITY_SERVICE) as? AccessibilityManager ?: return emptyList()
+    return manager
+      .getEnabledAccessibilityServiceList(AccessibilityServiceInfo.FEEDBACK_ALL_MASK)
+      .mapNotNull { it.resolveInfo?.serviceInfo }
   }
 
   /** Whether the service is enabled and running, in one line. */
@@ -395,12 +409,11 @@ object ProblemTest {
   }
 
   private fun checkBraille(context: Context): Check {
-    val resolver = context.contentResolver
-    val imes = Settings.Secure.getString(resolver, Settings.Secure.ENABLED_INPUT_METHODS) ?: ""
-    val keyboard = imes.contains("io.github.aaron_gh.sandfly.brailleime")
-    val services =
-      Settings.Secure.getString(resolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES) ?: ""
-    val display = services.lowercase(Locale.ROOT).contains("braille")
+    val keyboard = brailleKeyboardEnabled(context)
+    val display =
+      enabledServices(context).any {
+        it.packageName == context.packageName && it.name.contains("Braille", ignoreCase = true)
+      }
     val reason =
       "braille keyboard " +
         (if (keyboard) "on" else "off") +
@@ -408,6 +421,16 @@ object ProblemTest {
         (if (display) "on" else "off") +
         if (!keyboard && !display) ". Neither is on, so there was nothing to test." else ""
     return Check("Braille", true, reason)
+  }
+
+  /** Whether the braille keyboard is one of the phone's enabled input methods. */
+  private fun brailleKeyboardEnabled(context: Context): Boolean {
+    val manager =
+      context.getSystemService(Context.INPUT_METHOD_SERVICE) as? InputMethodManager
+        ?: return false
+    return manager.enabledInputMethodList.any {
+      it.packageName == "io.github.aaron_gh.sandfly.brailleime"
+    }
   }
 
   private fun checkKeyboard(context: Context): Check {

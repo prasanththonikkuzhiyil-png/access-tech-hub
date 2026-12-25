@@ -60,9 +60,32 @@ public class TtsLogger implements FailoverTtsListener {
     // Empty.
   }
 
+  /** Utterances stopped to make way for newer speech, which are not failures. */
+  private final java.util.Set<String> stopped = new java.util.HashSet<>();
+
+  @Override
+  public void onUtteranceStopped(String utteranceId) {
+    synchronized (stopped) {
+      // Bounded, so that an id whose end never comes cannot grow this for ever.
+      if (stopped.size() > 32) {
+        stopped.clear();
+      }
+      stopped.add(String.valueOf(utteranceId));
+    }
+    ProblemLogFile.detail("Speech stopped");
+  }
+
   @Override
   public void onUtteranceCompleted(String utteranceId, boolean success) {
     if (!success) {
+      boolean replaced;
+      synchronized (stopped) {
+        replaced = stopped.remove(String.valueOf(utteranceId));
+      }
+      if (replaced) {
+        // Stopped before it finished because newer speech replaced it, which is normal.
+        return;
+      }
       // What was to be said is left out: a report leaves the app, and the text can be a message.
       ProblemLog.record("Speech failed");
       ProblemLogFile.record("Speech failed");

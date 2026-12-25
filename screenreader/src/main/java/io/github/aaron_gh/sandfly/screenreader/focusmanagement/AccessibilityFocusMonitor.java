@@ -169,7 +169,9 @@ public class AccessibilityFocusMonitor {
         LogUtils.d(TAG, "getAccessibilityFocus, no ime window on the screen");
       }
     }
-    LogUtils.e(TAG, "getAccessibilityFocus, couldn't fallback from lastFocusedEditFieldInHistory");
+    // Nothing is focused and there is no earlier edit field to fall back to, which is normal at a
+    // start, so this is not an error.
+    LogUtils.d(TAG, "getAccessibilityFocus, couldn't fallback from lastFocusedEditFieldInHistory");
     return null;
   }
 

@@ -3178,6 +3178,11 @@ public class FailoverTextToSpeech {
             }
             mHandler.onUtteranceCompleted(utteranceId, /* success= */ true);
           } else if (state == SpeechCachePlayer.STATE_STOPPED) {
+            // Stopped to make way for newer speech, or by a stop command: the utterance never
+            // reached its end, but nothing failed.
+            for (FailoverTtsListener listener : listeners) {
+              listener.onUtteranceStopped(utteranceId);
+            }
             mHandler.onUtteranceCompleted(utteranceId, /* success= */ false);
           }
         }
@@ -4624,6 +4629,13 @@ public class FailoverTextToSpeech {
 
         @Override
         public void onError(String utteranceId) {
+          // What failed and where, so that a record of it can say why speech stopped.
+          LogUtils.e(
+              TAG,
+              "Speech failed: engine %s, error %s, locale %s",
+              ttsEngine,
+              TextToSpeech.ERROR_OUTPUT,
+              getUsedLocale());
           engineResponded(utteranceId, /* finished= */ true);
           if (endsPacedSpeech(utteranceId, TextToSpeech.ERROR_OUTPUT)) {
             return;
@@ -4651,6 +4663,13 @@ public class FailoverTextToSpeech {
 
         @Override
         public void onError(String utteranceId, int errorCode) {
+          // What failed and where, so that a record of it can say why speech stopped.
+          LogUtils.e(
+              TAG,
+              "Speech failed: engine %s, error %s, locale %s",
+              ttsEngine,
+              errorCode,
+              getUsedLocale());
           engineResponded(utteranceId, /* finished= */ true);
           if (endsPacedSpeech(utteranceId, errorCode)) {
             return;
@@ -6184,6 +6203,12 @@ public class FailoverTextToSpeech {
      *     UtteranceProgressListener#onStart(String)} invoked and the callback dispatched by {@link
      *     SpeechHandler}.
      */
+    /**
+     * Called when speech was stopped before it finished, as when newer speech replaces it. Nothing
+     * failed, so this is not reported as a failure.
+     */
+    default void onUtteranceStopped(String utteranceId) {}
+
     default void onUtteranceStarted(String utteranceId, long delay) {
       onUtteranceStarted(utteranceId);
     }

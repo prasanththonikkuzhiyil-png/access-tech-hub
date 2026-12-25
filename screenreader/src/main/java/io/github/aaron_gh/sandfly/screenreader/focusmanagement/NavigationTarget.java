@@ -281,7 +281,8 @@ public final class NavigationTarget {
       case TARGET_ROW -> context.getString(R.string.display_name_row);
       case TARGET_COLUMN -> context.getString(R.string.display_name_column);
       default -> {
-        LogUtils.e(TAG, "nativeTargetToDisplayName() unhandled target type=" + type);
+        // No target at all has no name to show, which is normal, so this is not an error.
+        LogUtils.d(TAG, "nativeTargetToDisplayName() unhandled target type=" + type);
         yield "";
       }
     };

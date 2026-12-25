@@ -1838,10 +1838,10 @@ public class SpeechControllerImpl implements SpeechController {
       speechListener.onUtteranceQueued(item);
     }
 
-    // If TTS isn't ready, this should be the only item in the queue.
+    // If TTS isn't ready, this should be the only item in the queue, and it is spoken once the
+    // engine is: a start that speaks before the engine is ready is normal, not a fault.
     if (!failoverTts.isReady()) {
-      LogUtils.e(
-          TAG, "TTS is not ready. Attempted to speak before TTS was initialized. Item: " + item);
+      LogUtils.d(TAG, "TTS is not ready, so this item waits for the engine: " + item);
       return;
     }
 
