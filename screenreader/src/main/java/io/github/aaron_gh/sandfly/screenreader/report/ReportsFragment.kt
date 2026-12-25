@@ -17,6 +17,7 @@
 package io.github.aaron_gh.sandfly.screenreader.report
 
 import android.os.Bundle
+import android.widget.Toast
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
@@ -88,6 +89,19 @@ class ReportsFragment : SandFlyBaseFragment() {
       }
     )
 
+    screen.addPreference(
+      AccessibilitySuitePreference(context).apply {
+        key = "pref_test_for_problems"
+        title = getString(R.string.title_pref_test_for_problems)
+        summary = getString(R.string.summary_pref_test_for_problems)
+        isIconSpaceReserved = false
+        setOnPreferenceClickListener {
+          startProblemTest(this)
+          true
+        }
+      }
+    )
+
     val drafts = category(R.string.title_report_drafts)
     screen.addPreference(drafts)
     val saved = store.drafts().filterNot { it.isEmpty }
@@ -108,6 +122,20 @@ class ReportsFragment : SandFlyBaseFragment() {
     }
     shownIds = saved.map { it.id }
     preferenceScreen = screen
+  }
+
+  /** Checks the screen reader and saves one report, saying where it went and what failed. */
+  private fun startProblemTest(row: Preference) {
+    val context = context ?: return
+    row.isEnabled = false
+    row.summary = getString(R.string.summary_pref_test_for_problems_running)
+    Toast.makeText(context, R.string.test_for_problems_started, Toast.LENGTH_SHORT).show()
+    ProblemTest.run(context) { _, _, summary ->
+      row.isEnabled = true
+      row.summary = getString(R.string.summary_pref_test_for_problems)
+      val where = getString(R.string.problem_test_saved, "Downloads/Access Tech Screen Reader")
+      Toast.makeText(context, summary + " " + where, Toast.LENGTH_LONG).show()
+    }
   }
 
   private fun category(title: Int): PreferenceCategory =

@@ -239,32 +239,6 @@ public class SandFlyPreferenceFragment extends SandFlyBaseFragment {
           android.widget.Toast.makeText(context, message, android.widget.Toast.LENGTH_LONG).show();
           return true;
         });
-    Preference test = findPreference("pref_test_for_problems");
-    if (test != null) {
-      test.setOnPreferenceClickListener(
-          clicked -> {
-            Context context = getContext();
-            if (context == null) {
-              return true;
-            }
-            clicked.setEnabled(false);
-            clicked.setSummary(R.string.summary_pref_test_for_problems_running);
-            android.widget.Toast.makeText(
-                    context, R.string.test_for_problems_started, android.widget.Toast.LENGTH_SHORT)
-                .show();
-            io.github.aaron_gh.sandfly.screenreader.report.ProblemTest.run(
-                context,
-                (allPassed, saved, summary) -> {
-                  clicked.setEnabled(true);
-                  clicked.setSummary(R.string.summary_pref_test_for_problems);
-                  String where = getString(R.string.problem_test_saved, "Downloads/Access Tech Screen Reader");
-                  android.widget.Toast.makeText(
-                          context, summary + " " + where, android.widget.Toast.LENGTH_LONG)
-                      .show();
-                });
-            return true;
-          });
-    }
     SwitchPreferenceCompat detailed = findPreference("pref_detailed_problem_log");
     if (detailed != null) {
       showDetailedLogState(detailed);

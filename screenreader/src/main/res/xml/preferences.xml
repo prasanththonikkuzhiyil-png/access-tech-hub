@@ -226,11 +226,6 @@
         android:key="@string/pref_survey_setting_entry_point_key"
         android:title="@string/survey_setting_title" />
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-        android:key="pref_test_for_problems"
-        android:persistent="false"
-        android:summary="@string/summary_pref_test_for_problems"
-        android:title="@string/title_pref_test_for_problems" />
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
         android:fragment="io.github.aaron_gh.sandfly.screenreader.report.ReportsFragment"
         android:key="@string/pref_problem_report_key"
         android:title="@string/title_pref_problem_report" />
