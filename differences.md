@@ -951,7 +951,7 @@ In **Sound and vibration**:
 
 - **Sound feedback volume** is a slider from 5 to 100 percent in steps of 5, 50 percent by default, instead of a list of 25, 50, 75 and 100 percent.
 - **Vibration strength** sets how strong vibrations are: **Short**, **Medium**, **High** or **Extra high**, with **Medium** the default. **High** and **Extra high** make a vibration stronger where the phone allows it and longer where it does not.
-- **Vibration type** sets how vibrations play: **Haptic effects**, composed effects such as clicks and ticks, on Android 11 and later with a vibrator that supports them; **Pulses**, vibrations of varying strength; or **On and off**, the vibrator at full strength. The list shows only the types that the vibrator can play, and the setting is hidden when only one is available. If vibrations feel weak with **Haptic effects**, choose **Pulses** and raise **Vibration strength**.
+- **Vibration type** sets how vibrations play: **Haptic effects**, composed effects such as clicks and ticks, on Android 11 and later with a vibrator that supports them; **Pulses**, vibrations of varying strength; or **On and off**, the vibrator at full strength. The list shows only the types that the vibrator can play, and the setting is hidden when only one is available. If vibrations feel weak, choose **High** or **Extra high** in **Vibration strength**.
 
 ### Ticks while you scroll with two fingers
 
