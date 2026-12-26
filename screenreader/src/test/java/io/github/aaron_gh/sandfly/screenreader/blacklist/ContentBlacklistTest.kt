@@ -17,6 +17,8 @@
 package io.github.aaron_gh.sandfly.screenreader.blacklist
 
 import android.content.Context
+import android.view.accessibility.AccessibilityEvent
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.preference.PreferenceManager
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -236,5 +238,88 @@ class ContentBlacklistTest {
     ContentBlacklist.remove(prefs, entry!!)
 
     assertTrue(ContentBlacklist.apps(prefs).isEmpty())
+  }
+
+  /** An item with a text and a hint, the way an app publishes a button that says how it is used. */
+  private fun item(app: String, text: String?, hint: String?): AccessibilityNodeInfoCompat {
+    val node = AccessibilityNodeInfoCompat.obtain()
+    node.packageName = app
+    node.text = text
+    node.hintText = hint
+    return node
+  }
+
+  @Test
+  fun aFocusOnAnItemIsCheckedAgainstItsEntry() {
+    // Added from the item, which said the hint as its own announcement.
+    ContentBlacklist.add(
+      prefs,
+      ContentBlacklist.Focused("com.example.chat", null, "Double tap and hold to record"),
+      context,
+    )
+    val node = item("com.example.chat", "Record", "Double tap and hold to record")
+
+    // A focus on the item says it, so the entry is checked there as on a content change.
+    assertTrue(
+      ContentBlacklist.isItemSilenced(AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED, node),
+    )
+    assertTrue(ContentBlacklist.isItemSilenced(AccessibilityEvent.TYPE_VIEW_FOCUSED, node))
+  }
+
+  @Test
+  fun anItemEntryIsNotCheckedOnAnEventThatIsNotTheItemSpeaking() {
+    ContentBlacklist.add(
+      prefs,
+      ContentBlacklist.Focused("com.example.chat", null, "Double tap and hold to record"),
+      context,
+    )
+    val node = item("com.example.chat", "Record", "Double tap and hold to record")
+
+    // Activating the item says what happened, not what the item is: it stays spoken.
+    assertFalse(ContentBlacklist.isItemSilenced(AccessibilityEvent.TYPE_VIEW_CLICKED, node))
+  }
+
+  @Test
+  fun anEntryForTheHintDoesNotDropTheWholeAnnouncement() {
+    ContentBlacklist.add(
+      prefs,
+      ContentBlacklist.Focused("com.example.chat", "Double tap and hold to record", "Record"),
+      context,
+    )
+    val node = item("com.example.chat", "Record", "Double tap and hold to record")
+
+    assertTrue(ContentBlacklist.isHintSilenced(node))
+    // The list says a hint entry drops the hint; the item still says its name and its type.
+    assertFalse(
+      ContentBlacklist.isItemSilenced(AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED, node),
+    )
+  }
+
+  @Test
+  fun anEntryAddedFromTheHintIsFoundInTheItemsOwnText() {
+    // Added from the item's hint, which said the item's own text as well.
+    ContentBlacklist.add(
+      prefs,
+      ContentBlacklist.Focused("com.example.chat", "Record", "Something else"),
+      context,
+    )
+    val node = item("com.example.chat", "Record", "Double tap and hold to record")
+
+    assertTrue(ContentBlacklist.isHintSilenced(node))
+  }
+
+  @Test
+  fun anEntryForAnotherAppDropsNothingHere() {
+    ContentBlacklist.add(
+      prefs,
+      ContentBlacklist.Focused("com.example.other", null, "Double tap and hold to record"),
+      context,
+    )
+    val node = item("com.example.chat", "Record", "Double tap and hold to record")
+
+    assertFalse(ContentBlacklist.isHintSilenced(node))
+    assertFalse(
+      ContentBlacklist.isItemSilenced(AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED, node),
+    )
   }
 }

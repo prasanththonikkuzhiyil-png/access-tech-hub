@@ -18,6 +18,7 @@ package io.github.aaron_gh.sandfly.screenreader.blacklist
 
 import android.content.Context
 import android.content.SharedPreferences
+import android.view.accessibility.AccessibilityEvent
 import androidx.annotation.VisibleForTesting
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import io.github.aaron_gh.sandfly.screenreader.R
@@ -369,27 +370,61 @@ object ContentBlacklist {
     write(prefs, read(prefs).filterNot { it.app == app })
   }
 
-  /** Whether this item's hint is not to be said in its app. */
+  /**
+   * Whether this item's hint is not to be said in its app. An entry is matched against the hint as
+   * well as against the item's own text, so that an entry added from either part of what the item
+   * says is found wherever that part is read.
+   */
   @JvmStatic
   fun isHintSilenced(node: AccessibilityNodeInfoCompat?): Boolean {
     if (node == null) {
       return false
     }
     val app = node.packageName?.toString() ?: return false
-    return isSilenced(app, /* hint= */ true) {
-      AccessibilityNodeInfoUtils.getHintText(node)?.toString()
-    }
+    return isSilenced(
+      app,
+      /* hint= */ true,
+      { AccessibilityNodeInfoUtils.getHintText(node)?.toString() },
+      { itemText(node) },
+    )
   }
 
-  /** Whether this item's own announcement is not to be made in its app. */
+  /**
+   * Whether this item's own announcement is not to be made in its app. An entry is matched against
+   * the item's own text as well as against its hint, so that an entry added from either part of what
+   * the item says drops the announcement that part is in.
+   */
   @JvmStatic
   fun isItemSilenced(node: AccessibilityNodeInfoCompat?): Boolean {
     if (node == null) {
       return false
     }
     val app = node.packageName?.toString() ?: return false
-    return isSilenced(app, /* hint= */ false) { itemText(node) }
+    return isSilenced(
+      app,
+      /* hint= */ false,
+      { itemText(node) },
+      { AccessibilityNodeInfoUtils.getHintText(node)?.toString() },
+    )
   }
+
+  /**
+   * Whether the item an event is about is one whose own announcement is dropped: a focus on it, or
+   * the content change, selection or announcement it sends by itself changing. A script rule stays
+   * on the three it was checked on; only the content blacklist covers a focus.
+   */
+  @JvmStatic
+  fun isItemSilenced(event: Int, node: AccessibilityNodeInfoCompat?): Boolean =
+    saysTheItemItself(event) && isItemSilenced(node)
+
+  /** Whether [event] is one whose feedback says the item itself. */
+  @JvmStatic
+  fun saysTheItemItself(event: Int): Boolean =
+    event == AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED ||
+      event == AccessibilityEvent.TYPE_VIEW_FOCUSED ||
+      event == AccessibilityEvent.TYPE_WINDOW_CONTENT_CHANGED ||
+      event == AccessibilityEvent.TYPE_VIEW_SELECTED ||
+      event == AccessibilityEvent.TYPE_ANNOUNCEMENT
 
   /**
    * Whether the extra announcement an app gives for an item's actions, assembled as [text], is not
@@ -431,17 +466,33 @@ object ContentBlacklist {
    * read from the item and not normalized.
    */
   @VisibleForTesting
-  internal fun isSilenced(app: String, hint: Boolean, text: () -> String?): Boolean {
+  internal fun isSilenced(app: String, hint: Boolean, text: () -> String?): Boolean =
+    isSilenced(app, hint, text, { null })
+
+  /**
+   * Whether [text] or [alsoText] is not to be said in [app], for an entry of the kind [hint] names:
+   * the hint of an item or its own text. An entry is matched against both, so that what an entry was
+   * added from is found wherever the item says it.
+   */
+  @VisibleForTesting
+  internal fun isSilenced(
+    app: String,
+    hint: Boolean,
+    text: () -> String?,
+    alsoText: () -> String?,
+  ): Boolean {
     val appEntries = entriesByApp[app] ?: return false
-    val normalized = normalize(text()) ?: return false
-    return appEntries.any { entry ->
-      val kindMatches =
-        if (hint) {
-          entry.kind == KIND_HINT || entry.kind == KIND_ANY
-        } else {
-          entry.kind == KIND_ITEM || entry.kind == KIND_ANY
-        }
-      kindMatches && matches(entry.mode, entry.match, normalized)
+    return listOf(text, alsoText).any { candidate ->
+      val normalized = normalize(candidate()) ?: return@any false
+      appEntries.any { entry ->
+        val kindMatches =
+          if (hint) {
+            entry.kind == KIND_HINT || entry.kind == KIND_ANY
+          } else {
+            entry.kind == KIND_ITEM || entry.kind == KIND_ANY
+          }
+        kindMatches && matches(entry.mode, entry.match, normalized)
+      }
     }
   }
 

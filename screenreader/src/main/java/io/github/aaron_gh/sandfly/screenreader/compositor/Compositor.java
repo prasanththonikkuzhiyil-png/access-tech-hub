@@ -571,7 +571,8 @@ public class Compositor {
       eventFeedback =
           clickFeedback.filter(event, options.eventObject, options.sourceNode, eventFeedback);
     }
-    if (isSilencedByScript(event, options.sourceNode, eventFeedback)) {
+    if (isSilencedByScript(event, options.sourceNode, eventFeedback)
+        || isSilencedByContentBlacklist(event, options.sourceNode, eventFeedback)) {
       if (runnable != null) {
         runnable.run(SpeechController.STATUS_NOT_SPOKEN);
       }
@@ -894,10 +895,23 @@ public class Compositor {
         && event != EVENT_TYPE_ANNOUNCEMENT) {
       return false;
     }
+    return saysSomething(feedback) && Scripts.isSilenced(source);
+  }
+
+  /**
+   * Whether the content blacklist drops the item an event is about: its own announcement, on a focus
+   * on the item as on the content change, selection or announcement it sends by itself changing.
+   */
+  private static boolean isSilencedByContentBlacklist(
+      int event, @Nullable AccessibilityNodeInfoCompat source, EventFeedback feedback) {
+    return saysSomething(feedback) && ContentBlacklist.isItemSilenced(event, source);
+  }
+
+  /** Whether [feedback] would say or play anything, so that dropping it changes what is heard. */
+  private static boolean saysSomething(EventFeedback feedback) {
     boolean speaks =
         feedback.ttsOutput().isPresent() && !TextUtils.isEmpty(feedback.ttsOutput().get());
-    return (speaks || feedback.earcon() != -1)
-        && (Scripts.isSilenced(source) || ContentBlacklist.isItemSilenced(source));
+    return speaks || feedback.earcon() != -1;
   }
 
   private void addSpeech(
