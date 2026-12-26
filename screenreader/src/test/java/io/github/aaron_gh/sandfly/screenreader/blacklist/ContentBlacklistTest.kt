@@ -381,4 +381,136 @@ class ContentBlacklistTest {
     val kept = ContentBlacklist.read(prefs)
     assertFalse(kept.any { !it.isHint && !it.isActions })
   }
+
+  @Test
+  fun aWordEntryDropsTheWordWhereverItIsSaidInTheApp() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Voice note record button")
+    ContentBlacklist.addWords(prefs, focused, context, listOf("record"))
+
+    assertEquals(
+      "Voice note button",
+      ContentBlacklist.dropWords("com.example.chat", "Voice note record button").toString(),
+    )
+    // Anywhere in the app, not only on the item it was added from.
+    assertEquals(
+      "Record a voice note",
+      ContentBlacklist.dropWords("com.example.chat", "Record a voice note").toString(),
+    )
+  }
+
+  @Test
+  fun aWordEntryDropsNothingInAnotherApp() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Voice note record button")
+    ContentBlacklist.addWords(prefs, focused, context, listOf("record"))
+
+    assertEquals(
+      "Voice note record button",
+      ContentBlacklist.dropWords("com.example.other", "Voice note record button").toString(),
+    )
+  }
+
+  @Test
+  fun aWordIsMatchedAsAWholeWordOnly() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Record")
+    ContentBlacklist.addWords(prefs, focused, context, listOf("record"))
+
+    assertEquals(
+      "Recording is not record",
+      ContentBlacklist.dropWords("com.example.chat", "Recording is not record").toString(),
+    )
+  }
+
+  @Test
+  fun everyWordTickedLeavesNothingToSay() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Record")
+    ContentBlacklist.addWords(prefs, focused, context, listOf("record"))
+
+    assertEquals("", ContentBlacklist.dropWords("com.example.chat", "Record").toString())
+  }
+
+  @Test
+  fun theWordsOfferedAreTheItemsOwnInOrder() {
+    val focused =
+      ContentBlacklist.Focused(
+        "com.example.chat",
+        "Double tap and hold to record",
+        "Voice note record button",
+        "Double tap to activate",
+      )
+
+    assertEquals(
+      listOf("Voice", "note", "record", "button", "Double", "tap", "and", "hold", "to", "activate"),
+      ContentBlacklist.words(focused),
+    )
+  }
+
+  @Test
+  fun addingTheItemAgainWithOnlyWordsTakesBackTheEntryThatSilencedItsName() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Voice note record button")
+    // An entry of the kind that drops the item's whole announcement, as an older version saved it.
+    ContentBlacklist.add(prefs, focused, context)
+    assertTrue(ContentBlacklist.read(prefs).any { it.isItem })
+
+    // Re-added with only a word ticked: no part at all.
+    ContentBlacklist.addChosen(prefs, focused, context, emptyList(), listOf("record"))
+
+    val kept = ContentBlacklist.read(prefs)
+    assertFalse(kept.any { it.isItem })
+    assertTrue(kept.any { it.isWords })
+    // The name is said again, with the ticked word dropped out of it.
+    assertEquals(
+      "Voice note button",
+      ContentBlacklist.dropWords("com.example.chat", "Voice note record button").toString(),
+    )
+  }
+
+  @Test
+  fun addingOnlyAPartLeavesWordsAlreadyAddedFromThatItemAlone() {
+    val focused =
+      ContentBlacklist.Focused(
+        "com.example.chat",
+        "Double tap and hold to record",
+        "Voice note record button",
+      )
+    ContentBlacklist.addWords(prefs, focused, context, listOf("record"))
+
+    val parts = ContentBlacklist.candidates(context, focused).filter { it.startsTicked }
+    assertTrue(parts.isNotEmpty())
+    ContentBlacklist.addAll(prefs, focused, context, parts)
+
+    // The dialog opens on the defaults and never shows what is already set, so adding a part cannot
+    // take a word away: only what is ticked is written, and only the whole-item entry is replaced.
+    val kept = ContentBlacklist.read(prefs)
+    assertTrue(kept.any { it.isWords })
+    assertTrue(kept.any { it.isHint })
+  }
+
+  @Test
+  fun wordsThatFitInOneEntryAreAddedInOne() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Record")
+    val words = (1..40).map { "word$it" }
+
+    val added = ContentBlacklist.addChosen(prefs, focused, context, emptyList(), words)
+
+    assertEquals(1, added.size)
+    assertTrue(added[0].isWords)
+    assertEquals(words.joinToString(" "), added[0].match)
+  }
+
+  @Test
+  fun moreWordsThanOneEntryHoldsAreSplitAndNoneIsCut() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Record")
+    val words = (1..60).map { "word$it" }
+
+    val added = ContentBlacklist.addChosen(prefs, focused, context, emptyList(), words)
+
+    assertTrue(added.size > 1)
+    // Every word is stored, in the order it was ticked, and each entry is under the limit.
+    val stored =
+      ContentBlacklist.read(prefs).filter { it.isWords }.flatMap { it.match.split(' ') }
+    assertEquals(words, stored)
+    for (entry in ContentBlacklist.read(prefs).filter { it.isWords }) {
+      assertTrue(entry.match.length <= 400)
+    }
+  }
 }

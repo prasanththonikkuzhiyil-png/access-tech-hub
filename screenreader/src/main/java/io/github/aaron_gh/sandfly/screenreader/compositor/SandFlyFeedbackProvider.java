@@ -212,7 +212,10 @@ public class SandFlyFeedbackProvider implements EventFeedbackProvider {
     if (node == null) {
       return "";
     }
-    return createAccessibilityFocusHint(flavor, context, globalVariables).getHint(node).toString();
+    // The item the command was run on, which the menu that ran it has taken the focus from.
+    return createAccessibilityFocusHint(flavor, context, globalVariables)
+        .getHint(node, /* requireFocus= */ false)
+        .toString();
   }
 
   private boolean requestRefreshSourceNode(int event, AccessibilityNodeInfoCompat node) {

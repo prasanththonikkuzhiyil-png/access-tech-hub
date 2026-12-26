@@ -2684,6 +2684,52 @@ public class GestureController {
     return true;
   }
 
+  /**
+   * Adds the parts and the words ticked for the item {@code focused} describes to the content
+   * blacklist of its app, and says what happened. A word is not said anywhere in that app.
+   */
+  public boolean addToContentBlacklist(
+      ContentBlacklist.@Nullable Focused focused,
+      List<ContentBlacklist.Candidate> parts,
+      List<String> words) {
+    // One call and one write: a dialog never half-applies what was ticked.
+    List<ContentBlacklist.Entry> added =
+        ContentBlacklist.addChosen(
+            SharedPreferencesUtils.getSharedPreferences(service), focused, service, parts, words);
+    if (added.isEmpty()) {
+      speakUninterruptibly(service.getString(R.string.content_blacklist_nothing));
+      return false;
+    }
+    ContentBlacklist.@Nullable Entry wordsEntry = null;
+    int wordEntries = 0;
+    StringBuilder wordText = new StringBuilder();
+    for (ContentBlacklist.Entry entry : added) {
+      if (entry.isWords()) {
+        wordsEntry = entry;
+        wordEntries++;
+        if (wordText.length() > 0) {
+          wordText.append(", ");
+        }
+        wordText.append(entry.getMatch());
+      }
+    }
+    String appName = wordsEntry != null ? wordsEntry.getAppName() : added.get(0).getAppName();
+    if (wordsEntry != null) {
+      // Says which words stop being said, and how many entries it took, so nothing is a guess.
+      if (wordEntries > 1) {
+        speakUninterruptibly(
+            service.getString(
+                R.string.content_blacklist_added_words_split, appName, wordEntries, wordText));
+      } else {
+        speakUninterruptibly(
+            service.getString(R.string.content_blacklist_added_words, appName, wordText));
+      }
+    } else {
+      speakUninterruptibly(service.getString(R.string.content_blacklist_added, appName));
+    }
+    return true;
+  }
+
   /** Says that nothing was ticked, so that nothing was added. */
   public void sayNothingTicked() {
     speakUninterruptibly(service.getString(R.string.content_blacklist_nothing_ticked));

@@ -660,6 +660,16 @@ public class Compositor {
       LogUtils.d(TAG, "Not spoken, left out by the app speech filter: event=%d", event);
       ttsOutput = "";
     }
+    // Words the content blacklist does not say in this app are dropped here, from the one string
+    // that is about to be said, so that the item's own text, the app's hint and the actions
+    // announcement are all covered in one place.
+    if (!TextUtils.isEmpty(ttsOutput)) {
+      CharSequence appPackage =
+          options.sourceNode == null ? null : options.sourceNode.getPackageName();
+      ttsOutput =
+          ContentBlacklist.dropWords(
+              appPackage == null ? null : appPackage.toString(), ttsOutput);
+    }
     if (!TextUtils.isEmpty(ttsOutput)) {
       // Cleans up the TTS output if it is just 1 character long. This will announce single
       // symbols correctly.
