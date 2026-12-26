@@ -400,23 +400,28 @@ object ContentBlacklist {
 
   /**
    * The words of what an item says, in the order it says them and each one once, which the dialog
-   * offers to tick: the item's own text, the app's hint, and the hint the reader gives it.
+   * offers to tick: the item's own text, the app's hint, and the hint the reader gives it. A word is
+   * returned as it reads, without the punctuation at either end.
    */
   @JvmStatic
   fun words(focused: Focused?): List<String> {
     if (focused == null) {
       return emptyList()
     }
-    val words = LinkedHashSet<String>()
+    // One row per word, read as the word itself: the punctuation around a word is not part of it,
+    // and a word the item says more than once is offered once, spelled as it was said first.
+    val words = LinkedHashMap<String, String>()
     for (part in listOf(focused.text, focused.hint, focused.spokenHint)) {
       val normalized = normalize(part) ?: continue
       for (word in normalized.split(' ')) {
-        if (word.isNotEmpty()) {
-          words.add(word)
+        val display = word.trim { !it.isLetterOrDigit() }
+        if (display.isEmpty()) {
+          continue
         }
+        words.putIfAbsent(bare(display), display)
       }
     }
-    return words.toList()
+    return words.values.toList()
   }
 
   /**

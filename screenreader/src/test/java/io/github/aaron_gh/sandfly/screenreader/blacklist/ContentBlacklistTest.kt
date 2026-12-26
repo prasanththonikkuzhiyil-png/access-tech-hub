@@ -447,6 +447,22 @@ class ContentBlacklistTest {
   }
 
   @Test
+  fun aWordRowReadsTheWordItselfAndNeverTwice() {
+    val focused =
+      ContentBlacklist.Focused(
+        "com.example.chat",
+        "Double tap and hold to record",
+        "Voice message, Button. Double",
+      )
+
+    // No punctuation around a word, and the second "Double" is not a row of its own.
+    assertEquals(
+      listOf("Voice", "message", "Button", "Double", "tap", "and", "hold", "to", "record"),
+      ContentBlacklist.words(focused),
+    )
+  }
+
+  @Test
   fun addingTheItemAgainWithOnlyWordsTakesBackTheEntryThatSilencedItsName() {
     val focused = ContentBlacklist.Focused("com.example.chat", null, "Voice note record button")
     // An entry of the kind that drops the item's whole announcement, as an older version saved it.
