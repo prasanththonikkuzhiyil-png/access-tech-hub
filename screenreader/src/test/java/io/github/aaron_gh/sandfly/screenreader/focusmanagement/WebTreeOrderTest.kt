@@ -354,6 +354,55 @@ class WebTreeOrderTest {
   }
 
   @Test
+  fun theSameSwipeAgainTakesTheItemFoundBefore() {
+    val second = text("second")
+    val start = text("start")
+    page(start, container(second))
+    assertSame(second, next(start))
+    reads = 0
+    assertSame(second, next(start))
+    assertEquals(0, reads)
+  }
+
+  @Test
+  fun theOtherDirectionIsNotTakenFromTheItemFoundBefore() {
+    val before = text("before")
+    val start = text("start")
+    val after = text("after")
+    page(container(before), start, container(after))
+    assertSame(after, next(start))
+    assertSame(before, previous(start))
+  }
+
+  @Test
+  fun forgettingPositionsForgetsTheItemFoundBefore() {
+    val second = text("second")
+    val start = text("start")
+    page(start, container(second))
+    assertSame(second, next(start))
+    WebTreeOrder.forgetPositions()
+    reads = 0
+    assertSame(second, next(start))
+    assertTrue("$reads reads", reads > 0)
+  }
+
+  @Test
+  fun aContainerWithFarMoreChildrenThanTheReadLimitAsksThePage() {
+    val start = text("start")
+    val end = text("end")
+    val empty = Array(WebTreeOrder.MAX_NODES_READ * 3) { Node() }
+    page(start, container(*empty), end)
+    assertNull(next(start))
+  }
+
+  @Test
+  fun theLastItemIsFoundPastTheReadLimitForMoves() {
+    val last = text("Last")
+    val empty = Array(WebTreeOrder.MAX_NODES_READ + 6) { Node(" ") }
+    assertSame(last, WebTreeOrder.findLast(tree, page(text("First"), last, *empty)))
+  }
+
+  @Test
   fun kinds() {
     assertEquals(Kind.TEXT, WebTreeOrder.kindOf(false, true, false, 0))
     assertEquals(Kind.ACTION, WebTreeOrder.kindOf(true, false, false, 0))

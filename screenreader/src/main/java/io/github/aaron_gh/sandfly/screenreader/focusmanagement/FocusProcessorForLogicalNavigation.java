@@ -4057,6 +4057,10 @@ public class FocusProcessorForLogicalNavigation {
               columnWrap(webPivot, target, navigationAction, logicalDirection),
               eventId)) {
         LogUtils.d(TAG, "Web item from the node tree: %s", target);
+        // The page scrolls the item into view after the move, as it does after its own next item
+        // action. That scroll is ours: taken for the user's, it starts a search for an item in
+        // view, which reads the page again after every move made from the node tree.
+        ScrollEventInterpreter.onWebNavigation(target.getWindowId(), SystemClock.uptimeMillis());
         showWebItemOnScreen(target, eventId);
         return true;
       }
