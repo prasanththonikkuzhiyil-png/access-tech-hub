@@ -308,7 +308,8 @@ object ProblemTest {
             "tick" to VibrationEffect.Composition.PRIMITIVE_TICK,
           )
           .joinToString(", ") { (name, primitive) ->
-            "$name ${vibrator.arePrimitivesSupported(primitive)}"
+            // arePrimitivesSupported answers one flag for each primitive it is given.
+            "$name ${vibrator.arePrimitivesSupported(primitive)[0]}"
           }
       } else {
         "primitives need Android 11"

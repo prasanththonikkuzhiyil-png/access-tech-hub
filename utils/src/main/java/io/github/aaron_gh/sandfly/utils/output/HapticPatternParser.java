@@ -179,10 +179,16 @@ public class HapticPatternParser {
     return false;
   }
 
-  /** Whether the vibrator can play every primitive the patterns use. */
+  /** Whether the vibrator can play any of the primitives the patterns use. */
   @TargetApi(VERSION_CODES.R)
   private static boolean hasPatternPrimitives(Vibrator vibrator) {
-    return vibrator.arePrimitivesSupported(PATTERN_PRIMITIVES);
+    // arePrimitivesSupported answers one flag for each primitive it is given.
+    for (boolean supported : vibrator.arePrimitivesSupported(PATTERN_PRIMITIVES)) {
+      if (supported) {
+        return true;
+      }
+    }
+    return false;
   }
 
   /**
