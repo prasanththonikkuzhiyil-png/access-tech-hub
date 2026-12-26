@@ -5,7 +5,7 @@ ext { talkbackVersionName = "TfPu_release_16_2" }
 // number is the version code, and the Updates screen and the release notes show it separately.
 // Raise it after each stable release.
 ext {
-    sandflyVersion = "1.83"
+    sandflyVersion = "1.84"
     sandflyVersionName = sandflyVersion
 }
 
