@@ -41,7 +41,6 @@ import io.github.aaron_gh.sandfly.utils.AccessibilityEventUtils;
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils;
 import io.github.aaron_gh.sandfly.utils.Role;
 import io.github.aaron_gh.sandfly.utils.StringBuilderUtils;
-import io.github.aaron_gh.sandfly.utils.TelegramReplyQuote;
 import io.github.aaron_gh.sandfly.utils.traversal.ReorderedChildrenIterator;
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils;
 import java.util.ArrayList;
@@ -305,18 +304,6 @@ public class TreeNodesDescription {
     List<CharSequence> joinList = new ArrayList<>();
     // Join the role description text.
     joinList.add(roleDescriptionExtractor.nodeRoleDescriptionText(node, event));
-    // A Telegram message reads the message it replies to at its end.
-    TelegramReplyQuote.Quote quote = TelegramReplyQuote.quoteOf(node);
-    if (quote != null) {
-      joinList.set(
-          0,
-          TelegramReplyQuote.withQuote(
-              joinList.get(0),
-              quote,
-              context.getString(R.string.telegram_replying_to),
-              CompositorUtils.getSeparator()));
-    }
-
     boolean isContentDescriptionEmpty =
         TextUtils.isEmpty(
             AccessibilityNodeFeedbackUtils.getNodeContentDescription(

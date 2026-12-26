@@ -33,9 +33,8 @@ import java.util.List;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
 /**
- * Go to quoted message, on a Telegram message that replies to another. The reply quote is read with
- * the message and isn't focused on its own, so this action clicks it, which shows the quoted
- * message, and then focuses the quoted message.
+ * Go to quoted message, on a Telegram message that replies to another. This action clicks the reply
+ * quote, which shows the quoted message, and then focuses the quoted message.
  *
  * <p>Some Telegram forks ignore the accessibility click on the quote. When the chat hasn't moved a
  * moment after the click, the quote is tapped as a finger would, through the pass-through region.

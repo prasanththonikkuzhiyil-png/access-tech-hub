@@ -371,11 +371,10 @@ The **Navigation** screen in Access Tech Screen Reader settings has these settin
 - **Switch to table navigation in tables**: **Rows and columns** is selected when focus enters a table. Off by default. See [](#reading-tables).
 - **Smart browse mode** and **Remember browse mode in each app**: See [](#web).
 - **Slider step** and **Skip steps that don't change the value**, under **Sliders**: See [](#reading-sliders).
-- **Read Telegram reply quotes with the message**, under **Apps**: See [](#reading-telegram).
 
 #### Telegram {#reading-telegram}
 
 In Telegram and apps built from it, such as Nekogram:
 
-- With **Navigation** > **Read Telegram reply quotes with the message** on, which is the default, Access Tech Screen Reader reads the quote of the message that a message replies to with the message, after the time, as "replying to" the sender and the text. The quote isn't focused on its own; **Go to quoted message**, in the actions of the message, shows the quoted message. Turn the setting off to have the quote as an item of its own; **Go to quoted message** isn't offered then.
-- The Share button beside each message in a channel isn't focused when you swipe or touch the screen. It is in the actions of the message, under the name Telegram gives it, such as **Share**.
+- A reply quote is an item of its own: swiping to it reads the sender and the text it quotes. **Go to quoted message**, in the actions of the message, shows the quoted message.
+- The Share button beside a message is an item of its own too, read under the name Telegram gives it, such as **Share**.

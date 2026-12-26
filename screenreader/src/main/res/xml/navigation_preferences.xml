@@ -75,12 +75,4 @@
         android:key="@string/pref_slider_skip_unchanged_key"
         android:title="@string/title_pref_slider_skip_unchanged" />
   </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
-  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
-      android:key="pref_navigation_apps_category"
-      android:title="@string/title_pref_category_apps">
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
-        android:defaultValue="@bool/pref_telegram_reply_quotes_default"
-        android:key="@string/pref_telegram_reply_quotes_key"
-        android:title="@string/title_pref_telegram_reply_quotes" />
-  </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
 </PreferenceScreen>

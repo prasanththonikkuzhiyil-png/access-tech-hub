@@ -1339,7 +1339,6 @@
     <string name="summary_pref_announce_ringer_mode">Say when the ringer is set to vibrate or silent</string>
     <string name="title_pref_category_feedback">Feedback</string>
     <string name="title_pref_category_typing_and_braille">Typing and braille</string>
-    <string name="title_pref_category_apps">Apps</string>
     <string name="title_pref_touch_activation">Touch and activation</string>
     <string name="title_pref_navigation">Navigation</string>
     <string name="title_pref_category_more">More</string>
@@ -1747,7 +1746,6 @@
     <string name="dictation_whisper_use">Use</string>
     <string name="title_pref_dictation_ai_service">AI service for dictation</string>
     <string name="title_pref_browse_mode_per_app">Remember browse mode in each app</string>
-    <string name="title_pref_telegram_reply_quotes">Read Telegram reply quotes with the message</string>
     <string name="title_pref_export_settings">Export settings</string>
     <string name="title_pref_import_settings">Import settings</string>
     <string name="settings_export_done">Settings exported. API keys are not included</string>

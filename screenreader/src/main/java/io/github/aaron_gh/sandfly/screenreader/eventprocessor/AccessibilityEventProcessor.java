@@ -58,8 +58,6 @@ import io.github.aaron_gh.sandfly.utils.Performance.EventId;
 import io.github.aaron_gh.sandfly.utils.Performance.EventIdAnd;
 import io.github.aaron_gh.sandfly.utils.Role;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
-import io.github.aaron_gh.sandfly.utils.TelegramReplyQuote;
-import io.github.aaron_gh.sandfly.utils.TelegramShareButton;
 import io.github.aaron_gh.sandfly.utils.WeakReferenceHandler;
 import io.github.aaron_gh.sandfly.utils.monitor.DisplayMonitor;
 import io.github.aaron_gh.sandfly.utils.monitor.DisplayMonitor.DisplayStateChangedListener;
@@ -465,24 +463,6 @@ public class AccessibilityEventProcessor implements DisplayStateChangedListener 
     // Do not drop TYPE_SPEECH_STATE_CHANGE event to avoid SpeechStateMonitor has any missing.
     if (event.getEventType() == AccessibilityEvent.TYPE_SPEECH_STATE_CHANGE) {
       return false;
-    }
-
-    // Telegram sends a focus event of its own for the part of a message under the finger, without
-    // moving focus. A reply quote is read with its message, and its share button is in the
-    // message's actions, so the message keeps focus.
-    if (event.getEventType() == AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED
-        && TelegramReplyQuote.isTelegram(event.getPackageName())) {
-      AccessibilityNodeInfoCompat source = AccessibilityEventUtils.sourceCompat(event);
-      if (source != null && TelegramReplyQuote.isReplyQuote(source)) {
-        LogUtils.v(TAG, "Drop focus event of a Telegram reply quote");
-        restorePronouncedSource();
-        return true;
-      }
-      if (source != null && TelegramShareButton.isShareButton(source)) {
-        LogUtils.v(TAG, "Drop focus event of a Telegram share button");
-        restorePronouncedSource();
-        return true;
-      }
     }
 
     // If touch exploration is enabled, drop automatically generated events

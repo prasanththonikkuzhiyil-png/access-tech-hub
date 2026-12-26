@@ -44,7 +44,6 @@ import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils;
 import io.github.aaron_gh.sandfly.utils.BuildVersionUtils;
 import io.github.aaron_gh.sandfly.utils.Filter;
 import io.github.aaron_gh.sandfly.utils.LocaleUtils;
-import io.github.aaron_gh.sandfly.utils.LynxCards;
 import io.github.aaron_gh.sandfly.utils.PackageManagerUtils;
 import io.github.aaron_gh.sandfly.utils.Role;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
@@ -144,10 +143,6 @@ public class AccessibilityNodeFeedbackUtils {
     CharSequence pictureInPictureLabel = PictureInPictureItem.label(context, node);
     if (pictureInPictureLabel != null) {
       return pictureInPictureLabel;
-    }
-    CharSequence lynxCardLabel = LynxCards.label(node);
-    if (lynxCardLabel != null) {
-      return lynxCardLabel;
     }
     CharSequence contentAndSupplementalDescription =
         getNodeContentAndSupplementalDescription(node, context, globalVariables);

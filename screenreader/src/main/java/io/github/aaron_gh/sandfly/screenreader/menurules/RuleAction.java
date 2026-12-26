@@ -40,7 +40,6 @@ public class RuleAction extends NodeMenuRule {
   private final TypoSuggestionMenu typoSuggestionMenu;
   private final LinkMenu linkMenu;
   private final QuotedMessageMenu quotedMessageMenu;
-  private final TelegramShareMenu telegramShareMenu;
   private final SheetsEditMenu sheetsEditMenu = new SheetsEditMenu();
   private final SliderValueMenu sliderValueMenu;
   // The menus in the order that getMenuItemsForNode lists their items.
@@ -60,7 +59,6 @@ public class RuleAction extends NodeMenuRule {
     typoSuggestionMenu = new TypoSuggestionMenu(pipeline, actorState, accessibilityFocusMonitor);
     linkMenu = new LinkMenu(analytics);
     quotedMessageMenu = new QuotedMessageMenu(pipeline);
-    telegramShareMenu = new TelegramShareMenu(pipeline);
     sliderValueMenu = new SliderValueMenu(pipeline);
     menusInOrder =
         new NodeMenu[] {
@@ -69,7 +67,6 @@ public class RuleAction extends NodeMenuRule {
           editingAndSelectingMenu,
           linkMenu,
           quotedMessageMenu,
-          telegramShareMenu,
           sheetsEditMenu,
           sliderValueMenu
         };
@@ -82,7 +79,6 @@ public class RuleAction extends NodeMenuRule {
         || typoSuggestionMenu.accept(context, node)
         || linkMenu.accept(context, node)
         || quotedMessageMenu.accept(context, node)
-        || telegramShareMenu.accept(context, node)
         || sheetsEditMenu.accept(context, node)
         || sliderValueMenu.accept(context, node);
   }

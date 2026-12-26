@@ -379,7 +379,6 @@ import io.github.aaron_gh.sandfly.utils.FormFactorUtils;
 import io.github.aaron_gh.sandfly.utils.KeepScreenOn;
 import io.github.aaron_gh.sandfly.utils.KeyboardUtils;
 import io.github.aaron_gh.sandfly.utils.Logger;
-import io.github.aaron_gh.sandfly.utils.LynxCards;
 import io.github.aaron_gh.sandfly.utils.PackageManagerUtils;
 import io.github.aaron_gh.sandfly.utils.Performance;
 import io.github.aaron_gh.sandfly.utils.Performance.EventId;
@@ -389,7 +388,6 @@ import io.github.aaron_gh.sandfly.utils.ServiceKeyEventListener;
 import io.github.aaron_gh.sandfly.utils.ServiceStateListener;
 import io.github.aaron_gh.sandfly.utils.SettingsUtils;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
-import io.github.aaron_gh.sandfly.utils.TelegramReplyQuote;
 import io.github.aaron_gh.sandfly.utils.SpannableUtils;
 import io.github.aaron_gh.sandfly.utils.SpellChecker;
 import io.github.aaron_gh.sandfly.utils.Statistics;
@@ -1721,9 +1719,6 @@ public class SandFlyService extends AccessibilityServiceCompat
       clearCache();
     }
     TraversalTreeCache.onAccessibilityEvent(event);
-    if ((event.getEventType() & TraversalTreeCache.IGNORED_EVENT_TYPES) == 0) {
-      LynxCards.clear();
-    }
     WindowNodePrefetcher.onAccessibilityEvent(event);
     if (selectorController != null) {
       selectorController.onAccessibilityEvent(event);
@@ -5105,7 +5100,6 @@ public class SandFlyService extends AccessibilityServiceCompat
     // stale, when Backtalk is turned on again.
     TraversalTreeCache.shutdown();
     TraversalTreeCache.clear("shutdown");
-    LynxCards.clear();
     SpellChecker.shutdown();
     if (selectorController != null) {
       selectorController.shutdown();
@@ -5763,9 +5757,6 @@ public class SandFlyService extends AccessibilityServiceCompat
     volumeKeysMoveCursor =
         getBooleanPref(
             R.string.pref_volume_keys_move_cursor_key, R.bool.pref_volume_keys_move_cursor_default);
-    TelegramReplyQuote.setReadWithMessage(
-        getBooleanPref(
-            R.string.pref_telegram_reply_quotes_key, R.bool.pref_telegram_reply_quotes_default));
     if (volumeKeyCommands != null) {
       volumeKeyCommands.setScreenOffAllowed(isServiceActive() && !PauseController.isPaused());
       volumeKeyCommands.reload(prefs);

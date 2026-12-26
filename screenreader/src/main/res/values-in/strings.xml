@@ -1353,7 +1353,6 @@
     <string name="summary_pref_announce_ringer_mode">Ucapkan saat pendering disetel ke getar atau senyap</string>
     <string name="title_pref_category_feedback">Respons</string>
     <string name="title_pref_category_typing_and_braille">Pengetikan dan braille</string>
-    <string name="title_pref_category_apps">Aplikasi</string>
     <string name="title_pref_touch_activation">Sentuhan dan aktivasi</string>
     <string name="title_pref_navigation">Navigasi</string>
     <string name="title_pref_category_more">Lainnya</string>
@@ -1747,7 +1746,6 @@
     <string name="dictation_whisper_use">Gunakan</string>
     <string name="title_pref_dictation_ai_service">Layanan AI untuk dikte</string>
     <string name="title_pref_browse_mode_per_app">Ingat mode penjelajahan di setiap aplikasi</string>
-    <string name="title_pref_telegram_reply_quotes">Bacakan kutipan balasan Telegram bersama pesannya</string>
     <string name="title_pref_export_settings">Ekspor setelan</string>
     <string name="title_pref_import_settings">Impor setelan</string>
     <string name="settings_export_done">Setelan diekspor. Kunci API tidak disertakan</string>

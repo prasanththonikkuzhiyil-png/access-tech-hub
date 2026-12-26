@@ -195,5 +195,4 @@
     <string name="template_brightness_changed">Kecerahan <xliff:g id="percent">%1$d</xliff:g> persen.</string>
     <string name="brightness_needs_permission">Izinkan \"Ubah setelan sistem\" untuk mengubah kecerahan.</string>
     <string name="brightness_adaptive_on">Nonaktifkan kecerahan adaptif untuk mengubah kecerahan.</string>
-    <string name="telegram_replying_to">membalas <xliff:g id="name" example="Ronan">%1$s</xliff:g>: <xliff:g id="text" example="What other features do you like?">%2$s</xliff:g></string>
 </resources>
