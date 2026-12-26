@@ -42,9 +42,10 @@ constructor(context: Context, attrs: AttributeSet? = null) :
     setValue(getPersistedInt(fallback).toString())
   }
 
-  override fun persistString(value: String?) {
-    val level = value?.toIntOrNull() ?: return
+  override fun persistString(value: String?): Boolean {
+    val level = value?.toIntOrNull() ?: return false
     persistInt(level)
+    return true
   }
 
   override fun getSummary(): CharSequence? {

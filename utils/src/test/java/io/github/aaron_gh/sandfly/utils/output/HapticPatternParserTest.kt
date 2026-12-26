@@ -156,11 +156,12 @@ class HapticPatternParserTest {
   }
 
   @Test
-  fun strengthStopsAtTwice() {
+  fun strengthStopsAtTwiceAndTheStretchAtOneAndAHalf() {
     val parser = parser(canVaryStrength = true)
     parser.setStrength(5f)
     parser.parse(intArrayOf(0, 20, -9998, 10, 50))
-    assertArrayEquals(longArrayOf(20), timings)
+    // Twice the amplitude, and a pulse half again as long rather than twice as long.
+    assertArrayEquals(longArrayOf(15), timings)
     assertArrayEquals(intArrayOf(100), amplitudes)
   }
 }
