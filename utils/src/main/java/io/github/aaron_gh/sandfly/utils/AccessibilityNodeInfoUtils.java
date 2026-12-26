@@ -1685,11 +1685,38 @@ public class AccessibilityNodeInfoUtils {
    */
   public static AccessibilityNodeInfoCompat findFocusFromHover(
       @Nullable AccessibilityNodeInfoCompat touched) {
+    return findFocusFromHover(touched, /* speakingNodesCache= */ null);
+  }
+
+  /**
+   * As {@link #findFocusFromHover(AccessibilityNodeInfoCompat)}, keeping what it works out about
+   * each node in {@code speakingNodesCache}. A finger moving over a web page crosses many nodes,
+   * and each of their containers is checked for something to speak: the page answers every read of
+   * a node far slower than a native app does. One cache for a touch then saves reading the same
+   * container's children again for the next node the finger crosses. The answers are about the
+   * nodes as they were read, so a cache must not outlive the touch that filled it.
+   */
+  public static AccessibilityNodeInfoCompat findFocusFromHover(
+      @Nullable AccessibilityNodeInfoCompat touched,
+      @Nullable Map<AccessibilityNodeInfoCompat, Boolean> speakingNodesCache) {
     if (touched != null && isInReplacedWindow(touched)) {
       return null;
     }
     return AccessibilityNodeInfoUtils.getSelfOrMatchingAncestor(
-        touched, FILTER_SHOULD_FOCUS_EXCEPT_WEB_VIEW);
+        touched, shouldFocusExceptWebView(speakingNodesCache));
+  }
+
+  /** {@link #FILTER_SHOULD_FOCUS_EXCEPT_WEB_VIEW}, keeping its answers in a cache. */
+  private static Filter<AccessibilityNodeInfoCompat> shouldFocusExceptWebView(
+      @Nullable Map<AccessibilityNodeInfoCompat, Boolean> speakingNodesCache) {
+    return new Filter<AccessibilityNodeInfoCompat>() {
+      @Override
+      public boolean accept(AccessibilityNodeInfoCompat node) {
+        return node != null
+            && shouldFocusNode(node, speakingNodesCache, /* checkChildren= */ true)
+            && Role.getRole(node) != Role.ROLE_WEB_VIEW;
+      }
+    };
   }
 
   /**
@@ -1770,15 +1797,28 @@ public class AccessibilityNodeInfoUtils {
    * @param visitedNodes the set of nodes that have already been visited.
    * @return {@code true} if the node has children that are speaking
    */
+  /**
+   * Most children of a web container that are read to see whether it has something to speak. A
+   * page answers each read of a node far slower than a native app, and a container in a page can
+   * have a hundred children, so past this many the container is taken to speak: one with this many
+   * children nearly always has something to say, and the item it holds is reached all the same.
+   */
+  private static final int MAX_WEB_CHILD_READS = 32;
+
   private static boolean hasNonActionableSpeakingChildren(
       @NonNull AccessibilityNodeInfoCompat node,
       @Nullable Map<AccessibilityNodeInfoCompat, Boolean> speakingNodesCache,
       @NonNull Set<AccessibilityNodeInfoCompat> visitedNodes) {
     final int childCount = node.getChildCount();
+    final boolean webNode = WebInterfaceUtils.supportsWebActions(node);
 
     AccessibilityNodeInfoCompat child;
 
     for (int i = 0; i < childCount; i++) {
+      if (webNode && i >= MAX_WEB_CHILD_READS) {
+        LogUtils.v(TAG, "Speaking, a web container read to its child limit");
+        return true;
+      }
       beforeChildRead();
       child = node.getChild(i);
 

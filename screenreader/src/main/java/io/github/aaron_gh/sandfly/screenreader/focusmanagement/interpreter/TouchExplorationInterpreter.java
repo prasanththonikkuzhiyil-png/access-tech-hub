@@ -38,7 +38,9 @@ import io.github.aaron_gh.sandfly.utils.WeakReferenceHandler;
 import io.github.aaron_gh.sandfly.utils.monitor.InputModeTracker;
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 /**
  * Interprets {@link AccessibilityEvent} for touch exploration actions.
@@ -78,6 +80,22 @@ public class TouchExplorationInterpreter implements AccessibilityEventListener {
   private final PostDelayHandler postDelayHandler;
 
   private AccessibilityNodeInfoCompat lastTouchedNode;
+
+  /**
+   * What checking each node the finger crosses for something to speak found, for this touch. A
+   * finger crossing a web page passes many nodes of the same containers, and the page answers
+   * every read of a node far slower than a native app. Emptied when the touch ends, because a
+   * page can change while the finger rests.
+   */
+  private final Map<AccessibilityNodeInfoCompat, Boolean> hoverSpeakingCache = new HashMap<>();
+
+  /** Most nodes whose answers are kept for one touch, after which they are forgotten. */
+  private static final int MAX_HOVER_CACHE = 256;
+
+  private static final int NO_WINDOW_ID = -1;
+
+  /** The window whose nodes the answers in {@link #hoverSpeakingCache} are about, or -1. */
+  private int hoverSpeakingCacheWindowId = NO_WINDOW_ID;
 
   /**
    * The node of the hover whose empty touch action is pending: a hover that found nothing to focus.
@@ -278,8 +296,13 @@ public class TouchExplorationInterpreter implements AccessibilityEventListener {
 
     setLastTouchedNode(touchedNode);
 
+    if (touchedNode.getWindowId() != hoverSpeakingCacheWindowId) {
+      // Answers about another window's nodes say nothing about this one's.
+      hoverSpeakingCache.clear();
+      hoverSpeakingCacheWindowId = touchedNode.getWindowId();
+    }
     AccessibilityNodeInfoCompat focusableNode =
-        AccessibilityNodeInfoUtils.findFocusFromHover(touchedNode);
+        AccessibilityNodeInfoUtils.findFocusFromHover(touchedNode, hoverSpeakingCache);
     if (focusableNode != null && HoverlessWindows.touchesEmptyPartOf(focusableNode)) {
       // A touch on an empty part of a container as large as the window, which would read text from
       // elsewhere in it, such as a status, touches nothing.
@@ -367,6 +390,11 @@ public class TouchExplorationInterpreter implements AccessibilityEventListener {
   /** Saves the last touched node. */
   private void setLastTouchedNode(@Nullable AccessibilityNodeInfoCompat touchedNode) {
     lastTouchedNode = touchedNode;
+    if (touchedNode == null || hoverSpeakingCache.size() >= MAX_HOVER_CACHE) {
+      // The touch ended, or a long drag has filled the cache: the page may have changed since.
+      hoverSpeakingCache.clear();
+      hoverSpeakingCacheWindowId = NO_WINDOW_ID;
+    }
   }
 
   /**

@@ -16,6 +16,7 @@
 
 package io.github.aaron_gh.sandfly.screenreader.focusmanagement
 
+import android.os.SystemClock
 import androidx.annotation.VisibleForTesting
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils
@@ -38,11 +39,32 @@ import io.github.aaron_gh.sandfly.utils.WebInterfaceUtils
  */
 object WebTreeOrder {
 
-  /** Most nodes that one search reads from the app. The search runs on the main thread. */
-  @VisibleForTesting const val MAX_NODES_READ = 100
+  /**
+   * Most nodes that one search reads from the app. The search runs on the main thread, and each
+   * read is a request to the app, which a page answers from its own node tree: far slower than the
+   * same read in a native app. Past this many the search asks the page instead, as it does when it
+   * is in doubt, so a heavy page costs one request per item instead of a walk of the page.
+   */
+  @VisibleForTesting const val MAX_NODES_READ = 24
+
+  /**
+   * Most nodes that the search for the last item of a page reads. It runs only when going back
+   * into a page from the item after it, so it may read more than a move between two items.
+   */
+  @VisibleForTesting const val MAX_NODES_READ_LAST = 60
+
+  /** Most nodes that one search reads again to see the children of a node it found empty. */
+  private const val MAX_REFRESHES = 4
 
   /** Most remembered child positions, after which they are forgotten. */
   private const val MAX_POSITIONS = 1000
+
+  /**
+   * How long the item found from a pivot is kept, in milliseconds, for the same pivot and
+   * direction. A swipe back and forth asks for it again, and a page changes its nodes often, so it
+   * is not kept for long.
+   */
+  private const val RESULT_KEEP_MS = 1_500L
 
   /** Chromium roles of text and of a line of text, the inline text box. */
   private const val STATIC_TEXT_ROLE = "staticText"
@@ -113,6 +135,19 @@ object WebTreeOrder {
   private val positions = HashMap<Any, Int>()
 
   /**
+   * The item found last, the tree it was found in, and the pivot and direction it was found from.
+   */
+  private class Found<N : Any>(
+    val tree: Tree<N>,
+    val pivot: N,
+    val forward: Boolean,
+    val item: N,
+    val time: Long,
+  )
+
+  private var lastFound: Found<*>? = null
+
+  /**
    * The next item after [pivot] in web content, going [forward] or back, or `null` when the page
    * should be asked: no item in the page in that direction, an item in doubt, or too many nodes to
    * read.
@@ -126,8 +161,35 @@ object WebTreeOrder {
 
   @VisibleForTesting
   @JvmStatic
-  fun <N : Any> find(tree: Tree<N>, pivot: N, forward: Boolean): N? =
-    Search(tree, forward).run(pivot)
+  fun <N : Any> find(tree: Tree<N>, pivot: N, forward: Boolean): N? {
+    val kept = keptFor(tree, pivot, forward)
+    if (kept != null) {
+      return kept
+    }
+    val item = Search(tree, forward).run(pivot)
+    if (item != null) {
+      lastFound = Found(tree, pivot, forward, item, SystemClock.uptimeMillis())
+    }
+    return item
+  }
+
+  /**
+   * The item found from [pivot] in this [forward] direction in [tree] a moment ago, or null. The
+   * item is read from the app as the pivot is, so a page that has changed since may have moved it:
+   * the caller's focus action then fails and the page is asked, as it is when no item is found.
+   */
+  private fun <N : Any> keptFor(tree: Tree<N>, pivot: N, forward: Boolean): N? {
+    val found = lastFound ?: return null
+    if (SystemClock.uptimeMillis() - found.time > RESULT_KEEP_MS) {
+      lastFound = null
+      return null
+    }
+    if (found.forward != forward || found.tree !== tree || found.pivot != pivot) {
+      return null
+    }
+    @Suppress("UNCHECKED_CAST")
+    return found.item as N
+  }
 
   /**
    * The last item of the web content of [page], a WebView, for going back into it from the item
@@ -145,12 +207,17 @@ object WebTreeOrder {
   @VisibleForTesting
   @JvmStatic
   fun <N : Any> findLast(tree: Tree<N>, page: N): N? =
-    if (tree.isFrame(page)) Search(tree, forward = false, lastItem = true).last(page) else null
+    if (tree.isFrame(page)) {
+      Search(tree, forward = false, lastItem = true, reads = MAX_NODES_READ_LAST).last(page)
+    } else {
+      null
+    }
 
   @VisibleForTesting
   @JvmStatic
   fun forgetPositions() {
     positions.clear()
+    lastFound = null
   }
 
   private class Search<N : Any>(
@@ -158,8 +225,10 @@ object WebTreeOrder {
     private val forward: Boolean,
     /** Whether the last item of a page is sought, where a node in doubt counts as a control. */
     private val lastItem: Boolean = false,
+    /** Most nodes this search reads, past which it is in doubt and the page is asked. */
+    private val reads: Int = MAX_NODES_READ,
   ) {
-    private var readsLeft = MAX_NODES_READ
+    private var readsLeft = reads
     private var found: N? = null
     private var unsure = false
 
@@ -369,8 +438,10 @@ object WebTreeOrder {
         node.childCount == 0 &&
           !hasText(node.text) &&
           !hasText(node.contentDescription) &&
+          refreshesLeft > 0 &&
           refreshed.add(node)
       ) {
+        refreshesLeft--
         node.refresh()
       }
       return node.childCount
@@ -379,9 +450,13 @@ object WebTreeOrder {
     /** The nodes read again from the app in this search, each at most once. */
     private val refreshed = HashSet<AccessibilityNodeInfoCompat>()
 
+    /** How many nodes this search may still read again. */
+    private var refreshesLeft = MAX_REFRESHES
+
     fun startSearch(pivot: AccessibilityNodeInfoCompat) {
       refreshed.clear()
       refreshed.add(pivot)
+      refreshesLeft = MAX_REFRESHES
     }
 
     private fun isText(node: AccessibilityNodeInfoCompat): Boolean {
