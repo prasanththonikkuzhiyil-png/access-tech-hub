@@ -70,6 +70,16 @@ public class AccessibilityFocusHint {
    * </ul>
    */
   public CharSequence getHint(AccessibilityNodeInfoCompat node) {
+    return getHint(node, /* requireFocus= */ true);
+  }
+
+  /**
+   * Returns the hint for {@code node}. With {@code requireFocus} false the hint is assembled for the
+   * item it is given even when that item does not hold accessibility focus, which is what the
+   * content blacklist asks for: it describes the item the command was run on, and the menu that ran
+   * it has taken the focus by then. The speech path keeps asking for the focused form.
+   */
+  public CharSequence getHint(AccessibilityNodeInfoCompat node, boolean requireFocus) {
     StringBuilder logString = new StringBuilder();
     List<CharSequence> joinList = new ArrayList<>();
     boolean enableUsageHint = globalVariables.getUsageHintEnabled();
@@ -79,7 +89,7 @@ public class AccessibilityFocusHint {
         .append(String.format("enableUsageHint=%s", enableUsageHint))
         .append(String.format(", isEnabled=%s", isEnabled))
         .append(String.format(", isAccessibilityFocused=%s", isAccessibilityFocused));
-    if (enableUsageHint && isEnabled && isAccessibilityFocused) {
+    if (enableUsageHint && isEnabled && (!requireFocus || isAccessibilityFocused)) {
       CharSequence scriptHint = Scripts.ruleHint(node);
       if (scriptHint != null) {
         // A script's hint is what the item is read with, so an entry for the hint as it is read

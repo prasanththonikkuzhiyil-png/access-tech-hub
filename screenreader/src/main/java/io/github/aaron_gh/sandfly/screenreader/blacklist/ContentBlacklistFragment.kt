@@ -172,13 +172,18 @@ class ContentBlacklistFragment : NotificationCodeFragment(R.string.title_pref_co
     val row = AccessibilitySuitePreference(requireContext())
     row.title = entry.announcement
     row.summary =
-      getString(
-        when {
-          entry.isActions -> R.string.content_blacklist_kind_actions
-          entry.isHint -> R.string.content_blacklist_kind_hint
-          else -> R.string.content_blacklist_kind_item
-        }
-      ) + " " + getString(modeLabel(entry.mode))
+      if (entry.isWords) {
+        // A word entry names the words it drops and has no match mode to speak of.
+        getString(R.string.content_blacklist_kind_words, entry.match)
+      } else {
+        getString(
+          when {
+            entry.isActions -> R.string.content_blacklist_kind_actions
+            entry.isHint -> R.string.content_blacklist_kind_hint
+            else -> R.string.content_blacklist_kind_item
+          }
+        ) + " " + getString(modeLabel(entry.mode))
+      }
     row.key = "entry_${app}_${entry.kind}_${entry.match.hashCode()}_${entry.mode}"
     row.isIconSpaceReserved = false
     row.setOnPreferenceClickListener {
