@@ -148,6 +148,7 @@ import io.github.aaron_gh.sandfly.screenreader.preference.PreferencesActivityUti
 import io.github.aaron_gh.sandfly.screenreader.report.ReportNotes;
 import io.github.aaron_gh.sandfly.screenreader.scripting.Scripts;
 import io.github.aaron_gh.sandfly.screenreader.tutorial.TutorialHooks;
+import io.github.aaron_gh.sandfly.screenreader.gesture.VoiceNoteHold;
 import io.github.aaron_gh.sandfly.utils.input.ScrollEventInterpreter;
 import io.github.aaron_gh.sandfly.utils.AccessibilityEventUtils;
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils;
@@ -2152,9 +2153,16 @@ public class TouchInteractionMonitor
       // framework or by service. The Double-tap-and-hold gesture may involve not only the long
       // click but also the dragging gesture.
       // TalkBack cannot handle it till now and pass back to controller for the gesture integrity.
-      ReportNotes.activation.add("Double-tap and hold: Android's long press and drag at the focus");
-      longPressDelegated = true;
-      controller.performLongClickAndStartDrag();
+      // An item that records while it is held, such as a chat app's voice message button, is pressed
+      // for as long as the finger is down, and the app sends it when the press lifts with the finger.
+      // Everything else stays Android's long press and drag at the focus.
+      if (VoiceNoteHold.pressAndHold(service, focusedNode, () -> !fingerDown)) {
+        ReportNotes.activation.add("Double-tap and hold: held the item that records");
+      } else {
+        ReportNotes.activation.add("Double-tap and hold: Android's long press and drag at the focus");
+        longPressDelegated = true;
+        controller.performLongClickAndStartDrag();
+      }
     } else if (gestureId == GESTURE_FAKED_SPLIT_TYPING) {
       dispatchGestureToMainThread(
           new AccessibilityGestureEvent(

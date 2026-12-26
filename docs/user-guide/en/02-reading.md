@@ -55,6 +55,8 @@ With **Navigation** > **Wrap around** on, which is the default, a swipe past the
 - To activate the focused item, double-tap anywhere on the screen. This is the **Activate** command.
 - To touch and hold the focused item, as a long press does, double-tap and hold. This is the **Touch and hold** command.
 
+On an item that records while it is held, such as a chat app's voice message button, double-tap and hold presses the item for as long as your finger is down, and the app sends what was recorded when you lift it. This works on Android 13 and later, where the gesture is known before your finger lifts; before that, the gesture touches and holds the item as above. A plain double-tap on such an item does what the app does with a single tap.
+
 When the **Actions** reading control is selected, a double-tap performs the action chosen in it. See [](#reading-controls).
 
 With **Typing** > **Double-tap moves cursor to start or end** on, a double-tap on the text field that you are typing in moves the cursor to the start or end of the text. See [](#typing-double-tap-cursor).
