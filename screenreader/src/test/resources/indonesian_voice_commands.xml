@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="title_pref_voice_commands">Perintah suara</string>
+    <string name="title_pref_voice_commands_ai">Gunakan AI untuk memahami perintah suara</string>
+    <string name="voice_commands_custom">Perintah suara kustom</string>
+    <string name="voice_command_add">Tambahkan perintah suara</string>
+    <string name="voice_command_phrase">Frasa</string>
+    <string name="voice_command_change_phrase">Ubah frasa</string>
+    <string name="voice_command_change_command">Ubah perintah</string>
+    <string name="voice_command_delete_confirm">Hapus <xliff:g id="phrase" example="Good morning">%1$s</xliff:g>?</string>
+    <string name="voice_command_phrase_exists"><xliff:g id="phrase" example="Good morning">%1$s</xliff:g> sudah menjadi perintah suara</string>
+    <string name="voice_commands_not_understood">Tidak dipahami: <xliff:g id="text" example="open the door">%1$s</xliff:g></string>
+    <string name="voice_commands_not_available">Tidak tersedia: <xliff:g id="name" example="Morning macro">%1$s</xliff:g></string>
+    <string name="voice_commands_not_found">Tidak ditemukan: <xliff:g id="label" example="Settings">%1$s</xliff:g></string>
+    <string name="voice_commands_no_app">Tidak ada aplikasi bernama <xliff:g id="name" example="Signal">%1$s</xliff:g></string>
+    <string name="voice_commands_no_app_for_action">Tidak ada aplikasi untuk tindakan ini</string>
+    <string name="voice_commands_calling">Menelepon <xliff:g id="name" example="Sam">%1$s</xliff:g></string>
+    <string name="voice_commands_call_permission">Izinkan panggilan telepon, lalu ucapkan perintah lagi.</string>
+    <string name="voice_commands_contacts_permission">Izinkan akses ke kontak, lalu ucapkan perintah lagi.</string>
+    <string name="voice_commands_no_contact">Tidak ada kontak bernama <xliff:g id="name" example="Sam">%1$s</xliff:g></string>
+    <string name="voice_commands_contacts_several">Ada lebih dari satu kontak bernama <xliff:g id="name" example="Sam">%1$s</xliff:g>: <xliff:g id="names" example="Sam Jones, Sam Smith">%2$s</xliff:g></string>
+    <string name="voice_commands_message_text">Pesan untuk <xliff:g id="name" example="Sam">%1$s</xliff:g></string>
+    <string name="voice_commands_message_confirm">Kirim ke <xliff:g id="name" example="Sam">%1$s</xliff:g>: <xliff:g id="text" example="I am on my way">%2$s</xliff:g>?</string>
+    <string name="voice_commands_message_confirm_result">Kirim ke <xliff:g id="name" example="Sam">%1$s</xliff:g>?</string>
+    <string name="voice_commands_message_not_sent">Pesan tidak dikirim</string>
+    <string name="voice_commands_send_pressed">Kirim ditekan</string>
+    <string name="voice_commands_send_button">Kirim</string>
+    <string name="voice_commands_no_description">Deskripsi tidak diterima</string>
+    <string name="voice_commands_copied">Disalin</string>
+    <string-array name="voice_commands_chain_words">
+        <item>lalu</item>
+        <item>setelah itu</item>
+        <item>kemudian</item>
+        <item>sesudah itu</item>
+    </string-array>
+    <string-array name="voice_commands_and_words">
+        <item>dan</item>
+    </string-array>
+    <string-array name="voice_commands_fillers_start">
+        <item>tolong</item>
+        <item>bisakah kamu</item>
+        <item>bisakah Anda</item>
+        <item>maukah kamu</item>
+        <item>maukah Anda</item>
+        <item>saya ingin</item>
+        <item>saya mau</item>
+        <item>sekarang</item>
+    </string-array>
+    <string-array name="voice_commands_fillers_end">
+        <item>tolong</item>
+        <item>untuk saya</item>
+        <item>sekarang</item>
+    </string-array>
+    <string-array name="voice_commands_cancel_words">
+        <item>berhenti</item>
+        <item>stop</item>
+        <item>batal</item>
+        <item>batalkan</item>
+        <item>lupakan</item>
+        <item>sudahlah</item>
+        <item>diam</item>
+    </string-array>
+    <string-array name="voice_commands_yes">
+        <item>ya</item>
+        <item>iya</item>
+        <item>yap</item>
+        <item>kirim</item>
+        <item>kirim saja</item>
+        <item>oke</item>
+        <item>ok</item>
+        <item>baik</item>
+        <item>tentu</item>
+        <item>lakukan</item>
+    </string-array>
+    <string-array name="voice_commands_sms_names">
+        <item>SMS</item>
+        <item>pesan teks</item>
+        <item>teks</item>
+        <item>pesan</item>
+    </string-array>
+    <string-array name="voice_commands_send_image_description">
+        <item>kirim deskripsi gambar ke {who}</item>
+        <item>kirim deskripsi [dari] [gambar|foto] ini ke {who}</item>
+        <item>kirim deskripsi foto ke {who}</item>
+        <item>kirimkan deskripsi gambar ke {who}</item>
+    </string-array>
+    <string-array name="voice_commands_send_screen_description">
+        <item>kirim deskripsi layar ke {who}</item>
+        <item>kirim deskripsi [dari] layar ke {who}</item>
+        <item>kirimkan deskripsi layar ke {who}</item>
+    </string-array>
+    <string-array name="voice_commands_send_previous">
+        <item>kirim ke {who} lewat {app}</item>
+        <item>kirim ke {who} di {app}</item>
+        <item>kirim ke {who}</item>
+        <item>kirim itu ke {who}</item>
+        <item>kirim deskripsinya ke {who}</item>
+        <item>bagikan ke {who}</item>
+    </string-array>
+    <string-array name="voice_commands_message">
+        <item>kirim pesan ke {who} lewat {app} yang berbunyi {text}</item>
+        <item>kirim pesan ke {who} di {app} yang berbunyi {text}</item>
+        <item>kirim pesan ke {who} yang berbunyi {text}</item>
+        <item>kirim pesan ke {who} bahwa {text}</item>
+        <item>kirim pesan ke {whoandtext}</item>
+        <item>kirim pesan {app} ke {who} yang berbunyi {text}</item>
+        <item>kirim pesan {app} ke {who}</item>
+        <item>kirim {who} pesan yang berbunyi {text}</item>
+        <item>kirim pesan ke {who} lewat {app}: {text}</item>
+        <item>kirim pesan ke {who}: {text}</item>
+        <item>pesan {who} lewat {app} {text}</item>
+        <item>pesan {who} {text}</item>
+        <item>SMS {who} {text}</item>
+        <item>beri tahu {who} lewat {app} {text}</item>
+        <item>pesan {whoandtext}</item>
+        <item>kirim SMS ke {whoandtext}</item>
+    </string-array>
+    <string-array name="voice_commands_call">
+        <item>telepon {who}</item>
+        <item>hubungi {who}</item>
+        <item>panggil {who}</item>
+        <item>telepon ke {who}</item>
+        <item>lakukan panggilan ke {who}</item>
+    </string-array>
+    <string-array name="voice_commands_describe_screen">
+        <item>jelaskan layar</item>
+        <item>deskripsikan layar</item>
+        <item>jelaskan apa yang ada di layar</item>
+        <item>apa yang ada di layar</item>
+        <item>apa isi layar</item>
+    </string-array>
+    <string-array name="voice_commands_describe_image">
+        <item>jelaskan [gambar|foto] [ini]</item>
+        <item>deskripsikan [gambar|foto] [ini]</item>
+        <item>apa yang ada di [gambar|foto] [ini]</item>
+        <item>apa isi [gambar|foto] [ini]</item>
+    </string-array>
+    <string-array name="voice_commands_copy_result">
+        <item>salin itu</item>
+        <item>salin</item>
+        <item>salin deskripsinya</item>
+        <item>salin yang baru kamu ucapkan</item>
+        <item>salin frasa terakhir yang diucapkan</item>
+        <item>salin frasa terakhir</item>
+        <item>salin ucapan terakhir</item>
+    </string-array>
+    <string-array name="voice_commands_wait">
+        <item>tunggu {n} detik</item>
+        <item>tunggu sebentar</item>
+        <item>tunggu</item>
+    </string-array>
+    <string-array name="voice_commands_type_text">
+        <item>ketik {text}</item>
+        <item>tulis {text}</item>
+        <item>masukkan {text}</item>
+    </string-array>
+    <string-array name="voice_commands_run">
+        <item>jalankan makro {command}</item>
+        <item>jalankan {command}</item>
+        <item>lakukan {command}</item>
+    </string-array>
+    <string-array name="voice_commands_open">
+        <item>buka {app}</item>
+        <item>jalankan {app}</item>
+        <item>mulai {app}</item>
+        <item>beralih ke {app}</item>
+    </string-array>
+    <string-array name="voice_commands_tap">
+        <item>ketuk dua kali [pada] {label}</item>
+        <item>ketuk [pada] {label}</item>
+        <item>klik [pada] {label}</item>
+        <item>tekan {label}</item>
+        <item>aktifkan {label}</item>
+        <item>pilih {label}</item>
+    </string-array>
+    <string name="shortcut_voice_editing">Mulai pengeditan suara</string>
+    <string name="voice_editing_on">Pengeditan suara aktif</string>
+    <string name="voice_editing_off">Pengeditan suara nonaktif</string>
+    <string name="title_pref_voice_editing_time_limit">Batas waktu pengeditan suara</string>
+    <plurals name="voice_editing_minutes">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> menit</item>
+        <item quantity="other"><xliff:g id="count" example="10">%d</xliff:g> menit</item>
+    </plurals>
+    <string-array name="voice_editing_stop_words">
+        <item>berhenti mengedit</item>
+        <item>hentikan pengeditan suara</item>
+        <item>selesai mengedit</item>
+        <item>akhiri pengeditan suara</item>
+        <item>pengeditan suara nonaktif</item>
+    </string-array>
+    <string-array name="voice_commands_new_line">
+        <item>baris baru</item>
+        <item>paragraf baru</item>
+        <item>tekan enter</item>
+    </string-array>
+    <string name="voice_commands_text_password">Tidak tersedia di kolom sandi</string>
+    <string-array name="voice_commands_text_move">
+        <item>pindahkan [kursor] ke {target}</item>
+        <item>pindahkan [kursor] {target}</item>
+        <item>pindah ke {target}</item>
+        <item>ke {target}</item>
+        <item>{target}</item>
+    </string-array>
+    <string-array name="voice_commands_text_select">
+        <item>pilih {target}</item>
+        <item>sorot {target}</item>
+        <item>blok {target}</item>
+    </string-array>
+    <string-array name="voice_commands_text_copy">
+        <item>salin {target}</item>
+        <item>copy {target}</item>
+    </string-array>
+    <string-array name="voice_commands_text_cut">
+        <item>potong {target}</item>
+        <item>cut {target}</item>
+    </string-array>
+    <string-array name="voice_commands_text_delete">
+        <item>hapus {target}</item>
+        <item>buang {target}</item>
+    </string-array>
+    <string-array name="voice_commands_text_next">
+        <item>[ke] {units} berikutnya</item>
+        <item>[ke] {units} selanjutnya</item>
+        <item>{units} ke kanan</item>
+        <item>maju {units}</item>
+    </string-array>
+    <string-array name="voice_commands_text_previous">
+        <item>[ke] {units} sebelumnya</item>
+        <item>{units} terakhir</item>
+        <item>{units} ke kiri</item>
+        <item>mundur {units}</item>
+    </string-array>
+    <string-array name="voice_commands_text_start">
+        <item>[ke] awal {unit}</item>
+        <item>ke awal</item>
+    </string-array>
+    <string-array name="voice_commands_text_end">
+        <item>[ke] akhir {unit}</item>
+        <item>ke akhir</item>
+    </string-array>
+    <string-array name="voice_commands_text_characters">
+        <item>karakter</item>
+        <item>huruf</item>
+    </string-array>
+    <string-array name="voice_commands_text_words">
+        <item>kata</item>
+    </string-array>
+    <string-array name="voice_commands_text_sentences">
+        <item>kalimat</item>
+    </string-array>
+    <string-array name="voice_commands_text_lines">
+        <item>baris</item>
+    </string-array>
+    <string-array name="voice_commands_text_paragraphs">
+        <item>paragraf</item>
+    </string-array>
+    <string-array name="voice_commands_text_whole">
+        <item>teks</item>
+        <item>kolom</item>
+        <item>kolom teks</item>
+        <item>dokumen</item>
+    </string-array>
+    <string-array name="voice_commands_text_numbers">
+        <item>satu|se</item>
+        <item>dua</item>
+        <item>tiga</item>
+        <item>empat</item>
+        <item>lima</item>
+        <item>enam</item>
+        <item>tujuh</item>
+        <item>delapan</item>
+        <item>sembilan</item>
+        <item>sepuluh</item>
+        <item>sebelas</item>
+        <item>dua belas</item>
+        <item>tiga belas</item>
+        <item>empat belas</item>
+        <item>lima belas</item>
+        <item>enam belas</item>
+        <item>tujuh belas</item>
+        <item>delapan belas</item>
+        <item>sembilan belas</item>
+        <item>dua puluh</item>
+    </string-array>
+    <string name="voice_commands_help_user_guide">Semua frasa tercantum di Bantuan &amp; masukan, Panduan pengguna, Lampiran C: Perintah suara.</string>
+    <string name="voice_commands_help_text_field_title">Teks di kolom teks</string>
+    <string name="voice_commands_help_text_field_description">Pindahkan kursor, serta pilih, salin, potong, atau hapus teks sebanyak sejumlah kata, kalimat, dan lainnya</string>
+    <string name="voice_commands_help_text_field_units">Frasa ini berlaku untuk kolom teks yang memiliki fokus input. JUMLAH SATUAN adalah angka, seperti 3 atau lima, dan salah satu dari: <xliff:g id="units" example="word, words, line, lines">%1$s</xliff:g>. SATUAN adalah salah satu dari: <xliff:g id="unit" example="word, line, text">%2$s</xliff:g>.</string>
+    <string name="voice_commands_help_text_next_description">Memindahkan kursor maju sebanyak satuan tersebut, seperti “3 kata berikutnya”</string>
+    <string name="voice_commands_help_text_previous_description">Memindahkan kursor mundur sebanyak satuan tersebut, seperti “lima kata ke kiri”</string>
+    <string name="voice_commands_help_text_start_description">Memindahkan kursor ke awal satuan, atau ke awal teks</string>
+    <string name="voice_commands_help_text_end_description">Memindahkan kursor ke akhir satuan, atau ke akhir teks</string>
+    <string name="voice_commands_help_text_move_description">TARGET adalah salah satu frasa di atas, seperti “pindahkan kursor lima kata ke kiri” atau “pindah ke akhir baris”</string>
+    <string name="voice_commands_help_text_select_description">Memilih teks dari kursor, seperti “pilih 2 kata berikutnya”, atau teks di kolom</string>
+    <string name="voice_commands_help_text_copy_description">Menyalin teks dari kursor, seperti “salin kalimat sebelumnya”, atau teks di kolom</string>
+    <string name="voice_commands_help_text_cut_description">Memotong teks dari kursor, seperti “potong ke akhir paragraf”</string>
+    <string name="voice_commands_help_text_delete_description">Menghapus teks dari kursor, seperti “hapus 5 kata terakhir”</string>
+    <string name="voice_commands_help_type_description">Mengetik teks</string>
+    <string name="voice_commands_help_new_line_description">Mengetik baris baru, atau menjalankan tindakan kolom satu baris</string>
+    <string name="voice_commands_help_more_title">Aplikasi, panggilan, pesan, dan lainnya</string>
+    <string name="voice_commands_help_more_description">Buka aplikasi, jalankan perintah, telepon, kirim pesan, deskripsikan layar, dan rangkai perintah</string>
+    <string name="voice_commands_help_open_description">Membuka aplikasi</string>
+    <string name="voice_commands_help_run_description">Menjalankan perintah, makro, atau perintah skrip dengan nama tersebut</string>
+    <string name="voice_commands_help_tap_description">Mengaktifkan item di layar dengan nama tersebut</string>
+    <string name="voice_commands_help_call_description">Menelepon kontak atau nomor telepon</string>
+    <string name="voice_commands_help_message_description">Menulis pesan dan membacakannya; mengucapkan ya akan mengirimnya</string>
+    <string name="voice_commands_help_describe_screen_description">Mendeskripsikan layar</string>
+    <string name="voice_commands_help_describe_image_description">Mendeskripsikan gambar yang difokuskan</string>
+    <string name="voice_commands_help_send_image_description">Mendeskripsikan gambar yang difokuskan dan mengirim deskripsinya sebagai pesan</string>
+    <string name="voice_commands_help_send_screen_description">Mendeskripsikan layar dan mengirim deskripsinya sebagai pesan</string>
+    <string name="voice_commands_help_send_previous_description">Mengirim hasil perintah sebelumnya, seperti deskripsi</string>
+    <string name="voice_commands_help_copy_result_description">Menyalin hasil perintah sebelumnya, atau frasa yang terakhir diucapkan</string>
+    <string name="voice_commands_help_wait_description">Menunggu sebelum perintah berikutnya</string>
+    <string name="voice_commands_help_chain">Ucapkan beberapa perintah berturut-turut, digabungkan dengan salah satu dari: <xliff:g id="words" example="then, and then">%1$s</xliff:g>. Contoh: “ke layar utama lalu buka Pesan”.</string>
+    <string name="voice_commands_help_placeholder_target">TARGET</string>
+    <string name="voice_commands_help_placeholder_units">JUMLAH SATUAN</string>
+    <string name="voice_commands_help_placeholder_unit">SATUAN</string>
+    <string name="voice_commands_help_placeholder_who">NAMA</string>
+    <string name="voice_commands_help_placeholder_who_and_text">NAMA PESAN</string>
+    <string name="voice_commands_help_placeholder_text">TEKS</string>
+    <string name="voice_commands_help_placeholder_app">APLIKASI</string>
+    <string name="voice_commands_help_placeholder_number">ANGKA</string>
+    <string name="voice_commands_help_placeholder_command">PERINTAH</string>
+    <string name="voice_commands_help_placeholder_label">ITEM</string>
+</resources>

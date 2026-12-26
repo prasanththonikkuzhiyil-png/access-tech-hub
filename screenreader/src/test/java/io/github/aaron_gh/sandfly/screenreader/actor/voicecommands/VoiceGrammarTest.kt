@@ -405,7 +405,9 @@ class VoiceGrammarTest {
 
     private val englishArrays: Map<String, List<String>> by lazy { arrays("values") }
 
-    private val indonesianArrays: Map<String, List<String>> by lazy { arrays("values-in") }
+    private val indonesianArrays: Map<String, List<String>> by lazy {
+      arraysFromResource("/indonesian_voice_commands.xml")
+    }
 
     private fun indonesianArray(name: String): List<String> = indonesianArrays.getValue("voice_commands_$name")
 
@@ -415,6 +417,24 @@ class VoiceGrammarTest {
           .map(::File)
           .first { it.exists() }
       val document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(file)
+      val arrays = HashMap<String, List<String>>()
+      val nodes = document.getElementsByTagName("string-array")
+      for (i in 0 until nodes.length) {
+        val array = nodes.item(i) as Element
+        val items = array.getElementsByTagName("item")
+        arrays[array.getAttribute("name")] =
+          (0 until items.length).map { items.item(it).textContent.replace("\\'", "'") }
+      }
+      return arrays
+    }
+
+    /**
+     * The voice command arrays of a language kept in the test's own resources: the app is English
+     * only, so the non-English word order these examples cover lives with the test.
+     */
+    private fun arraysFromResource(name: String): Map<String, List<String>> {
+      val stream = checkNotNull(javaClass.getResourceAsStream(name)) { "Missing $name" }
+      val document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(stream)
       val arrays = HashMap<String, List<String>>()
       val nodes = document.getElementsByTagName("string-array")
       for (i in 0 until nodes.length) {
