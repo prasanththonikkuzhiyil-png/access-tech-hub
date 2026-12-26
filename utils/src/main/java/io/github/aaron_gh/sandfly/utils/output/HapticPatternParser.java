@@ -145,7 +145,11 @@ public class HapticPatternParser {
     playsAmplitudes = !TYPE_ON_OFF.equals(type);
   }
 
-  /** The Vibration types [vibrator] can play, most detailed first. */
+  /**
+   * The Vibration types [vibrator] can play, most detailed first. A vibrator that supports any of the
+   * primitives the patterns use can play the composed form; a pattern whose own primitive is
+   * unsupported plays the next simpler form it has.
+   */
   public static List<String> availableTypes(@Nullable Vibrator vibrator) {
     List<String> types = new ArrayList<>();
     if (vibrator == null || !vibrator.hasVibrator()) {
@@ -163,7 +167,7 @@ public class HapticPatternParser {
 
   @TargetApi(VERSION_CODES.R)
   private static boolean hasPatternPrimitives(Vibrator vibrator) {
-    return vibrator.areAllPrimitivesSupported(PATTERN_PRIMITIVES);
+    return vibrator.arePrimitivesSupported(PATTERN_PRIMITIVES);
   }
 
   /**
@@ -175,12 +179,9 @@ public class HapticPatternParser {
   public VibrationEffect parse(int[] pattern) {
     int splitIndex = indexOf(pattern, SENTINEL_SEPARATOR);
     // A composed effect cannot be stronger than its own full strength, so above full the pattern
-    // plays the amplitude form, which can be louder and can last longer.
-    boolean playsAboveFull = playsAmplitudes && amplitudeWaveformCreator != null;
-    if (playsPrimitives
-        && (strength <= 1f || !playsAboveFull)
-        && splitIndex >= 0
-        && BuildVersionUtils.isAtLeastR()) {
+    // plays a waveform instead: the amplitude form where the vibrator can vary its strength, and
+    // otherwise its on and off times with longer pulses.
+    if (playsPrimitives && strength <= 1f && splitIndex >= 0 && BuildVersionUtils.isAtLeastR()) {
       @Nullable VibrationEffect effect = parseComposition(pattern, splitIndex + 1);
       if (effect == null) {
         LogUtils.v(TAG, "Haptic primitive unsupported on this device");
@@ -260,6 +261,11 @@ public class HapticPatternParser {
         amplitudes[i] = scaled((int) SCALE_MAX);
       }
       return amplitudeWaveformCreator.apply(stretched(pattern), amplitudes);
+    }
+    if (strength > 1f) {
+      // Every vibrator can play a waveform, so above full the pulses are longer even where the
+      // vibrator cannot vary its strength.
+      return waveformCreator.apply(stretched(pattern));
     }
     return waveformCreator.apply(pattern);
   }

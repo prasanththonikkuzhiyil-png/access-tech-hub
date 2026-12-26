@@ -133,11 +133,12 @@ class HapticPatternParserTest {
   }
 
   @Test
-  fun aStrongerStrengthLeavesOnAndOffTimesAloneOnPhonesThatCannotVaryIt() {
+  fun aStrongerStrengthLengthensThePulsesOnPhonesThatCannotVaryIt() {
     val parser = parser(canVaryStrength = false)
     parser.setStrength(1.5f)
     parser.parse(intArrayOf(0, 25, 50, 25))
-    assertArrayEquals(longArrayOf(0, 25, 50, 25), fallback)
+    // No amplitude control, so the strength shows only as longer pulses, which any vibrator plays.
+    assertArrayEquals(longArrayOf(0, 38, 50, 38), fallback)
     assertNull(timings)
   }
 

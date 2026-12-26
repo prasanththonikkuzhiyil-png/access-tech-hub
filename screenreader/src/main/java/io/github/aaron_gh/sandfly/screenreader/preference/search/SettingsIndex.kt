@@ -573,10 +573,8 @@ object SettingsIndex {
       R.string.pref_reset_accessibility_audio_key,
     )
     val vibrator = context.getSystemService(Vibrator::class.java)
-    hideIf(
-      vibrator == null || !vibrator.hasVibrator() || !vibrator.hasAmplitudeControl(),
-      R.string.pref_vibration_strength_key,
-    )
+    // Shown on every device with a vibrator: above full strength the pulses are longer everywhere.
+    hideIf(vibrator == null || !vibrator.hasVibrator(), R.string.pref_vibration_strength_key)
     hideIf(HapticPatternParser.availableTypes(vibrator).size < 2, R.string.pref_vibration_type_key)
 
     // AutomaticDescriptionsFragment.

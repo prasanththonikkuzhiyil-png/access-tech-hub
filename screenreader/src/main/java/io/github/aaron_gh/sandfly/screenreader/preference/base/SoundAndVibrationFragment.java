@@ -299,9 +299,10 @@ public class SoundAndVibrationFragment extends SandFlyBaseFragment {
     if (keepOffCasts != null && Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) {
       keepOffCasts.setVisible(false);
     }
-    // Only vibrators that vary their strength can play a weaker vibration.
+    // The setting always does something: above full strength it lengthens the pulses, which every
+    // vibrator can play, and on vibrators that can vary their strength it makes them stronger too.
     Vibrator vibrator = getContext().getSystemService(Vibrator.class);
-    if (vibrator == null || !vibrator.hasVibrator() || !vibrator.hasAmplitudeControl()) {
+    if (vibrator == null || !vibrator.hasVibrator()) {
       PreferenceSettingsUtils.hidePreference(
           getContext(), getPreferenceScreen(), R.string.pref_vibration_strength_key);
     }

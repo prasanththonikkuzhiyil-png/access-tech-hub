@@ -279,9 +279,41 @@ object ProblemTest {
         (if (tonePlayed) "played" else "failed") +
         ", vibration " +
         (if (canVibrate) "asked for" else "not on this device") +
-        ", ringer $ringer, media volume $volume" +
+        ", ringer $ringer, media volume $volume, " +
+        vibratorCapabilities(vibrator) +
         (if (problem.isEmpty()) "" else ", " + problem)
     return Check("Sound and vibration", tonePlayed, reason)
+  }
+
+  /**
+   * What the vibrator reports about itself, so a problem report says which hardware the vibration
+   * settings are working with rather than leaving it to be guessed.
+   */
+  private fun vibratorCapabilities(vibrator: Vibrator?): String {
+    if (vibrator == null) {
+      return "no vibrator"
+    }
+    val id =
+      if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) "vibrator ${vibrator.id}"
+      else "vibrator id needs Android 10"
+    val amplitude = "amplitude control ${vibrator.hasAmplitudeControl()}"
+    val primitives =
+      if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+        // The primitives Access Tech Screen Reader's patterns use, each with whether it plays here.
+        listOf(
+            "click" to VibrationEffect.Composition.PRIMITIVE_CLICK,
+            "quick rise" to VibrationEffect.Composition.PRIMITIVE_QUICK_RISE,
+            "slow rise" to VibrationEffect.Composition.PRIMITIVE_SLOW_RISE,
+            "quick fall" to VibrationEffect.Composition.PRIMITIVE_QUICK_FALL,
+            "tick" to VibrationEffect.Composition.PRIMITIVE_TICK,
+          )
+          .joinToString(", ") { (name, primitive) ->
+            "$name ${vibrator.arePrimitivesSupported(primitive)}"
+          }
+      } else {
+        "primitives need Android 11"
+      }
+    return "$id, $amplitude, $primitives"
   }
 
   private fun checkStorage(context: Context): Check {

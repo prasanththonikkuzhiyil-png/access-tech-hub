@@ -86,12 +86,14 @@ class HapticPatternParserPrimitivesTest {
   }
 
   @Test
-  fun aboveFullStrengthWithoutAnAmplitudeFormKeepsTheComposition() {
+  fun aboveFullStrengthWithoutAmplitudeControlLengthensTheOnAndOffTimes() {
     val parser = parser(canVaryStrength = false)
     parser.setStrength(2f)
-    assertNotNull(parser.parse(pattern))
+    parser.parse(pattern)
+    // The composition cannot go past full, and this vibrator cannot vary its strength, so the
+    // pattern plays its on and off times with longer pulses.
+    assertArrayEquals(longArrayOf(0, 45), fallback)
     assertNull(timings)
-    assertNull(fallback)
   }
 
   @Test
