@@ -149,12 +149,10 @@
     <string name="script_builder_speech_app">App</string>
     <string name="script_builder_speech_has_value">has %1$s</string>
     <string name="script_builder_has_text_optional">Has text (empty: any)</string>
-    <string name="script_builder_speech_how">Change</string>
     <string name="script_builder_change_say">Say instead</string>
     <string name="script_builder_change_before">Say before</string>
     <string name="script_builder_change_after">Say after</string>
     <string name="script_builder_change_silence">Say nothing</string>
-    <string name="script_builder_change_replace_part">Replace a text</string>
     <string name="script_builder_change_say_value">Say instead: %1$s</string>
     <string name="script_builder_change_before_value">Say before: %1$s</string>
     <string name="script_builder_change_after_value">Say after: %1$s</string>

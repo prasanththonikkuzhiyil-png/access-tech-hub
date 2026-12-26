@@ -61,9 +61,6 @@
   <string name="voice_commands_paste">@android:string/paste</string>
   <string name="voice_commands_notification">Notification</string>
   <string name="voice_commands_notifications">Notifications</string>
-  <string name="voice_commands_verbosity_parameter">Verbosity %s</string>
-  <string name="voice_commands_parameter_verbosity">%s verbosity</string>
-  <string name="voice_commands_change_verbosity_to_parameter">Change verbosity to %s</string>
   <string name="voice_commands_navigation_by_parameter">Navigation by %s</string>
   <string name="voice_commands_parameter_navigation">%s navigation</string>
   <string name="voice_commands_parameter_granularity">%s granularity</string>

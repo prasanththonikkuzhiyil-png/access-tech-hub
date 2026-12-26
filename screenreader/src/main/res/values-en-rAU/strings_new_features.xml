@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="new_features_0_8_0_gestures_title">Gestures and touch</string>
     <string name="new_features_0_8_0_keyboards_title">Keyboards and braille</string>
     <string name="new_features_0_8_0_voice_title">Voice commands and text editing</string>
     <string name="new_features_0_8_0_commands_title">Commands and settings</string>

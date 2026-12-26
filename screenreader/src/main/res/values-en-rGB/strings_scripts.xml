@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="title_pref_scripts">Scripts</string>
-    <string name="summary_pref_scripts">Change how Access Tech Screen Reader works in apps</string>
     <string name="script_import">Import script</string>
     <string name="script_install_label">Install Access Tech Screen Reader script</string>
     <string name="script_import_nothing">There\'s no script file to install.</string>

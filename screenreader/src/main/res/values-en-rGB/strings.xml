@@ -50,7 +50,6 @@
   <string name="pref_speak_container_element_positions_title">Speak container info</string>
   <string name="pref_speak_time_title">Speak time</string>
   <string name="pref_speak_time_summary">When you turn on the screen</string>
-  <string name="summary_speak_container_element_positions">Say when you enter or leave lists, grids and other containers</string>
   <string name="reset_letency_reduction_settings_dialog_title">Reset delay settings?</string>
   <string name="message_reset_letency_reduction_settings_confirm_dialog">This will reset all delay settings to default</string>
   <string name="reset_button_in_reset_letency_reduction_settings_confirm_dialog">Reset</string>
@@ -67,8 +66,6 @@
   <string name="pref_allow_frequent_content_change_announcement_title">Speak all progress updates</string>
   <string name="summary_pref_allow_frequent_content_change_announcement">Includes updates while downloading, following driving directions and more. When turned off, you\'ll still receive less frequent updates.</string>
   <string name="title_pref_explore_by_touch">Explore by Touch</string>
-  <string name="title_pref_category_controls">Controls</string>
-  <string name="title_pref_category_reduce_latency_summary">These settings can reduce the delay before Access Tech Screen Reader announcements</string>
   <string name="reset_latency_settings_title">Reset all delay settings</string>
   <string name="title_pref_single_tap">Single-tap to activate</string>
   <string name="summary_pref_single_tap">Tap once on a focused item to activate. Faster navigation than double-tapping.</string>
@@ -97,7 +94,6 @@
   <string name="title_pref_category_fingerprint_touch_shortcuts">Fingerprint gestures</string>
   <string name="title_pref_category_tutorial">Access Tech Screen Reader tutorial</string>
   <string name="title_pref_category_help_no_tutorial">Help</string>
-  <string name="title_pref_advanced_settings">Advanced settings</string>
   <string name="title_pref_show_exit_watermark">Show instructions for turning off Access Tech Screen Reader</string>
   <string name="summary_pref_show_exit_watermark">A message shows when Access Tech Screen Reader is turned on, to help you quickly turn it off</string>
   <string name="sandfly_exit_watermark_text">Access Tech Screen Reader on. Hold 2 fingers on screen for 5 seconds to turn off. To stop showing this message, tap with 3 fingers to open the Access Tech Screen Reader menu.</string>
@@ -109,11 +105,9 @@
   <string name="two_finger_gestures_title">2 fingers</string>
   <string name="three_finger_gestures_title">3 fingers</string>
   <string name="four_finger_gestures_title">4 fingers</string>
-  <string name="pref_verbosity_preset_title">Choose a preset</string>
   <string name="pref_verbosity_preset_entry_high">High</string>
   <string name="pref_verbosity_preset_entry_custom">Custom</string>
   <string name="pref_verbosity_preset_entry_low">Low</string>
-  <string name="pref_verbosity_category_preset_settings_title">Verbosity details</string>
   <string name="pref_verbosity_preset_change">%1$s verbosity is now active.</string>
   <string name="pref_gesture_set_entry_0">0</string>
   <string name="pref_gesture_set_entry_1">1</string>
@@ -135,7 +129,6 @@
   <string name="keycombo_menu_announce_reset_keymap">The keymap has been reset.</string>
   <string name="keycombo_announce_shortcut_not_supported">Shortcut not supported</string>
   <string name="value_new_keymap">Access Tech Screen Reader keymap</string>
-  <string name="keycombo_menu_category_navigation">Navigation actions</string>
   <string name="keycombo_menu_navigate_up">Navigate to previous category (based on reading controls)</string>
   <string name="keycombo_menu_navigate_down">Navigate to next category (based on reading controls)</string>
   <string name="keycombo_menu_navigate_first">Navigate to first item</string>
@@ -148,12 +141,9 @@
   <string name="keycombo_menu_navigate_previous_character">Navigate to previous character</string>
   <string name="keycombo_menu_navigate_next_line">Navigate to next line</string>
   <string name="keycombo_menu_navigate_previous_line">Navigate to previous line</string>
-  <string name="keycombo_menu_navigate_next_container">Navigate to next container</string>
-  <string name="keycombo_menu_navigate_previous_container">Navigate to previous container</string>
   <string name="keycombo_menu_perform_click">Perform click</string>
   <string name="keycombo_menu_perform_double_click">Perform double-click</string>
   <string name="keycombo_menu_perform_long_click">Perform long click</string>
-  <string name="keycombo_menu_category_global">Global actions</string>
   <string name="keycombo_menu_global_back">Back</string>
   <string name="keycombo_menu_global_home">Home</string>
   <string name="keycombo_menu_global_recent">Recent apps</string>
@@ -170,8 +160,6 @@
   <string name="keycombo_menu_global_refocus_current_node">Speak current focus</string>
   <string name="keycombo_menu_granularity_increase">Next navigation setting</string>
   <string name="keycombo_menu_granularity_decrease">Previous navigation setting</string>
-  <string name="keycombo_menu_category_other">Other actions</string>
-  <string name="keycombo_menu_other_read_from_top">Read from top</string>
   <string name="keycombo_menu_other_read_from_cursor_item">Read from focused item</string>
   <string name="keycombo_menu_other_announce_column_header">Speak column header</string>
   <string name="keycombo_menu_other_announce_row_header">Speak row header</string>
@@ -190,7 +178,6 @@
   <string name="keycombo_menu_other_report_issue">Send feedback</string>
   <string name="keycombo_menu_other_cycle_typing_echo">Cycle typing echo</string>
   <string name="keycombo_menu_other_show_keyboard_shortcuts_dialog">Show keyboard shortcuts list</string>
-  <string name="keycombo_menu_category_web">Element navigation actions</string>
   <string name="keycombo_menu_other_read_current_url">Speak page URL</string>
   <string name="keycombo_menu_other_read_link_url">Speak URL</string>
   <string name="keycombo_menu_other_open_voice_commands">Open voice commands</string>
@@ -283,8 +270,6 @@
   <string name="title_pref_keyboard_echo">Keyboard echo</string>
   <string name="pref_node_desc_order_title">Order of item details</string>
   <string name="pref_time_feedback_format_title">Time format</string>
-  <string name="title_pref_latency_reduction">Reduce delay</string>
-  <string name="sandfly_latency_reduction_summary">Settings to reduce the delay before Access Tech Screen Reader announcements</string>
   <string name="summary_pref_intonation">Speak deleted letters in a higher-pitched voice</string>
   <string name="title_pref_brailledisplay">Braille display</string>
   <string name="title_pref_brailleime">Braille keyboard</string>
@@ -314,7 +299,6 @@
   <string name="title_pref_touch_focus_timeout">Focus delay</string>
   <string name="title_pref_sandfly_gesture_detection">Handle gestures in Access Tech Screen Reader</string>
   <string name="toast_pref_sandfly_gesture_detection">Turn Access Tech Screen Reader off then on again to activate the setting.</string>
-  <string name="title_pref_auto_image_captioning">Automatic descriptions</string>
   <string name="title_pref_gemini_settings">Gemini settings</string>
   <string name="title_pref_gemini_enabled">Gemini voice commands</string>
   <string name="title_pref_category_automatic_description_summary">Get detailed AI image descriptions when you select \'Describe image\' from the Access Tech Screen Reader menu.\n\nYou can also get automatic descriptions when you focus on an image or icon. Automatic descriptions work without an Internet connection.</string>
@@ -354,9 +338,7 @@
   <string name="shortcut_title_basic_navigation">Basic navigation</string>
   <string name="shortcut_title_system_actions">System actions</string>
   <string name="shortcut_title_reading_control">Reading</string>
-  <string name="shortcut_title_menu_control">Menu and controls</string>
   <string name="shortcut_title_text_editing">Text editing</string>
-  <string name="shortcut_title_special_features">Other</string>
   <string name="shortcut_unassigned">Unassigned</string>
   <string name="shortcut_not_customizable">%1$s, not customisable</string>
   <string name="shortcut_disabled_due_to_vibration_watch">Unavailable when vibration watch is on</string>
@@ -1337,11 +1319,7 @@
     <string name="title_pref_announce_time">Time</string>
     <string name="title_pref_announce_ringer_mode">Ringer mode</string>
     <string name="summary_pref_announce_ringer_mode">Say when the ringer is set to vibrate or silent</string>
-    <string name="title_pref_category_feedback">Feedback</string>
-    <string name="title_pref_category_typing_and_braille">Typing and braille</string>
-    <string name="title_pref_touch_activation">Touch and activation</string>
     <string name="title_pref_navigation">Navigation</string>
-    <string name="title_pref_category_more">More</string>
     <string name="title_pref_reserve_vibration_watch_gestures">Reserve gestures for Vibration Watch</string>
     <string name="summary_pref_reserve_vibration_watch_gestures">Stops Access Tech Screen Reader handling two-finger single and double taps so Samsung Vibration Watch can use them. Enable Vibration Watch in your watch’s accessibility settings.</string>
     <string name="title_pref_speakerphone_away_from_ear">Speaker when away from your ear</string>
@@ -1360,7 +1338,6 @@
     <string name="permission_speak_description">Lets the app ask to say text in your Access Tech Screen Reader voice. Access Tech Screen Reader asks you before the app can speak.</string>
     <string name="permission_braille_display_label">ask to be a braille display for Access Tech Screen Reader</string>
     <string name="permission_braille_display_description">Lets the app ask to be a braille display for Access Tech Screen Reader. If you allow it in Access Tech Screen Reader, it can read everything on the screen and control your device. Access Tech Screen Reader asks you first.</string>
-    <string name="title_pref_phonetic_letters_mode">Speak letters phonetically</string>
     <string name="phonetic_letters_mode_off">Off</string>
     <string name="phonetic_letters_mode_after_letter_delay">After the letter, delayed, like \'h, hotel\'</string>
     <string name="phonetic_letters_mode_after_letter_no_delay">After the letter, no delay, like \'h hotel\'</string>
@@ -1472,7 +1449,6 @@
     <string name="value_focus_delay_25ms">0.025 seconds</string>
     <string name="value_focus_delay_50ms">0.05 seconds</string>
     <string name="value_focus_delay_100ms_default">0.1 seconds (default)</string>
-    <string name="value_focus_delay_300ms">0.3 seconds</string>
     <string name="title_pref_lift_to_activate">Lift to activate</string>
     <string name="summary_support_change_lift_to_activate">Change where lifting your finger activates an item</string>
     <string name="value_lift_to_activate_disabled">Disabled</string>
@@ -1757,9 +1733,6 @@
     <string name="arrow_key_nav_toggle">Turn arrow key navigation on or off</string>
     <string name="arrow_key_nav_on">Arrow key navigation on</string>
     <string name="arrow_key_nav_off">Arrow key navigation off</string>
-    <string name="arrow_key_nav_page_left">Page left</string>
-    <string name="arrow_key_nav_page_right">Page right</string>
-    <string name="arrow_key_nav_assign_instruction">Press a key or two keys together, with or without modifier keys. Press Backspace to clear, Ctrl + Backspace to reset to default, Enter to save, or Escape to cancel.</string>
     <string name="shortcut_next_track">Next track</string>
     <string name="shortcut_previous_track">Previous track</string>
     <string name="shortcut_rewind">Rewind</string>
