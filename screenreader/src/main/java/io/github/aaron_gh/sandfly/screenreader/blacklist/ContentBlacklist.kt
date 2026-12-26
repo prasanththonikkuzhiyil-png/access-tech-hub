@@ -20,6 +20,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import androidx.annotation.VisibleForTesting
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
+import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.macros.Macros
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils
 import org.json.JSONArray
@@ -44,6 +45,10 @@ object ContentBlacklist {
   /** An entry typed by hand: it drops the hint when it matches the hint, and the announcement when
    * it matches the item's own text. */
   private const val KIND_ANY = "any"
+
+  /** An entry for the hint an item is given as it is read, which includes the extra announcement an
+   * app gives for its actions: nothing about how to use the item is said. */
+  private const val KIND_ACTIONS = "actions"
 
   /** How an entry matches: the whole text, its beginning, its end, or any part of it. */
   const val MODE_EXACT = "exact"
@@ -74,7 +79,16 @@ object ContentBlacklist {
   ) {
     val isHint: Boolean
       get() = kind == KIND_HINT
+
+    val isActions: Boolean
+      get() = kind == KIND_ACTIONS
   }
+
+  /**
+   * One of the things that can be dropped for an item, as the dialog that adds it offers them: what
+   * [label] says, and the entry that [kind], [match] and [mode] would make.
+   */
+  class Candidate(val kind: String, val match: String, val mode: String, val label: String)
 
   /**
    * The entries in memory, by app, so that an item costs a lookup by its own app rather than a look
@@ -178,7 +192,16 @@ object ContentBlacklist {
    * Kept when the Functions menu opens, because the focus goes with the menu, so that the item that
    * adds an entry can work on the item that was focused rather than on what is focused afterwards.
    */
-  class Focused(val app: String, val hint: String?, val text: String?) {
+  class Focused(
+    val app: String,
+    val hint: String?,
+    val text: String?,
+    /**
+     * The hint the reader gives the item as it is read, which includes the extra announcement the
+     * app gives for its actions, or null when nothing is said about using it.
+     */
+    val spokenHint: String? = null,
+  ) {
 
     /** What an entry would hold: the hint when the item has one, and its own text otherwise. */
     fun match(): String? = hint?.takeIf { it.isNotEmpty() } ?: text?.takeIf { it.isNotEmpty() }
@@ -191,8 +214,14 @@ object ContentBlacklist {
   }
 
   /** What [node] said, or null when it says nothing that an entry can hold. */
+  @JvmStatic fun focusedItem(node: AccessibilityNodeInfoCompat?): Focused? = focusedItem(node, null)
+
+  /**
+   * What [node] said, with the hint the reader gives it as it is read, or null when it says nothing
+   * that an entry can hold.
+   */
   @JvmStatic
-  fun focusedItem(node: AccessibilityNodeInfoCompat?): Focused? {
+  fun focusedItem(node: AccessibilityNodeInfoCompat?, spokenHint: String?): Focused? {
     if (node == null) {
       return null
     }
@@ -201,37 +230,104 @@ object ContentBlacklist {
       app,
       normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString()),
       normalize(itemText(node)),
+      normalize(spokenHint),
     )
   }
 
   /**
-   * Adds [focused] to the list for the app it is in, and returns what was added, or null when it has
-   * nothing to remember. A hint is remembered on its own, so that only the hint is dropped and the
-   * item keeps its name and its type.
+   * What can be dropped for [focused], in the order the dialog offers it: the hint the reader gives
+   * the item as it is read, which includes the extra announcement an app gives for its actions; the
+   * app's own hint, when it is not that; and the item's own announcement.
    */
   @JvmStatic
-  fun add(prefs: SharedPreferences, focused: Focused?, context: Context): Entry? {
+  fun candidates(context: Context, focused: Focused?): List<Candidate> {
     if (focused == null) {
+      return emptyList()
+    }
+    val list = ArrayList<Candidate>()
+    val spoken = normalize(focused.spokenHint)?.take(MAX_TEXT)
+    if (!spoken.isNullOrEmpty()) {
+      list.add(
+        Candidate(
+          KIND_ACTIONS,
+          spoken,
+          MODE_CONTAINS,
+          context.getString(R.string.content_blacklist_candidate_actions, spoken),
+        )
+      )
+    }
+    val hint = normalize(focused.hint)?.take(MAX_TEXT)
+    if (!hint.isNullOrEmpty() && hint != spoken) {
+      list.add(
+        Candidate(
+          KIND_HINT,
+          hint,
+          MODE_EXACT,
+          context.getString(R.string.content_blacklist_candidate_hint, hint),
+        )
+      )
+    }
+    val text = normalize(focused.text)?.take(MAX_TEXT)
+    if (!text.isNullOrEmpty()) {
+      list.add(
+        Candidate(
+          KIND_ITEM,
+          text,
+          MODE_EXACT,
+          context.getString(R.string.content_blacklist_candidate_item, text),
+        )
+      )
+    }
+    return list
+  }
+
+  /**
+   * Adds the first thing [focused] offers, and returns what was added, or null when it has nothing
+   * to remember.
+   */
+  @JvmStatic
+  fun add(prefs: SharedPreferences, focused: Focused?, context: Context): Entry? =
+    add(prefs, focused, context, candidates(context, focused).firstOrNull())
+
+  /**
+   * Adds [candidate] for the app [focused] is in, and returns what was added, or null when there is
+   * nothing to remember. The entry keeps the kind and the matching the candidate carries: the hint
+   * an item is given as it is read is matched as it is spoken, and a hint or an announcement of the
+   * item is matched as it stands.
+   */
+  @JvmStatic
+  fun add(
+    prefs: SharedPreferences,
+    focused: Focused?,
+    context: Context,
+    candidate: Candidate?,
+  ): Entry? {
+    if (focused == null || candidate == null) {
       return null
     }
-    if (!focused.hasSomething()) {
+    val match = normalize(candidate.match)?.take(MAX_TEXT) ?: return null
+    if (focused.app.isEmpty()) {
       return null
     }
-    val kind = if (focused.isHint()) KIND_HINT else KIND_ITEM
-    val match = focused.match()?.take(MAX_TEXT) ?: return null
     val entry =
       Entry(
-        kind = kind,
+        kind = candidate.kind,
         app = focused.app,
         appName = Macros.appName(context, focused.app),
         match = match,
-        mode = MODE_EXACT,
-        announcement = announcementOf(focused.hint, focused.text),
+        mode = candidate.mode,
+        announcement =
+          if (candidate.kind == KIND_ACTIONS) {
+            match
+          } else {
+            announcementOf(focused.hint, focused.text)
+          },
       )
     write(
       prefs,
-      read(prefs).filterNot { it.app == focused.app && it.kind == kind && it.match == match } +
-        entry,
+      read(prefs).filterNot {
+        it.app == focused.app && it.kind == candidate.kind && it.match == match
+      } + entry,
     )
     return entry
   }
@@ -293,6 +389,40 @@ object ContentBlacklist {
     }
     val app = node.packageName?.toString() ?: return false
     return isSilenced(app, /* hint= */ false) { itemText(node) }
+  }
+
+  /**
+   * Whether the extra announcement an app gives for an item's actions, assembled as [text], is not
+   * to be said in its app: an entry of kind hint or any that matches it, as the app's own hint is
+   * matched.
+   */
+  @JvmStatic
+  fun isActionsHintSilenced(node: AccessibilityNodeInfoCompat?, text: CharSequence?): Boolean {
+    if (node == null) {
+      return false
+    }
+    val app = node.packageName?.toString() ?: return false
+    return isSilenced(app, /* hint= */ true) { text?.toString() }
+  }
+
+  /**
+   * Whether the hint [text] the reader gives an item as it is read is not to be said in its app: an
+   * entry for that hint, matched against it as it is spoken.
+   */
+  @JvmStatic
+  fun isSpokenHintSilenced(node: AccessibilityNodeInfoCompat?, text: CharSequence?): Boolean {
+    if (node == null) {
+      return false
+    }
+    val app = node.packageName?.toString() ?: return false
+    return isSilencedByKind(app, KIND_ACTIONS) { text?.toString() }
+  }
+
+  /** Whether [text] is not to be said in [app], for an entry of [kind]. */
+  private fun isSilencedByKind(app: String, kind: String, text: () -> String?): Boolean {
+    val appEntries = entriesByApp[app] ?: return false
+    val normalized = normalize(text()) ?: return false
+    return appEntries.any { it.kind == kind && matches(it.mode, it.match, normalized) }
   }
 
   /**

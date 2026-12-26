@@ -173,10 +173,10 @@ class ContentBlacklistFragment : NotificationCodeFragment(R.string.title_pref_co
     row.title = entry.announcement
     row.summary =
       getString(
-        if (entry.isHint) {
-          R.string.content_blacklist_kind_hint
-        } else {
-          R.string.content_blacklist_kind_item
+        when {
+          entry.isActions -> R.string.content_blacklist_kind_actions
+          entry.isHint -> R.string.content_blacklist_kind_hint
+          else -> R.string.content_blacklist_kind_item
         }
       ) + " " + getString(modeLabel(entry.mode))
     row.key = "entry_${app}_${entry.kind}_${entry.match.hashCode()}_${entry.mode}"

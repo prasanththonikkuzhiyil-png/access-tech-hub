@@ -17,6 +17,7 @@ package io.github.aaron_gh.sandfly.screenreader.compositor.hint.tv;
 
 import android.content.Context;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import io.github.aaron_gh.sandfly.screenreader.blacklist.ContentBlacklist;
 import io.github.aaron_gh.sandfly.screenreader.compositor.GlobalVariables;
 import io.github.aaron_gh.sandfly.screenreader.compositor.hint.AccessibilityFocusHint;
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils;
@@ -63,7 +64,8 @@ public class AccessibilityFocusHintForTV extends AccessibilityFocusHint {
           TAG,
           "tv    getHint: %s",
           logString.append(String.format("\n    nodeRoleHint={%s}", nodeRoleHint)).toString());
-      return nodeRoleHint;
+      // An entry for the hint as it is read keeps it from being said.
+      return ContentBlacklist.isSpokenHintSilenced(node, nodeRoleHint) ? "" : nodeRoleHint;
     }
     LogUtils.v(TAG, "tv    getHint: %s", logString);
     return "";

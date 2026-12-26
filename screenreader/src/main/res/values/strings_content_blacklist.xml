@@ -26,6 +26,16 @@
   <string name="content_blacklist_kind_hint">Its hint is not said. The item keeps its name and its type.</string>
   <!-- Summary of an entry that drops the item's whole announcement. [CHAR LIMIT=NONE] -->
   <string name="content_blacklist_kind_item">Its announcement is not made.</string>
+  <!-- Summary of an entry that drops the hint an item is given as it is read, which includes the extra announcement an app gives for its actions. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_kind_actions">Nothing about how to use the item is said. It keeps its name and its type.</string>
+  <!-- One thing the dialog that adds an entry offers: the hint the reader gives the item as it is read, which includes the extra announcement an app gives for its actions. %1$s is that hint. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_candidate_actions">The hint it reads: %1$s. Nothing about how to use it is said.</string>
+  <!-- One thing the dialog offers: the hint the app itself gives the item. %1$s is that hint. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_candidate_hint">The app\'s hint: %1$s. Only the hint is not said.</string>
+  <!-- One thing the dialog offers: the item's own announcement. %1$s is what the item says. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_candidate_item">Its announcement: %1$s. The announcement is not made.</string>
+  <!-- Said when the focused item says nothing the content blacklist could drop. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_nothing_to_drop">Nothing to add: this item says nothing that can be dropped.</string>
   <!-- Summary of an entry after one activation, before the removal. [CHAR LIMIT=NONE] -->
   <string name="content_blacklist_remove_confirm">Activate again to remove this entry</string>
   <!-- Row that removes every entry of one app. [CHAR LIMIT=40] -->

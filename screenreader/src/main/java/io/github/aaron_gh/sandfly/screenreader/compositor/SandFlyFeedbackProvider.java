@@ -173,20 +173,46 @@ public class SandFlyFeedbackProvider implements EventFeedbackProvider {
     ScrollPositionFeedbackRule.addFeedbackRules(feedbackRules, context, globalVariables);
 
     // Hint
-    AccessibilityFocusHint accessibilityFocusHint =
-        (flavor == FLAVOR_TV)
-            ? new AccessibilityFocusHintForTV(context, globalVariables)
-            : FormFactorUtils.isAndroidXr()
-                ? new AccessibilityFocusHintForXR(context, globalVariables)
-                : new AccessibilityFocusHint(context, globalVariables);
     HintFeedbackRule.addFeedbackRule(
-        feedbackRules, context, accessibilityFocusHint, globalVariables);
+        feedbackRules,
+        context,
+        createAccessibilityFocusHint(flavor, context, globalVariables),
+        globalVariables);
     HeadsUpNotificationAppearedFeedbackRule.addFeedbackRule(
         feedbackRules, context, globalVariables);
     ActionableNonmodalAlertAppearedFeedbackRule.addFeedbackRule(
         feedbackRules, context, globalVariables);
 
     SynthesizeSpeechFeedbackRule.addFeedbackRule(feedbackRules, roleDescriptionExtractor);
+  }
+
+  /**
+   * The hint the reader gives an item on {@code flavor}. Feedback speaks with it, and the content
+   * blacklist offers to drop what it says, so that what an entry saves is what is read.
+   */
+  public static AccessibilityFocusHint createAccessibilityFocusHint(
+      @Flavor int flavor, Context context, GlobalVariables globalVariables) {
+    return (flavor == FLAVOR_TV)
+        ? new AccessibilityFocusHintForTV(context, globalVariables)
+        : FormFactorUtils.isAndroidXr()
+            ? new AccessibilityFocusHintForXR(context, globalVariables)
+            : new AccessibilityFocusHint(context, globalVariables);
+  }
+
+  /**
+   * The hint the reader gives {@code node} on {@code flavor}, which is what the content blacklist
+   * offers to drop for it. Empty when nothing would be said, so an item already dropped offers
+   * nothing.
+   */
+  public static String spokenHint(
+      @Flavor int flavor,
+      Context context,
+      GlobalVariables globalVariables,
+      AccessibilityNodeInfoCompat node) {
+    if (node == null) {
+      return "";
+    }
+    return createAccessibilityFocusHint(flavor, context, globalVariables).getHint(node).toString();
   }
 
   private boolean requestRefreshSourceNode(int event, AccessibilityNodeInfoCompat node) {

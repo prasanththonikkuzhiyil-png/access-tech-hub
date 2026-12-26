@@ -20,6 +20,7 @@ import static io.github.aaron_gh.sandfly.utils.Role.ROLE_NUMBER_PICKER;
 
 import android.content.Context;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import io.github.aaron_gh.sandfly.screenreader.blacklist.ContentBlacklist;
 import io.github.aaron_gh.sandfly.screenreader.compositor.AccessibilityNodeFeedbackUtils;
 import io.github.aaron_gh.sandfly.screenreader.compositor.CompositorUtils;
 import io.github.aaron_gh.sandfly.screenreader.compositor.GlobalVariables;
@@ -81,6 +82,12 @@ public class AccessibilityFocusHint {
     if (enableUsageHint && isEnabled && isAccessibilityFocused) {
       CharSequence scriptHint = Scripts.ruleHint(node);
       if (scriptHint != null) {
+        // A script's hint is what the item is read with, so an entry for the hint as it is read
+        // drops it as well.
+        if (ContentBlacklist.isSpokenHintSilenced(node, scriptHint)) {
+          LogUtils.v(TAG, "    getHint: script hint not said, the content blacklist drops it");
+          return "";
+        }
         return scriptHint;
       }
       // Prepare hint for adjustable child.
@@ -102,8 +109,16 @@ public class AccessibilityFocusHint {
 
       LogUtils.v(TAG, "    getHint: %s", logString);
       LogUtils.v(TAG, "    isLongClickable: %s", node.isLongClickable());
-      return CompositorUtils.joinCharSequences(
-          joinList, CompositorUtils.getSeparator(), PRUNE_EMPTY);
+      CharSequence hint =
+          CompositorUtils.joinCharSequences(
+              joinList, CompositorUtils.getSeparator(), PRUNE_EMPTY);
+      // An entry for the hint as it is read keeps all of it from being said, so that the item says
+      // only its name and its type.
+      if (ContentBlacklist.isSpokenHintSilenced(node, hint)) {
+        LogUtils.v(TAG, "    getHint: not said, the content blacklist drops it");
+        return "";
+      }
+      return hint;
     }
     LogUtils.v(TAG, "    getHint: %s", logString);
     return "";

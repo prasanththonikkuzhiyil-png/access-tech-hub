@@ -726,6 +726,18 @@ public class AccessibilityNodeFeedbackUtils {
    */
   public static CharSequence getHintForNodeActions(
       AccessibilityNodeInfoCompat node, Context context, GlobalVariables globalVariables) {
+    CharSequence hint = buildHintForNodeActions(node, context, globalVariables);
+    // The extra announcement an app gives for its actions is the app's, so a blacklist entry that
+    // matches it, as it is assembled, keeps it from being said.
+    if (TextUtils.isEmpty(hint) || !ContentBlacklist.isActionsHintSilenced(node, hint)) {
+      return hint;
+    }
+    return "";
+  }
+
+  /** The extra announcement an app gives for an item's actions, before the blacklist is asked. */
+  private static CharSequence buildHintForNodeActions(
+      AccessibilityNodeInfoCompat node, Context context, GlobalVariables globalVariables) {
     int role = Role.getRole(node);
     NodeMenuProvider nodeMenuProvider = globalVariables.getNodeMenuProvider();
     if (nodeMenuProvider != null && role != Role.ROLE_TEXT_ENTRY_KEY) {

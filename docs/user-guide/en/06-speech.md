@@ -242,7 +242,7 @@ The two phonetic letter settings each have four choices:
 
 1. In the app, focus the item whose announcement you do not want.
 2. Run **Add this item to the content blacklist**, from the menu, a gesture or a key. See [](#commands).
-3. A dialog names the app and shows what would be added, with **Add** and **Cancel**. **Add** adds it, and **Cancel** adds nothing. An item that says nothing opens no dialog: the reader says **Nothing to add**.
+3. A dialog names the app and lists what can be dropped for that item, with the first of them chosen. Swipe up or down to choose another, then activate **Add**; **Cancel** adds nothing. The list has the hint the reader gives the item, the hint the app gives it when that is different, and the item's own announcement. An item that says nothing opens no dialog: the reader says **Nothing to add** and that the item says nothing to drop.
 4. The reader says **Added to the content blacklist for** and the name of the app.
 
 Run from the **Functions menu**, the command adds the item that had focus when the menu opened, because the menu takes the app's focus with it.
@@ -250,6 +250,8 @@ Run from the **Functions menu**, the command adds the item that had focus when t
 To add an entry without an item in front of you, open **Content blacklist** and choose **New entry**. It asks which app the entry is for, with a search box, and then what the entry says and how it matches: **Exact text match**, **Beginning of text match**, **End of text match**, or **Unrestricted match**, which matches the entry anywhere in the text. Capital letters do not matter. An entry typed by hand drops an item's hint when it matches the hint, and drops an item's announcement when it matches the item's own text.
 
 An item's hint is the sentence an app gives about how to use the item, such as **double tap and hold to record** on a voice message button. When the item has a hint, only the hint is dropped: the item still says its name and its type, and it still works. When the item has no hint, that item's announcement is not made at all. Neither changes what takes focus, what a swipe moves to, or scrolling, so nothing becomes unreachable.
+
+An app can also give an extra announcement for an item's actions, such as the **double tap to activate, double tap and hold to record, swipe up to lock** that a chat app reads on its voice message button. That is part of the hint the reader gives the item, so it is the first thing the list offers, and picking it drops that whole hint: the item then says its name and its type only. It is matched against the hint as it is read, with **Unrestricted match**, so it catches the sentence actually heard. A typed entry with **Unrestricted match** can also match a piece of that announcement, such as **hold to record**, which drops only the actions announcement and leaves the rest of the hint.
 
 **Content blacklist** lists the apps that have entries. Opening an app lists its entries, each saying whether the hint or the whole announcement is dropped. To remove an entry, activate it twice: the first activation says **Activate again to remove this entry**, and the second removes it. **Remove all for this app** removes every entry for that app, and it also waits for a second activation. An app goes off the list with its last entry, since the list shows only the apps that have one. The list is included in the settings backup.
 

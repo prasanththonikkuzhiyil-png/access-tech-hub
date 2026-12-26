@@ -308,6 +308,14 @@ public class A11yAlertDialogWrapper implements DialogInterface {
     A11yAlertDialogWrapper.Builder setAdapter(
         @NonNull ListAdapter adapter, OnClickListener onClickListener);
 
+    /**
+     * See {@link AlertDialog.Builder#setSingleChoiceItems(CharSequence[], int, OnClickListener)}:
+     * the list's rows are single choices, and choosing one leaves the dialog open for its buttons.
+     */
+    @CanIgnoreReturnValue
+    A11yAlertDialogWrapper.Builder setSingleChoiceItems(
+        @NonNull CharSequence[] items, int checkedItem, OnClickListener onClickListener);
+
     /** See {@link AlertDialog.Builder#setPositiveButton(int, OnClickListener)} */
     A11yAlertDialogWrapper.Builder setPositiveButton(
         @StringRes int resId, OnClickListener listener);

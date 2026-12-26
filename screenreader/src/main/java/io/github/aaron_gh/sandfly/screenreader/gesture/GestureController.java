@@ -231,6 +231,7 @@ import io.github.aaron_gh.sandfly.utils.Performance;
 import io.github.aaron_gh.sandfly.utils.Performance.EventId;
 import io.github.aaron_gh.sandfly.utils.Role;
 import io.github.aaron_gh.sandfly.screenreader.blacklist.ContentBlacklist;
+import io.github.aaron_gh.sandfly.screenreader.compositor.SandFlyFeedbackProvider;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
 import io.github.aaron_gh.sandfly.utils.StringBuilderUtils;
 import io.github.aaron_gh.sandfly.utils.TreeDebug;
@@ -1425,11 +1426,17 @@ public class GestureController {
       }
     } else if (action.equals(
         service.getString(R.string.shortcut_value_content_blacklist_add))) {
-      // The item is shown with Add and Cancel first, as the menu's item is.
+      // What can be dropped is shown with Add and Cancel first, as the menu's item is.
+      AccessibilityNodeInfoCompat focusedNode =
+          accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false);
       service.addToContentBlacklist(
           ContentBlacklist.focusedItem(
-              accessibilityFocusMonitor.getAccessibilityFocus(
-                  /* useInputFocusIfEmpty= */ false)));
+              focusedNode,
+              SandFlyFeedbackProvider.spokenHint(
+                  service.getCompositorFlavor(),
+                  service,
+                  service.getGlobalVariables(),
+                  focusedNode)));
     } else if (action.equals(service.getString(R.string.shortcut_value_screen_grid))) {
       result = ScreenGrid.toggle(service);
     } else if (action.equals(service.getString(R.string.shortcut_value_saved_points))) {
@@ -2655,14 +2662,16 @@ public class GestureController {
   }
 
   /**
-   * Adds the item that {@code focused} describes to the content blacklist of its app, and says what
-   * happened. The Functions menu passes what it kept when it opened, since the app's focus has gone
-   * with the menu by the time one of its items runs; a gesture passes what is focused now.
+   * Adds the thing {@code candidate} names for the item that {@code focused} describes to the
+   * content blacklist of its app, and says what happened. The Functions menu passes what it kept
+   * when it opened, since the app's focus has gone with the menu by the time one of its items runs;
+   * a gesture passes what is focused now.
    */
-  public boolean addToContentBlacklist(ContentBlacklist.@Nullable Focused focused) {
+  public boolean addToContentBlacklist(
+      ContentBlacklist.@Nullable Focused focused, ContentBlacklist.@Nullable Candidate candidate) {
     ContentBlacklist.Entry added =
         ContentBlacklist.add(
-            SharedPreferencesUtils.getSharedPreferences(service), focused, service);
+            SharedPreferencesUtils.getSharedPreferences(service), focused, service, candidate);
     if (added == null) {
       speakUninterruptibly(service.getString(R.string.content_blacklist_nothing));
       return false;
@@ -2674,6 +2683,11 @@ public class GestureController {
   /** Says that a confirmation was cancelled, so that nothing was added. */
   public void sayNothingAdded() {
     speakUninterruptibly(service.getString(R.string.content_blacklist_cancelled));
+  }
+
+  /** Says that the item in front of the reader says nothing the content blacklist could drop. */
+  public void sayNothingToDrop() {
+    speakUninterruptibly(service.getString(R.string.content_blacklist_nothing_to_drop));
   }
 
   /**

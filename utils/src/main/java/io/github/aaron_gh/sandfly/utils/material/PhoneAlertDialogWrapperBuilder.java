@@ -91,6 +91,14 @@ class PhoneAlertDialogWrapperBuilder implements A11yAlertDialogWrapper.Builder {
 
   @CanIgnoreReturnValue
   @Override
+  public A11yAlertDialogWrapper.Builder setSingleChoiceItems(
+      @NonNull CharSequence[] items, int checkedItem, OnClickListener onClickListener) {
+    v7Builder.setSingleChoiceItems(items, checkedItem, onClickListener);
+    return this;
+  }
+
+  @CanIgnoreReturnValue
+  @Override
   public A11yAlertDialogWrapper.Builder setIcon(@DrawableRes int resId) {
     v7Builder.setIcon(resId);
     return this;

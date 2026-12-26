@@ -32,6 +32,7 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService
 import io.github.aaron_gh.sandfly.screenreader.blacklist.ContentBlacklist
+import io.github.aaron_gh.sandfly.screenreader.compositor.SandFlyFeedbackProvider
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils
 import io.github.aaron_gh.sandfly.utils.AccessibilityServiceCompatUtils
 import io.github.aaron_gh.sandfly.utils.DisplayUtils
@@ -140,9 +141,18 @@ object FunctionsMenu {
         AccessibilityServiceCompatUtils.getActiveWidow(service),
       )
     val hasTextField = node != null && AccessibilityNodeInfoUtils.isEditField(node)
-    // What the focused item said, for the item that adds it to the content blacklist: the app's
-    // focus has gone with the menu by the time that item runs.
-    val focused = ContentBlacklist.focusedItem(node)
+    // What the focused item said and the hint it is given as it is read, for the item that adds it
+    // to the content blacklist: the app's focus has gone with the menu by the time that item runs.
+    val focused =
+      ContentBlacklist.focusedItem(
+        node,
+        SandFlyFeedbackProvider.spokenHint(
+          service.getCompositorFlavor(),
+          service,
+          service.getGlobalVariables(),
+          node,
+        ),
+      )
     var alert: A11yAlertDialogWrapper? = null
 
     fun closeAndRun(command: Int) {
