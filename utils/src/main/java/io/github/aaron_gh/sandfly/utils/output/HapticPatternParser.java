@@ -166,6 +166,19 @@ public class HapticPatternParser {
   }
 
   @TargetApi(VERSION_CODES.R)
+  /**
+   * Whether any primitive of the composed form is below full scale, so that a stronger strength
+   * raises it. A pattern whose primitives are all at full scale has nothing left to raise.
+   */
+  private boolean hasStrengthLeft(int[] pattern, int start) {
+    for (int i = start; i + 1 < pattern.length; i += 3) {
+      if (pattern[i + 1] < SCALE_MAX) {
+        return true;
+      }
+    }
+    return false;
+  }
+
   private static boolean hasPatternPrimitives(Vibrator vibrator) {
     return vibrator.arePrimitivesSupported(PATTERN_PRIMITIVES);
   }
@@ -178,10 +191,14 @@ public class HapticPatternParser {
    */
   public VibrationEffect parse(int[] pattern) {
     int splitIndex = indexOf(pattern, SENTINEL_SEPARATOR);
-    // A composed effect cannot be stronger than its own full strength, so above full the pattern
+    // A composed effect goes on getting stronger until its primitives reach full strength, so a
+    // pattern with room left keeps it. A pattern already at full scale cannot get stronger, so it
     // plays a waveform instead: the amplitude form where the vibrator can vary its strength, and
     // otherwise its on and off times with longer pulses.
-    if (playsPrimitives && strength <= 1f && splitIndex >= 0 && BuildVersionUtils.isAtLeastR()) {
+    if (playsPrimitives
+        && splitIndex >= 0
+        && BuildVersionUtils.isAtLeastR()
+        && (strength <= 1f || hasStrengthLeft(pattern, splitIndex + 1))) {
       @Nullable VibrationEffect effect = parseComposition(pattern, splitIndex + 1);
       if (effect == null) {
         LogUtils.v(TAG, "Haptic primitive unsupported on this device");

@@ -76,21 +76,33 @@ class HapticPatternParserPrimitivesTest {
     assertNull(timings)
   }
 
+  /** The same pattern, with its primitive already at full scale, so strength cannot raise it. */
+  private val fullScalePattern = intArrayOf(0, 30, -9998, 8, 110, -9999, 1, 255, 0)
+
   @Test
-  fun aboveFullStrengthTheAmplitudeFormPlaysInsteadOfTheComposition() {
+  fun aboveFullStrengthKeepsTheCompositionWhileAPrimitiveIsBelowFull() {
     val parser = parser()
     parser.setStrength(2f)
-    parser.parse(pattern)
+    assertNotNull(parser.parse(pattern))
+    assertNull(timings)
+    assertNull(fallback)
+  }
+
+  @Test
+  fun aboveFullStrengthOnAFullScalePatternPlaysTheAmplitudeForm() {
+    val parser = parser()
+    parser.setStrength(2f)
+    parser.parse(fullScalePattern)
     assertArrayEquals(longArrayOf(12), timings)
     assertNull(fallback)
   }
 
   @Test
-  fun aboveFullStrengthWithoutAmplitudeControlLengthensTheOnAndOffTimes() {
+  fun aboveFullStrengthOnAFullScalePatternWithoutAmplitudeControlLengthensTheOnAndOffTimes() {
     val parser = parser(canVaryStrength = false)
     parser.setStrength(2f)
-    parser.parse(pattern)
-    // The composition cannot go past full, and this vibrator cannot vary its strength, so the
+    parser.parse(fullScalePattern)
+    // The composition cannot go past full and this vibrator cannot vary its strength, so the
     // pattern plays its on and off times with longer pulses.
     assertArrayEquals(longArrayOf(0, 45), fallback)
     assertNull(timings)

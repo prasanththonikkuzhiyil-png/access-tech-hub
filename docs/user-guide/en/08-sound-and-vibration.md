@@ -22,7 +22,7 @@ To turn off a single sound and keep the rest, see [](#sound-individual).
 The **Vibration** group of **Sound and vibration** has these settings. On devices without a vibrator, the group isn't shown.
 
 - **Vibration feedback**: plays the Access Tech Screen Reader vibrations. On by default. With it off, sounds still play.
-- **Vibration strength**: how strong vibrations are. Choose **Short**, **Medium**, **High** or **Extra high**. **Medium** is the default. **High** and **Extra high** vibrate longer, and on phones that can vary vibration strength they vibrate harder too; on phones that play composed haptic effects, they play the vibration as pulses instead, because a composed effect cannot be stronger than full.
+- **Vibration strength**: how strong vibrations are. Choose **Short**, **Medium**, **High** or **Extra high**. **Medium** is the default. **High** and **Extra high** make a vibration stronger where the phone allows it and longer where it does not.
 - **Vibration type**: how vibrations are played. The list shows only the types the vibrator can play, and the setting is hidden when only one type is available. Until you choose a type, Access Tech Screen Reader uses the first one in the list.
   - **Haptic effects**: composed effects such as clicks and ticks, on Android 11 and later with a vibrator that supports them.
   - **Pulses**: vibrations of varying strength, on vibrators that can vary their strength.
