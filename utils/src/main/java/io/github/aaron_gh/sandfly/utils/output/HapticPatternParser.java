@@ -165,11 +165,11 @@ public class HapticPatternParser {
     return types;
   }
 
-  @TargetApi(VERSION_CODES.R)
   /**
    * Whether any primitive of the composed form is below full scale, so that a stronger strength
    * raises it. A pattern whose primitives are all at full scale has nothing left to raise.
    */
+  @TargetApi(VERSION_CODES.R)
   private boolean hasStrengthLeft(int[] pattern, int start) {
     for (int i = start; i + 1 < pattern.length; i += 3) {
       if (pattern[i + 1] < SCALE_MAX) {
@@ -179,6 +179,8 @@ public class HapticPatternParser {
     return false;
   }
 
+  /** Whether the vibrator can play every primitive the patterns use. */
+  @TargetApi(VERSION_CODES.R)
   private static boolean hasPatternPrimitives(Vibrator vibrator) {
     return vibrator.arePrimitivesSupported(PATTERN_PRIMITIVES);
   }
