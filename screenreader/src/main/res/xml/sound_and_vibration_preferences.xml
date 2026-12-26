@@ -36,11 +36,13 @@
         android:key="@string/pref_vibration_key"
         android:summary="@string/summary_pref_vibration"
         android:title="@string/title_pref_vibration" />
-    <io.github.aaron_gh.sandfly.screenreader.preference.base.PercentSeekBarPreference
+    <io.github.aaron_gh.sandfly.screenreader.preference.base.VibrationStrengthPreference
         android:defaultValue="@integer/pref_vibration_strength_default"
         android:dependency="@string/pref_vibration_key"
+        android:entries="@array/pref_vibration_strength_entries"
+        android:entryValues="@array/pref_vibration_strength_values"
         android:key="@string/pref_vibration_strength_key"
-        android:max="200"
+        android:summary="%s"
         android:title="@string/title_pref_vibration_strength" />
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteListPreference
         android:dependency="@string/pref_vibration_key"

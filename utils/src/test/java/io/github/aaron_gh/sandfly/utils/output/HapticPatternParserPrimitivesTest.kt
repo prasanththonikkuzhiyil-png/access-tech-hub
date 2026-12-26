@@ -77,6 +77,24 @@ class HapticPatternParserPrimitivesTest {
   }
 
   @Test
+  fun aboveFullStrengthTheAmplitudeFormPlaysInsteadOfTheComposition() {
+    val parser = parser()
+    parser.setStrength(2f)
+    parser.parse(pattern)
+    assertArrayEquals(longArrayOf(12), timings)
+    assertNull(fallback)
+  }
+
+  @Test
+  fun aboveFullStrengthWithoutAnAmplitudeFormKeepsTheComposition() {
+    val parser = parser(canVaryStrength = false)
+    parser.setStrength(2f)
+    assertNotNull(parser.parse(pattern))
+    assertNull(timings)
+    assertNull(fallback)
+  }
+
+  @Test
   fun pulsesWithoutAnAmplitudeFormAreTheOnAndOffTimes() {
     val parser = parser()
     parser.setType(HapticPatternParser.TYPE_PULSES)

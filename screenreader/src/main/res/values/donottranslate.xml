@@ -144,7 +144,14 @@
     <string name="pref_soundback_volume_key">pref_soundback_volume</string>
     <string name="pref_soundback_volume_seekbar_key_int" translatable="false">pref_soundback_volume_seekbar_int</string>
     <string name="pref_vibration_strength_key" translatable="false">pref_vibration_strength</string>
-    <integer name="pref_vibration_strength_default">100</integer>
+    <!-- Vibration strength levels: 50 is full strength, which is what 100 percent used to be. -->
+    <integer name="pref_vibration_strength_default">50</integer>
+    <string-array name="pref_vibration_strength_values" translatable="false">
+        <item>25</item>
+        <item>50</item>
+        <item>75</item>
+        <item>100</item>
+    </string-array>
     <string name="pref_vibration_type_key" translatable="false">pref_vibration_type</string>
     <string-array name="pref_vibration_type_values" translatable="false">
         <item>effects</item>

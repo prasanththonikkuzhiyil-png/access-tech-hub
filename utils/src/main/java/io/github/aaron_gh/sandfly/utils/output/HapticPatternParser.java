@@ -54,6 +54,10 @@ public class HapticPatternParser {
   private static final int SENTINEL_SEPARATOR = -9999;
   private static final int AMPLITUDE_SEPARATOR = -9998;
   private static final float SCALE_MAX = 255f;
+  /** The Vibration strength setting that plays a pattern at its own strength. */
+  public static final int SETTING_AT_FULL_STRENGTH = 50;
+  /** The most the pulses of a pattern are stretched, so a strong setting stays crisp. */
+  private static final float MAX_STRETCH = 1.5f;
 
   private final Function<long[], VibrationEffect> waveformCreator;
   private final @Nullable BiFunction<long[], int[], VibrationEffect> amplitudeWaveformCreator;
@@ -115,6 +119,14 @@ public class HapticPatternParser {
   public static final float MAX_STRENGTH = 2f;
 
   /**
+   * The strength for a Vibration strength setting: {@link #SETTING_AT_FULL_STRENGTH} plays a pattern
+   * as it is, half of it is half strength, and twice it is {@link #MAX_STRENGTH}.
+   */
+  public static float strengthFromSetting(int setting) {
+    return Math.max(0f, Math.min(MAX_STRENGTH, setting / (float) SETTING_AT_FULL_STRENGTH));
+  }
+
+  /**
    * Sets how strong vibrations are, from 0 to {@link #MAX_STRENGTH} of their strength in the
    * pattern. Below 1, plain on and off patterns play at that share of full strength on vibrators
    * that can vary it. Above 1, amplitudes rise to at most full strength and the pulses of the
@@ -162,7 +174,13 @@ public class HapticPatternParser {
    */
   public VibrationEffect parse(int[] pattern) {
     int splitIndex = indexOf(pattern, SENTINEL_SEPARATOR);
-    if (playsPrimitives && splitIndex >= 0 && BuildVersionUtils.isAtLeastR()) {
+    // A composed effect cannot be stronger than its own full strength, so above full the pattern
+    // plays the amplitude form, which can be louder and can last longer.
+    boolean playsAboveFull = playsAmplitudes && amplitudeWaveformCreator != null;
+    if (playsPrimitives
+        && (strength <= 1f || !playsAboveFull)
+        && splitIndex >= 0
+        && BuildVersionUtils.isAtLeastR()) {
       @Nullable VibrationEffect effect = parseComposition(pattern, splitIndex + 1);
       if (effect == null) {
         LogUtils.v(TAG, "Haptic primitive unsupported on this device");
@@ -212,7 +230,7 @@ public class HapticPatternParser {
       int amplitude = pattern[start + 2 * i + 1];
       timings[i] =
           strength > 1f && amplitude > 0
-              ? Math.round(pattern[start + 2 * i] * strength)
+              ? Math.round(pattern[start + 2 * i] * stretch())
               : pattern[start + 2 * i];
       amplitudes[i] = scaled(amplitude);
     }
@@ -235,14 +253,31 @@ public class HapticPatternParser {
       pattern[i] = patternDefinition[i];
     }
 
-    if (strength < 1f && amplitudeWaveformCreator != null) {
+    if (strength != 1f && amplitudeWaveformCreator != null) {
       // The pattern alternates off and on times, starting with off.
       int[] amplitudes = new int[patternLength];
       for (int i = 1; i < patternLength; i += 2) {
         amplitudes[i] = scaled((int) SCALE_MAX);
       }
-      return amplitudeWaveformCreator.apply(pattern, amplitudes);
+      return amplitudeWaveformCreator.apply(stretched(pattern), amplitudes);
     }
     return waveformCreator.apply(pattern);
+  }
+
+  /** How much longer a pulse plays, above full strength, and never more than {@link #MAX_STRETCH}. */
+  private float stretch() {
+    return Math.min(strength, MAX_STRETCH);
+  }
+
+  /** On and off times with the on times stretched, above full strength. */
+  private long[] stretched(long[] timings) {
+    if (strength <= 1f) {
+      return timings;
+    }
+    long[] stretched = timings.clone();
+    for (int i = 1; i < stretched.length; i += 2) {
+      stretched[i] = Math.round(stretched[i] * stretch());
+    }
+    return stretched;
   }
 }

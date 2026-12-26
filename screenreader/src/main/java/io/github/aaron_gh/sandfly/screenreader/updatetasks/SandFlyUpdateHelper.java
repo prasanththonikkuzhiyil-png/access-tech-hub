@@ -17,6 +17,7 @@
 package io.github.aaron_gh.sandfly.screenreader.updatetasks;
 
 import android.content.SharedPreferences;
+import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService;
 import io.github.aaron_gh.sandfly.screenreader.eventprocessor.PhoneticLetterMode;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
@@ -35,5 +36,7 @@ public class SandFlyUpdateHelper {
     BatteryOptimizationCheck.check(service, sharedPreferences);
     PhoneticLetterMode.migrate(sharedPreferences, service.getResources());
     CacheCleanup.INSTANCE.run(service, sharedPreferences);
+    VibrationStrengthMigration.INSTANCE.migrate(
+        sharedPreferences, service.getString(R.string.pref_vibration_strength_key));
   }
 }

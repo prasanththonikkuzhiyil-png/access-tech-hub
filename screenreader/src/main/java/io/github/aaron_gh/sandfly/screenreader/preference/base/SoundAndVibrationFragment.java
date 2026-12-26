@@ -294,12 +294,6 @@ public class SoundAndVibrationFragment extends SandFlyBaseFragment {
             return true;
           });
     }
-    setUpPercentSlider(R.string.pref_vibration_strength_key);
-    if (findPreference(getString(R.string.pref_vibration_strength_key))
-        instanceof SeekBarPreference strength) {
-      strength.setMin(1);
-      strength.setMax(Math.round(HapticPatternParser.MAX_STRENGTH * 100));
-    }
     // Apps can set an audio capture policy only from Android 10.
     Preference keepOffCasts = findPreference(CapturePolicy.PREF_KEEP_OFF_CASTS);
     if (keepOffCasts != null && Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) {

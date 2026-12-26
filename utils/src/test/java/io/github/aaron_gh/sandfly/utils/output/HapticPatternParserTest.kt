@@ -107,17 +107,52 @@ class HapticPatternParserTest {
     val parser = parser(canVaryStrength = true)
     parser.setStrength(2f)
     parser.parse(intArrayOf(0, 20, -9998, 8, 110, 10, 0, 8, 150))
-    assertArrayEquals(longArrayOf(16, 10, 16), timings)
+    assertArrayEquals(longArrayOf(12, 10, 12), timings)
     assertArrayEquals(intArrayOf(220, 0, 255), amplitudes)
   }
 
   @Test
-  fun aStrongerStrengthLeavesOnAndOffTimesAlone() {
+  fun theStretchStopsAtOneAndAHalfHoweverStrong() {
+    val halfAgain = parser(canVaryStrength = true)
+    halfAgain.setStrength(1.5f)
+    halfAgain.parse(intArrayOf(0, 20, -9998, 8, 110, 10, 0, 8, 150))
+    val twice = parser(canVaryStrength = true)
+    twice.setStrength(2f)
+    twice.parse(intArrayOf(0, 20, -9998, 8, 110, 10, 0, 8, 150))
+    assertArrayEquals(longArrayOf(12, 10, 12), timings)
+  }
+
+  @Test
+  fun aStrongerStrengthGivesOnAndOffTimesAnAmplitudeAndLengthensThem() {
     val parser = parser(canVaryStrength = true)
+    parser.setStrength(1.5f)
+    parser.parse(intArrayOf(0, 25, 50, 25))
+    assertArrayEquals(longArrayOf(0, 38, 50, 38), timings)
+    assertArrayEquals(intArrayOf(0, 255, 0, 255), amplitudes)
+    assertNull(fallback)
+  }
+
+  @Test
+  fun aStrongerStrengthLeavesOnAndOffTimesAloneOnPhonesThatCannotVaryIt() {
+    val parser = parser(canVaryStrength = false)
     parser.setStrength(1.5f)
     parser.parse(intArrayOf(0, 25, 50, 25))
     assertArrayEquals(longArrayOf(0, 25, 50, 25), fallback)
     assertNull(timings)
+  }
+
+  @Test
+  fun theSettingIsLevelsOfFifty() {
+    assertArrayEquals(floatArrayOf(0.5f, 1f, 1.5f, 2f), floatArrayOf(
+      HapticPatternParser.strengthFromSetting(25),
+      HapticPatternParser.strengthFromSetting(50),
+      HapticPatternParser.strengthFromSetting(75),
+      HapticPatternParser.strengthFromSetting(100),
+    ), 0.0001f)
+    assertArrayEquals(floatArrayOf(0f, 2f), floatArrayOf(
+      HapticPatternParser.strengthFromSetting(0),
+      HapticPatternParser.strengthFromSetting(400),
+    ), 0.0001f)
   }
 
   @Test
