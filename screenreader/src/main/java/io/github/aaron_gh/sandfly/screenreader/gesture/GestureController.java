@@ -2661,23 +2661,32 @@ public class GestureController {
     }
   }
 
+  /** Says that there is no item to add, so that nothing was added. */
+  public void sayNothingToAdd() {
+    speakUninterruptibly(service.getString(R.string.content_blacklist_nothing));
+  }
+
   /**
-   * Adds the thing {@code candidate} names for the item that {@code focused} describes to the
-   * content blacklist of its app, and says what happened. The Functions menu passes what it kept
-   * when it opened, since the app's focus has gone with the menu by the time one of its items runs;
-   * a gesture passes what is focused now.
+   * Adds every part in {@code chosen} for the item {@code focused} describes to the content
+   * blacklist of its app, in one write, and says what happened.
    */
   public boolean addToContentBlacklist(
-      ContentBlacklist.@Nullable Focused focused, ContentBlacklist.@Nullable Candidate candidate) {
-    ContentBlacklist.Entry added =
-        ContentBlacklist.add(
-            SharedPreferencesUtils.getSharedPreferences(service), focused, service, candidate);
-    if (added == null) {
+      ContentBlacklist.@Nullable Focused focused, List<ContentBlacklist.Candidate> chosen) {
+    List<ContentBlacklist.Entry> added =
+        ContentBlacklist.addAll(
+            SharedPreferencesUtils.getSharedPreferences(service), focused, service, chosen);
+    if (added.isEmpty()) {
       speakUninterruptibly(service.getString(R.string.content_blacklist_nothing));
       return false;
     }
-    speakUninterruptibly(service.getString(R.string.content_blacklist_added, added.getAppName()));
+    speakUninterruptibly(
+        service.getString(R.string.content_blacklist_added, added.get(0).getAppName()));
     return true;
+  }
+
+  /** Says that nothing was ticked, so that nothing was added. */
+  public void sayNothingTicked() {
+    speakUninterruptibly(service.getString(R.string.content_blacklist_nothing_ticked));
   }
 
   /** Says that a confirmation was cancelled, so that nothing was added. */

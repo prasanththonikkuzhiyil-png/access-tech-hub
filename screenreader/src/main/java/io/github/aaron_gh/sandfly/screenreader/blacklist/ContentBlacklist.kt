@@ -89,7 +89,14 @@ object ContentBlacklist {
    * One of the things that can be dropped for an item, as the dialog that adds it offers them: what
    * [label] says, and the entry that [kind], [match] and [mode] would make.
    */
-  class Candidate(val kind: String, val match: String, val mode: String, val label: String)
+  class Candidate(
+    val kind: String,
+    val match: String,
+    val mode: String,
+    val label: String,
+    /** Whether the dialog shows this part ticked when it opens: what is not wanted is ticked. */
+    val startsTicked: Boolean,
+  )
 
   /**
    * The entries in memory, by app, so that an item costs a lookup by its own app rather than a look
@@ -254,6 +261,7 @@ object ContentBlacklist {
           spoken,
           MODE_CONTAINS,
           context.getString(R.string.content_blacklist_candidate_actions, spoken),
+          /* startsTicked= */ true,
         )
       )
     }
@@ -265,6 +273,7 @@ object ContentBlacklist {
           hint,
           MODE_EXACT,
           context.getString(R.string.content_blacklist_candidate_hint, hint),
+          /* startsTicked= */ true,
         )
       )
     }
@@ -276,6 +285,7 @@ object ContentBlacklist {
           text,
           MODE_EXACT,
           context.getString(R.string.content_blacklist_candidate_item, text),
+          /* startsTicked= */ false,
         )
       )
     }
@@ -302,35 +312,50 @@ object ContentBlacklist {
     focused: Focused?,
     context: Context,
     candidate: Candidate?,
-  ): Entry? {
-    if (focused == null || candidate == null) {
-      return null
+  ): Entry? = addAll(prefs, focused, context, listOfNotNull(candidate)).firstOrNull()
+
+  /**
+   * Adds one entry for every part [chosen], for the app [focused] is in, in one write, and returns
+   * what was added: nothing when nothing was chosen. An entry for this item that dropped its whole
+   * announcement before is replaced by what was chosen, so that adding the item again is how a
+   * person takes back the parts that entry dropped.
+   */
+  @JvmStatic
+  fun addAll(
+    prefs: SharedPreferences,
+    focused: Focused?,
+    context: Context,
+    chosen: List<Candidate>,
+  ): List<Entry> {
+    if (focused == null || chosen.isEmpty() || focused.app.isEmpty()) {
+      return emptyList()
     }
-    val match = normalize(candidate.match)?.take(MAX_TEXT) ?: return null
-    if (focused.app.isEmpty()) {
-      return null
+    val appName = Macros.appName(context, focused.app)
+    val announcement = announcementOf(focused.hint, focused.text)
+    val added =
+      chosen.mapNotNull { candidate ->
+        val match = normalize(candidate.match)?.take(MAX_TEXT) ?: return@mapNotNull null
+        Entry(
+          kind = candidate.kind,
+          app = focused.app,
+          appName = appName,
+          match = match,
+          mode = candidate.mode,
+          announcement = if (candidate.kind == KIND_ACTIONS) match else announcement,
+        )
+      }
+    if (added.isEmpty()) {
+      return emptyList()
     }
-    val entry =
-      Entry(
-        kind = candidate.kind,
-        app = focused.app,
-        appName = Macros.appName(context, focused.app),
-        match = match,
-        mode = candidate.mode,
-        announcement =
-          if (candidate.kind == KIND_ACTIONS) {
-            match
-          } else {
-            announcementOf(focused.hint, focused.text)
-          },
-      )
-    write(
-      prefs,
-      read(prefs).filterNot {
-        it.app == focused.app && it.kind == candidate.kind && it.match == match
-      } + entry,
-    )
-    return entry
+    val itemText = normalize(focused.text)
+    val kept =
+      read(prefs).filterNot { entry ->
+        entry.app == focused.app &&
+          (added.any { it.kind == entry.kind && it.match == entry.match } ||
+            (entry.kind == KIND_ITEM && !itemText.isNullOrEmpty() && entry.match == itemText))
+      }
+    write(prefs, kept + added)
+    return added
   }
 
   /**

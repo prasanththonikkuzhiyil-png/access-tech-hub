@@ -6651,10 +6651,10 @@ public class SandFlyService extends AccessibilityServiceCompat
   }
 
   /**
-   * Shows what can be dropped for the item {@code focused} describes, one of them chosen, with Add
-   * and Cancel, and adds the chosen one to the content blacklist of the item's app only when Add is
-   * chosen. The item is what was focused when the command ran: the Functions menu keeps it, since
-   * the focus goes with the menu, and a gesture passes what is focused now. An item that says
+   * Shows what can be dropped for the item {@code focused} describes, each part with a checkbox of
+   * its own, and adds the parts that are ticked to the content blacklist of the item's app only when
+   * Add is chosen. The item is what was focused when the command ran: the Functions menu keeps it,
+   * since the focus goes with the menu, and a gesture passes what is focused now. An item that says
    * nothing opens no dialog, since there would be nothing to show, and nothing is written for
    * Cancel, so a cancelled confirmation leaves no app behind.
    */
@@ -6664,7 +6664,8 @@ public class SandFlyService extends AccessibilityServiceCompat
     }
     if (focused == null) {
       // Said rather than shown: there is nothing to put in a dialog.
-      return gestureController.addToContentBlacklist(null, null);
+      gestureController.sayNothingToAdd();
+      return false;
     }
     List<ContentBlacklist.Candidate> candidates = ContentBlacklist.candidates(this, focused);
     if (candidates.isEmpty()) {
@@ -6673,11 +6674,12 @@ public class SandFlyService extends AccessibilityServiceCompat
       return false;
     }
     CharSequence[] labels = new CharSequence[candidates.size()];
+    // A real checkbox per row, so each row says whether it is checked as it is read.
+    final boolean[] ticked = new boolean[candidates.size()];
     for (int i = 0; i < labels.length; i++) {
       labels[i] = candidates.get(i).getLabel();
+      ticked[i] = candidates.get(i).getStartsTicked();
     }
-    // The first thing the item offers is chosen to begin with, so Add alone adds it.
-    final int[] chosen = {0};
     A11yAlertDialogWrapper.Builder builder =
         A11yAlertDialogWrapper.materialDialogBuilder(
                 DisplayUtils.getDisplayContextByWindow(
@@ -6686,14 +6688,25 @@ public class SandFlyService extends AccessibilityServiceCompat
                 getString(
                     R.string.content_blacklist_confirm_title,
                     Macros.appName(this, focused.getApp())))
-            .setSingleChoiceItems(
-                labels, chosen[0], (dialog, which) -> chosen[0] = which)
+            .setMultiChoiceItems(
+                labels, ticked, (dialog, which, isChecked) -> ticked[which] = isChecked)
             .setPositiveButton(
                 R.string.content_blacklist_confirm_add,
-                (dialog, which) ->
-                    gestureController.addToContentBlacklist(
-                        focused,
-                        candidates.get(Math.max(0, Math.min(chosen[0], candidates.size() - 1)))))
+                (dialog, which) -> {
+                  List<ContentBlacklist.Candidate> parts = new ArrayList<>();
+                  for (int i = 0; i < ticked.length; i++) {
+                    if (ticked[i]) {
+                      parts.add(candidates.get(i));
+                    }
+                  }
+                  if (parts.isEmpty()) {
+                    // Nothing ticked writes nothing: the list is shown again so it can be ticked.
+                    gestureController.sayNothingTicked();
+                    new Handler(Looper.getMainLooper()).post(() -> addToContentBlacklist(focused));
+                    return;
+                  }
+                  gestureController.addToContentBlacklist(focused, parts);
+                })
             .setNegativeButton(
                 R.string.content_blacklist_confirm_cancel,
                 (dialog, which) -> gestureController.sayNothingAdded());

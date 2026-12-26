@@ -322,4 +322,63 @@ class ContentBlacklistTest {
       ContentBlacklist.isItemSilenced(AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED, node),
     )
   }
+
+  @Test
+  fun oneAddWritesAnEntryForEachTickedPart() {
+    val focused =
+      ContentBlacklist.Focused(
+        "com.example.chat",
+        "Double tap and hold to record",
+        "Record",
+        "Double tap to activate, double tap and hold to record",
+      )
+    val candidates = ContentBlacklist.candidates(context, focused)
+    assertEquals(3, candidates.size)
+
+    val added =
+      ContentBlacklist.addAll(prefs, focused, context, candidates.filter { it.startsTicked })
+
+    assertEquals(2, added.size)
+    val kept = ContentBlacklist.read(prefs)
+    assertEquals(2, kept.size)
+    assertTrue(kept.any { it.isActions })
+    assertTrue(kept.any { it.isHint })
+    // The name and its type are unticked to begin with, so the item keeps them.
+    assertFalse(kept.any { !it.isHint && !it.isActions })
+  }
+
+  @Test
+  fun nothingTickedWritesNothing() {
+    val focused = ContentBlacklist.Focused("com.example.chat", "Hint", "Record")
+
+    val added = ContentBlacklist.addAll(prefs, focused, context, emptyList())
+
+    assertTrue(added.isEmpty())
+    assertTrue(ContentBlacklist.read(prefs).isEmpty())
+  }
+
+  @Test
+  fun addingTheItemAgainTakesBackTheEntryThatDroppedAllOfIt() {
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Record")
+    // An entry of the kind that drops the item's whole announcement, as an older version saved it.
+    ContentBlacklist.add(prefs, focused, context)
+    assertEquals(1, ContentBlacklist.read(prefs).size)
+
+    val again =
+      ContentBlacklist.Focused(
+        "com.example.chat",
+        "Double tap and hold to record",
+        "Record",
+        "Double tap to activate, double tap and hold to record",
+      )
+    ContentBlacklist.addAll(
+      prefs,
+      again,
+      context,
+      ContentBlacklist.candidates(context, again).filter { it.startsTicked },
+    )
+
+    val kept = ContentBlacklist.read(prefs)
+    assertFalse(kept.any { !it.isHint && !it.isActions })
+  }
 }

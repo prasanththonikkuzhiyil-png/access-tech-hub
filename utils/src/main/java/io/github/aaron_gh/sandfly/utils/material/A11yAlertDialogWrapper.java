@@ -316,6 +316,17 @@ public class A11yAlertDialogWrapper implements DialogInterface {
     A11yAlertDialogWrapper.Builder setSingleChoiceItems(
         @NonNull CharSequence[] items, int checkedItem, OnClickListener onClickListener);
 
+    /**
+     * See {@link AlertDialog.Builder#setMultiChoiceItems(CharSequence[], boolean[],
+     * OnMultiChoiceClickListener)}: each row carries a checkbox, so the row itself says whether it
+     * is checked, and choosing a row leaves the dialog open for its buttons.
+     */
+    @CanIgnoreReturnValue
+    A11yAlertDialogWrapper.Builder setMultiChoiceItems(
+        @NonNull CharSequence[] items,
+        @NonNull boolean[] checkedItems,
+        DialogInterface.OnMultiChoiceClickListener onMultiChoiceClickListener);
+
     /** See {@link AlertDialog.Builder#setPositiveButton(int, OnClickListener)} */
     A11yAlertDialogWrapper.Builder setPositiveButton(
         @StringRes int resId, OnClickListener listener);
