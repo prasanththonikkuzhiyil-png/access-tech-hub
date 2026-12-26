@@ -51,6 +51,9 @@ object ContentBlacklist {
    * app gives for its actions: nothing about how to use the item is said. */
   private const val KIND_ACTIONS = "actions"
 
+  /** An entry for words that are not said anywhere in an app: each is dropped wherever it is said. */
+  private const val KIND_WORDS = "words"
+
   /** How an entry matches: the whole text, its beginning, its end, or any part of it. */
   const val MODE_EXACT = "exact"
   const val MODE_START = "start"
@@ -83,13 +86,26 @@ object ContentBlacklist {
 
     val isActions: Boolean
       get() = kind == KIND_ACTIONS
+
+    val isWords: Boolean
+      get() = kind == KIND_WORDS
+
+    val isItem: Boolean
+      get() = kind == KIND_ITEM
   }
 
   /**
    * One of the things that can be dropped for an item, as the dialog that adds it offers them: what
    * [label] says, and the entry that [kind], [match] and [mode] would make.
    */
-  class Candidate(val kind: String, val match: String, val mode: String, val label: String)
+  class Candidate(
+    val kind: String,
+    val match: String,
+    val mode: String,
+    val label: String,
+    /** Whether the dialog shows this part ticked when it opens: what is not wanted is ticked. */
+    val startsTicked: Boolean,
+  )
 
   /**
    * The entries in memory, by app, so that an item costs a lookup by its own app rather than a look
@@ -254,6 +270,7 @@ object ContentBlacklist {
           spoken,
           MODE_CONTAINS,
           context.getString(R.string.content_blacklist_candidate_actions, spoken),
+          /* startsTicked= */ true,
         )
       )
     }
@@ -265,6 +282,7 @@ object ContentBlacklist {
           hint,
           MODE_EXACT,
           context.getString(R.string.content_blacklist_candidate_hint, hint),
+          /* startsTicked= */ true,
         )
       )
     }
@@ -276,6 +294,7 @@ object ContentBlacklist {
           text,
           MODE_EXACT,
           context.getString(R.string.content_blacklist_candidate_item, text),
+          /* startsTicked= */ false,
         )
       )
     }
@@ -302,36 +321,179 @@ object ContentBlacklist {
     focused: Focused?,
     context: Context,
     candidate: Candidate?,
-  ): Entry? {
-    if (focused == null || candidate == null) {
-      return null
+  ): Entry? = addAll(prefs, focused, context, listOfNotNull(candidate)).firstOrNull()
+
+  /**
+   * Adds one entry for every part [chosen], for the app [focused] is in, in one write, and returns
+   * what was added: nothing when nothing was chosen. An entry for this item that dropped its whole
+   * announcement before is replaced by what was chosen, so that adding the item again is how a
+   * person takes back the parts that entry dropped.
+   */
+  @JvmStatic
+  fun addAll(
+    prefs: SharedPreferences,
+    focused: Focused?,
+    context: Context,
+    chosen: List<Candidate>,
+  ): List<Entry> = addChosen(prefs, focused, context, chosen, emptyList())
+
+  /**
+   * Adds one entry for each part in [parts] and, when [words] is not empty, one entry for those
+   * words, for the app [focused] is in, in one write, and returns what was added: nothing when
+   * nothing was chosen. An entry for this item that dropped its whole announcement before is taken
+   * away in the same write, whether the parts, the words or both were ticked, so that adding the
+   * item again is how a person takes back what that entry dropped.
+   */
+  @JvmStatic
+  fun addChosen(
+    prefs: SharedPreferences,
+    focused: Focused?,
+    context: Context,
+    parts: List<Candidate>,
+    words: List<String>,
+  ): List<Entry> {
+    if (focused == null || focused.app.isEmpty()) {
+      return emptyList()
     }
-    val match = normalize(candidate.match)?.take(MAX_TEXT) ?: return null
-    if (focused.app.isEmpty()) {
-      return null
-    }
-    val entry =
-      Entry(
-        kind = candidate.kind,
-        app = focused.app,
-        appName = Macros.appName(context, focused.app),
-        match = match,
-        mode = candidate.mode,
-        announcement =
-          if (candidate.kind == KIND_ACTIONS) {
-            match
-          } else {
-            announcementOf(focused.hint, focused.text)
-          },
+    val appName = Macros.appName(context, focused.app)
+    val announcement = announcementOf(focused.hint, focused.text)
+    val added = ArrayList<Entry>()
+    for (candidate in parts) {
+      val match = normalize(candidate.match)?.take(MAX_TEXT) ?: continue
+      added.add(
+        Entry(
+          kind = candidate.kind,
+          app = focused.app,
+          appName = appName,
+          match = match,
+          mode = candidate.mode,
+          announcement = if (candidate.kind == KIND_ACTIONS) match else announcement,
+        )
       )
-    write(
-      prefs,
-      read(prefs).filterNot {
-        it.app == focused.app && it.kind == candidate.kind && it.match == match
-      } + entry,
-    )
-    return entry
+    }
+    val keptWords = words.mapNotNull { normalize(it) }.filter { it.isNotEmpty() }.distinct()
+    for (group in wordGroups(keptWords)) {
+      added.add(
+        Entry(
+          kind = KIND_WORDS,
+          app = focused.app,
+          appName = appName,
+          match = group,
+          mode = MODE_CONTAINS,
+          announcement = announcement,
+        )
+      )
+    }
+    if (added.isEmpty()) {
+      return emptyList()
+    }
+    val itemText = normalize(focused.text)
+    val kept =
+      read(prefs).filterNot { entry ->
+        entry.app == focused.app &&
+          (added.any { it.kind == entry.kind && it.match == entry.match } ||
+            (entry.kind == KIND_ITEM && !itemText.isNullOrEmpty() && entry.match == itemText))
+      }
+    write(prefs, kept + added)
+    return added
   }
+
+  /**
+   * The words of what an item says, in the order it says them and each one once, which the dialog
+   * offers to tick: the item's own text, the app's hint, and the hint the reader gives it.
+   */
+  @JvmStatic
+  fun words(focused: Focused?): List<String> {
+    if (focused == null) {
+      return emptyList()
+    }
+    val words = LinkedHashSet<String>()
+    for (part in listOf(focused.text, focused.hint, focused.spokenHint)) {
+      val normalized = normalize(part) ?: continue
+      for (word in normalized.split(' ')) {
+        if (word.isNotEmpty()) {
+          words.add(word)
+        }
+      }
+    }
+    return words.toList()
+  }
+
+  /**
+   * Adds an entry for [words], which are not said anywhere in the app [focused] is in, and returns
+   * it, or null when there is nothing to add.
+   */
+  @JvmStatic
+  fun addWords(
+    prefs: SharedPreferences,
+    focused: Focused?,
+    context: Context,
+    words: List<String>,
+  ): Entry? = addChosen(prefs, focused, context, emptyList(), words).firstOrNull()
+
+  /**
+   * [text] without the words that are not said in [app]: each is dropped wherever it appears in what
+   * is about to be said, matched as a whole word and without regard to case. Empty when every word
+   * of [text] is one of them.
+   */
+  @JvmStatic
+  fun dropWords(app: String?, text: CharSequence?): CharSequence {
+    val said = text ?: return ""
+    if (app.isNullOrEmpty() || said.isEmpty()) {
+      return said
+    }
+    val appEntries = entriesByApp[app] ?: return said
+    val words = HashSet<String>()
+    for (entry in appEntries) {
+      if (entry.kind != KIND_WORDS) {
+        continue
+      }
+      for (word in entry.match.split(' ')) {
+        val stripped = bare(word)
+        if (stripped.isNotEmpty()) {
+          words.add(stripped)
+        }
+      }
+    }
+    if (words.isEmpty()) {
+      return said
+    }
+    val kept = ArrayList<String>()
+    for (token in said.toString().split(' ')) {
+      if (token.isEmpty() || bare(token) in words) {
+        continue
+      }
+      kept.add(token)
+    }
+    return kept.joinToString(" ")
+  }
+
+  /**
+   * [words] in as many groups as they need, each joined into one entry's text under [MAX_TEXT]
+   * characters. A word is never cut: one longer than that is a group of its own, so that nothing
+   * ticked is dropped without being stored.
+   */
+  private fun wordGroups(words: List<String>): List<String> {
+    val groups = ArrayList<String>()
+    val group = StringBuilder()
+    for (word in words) {
+      if (group.isNotEmpty() && group.length + 1 + word.length > MAX_TEXT) {
+        groups.add(group.toString())
+        group.setLength(0)
+      }
+      if (group.isNotEmpty()) {
+        group.append(' ')
+      }
+      group.append(word)
+    }
+    if (group.isNotEmpty()) {
+      groups.add(group.toString())
+    }
+    return groups
+  }
+
+  /** [word] without the punctuation around it, lowercased, so that one word can be compared to it. */
+  private fun bare(word: String): String = word.trim { !it.isLetterOrDigit() }.lowercase()
 
   /**
    * Adds an entry typed by hand for [app], with [mode], and returns it, or null when [text] is

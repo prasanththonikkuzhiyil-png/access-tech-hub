@@ -20,6 +20,7 @@ import android.content.DialogInterface.OnCancelListener;
 import android.content.DialogInterface.OnClickListener;
 import android.content.DialogInterface.OnDismissListener;
 import android.content.DialogInterface.OnKeyListener;
+import android.content.DialogInterface.OnMultiChoiceClickListener;
 import android.graphics.drawable.Drawable;
 import androidx.appcompat.app.AlertDialog;
 import android.view.View;
@@ -94,6 +95,16 @@ class PhoneAlertDialogWrapperBuilder implements A11yAlertDialogWrapper.Builder {
   public A11yAlertDialogWrapper.Builder setSingleChoiceItems(
       @NonNull CharSequence[] items, int checkedItem, OnClickListener onClickListener) {
     v7Builder.setSingleChoiceItems(items, checkedItem, onClickListener);
+    return this;
+  }
+
+  @CanIgnoreReturnValue
+  @Override
+  public A11yAlertDialogWrapper.Builder setMultiChoiceItems(
+      @NonNull CharSequence[] items,
+      @NonNull boolean[] checkedItems,
+      OnMultiChoiceClickListener onMultiChoiceClickListener) {
+    v7Builder.setMultiChoiceItems(items, checkedItems, onMultiChoiceClickListener);
     return this;
   }
 
