@@ -294,26 +294,28 @@ object ProblemTest {
       return "no vibrator"
     }
     val amplitude = "amplitude control ${vibrator.hasAmplitudeControl()}"
-    val details =
+    // The id is public from Android 12, so a phone before that says so instead of showing a number.
+    val id =
+      if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) "vibrator ${vibrator.id}"
+      else "vibrator id needs Android 12"
+    val primitives =
       if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
         // The primitives Access Tech Screen Reader's patterns use, each with whether it plays here.
-        val primitives =
-          listOf(
-              "click" to VibrationEffect.Composition.PRIMITIVE_CLICK,
-              "quick rise" to VibrationEffect.Composition.PRIMITIVE_QUICK_RISE,
-              "slow rise" to VibrationEffect.Composition.PRIMITIVE_SLOW_RISE,
-              "quick fall" to VibrationEffect.Composition.PRIMITIVE_QUICK_FALL,
-              "tick" to VibrationEffect.Composition.PRIMITIVE_TICK,
-            )
-            .joinToString(", ") { (name, primitive) ->
-              // arePrimitivesSupported answers one flag for each primitive it is given.
-              "$name ${vibrator.arePrimitivesSupported(primitive)[0]}"
-            }
-        "vibrator ${vibrator.id}, $primitives"
+        listOf(
+            "click" to VibrationEffect.Composition.PRIMITIVE_CLICK,
+            "quick rise" to VibrationEffect.Composition.PRIMITIVE_QUICK_RISE,
+            "slow rise" to VibrationEffect.Composition.PRIMITIVE_SLOW_RISE,
+            "quick fall" to VibrationEffect.Composition.PRIMITIVE_QUICK_FALL,
+            "tick" to VibrationEffect.Composition.PRIMITIVE_TICK,
+          )
+          .joinToString(", ") { (name, primitive) ->
+            // arePrimitivesSupported answers one flag for each primitive it is given.
+            "$name ${vibrator.arePrimitivesSupported(primitive)[0]}"
+          }
       } else {
-        "vibrator id and primitives need Android 11"
+        "primitives need Android 11"
       }
-    return "$amplitude, $details"
+    return "$amplitude, $id, $primitives"
   }
 
   private fun checkStorage(context: Context): Check {
