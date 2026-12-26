@@ -2347,6 +2347,20 @@
     <string name="summary_pref_vibration">Vibrate when focus moves</string>
     <!-- Title of the slider that sets how strong SandFly's vibrations are, in percent. [CHAR LIMIT=40] -->
     <string name="title_pref_vibration_strength">Vibration strength</string>
+    <!-- Vibration strength choice: half of full strength. -->
+    <string name="vibration_strength_short">Short</string>
+    <!-- Vibration strength choice: full strength, and the default. -->
+    <string name="vibration_strength_medium">Medium</string>
+    <!-- Vibration strength choice: half again as strong, and its pulses last longer. -->
+    <string name="vibration_strength_high">High</string>
+    <!-- Vibration strength choice: twice full strength, as strong as the phone allows. -->
+    <string name="vibration_strength_extra_high">Extra high</string>
+    <string-array name="pref_vibration_strength_entries">
+        <item>@string/vibration_strength_short</item>
+        <item>@string/vibration_strength_medium</item>
+        <item>@string/vibration_strength_high</item>
+        <item>@string/vibration_strength_extra_high</item>
+    </string-array>
     <!-- Error under the field that opens when a percentage slider is activated. -->
     <string name="percent_slider_invalid">Enter a number from <xliff:g id="min" example="1">%1$d</xliff:g> to <xliff:g id="max" example="200">%2$d</xliff:g></string>
     <!-- Setting title. Chooses which kind of vibration SandFly plays: the phone's haptic effects, pulses of set strength, or plain on and off vibration. -->

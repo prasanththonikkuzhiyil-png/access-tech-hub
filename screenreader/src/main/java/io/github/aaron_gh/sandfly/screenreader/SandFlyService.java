@@ -366,6 +366,7 @@ import io.github.aaron_gh.sandfly.screenreader.utils.VerbosityPreferences;
 import io.github.aaron_gh.sandfly.utils.AccessibilityEventListener;
 import io.github.aaron_gh.sandfly.utils.monitor.RecentUserInput;
 import io.github.aaron_gh.sandfly.utils.ocr.LanguageTextRecognizer;
+import io.github.aaron_gh.sandfly.utils.output.HapticPatternParser;
 import io.github.aaron_gh.sandfly.utils.output.OutputMute;
 import io.github.aaron_gh.sandfly.utils.AccessibilityEventUtils;
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils;
@@ -5795,10 +5796,10 @@ public class SandFlyService extends AccessibilityServiceCompat
             && getBooleanPref(R.string.pref_vibration_key, R.bool.pref_vibration_default);
     feedbackController.setHapticEnabled(hapticEnabled);
     feedbackController.setHapticStrength(
-        prefs.getInt(
+        HapticPatternParser.strengthFromSetting(
+            prefs.getInt(
                 getString(R.string.pref_vibration_strength_key),
-                getResources().getInteger(R.integer.pref_vibration_strength_default))
-            / 100f);
+                getResources().getInteger(R.integer.pref_vibration_strength_default))));
     feedbackController.setVibrationType(
         prefs.getString(getString(R.string.pref_vibration_type_key), null));
 

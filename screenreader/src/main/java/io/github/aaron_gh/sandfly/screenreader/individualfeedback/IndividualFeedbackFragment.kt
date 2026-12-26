@@ -190,10 +190,12 @@ class IndividualFeedbackFragment : SandFlyBaseFragment() {
     val prefs = SharedPreferencesUtils.getSharedPreferences(context)
     val parser = HapticPatternParser(vibrator)
     parser.setStrength(
-      prefs.getInt(
-        context.getString(R.string.pref_vibration_strength_key),
-        context.resources.getInteger(R.integer.pref_vibration_strength_default),
-      ) / 100f
+      HapticPatternParser.strengthFromSetting(
+        prefs.getInt(
+          context.getString(R.string.pref_vibration_strength_key),
+          context.resources.getInteger(R.integer.pref_vibration_strength_default),
+        )
+      )
     )
     parser.setType(prefs.getString(context.getString(R.string.pref_vibration_type_key), null))
     vibrator.vibrate(parser.parse(pattern))
