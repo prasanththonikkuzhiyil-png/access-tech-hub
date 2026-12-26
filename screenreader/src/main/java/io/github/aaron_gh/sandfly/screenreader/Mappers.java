@@ -333,9 +333,11 @@ public final class Mappers {
       if (variables.isMediaPlayerAutoScroll(depth)
           || !variables.isFromScrollable(depth)
           || variables.isManualScroll(depth)
-          || variables.isNavigationScroll(depth)) {
-        // ScrollTicks sounds the user's own scrolls, once for each item. Scrolls that moving to the
-        // next or previous item makes are silent: the item spoken next says where focus went.
+          || (variables.isNavigationScroll(depth) && variables.isFromScrollAhead(depth))) {
+        // ScrollTicks sounds the user's own scrolls, once for each item. Scrolling ahead of the
+        // focused item, or through a list to collect its text, stays silent: nothing is being moved
+        // to. The scroll that moving to the next or previous item makes is sounded below, so a
+        // swipe that has to scroll is not silent while the list settles.
         return null;
       }
       float rate = (float) Math.pow(2.0f, (variables.scrollPercent(depth) / 50.0f) - 1);
@@ -659,6 +661,18 @@ public final class Mappers {
           (interpretation instanceof Interpretation.Scroll)
               && ((Interpretation.Scroll) interpretation).scroll.isFromNavigation;
       LogDepth.logVar(LOG_TAG, ++depth, "isNavigationScroll", result);
+      return result;
+    }
+
+    /**
+     * Whether the scroll is SandFly scrolling ahead of the focused item, or through a list to
+     * collect its text, which says nothing.
+     */
+    public boolean isFromScrollAhead(int depth) {
+      boolean result =
+          (interpretation instanceof Interpretation.Scroll)
+              && ((Interpretation.Scroll) interpretation).scroll.isFromScrollAhead;
+      LogDepth.logVar(LOG_TAG, ++depth, "isFromScrollAhead", result);
       return result;
     }
 

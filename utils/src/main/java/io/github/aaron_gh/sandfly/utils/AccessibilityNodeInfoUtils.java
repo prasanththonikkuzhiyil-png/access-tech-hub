@@ -1602,8 +1602,9 @@ public class AccessibilityNodeInfoUtils {
       if (diagnosticType != NONE) {
         DiagnosticOverlayUtils.appendLog(diagnosticType, node);
       }
-      // Show debug logs for #shouldFocusNode. Verbose logs will show for #isSpeakingNode
-      LogUtils.v(TAG, "%s %s", message, node);
+      // Debug, so that the reason a node is refused reaches a problem report: a report keeps this
+      // process's lines at debug and above. Verbose logs will show for #isSpeakingNode.
+      LogUtils.d(TAG, "%s %s", message, node);
     }
   }
 
