@@ -293,28 +293,27 @@ object ProblemTest {
     if (vibrator == null) {
       return "no vibrator"
     }
-    val id =
-      if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) "vibrator ${vibrator.id}"
-      else "vibrator id needs Android 10"
     val amplitude = "amplitude control ${vibrator.hasAmplitudeControl()}"
-    val primitives =
+    val details =
       if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
         // The primitives Access Tech Screen Reader's patterns use, each with whether it plays here.
-        listOf(
-            "click" to VibrationEffect.Composition.PRIMITIVE_CLICK,
-            "quick rise" to VibrationEffect.Composition.PRIMITIVE_QUICK_RISE,
-            "slow rise" to VibrationEffect.Composition.PRIMITIVE_SLOW_RISE,
-            "quick fall" to VibrationEffect.Composition.PRIMITIVE_QUICK_FALL,
-            "tick" to VibrationEffect.Composition.PRIMITIVE_TICK,
-          )
-          .joinToString(", ") { (name, primitive) ->
-            // arePrimitivesSupported answers one flag for each primitive it is given.
-            "$name ${vibrator.arePrimitivesSupported(primitive)[0]}"
-          }
+        val primitives =
+          listOf(
+              "click" to VibrationEffect.Composition.PRIMITIVE_CLICK,
+              "quick rise" to VibrationEffect.Composition.PRIMITIVE_QUICK_RISE,
+              "slow rise" to VibrationEffect.Composition.PRIMITIVE_SLOW_RISE,
+              "quick fall" to VibrationEffect.Composition.PRIMITIVE_QUICK_FALL,
+              "tick" to VibrationEffect.Composition.PRIMITIVE_TICK,
+            )
+            .joinToString(", ") { (name, primitive) ->
+              // arePrimitivesSupported answers one flag for each primitive it is given.
+              "$name ${vibrator.arePrimitivesSupported(primitive)[0]}"
+            }
+        "vibrator ${vibrator.id}, $primitives"
       } else {
-        "primitives need Android 11"
+        "vibrator id and primitives need Android 11"
       }
-    return "$id, $amplitude, $primitives"
+    return "$amplitude, $details"
   }
 
   private fun checkStorage(context: Context): Check {
