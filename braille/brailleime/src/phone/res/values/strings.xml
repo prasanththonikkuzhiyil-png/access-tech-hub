@@ -126,7 +126,7 @@
     1. Tap \"Settings\" below. On the next screen, turn on \"%1$s\"\n\n2. Open your regular keyboard, then tap switch input method %2$s (usually in the bottom right corner).\n\n3. Select \"%1$s.\"
   </string>
   <!-- Install Gboard if no switch keyboard option. [CHAR LIMIT=200] -->
-  <string name="use_brailleime_pref_dialog_case_ime_enabled_gboard">If you don\\'t see an option to switch keyboards, try installing %s, the Google keyboard.</string>
+  <string name="use_brailleime_pref_dialog_case_ime_enabled_gboard">If you don\'t see an option to switch keyboards, try installing %s, the Google keyboard.</string>
   <!-- How to use braille keyboard preference and dialog title. [CHAR LIMIT=200] -->
   <string name="use_brailleime_pref_dialog_case_ime_disabled_turn_on">
     1. Turn on braille keyboard below.\n\n2. Open your regular keyboard, then tap switch input method %2$s (usually in the bottom right corner).\n\n3. Select \"%1$s\".
