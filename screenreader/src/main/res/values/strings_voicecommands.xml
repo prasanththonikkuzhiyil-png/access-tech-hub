@@ -191,12 +191,6 @@
   <string name="voice_commands_notification">Notification</string>
   <!-- Voice-shortcut command to show notification page [CHAR_LIMIT=30] -->
   <string name="voice_commands_notifications">Notifications</string>
-  <!-- Voice-shortcut command to set verbosity with different format "Verbosity" with parameter low/high/custom [CHAR_LIMIT=50] -->
-  <string name="voice_commands_verbosity_parameter">Verbosity %s</string>
-  <!-- voice-shortcut command to set low/high/custom verbosity.[CHAR_LIMIT=50] -->
-  <string name="voice_commands_parameter_verbosity">%s verbosity</string>
-  <!-- voice-shortcut command to change verbosity to low/high/custom. [CHAR_LIMIT=70] -->
-  <string name="voice_commands_change_verbosity_to_parameter">Change verbosity to %s</string>
   <!-- Voice-shortcut command word to set the navigation granularity(ex.character, word). This is used to construct commands like "Navigation by word"[CHAR_LIMIT=30] -->
   <string name="voice_commands_navigation_by_parameter">Navigation by %s</string>
   <!-- Voice-shortcut command word to set the navigation granularity(ex.character, word). This is used to construct commands like "word navigation"[CHAR_LIMIT=30] -->
@@ -242,7 +236,7 @@
     <!-- Dialog message that explains to user that they do not have mic permissions on. [CHAR_LIMIT=100] -->
     <string name="voice_commands_no_mic_permissions">To use this feature, you must grant permission to use the microphone.</string>
     <!-- Dialog message that explains to user about the ability to use voice commands. [CHAR_LIMIT=100] -->
-    <string name="voice_commands_no_voice_recognition_ability"> Sorry! This feature is not available on your device</string>
+    <string name="voice_commands_no_voice_recognition_ability"> This feature is not available on your device</string>
     <!-- Dialog message that explains to user the an error occured while using voice commands. [CHAR_LIMIT=100] -->
     <string name="voice_commands_error">Could not recognize the voice command. Say it again.</string>
     <!-- Dialog message that explains to user that voice commands only partially understood. [CHAR_LIMIT=300] -->
@@ -250,7 +244,7 @@
     <!-- Dialog message that explains to user that nothing is spoken within the timeout for voice commands. [CHAR_LIMIT=100] -->
     <string name="voice_commands_timeout">Say \"<xliff:g example="Help" id="command">%1$s</xliff:g>\" for the list of all commands.</string>
     <!-- Dialog message that explains to the user that they requested speech recognizer too many times, causing an error. [CHAR_LIMIT=90]-->
-    <string name="voice_commands_many_requests">Please try again in a moment</string>
+    <string name="voice_commands_many_requests">Try again in a moment</string>
     <!-- Speech feedback message that some voice input from user is not recognized as voice command.  Ex. blah blah not recognized as voice command.[CHAR_LIMIT=300] -->
     <string name="voice_commands_echo_feedback_not_recognized">\"<xliff:g example="Nothing" id="command">%1$s</xliff:g>\" not recognized as voice command.</string>
     <!-- Speech feedback label voice commands executes successfully.[CHAR_LIMIT=300] -->

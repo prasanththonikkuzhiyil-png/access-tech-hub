@@ -764,6 +764,6 @@
     Source: String for notifying the drag has been cancelled.
     Description: This is spoken to the user. [CHAR_LIMIT=NONE]
   -->
-  <string name="drag_cancelled">Drag cancelled</string>
+  <string name="drag_cancelled">Drag canceled</string>
 
 </resources>

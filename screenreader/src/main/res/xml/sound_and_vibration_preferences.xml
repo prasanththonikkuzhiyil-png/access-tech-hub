@@ -6,6 +6,7 @@
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
         android:defaultValue="@bool/pref_soundback_default"
         android:key="@string/pref_soundback_key"
+        android:summary="@string/summary_pref_soundback"
         android:title="@string/title_pref_soundback" />
     <io.github.aaron_gh.sandfly.screenreader.preference.base.PercentSeekBarPreference
         android:dependency="@string/pref_soundback_key"
@@ -33,6 +34,7 @@
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
         android:defaultValue="@bool/pref_vibration_default"
         android:key="@string/pref_vibration_key"
+        android:summary="@string/summary_pref_vibration"
         android:title="@string/title_pref_vibration" />
     <io.github.aaron_gh.sandfly.screenreader.preference.base.PercentSeekBarPreference
         android:defaultValue="@integer/pref_vibration_strength_default"

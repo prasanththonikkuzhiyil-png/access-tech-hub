@@ -65,7 +65,7 @@
   <!-- The title of the keyboard tutorial editing text page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_editing_text_page_title">Editing text</string>
   <!-- The description of how to use editing text. [CHAR_LIMIT=NONE]-->
-  <string name="keyboard_tutorial_editing_text_page_text">When you enter a text field, browse mode will be temporarily turned off so that you can use all the keys to type. You will hear an announcement and a sound when it’s turned off. Once you leave the text field, browse mode will turn back on and you will hear another announcement and sound.\n\nPress Meta + Right arrow to enter a practice area.</string>
+  <string name="keyboard_tutorial_editing_text_page_text">When you enter a text field, browse mode will be temporarily turned off so that you can use all the keys to type. You will hear an announcement and a sound when it\'s turned off. Once you leave the text field, browse mode will turn back on and you will hear another announcement and sound.\n\nPress Meta + Right arrow to enter a practice area.</string>
   <!-- The title of the keyboard tutorial more browse mode page. [CHAR_LIMIT=NONE]-->
   <string name="keyboard_tutorial_more_browse_mode_page_title">More about browse mode</string>
   <!-- The description of how to use more browse mode. [CHAR_LIMIT=NONE]-->

@@ -36,17 +36,7 @@ public final class PreferenceActionHelper {
         R.string.privacy_policy_url,
         R.string.title_pref_show_privacy_policy,
         R.string.scan_the_qr_code,
-        R.string.alternate_privacy_policy),
-    WEB_PAGE_TERMS_OF_SERVICE(
-        R.string.tos_url,
-        R.string.title_pref_show_tos,
-        R.string.scan_the_qr_code,
-        R.string.alternate_tos),
-    WEB_PAGE_HELP(
-        R.string.help_url,
-        R.string.title_pref_help,
-        R.string.scan_the_qr_code,
-        R.string.alternate_help);
+        R.string.alternate_privacy_policy);
 
     @StringRes final int urlRes;
     // Compared with other form factors, the following fields are specific to Wear.

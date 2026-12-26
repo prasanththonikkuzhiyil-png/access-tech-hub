@@ -73,7 +73,7 @@
   <!-- Audial announcement that there is no button to send the text typed in a chat app. [CHAR_LIMIT=50] -->
   <string name="perform_action_no_send_button">No send button found</string>
   <!-- Audial announcement that notifies user to calibrate left/right fingers first. [CHAR LIMIT=200] -->
-  <string name="calibration_step1_hold_left_or_right_finger_announcement">Updating dot position. First, let’s record the dots on your %s.</string>
+  <string name="calibration_step1_hold_left_or_right_finger_announcement">Updating dot position. First, let\'s record the dots on your %s.</string>
   <!-- Audial announcement that notifies user to hold left/right three fingers. [CHAR LIMIT=250] -->
   <string name="calibration_hold_left_or_right_three_finger_announcement">Touch and hold the screen with the middle 3 fingers of your %s.</string>
   <!-- Audial announcement that notifies user to hold left/right four fingers. [CHAR LIMIT=250] -->
@@ -83,11 +83,11 @@
   <!-- Audial announcement that notifies user the remaining dots calibration done. [CHAR LIMIT=50] -->
   <string name="remaining_calibration_finish_announcement">All dot positions updated</string>
   <!-- Audial announcement that notifies user to calibrate left/right three fingers on the other hand. [CHAR LIMIT=250] -->
-  <string name="calibration_step2_hold_left_or_right_finger_announcement">Updated positions for dots 1, 2, and 3. Next, let’s record the dots on your %s.</string>
+  <string name="calibration_step2_hold_left_or_right_finger_announcement">Updated positions for dots 1, 2, and 3. Next, let\'s record the dots on your %s.</string>
   <!-- Audial announcement that notifies user to calibrate left/right four fingers on the other hand. [CHAR LIMIT=250] -->
-  <string name="eightDot_braille_calibration_step2_hold_left_or_right_finger_announcement">Updated positions for dots 1, 2, 3, and 7. Next, let’s record the dots on your %s.</string>
+  <string name="eightDot_braille_calibration_step2_hold_left_or_right_finger_announcement">Updated positions for dots 1, 2, 3, and 7. Next, let\'s record the dots on your %s.</string>
   <!-- Audial announcement that notifies user calibration failed. [CHAR LIMIT=140] -->
-  <string name="calibration_fail_announcement">Couldn’t update dot position.</string>
+  <string name="calibration_fail_announcement">Couldn\'t update dot position.</string>
   <!-- Audial announcement that tells user to try calibration again. [CHAR LIMIT=140] -->
   <string name="calibration_fail_try_again_announcement">Touch and hold the screen with %d fingers. Then try again.</string>
   <!-- Left hand. [CHAR LIMIT=35] -->
@@ -126,7 +126,7 @@
     1. Tap \"Settings\" below. On the next screen, turn on \"%1$s\"\n\n2. Open your regular keyboard, then tap switch input method %2$s (usually in the bottom right corner).\n\n3. Select \"%1$s.\"
   </string>
   <!-- Install Gboard if no switch keyboard option. [CHAR LIMIT=200] -->
-  <string name="use_brailleime_pref_dialog_case_ime_enabled_gboard">If you don\’t see an option to switch keyboards, try installing %s, the Google keyboard.</string>
+  <string name="use_brailleime_pref_dialog_case_ime_enabled_gboard">If you don\\'t see an option to switch keyboards, try installing %s, the Google keyboard.</string>
   <!-- How to use braille keyboard preference and dialog title. [CHAR LIMIT=200] -->
   <string name="use_brailleime_pref_dialog_case_ime_disabled_turn_on">
     1. Turn on braille keyboard below.\n\n2. Open your regular keyboard, then tap switch input method %2$s (usually in the bottom right corner).\n\n3. Select \"%1$s\".
@@ -313,7 +313,7 @@
   <!-- The summary of spell check. [CHAR_LIMIT=100] -->
   <string name="braille_keyboard_spell_check_summary">Check the spelling and grammar within a text box</string>
   <!-- The description of spell check description. [CHAR_LIMIT=400] -->
-  <string name="braille_keyboard_spell_check_description">You can use proofreading to check for spelling and grammar suggestions. When you’re typing or editing text, use 3 fingers to swipe left or right until you hear \"Proofread\".</string>
+  <string name="braille_keyboard_spell_check_description">You can use proofreading to check for spelling and grammar suggestions. When you\'re typing or editing text, use 3 fingers to swipe left or right until you hear \"Proofread\".</string>
   <!-- The button to reset all gestures. [CHAR_LIMIT=50] -->
   <string name="braille_keyboard_reset_all">Reset all gestures</string>
   <!-- Snackbar of reset all gestures. [CHAR_LIMIT=50] -->
@@ -346,9 +346,9 @@
 
   <!-- Not enough touch points dialog -->
   <!-- Not enough touch points dialog: title. [CHAR_LIMIT=100] -->
-  <string name="not_enough_touch_points_dialog_title">Your device doesn’t support braille keyboard</string>
+  <string name="not_enough_touch_points_dialog_title">Your device doesn\'t support braille keyboard</string>
   <!-- Not enough touch points dialog: message. [CHAR_LIMIT=200] -->
-  <string name="not_enough_touch_points_dialog_message">Your device doesn’t support enough touch points. For more information, contact your device manufacturer.</string>
+  <string name="not_enough_touch_points_dialog_message">Your device doesn\'t support enough touch points. For more information, contact your device manufacturer.</string>
   <!-- Not enough touch points dialog (from custom gestures): button. [CHAR_LIMIT=50] -->
   <string name="not_enough_touch_points_dialog_button" translatable="false">Close</string>
 
@@ -435,7 +435,7 @@
   <!-- Tutorial title. [CHAR_LIMIT=100] -->
   <string name="braille_tutorial_title">Braille keyboard tutorial</string>
   <!-- Tutorial intro description. [CHAR_LIMIT=500] -->
-  <string name="tutorial_intro_description">With the braille keyboard, you can tap your screen to enter 6-dot braille.\n\nYou’re using Unified English Braille. To switch your typing language, go to Access Tech Screen Reader settings.\n\nTo type braille, you need to hold and use your phone differently.</string>
+  <string name="tutorial_intro_description">With the braille keyboard, you can tap your screen to enter 6-dot braille.\n\nYou\'re using Unified English Braille. To switch your typing language, go to Access Tech Screen Reader settings.\n\nTo type braille, you need to hold and use your phone differently.</string>
   <!-- Title of a tutorial button that goes forward to next step. [CHAR_LIMIT=50] -->
   <string name="next_step">Next</string>
   <!-- Title of a tutorial button. [CHAR_LIMIT=100] -->
@@ -443,9 +443,9 @@
   <!-- Title of a tutorial button that skips the tutorial and opens the braille keyboard. [CHAR_LIMIT=50] -->
   <string name="skip_tutorial">Skip tutorial</string>
   <!-- Step of hold six fingers. [CHAR_LIMIT=400] -->
-  <string name="hold_six_fingers_description">You won’t be able to use regular Access Tech Screen Reader gestures in the braille keyboard.\n\nTo get started, let’s set up the position of the 6 braille dots when you type.</string>
+  <string name="hold_six_fingers_description">You won\'t be able to use regular Access Tech Screen Reader gestures in the braille keyboard.\n\nTo get started, let\'s set up the position of the 6 braille dots when you type.</string>
   <!-- Step of rotating to orientation landscape. [CHAR_LIMIT=400] -->
-  <string name="rotate_orientation_description_1">Starting now, you won’t be able to use regular Access Tech Screen Reader gestures. Access Tech Screen Reader isn’t available while using the braille keyboard.</string>
+  <string name="rotate_orientation_description_1">Starting now, you won\'t be able to use regular Access Tech Screen Reader gestures. Access Tech Screen Reader isn\'t available while using the braille keyboard.</string>
   <!-- Step of rotating to orientation landscape. [CHAR_LIMIT=400] -->
   <string name="rotate_orientation_description_2">To start, hold your phone like this, with the screen facing away from you.</string>
   <!-- Double tap to continue tutorial. [CHAR_LIMIT=100] -->
@@ -481,11 +481,11 @@
   <!-- Action of switching to next keyboard. [CHAR_LIMIT=40] -->
   <string name="result_swipe_down_3_fingers">NEXT KEYBOARD</string>
   <!-- Audial announcement that plays when in the rotate orientation state of tutorial. %1$s is a placeholder of another long announcement (See rotate_orientation_inactive_announcement). [CHAR LIMIT=2000] -->
-  <string name="rotate_orientation_announcement">Starting now, you won’t be able to use regular Access Tech Screen Reader gestures. Access Tech Screen Reader isn’t available while using the braille keyboard.\n\n%1$s</string>
+  <string name="rotate_orientation_announcement">Starting now, you won\'t be able to use regular Access Tech Screen Reader gestures. Access Tech Screen Reader isn\'t available while using the braille keyboard.\n\n%1$s</string>
   <!-- Audial announcement that plays when user is inactive in the rotate orientation state of tutorial. [CHAR LIMIT=1000] -->
-  <string name="rotate_orientation_inactive_announcement">First, turn your phone so the screen is facing away from you.\n\nNext, rotate the phone horizontally to landscape position. Your hands should grip the short ends of the phone. Your right hand should hold the end with the USB port. Rest your 3 middle fingers on the screen, and use your pinky and thumb to support the phone.\n\nWhen you’re ready, double tap the screen to continue.\n\nTo exit braille keyboard, swipe down toward the ground with 3 fingers. This switches back to your original keyboard.</string>
+  <string name="rotate_orientation_inactive_announcement">First, turn your phone so the screen is facing away from you.\n\nNext, rotate the phone horizontally to landscape position. Your hands should grip the short ends of the phone. Your right hand should hold the end with the USB port. Rest your 3 middle fingers on the screen, and use your pinky and thumb to support the phone.\n\nWhen you\'re ready, double tap the screen to continue.\n\nTo exit braille keyboard, swipe down toward the ground with 3 fingers. This switches back to your original keyboard.</string>
   <!-- Audial announcement that plays when in the rotate orientation continue state of tutorial. [CHAR LIMIT=1000] -->
-  <string name="rotate_orientation_continue_announcement">Your phone is in a vertical position. To continue, rotate your phone horizontally so the long side is on the bottom. Then turn the screen to face away from you. When you’re ready, double tap the screen to continue.</string>
+  <string name="rotate_orientation_continue_announcement">Your phone is in a vertical position. To continue, rotate your phone horizontally so the long side is on the bottom. Then turn the screen to face away from you. When you\'re ready, double tap the screen to continue.</string>
   <!-- Audial announcement that plays when in the type letter A state of tutorial. [CHAR LIMIT=1000] -->
   <string name="type_letter_a_announcement">Keep the screen faced away from you. Hold your phone in both hands, on the short edges of the phone, so that the middle 3 fingers of each hand can touch the screen.\n\nYour left index finger should be on dot 1. Now, tap dot 1 to type the letter “A”.</string>
   <!-- Audial announcement that plays when user is inactive in the tutorial state of type letter A. [CHAR LIMIT=1000] -->
@@ -505,19 +505,19 @@
   <!-- Audial announcement that plays when in the swipe down 2 fingers state of tutorial. [CHAR LIMIT=200] -->
   <string name="swipe_down_2_fingers_announcement">To hide the keyboard, swipe down with 2 fingers. Try it now.</string>
   <!-- Audial announcement that plays when user completes swipe down 2 fingers action. [CHAR LIMIT=500] -->
-  <string name="swipe_down_2_fingers_completed_announcement">Hide keyboard. Usually, this will hide the keyboard. The braille keyboard will stay open because you’re still in the tutorial.</string>
+  <string name="swipe_down_2_fingers_completed_announcement">Hide keyboard. Usually, this will hide the keyboard. The braille keyboard will stay open because you\'re still in the tutorial.</string>
   <!-- Audial announcement that plays when in the swipe down 3 fingers state of tutorial. [CHAR LIMIT=200] -->
   <string name="swipe_down_3_fingers_announcement">To switch to your other keyboard, swipe down with 3 fingers. Try it now.</string>
   <!-- Audial announcement that plays when user completes swipe down 3 fingers action. [CHAR LIMIT=1000] -->
-  <string name="swipe_down_3_fingers_completed_announcement">Next keyboard. Usually, this will switch to the next keyboard. This time, you’re staying in the braille keyboard because you’re still in the tutorial.</string>
+  <string name="swipe_down_3_fingers_completed_announcement">Next keyboard. Usually, this will switch to the next keyboard. This time, you\'re staying in the braille keyboard because you\'re still in the tutorial.</string>
   <!-- Audial announcement that plays when in the swipe up 3 fingers state of tutorial. [CHAR LIMIT=500] -->
   <string name="swipe_up_3_fingers_announcement">You can also type in tabletop mode by placing your phone flat on a table. To finish the tutorial, swipe up with 3 fingers, and find the finish tutorial option</string>
   <!-- Audial announcement that plays when users open the context menu. [CHAR LIMIT=1000] -->
-  <string name="open_context_menu_announcement">The options menu is open. Flip your phone back so it’s facing you and hold it normally. You can now use regular Access Tech Screen Reader gestures to navigate. Swipe right to see more options.</string>
+  <string name="open_context_menu_announcement">The options menu is open. Flip your phone back so it\'s facing you and hold it normally. You can now use regular Access Tech Screen Reader gestures to navigate. Swipe right to see more options.</string>
   <!-- Audial announcement that plays when in the hold six fingers state of tutorial. [CHAR LIMIT=500] -->
-  <string name="hold_six_fingers_announcement">%s\nPlace your device flat on a table. Then, touch and hold the screen with the middle 3 fingers of each hand in a position that’s comfortable for you to type.</string>
+  <string name="hold_six_fingers_announcement">%s\nPlace your device flat on a table. Then, touch and hold the screen with the middle 3 fingers of each hand in a position that\'s comfortable for you to type.</string>
   <!-- Audial announcement that plays when user is inactive in the hold six fingers state of tutorial. [CHAR LIMIT=500] -->
-  <string name="hold_six_fingers_inactive_announcement">Place your device flat on a table. Then, touch and hold the screen with the middle 3 fingers of each hand in a position that’s comfortable for you to type.</string>
+  <string name="hold_six_fingers_inactive_announcement">Place your device flat on a table. Then, touch and hold the screen with the middle 3 fingers of each hand in a position that\'s comfortable for you to type.</string>
   <!-- Audial announcement that plays when user exits tutorial. [CHAR LIMIT=500] -->
   <string name="finish_tutorial_announcement">Showing braille keyboard. Turn your phone so the screen is facing away from you. Rotate the phone horizontally to landscape position. Then start typing.</string>
   <!-- Audial announcement that plays when user performs the action of closing keyboard. [CHAR LIMIT=50] -->
@@ -535,7 +535,7 @@
   <!-- Audial announcement that plays when user performs the action of deleting a word. [CHAR LIMIT=50] -->
   <string name="perform_delete_word_announcement">Word deleted</string>
   <!-- Audial announcement that plays when user has tried a fixed number of instructions. %1$s is the instruction to teach the user how to complete the tutorial. [CHAR LIMIT=100] -->
-  <string name="continue_tutorial_announcement">Let’s continue the tutorial. %1$s</string>
+  <string name="continue_tutorial_announcement">Let\'s continue the tutorial. %1$s</string>
   <!-- Audial announcement that plays when user switches to on screen keyboard. [CHAR LIMIT=60] -->
   <string name="switch_on_screen_keyboard_announcement">Switching to braille touchscreen</string>
 

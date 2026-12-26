@@ -256,7 +256,7 @@
   <string name="cannot_paste_feedback">No text to paste; copy some texts first.</string>
   <string name="cannot_cut_feedback">No text to cut; select some text first.</string>
   <string name="cannot_delete_feedback">No text to delete; select some text first.</string>
-  <string name="message_in_reset_keymap_confirm_dialog">Are you sure that you would like to reset your shortcut keys for this keymap to their default values? Please note that this action cannot be undone.</string>
+  <string name="message_in_reset_keymap_confirm_dialog">Are you sure that you would like to reset your shortcut keys for this keymap to their default values? This action cannot be undone.</string>
   <string name="reset_button_in_reset_keymap_confirm_dialog">Reset</string>
   <string name="template_keycombo_menu_browse_mode_command">%1$s in browse mode</string>
   <string name="keycombo_unassigned">Unassigned</string>
@@ -866,7 +866,7 @@
   <string name="navigation_heading">Navigation</string>
   <string name="setting_selector_heading">Reading controls</string>
   <string name="dump_node_tree_description">Node tree has been printed to logs.</string>
-  <string name="report_gesture_description">Here are gestures performed recently. Please report which gesture is wrong and what is expected.</string>
+  <string name="report_gesture_description">Here are gestures performed recently. Report which gesture is wrong and what is expected.</string>
   <string name="update_welcome_sandfly_16.1">This Access Tech Screen Reader update introduces support for Describe screen in more languages and other quality improvements that make Access Tech Screen Reader easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Access Tech Screen Reader settings &gt; New features in Access Tech Screen Reader.</string>
   <string name="update_welcome_sandfly_16.1_tts">This Access Tech Screen Reader update introduces support for Describe screen in more languages and other quality improvements that make Access Tech Screen Reader easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Access Tech Screen Reader settings, then New features in Access Tech Screen Reader.</string>
   <string name="shortcut_for_dictation_title">Shortcut for voice typing</string>
@@ -1099,7 +1099,7 @@
   <string name="wear_new_feature_page_button_content_description">Finish</string>
   <string name="watch_remote_intent_success_confirmation_text">Opened on your phone</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Check connection</string>
-  <string name="watch_remote_intent_error_confirmation_text">Please check if the phone is connected.</string>
+  <string name="watch_remote_intent_error_confirmation_text">Check if the phone is connected.</string>
   <string name="image_qna_voice_input_empty">No speech recognised.</string>
   <string name="image_qna_answer_unavailable">No answer available.</string>
   <string name="title_pref_thick_border">Thick borders</string>
@@ -1116,23 +1116,23 @@
   <string name="detected_result">Detected: %1$s</string>
   <string name="title_image_caption">Describe image</string>
   <string name="image_caption_with_gemini_prefix">Describe this image. Do not use any markup in the response.</string>
-  <string name="image_qna_with_history">This is a conversation between a user and an AI assistant about the image. Please continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
+  <string name="image_qna_with_history">This is a conversation between a user and an AI assistant about the image. Continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
 **Instructions:**
 * Start your response with a one-sentence answer to the question
 * After that, you can elaborate with more detail if it seems helpful
 * Only give opinions if the user\'s intent is to get an opinion. Otherwise, stick to facts
 * If the user asks about the location of something on the screen, describe its position relative to the whole screen (e.g. \'in the tab bar near the top on the right side\') not relative to other visible elements on the screen. Think carefully to avoid mixing up left and right
-* If the user asks you to interact with the screen (e.g. tap, scroll, tap, search), you must respond \'Sorry, I can only answer questions about the screen at this time\'
+* If the user asks you to interact with the screen (e.g. Tap, scroll, tap, search), you must respond \'Sorry, I can only answer questions about the screen at this time\'
 * If the user asks about information that is not visible in the screenshot, clarify that the information is not shown on the screen and then answer the question based on your general knowledge
 * Do not use any markdown in your response.
 **Conversation history:**</string>
-  <string name="screen_qna_with_history">This is a conversation between a user and an AI assistant about the screen. Please continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
+  <string name="screen_qna_with_history">This is a conversation between a user and an AI assistant about the screen. Continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
 **Instructions:**
 * Start your response with a one-sentence answer to the question
 * After that, you can elaborate with more detail if it seems helpful
 * Only give opinions if the user\'s intent is to get an opinion. Otherwise, stick to facts
 * If the user asks about the location of something on the screen, describe its position relative to the whole screen (e.g. \'in the tab bar near the top on the right side\') not relative to other visible elements on the screen. Think carefully to avoid mixing up left and right
-* If the user asks you to interact with the screen (e.g. tap, scroll, tap, search), you must respond \'Sorry, I can only answer questions about the screen at this time\'
+* If the user asks you to interact with the screen (e.g. Tap, scroll, tap, search), you must respond \'Sorry, I can only answer questions about the screen at this time\'
 * If the user asks about information that is not visible in the screenshot, clarify that the information is not shown on the screen and then answer the question based on your general knowledge
 * Do not use any markdown in your response.
 **Conversation history:**</string>
@@ -1166,7 +1166,7 @@
   <string name="action_text_clear_like_button">Clear good response</string>
   <string name="action_text_clear_dislike_button">Clear bad response</string>
   <string name="action_not_supported">Action not supported.</string>
-  <string name="hint_select_action">Please select a supported action.</string>
+  <string name="hint_select_action">Select a supported action.</string>
   <string name="no_action_available">No actions.</string>
   <string name="actions_setting_not_enabled">Actions setting is not enabled.</string>
   <string name="confirm_download_icon_detection_title">Download needed for automatic icon descriptions</string>
@@ -1188,7 +1188,7 @@
   <string name="download_image_description_failed_hint">Can\'t download automatic image descriptions</string>
   <string name="downloading_all_image_captioning_hint">Downloading automatic image and icon descriptions</string>
   <string name="download_all_image_captioning_successful_hint">Automatic image and icon descriptions downloaded</string>
-  <string name="download_all_image_captioning_failed_hint">Can\'t download. Please try again later.</string>
+  <string name="download_all_image_captioning_failed_hint">Can\'t download. Try again later.</string>
   <string name="download_storage_error_hint">Storage is full. To download, free up %1$d MB in Settings &gt; Storage.</string>
   <string name="download_network_error_hint">Can\'t download. Check your connection and try again.</string>
   <string name="switch_icon_detection_dialog_title">Automatic icon descriptions</string>

@@ -712,6 +712,7 @@ class ThemeSoundsFragment : SandFlyBaseFragment() {
   private fun confirmReset() {
     val context = requireContext()
     AlertDialog.Builder(context)
+      .setTitle(R.string.theme_sounds_reset_title)
       .setMessage(R.string.theme_sounds_reset_confirm)
       .setPositiveButton(R.string.theme_sounds_reset_button) { _, _ ->
         if (!closing && available()) {

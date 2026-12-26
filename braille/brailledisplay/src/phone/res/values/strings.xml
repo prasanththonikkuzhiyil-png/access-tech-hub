@@ -4,7 +4,7 @@
   <!-- Name of the input method for typing using the braille keys on the display. [CHAR_LIMIT=30] -->
   <string name="braille_ime_name">Braille hardware keyboard</string>
   <!-- Name of the application. [CHAR_LIMIT=30] -->
-  <string name="bd_application_name">Android Accessibility Suite</string>
+  <string name="bd_application_name">Access Tech Screen Reader</string>
 
   <!-- Title for the wizard that guides the user through the process of setting up TalkBack braille keyboard. [CHAR_LIMIT=80] -->
   <string name="bd_ime_unavailable_activity_name">Access Tech Screen Reader braille keyboard unavailable</string>
@@ -83,7 +83,7 @@
   <!-- Banner button text: Show permission request dialog. [CHAR_LIMIT=50] -->
   <string name="bd_preferences_banner_permission_not_granted_system_dialog_button">Update permission</string>
   <!-- Banner message: Guide user to enable location for device. [CHAR_LIMIT=150] -->
-  <string name="bd_preferences_banner_location_settings_not_enabled_subtitle">To use braille display, %s needs access to your device’s location</string>
+  <string name="bd_preferences_banner_location_settings_not_enabled_subtitle">To use braille display, %s needs access to your device\'s location</string>
   <!-- Banner button text: Go to location settings. [CHAR_LIMIT=50] -->
   <string name="bd_preferences_banner_location_settings_not_enabled_button">Location settings</string>
   <!-- Braille display enabler title. [CHAR_LIMIT=45] -->
@@ -153,7 +153,7 @@
   <!-- Radio button for the uncontracted braille preference. [CHAR_LIMIT=45] -->
   <string name="bd_preference_braille_uncontracted">Uncontracted braille</string>
   <!-- Braille grade tips. [CHAR_LIMIT=400] -->
-  <string name="bd_braille_grade_tips">To quickly switch between contracted and uncontracted using a braille display, press space and dots 1, 2, 4, 5.\n\nThis command works if you’re using a language with both braille grades.</string>
+  <string name="bd_braille_grade_tips">To quickly switch between contracted and uncontracted using a braille display, press space and dots 1, 2, 4, 5.\n\nThis command works if you\'re using a language with both braille grades.</string>
 
   <!-- Braille display commands category page -->
   <!-- Braille display commands preference title. Displays an activity that shows the user key bindings for their device. [CHAR_LIMIT=40] -->
@@ -306,7 +306,7 @@
   <!-- Announced by TalkBack when no display is found while using learning mode. -->
   <!-- TODO: Update the string after approval. -->
   <!-- TODO: Update or add string for auto-launch learning mode. -->
-  <string name="bd_learning_mode_no_display_found" translatable="false">No display found, stopping learning mode. Please connect Braille display and relaunch learning mode.</string>
+  <string name="bd_learning_mode_no_display_found" translatable="false">No display found, stopping learning mode. Connect Braille display and relaunch learning mode.</string>
 
   <!-- Auto scroll -->
   <!-- Label for the auto scroll preference title. [CHAR_LIMIT=45] -->
@@ -395,9 +395,9 @@
   <string name="bd_preference_caption_summary">For videos and other media</string>
 
   <!-- Message for Bluetooth connection failed with specific device. %s is the device name comes from Bluetooth manager. [CHAR_LIMIT=80]-->
-  <string name="bd_bt_connection_with_device_failed_message">Can’t connect to %s. Try again.</string>
+  <string name="bd_bt_connection_with_device_failed_message">Can\'t connect to %s. Try again.</string>
   <!-- Message for Bluetooth connection failed without having a device information. [CHAR_LIMIT=80]-->
-  <string name="bd_bt_connection_failed_message">Can’t connect to braille display. Try again.</string>
+  <string name="bd_bt_connection_failed_message">Can\'t connect to braille display. Try again.</string>
   <!-- Message for remote Bluetooth error. [CHAR_LIMIT=80]-->
   <string name="bd_bt_connection_disconnected_message">Braille display disconnected</string>
 
@@ -830,9 +830,9 @@
 
   <!-- Navigation commands are unavailable while editing dialog -->
   <!-- Title of the dialog that notifies the user some commands are unavailable while editing. [CHAR_LIMIT=100] -->
-  <string name="bd_notify_navigation_commands_unavailable_dialog_title">Some commands aren’t available</string>
+  <string name="bd_notify_navigation_commands_unavailable_dialog_title">Some commands aren\'t available</string>
   <!-- Message of the dialog that notifies the user some commands are unavailable while editing. [CHAR_LIMIT=100] -->
-  <string name="bd_notify_navigation_commands_unavailable_dialog_message">Commands for navigation, braille settings, and some Access Tech Screen Reader features aren’t available while typing or editing.\n\nTo use these commands, first close the keyboard.</string>
+  <string name="bd_notify_navigation_commands_unavailable_dialog_message">Commands for navigation, braille settings, and some Access Tech Screen Reader features aren\'t available while typing or editing.\n\nTo use these commands, first close the keyboard.</string>
 
   <!-- Caption tutorial dialog -->
   <!-- Title of the dialog that notifies the user captions will show on their braille display. [CHAR_LIMIT=100] -->

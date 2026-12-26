@@ -522,6 +522,7 @@ class CommandFragment : SandFlyBaseFragment() {
   ) {
     val context = requireContext()
     AlertDialog.Builder(context)
+      .setTitle(R.string.command_remove_title)
       .setMessage(
         getString(
           R.string.command_replace_gesture,

@@ -4,8 +4,6 @@
     <string name="title_pref_scripts">Scripts</string>
     <!-- Switch on a script's page that keeps the script loaded, with its timers, while the screen is off. Shown only for scripts that allow it. [CHAR LIMIT=60] -->
     <string name="script_keep_running">Keep running with the screen off</string>
-    <!-- Summary of the Scripts settings entry. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_scripts">Change how Access Tech Screen Reader works in apps</string>
     <!-- Action that imports a script file. [CHAR LIMIT=40] -->
     <string name="script_import">Import script</string>
     <!-- Name of the action in other apps' share and open menus that installs a script in SandFly. [CHAR LIMIT=40] -->

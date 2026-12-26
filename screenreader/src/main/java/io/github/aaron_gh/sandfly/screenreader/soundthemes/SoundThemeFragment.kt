@@ -312,6 +312,7 @@ internal fun confirmRemove(
 ) {
   val context = fragment.requireContext()
   AlertDialog.Builder(context)
+    .setTitle(R.string.sound_theme_remove_title)
     .setMessage(
       fragment.getString(R.string.sound_theme_remove_confirm, SoundThemesFragment.nameOf(context, theme))
     )

@@ -296,8 +296,6 @@
     <string name="script_builder_speech_has_value">has %1$s</string>
     <!-- A text the speech, notification or announcement must contain, ignoring case; empty matches all. [CHAR LIMIT=60] -->
     <string name="script_builder_has_text_optional">Has text (empty: any)</string>
-    <!-- How a speech change changes the speech. [CHAR LIMIT=40] -->
-    <string name="script_builder_speech_how">Change</string>
     <!-- Choice: say a text instead. [CHAR LIMIT=40] -->
     <string name="script_builder_change_say">Say instead</string>
     <!-- Choice: say a text before. [CHAR LIMIT=40] -->
@@ -306,8 +304,6 @@
     <string name="script_builder_change_after">Say after</string>
     <!-- Choice: say nothing. [CHAR LIMIT=40] -->
     <string name="script_builder_change_silence">Say nothing</string>
-    <!-- Choice: replace a part of the speech. [CHAR LIMIT=40] -->
-    <string name="script_builder_change_replace_part">Replace a text</string>
     <!-- Summary of a speech change. [CHAR LIMIT=NONE] -->
     <string name="script_builder_change_say_value">Say instead: %1$s</string>
     <!-- Summary of a speech change. [CHAR LIMIT=NONE] -->

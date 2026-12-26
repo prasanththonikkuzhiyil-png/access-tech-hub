@@ -88,7 +88,7 @@
   <string name="voice_commands_error">Error recognising voice command</string>
   <string name="voice_commands_partial_result">Can\'t recognise this command. Say \'%1$s\' for the list of all commands.</string>
   <string name="voice_commands_timeout">Say \'%1$s\' for the list of all commands.</string>
-  <string name="voice_commands_many_requests">Please try again in a moment</string>
+  <string name="voice_commands_many_requests">Try again in a moment</string>
   <string name="voice_commands_echo_feedback_not_recognized">\'%1$s\' not recognised as voice command.</string>
   <string name="voice_commands_label_saved">Label saved</string>
   <string name="voice_commands_no_actions_feedback">No actions available</string>

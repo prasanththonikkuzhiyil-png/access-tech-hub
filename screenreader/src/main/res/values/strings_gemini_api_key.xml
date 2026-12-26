@@ -85,8 +85,10 @@
     <string name="title_pref_category_ai_services">AI services</string>
     <!-- Setting: which AI service describes images and screens. [CHAR LIMIT=40] -->
     <string name="title_pref_ai_provider">AI service</string>
+    <string name="summary_pref_ai_provider">Which service describes images, screens and text</string>
     <!-- Setting in AI services: the language that AI answers, descriptions and voice command replies are written in. [CHAR LIMIT=40] -->
     <string name="title_pref_ai_answer_language">Language of AI answers</string>
+    <string name="summary_pref_ai_answer_language">The language the service answers in</string>
     <!-- Choice of Language of AI answers: answers are in the language of the question, or for a description, of the text on the screen or in the image. [CHAR LIMIT=NONE] -->
     <string name="ai_answer_language_source">Language of the question or text</string>
     <!-- Spoken when the AI service reading control is adjusted and no AI service is set up in AI services settings. [CHAR LIMIT=NONE] -->

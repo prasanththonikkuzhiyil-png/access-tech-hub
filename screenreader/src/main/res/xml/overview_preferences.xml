@@ -3,11 +3,13 @@
   <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
       android:defaultValue="@bool/pref_overview_default"
       android:key="@string/pref_overview_key"
+      android:summary="@string/summary_pref_overview"
       android:title="@string/title_pref_overview"/>
   <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
       android:defaultValue="@bool/pref_overview_newest_last_default"
       android:dependency="@string/pref_overview_key"
       android:key="@string/pref_overview_newest_last_key"
+      android:summary="@string/summary_pref_overview_newest_last"
       android:title="@string/title_pref_overview_newest_last"/>
   <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteListPreference
       android:defaultValue="@string/pref_overview_columns_default"

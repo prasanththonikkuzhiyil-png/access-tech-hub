@@ -25,7 +25,7 @@
       Description: This is presented to the user on the accessibility settings view. [CHAR LIMIT=NONE]
     -->
     <string name="sandfly_service_description">
-      When Access Tech Screen Reader is on, it provides spoken feedback so that you can use your device without looking at the screen. This can be helpful for people who are blind or have low vision.\n\nTo navigate using Access Tech Screen Reader:\n•  Swipe right or left to move between items\n•  Double-tap to activate an item\n•  Drag two fingers to scroll\n\nTo turn off Access Tech Screen Reader:\n•  Tap the switch. You’ll see an outline. Double-tap the switch.\n•  On the confirmation message, tap OK. Then double-tap OK.
+      When Access Tech Screen Reader is on, it provides spoken feedback so that you can use your device without looking at the screen. This can be helpful for people who are blind or have low vision.\n\nTo navigate using Access Tech Screen Reader:\n•  Swipe right or left to move between items\n•  Double-tap to activate an item\n•  Drag two fingers to scroll\n\nTo turn off Access Tech Screen Reader:\n•  Tap the switch. You\'ll see an outline. Double-tap the switch.\n•  On the confirmation message, tap OK. Then double-tap OK.
     </string>
 
     <!-- TODO: Try to remove nbsp following li. -->
@@ -113,7 +113,7 @@
     <!-- Spoken when the screen has no place markers. [CHAR LIMIT=NONE] -->
     <string name="place_markers_none">No markers on this screen</string>
     <!-- Spoken when the screen has place markers, but none of their items is found. [CHAR LIMIT=NONE] -->
-    <string name="place_markers_not_found">No markers found on this screen</string>
+    <string name="place_markers_not_found">No markers on this screen</string>
     <!-- Spoken when a place marker can't be set or deleted because SandFly doesn't know yet which screen of the app is shown. [CHAR LIMIT=NONE] -->
     <string name="place_marker_screen_unknown">Screen unknown</string>
     <!-- Spoken when the place marker of the focused item is deleted. [CHAR LIMIT=NONE] -->
@@ -469,6 +469,8 @@
     <string name="title_pref_delete_voice_profile">Delete voice profile</string>
     <!-- Asks whether to remove a voice profile. [CHAR LIMIT=NONE] -->
     <string name="voice_profile_delete_confirm">Delete <xliff:g id="name" example="Reading">%1$s</xliff:g>?</string>
+    <!-- Title of the dialog that asks before a voice profile is deleted. [CHAR LIMIT=40] -->
+    <string name="voice_profile_delete_title">Remove voice profile</string>
     <!-- Button that removes a voice profile. [CHAR LIMIT=NONE] -->
     <string name="voice_profile_delete">Delete</string>
     <!--
@@ -562,7 +564,7 @@
     <!-- Title of the setting that keeps speech the user did not ask for, such as notifications, quiet while another app records with the microphone. [CHAR LIMIT=NONE] -->
     <string name="title_pref_mute_speech_while_recording">Quiet while recording</string>
     <!-- Summary of the setting that keeps speech the user did not ask for quiet while another app records with the microphone. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_mute_speech_while_recording">While an app records without headphones connected, Access Tech Screen Reader only speaks in answer to your gestures, keys and typing, and stays quiet for things such as notifications, so that they are not recorded.</string>
+    <string name="summary_pref_mute_speech_while_recording">While an app records without headphones connected, Access Tech Screen Reader only speaks in answer to your gestures, keys and typing, and stays quiet for things such as notifications, so that they are not recorded</string>
     <!--
       Source: Title for the "switch languages" toggle.
       Description: When on, text that an app marks as another language is spoken in that language. [CHAR LIMIT=NONE]
@@ -832,16 +834,8 @@
     <string name="title_pref_announce_ringer_mode">Ringer mode</string>
     <!-- [CHAR LIMIT=NONE] -->
     <string name="summary_pref_announce_ringer_mode">Say when the ringer is set to vibrate or silent</string>
-    <!-- Settings category for speech, sound, vibration, and the focus indicator. [CHAR LIMIT=40] -->
-    <string name="title_pref_category_feedback">Feedback</string>
-    <!-- Settings category for keyboards and braille. [CHAR LIMIT=40] -->
-    <string name="title_pref_category_typing_and_braille">Typing and braille</string>
-    <!-- Title of the settings screen for how touches focus and activate items: focus delay, lift to activate, single tap and the like. [CHAR LIMIT=40] -->
-    <string name="title_pref_touch_activation">Touch and activation</string>
     <!-- Title of the settings screen for where focus goes while moving through the screen: wrap around, new windows, tables and browse mode. [CHAR LIMIT=40] -->
     <string name="title_pref_navigation">Navigation</string>
-    <!-- Settings category for advanced settings, the tutorial, and help. [CHAR LIMIT=40] -->
-    <string name="title_pref_category_more">More</string>
     <!-- Title for preference that controls the volume of TalkBack's speech output. [CHAR LIMIT=25] -->
     <string name="title_pref_speech_volume">Speech volume</string>
     <!--
@@ -862,13 +856,13 @@
     <!-- Title of a switch in Gestures settings on Wear OS watches. Reserves two-finger single and double taps for Samsung's Vibration Watch feature, which tells the time through vibrations. [CHAR LIMIT=NONE] -->
     <string name="title_pref_reserve_vibration_watch_gestures">Reserve gestures for Vibration Watch</string>
     <!-- Summary of the Vibration Watch gesture switch. SandFly stops handling the two gestures; the user must separately enable Samsung's Vibration Watch feature in the watch's accessibility settings. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_reserve_vibration_watch_gestures">Stops Access Tech Screen Reader handling two-finger single and double taps so Samsung Vibration Watch can use them. Enable Vibration Watch in your watch’s accessibility settings.</string>
+    <string name="summary_pref_reserve_vibration_watch_gestures">Stops Access Tech Screen Reader handling two-finger single and double taps so Samsung Vibration Watch can use them. Enable Vibration Watch in your watch\'s accessibility settings.</string>
     <!-- Explanation shown instead of a gesture's assigned action when the Vibration Watch switch in Gestures settings makes its two-finger single or double tap unavailable to SandFly. [CHAR LIMIT=NONE] -->
     <string name="shortcut_reserved_for_vibration_watch">Reserved for Vibration Watch under Gestures</string>
     <!-- Title of the setting that moves calls to the speaker when the phone is away from the ear. [CHAR LIMIT=NONE] -->
     <string name="title_pref_speakerphone_away_from_ear">Switch to speaker away from ear</string>
     <!-- Summary of that setting. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_speakerphone_away_from_ear">During a call, switches to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up again.</string>
+    <string name="summary_pref_speakerphone_away_from_ear">During a call, switches to the speaker when you take the phone away from your ear, and back to the earpiece when you hold it up again</string>
     <!-- Summary of that setting when SandFly does not have the permission. The adb command is in the setup dialog. Not translated, so every language shows this English text. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_speakerphone_needs_permission" translatable="false">During a call, switches to the speaker when you take the phone away from your ear. Needs setup: select to see how.</string>
     <!-- Title of the setting that moves accessibility audio off the earpiece when Android leaves it there after a call. [CHAR LIMIT=NONE] -->
@@ -900,7 +894,7 @@
     <!-- Heading of the list of apps that connected to SandFly's speech service, each with a switch that allows it to speak through SandFly. [CHAR LIMIT=NONE] -->
     <string name="speech_control_apps_category">Apps</string>
     <!-- Shown in the list of apps on the Let other apps speak screen before any app has connected to SandFly's speech service. [CHAR LIMIT=NONE] -->
-    <string name="speech_control_no_apps">No app has connected yet.</string>
+    <string name="speech_control_no_apps">No app has connected yet</string>
     <!-- Title of the notification that asks whether an app may speak through SandFly. The app's name is filled in. [CHAR LIMIT=NONE] -->
     <string name="speech_control_ask_title">Allow <xliff:g id="app" example="Tasker">%1$s</xliff:g> to speak through Access Tech Screen Reader?</string>
     <!-- Text of that notification. [CHAR LIMIT=NONE] -->
@@ -950,8 +944,6 @@
       Description: Explains when phonetic letters will be spoken. [CHAR LIMIT=NONE]
     -->
     <string name="summary_pref_phonetic_letters">When you select keyboard keys or navigate by character, you\'ll hear an example along with each letter, like \"h, hotel\"</string>
-    <!-- Title of the setting for saying a word from a spelling alphabet, such as "hotel" for h, for letters such as keyboard keys and letters moved over by character. [CHAR LIMIT=40] -->
-    <string name="title_pref_phonetic_letters_mode">Speak letters phonetically</string>
     <!-- Title of the setting for saying a word from a spelling alphabet, such as "hotel" for h, for letters the user reviews: letters moved over by character and letters of spelled text. [CHAR LIMIT=60] -->
     <string name="title_pref_phonetic_letters_review">Speak letters phonetically when reviewing</string>
     <!-- Title of the setting for saying a word from a spelling alphabet, such as "hotel" for h, for letters the user types or deletes and keyboard keys. [CHAR LIMIT=60] -->
@@ -1118,7 +1110,6 @@
       Source: Summary subtext for speak container info setting.
       Description: Explains that container information will be spoken for list, grid or container . [CHAR LIMIT=NONE]
      -->
-    <string name="summary_speak_container_element_positions">Say when you enter or leave lists, grids, and other containers</string>
 
 
 
@@ -1216,17 +1207,13 @@
       Source: Summary subtext for the limit frequent content change announcement setting.
       Description: Explains that decision of content change announcement frequency. [CHAR LIMIT=NONE]
     -->
-    <string name="summary_pref_allow_frequent_content_change_announcement">Includes updates while downloading, following driving directions, and more. When turned off, you’ll still get less frequent updates.</string>
+    <string name="summary_pref_allow_frequent_content_change_announcement">Includes updates while downloading, following driving directions, and more. When turned off, you\'ll still get less frequent updates.</string>
 
     <!--
       Source: Preference for Explore by touch setting. This setting allows users to touch on-screen content to hear it spoken aloud.
       Description: The user can check or not check this. [CHAR LIMIT=40]
     -->
     <string name="title_pref_explore_by_touch">Explore by touch</string>
-    <!-- Category for gestures, menus or other controls. [CHAR LIMIT=40] -->
-    <string name="title_pref_category_controls">Controls</string>
-    <!-- Category summary for reduce latency. [CHAR LIMIT=NONE] -->
-    <string name="title_pref_category_reduce_latency_summary">These settings make Access Tech Screen Reader respond faster after you touch the screen</string>
     <!-- Label for the reset latency settings. [CHAR LIMIT=NONE]-->
     <string name="reset_latency_settings_title">Reset all delay settings</string>
     <!-- Preference for single-tap activation. When enabled, the user can place accessibility focus on an item and activate it using a single tap, rather than the default double-tap. [CHAR LIMIT=NONE]-->
@@ -1360,8 +1347,6 @@
     <string name="title_pref_welcome_screen">Welcome screen</string>
     <!-- Category for helping page or feedback. [CHAR LIMIT=60] -->
     <string name="title_pref_category_help_no_tutorial">Help</string>
-    <!-- Category for advanced settings. [CHAR LIMIT=60] -->
-    <string name="title_pref_advanced_settings">Advanced settings</string>
     <!--
       Source: Preference for showing mis-trigger prevention watermark on screen.
       Description: The user can check or not check this. [CHAR LIMIT=120]
@@ -1391,7 +1376,7 @@
     <!-- Summary of that switch when it is on but Android doesn't record Google Play yet, because Shizuku isn't available. [CHAR_LIMIT=NONE] -->
     <string name="summary_pref_play_installer_pending">On, but Google Play isn\'t recorded as the installer yet. Access Tech Screen Reader sets it when Shizuku is available.</string>
     <!-- Summary of that switch when it is on, SandFly reinstalled itself through Shizuku to record Google Play, and Android still records another installer. [CHAR_LIMIT=NONE] -->
-    <string name="summary_pref_play_installer_not_recorded">On, but Android didn\'t record Google Play as the installer when Access Tech Screen Reader reinstalled itself through Shizuku.</string>
+    <string name="summary_pref_play_installer_not_recorded">On, but Android didn\'t record Google Play as the installer when Access Tech Screen Reader reinstalled itself through Shizuku</string>
     <!-- A part of a notification that SandFly's notification list can speak: its title. [CHAR_LIMIT=NONE] -->
     <string name="notification_part_title">Title</string>
     <!-- A part of a notification that SandFly's notification list can speak: its text. [CHAR_LIMIT=NONE] -->
@@ -1445,8 +1430,10 @@
     <string name="title_pref_quick_settings_items">Quick settings panel</string>
     <!-- Title of the switch that makes the Overview action and Alt+Tab use SandFly's own overview instead of the system's. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_overview">Custom recent apps view</string>
+    <string name="summary_pref_overview">Open the Access Tech Screen Reader overview instead of the system one</string>
     <!-- Title of the switch that lists the most recent app last in SandFly's overview, which opens scrolled to the end of the list. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_overview_newest_last">Most recent app at the bottom</string>
+    <string name="summary_pref_overview_newest_last">List the most recent app last</string>
     <!-- Title of the setting for the number of columns of apps in SandFly's overview: 1 is a list, more is a grid. [CHAR_LIMIT=NONE] -->
     <string name="title_pref_overview_columns">Columns</string>
     <!-- Title of SandFly's own overview, the list of recent apps. [CHAR_LIMIT=NONE] -->
@@ -1709,16 +1696,12 @@
     <string name="four_finger_gestures_title">4 fingers</string>
 
   <!-- Verbosity preferences sub-activity -->
-    <!-- Verbosity preferences, presets. [CHAR LIMIT=40] -->
-    <string name="pref_verbosity_preset_title">Choose a preset</string>
     <!-- Verbosity preferences, presets, entry high [CHAR LIMIT=40] -->
     <string name="pref_verbosity_preset_entry_high">High</string>
     <!-- Verbosity preferences, presets, entry custom [CHAR LIMIT=40] -->
     <string name="pref_verbosity_preset_entry_custom">Custom</string>
     <!-- Verbosity preferences, presets, entry low [CHAR LIMIT=40] -->
     <string name="pref_verbosity_preset_entry_low">Low</string>
-    <!-- Verbosity preferences, preset settings category title. [CHAR LIMIT=40] -->
-    <string name="pref_verbosity_category_preset_settings_title">Verbosity details</string>
     <!-- Verbosity preferences, announce selected preset. -->
     <string name="pref_verbosity_preset_change"><xliff:g id="preset_name" example="High">%1$s</xliff:g> verbosity is now active.</string>
 
@@ -1795,8 +1778,6 @@
     <string name="keycombo_delete_keymap_button">Delete</string>
     <!-- Instruction when setting a shortcut in a keymap the user made, which takes any keys. [CHAR LIMIT=NONE] -->
     <string name="keycombo_assign_dialog_custom_keymap_instruction">Press the keys of the new shortcut.</string>
-    <!-- Navigation actions group name title [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_category_navigation">Navigation actions</string>
     <!-- Keyboard key combination assignment for Navigate to previous category (based on reading controls) [CHAR LIMIT=60] -->
     <string name="keycombo_menu_navigate_up">Navigate to previous category (based on reading controls)</string>
     <!-- Keyboard key combination assignment for Navigate to next category (based on reading controls) [CHAR LIMIT=60] -->
@@ -1837,18 +1818,12 @@
     <string name="keycombo_menu_navigate_next_link_second_key">Navigate to next link, second key</string>
     <!-- Keyboard shortcuts: a second keyboard shortcut for moving to the previous link, besides the one of Previous link, such as Shift + K in browse mode in the keyboard phone single-key keymap. [CHAR LIMIT=60] -->
     <string name="keycombo_menu_navigate_previous_link_second_key">Navigate to previous link, second key</string>
-    <!-- Keyboard key combination assignment for Navigate to next container [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_navigate_next_container">Navigate to next container</string>
-    <!-- Keyboard key combination assignment for Navigate to previous container [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_navigate_previous_container">Navigate to previous container</string>
     <!-- Keyboard key combination assignment for Perform click on focused item action [CHAR LIMIT=40] -->
     <string name="keycombo_menu_perform_click">Perform click</string>
     <!-- Keyboard key combination assignment for Perform double click on focused item action [CHAR LIMIT=40] -->
     <string name="keycombo_menu_perform_double_click">Perform double click</string>
     <!-- Keyboard key combination assignment for Perform long click on focused item action [CHAR LIMIT=40] -->
     <string name="keycombo_menu_perform_long_click">Perform long click</string>
-    <!-- Global actions group name title [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_category_global">Global actions</string>
     <!-- Keyboard key combination assignment for Press Back button action [CHAR LIMIT=40] -->
     <string name="keycombo_menu_global_back">Back</string>
     <!-- Keyboard key combination assignment for Press Home button action [CHAR LIMIT=40] -->
@@ -1897,10 +1872,6 @@
     <string name="keycombo_menu_granularity_increase">Next navigation setting</string>
     <!-- Keyboard key combination assignment for previous navigation action [CHAR LIMIT=40] -->
     <string name="keycombo_menu_granularity_decrease">Previous navigation setting</string>
-    <!-- Other actions group name title [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_category_other">Other actions</string>
-    <!-- Keyboard key combination assignment for Read from top visible item action [CHAR LIMIT=100] -->
-    <string name="keycombo_menu_other_read_from_top">Read from top</string>
     <!-- Keyboard key combination assignment for Read from cursor (relative to current focus) item  action [CHAR LIMIT=130] -->
     <string name="keycombo_menu_other_read_from_cursor_item">Read from focused item</string>
     <!-- Keyboard key combination assignment for Announce Table's Column Header [CHAR LIMIT=100] -->
@@ -1943,8 +1914,6 @@
     <string name="keycombo_menu_other_cycle_typing_echo">Cycle typing echo</string>
     <!-- Keyboard key combination assignment for show the keyboard shortcuts dialog. [CHAR LIMIT=60] -->
     <string name="keycombo_menu_other_show_keyboard_shortcuts_dialog">Show keyboard shortcuts list</string>
-    <!-- Element navigation actions group name title [CHAR LIMIT=40] -->
-    <string name="keycombo_menu_category_web">Element navigation actions</string>
     <!-- Keyboard shortcut text representation for reading current web page URL. [CHAR LIMIT=40] -->
     <string name="keycombo_menu_other_read_current_url">Speak page URL</string>
     <!-- Keyboard shortcut text representation for reading link URL in currently node. [CHAR LIMIT=40] -->
@@ -1991,12 +1960,6 @@
     <string name="title_pref_keymap_behavior_all">Defaults for all keymaps</string>
     <!-- Dialog shown before turning on Shortcuts of two keys in a row in a keymap where SandFly key + R or SandFly key + O has a shortcut. %1$s is the SandFly key, such as "Insert"; %2$s lists the commands, such as "Recognize text on screen, Review next line". [CHAR LIMIT=NONE] -->
     <string name="keymap_sequences_conflict"><xliff:g id="sandfly_key" example="Insert">%1$s</xliff:g> + R and <xliff:g id="sandfly_key" example="Insert">%1$s</xliff:g> + O start shortcuts of two keys in a row instead of running: <xliff:g id="commands" example="Recognize text on screen">%2$s</xliff:g>.</string>
-    <!-- Arrow key navigation shortcut that scrolls to show the content to the left, as Page up shows the content above. [CHAR LIMIT=40] -->
-    <string name="arrow_key_nav_page_left">Page left</string>
-    <!-- Arrow key navigation shortcut that scrolls to show the content to the right, as Page down shows the content below. [CHAR LIMIT=40] -->
-    <string name="arrow_key_nav_page_right">Page right</string>
-    <!-- Instructions in the dialog that assigns keys to an arrow key navigation shortcut. [CHAR LIMIT=NONE] -->
-    <string name="arrow_key_nav_assign_instruction">Press a key or two keys together, with or without modifier keys. Press Backspace to clear, Ctrl + Backspace to reset to default, Enter to save, or Escape to cancel.</string>
     <!-- Name of a command that turns keyboard practice on or off. While keyboard practice is on, each key pressed is spoken with the command it runs, and nothing runs. [CHAR LIMIT=60] -->
     <string name="keycombo_menu_toggle_key_practice">Turn keyboard practice on or off</string>
     <!-- Spoken when keyboard practice turns on: from now on, each key pressed is spoken with its command instead of running it. [CHAR LIMIT=NONE] -->
@@ -2142,7 +2105,7 @@
     <!-- Edit action failure message, when user tries to delete with no text selected [CHAR_LIMIT=100] -->
     <string name="cannot_delete_feedback">No text to delete, select some text first.</string>
     <!-- Message in confirm dialog to reset keymap -->
-    <string name="message_in_reset_keymap_confirm_dialog">Are you sure you would like to reset your shortcut keys for this keymap to their default values? Please note, this action cannot be undone.</string>
+    <string name="message_in_reset_keymap_confirm_dialog">Are you sure you would like to reset your shortcut keys for this keymap to their default values? This action cannot be undone.</string>
     <!-- Reset button in confirm dialog to reset keymap -->
     <string name="reset_button_in_reset_keymap_confirm_dialog">Reset</string>
 
@@ -2347,13 +2310,10 @@
     <string name="title_pref_time_text_after">Text after the time</string>
     <!-- Choice in the Sound list under Speak current date and time: no sound with the time. [CHAR LIMIT=40] -->
     <string name="value_time_sound_none">None</string>
-    <!-- Label for preferences that changes type typing related attributes. [CHAR LIMIT=60] -->
-    <string name="title_pref_latency_reduction">Reduce delay</string>
     <!--
       Source: Summary subtext for the "Reduce latency" setting.
       Description: go to a sub-page which contains settings for TalkBack latency. [CHAR LIMIT=NONE]
     -->
-    <string name="sandfly_latency_reduction_summary">Make Access Tech Screen Reader respond faster after you touch the screen</string>
     <!--
       Source: Summary subtext for the "Use pitch changes" setting.
       Description: Explains that feedback from the keyboard, e.g. when a user deletes an "A" and the phone speaks "A deleted", will be spoken in a higer pitched voice. [CHAR LIMIT=NONE]
@@ -2373,7 +2333,7 @@
       Source: Preference category for braille IME feature.
       Description: Explains why the braille keyboard preference is disabled. [CHAR LIMIT=NONE]
     -->
-    <string name="summary_pref_brailleime_disabled">Your device doesn’t support braille keyboard</string>
+    <string name="summary_pref_brailleime_disabled">Your device doesn\'t support braille keyboard</string>
     <!--
      Source: Preference for showing user how to control talkback speech settings.
      Description: This is used as a footer. [CHAR LIMIT=500]
@@ -2384,6 +2344,7 @@
       Description: The user can check or not check this. [CHAR LIMIT=25]
     -->
     <string name="title_pref_vibration">Vibration feedback</string>
+    <string name="summary_pref_vibration">Vibrate when focus moves</string>
     <!-- Title of the slider that sets how strong SandFly's vibrations are, in percent. [CHAR LIMIT=40] -->
     <string name="title_pref_vibration_strength">Vibration strength</string>
     <!-- Error under the field that opens when a percentage slider is activated. -->
@@ -2414,6 +2375,7 @@
       Description: The user can check or not check this. [CHAR LIMIT=25]
     -->
     <string name="title_pref_soundback">Sound feedback</string>
+    <string name="summary_pref_soundback">Play a sound when focus moves</string>
     <!--
       Source: Title for the preference that causes TalkBack to decrease audio volume of other applications during speech output.
       Description: The user can check or not check this. [CHAR LIMIT=35]
@@ -2431,6 +2393,7 @@
     <string name="title_pref_audio_output_device">Audio output device</string>
     <!-- Switch: SandFly's speech and sounds stay on the phone, and screen casting, mirroring and screen recording can't take them. -->
     <string name="title_pref_keep_speech_off_casts">Keep speech on the phone while casting</string>
+    <string name="summary_pref_keep_speech_off_casts">Keep speech on the phone when the screen is cast</string>
     <!--
       Source: Dialog title when choosing the audio output device.
       Description: Dialog title for selecting audio output target. [CHAR LIMIT=45]
@@ -2602,7 +2565,6 @@
       Source: Preference title.
       Description: This preference to control automatic image captioning. [CHAR_LIMIT=NONE]
     -->
-    <string name="title_pref_auto_image_captioning">Automatic descriptions</string>
 
   <!--
   Source: Preference title.
@@ -2662,7 +2624,7 @@
   <string name="dialog_message_detailed_ai_description">Selected images are sent to Google\'s Gemini API to be described. With On-device AI turned on, they\'re described on this phone instead and aren\'t sent.\n\nWith a free API key, Google may keep what it receives, use it to improve its products, and have people review it. Generative AI is experimental, so it will make mistakes. The <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> apply.</string>
 
   <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-  <string name="dialog_message_on_device_ai_description">You’ll hear a brief description when you focus on an image in supported apps.\n\nImages are processed on your device and never sent to Google. \n\nGenerative AI is experimental, so it will make mistakes. By continuing, you agree to <a href="https://policies.google.com/terms/generative-ai">Google\'s Terms of Service</a>.</string>
+  <string name="dialog_message_on_device_ai_description">You\'ll hear a brief description when you focus on an image in supported apps.\n\nImages are processed on your device and never sent to Google. \n\nGenerative AI is experimental, so it will make mistakes. By continuing, you agree to <a href="https://policies.google.com/terms/generative-ai">Google\'s Terms of Service</a>.</string>
 
   <!-- Click the button will open the instruction activity that educate the users. [CHAR LIMIT=40]-->
   <string name="enable_gemini">Turn on</string>
@@ -2677,7 +2639,7 @@
   <string name="dialog_message_gen_ai_tos_link">Google\'s Terms of Service</string>
 
   <!-- Message for AI feature downloading without the download progress. [CHAR LIMIT=NONE]  -->
-  <string name="message_aifeature_downloading">Downloading AI model. This may take a while. You’ll be notified when it’s complete.</string>
+  <string name="message_aifeature_downloading">Downloading AI model. This may take a while. You\'ll be notified when it\'s complete.</string>
   <!-- Message for AI feature downloading with the download progress. [CHAR LIMIT=NONE]  -->
   <string name="message_aifeature_downloading_with_progress">Downloading still in progress. <xliff:g id="Download progress" example="50">%1$d</xliff:g> of <xliff:g id="Feature size" example="4096">%2$d</xliff:g>MB downloaded.</string>
 
@@ -2817,12 +2779,8 @@
     <string name="shortcut_title_system_actions">System actions</string>
     <!-- Category for shortcuts related to reading control. [CHAR_LIMIT=40] -->
     <string name="shortcut_title_reading_control">Reading</string>
-    <!-- Category for shortcuts related to menu control. [CHAR_LIMIT=40] -->
-    <string name="shortcut_title_menu_control">Menu and controls</string>
     <!-- Category for shortcuts related to text editing. [CHAR_LIMIT=40] -->
     <string name="shortcut_title_text_editing">Text editing</string>
-    <!-- Category for shortcuts related to special features. [CHAR_LIMIT=40] -->
-    <string name="shortcut_title_special_features">Other</string>
     <!-- Category for shortcuts that open an app, listing the apps by name. [CHAR_LIMIT=40] -->
     <string name="shortcut_title_open_app">Open app</string>
     <!-- Title of the list of commands that run other features' accessibility shortcuts, such as Reading mode's. [CHAR_LIMIT=NONE] -->
@@ -2963,6 +2921,8 @@
     <string name="braille_commands_closed">Braille commands closed</string>
     <!-- Spoken when a braille cell typed in braille commands runs no command. %1$s is the cell, such as "dots 2 3 6". [CHAR LIMIT=NONE] -->
     <string name="braille_command_none">No command for <xliff:g id="cell" example="dots 2 3 6">%1$s</xliff:g></string>
+    <!-- Title of the dialog that asks before a braille command is cleared. [CHAR LIMIT=40] -->
+    <string name="braille_command_clear_title">Clear braille command</string>
     <!-- Spoken when the screen is ready for the braille cell to give a command. [CHAR LIMIT=NONE] -->
     <string name="braille_command_record_prompt">Type the braille cell</string>
     <!-- Spoken when braille commands can't change to the braille keyboard because no text field is being edited. [CHAR LIMIT=NONE] -->
@@ -3422,8 +3382,6 @@
     <string name="shortcut_speech_rate_decrease">Decrease speech rate</string>
     <!-- Keyboard key combination assignment for toggle selection [CHAR LIMIT=40]-->
     <string name="shortcut_toggle_selection">Start or end selection mode</string>
-    <!-- Keyboard key combination assignment for reset speech settings [CHAR LIMIT=40]-->
-    <string name="shortcut_reset_speech_settings" translatable="false">@string/reset_speech_rate_and_pitch</string>
     <!-- Keyboard key combination assignment for show tutorial [CHAR LIMIT=40]-->
     <string name="shortcut_show_tutorial">Open tutorial</string>
     <!-- Keyboard key combination assignment for toggle braille contracted mode [CHAR LIMIT=110]-->
@@ -4903,7 +4861,7 @@
     <!-- Title of the switch that runs a one-finger swipe once it has moved its first centimeter, before the finger lifts. [CHAR_LIMIT=60] -->
     <string name="title_pref_swipes_before_lift">Recognize swipes before lifting</string>
     <!-- Summary of the switch that runs one-finger swipes before the finger lifts: the gestures that it turns off. [CHAR_LIMIT=NONE] -->
-    <string name="summary_pref_swipes_before_lift">Turns off back-and-forth and angle gestures.</string>
+    <string name="summary_pref_swipes_before_lift">Turns off back-and-forth and angle gestures</string>
     <!-- Title of the switch that passes touches starting in Android's gesture navigation areas at the bottom, left and right edges of the screen to Android, so that Android's own navigation gestures (swipe up for Home, swipe up and hold for Recent apps, swipe in from a side for Back) work while SandFly is on. [CHAR_LIMIT=60] -->
     <string name="title_pref_android_gesture_navigation">Use Android navigation gestures</string>
     <!-- Summary of the switch that passes swipes from the screen edges to Android's gesture navigation: what it does and the gestures that it turns off. [CHAR_LIMIT=NONE] -->
@@ -5067,8 +5025,6 @@
     <string name="value_focus_delay_25ms">0.025 seconds</string>
     <string name="value_focus_delay_50ms">0.05 seconds</string>
     <string name="value_focus_delay_100ms_default">0.1 seconds (default)</string>
-    <!-- Label for a focus delay of 0.3 seconds, which isn't the default. [CHAR LIMIT=NONE]-->
-    <string name="value_focus_delay_300ms">0.3 seconds</string>
     <!-- Label for a focus delay of 0.5 seconds. [CHAR LIMIT=NONE]-->
     <string name="value_focus_delay_500ms">0.5 seconds</string>
     <!-- Label for a focus delay of 0.75 seconds. [CHAR LIMIT=NONE]-->
@@ -5087,7 +5043,7 @@
     <!-- Title of the setting that makes a quick tap activate the item under it. [CHAR LIMIT=40] -->
     <string name="title_pref_tap_to_activate">Tap to activate</string>
     <!-- Summary of Tap to activate. [CHAR LIMIT=NONE] -->
-    <string name="summary_pref_tap_to_activate">A tap that lifts before the item under it is focused activates the item.</string>
+    <string name="summary_pref_tap_to_activate">A tap that lifts before the item under it is focused activates the item</string>
     <!-- Summary of Hold to cancel. %1$s is the chosen time, such as "2 seconds", or "Off". [CHAR LIMIT=NONE] -->
     <string name="summary_pref_hold_to_cancel">%1$s. Lifting after holding the finger on an item this long activates nothing.</string>
     <!-- Value of Hold to cancel: holding the finger on an item doesn't cancel. [CHAR LIMIT=20] -->
@@ -5569,7 +5525,7 @@
     <string name="label_import_dialog_skip">Skip</string>
     <string name="label_import_dialog_override">Override</string>
 
-    <string name="label_export_empty">Nothing to export. You have not added any labels</string>
+    <string name="label_export_empty">Nothing to export. You have not added any labels.</string>
     <string name="label_export_failed">Label export failed</string>
     <string name="label_import_failed">Label import failed</string>
 
@@ -5577,7 +5533,7 @@
     <string name="label_import_succeeded">{count, plural, =0{No new labels} =1{# label updated} other{# labels updated}}</string>
 
     <string name="no_apps_to_import_labels">No applications found to import labels</string>
-    <string name="no_apps_to_export_labels">No applications found to export labels.</string>
+    <string name="no_apps_to_export_labels">No applications found to export labels</string>
     <string name="label_choose_app_to_import">Choose application to import labels:</string>
     <string name="label_choose_app_to_export">Choose application to export labels:</string>
 
@@ -5640,7 +5596,7 @@
     <!-- Title for dialog shown when a user starts to turn on diagnosis-mode for debugging. [CHAR LIMIT=NONE] -->
     <string name="dialog_title_diagnosis_mode">Enable diagnosis mode?</string>
     <!-- Message for dialog shown when a user starts to turn on diagnosis-mode for debugging. [CHAR LIMIT=NONE]  -->
-    <string name="dialog_message_diagnosis_mode">Diagnosis mode helps debugging.  Diagnosis mode overrides gesture tap with 4 fingers, to capture screen contents to system logs.  Screen contents may include personal information. \n\n Do you want to enable diagnosis mode?</string>
+    <string name="dialog_message_diagnosis_mode">Diagnosis mode helps with debugging. It overrides a four-finger tap to capture the screen to the system log. Screen contents may include personal information.\n\nDo you want to enable diagnosis mode?</string>
 
   <!-- Title for requesting phone permission in TalkBack. [CHAR LIMIT=NONE] -->
     <string name="title_request_phone_permission">Allow phone access?</string>
@@ -6099,7 +6055,7 @@
   <string name="tv_training_overview_step_title">How Access Tech Screen Reader works</string>
   <string name="tv_training_overview_step_summary">Access Tech Screen Reader is a screen reader. It reads aloud the text on the screen and gives you spoken feedback, so that you can use your device without looking at the screen.\n\nWith Access Tech Screen Reader on, a selected item on the screen is spoken aloud, sometimes with additional information or context added.\n\nPress Select to continue. The Select button is located at the center of the directional pad, which is the large, circular button at the top of your remote.</string>
   <string name="tv_training_remote_step_title">Using your remote</string>
-  <string name="tv_training_remote_step_summary">Move around the screen using the circle-shaped directional button at the top of your remote. To select, press the center of the directional button at the top of your remote.\n\nIn the second row on the left, you have the back button. On the right you have the voice Assistant button.\n\nIn the third row on the left, you have the home button. On the right is the mute button.\n\nIn the fourth row on the left, you have the YouTube shortcut. On the right is the Netflix shortcut.\n\nIn the bottom row there are two small buttons. The left button is the power button. The right will open your TV’s input menu.\n\nThe volume buttons are located at the right side of the remote.\n\nPress Select to continue.</string>
+  <string name="tv_training_remote_step_summary">Move around the screen using the circle-shaped directional button at the top of your remote. To select, press the center of the directional button at the top of your remote.\n\nIn the second row on the left, you have the back button. On the right you have the voice Assistant button.\n\nIn the third row on the left, you have the home button. On the right is the mute button.\n\nIn the fourth row on the left, you have the YouTube shortcut. On the right is the Netflix shortcut.\n\nIn the bottom row there are two small buttons. The left button is the power button. The right will open your TV\'s input menu.\n\nThe volume buttons are located at the right side of the remote.\n\nPress Select to continue.</string>
   <string name="tv_training_shortcut_step_title">Access Tech Screen Reader shortcut</string>
   <string name="tv_training_shortcut_step_summary">To access the Access Tech Screen Reader shortcut, press the down and back buttons at the same time and hold them down for 3 seconds. This will either turn on or turn off Access Tech Screen Reader.\n\nYou can also access this shortcut within your TV settings.\n\nPress Select to continue.</string>
 
@@ -6126,7 +6082,7 @@
   <!-- Announces when user dump the node tree log. This is spoken to the user. [CHAR_LIMIT=NONE]-->
   <string name="dump_node_tree_description">Node tree has been printed to logs.</string>
   <!-- The hint description provided to users to report gesture issues. [CHAR_LIMIT=NONE]-->
-  <string name="report_gesture_description">Here are gestures performed recently, please report which gesture is wrong and what is expected.</string>
+  <string name="report_gesture_description">Here are gestures performed recently. Report which gesture is wrong and what is expected.</string>
 
   <!-- The text about what's new in TalkBack 16.1. [CHAR_LIMIT=NONE]-->
   <string name="update_welcome_sandfly_16.1">This Access Tech Screen Reader update introduces support for Describe screen in more languages and other quality improvements that make Access Tech Screen Reader easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Access Tech Screen Reader settings > Help and feedback > New features.</string>
@@ -6149,7 +6105,7 @@
   <!-- The second instruction of the Announcing text formatting page. [CHAR_LIMIT=NONE]-->
   <string name="announcing_text_formatting_option2">Add a reading control for text formatting that will turn on or off the announcement of formatting changes.</string>
   <!-- The middle content of the Announcing text formatting page. [CHAR_LIMIT=NONE]-->
-  <string name="announcing_text_formatting_middle">When you’re ready to try it, here’s an example of formatted text:</string>
+  <string name="announcing_text_formatting_middle">When you\'re ready to try it, here\'s an example of formatted text:</string>
   <!-- The tail content of the Announcing text formatting page. [CHAR_LIMIT=NONE]-->
   <string name="announcing_text_formatting_tail">If you want to change how formatted text is announced, you can go to <xliff:g id="settings_path">%1$s</xliff:g>.</string>
   <!-- The path of the text formatting options in TalkBack Settings.  [CHAR_LIMIT=NONE]-->
@@ -6245,7 +6201,7 @@
   <!-- The text placed in the tutorial scrolling item to help notify user how to scroll. [CHAR_LIMIT=NONE] -->
   <string name="scrolling_item_text">Try scrolling by swiping up or down with 2 fingers</string>
   <!-- The text to notify user the scrolling has completed. [CHAR_LIMIT=NONE]-->
-  <string name="scrolling_text_completed">Great job! You\'ve scrolled to the bottom of the screen.\n\nSwipe right to find the next button.</string>
+  <string name="scrolling_text_completed">Great job. You\'ve scrolled to the bottom of the screen.\n\nSwipe right to find the next button.</string>
   <!-- For gestures page in tutorial. -->
   <!-- The title of system gestures page. [CHAR_LIMIT=NONE]-->
   <string name="system_gestures_title">Add 1 finger to system gestures</string>
@@ -6480,7 +6436,7 @@
   Source: The hint about continuing to find the finish button in container navigation tutorial.
   Description: In RTL language, "right" and "left" should be translated reverse. [CHAR_LIMIT=NONE]
   -->
-  <string name="container_find_finish_button_text">You’ve exited the list of containers. You can add containers to your reading controls anytime for easier access.\n\nSwipe right to find the finish button.</string>
+  <string name="container_find_finish_button_text">You\'ve exited the list of containers. You can add containers to your reading controls anytime for easier access.\n\nSwipe right to find the finish button.</string>
 
   <!-- The title of jump between containers page. [CHAR_LIMIT=NONE]-->
   <string name="jump_between_container_title">Jump between containers</string>
@@ -6519,7 +6475,7 @@
   <!-- The title of navigate by screen search page. [CHAR_LIMIT=NONE] -->
   <string name="screen_search_navigation_title">Navigate by screen search</string>
   <!-- The description about how to use screen search navigation. [CHAR_LIMIT=NONE]-->
-  <string name="screen_search_navigation_text">You can quickly move between different search results from screen search after you’ve selected a result.\n\nTo do this, use reading controls by swiping left or right with 3 fingers, and find the item called screen search.\n\nLet’s try it now. Below is a list of 3 buttons, all of them containing the text “action”. Search for “action” using screen search, then navigate by screen search to move between them.</string>
+  <string name="screen_search_navigation_text">You can quickly move between different search results from screen search after you\'ve selected a result.\n\nTo do this, use reading controls by swiping left or right with 3 fingers, and find the item called screen search.\n\nLet\'s try it now. Below is a list of 3 buttons, all of them containing the text “action”. Search for “action” using screen search, then navigate by screen search to move between them.</string>
   <!-- The text of buttons in screen search navigation page. [CHAR_LIMIT=NONE]-->
   <string name="screen_search_action_button_1_text">Action 1</string>
   <!-- The text of buttons in screen search navigation page. [CHAR_LIMIT=NONE]-->
@@ -6553,7 +6509,7 @@
   <!-- General image description tutorial playground page title. [CHAR_LIMIT=NONE] -->
   <string name="image_description_playground_title">Try getting image descriptions</string>
   <!-- General image description tutorial playground page content one. [CHAR_LIMIT=NONE] -->
-  <string name="image_description_playground_content_one">When you’re focused on an image, open the Access Tech Screen Reader menu and select “Describe image”.\n\nThere’s one photo below. Try getting a description for it.</string>
+  <string name="image_description_playground_content_one">When you\'re focused on an image, open the Access Tech Screen Reader menu and select “Describe image”.\n\nThere\'s one photo below. Try getting a description for it.</string>
   <!-- General image description tutorial playground page content two. [CHAR_LIMIT=NONE] -->
   <string name="image_description_playground_content_two">You can change image description settings anytime in Access Tech Screen Reader settings > AI descriptions and translation > Image and screen descriptions.</string>
   <!-- General image description tutorial playground page content two for TTS. [CHAR_LIMIT=NONE] -->
@@ -6663,7 +6619,7 @@
   <!-- Warning curved text shown on the Confirmation Dialog for the error result from the RemoteIntent. [CHAR_LIMIT=60] -->
   <string name="watch_remote_intent_error_confirmation_curved_text">Check connection</string>
   <!-- Warning message for the error result from the RemoteIntent. [CHAR_LIMIT=NONE] -->
-  <string name="watch_remote_intent_error_confirmation_text">Please check if the phone is connected.</string>
+  <string name="watch_remote_intent_error_confirmation_text">Check if the phone is connected.</string>
   <!-- A warning text to fill the place holder of voice input in image Q&A chat. [CHAR_LIMIT=NONE] -->
   <string name="image_qna_voice_input_empty">No speech recognized.</string>
   <!-- A warning text to fill the place holder of answer from Geimini in image Q&A chat. [CHAR_LIMIT=NONE] -->
@@ -6729,24 +6685,24 @@
   <!-- The prefix of a Gemini request for image captioning. [CHAR_LIMIT=60] -->
   <string name="image_caption_with_gemini_prefix">Describe this image. Do not use any markup in the response.</string>
   <!-- The prompt of Image Q&A that contains the dialog history. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_with_history">This is a conversation between a user and an AI assistant about the image. Please continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
+  <string name="image_qna_with_history">This is a conversation between a user and an AI assistant about the image. Continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
 **Instructions:**
 * Start your response with a one-sentence answer to the question
 * After that, you can elaborate with more detail if it seems helpful
 * Only give opinions if the user\'s intent is to get an opinion. Otherwise stick to facts
 * If the user asks about the location of something on the screen, describe its position relative to the whole screen (e.g. \"in the tab bar near the top on the right side\") not relative to other visible elements on the screen. Think carefully to avoid mixing up left and right
-* If the user asks you to interact with the screen (e.g. tap, scroll, tap, search), you must respond \"Sorry, I can only answer questions about the screen at this time\"
+* If the user asks you to interact with the screen (e.g. Tap, scroll, tap, search), you must respond \"Sorry, I can only answer questions about the screen at this time\"
 * If the user asks about information that is not visible in the screenshot, clarify that the information is not shown on the screen and then answer the question based on your general knowledge
 * Do not use any markdown in your response.
 **Conversation History:**</string>
   <!-- The prompt of Screen Q&A that contains the dialog history. [CHAR_LIMIT=NONE]-->
-  <string name="screen_qna_with_history">This is a conversation between a user and an AI assistant about the screen. Please continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
+  <string name="screen_qna_with_history">This is a conversation between a user and an AI assistant about the screen. Continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
 **Instructions:**
 * Start your response with a one-sentence answer to the question
 * After that, you can elaborate with more detail if it seems helpful
 * Only give opinions if the user\'s intent is to get an opinion. Otherwise stick to facts
 * If the user asks about the location of something on the screen, describe its position relative to the whole screen (e.g. \"in the tab bar near the top on the right side\") not relative to other visible elements on the screen. Think carefully to avoid mixing up left and right
-* If the user asks you to interact with the screen (e.g. tap, scroll, tap, search), you must respond \"Sorry, I can only answer questions about the screen at this time\"
+* If the user asks you to interact with the screen (e.g. Tap, scroll, tap, search), you must respond \"Sorry, I can only answer questions about the screen at this time\"
 * If the user asks about information that is not visible in the screenshot, clarify that the information is not shown on the screen and then answer the question based on your general knowledge
 * Do not use any markdown in your response.
 **Conversation History:**</string>
@@ -6849,7 +6805,7 @@
   <!-- The currently selected action in the actions setting in the selector is not supported by the currently focused node. [CHAR_LIMIT=70] -->
   <string name="action_not_supported">Action not supported. </string>
   <!-- Hint spoken when no action is selected or the previously selected action is not supported by the currently focused node. [CHAR_LIMIT=100]  -->
-  <string name="hint_select_action">Please select a supported action.</string>
+  <string name="hint_select_action">Select a supported action.</string>
   <!-- No actions available in the actions setting in the selector. [CHAR_LIMIT=70] -->
   <string name="no_action_available">No actions. </string>
   <!-- Actions setting is not enabled. [CHAR_LIMIT=100] -->

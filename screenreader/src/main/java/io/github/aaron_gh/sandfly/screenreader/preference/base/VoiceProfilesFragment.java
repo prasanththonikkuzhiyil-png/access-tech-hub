@@ -403,6 +403,7 @@ public class VoiceProfilesFragment extends SandFlyBaseFragment {
   private void confirmDelete(String id) {
     String name = nameOf(id);
     new AlertDialog.Builder(requireContext())
+        .setTitle(R.string.voice_profile_delete_title)
         .setMessage(getString(R.string.voice_profile_delete_confirm, name))
         .setPositiveButton(
             R.string.voice_profile_delete,

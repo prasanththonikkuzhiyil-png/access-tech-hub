@@ -4485,8 +4485,6 @@
     <item name="accessibility_tutorial_tag_touched" type="id"/>
     <string name="accessibility_tutorial_sandfly_is_off_dialog_do_not_show_again" translatable="false">accessibility_tutorial_talkback_is_off_dialog_do_not_show_again</string>
 
-    <string name="tos_url">http://www.google.com/mobile/toscountry</string>
-    <string name="help_url">https://support.google.com/accessibility/android/answer/6283677</string>
 
 
     <string name="dim_screen_timer">%1$d:%2$s</string>

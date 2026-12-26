@@ -6,8 +6,6 @@
      they are named in the app. -->
 <resources>
     <!-- Page title. [CHAR_LIMIT=60] -->
-    <string name="new_features_0_8_0_gestures_title">Gestures and touch</string>
-    <!-- Page title. [CHAR_LIMIT=60] -->
     <string name="new_features_0_8_0_keyboards_title">Keyboards and braille</string>
     <!-- Page title. [CHAR_LIMIT=60] -->
     <string name="new_features_0_8_0_voice_title">Voice commands and text editing</string>

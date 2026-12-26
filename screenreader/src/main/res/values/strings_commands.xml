@@ -26,6 +26,8 @@
     <string name="commands_category_sandfly">Access Tech Screen Reader</string>
     <!-- Heading above the gestures assigned to a command. [CHAR LIMIT=40] -->
     <string name="command_gestures">Gestures</string>
+    <!-- Title of the dialog that asks before a command is removed from its gesture, key or menu item. [CHAR LIMIT=40] -->
+    <string name="command_remove_title">Remove command</string>
     <!-- Heading above the keyboard shortcut of a command. [CHAR LIMIT=40] -->
     <string name="command_keyboard_shortcut">Keyboard shortcut</string>
     <!-- Button that assigns another gesture to the command shown. [CHAR LIMIT=40] -->
@@ -99,8 +101,6 @@
     <string name="item_list_current">Current</string>
     <!-- Heading of the other settings of the Reading controls or SandFly menu screen. [CHAR LIMIT=40] -->
     <string name="item_list_options">Options</string>
-    <!-- Heading above the groups of reading controls that aren't in the reading controls; tapping one adds it. [CHAR LIMIT=60] -->
-    <string name="item_list_not_in_reading_controls">Not in reading controls</string>
     <!-- Heading above the groups of SandFly menu items that aren't in the menu; tapping one adds it. [CHAR LIMIT=60] -->
     <string name="item_list_not_in_sandfly_menu">Not in Access Tech Screen Reader menu</string>
     <!-- Group of Speech settings: engine, voice profile, rate, pitch and volume. [CHAR LIMIT=40] -->

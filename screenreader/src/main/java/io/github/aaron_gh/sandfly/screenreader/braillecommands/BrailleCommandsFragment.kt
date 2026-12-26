@@ -68,6 +68,7 @@ class BrailleCellAssigner(private val fragment: Fragment, private val onChanged:
       return
     }
     MaterialAlertDialogBuilder(fragment.requireActivity())
+      .setTitle(R.string.braille_command_clear_title)
       .setMessage(
         context.getString(
           R.string.command_replace_gesture,

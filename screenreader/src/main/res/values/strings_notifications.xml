@@ -225,6 +225,7 @@
     <string name="notification_access_summary">Needed to stop reading a dismissed notification and for summaries</string>
     <!-- Switch: shaking the phone twice stops a notification being read. -->
     <string name="notification_shake_title">Shake to stop</string>
+    <string name="summary_notification_shake">Shake the phone to stop reading</string>
     <!-- Setting: how hard the phone must be shaken to stop reading. -->
     <string name="notification_shake_strength_title">Shake strength</string>
     <!-- Switch: moving a hand over the top of the screen stops a notification being read. -->
@@ -237,12 +238,16 @@
     <string name="notification_pocket_summary">A sensor that is covered when reading starts, as in a pocket, doesn\'t stop it</string>
     <!-- Switch: pressing volume up and volume down together stops a notification being read. -->
     <string name="notification_volume_keys_title">Press both volume keys</string>
+    <string name="summary_notification_volume_keys">Press both volume keys together to stop reading</string>
     <!-- Switch: dismissing a notification stops it being read. -->
     <string name="notification_dismiss_title">Stop when dismissed</string>
+    <string name="summary_notification_dismiss">Stop reading when you dismiss the notification</string>
     <!-- Switch: dismissing a notification on a watch also stops it being read. -->
     <string name="notification_watch_dismiss_title">Also when dismissed on a watch</string>
+    <string name="summary_notification_watch_dismiss">Also stop when dismissed on a paired watch</string>
     <!-- Switch: a notification that its app removes stops being read. -->
     <string name="notification_app_cancel_title">Stop when the app removes it</string>
+    <string name="summary_notification_app_cancel">Stop when the app removes the notification</string>
     <!-- Heading of the settings for reading all notifications at once. -->
     <string name="notification_category_summary">Summary</string>
     <!-- Settings entry that reads every notification in the notification shade. -->

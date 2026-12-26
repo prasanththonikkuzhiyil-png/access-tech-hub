@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
   <string name="braille_ime_name">Braille hardware keyboard</string>
-  <string name="bd_application_name">Android Accessibility Suite</string>
+  <string name="bd_application_name">Access Tech Screen Reader</string>
   <string name="bd_ime_unavailable_activity_name">Access Tech Screen Reader braille keyboard unavailable</string>
   <string name="bd_ime_disabled_dialog_title">Turn on Access Tech Screen Reader braille keyboard</string>
   <string name="bd_ime_disabled_dialog_message">To use your braille display for typing, go to input settings to turn it on</string>
@@ -137,7 +137,7 @@
   <string name="bd_browse_mode_on">Browse mode on</string>
   <string name="bd_browse_mode_off">Browse mode off</string>
   <string name="bd_new_device_found_announcement">One device found</string>
-  <string name="bd_no_devices_found">No devices found. Please try again.</string>
+  <string name="bd_no_devices_found">No devices found. Try again.</string>
   <string name="bd_preference_device_item_button_disconnect">Disconnect</string>
   <string name="bd_preference_device_item_button_connect">Connect</string>
   <string name="bd_preference_device_item_button_forget">Forget</string>

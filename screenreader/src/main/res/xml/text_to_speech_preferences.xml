@@ -214,12 +214,8 @@
         android:title="@string/title_pref_mute_speech_while_recording"
         android:summary="@string/summary_pref_mute_speech_while_recording" />
   </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
-  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
-      android:key="pref_speech_category_other_apps"
-      android:title="@string/speech_category_other_apps">
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
         android:fragment="io.github.aaron_gh.sandfly.screenreader.speechcontrol.SpeechControlFragment"
         android:key="pref_speech_control_screen"
         android:title="@string/title_pref_speech_control" />
-  </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
-</PreferenceScreen>
+  </PreferenceScreen>
