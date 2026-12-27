@@ -53,7 +53,6 @@ object ReadingControlCommands {
       Entry(Setting.KEYBOARD_ECHO_PHYSICAL, R.string.title_keyboard_echo_physical),
       Entry(Setting.KEYBOARD_ECHO_BRAILLE_KEYBOARD, R.string.title_keyboard_echo_braille_keyboard),
       Entry(Setting.KEYBOARD_ECHO_BRAILLE_DISPLAY, R.string.title_keyboard_echo_braille_display),
-      Entry(Setting.KEYBOARD_ECHO_HANDWRITING_KEYBOARD, R.string.title_keyboard_echo_handwriting_keyboard),
       Entry(Setting.CALL_VOLUME, R.string.quick_settings_call_volume),
       Entry(Setting.RING_VOLUME, R.string.quick_settings_ring_volume),
       Entry(Setting.NOTIFICATION_VOLUME, R.string.quick_settings_notification_volume),

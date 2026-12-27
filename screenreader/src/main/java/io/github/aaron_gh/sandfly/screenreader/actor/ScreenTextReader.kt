@@ -35,7 +35,6 @@ import io.github.aaron_gh.sandfly.screenreader.actor.gemini.DataFieldUtils
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiFailure
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.OcrRouter
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.DefaultProgressToneProvider
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.ProgressTonePlayer
 import io.github.aaron_gh.sandfly.utils.NetworkUtils
@@ -191,14 +190,7 @@ class ScreenTextReader(
    */
   private fun askAi(id: Int, image: Bitmap) {
     tones.play(/* playTone= */ true, /* delayPlayTone= */ false)
-    if (!LocalModelManager.get(service).answersRequests()) {
-      askServices(id, image)
-      return
-    }
-    askService(id, image) { text ->
-      if (id != generation) return@askService
-      if (!text.isNullOrEmpty()) speakAnswer(id, image, text, null) else askServices(id, image)
-    }
+    askServices(id, image)
   }
 
   /** Has the services that read images transcribe [image], and the AI service when none can. */
@@ -227,7 +219,7 @@ class ScreenTextReader(
   /** Asks the AI service for descriptions, or the on-device model, to transcribe [image]. */
   private fun askService(id: Int, image: Bitmap, report: (String?) -> Unit) {
     val requests =
-      ai ?: AiTextRequests(service, use = AiUse.DESCRIPTIONS, announce = ::speak).also { ai = it }
+      ai ?: AiTextRequests(service, use = AiUse.DESCRIPTIONS).also { ai = it }
     DataFieldUtils.encodeImageInBackground(image, /* recycle= */ false) { jpeg ->
       if (id != generation) {
         image.recycle()
@@ -262,13 +254,11 @@ class ScreenTextReader(
   }
 
   /**
-   * Whether the AI service for descriptions can be asked: on-device AI answers, or another service
-   * is set up, the user agreed to send images, or screenshots for [wholeScreen], and there is a
-   * network.
+   * Whether the AI service for descriptions can be asked: a service is set up, the user agreed to
+   * send images, or screenshots for [wholeScreen], and there is a network.
    */
   private fun aiAvailable(wholeScreen: Boolean): Boolean {
     if (!AiTextRequests.isSetUp(service, AiUse.DESCRIPTIONS)) return false
-    if (LocalModelManager.get(service).answersRequests()) return true
     val agreed =
       SharedPreferencesUtils.getBooleanPref(
         SharedPreferencesUtils.getSharedPreferences(service),

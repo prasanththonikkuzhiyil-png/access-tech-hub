@@ -72,7 +72,7 @@ A report always includes the fields you filled in and the version and build numb
 - The last announcements, notifications, toasts and window names that apps sent, with the app that sent each and the start of its text.
 - The windows on the screen each time Report a problem was opened from the Access Tech Screen Reader menu or by its command, with the number of items in the windows of apps, not their text.
 - Where focus moved after Back, the time taken to check the **Show in Actions only when** conditions of macros, what plays and records audio, and typing from the Gboard popup of alternative characters.
-- The logs of the other Access Tech Screen Reader processes, such as on-device AI.
+- The logs of the other Access Tech Screen Reader processes, such as text recognition.
 
 To report a problem soon after it happens, open **Send feedback** before you do anything else, so that the log still has it. The report keeps the end of the log, about 1,500 lines.
 
@@ -107,7 +107,6 @@ Choose one to read its text. Each opens in a dialog that Access Tech Screen Read
 - **Diagnosis mode**: off by default. A four-finger tap writes the screen contents to the system log. While the mode is on, **Display speech output**, **Echo recognized speech**, **Node tree debugging** and **Debug log overlay** work as if they are on, and they and **Log output level** can't be changed. Access Tech Screen Reader shows a confirmation dialog.
 - **Display speech output**: off by default. Shows the text that Access Tech Screen Reader speaks on the screen.
 - **Handle gestures in Access Tech Screen Reader**: on by default. Access Tech Screen Reader recognizes gestures itself instead of leaving it to Android. Many Access Tech Screen Reader gesture features need it. Turn Access Tech Screen Reader off and on again after you change it. Not shown on TVs.
-- **Ignore on-device AI memory limits**: off by default. Lists every on-device AI model, also models that need more memory than the device has, and loads a model without checking for free memory. See [](#descriptions).
 - **Echo recognized speech**: off by default. Access Tech Screen Reader speaks the text that it recognized from a voice command. See [](#voice-commands).
 - **Performance stats**: off by default. Access Tech Screen Reader collects timing statistics, which the **Print performance statistics** command writes to the system log. Uses more memory and power. Access Tech Screen Reader shows a confirmation dialog.
 - **Explore by touch**: on by default. Turning it off makes Access Tech Screen Reader stop reading items you touch and stop handling gestures. Access Tech Screen Reader shows a confirmation dialog. Not shown on TVs.

@@ -15,87 +15,49 @@
  */
 package io.github.aaron_gh.sandfly.screenreader.recognition
 
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelStage
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class RecognitionTonesTest {
   private val calls = mutableListOf<String>()
-  private var loaded = false
 
   private val tones =
     RecognitionTones(
       object : RecognitionTones.Tones {
-        override fun play(modelLoading: Boolean) {
-          calls.add(if (modelLoading) "play loading" else "play working")
-        }
-
-        override fun setModelLoading(modelLoading: Boolean) {
-          calls.add(if (modelLoading) "switch loading" else "switch working")
+        override fun play() {
+          calls.add("play")
         }
 
         override fun stop() {
           calls.add("stop")
         }
       }
-    ) {
-      loaded
-    }
-
-  @Test
-  fun theFirstFrameLoadsTheModelThenIsDescribed() {
-    tones.onRequest()
-    tones.onStage(ModelStage.LOADING)
-    tones.onStage(ModelStage.PROCESSING)
-    tones.onRequestEnd(gotAnswer = true)
-    assertEquals(
-      listOf("play loading", "switch loading", "switch working", "stop"),
-      calls,
     )
-  }
 
   @Test
-  fun aLoadedModelPlaysTheWorkingTonesForTheFirstFrame() {
-    loaded = true
+  fun theFirstFramePlaysTheTones() {
     tones.onRequest()
-    tones.onStage(ModelStage.PROCESSING)
     tones.onRequestEnd(gotAnswer = true)
-    assertEquals(listOf("play working", "switch working", "stop"), calls)
+    assertEquals(listOf("play", "stop"), calls)
   }
 
   @Test
   fun framesAfterTheFirstAnswerAreQuiet() {
-    loaded = true
     tones.onRequest()
     tones.onRequestEnd(gotAnswer = true)
     calls.clear()
     tones.onRequest()
-    tones.onStage(ModelStage.PROCESSING)
     tones.onRequestEnd(gotAnswer = true)
     assertTrue(calls.isEmpty())
   }
 
   @Test
-  fun aReloadAfterTheFirstAnswerPlaysTheLoadingTonesOnly() {
-    loaded = true
-    tones.onRequest()
-    tones.onRequestEnd(gotAnswer = true)
-    calls.clear()
-    tones.onRequest()
-    tones.onStage(ModelStage.LOADING)
-    tones.onStage(ModelStage.PROCESSING)
-    tones.onRequestEnd(gotAnswer = true)
-    assertEquals(listOf("play loading", "stop"), calls)
-  }
-
-  @Test
-  fun aFailedRequestKeepsTheWorkingTonesForTheNext() {
-    loaded = true
+  fun aFailedRequestKeepsTheTonesForTheNext() {
     tones.onRequest()
     tones.onRequestEnd(gotAnswer = false)
     tones.onRequest()
-    assertEquals(listOf("play working", "stop", "play working"), calls)
+    assertEquals(listOf("play", "stop", "play"), calls)
   }
 
   @Test
@@ -103,8 +65,7 @@ class RecognitionTonesTest {
     tones.onRequest()
     tones.close()
     tones.onRequest()
-    tones.onStage(ModelStage.LOADING)
     tones.onRequestEnd(gotAnswer = false)
-    assertEquals(listOf("play loading", "stop"), calls)
+    assertEquals(listOf("play", "stop"), calls)
   }
 }

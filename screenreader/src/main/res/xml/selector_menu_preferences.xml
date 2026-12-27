@@ -10,10 +10,6 @@
         android:key="@string/pref_selector_per_app_key"
         android:title="@string/title_pref_selector_per_app"/>
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-        android:fragment="io.github.aaron_gh.sandfly.screenreader.selector.ReadingControlLettersFragment"
-        android:key="pref_reading_control_letters_screen"
-        android:title="@string/title_pref_reading_control_letters"/>
-    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
         android:fragment="io.github.aaron_gh.sandfly.screenreader.commands.CustomReadingControlsFragment"
         android:key="@string/pref_custom_reading_controls_key"
         android:title="@string/title_pref_custom_reading_controls"/>
@@ -397,11 +393,6 @@
             android:defaultValue="@bool/pref_selector_keyboard_echo_default"
             android:key="@string/pref_selector_keyboard_echo_braille_display_key"
             android:title="@string/title_keyboard_echo_braille_display"/>
-        <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
-            android:layout="@layout/listitem_2texts"
-            android:defaultValue="@bool/pref_selector_keyboard_echo_default"
-            android:key="@string/pref_selector_keyboard_echo_handwriting_keyboard_key"
-            android:title="@string/title_keyboard_echo_handwriting_keyboard"/>
     </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
         android:key="pref_selector_group_equalizer"

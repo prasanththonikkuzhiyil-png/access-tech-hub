@@ -86,27 +86,20 @@ public class TextEventFilter {
     ON_SCREEN_KEYBOARD,
     PHYSICAL_KEYBOARD,
     BRAILLE_KEYBOARD,
-    BRAILLE_DISPLAY,
-    HANDWRITING_KEYBOARD
+    BRAILLE_DISPLAY
   }
 
   /** Tells whether the user is typing in braille. */
   public interface BrailleInputReader {
     /**
-     * Returns {@link TypingInput#BRAILLE_KEYBOARD}, {@link TypingInput#BRAILLE_DISPLAY} or {@link
-     * TypingInput#HANDWRITING_KEYBOARD} while the user types with it, or null.
+     * Returns {@link TypingInput#BRAILLE_KEYBOARD} or {@link TypingInput#BRAILLE_DISPLAY} while the
+     * user types with it, or null.
      */
     @Nullable TypingInput readBrailleInput();
   }
 
   private static final int PHYSICAL_KEY_TIMEOUT = 100;
   private static final long SANDFLY_ACTION_MS = 1000;
-
-  /**
-   * Tells, for a text change at an event time, whether a keyboard that speaks for itself typed it,
-   * so that it isn't echoed again.
-   */
-  private @Nullable LongPredicate echoSuppressor;
 
   /** Tells whether the current on-screen keyboard says what is typed with it. */
   private @Nullable BooleanSupplier onScreenKeyboardEchoSuppressor;
@@ -328,8 +321,7 @@ public class TextEventFilter {
           }
           // Removing and replacing text is spoken even with echo off, so a keyboard that speaks
           // its own typing would be heard twice when it replaces a word or punctuation.
-          if (isTypingSpokenByKeyboard(event.getEventTime())
-              || isEditSpokenBySandFlyKeyboard(event.getEventTime())) {
+          if (isTypingSpokenByKeyboard(event.getEventTime())) {
             LogUtils.d(TAG, "Drop text change: the keyboard says what is typed with it.");
             return;
           }
@@ -383,8 +375,7 @@ public class TextEventFilter {
           if (event.getEventType() == AccessibilityEvent.TYPE_VIEW_TEXT_SELECTION_CHANGED
               && textEventInterpreted != null
               && isCursorMove(textEventInterpreted.getEvent())
-              && (isTypingSpokenByKeyboard(event.getEventTime())
-                  || isEditSpokenBySandFlyKeyboard(event.getEventTime()))) {
+              && isTypingSpokenByKeyboard(event.getEventTime())) {
             LogUtils.d(TAG, "Drop cursor move: the keyboard says what it does.");
             return;
           }
@@ -464,9 +455,6 @@ public class TextEventFilter {
 
   @KeyboardEchoType
   private int readKeyboardEcho(long textEventTime) {
-    if (echoSuppressor != null && echoSuppressor.test(textEventTime)) {
-      return PREF_ECHO_NONE;
-    }
     if (isTypingSpokenByKeyboard(textEventTime)) {
       return PREF_ECHO_NONE;
     }
@@ -517,21 +505,6 @@ public class TextEventFilter {
         // A cursor placed or text cleared by SandFly's own click is SandFly's to say.
         && textEventTime - PerformActionUtils.lastActionOutsideKeyboard() > SANDFLY_ACTION_MS
         && onScreenKeyboardEchoSuppressor.getAsBoolean();
-  }
-
-  /**
-   * Whether a change at this time comes from SandFly's handwriting keyboard, which says what it
-   * types, deletes and replaces and where it moves the cursor. Physical keyboard typing is still
-   * spoken.
-   */
-  private boolean isEditSpokenBySandFlyKeyboard(long textEventTime) {
-    return echoSuppressor != null
-        && getTypingInput(textEventTime) != TypingInput.PHYSICAL_KEYBOARD
-        && echoSuppressor.test(textEventTime);
-  }
-
-  public void setEchoSuppressor(@Nullable LongPredicate echoSuppressor) {
-    this.echoSuppressor = echoSuppressor;
   }
 
   /** Leaves out text changes, removals and replacements included, at times [suppressor] accepts. */

@@ -106,7 +106,6 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.commands.CommandCategoryFragment" to "commands-categories",
       "$SANDFLY.commands.CommandFragment" to "commands-assign",
       "$SANDFLY.preference.base.SelectorMenuFragment" to "commands-reading-controls",
-      "$SANDFLY.selector.ReadingControlLettersFragment" to "commands-handwriting-letters",
       "$SANDFLY.commands.CustomReadingControlsFragment" to "commands-custom-reading-controls",
       "$SANDFLY.selector.ReadingControlListsFragment" to "commands-reading-control-lists",
       "$SANDFLY.selector.ReadingControlListFragment" to "commands-reading-control-lists",
@@ -140,7 +139,6 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.keyboard.DoublePressCharactersFragment" to "keyboards-double-press",
       "$SANDFLY.keyboard.AbbreviationsFragment" to "keyboards-abbreviations",
       "$SANDFLY.dictation.DictationFragment" to "typing-dictation",
-      "$SANDFLY.handwriting.HandwritingGesturesFragment" to "typing-handwriting-gestures",
       // Braille.
       "$SANDFLY.preference.base.BrailleFragment" to "braille",
       "$SANDFLY.braillecommands.BrailleCommandsFragment" to "braille-commands",
@@ -194,8 +192,6 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.actor.gemini.GeminiSettingsFragment" to "descriptions-gemini",
       "$SANDFLY.actor.gemini.AiServicesFragment" to "descriptions-ai-services",
       "$SANDFLY.actor.gemini.AiProviderFragment" to "descriptions-set-up-service",
-      "$SANDFLY.actor.gemini.local.OnDeviceAiFragment" to "descriptions-on-device",
-      "$SANDFLY.actor.gemini.local.ManageModelsFragment" to "descriptions-on-device-settings",
       "$SANDFLY.textrecognition.TextRecognitionModelsFragment" to "descriptions-text-models",
       // Scripts and custom labels.
       "$SANDFLY.scripting.ScriptsFragment" to "scripts",

@@ -535,7 +535,7 @@ object SettingsIndex {
       !physicalKeyboard || wear || tv,
       R.string.pref_sandfly_keyboard_delete_learned_words_key,
     )
-    // Spelling applies to the braille and handwriting keyboards and proofreading too.
+    // Spelling applies to the braille keyboard and proofreading too.
     hideIf(wear || tv, R.string.pref_sandfly_keyboard_spell_checker_key)
     hideIf(wear || tv, R.string.pref_sandfly_keyboard_spell_language_key)
     // As TypingFragment shows them: with the downloaded dictionary chosen, Download dictionary
