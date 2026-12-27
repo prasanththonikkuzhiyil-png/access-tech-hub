@@ -100,6 +100,14 @@ enum class AiProvider(
     "https://api.siliconflow.cn/v1",
     "https://cloud.siliconflow.cn/account/ak",
   ),
+  // Reads text from an image or a document through its Document AI Parse job API, rather than a chat
+  // call: see SarvamOcr.
+  SARVAM(
+    "sarvam",
+    R.string.ai_provider_sarvam,
+    "https://api.sarvam.ai",
+    "https://dashboard.sarvam.ai/",
+  ),
   OTHER("other", R.string.ai_provider_other, "", ""),
   /** No AI service: images and screens are described on the phone, or only their text is read. */
   NONE("none", R.string.ai_provider_none, "", "");
@@ -123,6 +131,14 @@ enum class AiProvider(
       GEMINI -> GeminiModel.chosen(prefs)
       else -> prefs.getString(modelPref, null)?.trim().orEmpty()
     }
+
+  /**
+   * Whether the service can be sent an image to read, as its own API documentation states: every
+   * service but Baichuan, which is text only, and none. An address the user entered is taken to
+   * read images, as Describe image already assumes.
+   */
+  val readsImages: Boolean
+    get() = this != BAICHUAN && this != NONE
 
   /** The address requests go to: [address], or the one the user entered for [OTHER]. */
   fun addressOf(prefs: SharedPreferences): String =

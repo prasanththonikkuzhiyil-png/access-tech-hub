@@ -33,6 +33,8 @@ import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiTextRequests
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiUse
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.DataFieldUtils
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor
+import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiFailure
+import io.github.aaron_gh.sandfly.screenreader.actor.gemini.OcrRouter
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.DefaultProgressToneProvider
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.ProgressTonePlayer
@@ -52,11 +54,12 @@ import java.util.Locale
  * Read text in image and Read text on screen: take a screenshot of the focused item or of the
  * screen and speak the text in it, in reading order. The text is recognized on the device, as for
  * automatic text recognition, with the Tesseract models, such as Arabic or Cyrillic, that are
- * downloaded. The AI service for descriptions transcribes the image instead when nothing usable is
- * recognized, or first when a language in use is written in a script the device can't read, such
- * as Arabic without its model. It is asked only
- * when on-device AI answers or the user has agreed to send images or screenshots to it, as Describe
- * image and Describe screen ask. Main thread only.
+ * downloaded. An AI service transcribes the image instead when nothing usable is recognized, or
+ * first when a language in use is written in a script the device can't read, such as Arabic without
+ * its model: the services that read images, as [OcrRouter] orders, and then the service for
+ * descriptions or the on-device model. It is asked only when on-device AI answers or the user has
+ * agreed to send images or screenshots to it, as Describe image and Describe screen ask. Main thread
+ * only.
  */
 class ScreenTextReader(
   private val service: AccessibilityService,
@@ -182,29 +185,67 @@ class ScreenTextReader(
     }
   }
 
-  /** Has the AI service for descriptions transcribe [image], which this recycles. */
+  /**
+   * Has an AI service transcribe [image], which this recycles: the on-device model first when it is
+   * on, as it always answered, and then the services that read images, as [OcrRouter] orders.
+   */
   private fun askAi(id: Int, image: Bitmap) {
+    tones.play(/* playTone= */ true, /* delayPlayTone= */ false)
+    if (!LocalModelManager.get(service).answersRequests()) {
+      askServices(id, image)
+      return
+    }
+    askService(id, image) { text ->
+      if (id != generation) return@askService
+      if (!text.isNullOrEmpty()) speakAnswer(id, image, text, null) else askServices(id, image)
+    }
+  }
+
+  /** Has the services that read images transcribe [image], and the AI service when none can. */
+  private fun askServices(id: Int, image: Bitmap) {
+    OcrRouter.read(
+      service,
+      image,
+      OcrRouter.language(LanguageSwitch.voiceLanguage()),
+      fallback = { report -> askService(id, image, report) },
+      done = { answer, failure -> speakAnswer(id, image, answer, failure) },
+    )
+  }
+
+  /** Speaks [answer], or why nothing was read, and recycles [image]. */
+  private fun speakAnswer(id: Int, image: Bitmap, answer: String?, failure: GeminiFailure?) {
+    image.recycle()
+    if (id != generation) return
+    tones.stop()
+    when {
+      answer != null -> speak(answer.ifEmpty { service.getString(R.string.read_text_none) })
+      // A cancelled request ends without a word.
+      failure != null -> speak(OcrRouter.message(service, failure))
+    }
+  }
+
+  /** Asks the AI service for descriptions, or the on-device model, to transcribe [image]. */
+  private fun askService(id: Int, image: Bitmap, report: (String?) -> Unit) {
     val requests =
       ai ?: AiTextRequests(service, use = AiUse.DESCRIPTIONS, announce = ::speak).also { ai = it }
-    tones.play(/* playTone= */ true, /* delayPlayTone= */ false)
-    DataFieldUtils.encodeImageInBackground(image, /* recycle= */ true) { jpeg ->
-      if (id != generation) return@encodeImageInBackground
+    DataFieldUtils.encodeImageInBackground(image, /* recycle= */ false) { jpeg ->
+      if (id != generation) {
+        image.recycle()
+        return@encodeImageInBackground
+      }
       if (jpeg == null) {
-        tones.stop()
         speak(service.getString(R.string.share_image_failed))
+        report(null)
         return@encodeImageInBackground
       }
       requests.askAboutImage(PROMPT, Base64.encodeToString(jpeg, Base64.NO_WRAP)) {
         answer,
         failure ->
-        if (id != generation) return@askAboutImage
-        tones.stop()
-        when {
-          answer != null ->
-            speak(answer.ifEmpty { service.getString(R.string.read_text_none) })
-          // A cancelled request ends without a word.
-          failure != null -> speak(failure.userMessage(service))
+        if (id != generation) {
+          image.recycle()
+          return@askAboutImage
         }
+        report(if (failure == null) answer else null)
       }
     }
   }

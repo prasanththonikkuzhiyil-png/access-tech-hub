@@ -80,6 +80,11 @@
     <!-- Shown when the AI service is to be chosen but none is set up. [CHAR LIMIT=NONE] -->
     <string name="ai_provider_none_set_up">No AI service is set up. Set one up in its settings below.</string>
     <!-- An AI service at an address the user enters. [CHAR LIMIT=40] -->
+    <string name="ai_provider_sarvam">Sarvam</string>
+    <!-- Reading text in an image with an AI service, see OcrRouter. -->
+    <string name="ocr_no_service">No AI service can read text here. Add a key for Sarvam, Gemini or another AI service in AI services.</string>
+    <string name="ocr_no_connection">No internet. Reading text needs a connection, or the on-phone reader found nothing.</string>
+    <string name="ocr_failed">Text could not be read. %1$s</string>
     <string name="ai_provider_other">Other service</string>
     <!-- Heading of the AI service settings in Automatic descriptions. [CHAR LIMIT=40] -->
     <string name="title_pref_category_ai_services">AI services</string>
