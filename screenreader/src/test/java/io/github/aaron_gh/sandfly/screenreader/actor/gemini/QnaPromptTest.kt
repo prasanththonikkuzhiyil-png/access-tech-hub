@@ -19,8 +19,6 @@ package io.github.aaron_gh.sandfly.screenreader.actor.gemini
 import io.github.aaron_gh.sandfly.gemineye.screenoverview.json.ChatHistoryItem
 import io.github.aaron_gh.sandfly.gemineye.screenoverview.json.MessageType
 import io.github.aaron_gh.sandfly.screenreader.R
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelTranslation
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelTranslationTest
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -85,27 +83,5 @@ class QnaPromptTest {
     } finally {
       AiAnswerLanguage.set(prefs, AiAnswerLanguage.DEVICE)
     }
-  }
-
-  @Test
-  fun eachMessageIsTranslatedOnItsOwnInAnEnglishPrompt() {
-    val translation = ModelTranslationTest.FakeTranslation(setOf("ru"))
-    var prompt = ""
-    QnaPrompt.buildInEnglish(
-      context,
-      GeminiActor.Action.IMAGE_QNA,
-      "Он спит?",
-      history,
-      ModelTranslation.Bridge("ru", translation),
-    ) {
-      prompt = it
-    }
-    assertEquals(history.map { it.message } + "Он спит?", translation.asked)
-    assertTrue(prompt, prompt.startsWith("This is a conversation between a user and an AI"))
-    assertTrue(
-      prompt,
-      prompt.contains("\nMODEL: [ru>en] Кот на диване.\nUSER: [ru>en] Какого он цвета?\n"),
-    )
-    assertTrue(prompt, prompt.endsWith("\nUSER: [ru>en] Он спит?\nMODEL: "))
   }
 }

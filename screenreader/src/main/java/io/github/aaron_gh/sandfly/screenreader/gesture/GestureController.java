@@ -185,8 +185,6 @@ import io.github.aaron_gh.sandfly.screenreader.functionsmenu.FunctionsMenu;
 import io.github.aaron_gh.sandfly.screenreader.applauncher.BrailleScreenInput;
 import io.github.aaron_gh.sandfly.screenreader.applauncher.BrailleScreenInputHost;
 import io.github.aaron_gh.sandfly.screenreader.braillecommands.BrailleCommands;
-import io.github.aaron_gh.sandfly.screenreader.handwriting.HandwritingAppLauncher;
-import io.github.aaron_gh.sandfly.screenreader.handwriting.HandwritingCommand;
 import io.github.aaron_gh.sandfly.screenreader.sandflyai.ProHooks;
 import io.github.aaron_gh.sandfly.screenreader.sandflyai.SandflyAi;
 import io.github.aaron_gh.sandfly.screenreader.speech.LanguageSwitchCommands;
@@ -286,10 +284,8 @@ public class GestureController {
   private final ListEdgeScroller listEdgeScroller;
   private final PullToRefresh pullToRefresh;
   private final SwipeUp swipeUp;
-  private final HandwritingCommand handwritingCommand;
   private final TranslateCommand translateCommand;
   private final TranslateFieldCommand translateFieldCommand;
-  private final HandwritingAppLauncher handwritingAppLauncher;
   private final BrailleScreenInput brailleScreenInput;
   private final AiDictation dictation;
   private final ScreenTextReader screenTextReader;
@@ -362,8 +358,6 @@ public class GestureController {
     listEdgeScroller = new ListEdgeScroller(service, pipeline, accessibilityFocusMonitor);
     pullToRefresh = new PullToRefresh(service, pipeline, accessibilityFocusMonitor);
     swipeUp = new SwipeUp(service);
-    handwritingCommand = new HandwritingCommand(service, pipeline, actorState, selectorController);
-    handwritingAppLauncher = new HandwritingAppLauncher(service, pipeline, actorState);
     brailleScreenInput = new BrailleScreenInput(service, pipeline, actorState, new BrailleHost());
     translateCommand = new TranslateCommand(service);
     translateFieldCommand =
@@ -380,8 +374,6 @@ public class GestureController {
     swipeUp.cancel();
     SidewaysSwipe.cancel();
     PdfViewSwipe.cancel();
-    handwritingCommand.shutdown();
-    handwritingAppLauncher.shutdown();
     brailleScreenInput.shutdown();
     translateCommand.shutdown();
     translateFieldCommand.shutdown();
@@ -464,7 +456,7 @@ public class GestureController {
       return;
     }
     if (isInputOverlayShown() && !runsOverInputOverlay(action) && !runsOverBrailleKeyboard(action)) {
-      // A window would open over the braille keyboard, braille input or handwriting.
+      // A window would open over the braille keyboard or braille input.
       LogUtils.d(LOG_TAG, "Not run over an input overlay: [%s]", action);
       pipeline.returnFeedback(eventId, Feedback.sound(R.raw.complete));
       return;
@@ -477,12 +469,9 @@ public class GestureController {
     runAction(service.getString(R.string.shortcut_value_dictate), EVENT_ID_UNTRACKED);
   }
 
-  /** Whether the on-screen braille keyboard, braille input or a handwriting overlay is shown. */
+  /** Whether the on-screen braille keyboard or braille input is shown. */
   private boolean isInputOverlayShown() {
-    return service.isOnScreenBrailleKeyboardShown()
-        || brailleScreenInput.isShowing()
-        || handwritingCommand.isShowing()
-        || handwritingAppLauncher.isShowing();
+    return service.isOnScreenBrailleKeyboardShown() || brailleScreenInput.isShowing();
   }
 
   private @Nullable Set<String> commandsOverInputOverlay;
@@ -511,18 +500,16 @@ public class GestureController {
   /**
    * Whether {@code action} is a script command with {@code overKeyboard} and the on-screen braille
    * keyboard is the only input overlay shown. The command's touches pass through that keyboard
-   * only: over braille screen input or handwriting they would type or draw.
+   * only: over braille screen input they would type.
    */
   private boolean runsOverBrailleKeyboard(String action) {
     return service.isOnScreenBrailleKeyboardShown()
         && !brailleScreenInput.isShowing()
-        && !handwritingCommand.isShowing()
-        && !handwritingAppLauncher.isShowing()
         && ScriptCommands.isCommand(action)
         && Scripts.runsOverKeyboard(action);
   }
 
-  /** Commands that open no window, so they run over the braille keyboard and handwriting. */
+  /** Commands that open no window, so they run over the braille keyboard. */
   private static final int[] COMMANDS_OVER_INPUT_OVERLAY = {
     R.string.shortcut_value_unassigned,
     R.string.shortcut_value_previous,
@@ -892,12 +879,6 @@ public class GestureController {
       result = pipeline.returnFeedback(eventId, Feedback.focusTop(INPUT_MODE_TOUCH));
     } else if (action.equals(service.getString(R.string.shortcut_value_last_in_screen))) {
       result = pipeline.returnFeedback(eventId, Feedback.focusBottom(INPUT_MODE_TOUCH));
-    } else if (action.equals(service.getString(R.string.shortcut_value_write_reading_control))) {
-      handwritingCommand.show();
-      result = true;
-    } else if (action.equals(service.getString(R.string.shortcut_value_write_app_name))) {
-      handwritingAppLauncher.show();
-      result = true;
     } else if (action.equals(service.getString(R.string.shortcut_value_braille_app_name))) {
       brailleScreenInput.showApps();
       result = true;

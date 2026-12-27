@@ -302,6 +302,6 @@ While the phone is locked, Android gives screen readers only the public version 
 - Toasts, the short messages that apps show at the bottom of the screen, are read while Do Not Disturb is on. Do Not Disturb settings apply only to notifications.
 - On the lock screen and in the notification shade, Access Tech Screen Reader doesn't say "collapsed" for each notification. It says "expanded" when you expand a notification.
 - On phones that show the pane of the notification shade when a heads-up notification arrives, such as Vivo phones, Access Tech Screen Reader doesn't say the name of the pane within 3 seconds after a notification arrives, unless you touched the screen, pressed a key, used a braille display or gave a voice command after it.
-- You can dismiss Access Tech Screen Reader notices, such as those about an update or changed gestures, also on the lock screen. The notifications for pausing Access Tech Screen Reader and for downloading an on-device model stay while those continue.
+- You can dismiss Access Tech Screen Reader notices, such as those about an update or changed gestures, also on the lock screen. The notification for pausing Access Tech Screen Reader stays while it is paused.
 - On Samsung watches, Access Tech Screen Reader reads a notification card as app and title, then the message, then the time, also where the label of the card leaves out the message. See [](#devices).
 - To have notifications translated, see [](#translation).

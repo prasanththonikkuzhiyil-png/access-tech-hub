@@ -36,7 +36,6 @@ import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiProvider
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiService
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiApiKey
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiModel
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.DefaultProgressToneProvider
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.ProgressTonePlayer
 import io.github.aaron_gh.sandfly.screenreader.dictation.DictationSettings.Recognition
@@ -603,7 +602,7 @@ class AiDictation(
       type(target, heard)
     }
     giveUp = fallback
-    handler.postDelayed(fallback, correctionTimeoutMs(corrector))
+    handler.postDelayed(fallback, correctionTimeoutMs())
     tones.play(/* playTone= */ true, /* delayPlayTone= */ false)
     val instructions =
       prefs.getString(service.getString(R.string.pref_dictation_correction_prompt_key), null)
@@ -657,11 +656,8 @@ class AiDictation(
     }
   }
 
-  /** Asks [corrector], an [AiProvider] id or [DictationSettings.AI_DEVICE], to answer [prompt]. */
+  /** Asks [corrector], an [AiProvider] id, to answer [prompt]. */
   private fun correct(corrector: String, prompt: String): String? {
-    if (corrector == DictationSettings.AI_DEVICE) {
-      return LocalModelManager.get(service).llm()?.generate(prompt, null)
-    }
     val provider = AiProvider.of(corrector) ?: return null
     if (provider == AiProvider.GEMINI) {
       val key = GeminiApiKey.effectiveKey(prefs, BuildConfig.GEMINI_API_KEY)
@@ -688,8 +684,7 @@ class AiDictation(
     )
   }
 
-  private fun correctionTimeoutMs(corrector: String): Long =
-    if (corrector == DictationSettings.AI_DEVICE) DEVICE_CORRECTION_TIMEOUT_MS else CORRECTION_TIMEOUT_MS
+  private fun correctionTimeoutMs(): Long = CORRECTION_TIMEOUT_MS
 
   private fun finish() {
     // Recognition can end by itself while recording, such as Google's after a pause.
@@ -825,8 +820,6 @@ class AiDictation(
     private const val CORRECTION_TIMEOUT_MS = 20_000L
     /** How long each Gemini model gets, so that the next can answer before the correction times out. */
     private const val GEMINI_TIMEOUT_MS = 10_000
-    /** A model on the phone is slower than one in the cloud. */
-    private const val DEVICE_CORRECTION_TIMEOUT_MS = 60_000L
     private const val SPEECH_DELAY_MS = 100
     /** Far in the past, without overflowing when [TYPING_CHANGE_MS] is added. */
     private const val NEVER = Long.MIN_VALUE / 2

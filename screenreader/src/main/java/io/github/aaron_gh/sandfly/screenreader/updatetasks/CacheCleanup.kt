@@ -19,7 +19,6 @@ package io.github.aaron_gh.sandfly.screenreader.updatetasks
 import android.content.Context
 import android.content.SharedPreferences
 import android.util.Log
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LiteRtCaches
 import java.io.File
 
 /**
@@ -54,7 +53,7 @@ object CacheCleanup {
 
   /** Deletes the leftover files in [cacheDir]. Returns the bytes freed. */
   fun clean(cacheDir: File): Long {
-    var freed = LiteRtCaches.deleteAll(cacheDir)
+    var freed = 0L
     cacheDir.listFiles()?.forEach { file ->
       if (file.isFile && file.name.startsWith(TTS_PRIME_PREFIX)) {
         val bytes = file.length()

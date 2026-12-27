@@ -24,7 +24,7 @@ import io.github.aaron_gh.sandfly.utils.SpellChecker
 /**
  * The SandFly keyboard's spell checking for other ways of typing and reading text: proofreading
  * (the Proofread reading control, typo hints and the suggestions menu, also in the braille
- * keyboard) and the handwriting keyboard. It applies while Spell checker is Downloaded dictionary
+ * keyboard). It applies while Spell checker is Downloaded dictionary
  * and the dictionary is open; otherwise they work as before.
  */
 internal object SandFlySpelling {
@@ -54,26 +54,6 @@ internal object SandFlySpelling {
     val lower = suggester.language.lowercase(normal)
     return lower != normal && check.isCorrect(lower, typed = false) == true ||
       suggester.learned.isAdded(lower)
-  }
-
-  /**
-   * The handwriting keyboard's [candidates], most likely first, with a word the dictionary accepts
-   * first where the most likely one isn't, and else the correction of the most likely one after it.
-   * [before] is the text before the cursor. Letters and writings of several words stay as they are.
-   */
-  fun rankHandwriting(context: Context, candidates: List<String>, before: String): List<String> {
-    val top = candidates.firstOrNull() ?: return candidates
-    if (top.length < 2 || !WordSuggester.isTypedWord(top)) return candidates
-    val suggester = suggester(context) ?: return candidates
-    if (isSpelledRight(suggester, top)) return candidates
-    val right =
-      candidates.firstOrNull { WordSuggester.isTypedWord(it) && isSpelledRight(suggester, it) }
-    if (right != null) return listOf(right) + (candidates - right)
-    val (previous, sentenceStart) = contextOf(before)
-    val correction =
-      suggester.correction(top, sentenceStart, previous) ?: return candidates
-    if (correction in candidates) return candidates
-    return listOf(top, correction) + candidates.drop(1)
   }
 
   /**

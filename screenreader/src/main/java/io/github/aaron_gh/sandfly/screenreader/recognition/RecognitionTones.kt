@@ -15,27 +15,19 @@
  */
 package io.github.aaron_gh.sandfly.screenreader.recognition
 
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelStage
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.ProgressTonePlayer
 
 /**
- * Plays the progress tones for Live recognition's requests to the on-device model or the AI
- * service in use, as Describe image does. Frames are described one after another, so after the
- * first answer the processing tones stop; the model loading tones still play whenever the model
- * loads. Main thread only.
+ * Plays the progress tones for Live recognition's requests to the AI service in use, as Describe
+ * image does. Frames are described one after another, so after the first answer the tones stop.
+ * Main thread only.
  *
  * @param tones plays and stops the tones
- * @param modelLoaded whether the on-device model is most likely loaded; always true for a service
  */
-internal class RecognitionTones(
-  private val tones: Tones,
-  private val modelLoaded: () -> Boolean,
-) {
+internal class RecognitionTones(private val tones: Tones) {
   /** Plays the progress tones. */
   interface Tones {
-    fun play(modelLoading: Boolean)
-
-    fun setModelLoading(modelLoading: Boolean)
+    fun play()
 
     fun stop()
   }
@@ -47,18 +39,7 @@ internal class RecognitionTones(
   /** A frame is sent to be described. */
   fun onRequest() {
     if (closed) return
-    val loading = !modelLoaded()
-    if (loading || !answered) start(loading) else stopTones()
-  }
-
-  /** The on-device model starts loading, or starts on the frame. */
-  fun onStage(stage: ModelStage) {
-    if (closed) return
-    when {
-      stage == ModelStage.LOADING -> start(modelLoading = true)
-      answered -> stopTones()
-      else -> start(modelLoading = false)
-    }
+    if (!answered) start() else stopTones()
   }
 
   /** The request for a frame ended, with an answer or without. */
@@ -73,13 +54,10 @@ internal class RecognitionTones(
     stopTones()
   }
 
-  private fun start(modelLoading: Boolean) {
-    if (playing) {
-      tones.setModelLoading(modelLoading)
-    } else {
-      playing = true
-      tones.play(modelLoading)
-    }
+  private fun start() {
+    if (playing) return
+    playing = true
+    tones.play()
   }
 
   private fun stopTones() {
@@ -90,10 +68,7 @@ internal class RecognitionTones(
 
   /** Plays [Tones] with a [ProgressTonePlayer]. */
   class PlayerTones(private val player: ProgressTonePlayer) : Tones {
-    override fun play(modelLoading: Boolean) =
-      player.play(/* playTone= */ true, /* delayPlayTone= */ false, modelLoading)
-
-    override fun setModelLoading(modelLoading: Boolean) = player.setModelLoading(modelLoading)
+    override fun play() = player.play(/* playTone= */ true, /* delayPlayTone= */ false)
 
     override fun stop() = player.stop()
   }

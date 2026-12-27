@@ -13,7 +13,7 @@ Settings paths start at the main Access Tech Screen Reader settings screen, such
 - **Speech**: Access Tech Screen Reader has its own speech engine setting, voice profiles, voices by language, voice effects, a speech dictionary, a speech history, and settings for emoji, phonetic letters and apps that speak by themselves. See [Speech](#speech) and [Verbosity](#verbosity).
 - **Sound and vibration**: every sound has a vibration of its own, sound themes replace the sounds, and control sounds play in 3D audio. Speech and sounds can play on a chosen output device and at another volume. See [Sound and vibration](#sound-and-vibration) and [Audio output and calls](#audio-output-and-calls).
 - **Notifications**: Access Tech Screen Reader has settings for which notifications are read, what is read and in which voice, its own notification list, and its own quick settings panel and overview of recent apps. See [Notifications](#notifications) and [Display, overview and quick settings](#display-overview-and-quick-settings).
-- **Typing and keyboards**: Access Tech Screen Reader adds typing methods, a clipboard history, granular editing, dictation with several speech recognizers, a handwriting keyboard, keymaps from VoiceOver, NVDA, JAWS and Orca, a BlackBerry mode, support for keyboard phones and an input method for physical keyboards. See [Typing](#typing) and [Physical keyboards](#physical-keyboards).
+- **Typing and keyboards**: Access Tech Screen Reader adds typing methods, a clipboard history, granular editing, dictation with several speech recognizers, keymaps from VoiceOver, NVDA, JAWS and Orca, a BlackBerry mode, support for keyboard phones and an input method for physical keyboards. See [Typing](#typing) and [Physical keyboards](#physical-keyboards).
 - **Braille**: braille keyboard dots follow how you hold the device, braille commands run commands from braille cells, and braille displays connect over HID, from other apps, with keys that you choose. See [Braille keyboard](#braille-keyboard) and [Braille displays](#braille-displays).
 - **Automation**: voice commands with chains and AI, macros, Lua scripts and a script builder, and an API for other apps to speak through Access Tech Screen Reader. See [Voice commands](#voice-commands), [Macros](#macros) and [Scripts and other apps](#scripts-and-other-apps).
 - **Direct touch**: audio games and other apps that you choose get touches directly while Access Tech Screen Reader speaks. See [Direct touch](#direct-touch).
@@ -652,12 +652,6 @@ To turn on the circle menu, turn on **Access Tech Screen Reader menu** > **Circl
 
 The **Reading controls** category of commands has a **Set reading control to** command for each reading control in the list, in its order, including reading controls from scripts, and **First reading control**, which selects the first reading control of the list in use. The **Setting values** category has next and previous value commands for reading controls that change a setting, such as **Speak punctuation and symbols** and **Speech engine**. When you change a reading control or its value with a gesture, Access Tech Screen Reader also shows the change on the screen for about 3 seconds.
 
-### Write the letter of a reading control
-
-The **Write the letter of a reading control** command, in the **Reading controls** category, opens a writing surface on the whole screen. Write a letter with one finger, and Access Tech Screen Reader selects the reading control with that letter, or else the next one whose name starts with it. The letters are mostly the quick navigation keys of NVDA: H for **Headings**, K for **Links**, L for **Lines**, A for **Landmarks**, W for **Words**, C for **Characters**, P for **Paragraphs**, O for **Controls**, S for **Speech rate**, and B, X, E, G, I, T, R, V and U for buttons, checkboxes, edit fields, graphics, list items, tables, radio buttons, visited and unvisited links. **Reading controls** > **Handwriting letters** changes or clears each letter. A tap closes the surface, and so do 10 seconds without writing.
-
-Handwriting is recognized on the phone by Google ML Kit, in the language of the phone. The first time, Access Tech Screen Reader shows a dialog to download the recognition model for the language, about 20 MB, from Google, and a message shows when it has downloaded. Not on watches.
-
 ### Speak status
 
 **Speak status**, in the **Reading** category and a two-finger triple-tap by default, reads what the status bar shows: the time, the battery, the Wi-Fi network and its signal, and the mobile carrier, network type and signal. Access Tech Screen Reader also reads the ringer, Do Not Disturb and airplane mode when they aren't in their usual state, and "Screen hidden" while the screen is hidden. To read the name of the Wi-Fi network, allow location access when Access Tech Screen Reader requests it the first time.
@@ -1161,7 +1155,7 @@ For these settings, see the user guide chapter [Type and edit text](docs/user-gu
 
 ### Keyboard echo
 
-**Typing** > **Keyboard echo** sets the echo for each way of typing: **On-screen keyboard**, **Physical keyboard**, **Braille keyboard**, **Braille display** and **Handwriting keyboard**, each with **None**, **Characters**, **Words** or **Characters and words**. In TalkBack, keyboard echo is in **Verbosity**, and the braille keyboard follows the setting of the on-screen keyboard. Each echo setting is also a reading control and a Access Tech Screen Reader menu item, such as **On-screen keyboard echo**, off by default, and a command in the **Speech** category.
+**Typing** > **Keyboard echo** sets the echo for each way of typing: **On-screen keyboard**, **Physical keyboard**, **Braille keyboard** and **Braille display**, each with **None**, **Characters**, **Words** or **Characters and words**. In TalkBack, keyboard echo is in **Verbosity**, and the braille keyboard follows the setting of the on-screen keyboard. Each echo setting is also a reading control and a Access Tech Screen Reader menu item, such as **On-screen keyboard echo**, off by default, and a command in the **Speech** category.
 
 Word echo speaks the whole word, back to the last space, as it is in the field. TalkBack speaks only the part typed since the last punctuation, such as "normal" for "non-normal", and only the changed letters of a corrected word. Words with apostrophes or hyphens, such as "don't", are one word, and a web or email address is one word. When a keyboard adds a word, its punctuation and a space at once, as the braille keyboard does in contracted braille, Access Tech Screen Reader echoes the word instead of only the space.
 
@@ -1275,32 +1269,11 @@ The **Dictate** command, in **Text editing**, types what you say into the focuse
 - **Whisper models**: Whisper Tiny (32 MB), Base (60 MB), Small (190 MB) and Large v3 Turbo (574 MB), all multilingual and quantized, and the FUTO Tiny, Base and Small models with English-only versions, from Hugging Face, checked against their SHA-256. **Model file** adds a whisper.cpp model of your own, up to 4 GB. **Processor**, only on phones with an Adreno GPU and an OpenCL driver, runs Whisper on the **CPU** or the **GPU**; if the GPU build can't load, Whisper runs on the CPU.
 - **GigaAM models (Russian)**: GigaAM v3 end-to-end RNN-T, with punctuation and capital letters, as GGUF files from Hugging Face at a fixed revision, 8-bit (249 MB) or 4-bit (154 MB), checked against their SHA-256. It runs on the CPU, in the ggml of the Whisper library, in parts of up to 20 seconds split at pauses; the model file is mapped into memory rather than read into it.
 - **Parakeet models (25 languages)**: Parakeet TDT 0.6B v3, 8-bit, in the ONNX format of sherpa-onnx, four files from Hugging Face at a fixed revision (671 MB in all), each checked against its SHA-256, in a folder of their own. It runs on the CPU through sherpa-onnx 2.0.3 with ONNX Runtime linked in, in phone builds only, with its library packaged for arm64-v8a only, in parts of up to 20 seconds split at pauses; a cancelled dictation stops between parts. A cancelled download deletes all of its files.
-- **Correct dictation with AI**, on by default, and **AI service for dictation**: **Same as AI services**, the default, any AI service that is set up, or **On-device AI** when its model is downloaded. The text of Google on-device, GigaAM, Parakeet, Whisper and Android speech recognition goes to that service first, with up to 300 characters of the text before the cursor, for the cleanup that Rambler does in Gboard: filler words, stutters and false starts removed, self-corrections resolved ("two, no, three" becomes "three"), punctuation and capital letters added, misheard words corrected, and numbers, dates and spoken lists formatted. With **On-device AI**, all of dictation stays on the phone and works with any keyboard. The text of Rambler isn't sent again. If the service doesn't respond within 20 seconds (60 for on-device AI), or returns text much longer than the speech, the text is typed as recognized; **Dictate** run while it waits does the same at once. Dictation into a password field isn't sent to the service.
+- **Correct dictation with AI**, on by default, and **AI service for dictation**: **Same as AI services**, the default, or any AI service that is set up. The text of Google on-device, GigaAM, Parakeet, Whisper and Android speech recognition goes to that service first, with up to 300 characters of the text before the cursor, for the cleanup that Rambler does in Gboard: filler words, stutters and false starts removed, self-corrections resolved ("two, no, three" becomes "three"), punctuation and capital letters added, misheard words corrected, and numbers, dates and spoken lists formatted. The text of Rambler isn't sent again. If the service doesn't respond within 20 seconds, or returns text much longer than the speech, the text is typed as recognized; **Dictate** run while it waits does the same at once. Dictation into a password field isn't sent to the service.
 - **Correction prompt**: the instructions for correcting dictation, such as another language or style. Saving it unchanged or empty keeps the built-in prompt.
-- **Speak dictated text**, on by default, **Keep recognition models loaded** and **Model download server**.
+- **Speak dictated text**, on by default.
 
 Typing into text fields that accept only plain text, such as in Google Contacts, failed in TalkBack, also with the voice command "type". Access Tech Screen Reader sends plain text.
-
-### Handwriting keyboard
-
-**Access Tech Screen Reader handwriting** is a keyboard that types what you write on the screen with one finger, on phones and tablets with Android 11 or later. To turn it on, choose **Typing** > **Handwriting keyboard**, which opens the Android keyboard settings, then choose it as the keyboard in a text field. It fills the screen, and while Access Tech Screen Reader is on, touches on it go straight to it instead of through touch exploration.
-
-Write a letter, several letters or a whole word anywhere on the screen. Strokes that follow each other within 0.6 seconds are one piece of writing, which is then typed and spoken. **Typing** > **Wait after writing** sets this wait, from 0.2 to 1 second, for the keyboard, **Write the letter of a reading control** and **Write an app's name to open it**. A letter with several strokes, such as H, needs each stroke to start within the wait. Dots, such as on an i, count. Two- and three-finger gestures do the rest:
-
-| Gesture | Action |
-|---|---|
-| Swipe right with two fingers | Space |
-| Swipe left with two fingers | Delete the character before the cursor |
-| Swipe down with two fingers | New line, or the action of the field, such as Send, Search or Done |
-| Swipe up with two fingers | Replace the last writing with its next reading of the same length, such as "h" for "H" |
-| Tap with two fingers | Read the text before the cursor |
-| Swipe down with three fingers | Hide the keyboard |
-| Swipe right or left with three fingers | Switch to the next or previous keyboard |
-| Tap with three fingers | Open the tutorial |
-
-The first time the keyboard opens, a tutorial goes through writing a letter and a word and each gesture, and continues when you do each step. Nothing is typed in the field during the tutorial. To end it early, swipe down with three fingers.
-
-**Typing** > **Keyboard echo** > **Handwriting keyboard** sets what the keyboard speaks as you type: each piece of writing, each word when a space or new line ends it, both, or nothing. The keyboard speaks deleted characters and the readings that replace the last writing whatever the echo. Handwriting is recognized on the phone by Google ML Kit, in the language of the phone; the first time, Access Tech Screen Reader shows a dialog to download the model, about 20 MB. In Access Tech Screen Reader text fields, the text before the cursor isn't read, and a deletion is read only as "Deleted". While the keyboard is shown, only commands that open no window run.
 
 ## Physical keyboards
 
@@ -1667,7 +1640,7 @@ A voice command can hold several commands, joined by "then", "and then", "after 
 
 ### Voice commands understood with AI
 
-**Voice commands** > **Understand voice commands with AI**, off by default, sends a voice command that Access Tech Screen Reader doesn't recognize, or a chain that Access Tech Screen Reader recognizes only in part, to the AI service in use, which turns it into commands. Access Tech Screen Reader sends what you said, the names of the commands and the texts of the items on the screen. The switch needs an AI service set up in **AI services**: on-device AI, Access Tech Screen Reader Pro, or another service with a key.
+**Voice commands** > **Understand voice commands with AI**, off by default, sends a voice command that Access Tech Screen Reader doesn't recognize, or a chain that Access Tech Screen Reader recognizes only in part, to the AI service in use, which turns it into commands. Access Tech Screen Reader sends what you said, the names of the commands and the texts of the items on the screen. The switch needs an AI service set up in **AI services**: Access Tech Screen Reader Pro, or another service with a key.
 
 ### Custom voice commands
 
@@ -1799,14 +1772,6 @@ The **AI actions** reading control, in the reading controls by default, runs **D
 
 The **AI service** reading control, off by default, switches **AI services** > **AI service** between the services that are set up with a swipe up or down, and says the name of the service. **None** and Access Tech Screen Reader Pro without a licence aren't in it. With fewer than two services set up, it says so and changes nothing. **AI service: next value** and **AI service: previous value** in **Commands** do the same.
 
-### On-device AI
-
-Access Tech Screen Reader can describe images and screens with a vision model that runs on the phone, with nothing sent to Google or anyone else after the download. Go to **AI services** > **On-device AI**, choose **Model**, then **Download model**, and turn on **Use on-device AI**. **Gemma 4 E2B** is the recommended model, and the default on phones with enough memory for it. The list shows only the models that fit the memory of the phone; **Developer settings** > **Ignore on-device AI memory limits** lists every model. **Use a model file from storage** installs a Gemma 4 `.litertlm` file. On phones that have one, **Processor** runs the model on the GPU, or on the NPU of Google Tensor G5 and G6 (Gemma 4 E2B) and Snapdragon 8 Elite and 8 Elite Gen 5 (FastVLM 0.5B). On-device AI needs a 64-bit ARM processor, and isn't on watches.
-
-**AI services** > **Keep recognition models loaded** sets how long models stay in memory after use, and **AI services** > **Model download server** is **Hugging Face** or **hf-mirror.com**. Both settings are also in **Typing** > **Dictation**.
-
-While the on-device model loads, a sound of its own repeats every 2 seconds; once the model is loaded and works on the image, the loading sound plays instead. Both can be turned off in **Individual sounds and vibrations**, and a [sound theme](themes.md) can replace them.
-
 ### Live recognition
 
 **Image and screen descriptions** > **Live recognition** opens a camera screen like Live Recognition in VoiceOver, with **Scenes**, **Text**, **Point and Speak**, **People detection**, **Door detection**, **Ask**, which answers a typed or dictated question about each new camera view, **Color detection**, which names the colors in the centre of the camera view, **Light level**, which reads the light level from the light sensor, and **Light level tone**, a tone whose pitch follows the brightness of the camera view. The **Live recognition** reading control, in the reading controls by default, turns each mode on and off, and the **Live recognition** category has a command for each mode. Text is recognized on the phone. **Scenes**, **Point and Speak**, **People detection**, **Door detection** and **Ask** use what **Describe image** uses: the on-device model, the AI service in use, or, with Gemini, the Gemini Live API. Results are spoken in the Access Tech Screen Reader voice, also while other audio plays. On devices with a camera flash, the **Torch** check box turns the torch on and off while the camera is on, and **Turn on the torch when dark** turns it on when the light sensor reads less than 10 lux, except while **Light level** or **Light level tone** is on.
@@ -1842,7 +1807,7 @@ TalkBack has no translation commands. For these settings, see the user guide cha
 
 - **Translation service**:
   - **On-device**, the default on phones: ML Kit translation, in 59 languages. Each language model, about 30 MB, downloads from Google the first time it is needed, with English, which translation between two other languages goes through. **On-device languages** lists the languages, and downloads or deletes one. **Download all languages** downloads every language that isn't downloaded, one at a time, after a dialog with their number and size, about 1.6 GB for all; it announces each quarter while **Translation** is open, continues after you leave the screen, and stops when you choose it again. On an Android 17 emulator, 35 languages took under 3 minutes. **Download languages on Wi-Fi only** holds downloads until Wi-Fi. The language is detected with ML Kit language identification, which Google Play services downloads the first time; until then, Access Tech Screen Reader announces "Language detection is downloading". Not on watches.
-  - **AI service**: the on-device AI model when **Use on-device AI** is on, otherwise the service in **AI service for translation**, by default the AI service in use in **AI services**, in one request that also returns the detected language. The default on watches.
+  - **AI service**: the service in **AI service for translation**, by default the AI service in use in **AI services**, in one request that also returns the detected language. The default on watches.
   - **Google Cloud Translation**, **DeepL** and **Microsoft Translator**, with your API key, and for Microsoft, the Azure region of your resource, empty for a global one. A DeepL key that ends in ":fx" uses the free API of DeepL. Choosing one without a key opens the field for it.
   - **LibreTranslate**, at `https://libretranslate.com` or the address of your own server, https only, with an API key if the server needs one.
 - **Translate from**: **Detect language**, the default, or a language.
@@ -2082,7 +2047,7 @@ For watches, see the user guide chapter [Watches and TVs](docs/user-guide/en/26-
 
 ### Same settings as phones
 
-Watches have a build of their own, `sandfly-wear.apk`, with the same Access Tech Screen Reader settings as phones, including **Speech**, all of **Verbosity**, **Individual sounds and vibrations**, **Lift to activate**, **Turn off animations**, **Status readout**, the rotor, the reading controls, the delay settings, update checks, and the circle menu, which is scaled to fit the screen. Settings for features that watches don't support are hidden: scripts, macros, custom menus, custom reading controls, voice commands, direct touch, back tap, edge and corner gesture settings, the braille keyboard, the handwriting keyboard, the Access Tech Screen Reader keyboard, on-device AI, **Use Access Tech Screen Reader as the wallpaper**, **Speaker when away from your ear**, **Reset accessibility audio after calls**, **Volume key shortcuts with the screen off**, **Resume Access Tech Screen Reader** and **Show instructions for turning off Access Tech Screen Reader**. On watches, the reading controls include **Scroll** and **Accessibility volume** by default, and **Audio output** > **Low-latency audio** is off by default.
+Watches have a build of their own, `AccessTechScreenReader-wear.apk`, with the same Access Tech Screen Reader settings as phones, including **Speech**, all of **Verbosity**, **Individual sounds and vibrations**, **Lift to activate**, **Turn off animations**, **Status readout**, the rotor, the reading controls, the delay settings, update checks, and the circle menu, which is scaled to fit the screen. Settings for features that watches don't support are hidden: scripts, macros, custom menus, custom reading controls, voice commands, direct touch, back tap, edge and corner gesture settings, the braille keyboard, the Access Tech Screen Reader keyboard, **Use Access Tech Screen Reader as the wallpaper**, **Speaker when away from your ear**, **Reset accessibility audio after calls**, **Volume key shortcuts with the screen off**, **Resume Access Tech Screen Reader** and **Show instructions for turning off Access Tech Screen Reader**. On watches, the reading controls include **Scroll** and **Accessibility volume** by default, and **Audio output** > **Low-latency audio** is off by default.
 
 ### Gestures on watches
 
@@ -2105,4 +2070,4 @@ The Access Tech Screen Reader menu scrolls on watches, so that you can reach eve
 
 ### Updates on watches
 
-A watch updates to new builds of `sandfly-wear.apk`. The watch downloads the update over its own Wi-Fi when Wi-Fi is available, not through the phone, and shows the progress in a notification.
+A watch updates to new builds of `AccessTechScreenReader-wear.apk`. The watch downloads the update over its own Wi-Fi when Wi-Fi is available, not through the phone, and shows the progress in a notification.

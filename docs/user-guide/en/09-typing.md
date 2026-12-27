@@ -1,6 +1,6 @@
 ## Type and edit text {#typing}
 
-Access Tech Screen Reader reads the on-screen keyboard as you explore it, types the key under your finger, and reads what you type. You can also dictate text, write it by hand on the screen, or type in braille. This chapter describes the **Typing** settings, typing on the on-screen keyboard, moving the cursor, selecting and copying text, the clipboard history, granular editing, dictation and the handwriting keyboard.
+Access Tech Screen Reader reads the on-screen keyboard as you explore it, types the key under your finger, and reads what you type. You can also dictate text or type in braille. This chapter describes the **Typing** settings, typing on the on-screen keyboard, moving the cursor, selecting and copying text, the clipboard history, granular editing and dictation.
 
 The braille keyboard is described in [](#braille), and physical keyboards and the Access Tech keyboard input method in [](#keyboards).
 
@@ -12,7 +12,7 @@ To open the typing settings, go to **Typing** in Access Tech Screen Reader setti
 - **Double-tap moves cursor to start or end**. See [](#typing-double-tap-cursor).
 - **On-screen keyboard**: **Typing method** (with **PIN pad typing**), **Swipe from key to key with every typing method**, **Touch and hold delay when typing**, **Hold keys down after the touch and hold delay**, **Typing focus delay** and **Announce keyboard keys faster**. See [](#typing-on-screen-keyboard).
 - **Physical keyboard**: shown only while a physical keyboard is connected. See [](#typing-physical-keyboard).
-- **Other ways to type**: **Dictation**, **Handwriting keyboard**, **Wait after writing** and **Handwriting keyboard gestures**. See [](#typing-dictation) and [](#typing-handwriting).
+- **Other ways to type**: **Dictation**. See [](#typing-dictation).
 
 ### Type on the on-screen keyboard {#typing-on-screen-keyboard}
 
@@ -79,12 +79,12 @@ Swipes from an app, the status bar or the navigation bar never move focus into t
 Keyboard echo sets what Access Tech Screen Reader reads as you type. Each kind of keyboard has its own setting.
 
 1. Go to **Typing** > **Keyboard echo**.
-2. Choose a keyboard: **On-screen keyboard**, **Physical keyboard**, **Braille keyboard**, **Braille display** or **Handwriting keyboard**.
+2. Choose a keyboard: **On-screen keyboard**, **Physical keyboard**, **Braille keyboard** or **Braille display**.
 3. Choose **None**, **Characters**, **Words** or **Characters and words**. The default for each is **Characters and words**.
 
 Word echo reads the whole word as it is in the field, back to the last space. Words with apostrophes or hyphens, such as "don't", are one word, and a web or email address is one word. When a keyboard adds a word, its punctuation and a space at once, as the braille keyboard does in contracted braille, Access Tech Screen Reader reads the word.
 
-Each echo setting is also a reading control, a Access Tech Screen Reader menu item and a command in the **Speech** group of commands: **On-screen keyboard echo**, **Physical keyboard echo**, **Braille keyboard echo**, **Braille display echo** and **Handwriting keyboard echo**. The reading controls and menu items are off by default. To add them, go to **Reading controls** or **Access Tech Screen Reader menu** and turn them on in the **Keyboard echo** group. See [](#commands).
+Each echo setting is also a reading control, a Access Tech Screen Reader menu item and a command in the **Speech** group of commands: **On-screen keyboard echo**, **Physical keyboard echo**, **Braille keyboard echo**, **Braille display echo**. The reading controls and menu items are off by default. To add them, go to **Reading controls** or **Access Tech Screen Reader menu** and turn them on in the **Keyboard echo** group. See [](#commands).
 
 The **Cycle typing echo** keyboard shortcut changes **Physical keyboard** to the next choice. See [](#appendix-keyboard-shortcuts).
 
@@ -264,11 +264,11 @@ Note: The recording is sent to Google with Rambler. With a free-tier Gemini API 
 
 With **Typing** > **Dictation** > **Correct dictation with AI** on, Access Tech Screen Reader sends the text from Google on-device or Android speech recognition to an AI service before typing it, with up to 300 characters of the text before the cursor. The service removes filler words, stutters and false starts, resolves self-corrections ("two, no, three" becomes "three"), adds punctuation and capital letters, corrects misheard words, and formats numbers, dates and lists. It's on by default. Text from Rambler isn't sent again, and dictation into a password field isn't sent.
 
-- **AI service for dictation**: **Same as AI services** (the default), any AI service that is set up, or **On-device AI** when its model is downloaded. With On-device AI, all of dictation stays on the phone. See [](#descriptions).
+- **AI service for dictation**: **Same as AI services** (the default) or any AI service that is set up. See [](#descriptions).
 - **Correction prompt**: the instructions that the AI service receives, such as a language or style. The field starts with the built-in prompt. Saving it unchanged or empty keeps the built-in prompt.
 - **Dictation languages**: the languages you dictate in. They are sent to Rambler and to the AI service that corrects dictation, so that speech is written in its own language and script, and they limit the keyboard language that **Dictate** recognizes (see [](#typing-dictation)). None by default: the language is detected. If Rambler doesn't support one of the chosen languages, it detects the language. Voice commands don't use this setting.
 
-If the service doesn't respond within 20 seconds (60 seconds for On-device AI), or returns text much longer than the speech, Access Tech Screen Reader types the text as recognized. Running **Dictate** before the service responds does the same at once.
+If the service doesn't respond within 20 seconds, or returns text much longer than the speech, Access Tech Screen Reader types the text as recognized. Running **Dictate** before the service responds does the same at once.
 
 #### Other dictation settings {#typing-dictation-settings}
 
@@ -278,66 +278,9 @@ In **Typing** > **Dictation**:
 - **Block offensive words**: Google speech recognition masks offensive words. On by default. Shown with **Automatic punctuation**.
 - **Auto stop after silence**: stops recording after 1, 2, 3, 5, 10, 15 or 30 seconds, or 1 minute, without speech. The default is **Off**.
 - **Speak dictated text**: reads the text after Access Tech Screen Reader types it, except in password fields. On by default.
-- **Keep recognition models loaded**: how long the On-device AI model stays in memory after use: **Unload after use** (the default), 5, 15 or 30 minutes, or **Until Access Tech Screen Reader stops**. A loaded model starts sooner and uses memory.
-- **Model download server**: where models are downloaded from, **Hugging Face** (the default) or **hf-mirror.com**.
-
-### Handwriting keyboard {#typing-handwriting}
-
-Access Tech Screen Reader handwriting is a keyboard that types what you write on the screen with one finger. It is available on phones and tablets with Android 11 or later. The keyboard fills the screen, and while Access Tech Screen Reader is on, touches on it go straight to it instead of through touch exploration.
-
-#### Turn on the handwriting keyboard {#typing-handwriting-turn-on}
-
-1. Go to **Keyboards and hardware keys** > **Typing** > **Handwriting keyboard**. Android keyboard settings open.
-2. Turn on **Access Tech Screen Reader handwriting**.
-3. In a text field, choose **Access Tech Screen Reader handwriting** as the keyboard, such as with the **Switch keyboard** command or the keyboard switcher of Android.
-
-The first time the keyboard opens, a tutorial goes through writing a letter, a word and each gesture, and goes on when you do each step. Nothing is typed into the field during the tutorial. To end it early, swipe down with three fingers. To open it again, tap with three fingers.
-
-Handwriting is recognized on the phone by Google ML Kit, in the language of the phone. The first time, Access Tech Screen Reader shows a dialog to download the recognition model, about 20 MB, and announces when it has downloaded.
-
-#### Write with the handwriting keyboard {#typing-handwriting-write}
-
-Write a letter, several letters or a whole word anywhere on the screen. Strokes that follow each other within the wait time are one piece of writing, which is then typed and read. Dots, such as on an i, count as strokes.
-
-**Typing** > **Wait after writing** sets the wait, from 0.2 to 1 second; the default is 0.6 seconds. A shorter wait types sooner, but each stroke of a letter with several strokes, such as H, must start within it. The setting also applies to the commands **Write the letter of a reading control** and **Write an app's name to open it**. See [](#commands).
-
-One finger writes. Gestures with two to four fingers run actions. These are the default gestures; to change them, see [](#typing-handwriting-gestures).
-
-| Gesture | Action |
-| --- | --- |
-| Two-finger swipe right | Type a space |
-| Two-finger swipe left | Delete the character before the cursor |
-| Two-finger swipe down | New line, or the action of the field, such as Send, Search or Done |
-| Two-finger swipe up | Replace the last writing with the next reading of the same length, such as "h" for "H" |
-| Two-finger tap | Read the text before the cursor |
-| Three-finger swipe down | Hide the keyboard |
-| Three-finger swipe right or left | Change to the next or previous keyboard (Android 9 and later) |
-| Three-finger tap | Open the tutorial |
-
-**Typing** > **Keyboard echo** > **Handwriting keyboard** sets what the keyboard reads as you type: each piece of writing, each word when a space or new line ends it, both, or nothing. Deleted characters and the readings that replace the last writing are read whatever the echo. In text fields of Access Tech Screen Reader, the text before the cursor isn't read, and a deletion is read only as "Deleted".
-
-While the handwriting keyboard is shown, only commands that open no window run, such as navigation and reading controls.
-
-#### Change the handwriting keyboard gestures {#typing-handwriting-gestures}
-
-**Typing** > **Handwriting keyboard gestures** sets the action of each gesture: a tap, double-tap or triple-tap, or a swipe up, down, left or right, with two, three or four fingers. Gestures that aren't in the table above have **No action** by default. The keyboard reads the gestures when it opens.
-
-When a double-tap or triple-tap has an action, a tap with as many fingers waits for the next tap before its action runs.
-
-The actions are:
-
-- **Type a space**, **Delete the character before the cursor**, **New line or field action** and **Next reading of the last writing**.
-- **Read the text before the cursor** and **Read all text**.
-- **Move to the next character**, **Move to the previous character**, **Move to the next word**, **Move to the previous word**, **Move to the next sentence**, **Move to the previous sentence**, **Move to the next paragraph** and **Move to the previous paragraph**. Access Tech Screen Reader reads the character, word, sentence or paragraph passed, or "Beginning of field" or "End of field". A paragraph ends at a line break.
-- **Move to the start of the text** and **Move to the end of the text**.
-- **Turn selection mode on or off**. While selection mode is on, cursor moves select text, and Access Tech Screen Reader reads the text selected or unselected. Typing, deleting, cut, copy and paste turn selection mode off.
-- **Select all**, which also turns selection mode on, **Cut**, **Copy**, **Paste** and **Select all and delete**. Cut and copy put the text in the clipboard history. See [](#typing-clipboard-history).
-- **Open the tutorial**, **Hide the keyboard**, **Next keyboard** and **Previous keyboard**.
-
-The tutorial teaches the default gestures. In text fields of Access Tech Screen Reader, only **Select all**, **Cut**, **Copy**, **Paste** and **Select all and delete** run, and nothing is read.
 
 ### Physical keyboards {#typing-physical-keyboard}
 
 While a physical keyboard is connected, the **Physical keyboard** group of **Typing** has **Letter keys press keypad buttons**, **Enter sends messages**, **Access Tech keyboard**, **Held keys type**, **Double-press characters**, **Double-space inserts a period**, **Braille input**, **Braille key presses**, **Braille keys**, **UEB contractions**, **Abbreviations**, **Auto-correct**, **Word suggestions**, **Next word suggestions**, **Speak suggestion**, **Enter types the spoken suggestion**, **Word list language**, **Delete learned words**, **Speak password characters** and **Android physical keyboard settings**. These settings are described in [](#keyboards).
 
-The **Spelling** group of **Typing** has **Spell checker**, **Spell checker language** and **Download dictionary**, for the Access Tech keyboard, proofreading, the braille keyboard and the handwriting keyboard, with or without a physical keyboard. They are described in [](#keyboards-word-suggestions).
+The **Spelling** group of **Typing** has **Spell checker**, **Spell checker language** and **Download dictionary**, for the Access Tech keyboard, proofreading and the braille keyboard, with or without a physical keyboard. They are described in [](#keyboards-word-suggestions).

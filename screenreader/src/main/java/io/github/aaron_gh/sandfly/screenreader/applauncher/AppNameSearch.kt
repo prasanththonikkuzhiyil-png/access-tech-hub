@@ -37,7 +37,7 @@ import java.util.concurrent.TimeUnit
 
 /**
  * Finds the apps on the home screen whose name starts with letters typed or written, says them,
- * and opens the one chosen. The surfaces that take the letters, such as handwriting and braille, use it.
+ * and opens the one chosen. The surfaces that take the letters, such as braille, use it.
  */
 class AppNameSearch(
   private val service: AccessibilityService,

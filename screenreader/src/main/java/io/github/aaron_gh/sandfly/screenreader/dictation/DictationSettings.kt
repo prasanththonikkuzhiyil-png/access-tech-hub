@@ -28,7 +28,6 @@ import io.github.aaron_gh.sandfly.screenreader.BuildConfig
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiProvider
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiApiKey
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import java.util.Locale
 
@@ -46,9 +45,6 @@ object DictationSettings {
 
   /** The AI service of automatic descriptions corrects dictation too. */
   const val AI_SAME = "same"
-  /** The on-device AI model corrects dictation. */
-  const val AI_DEVICE = "device"
-
   /** How speech becomes text. */
   enum class Recognition(val id: String) {
     /** The first of these that can be used, in this order. */
@@ -129,6 +125,20 @@ object DictationSettings {
         remove(PREF_SPEAK_TEXT)
       }
       putBoolean(PREF_SPEAK_TEXT_DEFAULT_ON, true)
+    }
+  }
+
+  /** The choice of On-device AI, which this build no longer has. */
+  private const val LEGACY_AI_DEVICE = "device"
+
+  /**
+   * Drops a dictation AI service saved as On-device AI, which this build no longer has, so that
+   * the choice falls back to [AI_SAME] rather than to a service that can't be used. Runs at start.
+   */
+  @JvmStatic
+  fun migrateAiService(prefs: SharedPreferences) {
+    if (prefs.getString(PREF_AI_SERVICE, null) == LEGACY_AI_DEVICE) {
+      prefs.edit { remove(PREF_AI_SERVICE) }
     }
   }
 
@@ -242,7 +252,7 @@ object DictationSettings {
       context.resources.getBoolean(R.bool.pref_ai_dictation_default),
     )
 
-  /** [AI_SAME], [AI_DEVICE] or an [AiProvider] id. */
+  /** [AI_SAME] or an [AiProvider] id. */
   fun aiService(prefs: SharedPreferences): String =
     prefs.getString(PREF_AI_SERVICE, null)?.takeIf { it.isNotEmpty() } ?: AI_SAME
 
@@ -250,17 +260,14 @@ object DictationSettings {
     prefs.edit { putString(PREF_AI_SERVICE, service) }
 
   /**
-   * The AI service that corrects dictation: an [AiProvider] that is set up, [AI_DEVICE] when the
-   * on-device model is installed, or null when none can.
+   * The AI service that corrects dictation: an [AiProvider] that is set up, or null when none can.
    */
   fun correctingService(context: Context, prefs: SharedPreferences): String? {
     val chosen = aiService(prefs)
     if (chosen == AI_SAME) {
-      if (LocalModelManager.get(context).answersRequests()) return AI_DEVICE
       val active = AiProvider.active(prefs)
       return active.id.takeIf { active != AiProvider.NONE && active.isReady(prefs) }
     }
-    if (chosen == AI_DEVICE) return AI_DEVICE.takeIf { LocalModelManager.get(context).isReady() }
     val provider = AiProvider.of(chosen) ?: return null
     return provider.id.takeIf { provider != AiProvider.NONE && provider.isReady(prefs) }
   }
