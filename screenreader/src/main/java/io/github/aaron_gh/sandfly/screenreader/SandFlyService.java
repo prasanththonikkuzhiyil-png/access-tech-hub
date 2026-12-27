@@ -151,7 +151,7 @@ import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor;
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiConfiguration;
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiFunctionUtils;
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiRestEndpoint;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.LocalGemmaRequestPerformer;
+import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiRequestPerformer;
 import io.github.aaron_gh.sandfly.screenreader.actor.search.UniversalSearchActor;
 import io.github.aaron_gh.sandfly.screenreader.actor.search.UniversalSearchManager;
 import io.github.aaron_gh.sandfly.screenreader.actor.voicecommands.VoiceCommandActor;
@@ -184,7 +184,6 @@ import io.github.aaron_gh.sandfly.screenreader.contextmenu.ListMenuManager;
 import io.github.aaron_gh.sandfly.screenreader.controller.TelevisionNavigationController;
 import io.github.aaron_gh.sandfly.screenreader.controlsounds.ControlSoundsSettings;
 import io.github.aaron_gh.sandfly.screenreader.dictation.DictationSettings;
-import io.github.aaron_gh.sandfly.screenreader.dictation.RecognitionModelKeeper;
 import io.github.aaron_gh.sandfly.screenreader.dictation.SandflyDictation;
 import io.github.aaron_gh.sandfly.screenreader.directtouch.DirectTouchController;
 import io.github.aaron_gh.sandfly.screenreader.keyboard.CtrlToApps;
@@ -241,7 +240,6 @@ import io.github.aaron_gh.sandfly.screenreader.gesture.TextTraversalTracker;
 import io.github.aaron_gh.sandfly.screenreader.touchlock.TouchLock;
 import io.github.aaron_gh.sandfly.screenreader.gesture.TwoFingerRotationTracker;
 import io.github.aaron_gh.sandfly.screenreader.gesture.VibrationWatchGestureSettings;
-import io.github.aaron_gh.sandfly.screenreader.handwriting.HandwritingKeyboardHost;
 import io.github.aaron_gh.sandfly.screenreader.imagecaption.ImageCaptionStorage;
 import io.github.aaron_gh.sandfly.screenreader.imagecaption.ImageCaptionUtils.CaptionType;
 import io.github.aaron_gh.sandfly.screenreader.imagecaption.ImageContents;
@@ -1048,8 +1046,6 @@ public class SandFlyService extends AccessibilityServiceCompat
   @Nullable private AppSwitcherKeys appSwitcherKeys;
   @Nullable private SplitScreen splitScreen;
   @Nullable private AccelerometerGestures accelerometerGestures;
-  // Keep recognition models loaded, Until SandFly stops.
-  @Nullable private RecognitionModelKeeper recognitionModelKeeper;
   // The strip at the bottom of the screen where lifting activates nothing with Lift to activate.
   @Nullable private LiftCancelStrip liftCancelStrip;
 
@@ -1367,7 +1363,6 @@ public class SandFlyService extends AccessibilityServiceCompat
     if (SandflyAi.getFeatures() != null) {
       SandflyAi.getFeatures().onServiceDestroyed(this);
     }
-    HandwritingKeyboardHost.setFeedback(null);
     SandFlyKeyboardHost.setFeedback(null);
     SandFlyKeyboardHost.setSuggestionStopper(null);
     TutorialHooks.setFeedback(null);
@@ -1514,13 +1509,6 @@ public class SandFlyService extends AccessibilityServiceCompat
                                     SpeechController.QUEUE_MODE_UNINTERRUPTIBLE_BY_NEW_SPEECH)));
               }
             });
-  }
-
-  /** Says why the model on the phone could not answer, such as low memory. */
-  private void speakOnDeviceAiProblem(String text) {
-    if (pipeline != null) {
-      pipeline.getFeedbackReturner().returnFeedback(EVENT_ID_UNTRACKED, Feedback.speech(text));
-    }
   }
 
   private void updateSpeechOverlayOnConfigChange(Configuration newConfig) {
@@ -3668,10 +3656,8 @@ public class SandFlyService extends AccessibilityServiceCompat
 
     languageActor = new LanguageActor(this, speechLanguage);
 
-    LocalGemmaRequestPerformer requestPerformer =
-        GeminiConfiguration.useAratea(this)
-            ? null
-            : new LocalGemmaRequestPerformer(this, this::speakOnDeviceAiProblem);
+    AiRequestPerformer requestPerformer =
+        GeminiConfiguration.useAratea(this) ? null : new AiRequestPerformer(this);
     geminiActor =
         new GeminiActor(
             this,
@@ -3681,10 +3667,6 @@ public class SandFlyService extends AccessibilityServiceCompat
                 ? new ArateaEndpoint(this, getApplication())
                 : new GeminiRestEndpoint(this, BuildConfig.GEMINI_API_KEY, requestPerformer),
             new AiCoreEndpoint(this));
-    if (requestPerformer != null) {
-      requestPerformer.setStageListener(geminiActor.modelStageListener());
-    }
-
     KeyboardActor keyboardActor = new KeyboardActor(this);
 
     numberAdjustor = new NumberAdjustor(this, accessibilityFocusMonitor);
@@ -4037,11 +4019,6 @@ public class SandFlyService extends AccessibilityServiceCompat
               return Unit.INSTANCE;
             });
     addEventListener(accelerometerGestures);
-    if (recognitionModelKeeper != null) {
-      recognitionModelKeeper.stop();
-    }
-    recognitionModelKeeper = new RecognitionModelKeeper(this);
-    recognitionModelKeeper.start();
     ringerModeAndScreenMonitor.addScreenChangedListener(
         (isInteractive, eventId) -> {
           if (accelerometerGestures != null) {
@@ -4178,8 +4155,6 @@ public class SandFlyService extends AccessibilityServiceCompat
     final TextEventHistory textEventHistory = new TextEventHistory();
     final TextEventFilter textEventFilter =
         new TextEventFilter(this, textCursorTracker, textEventHistory);
-    // The handwriting keyboard echoes what it types itself, as its keyboard echo setting says.
-    textEventFilter.setEchoSuppressor(eventTime -> HandwritingKeyboardHost.isTyping());
     // So does a keyboard that speaks through SandFly and says so.
     textEventFilter.setOnScreenKeyboardEchoSuppressor(() -> KeyboardSpeech.isTypingSpoken(this));
     // The braille keyboard says the characters it types before the app reports them.
@@ -4437,7 +4412,6 @@ public class SandFlyService extends AccessibilityServiceCompat
                     ? null
                     : getBrailleImeForSandFly().getBrailleImeForBrailleDisplay());
 
-    HandwritingKeyboardHost.setFeedback(pipeline.getFeedbackReturner());
     SandFlyKeyboardHost.setFeedback(pipeline.getFeedbackReturner());
     TutorialHooks.setFeedback(pipeline.getFeedbackReturner());
     sandFlyForBrailleIme =
@@ -4873,6 +4847,8 @@ public class SandFlyService extends AccessibilityServiceCompat
     ScreenAnnouncementSettings.migrateBattery(prefs);
     // Speak dictated text became on by default.
     DictationSettings.migrateSpeakTextDefault(prefs);
+    // On-device AI is no longer a choice for dictation.
+    DictationSettings.migrateAiService(prefs);
     // Verbosity's switch for notifications with the screen off became the Notifications one.
     NotificationSettings.migrateScreenOff(
         prefs,
@@ -5138,10 +5114,6 @@ public class SandFlyService extends AccessibilityServiceCompat
     TouchLock.stop();
     if (accelerometerGestures != null) {
       accelerometerGestures.shutdown();
-    }
-    if (recognitionModelKeeper != null) {
-      recognitionModelKeeper.stop();
-      recognitionModelKeeper = null;
     }
     if (feedbackController != null) {
       feedbackController.shutdown();

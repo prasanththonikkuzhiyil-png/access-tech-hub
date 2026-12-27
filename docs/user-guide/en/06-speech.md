@@ -154,7 +154,7 @@ It works as **Voice for command feedback and text editing** does: speech that is
 
 ### Keyboard echo voice {#speech-keyboard-echo}
 
-**Speech** > **Voice for keyboard echo** sets the voice that says what you type and delete with the on-screen, physical, braille and handwriting keyboards and with a braille display. **Access Tech Screen Reader's voice**, the default, says it as always. A voice profile says it in that profile's voice instead. See [](#speech-voice-profiles). What is said as you type is set in **Typing** > **Keyboard echo**. See [](#typing-keyboard-echo).
+**Speech** > **Voice for keyboard echo** sets the voice that says what you type and delete with the on-screen, physical and braille keyboards and with a braille display. **Access Tech Screen Reader's voice**, the default, says it as always. A voice profile says it in that profile's voice instead. See [](#speech-voice-profiles). What is said as you type is set in **Typing** > **Keyboard echo**. See [](#typing-keyboard-echo).
 
 The next key interrupts the voice. While the profile is reading a notification, Access Tech Screen Reader's own voice says the text.
 

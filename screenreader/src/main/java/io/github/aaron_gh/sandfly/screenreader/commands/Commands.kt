@@ -949,11 +949,6 @@ object Commands {
           R.string.title_keyboard_echo_braille_display,
           available = !wear,
         )
-        gesture(
-          R.string.shortcut_value_keyboard_echo_handwriting,
-          R.string.title_keyboard_echo_handwriting_keyboard,
-          available = !wear,
-        )
         gesture(R.string.shortcut_value_toggle_audio_ducking, R.string.title_pref_use_audio_focus)
         gesture(
           R.string.shortcut_value_toggle_vibration,
@@ -989,10 +984,6 @@ object Commands {
           R.string.shortcut_value_selected_setting_previous_action,
           R.string.shortcut_selected_setting_previous_action,
           Key.ADJUST_READING_MENU_UP,
-        )
-        gesture(
-          R.string.shortcut_value_write_reading_control,
-          R.string.shortcut_write_reading_control,
         )
         gesture(
           R.string.shortcut_value_next_reading_control_list,
@@ -1188,7 +1179,6 @@ object Commands {
           R.string.system_actions,
           available = systemActions,
         )
-        gesture(R.string.shortcut_value_write_app_name, R.string.shortcut_write_app_name)
         gesture(R.string.shortcut_value_braille_app_name, R.string.shortcut_braille_app_name)
         gesture(
           R.string.shortcut_value_voice_commands,

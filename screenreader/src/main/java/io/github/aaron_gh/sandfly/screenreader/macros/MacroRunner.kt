@@ -382,7 +382,7 @@ object MacroRunner {
       if (!AiTextRequests.isSetUp(service)) return fail(index, step, "no AI service set up")
       val requests =
         aiRequests
-          ?: AiTextRequests(service, announce = { text -> current?.takeIf { it.active }?.say(text) }).also {
+          ?: AiTextRequests(service).also {
             aiRequests = it
           }
       askingAi = true

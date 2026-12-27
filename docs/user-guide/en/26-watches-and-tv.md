@@ -52,7 +52,7 @@ On watches:
 - **Gesture trainer** and **Keyboard practice** aren't in **Help and feedback**.
 - **Version history** and **Privacy policy** show the address of the page when the watch has no browser.
 
-These features aren't available on watches, and their settings aren't shown: scripts, macros, custom menus, custom reading controls, voice commands, direct touch, back tap, shake, edge and corner gesture settings, the braille keyboard, the handwriting keyboard, the Access Tech keyboard, on-device AI, **Live wallpaper mode**, **Switch to speaker away from ear**, **Reset accessibility audio after calls**, **Volume key shortcuts with the screen off**, and **Show turn-off reminder**.
+These features aren't available on watches, and their settings aren't shown: scripts, macros, custom menus, custom reading controls, voice commands, direct touch, back tap, shake, edge and corner gesture settings, the braille keyboard, the Access Tech keyboard, **Live wallpaper mode**, **Switch to speaker away from ear**, **Reset accessibility audio after calls**, **Volume key shortcuts with the screen off**, and **Show turn-off reminder**.
 
 For notifications on Samsung watches, see [](#notifications).
 

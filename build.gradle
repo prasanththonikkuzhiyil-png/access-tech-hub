@@ -83,16 +83,6 @@ android {
         resources {
             excludes += ['LICENSE', 'README']
         }
-        jniLibs {
-            // On-device AI only runs on arm64-v8a (see OnDeviceAiSettings), so its libraries would
-            // never load on x86_64. LiteRT-LM has no armeabi-v7a library, so LiteRT's are unused
-            // there too.
-            excludes += ['lib/x86_64/liblitertlm_jni.so']
-            excludes += ['lib/x86_64/libLiteRt.so', 'lib/x86_64/libLiteRtClGlAccelerator.so',
-                         'lib/x86_64/liblitert_jni.so']
-            excludes += ['lib/armeabi-v7a/libLiteRt.so', 'lib/armeabi-v7a/libLiteRtClGlAccelerator.so',
-                         'lib/armeabi-v7a/liblitert_jni.so']
-        }
     }
     // The interface is English only, so the APKs carry English resources and nothing else. The
     // other languages stay in the repository, and are only left out of what is packaged. The

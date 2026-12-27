@@ -249,10 +249,6 @@ public class SelectorController implements UserInputEventListener {
         R.string.pref_selector_keyboard_echo_braille_display_key,
         R.string.selector_keyboard_echo_braille_display,
         R.bool.pref_selector_keyboard_echo_default),
-    KEYBOARD_ECHO_HANDWRITING_KEYBOARD(
-        R.string.pref_selector_keyboard_echo_handwriting_keyboard_key,
-        R.string.selector_keyboard_echo_handwriting_keyboard,
-        R.bool.pref_selector_keyboard_echo_default),
     GRANULARITY(
         R.string.pref_selector_granularity_key,
         R.string.selector_granularity,
@@ -917,7 +913,6 @@ public class SelectorController implements UserInputEventListener {
           Setting.KEYBOARD_ECHO_PHYSICAL,
           Setting.KEYBOARD_ECHO_BRAILLE_KEYBOARD,
           Setting.KEYBOARD_ECHO_BRAILLE_DISPLAY,
-          Setting.KEYBOARD_ECHO_HANDWRITING_KEYBOARD,
           Setting.FORMATTING,
           Setting.LANGUAGE,
           // TODO Supports sound feedback and vibration feedback.
@@ -1082,7 +1077,6 @@ public class SelectorController implements UserInputEventListener {
       hiddenSettingsBuilder.add(Setting.KEYBOARD_ECHO_PHYSICAL);
       hiddenSettingsBuilder.add(Setting.KEYBOARD_ECHO_BRAILLE_KEYBOARD);
       hiddenSettingsBuilder.add(Setting.KEYBOARD_ECHO_BRAILLE_DISPLAY);
-      hiddenSettingsBuilder.add(Setting.KEYBOARD_ECHO_HANDWRITING_KEYBOARD);
       // Watches have no low-latency audio, which the equalizer needs.
       hiddenSettingsBuilder.add(Setting.EQUALIZER);
       hiddenSettingsBuilder.addAll(EQUALIZER_BANDS);
@@ -1310,8 +1304,7 @@ public class SelectorController implements UserInputEventListener {
       case KEYBOARD_ECHO_ON_SCREEN,
           KEYBOARD_ECHO_PHYSICAL,
           KEYBOARD_ECHO_BRAILLE_KEYBOARD,
-          KEYBOARD_ECHO_BRAILLE_DISPLAY,
-          KEYBOARD_ECHO_HANDWRITING_KEYBOARD -> {
+          KEYBOARD_ECHO_BRAILLE_DISPLAY -> {
         actionDescription =
             KeyboardEchoSettings.title(context.getResources(), keyboardEchoInput(setting));
         hint = getAdjustSelectedSettingGestures();
@@ -2281,63 +2274,6 @@ public class SelectorController implements UserInputEventListener {
     }
   }
 
-  /**
-   * Selects the next reading control after the current one whose name starts with {@code letter},
-   * in the order of the reading controls, as a letter written by hand does. Writing the same letter
-   * again moves on to the next one. Returns the name of the reading control, or null if no
-   * available reading control starts with the letter.
-   */
-  public @Nullable String selectSettingStartingWith(EventId eventId, String letter) {
-    String wanted = foldForLetter(letter);
-    if (wanted.isEmpty()) {
-      return null;
-    }
-    List<Object> entries = rotorEntries();
-    int size = entries.size();
-    int current = currentRotorIndex(entries);
-    // A control given this letter comes first; several with the same letter take turns.
-    if (wanted.length() == 1) {
-      char letterWanted = Character.toUpperCase(wanted.charAt(0));
-      for (int step = 1; step <= size; step++) {
-        int index = Math.floorMod(current + step, size);
-        if (!(entries.get(index) instanceof Setting setting)) {
-          continue;
-        }
-        Character assigned = ReadingControlLetters.letterOf(prefs, setting);
-        if (assigned == null || assigned != letterWanted) {
-          continue;
-        }
-        pipeline.returnFeedback(eventId, Feedback.sound(R.raw.next_reading_control));
-        setCurrentSetting(eventId, setting, AnnounceType.DESCRIPTION_AND_HINT, false);
-        return getSettingActionDescriptionAndHint(setting, EVENT_ID_UNTRACKED).description;
-      }
-    }
-    // Otherwise, the next control whose name starts with it.
-    for (int step = 1; step <= size; step++) {
-      int index = Math.floorMod(current + step, size);
-      Object entry = entries.get(index);
-      String name =
-          entry instanceof Setting setting
-              ? getSettingActionDescriptionAndHint(setting, EVENT_ID_UNTRACKED).description
-              : ((ScriptReadingControl) entry).getTitle();
-      if (name == null || !foldForLetter(name).startsWith(wanted)) {
-        continue;
-      }
-      pipeline.returnFeedback(eventId, Feedback.sound(R.raw.next_reading_control));
-      if (entry instanceof Setting setting) {
-        setCurrentSetting(eventId, setting, AnnounceType.DESCRIPTION_AND_HINT, false);
-      } else {
-        selectScriptControl(
-            eventId,
-            (ScriptReadingControl) entry,
-            AnnounceType.DESCRIPTION_AND_HINT,
-            /* showOverlay= */ false);
-      }
-      return name;
-    }
-    return null;
-  }
-
   /** The custom reading controls, in or out of the list, and the reading controls of scripts. */
   private List<ScriptReadingControl> dynamicControls() {
     List<ScriptReadingControl> controls = new ArrayList<>(customControls());
@@ -2423,11 +2359,6 @@ public class SelectorController implements UserInputEventListener {
   }
 
   /** Text in lower case without accents, so that a written "e" finds "É". */
-  private static String foldForLetter(CharSequence text) {
-    String decomposed = Normalizer.normalize(text.toString().trim(), Normalizer.Form.NFD);
-    return decomposed.replaceAll("\\p{M}+", "").toLowerCase(Locale.getDefault());
-  }
-
   private @Nullable ScriptReadingControl currentScriptControl(
       List<ScriptReadingControl> controls) {
     if (scriptControlKey == null) {
@@ -2728,8 +2659,7 @@ public class SelectorController implements UserInputEventListener {
           KEYBOARD_ECHO_ON_SCREEN,
           KEYBOARD_ECHO_PHYSICAL,
           KEYBOARD_ECHO_BRAILLE_KEYBOARD,
-          KEYBOARD_ECHO_BRAILLE_DISPLAY,
-          KEYBOARD_ECHO_HANDWRITING_KEYBOARD -> {
+          KEYBOARD_ECHO_BRAILLE_DISPLAY -> {
         return true;
       }
       case CHANGE_ACCESSIBILITY_VOLUME -> {
@@ -3382,8 +3312,7 @@ public class SelectorController implements UserInputEventListener {
       case KEYBOARD_ECHO_ON_SCREEN,
           KEYBOARD_ECHO_PHYSICAL,
           KEYBOARD_ECHO_BRAILLE_KEYBOARD,
-          KEYBOARD_ECHO_BRAILLE_DISPLAY,
-          KEYBOARD_ECHO_HANDWRITING_KEYBOARD -> {
+          KEYBOARD_ECHO_BRAILLE_DISPLAY -> {
         cycleKeyboardEcho(eventId, keyboardEchoInput(currentSetting), isNext);
         return;
       }
@@ -4264,7 +4193,6 @@ public class SelectorController implements UserInputEventListener {
       case KEYBOARD_ECHO_PHYSICAL -> TypingInput.PHYSICAL_KEYBOARD;
       case KEYBOARD_ECHO_BRAILLE_KEYBOARD -> TypingInput.BRAILLE_KEYBOARD;
       case KEYBOARD_ECHO_BRAILLE_DISPLAY -> TypingInput.BRAILLE_DISPLAY;
-      case KEYBOARD_ECHO_HANDWRITING_KEYBOARD -> TypingInput.HANDWRITING_KEYBOARD;
       default -> TypingInput.ON_SCREEN_KEYBOARD;
     };
   }

@@ -86,8 +86,7 @@ final class ReadingControlValues {
       case KEYBOARD_ECHO_ON_SCREEN,
           KEYBOARD_ECHO_PHYSICAL,
           KEYBOARD_ECHO_BRAILLE_KEYBOARD,
-          KEYBOARD_ECHO_BRAILLE_DISPLAY,
-          KEYBOARD_ECHO_HANDWRITING_KEYBOARD -> {
+          KEYBOARD_ECHO_BRAILLE_DISPLAY -> {
         return KeyboardEchoSettings.choiceName(
             res,
             KeyboardEchoSettings.read(prefs, res, SelectorController.keyboardEchoInput(setting)));

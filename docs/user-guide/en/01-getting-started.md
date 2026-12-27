@@ -163,7 +163,7 @@ Access Tech Screen Reader replaces Backtalk Aaron, which gets no more updates. T
 
 Access Tech Screen Reader gets stable releases. To get development builds as well, turn on **Updates and installation** > **Development builds**. See [](#updates-channels).
 
-On-device AI models aren't copied. Download them again in Access Tech Screen Reader. See [](#descriptions). If you used the braille keyboard, turn it on again for Access Tech Screen Reader. See [](#braille).
+If you used the braille keyboard, turn it on again for Access Tech Screen Reader. See [](#braille).
 
 If you use an accessibility shortcut, grant Access Tech Screen Reader permission to change secure settings before you turn it on. Access Tech Screen Reader then moves the accessibility shortcuts, and the braille keyboard, from Backtalk Aaron to itself. From a computer, run:
 

@@ -71,11 +71,7 @@ import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiService
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiUse
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiConfiguration
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiApiKey
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelStage
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiAnswerLanguage
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelTranslation
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.OnDeviceAiSettings
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.DefaultProgressToneProvider
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.ProgressTonePlayer
 import io.github.aaron_gh.sandfly.screenreader.dictation.SandflyDictation
@@ -88,8 +84,6 @@ import io.github.aaron_gh.sandfly.utils.output.SpeechController
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import java.io.ByteArrayOutputStream
 import java.util.concurrent.Executors
-import java.util.concurrent.TimeUnit
-import java.util.function.Consumer
 import java.util.concurrent.atomic.AtomicBoolean
 
 /** The Live recognition screen. The camera runs only while this screen is in the foreground. */
@@ -117,15 +111,8 @@ class LiveRecognitionActivity : ComponentActivity() {
   private lateinit var dictateButton: Button
   /** The question of Ask, kept between visits. Empty when none is set. */
   private var question = ""
-  /**
-   * The question as it goes to the model: in English when [bridge] translates, and empty until the
-   * translation is in. Read by the camera thread through [requestModes].
-   */
+  /** The question as it goes to the model. Read by the camera thread through [requestModes]. */
   @Volatile private var modelQuestion = ""
-  /** Translates for an on-device model without the device language; see [ModelTranslation]. */
-  private var bridge: ModelTranslation.Bridge? = null
-  /** Whether it is known if [bridge] is needed, so that [modelQuestion] can be set. */
-  private var bridgeReady = false
   /** The modes that frames are sent to AI for. Read by the camera thread. */
   @Volatile private var requestModes = emptySet<RecognitionMode>()
   /** Whether [dictateQuestion] is recording or recognizing the question. */
@@ -406,8 +393,6 @@ class LiveRecognitionActivity : ComponentActivity() {
       report(R.string.gemini_model_needs_key)
       return false
     }
-    // Nothing leaves the phone with on-device AI.
-    if (backend == AiBackend.ON_DEVICE) return true
     val host =
       if (backend == AiBackend.SERVICE) AiService.host(prefs, AiUse.DESCRIPTIONS) else null
     val consent = if (host == null) CLOUD_CONSENT_PREF else SERVICE_CONSENT_PREF + host
@@ -457,22 +442,10 @@ class LiveRecognitionActivity : ComponentActivity() {
     speak(questionState(), true)
   }
 
-  /**
-   * Sets [modelQuestion] from [question], translated into English when [bridge] translates, and
-   * applies it at once.
-   */
+  /** Sets [modelQuestion] from [question], and applies it at once. */
   private fun updateModelQuestion() {
-    val value = question
-    val translation = bridge
-    modelQuestion = if (bridgeReady && translation == null) value else ""
+    modelQuestion = question
     applyQuestion()
-    if (!bridgeReady || translation == null || value.isEmpty()) return
-    val token = generation
-    translation.toEnglish(value) { english ->
-      if (generation != token || question != value) return@toEnglish
-      modelQuestion = english
-      applyQuestion()
-    }
   }
 
   private fun applyQuestion() {
@@ -551,8 +524,6 @@ class LiveRecognitionActivity : ComponentActivity() {
     SandFlyService.getInstance()?.speechController?.stopUtteranceGroup(SpeechController.UTTERANCE_GROUP_LIVE_RECOGNITION)
     describer?.close()
     describer = null
-    bridge = null
-    bridgeReady = false
     modelQuestion = ""
     requestModes = emptySet()
     cameraState?.removeObservers(this)
@@ -712,7 +683,6 @@ class LiveRecognitionActivity : ComponentActivity() {
     }
     val backend = AiBackend.of(this, prefs)
     // Only an on-device model translates; see below.
-    bridgeReady = backend != AiBackend.ON_DEVICE
     return when (backend) {
       AiBackend.GEMINI -> {
         status.setText(R.string.live_recognition_connecting)
@@ -724,47 +694,23 @@ class LiveRecognitionActivity : ComponentActivity() {
           onFailure = { stopAi(getString(it)) },
         )
       }
-      AiBackend.ON_DEVICE, AiBackend.SERVICE -> {
+      AiBackend.SERVICE -> {
         val questions = LiveRecognition.imageQuestions(this)
-        val onDevice = backend == AiBackend.ON_DEVICE
-        val plain = onDevice && AiBackend.usesPlainPrompts(this)
-        val tones = recognitionTones(onDevice)
-        val stageListener = Consumer<ModelStage> { tones.onStage(it) }
-        questions.setStageListener(stageListener)
-        // An on-device model without the device language answers in English, translated back.
-        // The question of Ask goes in English: see updateModelQuestion.
-        if (onDevice) {
-          ModelTranslation.prepare(this) {
-            if (generation == token) {
-              bridge = it
-              bridgeReady = true
-              updateModelQuestion()
-            }
-          }
-        }
+        val tones = recognitionTones()
         val requests =
           RequestDescriber(
             prompt = { modes, above, asked ->
-              val answerLanguage = if (bridge != null) "English" else language
-              if (plain) GeminiLiveProtocol.plainPrompt(modes, above, answerLanguage, asked)
-              else GeminiLiveProtocol.imagePrompt(modes, above, answerLanguage, asked)
+              GeminiLiveProtocol.imagePrompt(modes, above, language, asked)
             },
             ask = { prompt, jpeg, done ->
-              // The prompt was just made with this bridge, or without one.
-              val translation = bridge
               tones.onRequest()
               questions.ask(prompt, jpeg) { answer, failure ->
                 tones.onRequestEnd(answer != null)
-                if (answer == null || translation == null || RecognitionAnnouncements.isNone(answer)) {
-                  done(answer, failure)
-                } else {
-                  translation.fromEnglish(answer) { done(it, null) }
-                }
+                done(answer, failure)
               }
             },
             cancel = questions::cancel,
-            // The on-device model takes the next frame as soon as it is free; a service is paid for.
-            minIntervalMs = if (onDevice) 0 else GeminiLiveSession.REQUEST_INTERVAL_MS,
+            minIntervalMs = GeminiLiveSession.REQUEST_INTERVAL_MS,
             maxResultAgeMs = REQUEST_MAX_RESULT_AGE_MS,
             onResult = onResult,
             // A cancelled request said why itself, such as the phone being low on memory.
@@ -774,7 +720,6 @@ class LiveRecognitionActivity : ComponentActivity() {
           override fun close() {
             requests.close()
             tones.close()
-            questions.setStageListener(null)
           }
         }
       }
@@ -788,8 +733,7 @@ class LiveRecognitionActivity : ComponentActivity() {
   }
 
   /** The progress tones for the requests that describe frames, as for Describe image. */
-  private fun recognitionTones(onDevice: Boolean): RecognitionTones {
-    val models = LocalModelManager.get(this)
+  private fun recognitionTones(): RecognitionTones {
     val player =
       ProgressTonePlayer(
         DefaultProgressToneProvider(),
@@ -798,15 +742,10 @@ class LiveRecognitionActivity : ComponentActivity() {
             ?.feedbackReturner
             ?.returnFeedback(Performance.EVENT_ID_UNTRACKED, tone.tone)
         },
-        {
-          if (onDevice) TimeUnit.SECONDS.toMillis(OnDeviceAiSettings.timeoutSeconds(prefs).toLong())
-          else SERVICE_TONES_MS
-        },
+        { SERVICE_TONES_MS },
         {},
       )
-    return RecognitionTones(RecognitionTones.PlayerTones(player)) {
-      !onDevice || models.isModelLoaded()
-    }
+    return RecognitionTones(RecognitionTones.PlayerTones(player))
   }
 
   private fun startCamera(token: Int) {
