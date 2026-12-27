@@ -37,10 +37,6 @@ object DictationSettings {
   private const val TAG = "DictationSettings"
   const val PREF_RECOGNITION = "pref_dictation_recognition"
   const val PREF_AI_SERVICE = "pref_dictation_ai_service"
-  const val PREF_WHISPER_MODEL = "pref_dictation_whisper_model"
-  const val PREF_WHISPER_GPU = "pref_dictation_whisper_gpu"
-  const val PREF_GIGAAM_MODEL = "pref_dictation_gigaam_model"
-  const val PREF_PARAKEET_MODEL = "pref_dictation_parakeet_model"
   const val PREF_RAMBLER_LIVE = "pref_dictation_rambler_live"
   const val PREF_AUTO_STOP_MS = "pref_dictation_auto_stop_ms"
   const val PREF_SPEAK_TEXT = "pref_dictation_speak_text"
@@ -239,36 +235,6 @@ object DictationSettings {
       else -> Recognition.ANDROID
     }
   }
-
-  /** The GigaAM model that recognizes [language], when it is Russian and a model is downloaded. */
-  fun gigaamModel(context: Context, language: Locale): WhisperModels.Model? =
-    if (language.language == GIGAAM_LANGUAGE) WhisperModels.get(context).activeGigaam() else null
-
-  /** The language of GigaAM's models. */
-  private const val GIGAAM_LANGUAGE = "ru"
-
-  /**
-   * The Parakeet model that recognizes [language], when it is one of Parakeet's and a model is
-   * downloaded. Parakeet finds the spoken language itself, so speech in another of its languages
-   * is recognized too.
-   */
-  fun parakeetModel(context: Context, language: Locale): WhisperModels.Model? =
-    if (language.language in PARAKEET_LANGUAGES) WhisperModels.get(context).activeParakeet()
-    else null
-
-  /** The languages of Parakeet TDT v3, by ISO 639 code. */
-  val PARAKEET_LANGUAGES =
-    setOf(
-      "bg", "hr", "cs", "da", "nl", "en", "et", "fi", "fr", "de", "el", "hu", "it", "lv", "lt",
-      "mt", "pl", "pt", "ro", "sk", "sl", "es", "sv", "ru", "uk",
-    )
-
-  /** Whether Whisper runs on the GPU: chosen, on a phone whose GPU it can use. */
-  fun whisperOnGpu(prefs: SharedPreferences): Boolean =
-    WhisperEngines.gpuAvailable() && prefs.getBoolean(PREF_WHISPER_GPU, false)
-
-  fun setWhisperOnGpu(prefs: SharedPreferences, gpu: Boolean) =
-    prefs.edit { putBoolean(PREF_WHISPER_GPU, gpu) }
 
   fun correctsWithAi(context: Context, prefs: SharedPreferences): Boolean =
     prefs.getBoolean(

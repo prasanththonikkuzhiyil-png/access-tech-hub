@@ -28,10 +28,8 @@ import java.util.concurrent.ScheduledThreadPoolExecutor
 import java.util.concurrent.TimeUnit
 
 /**
- * Keep recognition models loaded, Until SandFly stops: loads the on-device model a minute after
- * SandFly starts, and when that value is chosen. Releases Whisper, GigaAM or Parakeet and the
- * on-device model when SandFly stops, and when another value is chosen. Releases Whisper, GigaAM or
- * Parakeet when the speech recognition or a dictation model is chosen.
+ * Keep the on-device model loaded, Until SandFly stops: loads it a minute after SandFly starts, and
+ * when that value is chosen. Releases it when SandFly stops, and when another value is chosen.
  *
  * Loading and releasing run in order on one background thread, so that a release always comes
  * after a load that was under way.
@@ -58,11 +56,6 @@ class RecognitionModelKeeper(context: Context) {
   private val listener =
     SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
       if (stopped) return@OnSharedPreferenceChangeListener
-      if (key in DICTATION_CHOICE_KEYS) {
-        // The kept model may no longer be the one dictation uses.
-        executor.execute { releaseDictation() }
-        return@OnSharedPreferenceChangeListener
-      }
       if (key in MODEL_CHOICE_KEYS) {
         // A kept model that on-device AI no longer uses is never unloaded on idle, so it is
         // released now, and the one in use, if any, loaded instead.
@@ -89,7 +82,6 @@ class RecognitionModelKeeper(context: Context) {
   fun start() {
     if (started || stopped) return
     started = true
-    WhisperEngines.setServiceRunning(true)
     prefs.registerOnSharedPreferenceChangeListener(listener)
     untilStopped = ModelRetention.untilStopped(prefs)
     if (untilStopped) schedulePreload(PRELOAD_DELAY_MS)
@@ -99,7 +91,6 @@ class RecognitionModelKeeper(context: Context) {
   fun stop() {
     if (stopped) return
     stopped = true
-    WhisperEngines.setServiceRunning(false)
     prefs.unregisterOnSharedPreferenceChangeListener(listener)
     preloading?.cancel(false)
     preloading = null
@@ -124,33 +115,14 @@ class RecognitionModelKeeper(context: Context) {
 
   private fun release() {
     try {
-      WhisperEngines.releaseKept()
       LocalModelManager.get(appContext).release()
     } catch (e: Throwable) {
       LogUtils.w(TAG, "Could not release the recognition models: %s", e)
     }
   }
 
-  private fun releaseDictation() {
-    try {
-      WhisperEngines.releaseKept()
-    } catch (e: Throwable) {
-      LogUtils.w(TAG, "Could not release the dictation model: %s", e)
-    }
-  }
-
   private companion object {
     const val TAG = "RecognitionModelKeeper"
-
-    /** Settings that change which model dictation uses on the phone. */
-    val DICTATION_CHOICE_KEYS =
-      setOf(
-        DictationSettings.PREF_RECOGNITION,
-        DictationSettings.PREF_WHISPER_MODEL,
-        DictationSettings.PREF_WHISPER_GPU,
-        DictationSettings.PREF_GIGAAM_MODEL,
-        DictationSettings.PREF_PARAKEET_MODEL,
-      )
 
     /** After SandFly starts, so that loading does not slow down the start. */
     const val PRELOAD_DELAY_MS = 60_000L

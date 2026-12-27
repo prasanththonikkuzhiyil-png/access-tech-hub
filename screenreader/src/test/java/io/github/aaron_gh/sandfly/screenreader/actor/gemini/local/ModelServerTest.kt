@@ -16,7 +16,6 @@
 
 package io.github.aaron_gh.sandfly.screenreader.actor.gemini.local
 
-import io.github.aaron_gh.sandfly.screenreader.dictation.WhisperModels
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
@@ -35,16 +34,16 @@ class ModelServerTest {
       "https://hf-mirror.com/${model.repo}/resolve/${model.revision}/${model.fileName}",
       ModelServer.urlOn(ModelServer.HF_MIRROR, model.url),
     )
-    val whisper = WhisperModels.Model.TINY
+    val whisper = "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny-q5_1.bin"
     assertEquals(
       "https://hf-mirror.com/ggerganov/whisper.cpp/resolve/main/ggml-tiny-q5_1.bin",
-      ModelServer.urlOn(ModelServer.HF_MIRROR, whisper.url),
+      ModelServer.urlOn(ModelServer.HF_MIRROR, whisper),
     )
   }
 
   @Test
   fun otherServersAreLeftAlone() {
-    val futo = WhisperModels.Model.FUTO_TINY.url
+    val futo = "https://voiceinput.futo.org/VoiceInput/tiny_acft_q8_0.bin"
     assertEquals(futo, ModelServer.urlOn(ModelServer.HF_MIRROR, futo))
   }
 }

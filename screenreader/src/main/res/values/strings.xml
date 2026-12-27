@@ -7152,38 +7152,10 @@
   <string name="dictation_google_download">Download <xliff:g id="language" example="English">%1$s</xliff:g> for on-device recognition</string>
   <!-- Speech recognition choice: the speech recognition service set in Android's settings. [CHAR_LIMIT=NONE] -->
   <string name="dictation_recognition_android">Android speech recognition</string>
-  <!-- Summary of Speech recognition when Automatic is chosen, naming the one used now, such as Rambler or Whisper. [CHAR_LIMIT=NONE] -->
+  <!-- Summary of Speech recognition when Automatic is chosen, naming the one used now, such as Rambler or Android speech recognition. [CHAR_LIMIT=NONE] -->
   <string name="dictation_recognition_automatic_using">Automatic: <xliff:g id="recognition" example="Rambler">%1$s</xliff:g></string>
   <!-- Summary of Speech recognition when Rambler is chosen but no Gemini API key is set. Rambler is a product name. [CHAR_LIMIT=NONE] -->
   <string name="dictation_rambler_needs_key">Rambler, needs a Gemini API key</string>
-  <!-- Summary of Speech recognition when Whisper is chosen but no Whisper model is downloaded. Whisper is a product name. [CHAR_LIMIT=NONE] -->
-  <string name="dictation_whisper_needs_model">Whisper, needs a downloaded model</string>
-  <!-- Speech recognition choice: GigaAM speech recognition on the phone, which recognizes only Russian. GigaAM is a product name. [CHAR_LIMIT=NONE] -->
-  <string name="dictation_recognition_gigaam">GigaAM (Russian)</string>
-  <!-- Summary of Speech recognition when GigaAM is chosen but no GigaAM model is downloaded. GigaAM is a product name. [CHAR_LIMIT=NONE] -->
-  <string name="dictation_gigaam_needs_model">GigaAM, needs a downloaded model</string>
-  <!-- Dictation settings category listing the GigaAM speech recognition models for Russian that can be downloaded. GigaAM is a product name. [CHAR_LIMIT=NONE] -->
-  <string name="title_pref_gigaam_models">GigaAM models (Russian)</string>
-  <!-- Speech recognition choice: Parakeet speech recognition on the phone, which recognizes 25 European languages and finds the spoken one itself. Parakeet is a product name. [CHAR_LIMIT=NONE] -->
-  <string name="dictation_recognition_parakeet">Parakeet (25 languages)</string>
-  <!-- Summary of Speech recognition when Parakeet is chosen but no Parakeet model is downloaded. Parakeet is a product name. [CHAR_LIMIT=NONE] -->
-  <string name="dictation_parakeet_needs_model">Parakeet, needs a downloaded model</string>
-  <!-- Dictation settings category listing the Parakeet speech recognition models that can be downloaded, which recognize 25 European languages. Parakeet is a product name. [CHAR_LIMIT=NONE] -->
-  <string name="title_pref_parakeet_models">Parakeet models (25 languages)</string>
-  <!-- Dictation settings category listing the Whisper speech recognition models that can be downloaded. Whisper is a product name. [CHAR_LIMIT=NONE] -->
-  <!-- Setting: a Whisper model file in whisper.cpp's format that the user chooses on the phone, for dictation. -->
-  <string name="title_pref_whisper_custom_model">Model file</string>
-  <!-- Summary of the model file setting while there is none. -->
-  <string name="whisper_custom_model_choose">Choose a whisper.cpp model file</string>
-  <!-- Action: choose another model file in place of the user's model file. -->
-  <string name="whisper_custom_model_replace">Choose another file</string>
-  <!-- Error: the chosen file isn't a Whisper model in whisper.cpp's format. -->
-  <string name="whisper_custom_model_not_whisper">Not a whisper.cpp model file</string>
-  <!-- Summary of the model file setting while the chosen file is copied. -->
-  <string name="whisper_custom_model_copying">Copying</string>
-  <string name="title_pref_whisper_models">Whisper models</string>
-  <!-- Action on a downloaded Whisper model: dictation uses this model. [CHAR_LIMIT=30] -->
-  <string name="dictation_whisper_use">Use</string>
   <!-- Dictation setting: the AI service that corrects dictated text. [CHAR_LIMIT=NONE] -->
   <string name="title_pref_dictation_ai_service">AI service for dictation</string>
   <!-- AI service for dictation choice: the AI service chosen in the AI services settings. "AI services" is a setting name. [CHAR_LIMIT=NONE] -->

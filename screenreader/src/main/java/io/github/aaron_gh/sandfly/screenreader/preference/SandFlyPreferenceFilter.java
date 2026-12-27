@@ -624,7 +624,7 @@ public class SandFlyPreferenceFilter {
     ICON_DETECTION(R.string.pref_icon_detection_key, HIDDEN_ON_WATCH | HIDE_ICON_DETECTION),
     // A watch cannot hold an on-device model, so descriptions there use the Gemini API.
     ON_DEVICE_AI(R.string.pref_on_device_ai_key, HIDDEN_ON_WATCH),
-    // Whisper and on-device AI models aren't downloaded on a watch.
+    // On-device AI models aren't downloaded on a watch.
     MODEL_DOWNLOAD_SERVER(R.string.pref_model_download_server_key, HIDDEN_ON_WATCH),
     ROW_COLUMN_SELECTOR(
         R.string.pref_selector_granularity_row_column_key,

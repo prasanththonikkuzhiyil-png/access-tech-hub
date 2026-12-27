@@ -59,9 +59,9 @@ android {
         testInstrumentationRunner = 'android.test.InstrumentationTestRunner'
         multiDexEnabled = true
         // The ABIs are set for each form factor in productFlavors below: the phone build is 64-bit
-        // only, and the watch build keeps the 32-bit and x86_64 libraries older watches and the
-        // emulator need. The filters shared.gradle gives every module still apply to the libraries
-        // that build native code, so nothing changes in how they are built.
+        // only, and the watch build keeps the 32-bit libraries older watches need. The filters
+        // shared.gradle gives every module still apply to the libraries that build native code, so
+        // nothing changes in how they are built.
         ndk {
             abiFilters.clear()
         }
@@ -121,9 +121,10 @@ android {
         }
         wear {
             dimension = "target"
-            // Unchanged: older watches are 32-bit ARM, and the watch emulator images are x86_64.
+            // Older watches are 32-bit ARM, and the newest are 64-bit ARM. No watch is x86_64:
+            // that library was only for running the watch build in an emulator on a computer.
             ndk {
-                abiFilters "armeabi-v7a", "arm64-v8a", "x86_64"
+                abiFilters "armeabi-v7a", "arm64-v8a"
             }
         }
         // Published on GitHub: it updates itself and uses Shizuku itself.

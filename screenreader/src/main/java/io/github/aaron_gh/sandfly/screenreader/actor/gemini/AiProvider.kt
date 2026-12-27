@@ -75,12 +75,6 @@ enum class AiProvider(
     "https://open.bigmodel.cn/api/paas/v4",
     "https://open.bigmodel.cn/usercenter/apikeys",
   ),
-  BAICHUAN(
-    "baichuan",
-    R.string.ai_provider_baichuan,
-    "https://api.baichuan-ai.com/v1",
-    "https://platform.baichuan-ai.com/console/apikey",
-  ),
   DEEPSEEK(
     "deepseek",
     R.string.ai_provider_deepseek,
@@ -88,12 +82,6 @@ enum class AiProvider(
     "https://platform.deepseek.com/api_keys",
   ),
   KIMI("kimi", R.string.ai_provider_kimi, "https://api.moonshot.cn/v1", "https://platform.moonshot.cn/console/api-keys"),
-  HUNYUAN(
-    "hunyuan",
-    R.string.ai_provider_hunyuan,
-    "https://api.hunyuan.cloud.tencent.com/v1",
-    "https://console.cloud.tencent.com/hunyuan/api-key",
-  ),
   SILICONFLOW(
     "siliconflow",
     R.string.ai_provider_siliconflow,
@@ -134,11 +122,11 @@ enum class AiProvider(
 
   /**
    * Whether the service can be sent an image to read, as its own API documentation states: every
-   * service but Baichuan, which is text only, and none. An address the user entered is taken to
-   * read images, as Describe image already assumes.
+   * service but none. An address the user entered is taken to read images, as Describe image
+   * already assumes.
    */
   val readsImages: Boolean
-    get() = this != BAICHUAN && this != NONE
+    get() = this != NONE
 
   /** The address requests go to: [address], or the one the user entered for [OTHER]. */
   fun addressOf(prefs: SharedPreferences): String =

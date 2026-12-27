@@ -149,10 +149,8 @@ class AiServiceTest {
       listOf(
         AiProvider.QWEN,
         AiProvider.ZHIPU,
-        AiProvider.BAICHUAN,
         AiProvider.DEEPSEEK,
         AiProvider.KIMI,
-        AiProvider.HUNYUAN,
         AiProvider.SILICONFLOW,
       )
     val entries = AiProvider.entries

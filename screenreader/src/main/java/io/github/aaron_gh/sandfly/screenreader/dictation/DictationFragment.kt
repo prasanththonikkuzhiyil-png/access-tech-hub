@@ -19,58 +19,34 @@ package io.github.aaron_gh.sandfly.screenreader.dictation
 import android.content.Context
 import android.content.SharedPreferences
 import android.icu.text.ListFormatter
-import android.net.ConnectivityManager
 import android.os.Build
 import android.os.Bundle
-import android.provider.OpenableColumns
 import android.text.InputType
-import android.text.format.Formatter
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
 import androidx.preference.EditTextPreference
 import androidx.preference.Preference
-import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiProvider
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelFiles
 import io.github.aaron_gh.sandfly.screenreader.dictation.DictationSettings.Recognition
-import io.github.aaron_gh.sandfly.screenreader.dictation.WhisperModels.Model
-import io.github.aaron_gh.sandfly.screenreader.dictation.WhisperModels.State
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
 import io.github.aaron_gh.sandfly.screenreader.translation.TranslationLanguages
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import java.util.Locale
 
-/**
- * Dictation settings: how speech is recognized, the Whisper, GigaAM and Parakeet models for
- * recognition on the phone, and the AI service that corrects dictation.
- */
+/** Dictation settings: how speech is recognized, and the AI service that corrects dictation. */
 class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
   private lateinit var prefs: SharedPreferences
-  private lateinit var models: WhisperModels
   private var recognitionPref: Preference? = null
   private var aiServicePref: Preference? = null
   private var languagesPref: Preference? = null
   private var googleDownloadPref: Preference? = null
-  private val modelPrefs = mutableMapOf<Model, Preference>()
-  private var whisperProcessorPref: Preference? = null
-  private var announcedMilestone = -1
-  private var downloading: Model? = null
-
-  private val listener: () -> Unit = { if (isAdded) refresh() }
-  private var customModelPref: Preference? = null
-  // Whether the user's model file is being copied in.
-  private var copyingCustom = false
 
   public override fun getTitle(): CharSequence = getText(R.string.title_pref_dictation)
 
   override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
     super.onCreatePreferences(savedInstanceState, rootKey)
-    val context = requireContext()
-    prefs = SharedPreferencesUtils.getSharedPreferences(context)
-    models = WhisperModels.get(context)
+    prefs = SharedPreferencesUtils.getSharedPreferences(requireContext())
     recognitionPref = onClick("pref_dictation_recognition_choice") { chooseRecognition() }
     aiServicePref = onClick("pref_dictation_ai_service_choice") { chooseAiService() }
     languagesPref = onClick("pref_dictation_languages_choice") { chooseLanguages() }
@@ -79,77 +55,6 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
       onClick("pref_dictation_google_download") {
         GoogleSpeechLanguages.download(requireContext())
       }
-    if (!WhisperEngines.isAvailable()) return
-    // Made here, since the settings filter removes categories that are empty in the XML.
-    val category =
-      AccessibilitySuitePreferenceCategory(context).apply {
-        key = "pref_dictation_whisper_models"
-        order = 3
-        setTitle(R.string.title_pref_whisper_models)
-      }
-    preferenceScreen.addPreference(category)
-    val gigaamCategory =
-      AccessibilitySuitePreferenceCategory(context).apply {
-        key = "pref_dictation_gigaam_models"
-        order = 3
-        setTitle(R.string.title_pref_gigaam_models)
-      }
-    preferenceScreen.addPreference(gigaamCategory)
-    val parakeetCategory =
-      AccessibilitySuitePreferenceCategory(context).apply {
-        key = "pref_dictation_parakeet_models"
-        order = 3
-        setTitle(R.string.title_pref_parakeet_models)
-      }
-    // Only on phones that can run Parakeet.
-    val parakeet = ParakeetSupport.isSupported(context)
-    if (parakeet) preferenceScreen.addPreference(parakeetCategory)
-    for (model in Model.entries) {
-      if (model.engine == WhisperModels.Engine.PARAKEET && !parakeet) continue
-      val row =
-        AccessibilitySuitePreference(context).apply {
-          key = "pref_dictation_whisper_${model.id}"
-          isPersistent = false
-          title = model.label
-          setOnPreferenceClickListener {
-            onModelClicked(model)
-            true
-          }
-        }
-      when (model.engine) {
-        WhisperModels.Engine.WHISPER -> category
-        WhisperModels.Engine.GIGAAM -> gigaamCategory
-        WhisperModels.Engine.PARAKEET -> parakeetCategory
-      }.addPreference(row)
-      modelPrefs[model] = row
-    }
-    val custom =
-      AccessibilitySuitePreference(context).apply {
-        key = "pref_dictation_whisper_custom"
-        isPersistent = false
-        setTitle(R.string.title_pref_whisper_custom_model)
-        setOnPreferenceClickListener {
-          onCustomModelClicked()
-          true
-        }
-      }
-    customModelPref = custom
-    category.addPreference(custom)
-    // Only phones whose GPU Whisper can use have a choice.
-    if (WhisperEngines.gpuAvailable()) {
-      val processor =
-        AccessibilitySuitePreference(context).apply {
-          key = "pref_dictation_whisper_processor"
-          isPersistent = false
-          setTitle(R.string.pref_on_device_ai_processor)
-          setOnPreferenceClickListener {
-            chooseWhisperProcessor()
-            true
-          }
-        }
-      whisperProcessorPref = processor
-      category.addPreference(processor)
-    }
   }
 
   /**
@@ -179,105 +84,10 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
     }
   }
 
-  /** Chooses a model file of the user's own, or offers to use, replace or delete it. */
-  private fun onCustomModelClicked() {
-    if (copyingCustom) return
-    val name = models.customName()
-    if (name == null) {
-      chooseCustomModel()
-      return
-    }
-    val use = getString(R.string.dictation_whisper_use)
-    val replace = getString(R.string.whisper_custom_model_replace)
-    val delete = getString(R.string.manage_models_delete)
-    val actions =
-      if (models.isCustomActive()) arrayOf(replace, delete) else arrayOf(use, replace, delete)
-    AlertDialog.Builder(requireContext())
-      .setTitle(name)
-      .setItems(actions) { _, which ->
-        when (actions[which]) {
-          use -> models.useCustom()
-          replace -> chooseCustomModel()
-          else -> models.deleteCustom()
-        }
-      }
-      .setNegativeButton(R.string.on_device_ai_cancel, null)
-      .show()
-  }
-
-  private fun chooseCustomModel() {
-    try {
-      pickCustomModel.launch(arrayOf("*/*"))
-    } catch (e: android.content.ActivityNotFoundException) {
-      toast(getString(R.string.on_device_ai_error_storage))
-    }
-  }
-
-  private val pickCustomModel =
-    registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-      if (uri == null || !isAdded) return@registerForActivityResult
-      val context = requireContext()
-      var name = uri.lastPathSegment.orEmpty()
-      var size = -1L
-      try {
-        context.contentResolver
-          .query(uri, arrayOf(OpenableColumns.DISPLAY_NAME, OpenableColumns.SIZE), null, null, null)
-          ?.use { cursor ->
-            if (cursor.moveToFirst()) {
-              cursor.getString(0)?.let { name = it }
-              if (!cursor.isNull(1)) size = cursor.getLong(1)
-            }
-          }
-      } catch (e: RuntimeException) {
-        // The name and size are only for the list and the space check.
-      }
-      copyingCustom = true
-      refresh()
-      models.importCustom(context, uri, name, size) { failure ->
-        copyingCustom = false
-        if (!isAdded) return@importCustom
-        refresh()
-        failure?.let {
-          toast(
-            getString(
-              when (it) {
-                WhisperModels.ImportFailure.NOT_A_MODEL -> R.string.whisper_custom_model_not_whisper
-                WhisperModels.ImportFailure.LOW_SPACE -> R.string.on_device_ai_error_low_space
-                WhisperModels.ImportFailure.STORAGE -> R.string.on_device_ai_error_storage
-              }
-            )
-          )
-        }
-      }
-    }
-
-  private fun toast(text: String) {
-    android.widget.Toast.makeText(requireContext(), text, android.widget.Toast.LENGTH_LONG).show()
-  }
-
-  private fun chooseWhisperProcessor() {
-    val labels = arrayOf(getString(R.string.processor_cpu), getString(R.string.processor_gpu))
-    AlertDialog.Builder(requireContext())
-      .setTitle(R.string.pref_on_device_ai_processor)
-      .setSingleChoiceItems(labels, if (DictationSettings.whisperOnGpu(prefs)) 1 else 0) { dialog, which ->
-        dialog.dismiss()
-        DictationSettings.setWhisperOnGpu(prefs, which == 1)
-        refresh()
-      }
-      .setNegativeButton(R.string.on_device_ai_cancel, null)
-      .show()
-  }
-
   override fun onStart() {
     super.onStart()
-    models.addListener(listener)
     refresh()
     GoogleSpeechLanguages.refresh(requireContext()) { if (isAdded) refresh() }
-  }
-
-  override fun onStop() {
-    models.removeListener(listener)
-    super.onStop()
   }
 
   private fun refresh() {
@@ -298,29 +108,6 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
       Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
         DictationSettings.googleInstalled(context) &&
         GoogleSpeechLanguages.hasPhoneLanguage() == false
-    val state = models.state
-    for ((model, row) in modelPrefs) {
-      row.summary =
-        when {
-          state is State.Downloading && state.model == model ->
-            getString(R.string.pref_on_device_ai_downloading, models.percent(state))
-          state is State.Failed && state.model == model -> getString(errorText(state.failure))
-          models.isActive(model) -> getString(R.string.ai_provider_in_use)
-          models.isInstalled(model) ->
-            "${size(model)}, ${getString(R.string.on_device_ai_tag_downloaded)}"
-          else -> size(model)
-        }
-    }
-    customModelPref?.summary =
-      when {
-        copyingCustom -> getString(R.string.whisper_custom_model_copying)
-        models.customName() == null -> getString(R.string.whisper_custom_model_choose)
-        models.isCustomActive() ->
-          "${models.customName()}, ${getString(R.string.ai_provider_in_use)}"
-        else ->
-          "${models.customName()}, " +
-            Formatter.formatShortFileSize(context, models.customFile().length())
-      }
     aiServicePref?.summary = aiServiceSummary(context)
     val languages = DictationSettings.languages(prefs)
     languagesPref?.summary =
@@ -328,9 +115,6 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
       else
         ListFormatter.getInstance()
           .format(DictationLanguages.sorted(languages).map { TranslationLanguages.name(it) })
-    whisperProcessorPref?.summary =
-      getString(if (DictationSettings.whisperOnGpu(prefs)) R.string.processor_gpu else R.string.processor_cpu)
-    announceProgress(state)
   }
 
   private fun recognitionSummary(context: Context): String {
@@ -433,88 +217,6 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
       .setNegativeButton(R.string.on_device_ai_cancel, null)
       .show()
   }
-
-  private fun onModelClicked(model: Model) {
-    val state = models.state
-    when {
-      state is State.Downloading -> if (state.model == model) models.cancelDownload()
-      models.isInstalled(model) -> modelActions(model)
-      isMetered() ->
-        AlertDialog.Builder(requireContext())
-          .setTitle(R.string.on_device_ai_metered_title)
-          .setMessage(size(model))
-          .setPositiveButton(R.string.on_device_ai_metered_download) { _, _ -> models.startDownload(model) }
-          .setNegativeButton(R.string.on_device_ai_cancel, null)
-          .show()
-      else -> models.startDownload(model)
-    }
-  }
-
-  /** Offers to use or delete a downloaded model. */
-  private fun modelActions(model: Model) {
-    val use = getString(R.string.dictation_whisper_use)
-    val delete = getString(R.string.manage_models_delete)
-    val actions = if (models.isActive(model)) arrayOf(delete) else arrayOf(use, delete)
-    AlertDialog.Builder(requireContext())
-      .setTitle(model.label)
-      .setItems(actions) { _, which ->
-        if (actions[which] == use) {
-          models.setActive(model)
-        } else {
-          confirmDelete(model)
-        }
-      }
-      .setNegativeButton(R.string.on_device_ai_cancel, null)
-      .show()
-  }
-
-  private fun confirmDelete(model: Model) {
-    AlertDialog.Builder(requireContext())
-      .setTitle(getString(R.string.manage_models_delete_title, model.label))
-      .setMessage(getString(R.string.manage_models_delete_message, size(model)))
-      .setPositiveButton(R.string.manage_models_delete) { _, _ -> models.delete(model) }
-      .setNegativeButton(R.string.on_device_ai_cancel, null)
-      .show()
-  }
-
-  /** Speaks each quarter of the download and its end, because the numbers change silently. */
-  private fun announceProgress(state: State) {
-    val view = view ?: return
-    if (state is State.Downloading) {
-      val milestone = models.percent(state) / 25 * 25
-      if (milestone > announcedMilestone) {
-        view.announceForAccessibility(getString(R.string.on_device_ai_announce_progress, milestone))
-      }
-      announcedMilestone = milestone
-      downloading = state.model
-    } else {
-      downloading?.let {
-        if (models.isInstalled(it)) {
-          view.announceForAccessibility(getString(R.string.on_device_ai_announce_done))
-        }
-      }
-      announcedMilestone = -1
-      downloading = null
-    }
-  }
-
-  private fun size(model: Model): String =
-    Formatter.formatShortFileSize(requireContext(), model.totalBytes)
-
-  private fun isMetered(): Boolean =
-    (requireContext().getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager)
-      .isActiveNetworkMetered
-
-  private fun errorText(failure: ModelFiles.Failure) =
-    when (failure) {
-      ModelFiles.Failure.NETWORK -> R.string.on_device_ai_error_network
-      ModelFiles.Failure.HTTP -> R.string.on_device_ai_error_http
-      ModelFiles.Failure.SIZE_MISMATCH,
-      ModelFiles.Failure.HASH_MISMATCH -> R.string.on_device_ai_error_corrupt
-      ModelFiles.Failure.STORAGE -> R.string.on_device_ai_error_storage
-      ModelFiles.Failure.LOW_SPACE -> R.string.on_device_ai_error_low_space
-      ModelFiles.Failure.TIME_LIMIT -> R.string.on_device_ai_error_time_limit
-    }
 
   private fun onClick(key: String, action: () -> Unit): Preference? =
     findPreference<Preference>(key)?.apply {

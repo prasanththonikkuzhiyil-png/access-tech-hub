@@ -4796,14 +4796,8 @@
         <location file="src/phone/res/layout/tutorial_rotate_orientation.xml" line="5" column="5" />
     </issue>
 
-    <issue id="UnusedResources" message="The resource `R.color.a11y_outlined_button_stroke_color` appears to be unused" errorLine1="&lt;selector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&gt;" errorLine2="^">
-        <location file="utils/src/main/res/color-v31/a11y_outlined_button_stroke_color.xml" line="17" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.layout.activity_settings` appears to be unused" errorLine1="&lt;LinearLayout xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="braille/brailledisplay/src/phone/res/layout/activity_settings.xml" line="2" column="1" />
-    </issue>
-
+  
+  
     <issue id="UnusedResources" message="The resource `R.bool.is_tablet` appears to be unused" errorLine1="    &lt;bool name=&quot;is_tablet&quot;&gt;false&lt;/bool&gt;" errorLine2="          ~~~~~~~~~~~~~~~~">
         <location file="screenreader/src/main/res/values/bools.xml" line="17" column="11" />
     </issue>
@@ -4888,30 +4882,12 @@
         <location file="screenreader/src/main/res/values/colors.xml" line="88" column="12" />
     </issue>
 
-    <issue id="UnusedResources" message="The resource `R.raw.compositor_jasper` appears to be unused">
-        <location file="screenreader/src/main/res/raw/compositor_jasper.json" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.raw.compositor_tv` appears to be unused">
-        <location file="screenreader/src/main/res/raw/compositor_tv.json" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.describe_screen_example1` appears to be unused">
-        <location file="screenreader/src/main/res/drawable/describe_screen_example1.webp" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.describe_screen_example2` appears to be unused">
-        <location file="screenreader/src/main/res/drawable/describe_screen_example2.webp" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.describe_screen_example3` appears to be unused">
-        <location file="screenreader/src/main/res/drawable/describe_screen_example3.webp" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.layout.dim_screen_confirmation_dialog` appears to be unused" errorLine1="&lt;ScrollView xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="screenreader/src/main/res/layout/dim_screen_confirmation_dialog.xml" line="18" column="1" />
-    </issue>
-
+  
+  
+  
+  
+  
+  
     <issue id="UnusedResources" message="The resource `R.dimen.keybindings_description_margin_start` appears to be unused" errorLine1="  &lt;dimen name=&quot;keybindings_description_margin_start&quot;&gt;26dp&lt;/dimen&gt;" errorLine2="         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location file="braille/brailledisplay/src/phone/res/values-v31/dimens.xml" line="3" column="10" />
     </issue>
@@ -5164,10 +5140,7 @@
         <location file="screenreader/src/main/res/values/dimens.xml" line="188" column="12" />
     </issue>
 
-    <issue id="UnusedResources" message="The resource `R.drawable.divider` appears to be unused" errorLine1="&lt;shape xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&gt;" errorLine2="^">
-        <location file="screenreader/src/main/res/drawable/divider.xml" line="2" column="1" />
-    </issue>
-
+  
     <issue id="UnusedResources" message="The resource `R.string.pref_key_bd_braille_elements_in_progress` appears to be unused" errorLine1="  &lt;string name=&quot;pref_key_bd_braille_elements_in_progress&quot; translatable=&quot;false&quot;&gt;pref_key_bd_braille_elements_in_progress&lt;/string&gt;" errorLine2="          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location file="braille/brailledisplay/src/phone/res/values/donottranslate.xml" line="30" column="11" />
     </issue>
@@ -5540,42 +5513,18 @@
         <location file="utils/src/main/res/values/google_colors.xml" line="39" column="10" />
     </issue>
 
-    <issue id="UnusedResources" message="The resource `R.drawable.gs_error_vd_theme_24` appears to be unused" errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="screenreader/src/main/res/drawable/gs_error_vd_theme_24.xml" line="1" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.ic_button_icon_40dp_bg` appears to be unused" errorLine1="&lt;ripple xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="utils/src/main/res/drawable/ic_button_icon_40dp_bg.xml" line="2" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.ic_gesture_downthenup` appears to be unused" errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="screenreader/src/main/res/drawable/ic_gesture_downthenup.xml" line="1" column="1" />
-    </issue>
-
+  
+  
+  
     <issue id="UnusedResources" message="The resource `R.drawable.ic_help_center_24dp` appears to be unused" errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
         <location file="screenreader/src/main/res/drawable/ic_help_center_24dp.xml" line="1" column="1" />
     </issue>
 
-    <issue id="UnusedResources" message="The resource `R.drawable.image_qa_example` appears to be unused">
-        <location file="screenreader/src/main/res/drawable/image_qa_example.webp" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.layout.keyboard_shortcut_settings_preference_icon` appears to be unused" errorLine1="&lt;ImageView xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="screenreader/src/main/res/layout/keyboard_shortcut_settings_preference_icon.xml" line="15" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.menu.language_menu` appears to be unused" errorLine1="&lt;menu xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; &gt;" errorLine2="^">
-        <location file="screenreader/src/main/res/menu/language_menu.xml" line="2" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.menu.local_context_menu` appears to be unused" errorLine1="&lt;menu xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; &gt;" errorLine2="^">
-        <location file="screenreader/src/main/res/menu/local_context_menu.xml" line="2" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.xml.method` appears to be unused" errorLine1="&lt;input-method xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="braille/brailledisplay/src/phone/res/xml/method.xml" line="6" column="1" />
-    </issue>
-
+  
+  
+  
+  
+  
     <issue id="UnusedResources" message="The resource `R.overlayable.PreferenceConfig` appears to be unused" errorLine1="  &lt;overlayable name=&quot;PreferenceConfig&quot;&gt;" errorLine2="               ~~~~~~~~~~~~~~~~~~~~~~~">
         <location file="screenreader/src/main/res/values/overlayable.xml" line="4" column="16" />
     </issue>
@@ -5584,22 +5533,13 @@
         <location file="braille/common/src/phone/res/values/preference_keys.xml" line="8" column="11" />
     </issue>
 
-    <issue id="UnusedResources" message="The resource `R.layout.preference_two_target` appears to be unused" errorLine1="&lt;LinearLayout" errorLine2="^">
-        <location file="screenreader/src/main/res/layout/preference_two_target.xml" line="18" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.quantum_ic_chevron_left_vd_theme_24` appears to be unused" errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="screenreader/src/main/res/drawable/quantum_ic_chevron_left_vd_theme_24.xml" line="1" column="1" />
-    </issue>
-
+  
+  
     <issue id="UnusedResources" message="The resource `R.drawable.quantum_ic_chevron_right_vd_theme_24` appears to be unused" errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
         <location file="screenreader/src/main/res/drawable/quantum_ic_chevron_right_vd_theme_24.xml" line="1" column="1" />
     </issue>
 
-    <issue id="UnusedResources" message="The resource `R.layout.screen_overview_actions_result_bottomsheet_dialog` appears to be unused" errorLine1="&lt;ScrollView xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="screenreader/src/main/res/layout/screen_overview_actions_result_bottomsheet_dialog.xml" line="18" column="1" />
-    </issue>
-
+  
     <issue id="UnusedResources" message="The resource `R.string.braille_ime_name` appears to be unused" errorLine1="  &lt;string name=&quot;braille_ime_name&quot;&gt;Braille hardware keyboard&lt;/string&gt;" errorLine2="          ~~~~~~~~~~~~~~~~~~~~~~~">
         <location file="braille/brailledisplay/src/phone/res/values/strings.xml" line="5" column="11" />
     </issue>
@@ -6324,38 +6264,14 @@
         <location file="screenreader/src/main/res/values/styles.xml" line="107" column="10" />
     </issue>
 
-    <issue id="UnusedResources" message="The resource `R.layout.summary_list_group` appears to be unused" errorLine1="&lt;LinearLayout xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="screenreader/src/main/res/layout/summary_list_group.xml" line="17" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.layout.summary_list_item` appears to be unused" errorLine1="&lt;LinearLayout xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;" errorLine2="^">
-        <location file="screenreader/src/main/res/layout/summary_list_item.xml" line="17" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.thumb_down` appears to be unused" errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; android:width=&quot;20dp&quot; android:height=&quot;20dp&quot; android:viewportWidth=&quot;960&quot; android:viewportHeight=&quot;960&quot; android:tint=&quot;?attr/colorControlNormal&quot;&gt;" errorLine2="^">
-        <location file="screenreader/src/main/res/drawable/thumb_down.xml" line="1" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.thumb_down_fill` appears to be unused" errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; android:width=&quot;20dp&quot; android:height=&quot;20dp&quot; android:viewportWidth=&quot;960&quot; android:viewportHeight=&quot;960&quot; android:tint=&quot;?attr/colorControlNormal&quot;&gt;" errorLine2="^">
-        <location file="screenreader/src/main/res/drawable/thumb_down_fill.xml" line="1" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.thumb_up` appears to be unused" errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; android:width=&quot;20dp&quot; android:height=&quot;20dp&quot; android:viewportWidth=&quot;960&quot; android:viewportHeight=&quot;960&quot; android:tint=&quot;?attr/colorControlNormal&quot;&gt;" errorLine2="^">
-        <location file="screenreader/src/main/res/drawable/thumb_up.xml" line="1" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.thumb_up_fill` appears to be unused" errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; android:width=&quot;20dp&quot; android:height=&quot;20dp&quot; android:viewportWidth=&quot;960&quot; android:viewportHeight=&quot;960&quot; android:tint=&quot;?attr/colorControlNormal&quot;&gt;" errorLine2="^">
-        <location file="screenreader/src/main/res/drawable/thumb_up_fill.xml" line="1" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.raw.tutorial` appears to be unused">
-        <location file="screenreader/src/main/res/raw/tutorial.json" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.drawable.tutorial_grid_item_background` appears to be unused" errorLine1="&lt;selector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&gt;" errorLine2="^">
-        <location file="screenreader/src/main/res/drawable/tutorial_grid_item_background.xml" line="2" column="1" />
-    </issue>
-
+  
+  
+  
+  
+  
+  
+  
+  
     <issue id="UnusedResources" message="The resource `R.array.gemini_got_it_pattern` appears to be unused" errorLine1="    &lt;integer-array name=&quot;gemini_got_it_pattern&quot;&gt;" errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location file="screenreader/src/main/res/values/vibration.xml" line="5" column="20" />
     </issue>
@@ -6468,14 +6384,8 @@
         <location file="utils/src/main/res/values/watch_styles.xml" line="5" column="10" />
     </issue>
 
-    <issue id="UnusedResources" message="The resource `R.layout.wearable_list_preference_checked_item` appears to be unused" errorLine1="&lt;FrameLayout" errorLine2="^">
-        <location file="screenreader/src/main/res/layout/wearable_list_preference_checked_item.xml" line="2" column="1" />
-    </issue>
-
-    <issue id="UnusedResources" message="The resource `R.menu.web_local_context_menu` appears to be unused" errorLine1="&lt;menu xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; &gt;" errorLine2="^">
-        <location file="screenreader/src/main/res/menu/web_local_context_menu.xml" line="2" column="1" />
-    </issue>
-
+  
+  
     <issue id="UselessParent" message="This `LinearLayout` layout or its `LinearLayout` parent is unnecessary" errorLine1="    &lt;LinearLayout" errorLine2="     ~~~~~~~~~~~~">
         <location file="src/main/res/layout/label_manager_label_row.xml" line="23" column="6" />
     </issue>

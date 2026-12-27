@@ -18,7 +18,6 @@ mlkit-text-recognition-japanese = "com.google.mlkit:text-recognition-japanese:16
 mlkit-text-recognition-korean = "com.google.mlkit:text-recognition-korean:16.0.1"
 mlkit-language-id = "com.google.mlkit:language-id:17.0.6"
 mlkit-digital-ink = "com.google.mlkit:digital-ink-recognition:19.0.0"
-mlkit-translate = "com.google.mlkit:translate:17.0.3"
 # Tesseract OCR for scripts ML Kit has no recognizer for, such as Cyrillic. From JitPack.
 tesseract4android = "cz.adaptech.tesseract4android:tesseract4android:4.9.0"
 material = "com.google.android.material:material:1.14.0"
@@ -64,9 +63,6 @@ androidx-wear = "androidx.wear:wear:1.4.0"
 androidx-wear-remote-interactions = "androidx.wear:wear-remote-interactions:1.2.0"
 wearable-support = "com.google.android.support:wearable:2.9.0"
 zxing-core = "com.google.zxing:core:3.5.4"
-
-# Dictation with Parakeet on the phone. From the GitHub releases of sherpa-onnx; see settings.gradle.
-sherpa-onnx = "k2-fsa:sherpa-onnx-static-link-onnxruntime:2.0.3"
 
 # On-device AI
 litertlm = "com.google.ai.edge.litertlm:litertlm-android:0.20.1"

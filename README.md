@@ -128,7 +128,7 @@ Without Access Tech Screen Reader Pro, **Describe image**, **Describe screen** a
 To use an AI service:
 
 1. Go to **Image and screen descriptions** and turn on **Detailed image descriptions**.
-2. Go to **AI services** and open the settings of a service: Gemini, Claude, OpenAI (ChatGPT), Mistral, Groq, OpenRouter, Ollama Cloud, Qwen, Zhipu GLM, Baichuan, DeepSeek, Kimi, Hunyuan, SiliconFlow, or **Other service** for a service with an OpenAI-compatible API.
+2. Go to **AI services** and open the settings of a service: Gemini, Claude, OpenAI (ChatGPT), Mistral, Groq, OpenRouter, Ollama Cloud, Qwen, Zhipu GLM, DeepSeek, Kimi, SiliconFlow, or **Other service** for a service with an OpenAI-compatible API.
 3. Choose the API key item. **Get a key** opens the website of the service, where the service offers one. Paste the key and choose **Save**.
 4. Choose the model item, then choose a model from the list for your key, or enter its name.
 

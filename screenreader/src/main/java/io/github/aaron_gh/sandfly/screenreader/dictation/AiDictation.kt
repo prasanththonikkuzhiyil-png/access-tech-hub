@@ -317,15 +317,6 @@ class AiDictation(
     )
   }
 
-  /**
-   * The languages Whisper detects the speech's language among, from Dictation languages. Voice
-   * commands get none, as they are in the phone's language.
-   */
-  private fun whisperCandidates(): List<String> {
-    if (onText != null && !listenCorrects) return emptyList()
-    return WhisperLanguages.candidates(DictationSettings.languages(prefs))
-  }
-
   /** Starts recording for [used]. Returns false when it can't. */
   private fun startRecording(used: Recognition): Boolean {
     recognition = used
@@ -479,11 +470,10 @@ class AiDictation(
     locale: Locale,
   ) {
     val hints = ramblerHints()
-    val candidates = whisperCandidates()
     worker.execute {
       val result =
         try {
-          transcribe(used, pcm, spoken, speech, locale, hints, candidates)
+          transcribe(used, pcm, spoken, speech, locale, hints)
         } catch (e: Exception) {
           LogUtils.e(TAG, "Transcription failed: %s", e)
           null
@@ -517,7 +507,6 @@ class AiDictation(
     speech: IntRange?,
     locale: Locale,
     hints: List<String>,
-    candidates: List<String>,
   ): Pair<String, Boolean>? {
     if (used == Recognition.RAMBLER) {
       try {
