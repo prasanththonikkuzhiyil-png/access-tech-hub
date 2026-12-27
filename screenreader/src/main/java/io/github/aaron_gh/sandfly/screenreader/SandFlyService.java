@@ -6651,13 +6651,13 @@ public class SandFlyService extends AccessibilityServiceCompat
   }
 
   /**
-   * Shows the words the item {@code focused} describes says, one on a row with a checkbox of its
-   * own, and adds the words that are ticked to the content blacklist of the item's app only when Add
-   * is chosen. A word that is ticked is not said anywhere in the app, not only for the item it was
-   * ticked on. The item is what was focused when the command ran: the Functions menu keeps it,
-   * since the focus goes with the menu, and a gesture passes what is focused now. An item that says
-   * nothing opens no dialog, since there would be nothing to show, and nothing is written for
-   * Cancel, so a cancelled confirmation leaves no app behind.
+   * The words the item {@code focused} describes says, one on a row with a checkbox of its own, and
+   * adds the words that are ticked to the content blacklist for that item only when Add is chosen.
+   * A word that is ticked is not said on that item, and stays said everywhere else in the app. The
+   * item is what was focused when the command ran: the Functions menu keeps it, since the focus
+   * goes with the menu, and a gesture passes what is focused now. An item that says nothing opens no
+   * dialog, since there would be nothing to show, and nothing is written for Cancel, so a cancelled
+   * confirmation leaves no app behind.
    */
   public boolean addToContentBlacklist(ContentBlacklist.@Nullable Focused focused) {
     if (gestureController == null) {
@@ -6713,6 +6713,11 @@ public class SandFlyService extends AccessibilityServiceCompat
             .setNegativeButton(
                 R.string.content_blacklist_confirm_cancel,
                 (dialog, which) -> gestureController.sayNothingAdded());
+    // The item the words are for, so that what is ticked is not taken for the whole app.
+    CharSequence itemName = contentBlacklistItemName(focused);
+    if (itemName != null) {
+      builder.setMessage(itemName);
+    }
     A11yAlertDialogWrapper alert;
     try {
       alert = builder.create();
@@ -6724,6 +6729,18 @@ public class SandFlyService extends AccessibilityServiceCompat
     DialogUtils.setWindowTypeToDialog(alert.getWindow());
     alert.show();
     return true;
+  }
+
+  /** What the item {@code focused} describes said, for the dialog that ticks its words, or null. */
+  private @Nullable CharSequence contentBlacklistItemName(ContentBlacklist.Focused focused) {
+    String text = focused.getText();
+    if (text == null || text.isEmpty()) {
+      text = focused.getHint();
+    }
+    if (text == null || text.isEmpty()) {
+      return null;
+    }
+    return getString(R.string.content_blacklist_confirm_item, text);
   }
 
   /** Runs the command saved as {@code value} for a script or macro. */

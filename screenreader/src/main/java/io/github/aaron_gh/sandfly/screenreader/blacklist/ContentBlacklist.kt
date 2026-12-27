@@ -21,6 +21,7 @@ import android.content.SharedPreferences
 import android.view.accessibility.AccessibilityEvent
 import androidx.annotation.VisibleForTesting
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
+import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.macros.Macros
 import io.github.aaron_gh.sandfly.utils.AccessibilityNodeInfoUtils
@@ -72,6 +73,8 @@ object ContentBlacklist {
   private const val UNREADABLE = -1
   private const val MAX_TEXT = 400
 
+  private const val TAG = "ContentBlacklist"
+
   /** One entry: what it matches, the app it applies in, and what the item said when it was added. */
   data class Entry(
     val kind: String,
@@ -80,6 +83,16 @@ object ContentBlacklist {
     val match: String,
     val mode: String,
     val announcement: String,
+    /**
+     * The view id of the item the entry was added from, when it is for that item rather than the
+     * whole app, or null for an entry that applies everywhere in the app.
+     */
+    val itemId: String? = null,
+    /**
+     * The item's class name, kept for an item that gives no view id so that it is still known, or
+     * null.
+     */
+    val itemClass: String? = null,
   ) {
     val isHint: Boolean
       get() = kind == KIND_HINT
@@ -92,6 +105,10 @@ object ContentBlacklist {
 
     val isItem: Boolean
       get() = kind == KIND_ITEM
+
+    /** Whether the entry is for the one item it was added from, rather than the whole app. */
+    val isForItem: Boolean
+      get() = !itemId.isNullOrEmpty() || !itemClass.isNullOrEmpty()
   }
 
   /**
@@ -168,6 +185,8 @@ object ContentBlacklist {
           match = match,
           mode = item.optString("mode", MODE_EXACT),
           announcement = item.optString("announcement", match),
+          itemId = item.optString("itemId").takeIf { it.isNotEmpty() },
+          itemClass = item.optString("itemClass").takeIf { it.isNotEmpty() },
         )
       }
     } catch (t: Throwable) {
@@ -180,7 +199,7 @@ object ContentBlacklist {
     val kept = list.take(MAX_ENTRIES)
     val array = JSONArray()
     kept.forEach { entry ->
-      array.put(
+      val json =
         JSONObject()
           .put("kind", entry.kind)
           .put("app", entry.app)
@@ -188,7 +207,9 @@ object ContentBlacklist {
           .put("match", entry.match)
           .put("mode", entry.mode)
           .put("announcement", entry.announcement)
-      )
+      entry.itemId?.let { json.put("itemId", it) }
+      entry.itemClass?.let { json.put("itemClass", it) }
+      array.put(json)
     }
     prefs.edit().putString(KEY, array.toString()).apply()
     remember(kept)
@@ -218,6 +239,10 @@ object ContentBlacklist {
      * app gives for its actions, or null when nothing is said about using it.
      */
     val spokenHint: String? = null,
+    /** The item's view id, which is what an entry added from it is limited to, or null. */
+    val itemId: String? = null,
+    /** The item's class name, kept when it gives no view id, or null. */
+    val itemClass: String? = null,
   ) {
 
     /** What an entry would hold: the hint when the item has one, and its own text otherwise. */
@@ -248,6 +273,8 @@ object ContentBlacklist {
       normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString()),
       normalize(itemText(node)),
       normalize(spokenHint),
+      node.viewIdResourceName?.takeIf { it.isNotEmpty() },
+      node.className?.toString()?.takeIf { it.isNotEmpty() },
     )
   }
 
@@ -381,6 +408,11 @@ object ContentBlacklist {
           match = group,
           mode = MODE_CONTAINS,
           announcement = announcement,
+          // A word added from an item is dropped on that item only. The class is kept only when
+          // the item gives no view id, so that a control whose id survives a rebuild is known by
+          // its id alone.
+          itemId = focused.itemId,
+          itemClass = if (focused.itemId.isNullOrEmpty()) focused.itemClass else null,
         )
       )
     }
@@ -437,20 +469,40 @@ object ContentBlacklist {
   ): Entry? = addChosen(prefs, focused, context, emptyList(), words).firstOrNull()
 
   /**
-   * [text] without the words that are not said in [app]: each is dropped wherever it appears in what
-   * is about to be said, matched as a whole word and without regard to case. Empty when every word
-   * of [text] is one of them.
+   * [text] without the words that are not said for [node]: each is dropped wherever it appears in
+   * what is about to be said, matched as a whole word and without regard to case. Empty when every
+   * word of [text] is one of them.
    */
   @JvmStatic
-  fun dropWords(app: String?, text: CharSequence?): CharSequence {
+  fun dropWords(app: String?, text: CharSequence?): CharSequence = dropWords(app, text, null)
+
+  /**
+   * [text] without the words that are not said for [node]. A word added from an item is dropped on
+   * that item only, so the entry is applied when [node] is the item it was added from; an entry
+   * from an earlier version has no item and is dropped anywhere in the app, as it was before.
+   */
+  @JvmStatic
+  fun dropWords(
+    app: String?,
+    text: CharSequence?,
+    node: AccessibilityNodeInfoCompat?,
+  ): CharSequence {
     val said = text ?: return ""
     if (app.isNullOrEmpty() || said.isEmpty()) {
       return said
     }
     val appEntries = entriesByApp[app] ?: return said
     val words = HashSet<String>()
+    // A word of an item other than this one that this text says: kept to say why it is still said.
+    var leftForAnotherItem: Entry? = null
     for (entry in appEntries) {
       if (entry.kind != KIND_WORDS) {
+        continue
+      }
+      if (!isTheEntrysItem(entry, node)) {
+        if (leftForAnotherItem == null && saysAnyWord(entry, said)) {
+          leftForAnotherItem = entry
+        }
         continue
       }
       for (word in entry.match.split(' ')) {
@@ -459,6 +511,18 @@ object ContentBlacklist {
           words.add(stripped)
         }
       }
+    }
+    if (leftForAnotherItem != null) {
+      // A problem report shows why a word added on one item is still said on another one.
+      LogUtils.d(
+        TAG,
+        "A word entry for another item still applies to this text: app=%s, the entry's item=%s,"
+            + " this item=%s, words=%s",
+        app,
+        leftForAnotherItem.itemId ?: leftForAnotherItem.itemClass ?: "none",
+        itemIdentity(node),
+        leftForAnotherItem.match,
+      )
     }
     if (words.isEmpty()) {
       return said
@@ -472,6 +536,42 @@ object ContentBlacklist {
     }
     return kept.joinToString(" ")
   }
+
+  /**
+   * Whether [node] is the item [entry] was added from. An entry with no item applies to every item
+   * of its app, as every entry did before a word was limited to the item it came from.
+   */
+  private fun isTheEntrysItem(entry: Entry, node: AccessibilityNodeInfoCompat?): Boolean {
+    if (!entry.isForItem) {
+      return true
+    }
+    if (node == null) {
+      return false
+    }
+    if (!entry.itemId.isNullOrEmpty()) {
+      return entry.itemId == node.viewIdResourceName
+    }
+    // No view id: the item is known by its class and by what it said when the entry was added.
+    val said =
+      announcementOf(
+        normalize(AccessibilityNodeInfoUtils.getHintText(node)?.toString()),
+        normalize(itemText(node)),
+      )
+    return entry.itemClass == node.className?.toString() &&
+      normalize(said) == normalize(entry.announcement)
+  }
+
+  /** Whether [text] says any of the words of [entry]. */
+  private fun saysAnyWord(entry: Entry, text: CharSequence): Boolean {
+    val tokens = text.toString().split(' ').map { bare(it) }.toHashSet()
+    return entry.match.split(' ').any { bare(it).isNotEmpty() && bare(it) in tokens }
+  }
+
+  /** What [node] is, for a log line: its view id, else its class, else nothing. */
+  private fun itemIdentity(node: AccessibilityNodeInfoCompat?): String =
+    node?.viewIdResourceName?.takeIf { it.isNotEmpty() }
+      ?: node?.className?.toString()?.takeIf { it.isNotEmpty() }
+      ?: "none"
 
   /**
    * [words] in as many groups as they need, each joined into one entry's text under [MAX_TEXT]

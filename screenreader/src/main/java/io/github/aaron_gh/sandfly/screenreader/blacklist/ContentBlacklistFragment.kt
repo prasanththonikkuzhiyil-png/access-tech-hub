@@ -173,8 +173,13 @@ class ContentBlacklistFragment : NotificationCodeFragment(R.string.title_pref_co
     row.title = entry.announcement
     row.summary =
       if (entry.isWords) {
-        // A word entry names the words it drops and has no match mode to speak of.
-        getString(R.string.content_blacklist_kind_words, entry.match)
+        // A word entry names the words it drops and where: on the item it was added from, or, for
+        // an entry from an earlier version, anywhere in the app.
+        getString(
+          if (entry.isForItem) R.string.content_blacklist_kind_words
+          else R.string.content_blacklist_kind_words_app,
+          entry.match,
+        )
       } else {
         getString(
           when {

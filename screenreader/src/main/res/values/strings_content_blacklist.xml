@@ -13,7 +13,10 @@
   <!-- Said when there is no item to add. [CHAR LIMIT=NONE] -->
   <string name="content_blacklist_nothing">Nothing to add. Focus an item in another app first.</string>
   <!-- Title of the dialog that confirms adding an item, with the name of the app. [CHAR LIMIT=NONE] -->
-  <string name="content_blacklist_confirm_title">Add to the content blacklist for %1$s</string>
+  <string name="content_blacklist_confirm_title">Words not said on this item in %1$s</string>
+
+  <!-- Said under the title of the dialog that ticks the words of an item, naming the item the words are for. %1$s is what the item says. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_confirm_item">This item: %1$s</string>
   <!-- Button of the confirmation dialog that adds the item. [CHAR LIMIT=40] -->
   <string name="content_blacklist_confirm_add">Add</string>
   <!-- Button of the confirmation dialog that adds nothing. [CHAR LIMIT=40] -->
@@ -35,11 +38,14 @@
   <!-- A part of the item that the dialog can drop, with its own checkbox: the item's own name and type. %1$s is what the item says. [CHAR LIMIT=NONE] -->
   <string name="content_blacklist_candidate_item">Its name and type: %1$s. Ticked, the whole announcement is dropped.</string>
   <!-- Summary of an entry that stops words being said anywhere in the app. %1$s is the words. [CHAR LIMIT=NONE] -->
-  <string name="content_blacklist_kind_words">These words are not said in this app: %1$s</string>
+  <string name="content_blacklist_kind_words">These words are not said on that item: %1$s</string>
+
+  <!-- A word entry added by an earlier version, before a word was limited to the item it came from: it drops its words anywhere in the app. %1$s are the words. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_kind_words_app">These words are not said anywhere in this app: %1$s</string>
   <!-- Said when words were added in more than one entry, since they did not fit in one. %1$s is the app, %2$d how many entries, %3$s the words. [CHAR LIMIT=NONE] -->
-  <string name="content_blacklist_added_words_split">Added to the content blacklist for %1$s in %2$d entries. These words are not said in this app: %3$s</string>
+  <string name="content_blacklist_added_words_split">Added for %1$s in %2$d entries. These words are not said on this item: %3$s</string>
   <!-- Said when words were added to the content blacklist: they are not said anywhere in that app. %1$s is the app, %2$s the words. [CHAR LIMIT=NONE] -->
-  <string name="content_blacklist_added_words">Added to the content blacklist for %1$s. These words are not said in this app: %2$s</string>
+  <string name="content_blacklist_added_words">Added for %1$s. These words are not said on this item: %2$s</string>
   <!-- Said when Add was chosen with nothing ticked, so that nothing was added. [CHAR LIMIT=NONE] -->
   <string name="content_blacklist_nothing_ticked">Nothing is ticked, so nothing was added</string>
   <!-- Said when the focused item says nothing the content blacklist could drop. [CHAR LIMIT=NONE] -->

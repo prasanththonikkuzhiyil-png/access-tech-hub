@@ -2686,7 +2686,8 @@ public class GestureController {
 
   /**
    * Adds the parts and the words ticked for the item {@code focused} describes to the content
-   * blacklist of its app, and says what happened. A word is not said anywhere in that app.
+   * blacklist, and says what happened. A word is not said on that item, and stays said elsewhere in
+   * the app.
    */
   public boolean addToContentBlacklist(
       ContentBlacklist.@Nullable Focused focused,

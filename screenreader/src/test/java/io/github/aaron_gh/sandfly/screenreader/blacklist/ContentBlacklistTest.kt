@@ -249,6 +249,20 @@ class ContentBlacklistTest {
     return node
   }
 
+  /** An item of the kind an app draws, with its view id when it has one. */
+  private fun itemWithId(
+    app: String,
+    id: String?,
+    text: String?,
+  ): AccessibilityNodeInfoCompat {
+    val node = item(app, text, null)
+    node.className = "android.widget.ImageButton"
+    if (id != null) {
+      node.viewIdResourceName = id
+    }
+    return node
+  }
+
   @Test
   fun aFocusOnAnItemIsCheckedAgainstItsEntry() {
     // Added from the item, which said the hint as its own announcement.
@@ -428,6 +442,75 @@ class ContentBlacklistTest {
     ContentBlacklist.addWords(prefs, focused, context, listOf("record"))
 
     assertEquals("", ContentBlacklist.dropWords("com.example.chat", "Record").toString())
+  }
+
+  @Test
+  fun aWordAddedFromAnItemIsDroppedOnThatItemOnly() {
+    val recordButton =
+      ContentBlacklist.Focused(
+        "com.example.chat",
+        "Double tap and hold to record",
+        "Record",
+        null,
+        "com.example.chat:id/voice_note",
+        "android.widget.ImageButton",
+      )
+    ContentBlacklist.addWords(prefs, recordButton, context, listOf("record", "message"))
+
+    val theButton = itemWithId("com.example.chat", "com.example.chat:id/voice_note", "Record")
+    // The item the words were added from says neither word any more.
+    assertEquals(
+      "",
+      ContentBlacklist.dropWords("com.example.chat", "Record message", theButton).toString(),
+    )
+    // Another item of the same app keeps them: the same words in a chat row are still said.
+    val aMessage = itemWithId("com.example.chat", "com.example.chat:id/bubble", "Message sent")
+    assertEquals(
+      "Message sent",
+      ContentBlacklist.dropWords("com.example.chat", "Message sent", aMessage).toString(),
+    )
+    // With no item to compare, nothing is dropped: the words belong to one item.
+    assertEquals(
+      "Message sent",
+      ContentBlacklist.dropWords("com.example.chat", "Message sent").toString(),
+    )
+  }
+
+  @Test
+  fun aWordAddedWithoutAnItemStillDropsEverywhereInTheApp() {
+    // What an entry from an earlier version looks like: it has no item, so it applies to the app.
+    val focused = ContentBlacklist.Focused("com.example.chat", null, "Voice note record button")
+    ContentBlacklist.addWords(prefs, focused, context, listOf("record"))
+
+    val anyItem = itemWithId("com.example.chat", "com.example.chat:id/bubble", "Record a voice note")
+    assertEquals(
+      "a voice note",
+      ContentBlacklist.dropWords("com.example.chat", "Record a voice note", anyItem).toString(),
+    )
+  }
+
+  @Test
+  fun anItemWithNoViewIdIsKnownByItsClassAndWhatItSaid() {
+    val recordButton =
+      ContentBlacklist.Focused(
+        "com.example.chat",
+        null,
+        "Record",
+        null,
+        null,
+        "android.widget.ImageButton",
+      )
+    ContentBlacklist.addWords(prefs, recordButton, context, listOf("record"))
+
+    val same = itemWithId("com.example.chat", null, "Record")
+    assertEquals("", ContentBlacklist.dropWords("com.example.chat", "Record", same).toString())
+
+    // The same class saying something else is a different item, so the word stays.
+    val another = itemWithId("com.example.chat", null, "Record a voice note")
+    assertEquals(
+      "Record a voice note",
+      ContentBlacklist.dropWords("com.example.chat", "Record a voice note", another).toString(),
+    )
   }
 
   @Test
