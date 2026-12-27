@@ -58,6 +58,13 @@ android {
         targetSdk = 36
         testInstrumentationRunner = 'android.test.InstrumentationTestRunner'
         multiDexEnabled = true
+        // The ABIs are set for each form factor in productFlavors below: the phone build is 64-bit
+        // only, and the watch build keeps the 32-bit and x86_64 libraries older watches and the
+        // emulator need. The filters shared.gradle gives every module still apply to the libraries
+        // that build native code, so nothing changes in how they are built.
+        ndk {
+            abiFilters.clear()
+        }
     }
     buildTypes {
         // The published builds are debug builds, signed with SandFly's key. Android runs a
@@ -112,9 +119,18 @@ android {
     productFlavors {
         phone {
             dimension = "target"
+            // Every phone this is published for is 64-bit ARM. The other two ABIs were 53.53 MB and
+            // 33.21 MB of an APK that no phone loads, measured on the v1.89 APK.
+            ndk {
+                abiFilters "arm64-v8a"
+            }
         }
         wear {
             dimension = "target"
+            // Unchanged: older watches are 32-bit ARM, and the watch emulator images are x86_64.
+            ndk {
+                abiFilters "armeabi-v7a", "arm64-v8a", "x86_64"
+            }
         }
         // Published on GitHub: it updates itself and uses Shizuku itself.
         full {
