@@ -92,6 +92,8 @@ import android.view.Display;
 import android.view.InputDevice;
 import android.view.KeyCharacterMap;
 import android.view.KeyEvent;
+import android.view.View;
+import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.accessibility.AccessibilityWindowInfo;
@@ -6682,14 +6684,19 @@ public class SandFlyService extends AccessibilityServiceCompat
     for (int i = 0; i < labels.length; i++) {
       labels[i] = words.get(i);
     }
+    // The item is named in the title and not in a message: this dialog shows a message or a list of
+    // rows, never both, so a message would take the words away and leave nothing to tick.
+    CharSequence appName = Macros.appName(this, focused.getApp());
+    CharSequence itemName = contentBlacklistItemName(focused);
     A11yAlertDialogWrapper.Builder builder =
         A11yAlertDialogWrapper.materialDialogBuilder(
                 DisplayUtils.getDisplayContextByWindow(
                     this, AccessibilityServiceCompatUtils.getActiveWidow(this)))
             .setTitle(
-                getString(
-                    R.string.content_blacklist_confirm_title,
-                    Macros.appName(this, focused.getApp())))
+                itemName == null
+                    ? getString(R.string.content_blacklist_confirm_title, appName)
+                    : getString(
+                        R.string.content_blacklist_confirm_title_item, appName, itemName))
             .setMultiChoiceItems(
                 labels, ticked, (dialog, which, isChecked) -> ticked[which] = isChecked)
             .setPositiveButton(
@@ -6713,11 +6720,6 @@ public class SandFlyService extends AccessibilityServiceCompat
             .setNegativeButton(
                 R.string.content_blacklist_confirm_cancel,
                 (dialog, which) -> gestureController.sayNothingAdded());
-    // The item the words are for, so that what is ticked is not taken for the whole app.
-    CharSequence itemName = contentBlacklistItemName(focused);
-    if (itemName != null) {
-      builder.setMessage(itemName);
-    }
     A11yAlertDialogWrapper alert;
     try {
       alert = builder.create();
@@ -6728,10 +6730,38 @@ public class SandFlyService extends AccessibilityServiceCompat
     }
     DialogUtils.setWindowTypeToDialog(alert.getWindow());
     alert.show();
+    // A row says its word and then whether it is ticked, and nothing else: a tickable row also says
+    // its type, so each row reports itself as plain text and keeps the tick it shows.
+    View rows =
+        alert.getDialog() == null
+            ? null
+            : alert.getDialog().findViewById(android.R.id.list);
+    if (rows instanceof ViewGroup) {
+      ViewGroup list = (ViewGroup) rows;
+      // Rows are made and reused as the list moves, so each one is given the delegate as it comes.
+      list.setOnHierarchyChangeListener(
+          new ViewGroup.OnHierarchyChangeListener() {
+            @Override
+            public void onChildViewAdded(View parent, View child) {
+              child.setAccessibilityDelegate(WORD_ROW);
+            }
+
+            @Override
+            public void onChildViewRemoved(View parent, View child) {}
+          });
+      for (int i = 0; i < list.getChildCount(); i++) {
+        list.getChildAt(i).setAccessibilityDelegate(WORD_ROW);
+      }
+    }
     return true;
   }
 
-  /** What the item {@code focused} describes said, for the dialog that ticks its words, or null. */
+  /**
+   * The item's own name for the dialog's title: its text, or its hint when it has no text, cut at
+   * its first sentence and at {@link #MAX_ITEM_NAME_LENGTH} characters, or null when it says
+   * neither. A message in this dialog would take the place of the words to tick, so the name goes
+   * in the title.
+   */
   private @Nullable CharSequence contentBlacklistItemName(ContentBlacklist.Focused focused) {
     String text = focused.getText();
     if (text == null || text.isEmpty()) {
@@ -6740,8 +6770,33 @@ public class SandFlyService extends AccessibilityServiceCompat
     if (text == null || text.isEmpty()) {
       return null;
     }
-    return getString(R.string.content_blacklist_confirm_item, text);
+    int end = text.indexOf('.');
+    if (end > 0) {
+      text = text.substring(0, end);
+    }
+    if (text.length() > MAX_ITEM_NAME_LENGTH) {
+      text = text.substring(0, MAX_ITEM_NAME_LENGTH - 1) + "\u2026";
+    }
+    return text.trim();
   }
+
+  /** Most of the item's name the content blacklist dialog puts in its title. */
+  private static final int MAX_ITEM_NAME_LENGTH = 40;
+
+  /**
+   * Reports a row of the content blacklist dialog as plain text. The row is a tickable view, so
+   * without this it says its type after the word, as every tickable row does, and the dialog asks
+   * for the word and whether it is ticked and for nothing else. The tick and its state are left as
+   * the row reports them.
+   */
+  private static final View.AccessibilityDelegate WORD_ROW =
+      new View.AccessibilityDelegate() {
+        @Override
+        public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+          super.onInitializeAccessibilityNodeInfo(host, info);
+          info.setClassName("android.widget.TextView");
+        }
+      };
 
   /** Runs the command saved as {@code value} for a script or macro. */
   public boolean performAutomatedCommand(String value) {

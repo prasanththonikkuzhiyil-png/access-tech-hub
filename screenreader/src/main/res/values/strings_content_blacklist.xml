@@ -15,8 +15,8 @@
   <!-- Title of the dialog that confirms adding an item, with the name of the app. [CHAR LIMIT=NONE] -->
   <string name="content_blacklist_confirm_title">Words not said on this item in %1$s</string>
 
-  <!-- Said under the title of the dialog that ticks the words of an item, naming the item the words are for. %1$s is what the item says. [CHAR LIMIT=NONE] -->
-  <string name="content_blacklist_confirm_item">This item: %1$s</string>
+  <!-- The title of the dialog that ticks the words of an item, naming the item the words are for. %1$s is the app, %2$s the item's own name. [CHAR LIMIT=NONE] -->
+  <string name="content_blacklist_confirm_title_item">Words not said on this item in %1$s: %2$s</string>
   <!-- Button of the confirmation dialog that adds the item. [CHAR LIMIT=40] -->
   <string name="content_blacklist_confirm_add">Add</string>
   <!-- Button of the confirmation dialog that adds nothing. [CHAR LIMIT=40] -->
