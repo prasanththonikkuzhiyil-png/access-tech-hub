@@ -66,12 +66,11 @@ class Translator(context: Context) {
   }
 
   /** The service that is used now. */
-  fun service(): TranslationService = TranslationSettings.service(prefs, OnDeviceTranslations.get() != null)
+  fun service(): TranslationService = TranslationSettings.service(prefs)
 
   /** Whether [service] can translate now, as far as can be told without asking it. */
   fun isSetUp(service: TranslationService): Boolean =
     when (service) {
-      TranslationService.ON_DEVICE -> OnDeviceTranslations.get() != null
       TranslationService.AI -> AiTextRequests.isSetUp(appContext, AiUse.TRANSLATION)
       else -> TranslationSettings.missing(prefs, service) == null
     }
@@ -141,7 +140,6 @@ class Translator(context: Context) {
     if (!isSetUp(service)) return fail(Kind.NOT_SET_UP, "")
     val input = text.take(TranslationApis.MAX_TEXT)
     when (service) {
-      TranslationService.ON_DEVICE -> onDevice(input, source, target, second, downloads, onDownloaded, report, fail)
       TranslationService.AI ->
         enqueue(appContext, Ask(this, AiTranslationPrompt.prompt(input, source, target, second)) { answer, failure ->
           when {
@@ -163,7 +161,6 @@ class Translator(context: Context) {
   fun shutdown() {
     cancel()
     worker.shutdownNow()
-    if (usedOnDevice) OnDeviceTranslations.get()?.close()
   }
 
   private fun web(

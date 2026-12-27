@@ -171,8 +171,7 @@ class TranslateCommand(private val service: SandFlyService) {
           else -> service.getString(R.string.translation_error_no_address, name)
         }
       Kind.CONNECTION ->
-        if (translationService == TranslationService.ON_DEVICE) service.getString(R.string.translation_error_download)
-        else service.getString(R.string.translation_error_connection, name)
+        service.getString(R.string.translation_error_connection, name)
       Kind.API_KEY -> service.getString(R.string.translation_error_api_key, name)
       Kind.QUOTA -> service.getString(R.string.translation_error_quota, name)
       Kind.LANGUAGE ->

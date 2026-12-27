@@ -17,21 +17,8 @@
 package io.github.aaron_gh.sandfly.screenreader.translation
 
 object OnDeviceTranslations {
-  private var instance: OnDeviceTranslation? = null
+  /** Watches have no on-device translation. */
+  @JvmStatic fun get(): OnDeviceTranslation? = null
 
-  /**
-   * ML Kit's translation, one for the process, since its models are shared, or null before the
-   * device is first unlocked after it starts, when ML Kit isn't set up. Main thread only.
-   */
-  @JvmStatic
-  fun get(): OnDeviceTranslation? =
-    instance
-      ?: try {
-        MlKitTranslation().also { instance = it }
-      } catch (e: IllegalStateException) {
-        null
-      }
-
-  /** Whether [get] gives a translation, without making one. */
-  const val isAvailable = true
+  const val isAvailable = false
 }

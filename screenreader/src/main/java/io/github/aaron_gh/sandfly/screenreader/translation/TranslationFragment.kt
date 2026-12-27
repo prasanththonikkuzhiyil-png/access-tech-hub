@@ -43,8 +43,8 @@ import io.github.aaron_gh.sandfly.utils.widget.KeyboardSafeEditText
 import java.util.Locale
 
 /**
- * Translation settings: the service, the languages, the service's API key or address, the
- * languages downloaded for on-device translation, and how translations are spoken.
+ * Translation settings: the service, the languages, the service's API key or address, and how
+ * translations are spoken.
  */
 class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
   private lateinit var prefs: SharedPreferences
@@ -108,7 +108,7 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
   }
   private var announcedQuarter = -1
 
-  private fun service(): TranslationService = TranslationSettings.service(prefs, onDevice != null)
+  private fun service(): TranslationService = TranslationSettings.service(prefs)
 
   private fun refresh() {
     if (!isAdded) return
@@ -146,7 +146,7 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
     refreshServiceSettings()
   }
 
-  private fun autoService(): TranslationService = TranslationSettings.autoService(prefs, onDevice != null)
+  private fun autoService(): TranslationService = TranslationSettings.autoService(prefs)
 
   /** Whether Automatic translation's service is used: for all speech, or for notifications. */
   private fun autoServiceUsed(): Boolean = TranslationSettings.auto(prefs) || TranslationSettings.notifications(prefs)
@@ -195,26 +195,7 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
           }
         )
       }
-      if (service == TranslationService.ON_DEVICE) {
-        val summary =
-          if (downloaded.isEmpty()) null
-          else
-            getString(
-              R.string.translation_languages_summary,
-              ListFormatter.getInstance().format(TranslationLanguages.sorted(downloaded).map { TranslationLanguages.name(it) }),
-            )
-        category.addPreference(row(getString(R.string.title_pref_translation_languages), summary) { chooseOnDeviceLanguage() })
-        category.addPreference(downloadAllRow())
-        category.addPreference(
-          AccessibilitySuiteSwitchPreference(requireContext()).apply {
-            key = TranslationSettings.PREF_WIFI_ONLY
-            setDefaultValue(false)
-            isIconSpaceReserved = false
-            setTitle(R.string.title_pref_translation_wifi_only)
-          }
-        )
-      }
-    }
+}
   }
 
   /** Download all languages: what is left to download, or how far the downloads are. */
@@ -295,7 +276,6 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
     val label = getString(service.label)
     val ready =
       when (service) {
-        TranslationService.ON_DEVICE -> true
         TranslationService.AI -> AiTextRequests.isSetUp(requireContext(), AiUse.TRANSLATION)
         else -> TranslationSettings.missing(prefs, service) == null
       }
@@ -311,10 +291,10 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
 
   /** The languages the service in use translates, all of them for the web services. */
   private fun languages(): List<String> =
-    TranslationLanguages.sorted(if (service() == TranslationService.ON_DEVICE) onDevice?.languages else null)
+    TranslationLanguages.sorted(null)
 
   private fun chooseService() {
-    val choices = TranslationService.entries.filter { it != TranslationService.ON_DEVICE || onDevice != null }
+    val choices = TranslationService.entries
     AlertDialog.Builder(requireContext())
       .setTitle(R.string.title_pref_translation_service)
       .setSingleChoiceItems(choices.map { getString(it.label) }.toTypedArray(), choices.indexOf(service())) {
@@ -336,7 +316,7 @@ class TranslationFragment : SandFlyBaseFragment(R.xml.translation_preferences) {
   }
 
   private fun chooseAutoService() {
-    val choices = TranslationSettings.AUTO_SERVICES.filter { it != TranslationService.ON_DEVICE || onDevice != null }
+    val choices = TranslationSettings.AUTO_SERVICES
     AlertDialog.Builder(requireContext())
       .setTitle(R.string.title_pref_translation_auto_service)
       .setSingleChoiceItems(choices.map { getString(it.label) }.toTypedArray(), choices.indexOf(autoService())) {
