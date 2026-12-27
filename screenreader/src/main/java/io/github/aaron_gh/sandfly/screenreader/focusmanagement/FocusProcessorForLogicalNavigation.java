@@ -6824,6 +6824,12 @@ public class FocusProcessorForLogicalNavigation {
     /** Whether the pivot's item was cut off by the list's edge the scroll goes toward. */
     boolean itemCutAtStart;
 
+    /** The height of the item focused while the list still moved, when it was focused, or 0. */
+    int focusedHeight;
+
+    /** How many times that item has been kept from leaving the screen. */
+    int timesKeptOnScreen;
+
     /** The node whose children are the list's items. */
     AccessibilityNodeInfoCompat itemParent;
 
@@ -7145,6 +7151,8 @@ public class FocusProcessorForLogicalNavigation {
       LogUtils.d(TAG, "The new scroll item did not take focus; keep watching the list.");
       return false;
     }
+    // The rest of the scroll must not carry it off the screen, so its height is kept to tell.
+    track.focusedHeight = targetBounds.height();
     // Only a successful focus consumes this scroll; a retired target is tried again next frame.
     if (trackedCallback == track.callback) {
       trackedCallback = null;
@@ -7581,6 +7589,11 @@ public class FocusProcessorForLogicalNavigation {
   private static final long SHOW_QUIET_MS = 150;
   private static final long SHOW_MAX_WAIT_MS = 1000;
 
+  // Once the next item is focused while the list still moves, the rest of the scroll can carry it
+  // off the screen: Android's main settings page counts all its rows as one page, so one swipe
+  // scrolls many of them. The item is shown on screen again at most this many times.
+  private static final int MAX_TIMES_KEPT_ON_SCREEN = 2;
+
   private void showWhenListStops(
       AccessibilityNodeInfoCompat list,
       AccessibilityNodeInfoCompat focused,
@@ -7594,6 +7607,7 @@ public class FocusProcessorForLogicalNavigation {
     long now = SystemClock.uptimeMillis();
     boolean stopped = now - lastScrollEventUptime >= SHOW_QUIET_MS;
     if (!stopped && now - lastAutoScrollUptime < SHOW_MAX_WAIT_MS) {
+      keepFocusedOnScreen(focused, track, eventId);
       earlyScrollCheckHandler.postDelayed(
           () -> showWhenListStops(list, focused, serial, track, startDeltaSum), SHOW_CHECK_MS);
       return;
@@ -7629,6 +7643,41 @@ public class FocusProcessorForLogicalNavigation {
       return false;
     }
     return item.top <= list.top || item.bottom >= list.bottom;
+  }
+
+  /**
+   * Keeps the item that was focused while the list still moved from being carried off the screen
+   * by the rest of the scroll, which would read past it. Android's main settings page counts all
+   * its rows as one page, so one swipe there scrolls many of them. The item is shown on screen
+   * again at most {@link #MAX_TIMES_KEPT_ON_SCREEN} times.
+   */
+  private void keepFocusedOnScreen(
+      AccessibilityNodeInfoCompat focused, ScrollTrack track, EventId eventId) {
+    if (track.focusedHeight <= 0 || track.timesKeptOnScreen >= MAX_TIMES_KEPT_ON_SCREEN) {
+      return;
+    }
+    if (!focused.refresh()) {
+      return;
+    }
+    Rect bounds = new Rect();
+    focused.getBoundsInScreen(bounds);
+    if (!isLeavingScreen(focused.isVisibleToUser(), bounds.height(), track.focusedHeight)) {
+      return;
+    }
+    track.timesKeptOnScreen++;
+    LogUtils.d(
+        TAG,
+        "The item focused while the list scrolled is leaving the screen; keeping it on screen.");
+    showOnScreen(focused, eventId);
+  }
+
+  /**
+   * Whether an item shown at {@code shownHeight}, when it was focused at {@code focusedHeight}, is
+   * leaving the screen: it is no longer visible, or the list has cut part of it off.
+   */
+  @VisibleForTesting
+  static boolean isLeavingScreen(boolean visibleToUser, int shownHeight, int focusedHeight) {
+    return !visibleToUser || shownHeight < focusedHeight;
   }
 
   /**
