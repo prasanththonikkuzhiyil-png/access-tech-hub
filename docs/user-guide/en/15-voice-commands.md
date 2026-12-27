@@ -72,7 +72,7 @@ Messages go to the default SMS app unless you name an app. With SMS or WhatsApp,
 - **Copy**: "copy it", "copy that" or "copy the description" copies the description from the command before, or else the last phrase that Access Tech Screen Reader spoke.
 - **Send**: "send it to Sam", "share it with Sam", or "send it to Sam on WhatsApp" sends the description from the command before as a message, or else the last phrase that Access Tech Screen Reader spoke. "Send the image description to Sam" and "send the screen description to Sam" describe and send in one command; Access Tech Screen Reader says "Send to" and the name before it presses **Send**.
 
-These commands use the AI services or on-device descriptions that **Image and screen descriptions** and **AI services** set up. See [](#descriptions).
+These commands use the AI service that **Image and screen descriptions** and **AI services** set up. See [](#descriptions).
 
 ### Chain commands {#voice-commands-chains}
 
@@ -116,7 +116,7 @@ Speech is silenced while Access Tech Screen Reader records, so that it isn't rec
 
 **Voice commands** > **Understand voice commands with AI** sends a voice command that Access Tech Screen Reader doesn't understand, or a chain that isn't completely understood, to the AI service in use, which turns it into commands. Access Tech Screen Reader sends what you said, the names of the commands and the texts of the items on the screen. Off by default.
 
-The switch needs an AI service set up in **AI services**: on-device AI, or another service with a key. See [](#descriptions). The AI answer can run commands, activate items, open apps, type text, wait, make calls, send messages, describe the screen or an image, copy, or speak a short answer.
+The switch needs an AI service set up in **AI services**, with a key. See [](#descriptions). The AI answer can run commands, activate items, open apps, type text, wait, make calls, send messages, describe the screen or an image, copy, or speak a short answer.
 
 ### Custom voice commands {#voice-commands-custom}
 

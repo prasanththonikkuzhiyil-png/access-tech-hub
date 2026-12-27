@@ -57,32 +57,6 @@
     <string name="pref_problem_report_clear_key" translatable="false">pref_problem_report_clear</string>
     <string name="pref_record_problems_key" translatable="false">pref_record_problems</string>
     <!-- English names written into the GitHub issue. Must match problem_report_type_entries. -->
-    <string-array name="pref_keep_models_loaded_entries" translatable="false">
-        <item>@string/value_keep_models_unload</item>
-        <item>@string/value_keep_models_5</item>
-        <item>@string/value_keep_models_15</item>
-        <item>@string/value_keep_models_30</item>
-        <item>@string/value_keep_models_until_stopped</item>
-    </string-array>
-    <string-array name="pref_keep_models_loaded_values" translatable="false">
-        <item>0</item>
-        <item>5</item>
-        <item>15</item>
-        <item>30</item>
-        <item>until_stopped</item>
-    </string-array>
-    <string name="pref_model_download_server_key" translatable="false">pref_model_download_server</string>
-    <!-- Choices of Model download server: names of the servers, not translated. -->
-    <string name="value_model_server_hugging_face" translatable="false">Hugging Face</string>
-    <string name="value_model_server_hf_mirror" translatable="false">hf-mirror.com</string>
-    <string-array name="pref_model_download_server_entries" translatable="false">
-        <item>@string/value_model_server_hugging_face</item>
-        <item>@string/value_model_server_hf_mirror</item>
-    </string-array>
-    <string-array name="pref_model_download_server_values" translatable="false">
-        <item>huggingface</item>
-        <item>hf-mirror</item>
-    </string-array>
     <string-array name="problem_report_type_values" translatable="false">
         <item>Incorrect behavior</item>
         <item>Crash</item>
@@ -207,24 +181,20 @@
     <string name="pref_echo_physical_keyboard_key" translatable="false">pref_echo_physical_keyboard</string>
     <string name="pref_echo_braille_keyboard_key" translatable="false">pref_echo_braille_keyboard</string>
     <string name="pref_echo_braille_display_key" translatable="false">pref_echo_braille_display</string>
-    <string name="pref_echo_handwriting_keyboard_key" translatable="false">pref_echo_handwriting_keyboard</string>
     <!-- Reading controls and SandFly menu items for each keyboard echo setting, off by default. -->
     <string name="pref_selector_keyboard_echo_on_screen_key" translatable="false">pref_selector_keyboard_echo_on_screen_key</string>
     <string name="pref_selector_keyboard_echo_physical_key" translatable="false">pref_selector_keyboard_echo_physical_key</string>
     <string name="pref_selector_keyboard_echo_braille_keyboard_key" translatable="false">pref_selector_keyboard_echo_braille_keyboard_key</string>
     <string name="pref_selector_keyboard_echo_braille_display_key" translatable="false">pref_selector_keyboard_echo_braille_display_key</string>
-    <string name="pref_selector_keyboard_echo_handwriting_keyboard_key" translatable="false">pref_selector_keyboard_echo_handwriting_keyboard_key</string>
     <string name="selector_keyboard_echo_on_screen" translatable="false">KEYBOARD_ECHO_ON_SCREEN</string>
     <string name="selector_keyboard_echo_physical" translatable="false">KEYBOARD_ECHO_PHYSICAL</string>
     <string name="selector_keyboard_echo_braille_keyboard" translatable="false">KEYBOARD_ECHO_BRAILLE_KEYBOARD</string>
     <string name="selector_keyboard_echo_braille_display" translatable="false">KEYBOARD_ECHO_BRAILLE_DISPLAY</string>
-    <string name="selector_keyboard_echo_handwriting_keyboard" translatable="false">KEYBOARD_ECHO_HANDWRITING_KEYBOARD</string>
     <bool name="pref_selector_keyboard_echo_default">false</bool>
     <string name="pref_show_context_menu_keyboard_echo_on_screen_setting_key" translatable="false">pref_keyboard_echo_on_screen_menu_setting_key</string>
     <string name="pref_show_context_menu_keyboard_echo_physical_setting_key" translatable="false">pref_keyboard_echo_physical_menu_setting_key</string>
     <string name="pref_show_context_menu_keyboard_echo_braille_keyboard_setting_key" translatable="false">pref_keyboard_echo_braille_keyboard_menu_setting_key</string>
     <string name="pref_show_context_menu_keyboard_echo_braille_display_setting_key" translatable="false">pref_keyboard_echo_braille_display_menu_setting_key</string>
-    <string name="pref_show_context_menu_keyboard_echo_handwriting_keyboard_setting_key" translatable="false">pref_keyboard_echo_handwriting_keyboard_menu_setting_key</string>
     <bool name="pref_show_context_menu_keyboard_echo_default">false</bool>
     <item type="id" name="group_keyboard_echo" />
     <item type="id" name="keyboard_echo_on_screen_menu" />
@@ -525,7 +495,6 @@
     <string name="pref_table_column_headers_key">pref_table_column_headers_key</string>
     <string name="pref_table_speak_row_column_numbers_key">pref_table_speak_row_column_numbers_key</string>
     <string name="pref_speak_time_key">pref_speak_time_key</string>
-    <string name="pref_on_device_ai_key" translatable="false">pref_on_device_ai</string>
     <string name="pref_speak_roles_key">pref_speak_roles_key</string>
     <string name="pref_speak_role_without_pause_key">pref_speak_role_without_pause</string>
     <string name="pref_speak_system_window_titles_key">pref_speak_system_window_titles_key</string>
@@ -2856,7 +2825,6 @@
         <item>@string/shortcut_system_quick_settings</item>
         <item>@string/shortcut_lock_screen</item>
         <item>@string/shortcut_power_menu</item>
-        <item>@string/shortcut_write_app_name</item>
         <item>@string/shortcut_braille_app_name</item>
     </string-array>
 
@@ -2879,7 +2847,6 @@
         <item>@string/shortcut_value_system_quick_settings</item>
         <item>@string/shortcut_value_lock_screen</item>
         <item>@string/shortcut_value_power_menu</item>
-        <item>@string/shortcut_value_write_app_name</item>
         <item>@string/shortcut_value_braille_app_name</item>
     </string-array>
 
@@ -2918,7 +2885,6 @@
         <item>@string/shortcut_sandfly_breakout</item>
         <item>@string/shortcut_select_previous_setting</item>
         <item>@string/shortcut_select_next_setting</item>
-        <item>@string/shortcut_write_reading_control</item>
         <item>@string/shortcut_selected_setting_previous_action</item>
         <item>@string/shortcut_selected_setting_next_action</item>
         <item>@string/keycombo_menu_other_toggle_browse_mode</item>
@@ -2930,7 +2896,6 @@
         <item>@string/shortcut_value_sandfly_breakout</item>
         <item>@string/shortcut_value_select_previous_setting</item>
         <item>@string/shortcut_value_select_next_setting</item>
-        <item>@string/shortcut_value_write_reading_control</item>
         <item>@string/shortcut_value_selected_setting_previous_action</item>
         <item>@string/shortcut_value_selected_setting_next_action</item>
         <item>@string/shortcut_value_toggle_browse_mode</item>
@@ -3091,10 +3056,8 @@
   <string name="shortcut_value_print_performance_stats">PRINT_PERFORMANCE_STATS</string>
   <string name="shortcut_value_show_language_options">SHOW_LANGUAGE_OPTIONS</string>
   <string name="shortcut_value_select_next_setting">SELECT_NEXT_SETTING</string>
-  <string name="shortcut_value_write_reading_control">WRITE_READING_CONTROL</string>
   <string name="shortcut_value_next_reading_control_list" translatable="false">NEXT_READING_CONTROL_LIST</string>
   <string name="shortcut_value_previous_reading_control_list" translatable="false">PREVIOUS_READING_CONTROL_LIST</string>
-  <string name="shortcut_value_write_app_name">WRITE_APP_NAME</string>
   <string name="shortcut_value_braille_app_name">BRAILLE_APP_NAME</string>
   <string name="shortcut_value_braille_commands" translatable="false">BRAILLE_COMMANDS</string>
   <string name="shortcut_value_braille_find_text" translatable="false">BRAILLE_FIND_TEXT</string>
@@ -3103,88 +3066,6 @@
   <string name="shortcut_value_braille_command_profiles" translatable="false">BRAILLE_COMMAND_PROFILES</string>
   <string name="shortcut_value_next_braille_command_profile" translatable="false">NEXT_BRAILLE_COMMAND_PROFILE</string>
   <string name="shortcut_value_previous_braille_command_profile" translatable="false">PREVIOUS_BRAILLE_COMMAND_PROFILE</string>
-  <string name="pref_handwriting_keyboard_key" translatable="false">pref_handwriting_keyboard</string>
-  <!-- How long handwriting waits after a stroke for the next one, in milliseconds. -->
-  <string name="pref_handwriting_wait_key" translatable="false">pref_handwriting_wait</string>
-  <string name="pref_handwriting_wait_default" translatable="false">600</string>
-  <string-array name="pref_handwriting_wait_entries">
-    <item>@string/value_handwriting_wait_200</item>
-    <item>@string/value_handwriting_wait_300</item>
-    <item>@string/value_handwriting_wait_400</item>
-    <item>@string/value_handwriting_wait_500</item>
-    <item>@string/value_handwriting_wait_600</item>
-    <item>@string/value_handwriting_wait_800</item>
-    <item>@string/value_handwriting_wait_1000</item>
-  </string-array>
-  <string name="pref_handwriting_gestures_key" translatable="false">pref_handwriting_gestures</string>
-  <!-- The actions of the handwriting keyboard gestures, as HandwritingAction has them. -->
-  <string-array name="pref_handwriting_gesture_action_entries">
-    <item>@string/handwriting_action_none</item>
-    <item>@string/handwriting_action_space</item>
-    <item>@string/handwriting_action_delete</item>
-    <item>@string/handwriting_action_new_line</item>
-    <item>@string/handwriting_action_next_reading</item>
-    <item>@string/handwriting_action_read_before_cursor</item>
-    <item>@string/handwriting_action_read_all</item>
-    <item>@string/handwriting_action_next_character</item>
-    <item>@string/handwriting_action_previous_character</item>
-    <item>@string/handwriting_action_next_word</item>
-    <item>@string/handwriting_action_previous_word</item>
-    <item>@string/handwriting_action_next_sentence</item>
-    <item>@string/handwriting_action_previous_sentence</item>
-    <item>@string/handwriting_action_next_paragraph</item>
-    <item>@string/handwriting_action_previous_paragraph</item>
-    <item>@string/handwriting_action_start_of_text</item>
-    <item>@string/handwriting_action_end_of_text</item>
-    <item>@string/handwriting_action_selection_mode</item>
-    <item>@string/handwriting_action_select_all</item>
-    <item>@string/handwriting_action_cut</item>
-    <item>@string/handwriting_action_copy</item>
-    <item>@string/handwriting_action_paste</item>
-    <item>@string/handwriting_action_delete_all</item>
-    <item>@string/handwriting_action_tutorial</item>
-    <item>@string/handwriting_action_hide</item>
-    <item>@string/handwriting_action_next_keyboard</item>
-    <item>@string/handwriting_action_previous_keyboard</item>
-  </string-array>
-  <string-array name="pref_handwriting_gesture_action_values" translatable="false">
-    <item>none</item>
-    <item>space</item>
-    <item>delete</item>
-    <item>new_line</item>
-    <item>next_reading</item>
-    <item>read_before_cursor</item>
-    <item>read_all</item>
-    <item>next_character</item>
-    <item>previous_character</item>
-    <item>next_word</item>
-    <item>previous_word</item>
-    <item>next_sentence</item>
-    <item>previous_sentence</item>
-    <item>next_paragraph</item>
-    <item>previous_paragraph</item>
-    <item>start_of_text</item>
-    <item>end_of_text</item>
-    <item>selection_mode</item>
-    <item>select_all</item>
-    <item>cut</item>
-    <item>copy</item>
-    <item>paste</item>
-    <item>delete_all</item>
-    <item>tutorial</item>
-    <item>hide</item>
-    <item>next_keyboard</item>
-    <item>previous_keyboard</item>
-  </string-array>
-  <string-array name="pref_handwriting_wait_values">
-    <item>200</item>
-    <item>300</item>
-    <item>400</item>
-    <item>500</item>
-    <item>600</item>
-    <item>800</item>
-    <item>1000</item>
-  </string-array>
   <string name="shortcut_value_select_previous_setting">SELECT_PREVIOUS_SETTING</string>
   <string name="shortcut_value_select_first_setting" translatable="false">SELECT_FIRST_SETTING</string>
   <!-- TODO: add selector shortcuts to perform next and previous actions specific to the selected setting. add shortcuts to string-array pref_shortcut_values-->
@@ -3312,7 +3193,6 @@
   <string name="shortcut_value_keyboard_echo_physical" translatable="false">KEYBOARD_ECHO_PHYSICAL</string>
   <string name="shortcut_value_keyboard_echo_braille_keyboard" translatable="false">KEYBOARD_ECHO_BRAILLE_KEYBOARD</string>
   <string name="shortcut_value_keyboard_echo_braille_display" translatable="false">KEYBOARD_ECHO_BRAILLE_DISPLAY</string>
-  <string name="shortcut_value_keyboard_echo_handwriting" translatable="false">KEYBOARD_ECHO_HANDWRITING</string>
   <string name="shortcut_value_verbosity_settings" translatable="false">VERBOSITY_SETTINGS</string>
   <string name="shortcut_value_emoji_menu" translatable="false">EMOJI_MENU</string>
   <string name="shortcut_value_toggle_audio_ducking" translatable="false">TOGGLE_AUDIO_DUCKING</string>
@@ -4749,9 +4629,6 @@
     <string name="pref_window_animation_scale_default">1.0</string>
 
     <string name="pref_talkback_gesture_detection_key" translatable="false">pref_talkback_gesture_detection_key</string>
-    <!-- Must match OnDeviceAiSettings.PREF_IGNORE_MEMORY_LIMITS. -->
-    <string name="pref_on_device_ai_ignore_memory_limits_key" translatable="false">pref_on_device_ai_ignore_memory_limits</string>
-
     <string name="pref_icon_detection_download_dialog_shown_times">pref_icon_detection_download_dialog_shown_times</string>
     <string name="pref_icon_detection_download_dialog_do_no_show">pref_icon_detection_download_dialog_do_no_show</string>
     <string name="pref_icon_detection_uninstalled">pref_icon_detection_uninstalled</string>

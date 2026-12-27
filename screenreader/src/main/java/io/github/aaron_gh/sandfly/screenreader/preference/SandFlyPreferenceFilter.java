@@ -304,13 +304,6 @@ public class SandFlyPreferenceFilter {
     BRAILLE_KEYBOARD(
         R.string.pref_brailleime_key,
         HIDDEN_ON_TV | HIDDEN_ON_WATCH | HIDE_NO_BRAILLE_KEYBOARD | HIDDEN_ON_XR),
-    // The handwriting keyboard is in the phone build only.
-    HANDWRITING_KEYBOARD(
-        R.string.pref_handwriting_keyboard_key, HIDDEN_ON_TV | HIDDEN_ON_WATCH | HIDDEN_ON_XR),
-    HANDWRITING_WAIT(
-        R.string.pref_handwriting_wait_key, HIDDEN_ON_TV | HIDDEN_ON_WATCH | HIDDEN_ON_XR),
-    HANDWRITING_GESTURES(
-        R.string.pref_handwriting_gestures_key, HIDDEN_ON_TV | HIDDEN_ON_WATCH | HIDDEN_ON_XR),
     // The SandFly keyboard is in the phone build only.
     SANDFLY_KEYBOARD(
         R.string.pref_sandfly_keyboard_key, HIDDEN_ON_TV | HIDDEN_ON_WATCH | HIDDEN_ON_XR),
@@ -440,14 +433,6 @@ public class SandFlyPreferenceFilter {
     MENU_BRAILLE_DISPLAY_ECHO(
         R.string.pref_show_context_menu_keyboard_echo_braille_display_setting_key,
         HIDDEN_ON_TV | HIDDEN_ON_WATCH | HIDE_NO_BRAILLE_DISPLAY | HIDDEN_ON_XR),
-    HANDWRITING_KEYBOARD_ECHO(
-        R.string.pref_echo_handwriting_keyboard_key, HIDDEN_ON_TV | HIDDEN_ON_WATCH | HIDDEN_ON_XR),
-    SELECTOR_HANDWRITING_KEYBOARD_ECHO(
-        R.string.pref_selector_keyboard_echo_handwriting_keyboard_key,
-        HIDDEN_ON_TV | HIDDEN_ON_WATCH | HIDDEN_ON_XR),
-    MENU_HANDWRITING_KEYBOARD_ECHO(
-        R.string.pref_show_context_menu_keyboard_echo_handwriting_keyboard_setting_key,
-        HIDDEN_ON_TV | HIDDEN_ON_WATCH | HIDDEN_ON_XR),
     INTERRUPT_TYPING(R.string.pref_interrupt_typing_key, HIDDEN_ON_WATCH),
     INTERRUPT_ENTER(R.string.pref_interrupt_enter_key, HIDDEN_ON_WATCH),
     LIMIT_FREQUENT_CONTENT_CHANGE_ANNOUNCEMENT(
@@ -622,10 +607,6 @@ public class SandFlyPreferenceFilter {
     GEMINI_SUPPORT(
         R.string.pref_gemini_settings_key, HIDDEN_ON_WATCH | HIDDEN_ON_TV | HIDE_GEMINI_SETTINGS),
     ICON_DETECTION(R.string.pref_icon_detection_key, HIDDEN_ON_WATCH | HIDE_ICON_DETECTION),
-    // A watch cannot hold an on-device model, so descriptions there use the Gemini API.
-    ON_DEVICE_AI(R.string.pref_on_device_ai_key, HIDDEN_ON_WATCH),
-    // On-device AI models aren't downloaded on a watch.
-    MODEL_DOWNLOAD_SERVER(R.string.pref_model_download_server_key, HIDDEN_ON_WATCH),
     ROW_COLUMN_SELECTOR(
         R.string.pref_selector_granularity_row_column_key,
         HIDE_FEATURE_TABLE_NAVIGATION_ROW_AND_COLUMN),

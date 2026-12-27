@@ -20,12 +20,9 @@ import android.content.SharedPreferences
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiProvider
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiService
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiUse
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager
 
 /** What describes frames for the modes that use AI: the same as for Describe image. */
 internal enum class AiBackend {
-  /** The on-device model, when Use on-device AI is on and the model is downloaded. */
-  ON_DEVICE,
   /** The AI service for descriptions, other than Gemini, through its chat API. */
   SERVICE,
   /** Gemini, through the Live API. */
@@ -36,14 +33,9 @@ internal enum class AiBackend {
   companion object {
     fun of(context: Context, prefs: SharedPreferences): AiBackend =
       when {
-        LocalModelManager.get(context).answersRequests() -> ON_DEVICE
         AiService.isSetUp(prefs, AiUse.DESCRIPTIONS) -> SERVICE
         AiUse.DESCRIPTIONS.provider(prefs) == AiProvider.GEMINI -> GEMINI
         else -> NONE
       }
-
-    /** Whether the on-device model is a small one, which answers plain questions better. */
-    fun usesPlainPrompts(context: Context): Boolean =
-      LocalModelManager.get(context).activeModel()?.writesJson == false
   }
 }

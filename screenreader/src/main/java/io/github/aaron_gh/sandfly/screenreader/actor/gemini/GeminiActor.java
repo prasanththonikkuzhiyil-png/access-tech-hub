@@ -16,7 +16,6 @@
 
 package io.github.aaron_gh.sandfly.screenreader.actor.gemini;
 
-import static io.github.aaron_gh.sandfly.screenreader.PrimesController.TimerAction.GEMINI_ON_DEVICE_RESPONSE_LATENCY;
 import static io.github.aaron_gh.sandfly.screenreader.PrimesController.TimerAction.GEMINI_RESPONSE_LATENCY;
 import static io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor.ErrorReason.BITMAP_COMPRESSION_FAIL;
 import static io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor.ErrorReason.DISABLED;
@@ -46,10 +45,6 @@ import android.os.SystemClock;
 import android.text.TextUtils;
 import android.util.Log;
 import androidx.annotation.StringRes;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModel;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelStage;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.OnDeviceAiSettings;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
 import io.github.aaron_gh.sandfly.utils.output.FeedbackItem;
 import io.github.aaron_gh.sandfly.utils.output.SpeechController.SpeakOptions;
@@ -85,7 +80,6 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
-import java.util.function.Consumer;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
 /** GeminiActor performs Gemini commands, via {@link GeminiEndpoint}. */
@@ -190,7 +184,6 @@ public class GeminiActor {
   private final Handler mainHandler;
   private final ProgressTonePlayer progressTonePlayer;
   // Whether the on-device model reports when it loads, so its loading tones can be told apart.
-  private boolean reportsModelStages;
   // The image description that waits for its answer, which the progress tones' timeout ends.
   private @Nullable OneAnswer waitingImageDescription;
 
@@ -718,27 +711,9 @@ public class GeminiActor {
     return GeminiConfiguration.imageQnaEnabled(context);
   }
 
-  /**
-   * Starts the progress tones for a request to the AI service in use. When the on-device model
-   * answers it and has to load first, the model loading tones play until it is loaded.
-   */
+  /** Starts the progress tones for a request to the AI service in use. */
   private void startProgressTones() {
-    LocalModelManager models = LocalModelManager.Companion.get(context);
-    progressTonePlayer.play(
-        /* playTone= */ true,
-        /* delayPlayTone= */ false,
-        /* modelLoading= */ reportsModelStages
-            && models.answersRequests()
-            && !models.isModelLoaded());
-  }
-
-  /**
-   * Returns who is told what the on-device model does for the request that is running, which
-   * switches the progress tones between loading and processing. Called on the main thread.
-   */
-  public Consumer<ModelStage> modelStageListener() {
-    reportsModelStages = true;
-    return stage -> progressTonePlayer.setModelLoading(stage == ModelStage.LOADING);
+    progressTonePlayer.play(/* playTone= */ true, /* delayPlayTone= */ false);
   }
 
   private void playTone(Tone tone) {
@@ -753,12 +728,8 @@ public class GeminiActor {
             SandFlyAnalytics.GEMINI_SUCCESS, isServerSideRequest(requestId), manualTrigger);
         responseImageCaptionResult(
             requestId, text, /* isSuccess= */ true, STOP, /* errorReason= */ null, manualTrigger);
-        PrimesController.TimerAction action = GEMINI_RESPONSE_LATENCY;
-        if (requestIdMap.containsKey(requestId)
-            && Objects.equals(requestIdMap.get(requestId), false)) {
-          action = GEMINI_ON_DEVICE_RESPONSE_LATENCY;
-        }
-        primesController.recordDuration(action, startTime, SystemClock.uptimeMillis());
+        primesController.recordDuration(
+            GEMINI_RESPONSE_LATENCY, startTime, SystemClock.uptimeMillis());
       }
       case ERROR_PARSING_RESULT -> {
         analytics.onGeminiFailEvent(
@@ -1060,15 +1031,9 @@ public class GeminiActor {
     return keepWaitingTimeMs(context);
   }
 
-  /**
-   * How long to wait for an answer to an image request. The cloud gives up after a fixed time. A
-   * model on the phone is slower, so the user sets it.
-   */
+  /** How long to wait for an answer to an image request. The cloud gives up after a fixed time. */
   public static long keepWaitingTimeMs(Context context) {
-    SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(context);
-    return LocalModelManager.Companion.get(context).answersRequests()
-        ? SECONDS.toMillis(OnDeviceAiSettings.INSTANCE.timeoutSeconds(prefs))
-        : KEEP_WAITING_TIME_MS;
+    return KEEP_WAITING_TIME_MS;
   }
 
   private void onTimeout() {
@@ -1089,11 +1054,6 @@ public class GeminiActor {
   /** What to say when the AI service in use gave no answer within the time limit. */
   public static String timeoutMessage(Context context) {
     SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(context);
-    LocalModelManager models = LocalModelManager.Companion.get(context);
-    @Nullable LocalModel model = models.answersRequests() ? models.activeModel() : null;
-    if (model != null) {
-      return context.getString(R.string.on_device_ai_timed_out, model.getName());
-    }
     return context.getString(
         AiService.isSetUp(prefs, AiUse.DESCRIPTIONS)
             ? R.string.ai_service_error_timeout

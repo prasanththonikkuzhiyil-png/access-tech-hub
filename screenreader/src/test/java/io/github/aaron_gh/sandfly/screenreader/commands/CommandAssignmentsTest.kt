@@ -61,7 +61,7 @@ class CommandAssignmentsTest {
   fun otherValuesAndLongerValues_areNotAssigned() {
     assertFalse(
       assigned(
-        "pref_shortcut_3finger_2tap" to "WRITE_APP_NAME",
+        "pref_shortcut_3finger_2tap" to "SCROLL_TO_TOP",
         "pref_app_gestures" to """{"a":{"gestures":{"1":"BRAILLE_APP_NAME_2"}}}""",
         "km|command_shortcut_BRAILLE_APP_NAMES|key_combo_code" to 42L,
         "pref_braille_app_name_seen" to true,

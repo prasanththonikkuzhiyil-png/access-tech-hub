@@ -102,7 +102,6 @@ class SyncPartsTest {
             "pref_reading_controls_order",
             "pref_reading_controls_order_web",
             "pref_custom_reading_controls",
-            "pref_reading_control_letter_GRANULARITY",
           ),
         Part.READING_CONTROL_LISTS to listOf("pref_reading_control_lists"),
         Part.SANDFLY_MENU to listOf("pref_sandfly_menu_tree", "pref_custom_menus", "pref_sandfly_menu_order", "pref_show_context_menu_navigation_category"),

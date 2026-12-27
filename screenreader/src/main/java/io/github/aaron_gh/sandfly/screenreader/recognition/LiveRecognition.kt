@@ -44,7 +44,7 @@ object LiveRecognition {
 
   /** Asks the on-device model or the AI service in use. One for the process, as it has threads. */
   internal fun imageQuestions(context: Context): ImageQuestions =
-    questions ?: ImageQuestions(context) { speak(it, interrupt = true) }.also { questions = it }
+    questions ?: ImageQuestions(context).also { questions = it }
 
   /**
    * Speaks [text] even while other audio plays, as the user turned recognition on. Without

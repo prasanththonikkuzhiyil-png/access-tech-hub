@@ -16,20 +16,15 @@
 package io.github.aaron_gh.sandfly.screenreader.actor.gemini
 
 import android.content.Context
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelStage
-import java.util.function.Consumer
 import org.json.JSONArray
 import org.json.JSONObject
 
 /**
- * Asks the on-device model, or the AI service in use, about one image, the way Describe image
- * does, for Live recognition. Not for Gemini, which Live recognition asks through the Live API.
- *
- * @param announce speaks why the on-device model could not answer, such as low memory
+ * Asks the AI service in use about one image, the way Describe image does, for Live recognition.
+ * Not for Gemini, which Live recognition asks through the Live API.
  */
-class ImageQuestions(context: Context, announce: Consumer<String>) {
-  private val performer =
-    LocalGemmaRequestPerformer(context.applicationContext, announce, false, AiUse.DESCRIPTIONS)
+class ImageQuestions(context: Context) {
+  private val performer = AiRequestPerformer(context.applicationContext, false, AiUse.DESCRIPTIONS)
 
   /**
    * Asks [prompt] about [jpeg], base64 JPEG. [done] gets the answer, or the failure, which is null
@@ -59,10 +54,4 @@ class ImageQuestions(context: Context, announce: Consumer<String>) {
   }
 
   fun cancel() = performer.cancelExistingRequestIfNeeded()
-
-  /**
-   * Sets who is told, on the main thread, when the on-device model starts loading and when it
-   * starts on the image, for the request that is running. Null to tell no one.
-   */
-  fun setStageListener(listener: Consumer<ModelStage>?) = performer.setStageListener(listener)
 }

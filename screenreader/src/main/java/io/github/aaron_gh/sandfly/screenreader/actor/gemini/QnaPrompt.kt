@@ -22,7 +22,6 @@ import io.github.aaron_gh.sandfly.gemineye.screenoverview.json.ChatHistoryItem
 import io.github.aaron_gh.sandfly.gemineye.screenoverview.json.MessageType
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import io.github.aaron_gh.sandfly.screenreader.R
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelTranslation
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.ui.ImageQnaChatAdapter.ImageQnaMessage
 import java.util.Locale
 
@@ -134,29 +133,5 @@ object QnaPrompt {
       add(context.getString(R.string.image_qna_answer_prefix, ""))
     }
     return lines.joinToString("\n").also { LogUtils.v(TAG, "Prompt is %d characters", it.length) }
-  }
-
-  /**
-   * Gives [done] the prompt in English: the instructions are SandFly's English ones, and the
-   * question and each message are translated on their own by [bridge].
-   */
-  @JvmStatic
-  fun buildInEnglish(
-    context: Context,
-    action: GeminiActor.Action,
-    question: String,
-    history: List<ChatHistoryItem>,
-    bridge: ModelTranslation.Bridge,
-    done: (String) -> Unit,
-  ) {
-    bridge.toEnglish(history.map { it.message } + question) { english ->
-      val configuration = Configuration(context.resources.configuration)
-      configuration.setLocale(Locale.ENGLISH)
-      val items = history.zip(english) { item, message -> item.copy(message = message) }
-      done(
-        // The answer is in English, which the bridge translates.
-        build(context.createConfigurationContext(configuration), action, english.last(), items, null)
-      )
-    }
   }
 }

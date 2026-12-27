@@ -1373,9 +1373,6 @@
         <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/compositor/MagnificationState.java" line="42" column="18" />
     </issue>
 
-    <issue id="InlinedApi" message="Field requires API level 29 (current min is 26): `android.content.pm.ServiceInfo#FOREGROUND_SERVICE_TYPE_DATA_SYNC`" errorLine1="      ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC," errorLine2="      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/actor/gemini/local/ModelDownloadService.kt" line="55" column="7" />
-    </issue>
 
     <issue id="InlinedApi" message="Field requires API level 33 (current min is 26): `android.Manifest.permission#POST_NOTIFICATIONS`" errorLine1="    PermissionUtils.requestPermissions(context, permission.POST_NOTIFICATIONS);" errorLine2="                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/utils/NotificationUtils.java" line="132" column="49" />
@@ -6854,25 +6851,10 @@
         <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/individualfeedback/IndividualFeedbackSettings.kt" line="228" column="5" />
     </issue>
 
-    <issue id="UseKtx" message="Use the KTX extension function `SharedPreferences.edit` instead?" errorLine1="    prefs.edit().putString(PREF_PROVIDER, if (onDevice) PROVIDER_DEVICE else PROVIDER_CLOUD).apply()" errorLine2="    ~~~~~~~~~~~~">
-        <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/actor/gemini/local/OnDeviceAiSettings.kt" line="40" column="5" />
-    </issue>
 
-    <issue id="UseKtx" message="Use the KTX extension function `SharedPreferences.edit` instead?" errorLine1="    prefs.edit().putString(PREF_MODEL, model.id).apply()" errorLine2="    ~~~~~~~~~~~~">
-        <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/actor/gemini/local/OnDeviceAiSettings.kt" line="86" column="5" />
-    </issue>
 
-    <issue id="UseKtx" message="Use the KTX extension function `SharedPreferences.edit` instead?" errorLine1="    prefs.edit().putBoolean(PREF_GPU, useGpu).apply()" errorLine2="    ~~~~~~~~~~~~">
-        <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/actor/gemini/local/OnDeviceAiSettings.kt" line="92" column="5" />
-    </issue>
 
-    <issue id="UseKtx" message="Use the KTX extension function `SharedPreferences.edit` instead?" errorLine1="    prefs.edit().putBoolean(PREF_SHORT_PROMPTS, short).apply()" errorLine2="    ~~~~~~~~~~~~">
-        <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/actor/gemini/local/OnDeviceAiSettings.kt" line="99" column="5" />
-    </issue>
 
-    <issue id="UseKtx" message="Use the KTX extension function `SharedPreferences.edit` instead?" errorLine1="    prefs.edit().putInt(PREF_TIMEOUT, seconds).apply()" errorLine2="    ~~~~~~~~~~~~">
-        <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/actor/gemini/local/OnDeviceAiSettings.kt" line="121" column="5" />
-    </issue>
 
     <issue id="UseKtx" message="Use the KTX extension function `Canvas.withMatrix` instead?" errorLine1="    canvas.save()" errorLine2="    ~~~~~~~~~~~~~">
         <location file="src/main/java/io/github/aaron_gh/sandfly/screenreader/contextmenu/radial/RadialMenuView.kt" line="319" column="5" />

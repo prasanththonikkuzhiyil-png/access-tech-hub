@@ -24,8 +24,7 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 
 /**
  * The New line command, which does what Enter does in a text field: types a new line in a field
- * of several lines, and performs the action of a field of one line, such as Search or Send, as the
- * handwriting keyboard does.
+ * of several lines, and performs the action of a field of one line, such as Search or Send.
  */
 object NewLine {
   /** Whether a field with [inputType], whose node reports [multiLine], gets a new line typed. */

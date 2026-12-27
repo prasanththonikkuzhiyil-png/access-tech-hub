@@ -42,15 +42,30 @@ class CacheCleanupTest {
   }
 
   @Test
-  fun deletesModelCachesAndSpeechEnginePrimeFiles() {
+  fun deletesTheOnDeviceAiModelCachesAndSpeechEnginePrimeFiles() {
     File(dir, "gemma-4-E2B-it.litertlm.xnnpack_cache").writeBytes(ByteArray(100))
+    File(dir, "gemma-4-E2B-it_mldrift_weight_cache.bin").writeBytes(ByteArray(50))
     File(dir, "tmpsynthesize123.tmp").writeBytes(ByteArray(3))
     File(dir, "tmpsynthesize456.tmp").writeBytes(ByteArray(4))
     File(dir, "update").mkdirs()
     File(dir, "sound_theme.zip").writeBytes(ByteArray(1))
 
-    assertEquals(107L, CacheCleanup.clean(dir))
+    assertEquals(157L, CacheCleanup.clean(dir))
 
     assertEquals(setOf("update", "sound_theme.zip"), dir.list()!!.toSet())
+  }
+
+  @Test
+  fun keepsFilesThatAreNotModelCachesOrPrimeFiles() {
+    File(dir, "notes.xnnpack_cache.txt").writeBytes(ByteArray(9))
+    File(dir, "tmpsynthesize").writeBytes(ByteArray(2))
+    File(dir, "mldrift").writeBytes(ByteArray(5))
+
+    assertEquals(2L, CacheCleanup.clean(dir))
+
+    assertEquals(
+      setOf("notes.xnnpack_cache.txt", "mldrift"),
+      dir.list()!!.toSet(),
+    )
   }
 }

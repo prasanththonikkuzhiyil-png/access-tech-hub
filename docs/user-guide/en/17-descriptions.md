@@ -3,7 +3,6 @@
 Access Tech Screen Reader can describe the focused image, the whole screen and the view of the rear camera, and answer questions about them. Descriptions come from one of these:
 
 - An AI service, such as Gemini, Claude or OpenAI, with your own API key. See [](#descriptions-ai-services).
-- A model that runs on the phone, with nothing sent over the network. See [](#descriptions-on-device).
 
 Text in images is recognized on the phone and needs none of these.
 
@@ -11,7 +10,7 @@ Settings for descriptions are on two screens: **Image and screen descriptions** 
 
 ### Set up image and screen descriptions {#descriptions-set-up}
 
-1. Set up an AI service or on-device AI. See [](#descriptions-set-up-service) or [](#descriptions-on-device-download).
+1. Set up an AI service. See [](#descriptions-set-up-service).
 2. Go to **Image and screen descriptions** and turn on **Detailed image descriptions**.
 3. Read the dialog about what is sent and to whom, then choose **Turn on**.
 
@@ -23,7 +22,7 @@ The first time you run **Describe screen**, Access Tech Screen Reader shows the 
 
 **Image and screen descriptions** has these settings:
 
-- **Detailed image descriptions** (off by default): **Describe image** sends the focused image to the AI service for descriptions, or to the on-device model, for a full description.
+- **Detailed image descriptions** (off by default): **Describe image** sends the focused image to the AI service for descriptions for a full description.
 - **AI service for descriptions**: the AI service and model that describe images and screens, answer questions about them and describe the camera view in Live recognition. See [](#descriptions-service-per-use).
 - **Automatic descriptions for text in images**: Access Tech Screen Reader reads the text in an image when focus moves to it. Choose **All images**, **Unlabeled images only** (the default) or **Don't describe images**. Text is recognized on the phone.
 - **Text recognition models**: downloads and deletes the text recognition models for languages written in Cyrillic, Arabic, Hebrew, Greek, Thai and other scripts. See [](#descriptions-text-models). Not on watches.
@@ -74,12 +73,12 @@ To have the description read aloud without the window, run **Speak screen descri
 
 When an AI service that reads images has a key, it reads the screenshot first: Sarvam, then Gemini, then any other AI service with a key. Malayalam is sent as Malayalam, and everything else as English. When none of them can, the text is recognized on the phone.
 
-The AI service for descriptions, or the on-device model, transcribes the screenshot instead:
+The AI service for descriptions transcribes the screenshot instead:
 
 - when no text is recognized on the phone
 - first, when the speech language, the language of Access Tech Screen Reader or the phone language is written in a script that isn't recognized on the phone: a script with a model that isn't downloaded, such as Arabic before its model is downloaded, or a script without a model
 
-Access Tech Screen Reader plays progress sounds until the text is read. The screenshot is sent only after you have agreed to send images, for **Read text in image**, or screenshots, for **Read text on screen**: turn on **Detailed image descriptions**, or choose **Turn on** in the **Screen description** dialog. See [](#descriptions-set-up). With on-device AI, nothing is sent. When there is no text, or none of these can transcribe it, Access Tech Screen Reader says "No text found".
+Access Tech Screen Reader plays progress sounds until the text is read. The screenshot is sent only after you have agreed to send images, for **Read text in image**, or screenshots, for **Read text on screen**: turn on **Detailed image descriptions**, or choose **Turn on** in the **Screen description** dialog. See [](#descriptions-set-up). When there is no text, or none of these can transcribe it, Access Tech Screen Reader says "No text found".
 
 Both commands need Android 11 or later. Screenshots of secure windows, such as some banking apps, can't be taken.
 
@@ -95,7 +94,7 @@ The text is read as for **Read text on screen**. Both commands need Android 11 o
 
 ### Ask questions about an image or the screen {#descriptions-questions}
 
-Questions go to the same AI service or on-device model as the description.
+Questions go to the same AI service as the description.
 
 In the **Image description** or **Screen description** window:
 
@@ -172,9 +171,7 @@ The screen has these items:
 
 - **AI service**: the service in use. It lists only the services that are set up, and **None**.
 - A settings item for each service: **Gemini settings**, **Claude settings**, **OpenAI (ChatGPT) settings**, **Mistral settings**, **Groq settings**, **OpenRouter settings**, **Ollama Cloud settings**, **Qwen settings**, **Zhipu GLM settings**, **DeepSeek settings**, **Kimi settings**, **SiliconFlow settings** and **Other service settings**. The item of the service in use says **In use**; the item of a service that isn't set up says **Not set up**.
-- **Language of AI answers**: the language of descriptions, answers to questions, Live recognition results, replies to voice commands. **Device language** (the default); **Language of the question or text**, the language of the question, or for a description without a question, of the text on the screen or in the image, and the device language when there is no text; or a language from the list. An on-device model that doesn't support the language answers in English, translated on the phone. Translation uses its own target language; see [](#translation).
-- **On-device AI**: see [](#descriptions-on-device).
-- **Keep recognition models loaded** and **Model download server**: see [](#descriptions-model-settings).
+- **Language of AI answers**: the language of descriptions, answers to questions, Live recognition results, replies to voice commands. **Device language** (the default); **Language of the question or text**, the language of the question, or for a description without a question, of the text on the screen or in the image, and the device language when there is no text; or a language from the list. Translation uses its own target language; see [](#translation).
 
 #### Set up a service {#descriptions-set-up-service}
 
@@ -206,7 +203,7 @@ Descriptions and translation can each use a service other than the one in **AI s
 2. Choose **Same as AI services** (the default), or a service that is set up.
 3. For a service, choose its model: **Model in** _service_ **settings**, a model from the list of the service, or **Enter a model name**.
 
-When the chosen service is no longer set up, the setting shows "not set up", and the service in **AI services** is used. While **Use on-device AI** is on, the on-device model is used for both. Other features, such as voice commands with AI, use the service in **AI services**. The **AI service** reading control changes only the service in **AI services**.
+When the chosen service is no longer set up, the setting shows "not set up", and the service in **AI services** is used. Other features, such as voice commands with AI, use the service in **AI services**. The **AI service** reading control changes only the service in **AI services**.
 
 #### Gemini settings {#descriptions-gemini}
 
@@ -219,58 +216,7 @@ On the free tier of the Gemini API, Google can keep what it receives and use it 
 
 #### What is sent {#descriptions-privacy}
 
-Images, screenshots and questions that you send are sent to the service in use. Before the first image goes to a service, Access Tech Screen Reader shows a dialog with the address of the service, such as api.anthropic.com; its own terms and privacy policy apply. With **Use on-device AI** on, nothing is sent.
-
-### On-device AI {#descriptions-on-device}
-
-On-device AI describes images and screens with a vision model on the phone, with no API key and nothing sent over the network after the download. It is slower than an AI service and uses more battery. It needs a phone with a 64-bit ARM processor and enough memory for the model, and isn't available on watches.
-
-While **Use on-device AI** is on, **Describe image**, **Describe screen**, questions, Live recognition and translation with the **AI service** option use the model on the phone instead of the AI service. **Detailed image descriptions** must also be on.
-
-#### Download a model {#descriptions-on-device-download}
-
-1. Go to **AI services** > **On-device AI**.
-2. Choose **Model**, then choose a model. The list shows the size of each model, the memory it needs and a short note, and marks models that are **downloaded** or **experimental**. It lists only the models that the phone has enough memory for, and the ones already downloaded.
-3. Choose **Download model**, which shows the size of the download. On mobile data, Access Tech Screen Reader asks first.
-4. When the download finishes, turn on **Use on-device AI**.
-
-**Gemma 4 E2B** is the recommended model, and the default on phones with enough memory for it. On other phones the default is the largest model that fits. Experimental models may not work well.
-
-**LFM3-VL 2B** replaces **LFM2.5-VL 1.6B** and **LFM2.5-VL 3B**, which are no longer in the list. When one of them is the chosen model, **Model** shows **LFM3-VL 2B**, and the downloaded LFM2.5-VL model describes images until **LFM3-VL 2B** is downloaded. Access Tech Screen Reader then deletes the LFM2.5-VL model. **LFM3-VL 2B** needs about 6 GB of memory. On a phone with less, a downloaded **LFM2.5-VL 1.6B** stays in use until you delete it in **Manage models**; without it, the default is the largest model that fits, such as **Qwen2-VL 2B** on a phone with 4 GB and **LLaVA-OneVision 0.5B** on a phone with 3 GB.
-
-**LFM2.5-VL 450M** (0.4 GB) stays in the list as a smaller model next to **LFM3-VL 2B**. Downloading **LFM3-VL 2B** doesn't delete it.
-
-Some models support only some languages. For example, the **SmolVLM2** models support only English, and **LFM3-VL 2B** doesn't support Dutch. When the phone language isn't supported by the model, questions and answers go to the model untranslated.
-
-While the model downloads, the item shows how far it is and the time left, and Access Tech Screen Reader announces each quarter of the download and "Model downloaded" at the end. A notification shows the progress. Tap the item to stop; the download continues where it stopped when you start it again. Access Tech Screen Reader checks the downloaded file and deletes it if it doesn't match the model.
-
-To use a file that you downloaded yourself, choose **Use a model file from storage** and pick a Gemma 4 `.litertlm` file. Access Tech Screen Reader says "Model installed" or that the file isn't a supported model.
-
-#### On-device AI settings {#descriptions-on-device-settings}
-
-- **Use on-device AI** (off by default): describe with the model on the phone. Available once a model is downloaded.
-- **Model**: the model to use.
-- **Download model**: downloads the chosen model. Shown until it is downloaded.
-- **Manage models**: lists downloaded models and unfinished downloads, with the storage they use. Choose one and **Delete** to free its storage.
-- **Use a model file from storage**: installs a model file from storage.
-- **Time limit for answers**: how long Access Tech Screen Reader waits for an answer, from 1 to 10 minutes. The default is 3 minutes. **Describe screen** takes longer than **Describe image**.
-- **Shorter screen descriptions** (off by default): **Describe screen** asks for fewer details, so the answer comes sooner.
-- **Processor**: **CPU**, **GPU** or **NPU**. Shown only on phones where the model can run on the GPU or the NPU. With **NPU**, Access Tech Screen Reader uses the model built for that NPU, and **Model** can't be changed.
-
-While the model loads and works, Access Tech Screen Reader plays a sound that repeats. You can turn these sounds off in **Sound and vibration** > **Individual sounds and vibrations**. See [](#sound).
-
-#### Memory {#descriptions-on-device-memory}
-
-The model loads on the first request and runs in its own process. Before it loads a model, Access Tech Screen Reader checks that the phone has enough free memory and, if not, says "Not enough free memory" with the name of the model. If Android stops the model for lack of memory, Access Tech Screen Reader says so. In both cases, close some apps or choose a smaller model.
-
-**Ignore on-device AI memory limits**, in **Developer settings**, lists every model, lets you choose any downloaded one and loads it without checking for free memory.
-
-### Model settings {#descriptions-model-settings}
-
-These two settings are in **AI services** and in **Keyboards and hardware keys** > **Typing** > **Dictation**, and apply to on-device AI models and to the speech recognition models of dictation:
-
-- **Keep recognition models loaded**: how long models stay in memory after use: **Unload after use** (the default), **5 minutes**, **15 minutes**, **30 minutes** or **Until Access Tech Screen Reader stops**. The on-device AI model always stays loaded for at least 2 minutes after a request. With **Until Access Tech Screen Reader stops**, the on-device AI model loads when Access Tech Screen Reader starts.
-- **Model download server**: **Hugging Face** (the default) or **hf-mirror.com**, for places where Hugging Face can't be reached.
+Images, screenshots and questions that you send are sent to the service in use. Before the first image goes to a service, Access Tech Screen Reader shows a dialog with the address of the service, such as api.anthropic.com; its own terms and privacy policy apply.
 
 ### Live recognition {#descriptions-live-recognition}
 
@@ -331,8 +277,7 @@ When **Ask** is turned on, Access Tech Screen Reader says the question, or **No 
 
 **Scenes**, **Point and Speak**, **People detection**, **Door detection** and **Ask** use the same as **Describe image**:
 
-- With **Use on-device AI** on, the model on the phone. Nothing leaves the phone.
-- Otherwise the AI service in use, such as Claude, which gets a camera image every few seconds.
+- The AI service in use, such as Claude, which gets a camera image every few seconds.
 - With Gemini as the AI service, the Gemini Live API, which gets a camera image every few seconds. Access Tech Screen Reader reads the text of the answer.
 
 Before the first camera image goes to a service, Access Tech Screen Reader shows the dialog **Send camera images to Gemini?**, or for other services **Send camera images to** and the address of the service, such as api.anthropic.com. Choose **Send images**. A rejected API key, a used-up usage limit or repeated failures turn off the modes that use AI, and Access Tech Screen Reader says so.

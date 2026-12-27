@@ -19,20 +19,23 @@ package io.github.aaron_gh.sandfly.screenreader.updatetasks
 import android.content.Context
 import android.content.SharedPreferences
 import android.util.Log
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LiteRtCaches
 import java.io.File
 
 /**
- * Deletes, once, the cache files that earlier versions left behind: LiteRT-LM caches of deleted
- * models and of processors no longer chosen, and the files that primed the speech engine. The caches
- * of the model in use go too and are made again the next time it loads.
+ * Deletes, once, the cache files that earlier versions left behind: the LiteRT-LM caches of the
+ * on-device AI model, which this version no longer has, and the files that primed the speech
+ * engine.
  */
 object CacheCleanup {
   private const val TAG = "CacheCleanup"
   private const val PREF_VERSION = "cache_cleanup_version"
-  private const val VERSION = 1
+  private const val VERSION = 2
   /** The prefix of the files that FailoverTextToSpeech primes the speech engine with. */
   private const val TTS_PRIME_PREFIX = "tmpsynthesize"
+  /** The end of the weights LiteRT prepared for the CPU, one file per model. */
+  private const val XNNPACK_CACHE_SUFFIX = ".xnnpack_cache"
+  /** Part of the name of the weights LiteRT prepared for the GPU, and of its compiled programs. */
+  private const val MLDRIFT_MARKER = "_mldrift_"
 
   fun run(context: Context, prefs: SharedPreferences) {
     if (prefs.getInt(PREF_VERSION, 0) >= VERSION) return
@@ -54,13 +57,23 @@ object CacheCleanup {
 
   /** Deletes the leftover files in [cacheDir]. Returns the bytes freed. */
   fun clean(cacheDir: File): Long {
-    var freed = LiteRtCaches.deleteAll(cacheDir)
+    var freed = 0L
     cacheDir.listFiles()?.forEach { file ->
-      if (file.isFile && file.name.startsWith(TTS_PRIME_PREFIX)) {
+      if (file.isFile && (file.name.startsWith(TTS_PRIME_PREFIX) || isOldModelCache(file.name))) {
         val bytes = file.length()
         if (file.delete()) freed += bytes
       }
     }
     return freed
   }
+
+  /**
+   * Whether [name] is a cache file of the on-device AI model that an older version left in the cache
+   * folder: the model's weights prepared for the CPU or the GPU, each nearly as large as the model
+   * itself, which LiteRT never deletes. On-device AI is gone, so these are only ever left over from
+   * an older version. Nothing else writes a file whose name ends in [XNNPACK_CACHE_SUFFIX] or
+   * contains [MLDRIFT_MARKER], and only files are matched, so nothing else in the folder is touched.
+   */
+  private fun isOldModelCache(name: String): Boolean =
+    name.endsWith(XNNPACK_CACHE_SUFFIX) || name.contains(MLDRIFT_MARKER)
 }

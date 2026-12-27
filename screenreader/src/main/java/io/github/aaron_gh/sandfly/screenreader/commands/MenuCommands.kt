@@ -255,12 +255,6 @@ object MenuCommands {
       R.id.keyboard_echo_braille_display_menu,
     )
     menuOnly(
-      R.string.pref_show_context_menu_keyboard_echo_handwriting_keyboard_setting_key,
-      R.bool.pref_show_context_menu_keyboard_echo_default,
-      R.string.shortcut_value_keyboard_echo_handwriting,
-      R.id.keyboard_echo_handwriting_keyboard_menu,
-    )
-    menuOnly(
       R.string.pref_show_context_menu_verbosity_setting_key,
       R.bool.pref_show_context_menu_verbosity_default,
       R.string.shortcut_value_verbosity_settings,
