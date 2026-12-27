@@ -7080,6 +7080,8 @@
   <string name="dictation_rambler_needs_key">Rambler, needs a Gemini API key</string>
   <!-- Dictation setting: the AI service that corrects dictated text. [CHAR_LIMIT=NONE] -->
   <string name="title_pref_dictation_ai_service">AI service for dictation</string>
+  <string name="title_pref_remember_ai_answers">Remember AI answers</string>
+  <string name="summary_pref_remember_ai_answers">Looking at the same screen or image again speaks the answer already given, without sending it again. Turn this off to send every look.</string>
   <!-- AI service for dictation choice: the AI service chosen in the AI services settings. "AI services" is a setting name. [CHAR_LIMIT=NONE] -->
   <string name="dictation_ai_same">Same as AI services</string>
   <!-- Image and screen descriptions setting: the AI service and model that describe images and screens and answer questions about them. [CHAR_LIMIT=NONE] -->

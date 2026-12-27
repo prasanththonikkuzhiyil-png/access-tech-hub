@@ -30,6 +30,12 @@ import com.google.protobuf.ByteString
 class ScreenTree private constructor(private val nodes: List<AccessibilityNodeInfoCompat>) :
   AccessibilityTree {
 
+  /**
+   * The package of the app whose screen this is, when it is known: the package of its nodes. It is
+   * part of what tells one screen from another, since two apps can show the same list of items.
+   */
+  val packageName: String? by lazy { nodes.firstNotNullOfOrNull { it.packageName?.toString() } }
+
   /** One line per node that has content or can be acted on, for the Gemini prompt. */
   val description: String by lazy {
     nodes

@@ -19,6 +19,7 @@ package io.github.aaron_gh.sandfly.screenreader.updatetasks
 import android.content.Context
 import android.content.SharedPreferences
 import android.util.Log
+import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiAnswerCache
 import java.io.File
 
 /**
@@ -58,6 +59,14 @@ object CacheCleanup {
   /** Deletes the leftover files in [cacheDir]. Returns the bytes freed. */
   fun clean(cacheDir: File): Long {
     var freed = 0L
+    // Remembered AI answers belong to the service and language they were given with, and are made
+    // again when they are needed.
+    File(cacheDir, AiAnswerCache.DIR).let { dir ->
+      if (dir.isDirectory) {
+        freed += dir.walkBottomUp().filter { it.isFile }.sumOf { it.length() }
+        dir.deleteRecursively()
+      }
+    }
     cacheDir.listFiles()?.forEach { file ->
       if (file.isFile && (file.name.startsWith(TTS_PRIME_PREFIX) || isOldModelCache(file.name))) {
         val bytes = file.length()

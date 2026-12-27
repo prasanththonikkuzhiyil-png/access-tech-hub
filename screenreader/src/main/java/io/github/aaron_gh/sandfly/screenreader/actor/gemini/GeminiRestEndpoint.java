@@ -38,7 +38,6 @@ import io.github.aaron_gh.sandfly.screenreader.actor.gemini.screenqa.OverviewRes
 import io.github.aaron_gh.sandfly.utils.NetworkUtils;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils;
-import org.checkerframework.checker.nullness.qual.Nullable;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
@@ -82,6 +81,7 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
     prefixPrompt = GeminiConfiguration.getPrefixPrompt(context);
     screenOverviewRequester =
         new ScreenOverviewRequester(
+            context,
             (postData, callback) -> {
               requestPerformer.performRequest(urls(), apiKey(), postData, callback);
               return kotlin.Unit.INSTANCE;
@@ -154,6 +154,17 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
       return false;
     }
 
+    // The same image with the same question and the same service was answered before: the answer is
+    // remembered, so nothing is sent, nothing plays, and no network is needed.
+    String cacheKey =
+        AiAnswerCache.INSTANCE.imageKey(context, action.name(), text, history, imageByteArray);
+    String remembered = AiAnswerCache.INSTANCE.get(context, cacheKey);
+    if (remembered != null) {
+      LogUtils.v(TAG, "Answering from the remembered answer");
+      geminiResponseListener.onResponse(FinishReason.STOP, remembered);
+      return false;
+    }
+
     if (!checkGeminiAvailability(text, imageByteArray, geminiResponseListener)) {
       return false;
     }
@@ -167,12 +178,18 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
     }
 
     return sendCommonRequest(
-        QnaPrompt.build(context, action, text, history), encodedImage, geminiResponseListener);
+        QnaPrompt.build(context, action, text, history),
+        encodedImage,
+        geminiResponseListener,
+        cacheKey);
   }
 
-  /** Sends {@code text} with the image. */
+  /** Sends {@code text} with the image, and remembers the answer under {@code cacheKey}. */
   private boolean sendCommonRequest(
-      String text, String encodedImage, GeminiResponseListener geminiResponseListener) {
+      String text,
+      String encodedImage,
+      GeminiResponseListener geminiResponseListener,
+      String cacheKey) {
     try {
       // Set safety settings
       JSONArray safetySettings =
@@ -195,6 +212,9 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
               if (response.finishReason() != null
                   && response.finishReason().equals(FINISH_REASON_STOP)) { // Positive acknowledge
                 LogUtils.v(TAG, "Gemini succeeds");
+                if (!TextUtils.isEmpty(response.text())) {
+                  AiAnswerCache.INSTANCE.put(context, cacheKey, response.text());
+                }
                 geminiResponseListener.onResponse(FinishReason.STOP, response.text());
               } else { // Redefine the hint of these kinds when the use cases are understood.
                 geminiResponseListener.onResponse(FinishReason.ERROR_BLOCKED, /* response= */ null);
@@ -291,6 +311,29 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
         command instanceof GeminiCommand.ScreenOverview overview
             ? overview.getListener()
             : ((GeminiCommand.ScreenQuery) command).getListener();
+    // A remembered answer for the same screen, or the same question about it, is spoken as it was
+    // given, without a request and without the progress tones.
+    String key = null;
+    if (command instanceof GeminiCommand.ScreenOverview overview) {
+      key = AiAnswerCache.INSTANCE.overviewKey(context, overview.getFocusedNode());
+    } else if (command instanceof GeminiCommand.ScreenQuery query) {
+      key =
+          AiAnswerCache.INSTANCE.questionKey(
+              context, query.getA11yTree(), query.getQuery(), query.getChatHistory());
+    }
+    if (key != null) {
+      String remembered = AiAnswerCache.INSTANCE.get(context, key);
+      if (remembered != null) {
+        OverviewResponse parsed =
+            ScreenOverviewRequester.Companion.parseAnswer(command, remembered);
+        if (parsed != null) {
+          LogUtils.v(TAG, "Answering from the remembered answer");
+          listener.onResponse(FinishReason.STOP, parsed);
+          return false;
+        }
+        AiAnswerCache.INSTANCE.forget(context, key);
+      }
+    }
     if (!isSupported()) {
       listener.onError(ErrorReason.UNSUPPORTED);
       return false;

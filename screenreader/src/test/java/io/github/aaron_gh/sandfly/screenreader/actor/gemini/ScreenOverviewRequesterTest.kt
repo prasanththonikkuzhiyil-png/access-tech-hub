@@ -31,6 +31,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
@@ -52,6 +53,7 @@ class ScreenOverviewRequesterTest {
     var result: OverviewResponse? = null
     val requester =
       ScreenOverviewRequester(
+        context = RuntimeEnvironment.getApplication(),
         performRequest = { postData, callback ->
           request = postData
           callback.onResponse(

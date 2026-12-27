@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI services: the service in use, each service's settings, and the on-device model. Each
-     service's settings row is added in code (AiProviderPreferences), after the AI service row. -->
+<!-- AI services: the service in use, each service's settings, and what is remembered of the
+     answers. Each service's settings row is added in code (AiProviderPreferences), after the AI
+     service row. -->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:key="pref_ai_services">
 
@@ -15,4 +16,10 @@
       android:persistent="false"
       android:summary="@string/summary_pref_ai_answer_language"
       android:title="@string/title_pref_ai_answer_language" />
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="true"
+      android:key="pref_remember_ai_answers"
+      android:order="100"
+      android:summary="@string/summary_pref_remember_ai_answers"
+      android:title="@string/title_pref_remember_ai_answers" />
 </PreferenceScreen>
