@@ -120,7 +120,14 @@ object AiService {
     val choice = response.getJSONArray("choices").getJSONObject(0)
     val message = choice.optJSONObject("message")
     val raw = message?.let { textOf(it.opt("content")) }.orEmpty()
-    val text = if (wantsJson) LocalGemmaRunner.extractJson(raw) else raw.trim()
+    val text =
+      if (wantsJson) {
+        val start = raw.indexOf('{')
+        val end = raw.lastIndexOf('}')
+        if (start in 0 until end) raw.substring(start, end + 1) else raw.trim()
+      } else {
+        raw.trim()
+      }
     val finish = choice.optString("finish_reason", FINISH_STOP)
     val builder = DataFieldUtils.GeminiResponse.builder()
     if (text.isNotEmpty()) builder.setText(text)

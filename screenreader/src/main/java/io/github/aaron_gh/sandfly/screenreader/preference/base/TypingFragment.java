@@ -186,7 +186,7 @@ public class TypingFragment extends SandFlyLatencyReductionPreferenceFragment {
     }
     Preference category = findPreference("pref_typing_category_spelling");
     if (category != null) {
-      // Proofreading, handwriting and the SandFly keyboard's spelling need the phone build.
+      // Proofreading and the SandFly keyboard's spelling need the phone build.
       category.setVisible(!FormFactorUtils.isAndroidWear() && !FormFactorUtils.isAndroidTv());
     }
     SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(context);

@@ -92,7 +92,7 @@ object PlaceMarkerCommands {
 
   /**
    * Returns whether [value] is one of these commands and opens no window, so that it can run over
-   * the braille keyboard and handwriting. [Manage] opens the list of markers.
+   * the braille keyboard. [Manage] opens the list of markers.
    */
   @JvmStatic
   fun opensNoWindow(value: String?): Boolean = parse(value).let { it != null && it != Manage }

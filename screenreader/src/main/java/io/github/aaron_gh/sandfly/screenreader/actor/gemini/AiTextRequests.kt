@@ -19,27 +19,22 @@ package io.github.aaron_gh.sandfly.screenreader.actor.gemini
 import android.content.Context
 import android.content.SharedPreferences
 import io.github.aaron_gh.sandfly.screenreader.BuildConfig
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
-import java.util.function.Consumer
 import org.json.JSONArray
 import org.json.JSONObject
 
 /**
  * Asks a text prompt of the on-device model, or of the AI service for [use], or Gemini. Main thread
  * only.
- *
- * @param announce speaks why the on-device model could not answer, such as low memory
  */
 class AiTextRequests(
   context: Context,
   retryWhenBusy: Boolean = true,
   private val use: AiUse = AiUse.GENERAL,
-  announce: Consumer<String>,
 ) {
   private val appContext = context.applicationContext
   private val prefs = SharedPreferencesUtils.getSharedPreferences(appContext)
-  private val performer = LocalGemmaRequestPerformer(appContext, announce, retryWhenBusy, use)
+  private val performer = AiRequestPerformer(appContext, retryWhenBusy, use)
 
   /**
    * Asks [prompt], for a JSON answer when [json]. [done] gets the answer or the failure, which is
@@ -99,17 +94,12 @@ class AiTextRequests(
   companion object {
     private const val GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/"
 
-    /**
-     * Whether a request for [use] can be answered: the on-device model, another AI service or
-     * Gemini is set up.
-     */
+    /** Whether a request for [use] can be answered: another AI service or Gemini is set up. */
     @JvmStatic
     @JvmOverloads
     fun isSetUp(context: Context, use: AiUse = AiUse.GENERAL): Boolean {
       val prefs = SharedPreferencesUtils.getSharedPreferences(context)
-      return LocalModelManager.get(context).answersRequests() ||
-        AiService.isSetUp(prefs, use) ||
-        geminiKey(prefs, use).isNotEmpty()
+      return AiService.isSetUp(prefs, use) || geminiKey(prefs, use).isNotEmpty()
     }
 
     // Gemini is asked only while it is the service for [use], as for Describe image.

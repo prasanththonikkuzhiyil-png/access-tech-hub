@@ -39,7 +39,6 @@ import io.github.aaron_gh.sandfly.screenreader.Feedback;
 import io.github.aaron_gh.sandfly.screenreader.R;
 import io.github.aaron_gh.sandfly.screenreader.actor.ImageCaptioner;
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiFunctionUtils.DescribeImageDecision.Decision;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager;
 import io.github.aaron_gh.sandfly.screenreader.dialog.BaseDialog;
 import io.github.aaron_gh.sandfly.utils.Filter;
 import io.github.aaron_gh.sandfly.utils.NetworkUtils;
@@ -715,7 +714,6 @@ public class GeminiFunctionUtils {
       Context context, BaseDialog dialog, boolean isDimming, @StringRes int messageRes) {
     SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(context);
     if (isGeminiApiConsentMessage(messageRes)
-        && !LocalModelManager.Companion.get(context).answersRequests()
         && AiService.isSetUp(prefs, AiUse.DESCRIPTIONS)) {
       return context.getString(
           R.string.dialog_message_ai_service_consent,

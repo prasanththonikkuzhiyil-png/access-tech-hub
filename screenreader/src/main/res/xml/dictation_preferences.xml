@@ -39,21 +39,6 @@
       android:key="pref_dictation_speak_text"
       android:order="3"
       android:title="@string/title_pref_dictation_speak_text" />
-  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteListPreference
-      android:defaultValue="0"
-      android:entries="@array/pref_keep_models_loaded_entries"
-      android:entryValues="@array/pref_keep_models_loaded_values"
-      android:key="pref_keep_models_loaded_minutes"
-      android:summary="%s"
-      android:title="@string/title_pref_keep_models_loaded" />
-  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteListPreference
-      android:defaultValue="huggingface"
-      android:entries="@array/pref_model_download_server_entries"
-      android:entryValues="@array/pref_model_download_server_values"
-      android:key="@string/pref_model_download_server_key"
-      android:order="4"
-      android:summary="%s"
-      android:title="@string/title_pref_model_download_server" />
   <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
       android:key="pref_dictation_ai"
       android:order="5"

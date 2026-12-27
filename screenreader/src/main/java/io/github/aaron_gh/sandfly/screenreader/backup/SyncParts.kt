@@ -30,7 +30,6 @@ import io.github.aaron_gh.sandfly.screenreader.gesture.AppGestures
 import io.github.aaron_gh.sandfly.screenreader.gesture.GestureProfiles
 import io.github.aaron_gh.sandfly.screenreader.labeling.LabelBackup
 import io.github.aaron_gh.sandfly.screenreader.selector.ReadingControlLists
-import io.github.aaron_gh.sandfly.screenreader.selector.ReadingControlLetters
 import io.github.aaron_gh.sandfly.screenreader.preference.ItemOrder
 import io.github.aaron_gh.sandfly.screenreader.gesture.DefaultGestureProfiles
 import io.github.aaron_gh.sandfly.screenreader.gesture.EdgeMenus
@@ -146,8 +145,6 @@ object SyncParts {
       "status_location_permission_requested",
       "pref_voice_commands_call_permission_asked",
       "pref_brailleime_auto_launch_tutorial",
-      "pref_on_device_ai_model",
-      "pref_on_device_ai_processor",
       "pref_external_displays_allowed",
       "pref_external_displays_denied",
       "pref_external_displays_signers",
@@ -167,13 +164,12 @@ object SyncParts {
       // Gestures in apps and Keyboard shortcuts in apps.
       Part.APP_GESTURES to { key -> key == AppGestures.KEY },
       Part.MACROS to { key -> key == Macros.KEY || key == Macros.FOLDERS_KEY },
-      // Which reading controls are on and their settings, their order, letters and custom ones.
+      // Which reading controls are on and their settings, their order and custom ones.
       Part.READING_CONTROLS to { key ->
         key.startsWith("pref_selector_") ||
           key == ItemOrder.READING_CONTROLS_KEY ||
           key == ItemOrder.READING_CONTROLS_WEB_KEY ||
-          key == CommandMenus.CONTROLS_KEY ||
-          key.startsWith(ReadingControlLetters.PREF_PREFIX)
+          key == CommandMenus.CONTROLS_KEY
       },
       Part.READING_CONTROL_LISTS to { key -> key == ReadingControlLists.KEY },
       // The SandFly menu's items and order, and custom menus.

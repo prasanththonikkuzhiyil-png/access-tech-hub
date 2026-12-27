@@ -231,7 +231,7 @@ On means the control is in the web list, and a swipe up or down reaches it on a 
 - **Heading levels**: **Heading 1** to **Heading 6**.
 - **Tables**: **Rows and columns**, **Row** and **Column**.
 - **Speech**: **Speech rate**, **Speak punctuation and symbols**, **Emoji**, **Speak text formatting**, **Spoken language**, **Speech engine**, **Speech volume**, **Audio output device**, **Voice profile**, **Automatic translation** and **Speak only focus moved by the user**.
-- **Keyboard echo**: the echo of the on-screen keyboard, physical keyboard, braille keyboard, braille display and handwriting keyboard.
+- **Keyboard echo**: the echo of the on-screen keyboard, physical keyboard, braille keyboard and braille display.
 - **Voice effects**: **Voice effects**, and one control for each equalizer band from 64 Hz to 16 kHz. See [](#voice-effects).
 - **Image and screen descriptions**: **Live recognition**, **AI actions** and **AI service**. See [](#commands-ai-actions) and [](#descriptions-choose-service).
 - **Sound and vibration**: **Audio ducking**, **Accessibility volume**, **Media volume**, **Call volume**, **Ring volume**, **Notification volume**, **Alarm volume** and **Sound mode**.
@@ -254,15 +254,8 @@ Some controls have options, which follow the control in **Current** and are hidd
 
 - **Change reading control automatically**: off by default. With it on, when focus moves to an item with a reading control of its own, such as **Actions** for an item with actions, Access Tech Screen Reader selects that control, and returns to the one before when focus leaves the item. With it off, the reading control changes only when you change it.
 - **Remember reading control in each app**: when focus moves to another app, Access Tech Screen Reader selects the reading control last selected in that app. A reading control selected automatically, such as **Actions**, counts as the one it replaced. Off by default.
-- **Handwriting letters**: the letter of each reading control. See [](#commands-handwriting-letters).
 - **Custom reading controls**: see [](#commands-custom-reading-controls).
 - **Reading control lists**: see [](#commands-reading-control-lists).
-
-#### Handwriting letters {#commands-handwriting-letters}
-
-The **Write the letter of a reading control** command opens a surface on the whole screen. Write a letter on it with one finger, and Access Tech Screen Reader selects the next reading control that has that letter, or else the next one whose name starts with it. A tap closes the surface. Handwriting recognition uses a model that Access Tech Screen Reader downloads the first time, after you confirm.
-
-**Reading controls** > **Handwriting letters** lists the reading controls with their letters. Choose a control to give it a letter from A to Z, or **None**. Several controls can share a letter; writing it again moves to the next one. Default letters include H for **Headings**, K for **Links**, L for **Lines**, A for **Landmarks**, W for **Words**, C for **Characters**, P for **Paragraphs**, O for **Controls**, B for **Buttons**, E for **Edit fields**, T for **Tables** and S for **Speech rate**.
 
 #### Custom reading controls {#commands-custom-reading-controls}
 

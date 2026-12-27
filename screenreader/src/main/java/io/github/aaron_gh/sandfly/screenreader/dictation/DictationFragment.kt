@@ -27,7 +27,6 @@ import androidx.preference.EditTextPreference
 import androidx.preference.Preference
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiProvider
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager
 import io.github.aaron_gh.sandfly.screenreader.dictation.DictationSettings.Recognition
 import io.github.aaron_gh.sandfly.screenreader.preference.base.SandFlyBaseFragment
 import io.github.aaron_gh.sandfly.screenreader.translation.TranslationLanguages
@@ -175,20 +174,18 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
       .show()
   }
 
-  /** [DictationSettings.AI_SAME], the services that are set up, and on-device AI when installed. */
-  private fun aiServiceChoices(context: Context): List<String> =
+  /** [DictationSettings.AI_SAME] and the services that are set up. */
+  private fun aiServiceChoices(): List<String> =
     buildList {
       add(DictationSettings.AI_SAME)
       AiProvider.entries
         .filter { it != AiProvider.NONE && it.isReady(prefs) }
         .forEach { add(it.id) }
-      if (LocalModelManager.get(context).isReady()) add(DictationSettings.AI_DEVICE)
     }
 
   private fun aiServiceLabel(service: String): String =
     when (service) {
       DictationSettings.AI_SAME -> getString(R.string.dictation_ai_same)
-      DictationSettings.AI_DEVICE -> getString(R.string.title_pref_on_device_ai)
       else -> AiProvider.of(service)?.let { getString(it.label) } ?: service
     }
 
@@ -203,7 +200,7 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
 
   private fun chooseAiService() {
     val context = requireContext()
-    val choices = aiServiceChoices(context)
+    val choices = aiServiceChoices()
     AlertDialog.Builder(context)
       .setTitle(R.string.title_pref_dictation_ai_service)
       .setSingleChoiceItems(

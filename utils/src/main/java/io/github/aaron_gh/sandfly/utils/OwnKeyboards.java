@@ -17,8 +17,8 @@
 package io.github.aaron_gh.sandfly.utils;
 
 /**
- * SandFly's own keyboards, the braille keyboard and handwriting, which take the screen for
- * themselves when they open. While {@link #held} is set, as while the SandFly Pro agent acts, they
+ * SandFly's own keyboard, the braille keyboard, which takes the screen for itself when it
+ * opens. While {@link #held} is set, as while the SandFly Pro agent acts, they
  * stay closed when a field gets focus; the keyboard in use doesn't change.
  */
 public final class OwnKeyboards {

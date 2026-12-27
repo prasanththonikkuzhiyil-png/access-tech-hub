@@ -23,7 +23,6 @@ import static io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor.A
 
 import android.content.Context;
 import android.content.SharedPreferences;
-import android.content.pm.PackageManager;
 import android.graphics.Bitmap;
 import android.text.TextUtils;
 import android.util.Base64;
@@ -35,10 +34,6 @@ import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor.GeminiEn
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor.GeminiResponseListener;
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiCommand.CommonRequest;
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiRestRequestPerformer.GeminiRestResponseCallback;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModel;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.LocalModelManager;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.ModelTranslation;
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.local.OnDeviceAiSettings;
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.screenqa.OverviewResponse;
 import io.github.aaron_gh.sandfly.utils.NetworkUtils;
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils;
@@ -68,7 +63,6 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
   private final ScreenOverviewRequester screenOverviewRequester;
   // Counts image requests and cancels, so that a translation that ends after its request was
   // replaced or cancelled is dropped. Main thread only.
-  private int commonRequestGeneration;
 
   /**
    * @param builtInApiKey the key built into the app, used only while the user has not entered one
@@ -88,44 +82,13 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
     prefixPrompt = GeminiConfiguration.getPrefixPrompt(context);
     screenOverviewRequester =
         new ScreenOverviewRequester(
-            () -> {
-              SharedPreferences settings = SharedPreferencesUtils.getSharedPreferences(context);
-              LocalModelManager localModels = LocalModelManager.Companion.get(context);
-              if (!localModels.answersRequests()) {
-                return PromptStyle.CLOUD;
-              }
-              LocalModel model = localModels.activeModel();
-              if (model != null && !model.getWritesJson()) {
-                return PromptStyle.ON_DEVICE_PLAIN;
-              }
-              return OnDeviceAiSettings.INSTANCE.shortPrompts(settings)
-                  ? PromptStyle.ON_DEVICE_SHORT
-                  : PromptStyle.ON_DEVICE;
-            },
             (postData, callback) -> {
               requestPerformer.performRequest(urls(), apiKey(), postData, callback);
               return kotlin.Unit.INSTANCE;
             },
             failure -> failure.userMessage(context),
-            packageName -> appName(context, packageName),
-            done -> {
-              ModelTranslation.prepare(context, done);
-              return kotlin.Unit.INSTANCE;
-            },
             subject -> AiAnswerLanguage.phrase(context, subject));
     prefs = SharedPreferencesUtils.getSharedPreferences(context);
-  }
-
-  /** The name of the app with {@code packageName}, or null when it isn't installed. */
-  private static @Nullable String appName(Context context, CharSequence packageName) {
-    PackageManager packageManager = context.getPackageManager();
-    try {
-      return packageManager
-          .getApplicationLabel(packageManager.getApplicationInfo(packageName.toString(), 0))
-          .toString();
-    } catch (PackageManager.NameNotFoundException e) {
-      return null;
-    }
   }
 
   /**
@@ -203,52 +166,13 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
       return false;
     }
 
-    // Without translation, the request is sent before prepare returns.
-    int generation = ++commonRequestGeneration;
-    boolean[] sent = {true};
-    ModelTranslation.prepare(
-        context,
-        bridge -> {
-          if (bridge == null) {
-            sent[0] =
-                sendCommonRequest(
-                    QnaPrompt.build(context, action, text, history),
-                    encodedImage,
-                    geminiResponseListener,
-                    null);
-          } else {
-            QnaPrompt.buildInEnglish(
-                context,
-                action,
-                text,
-                history,
-                bridge,
-                english -> {
-                  if (generation == commonRequestGeneration) {
-                    sendCommonRequest(english, encodedImage, geminiResponseListener, bridge);
-                  } else {
-                    LogUtils.d(TAG, "Request replaced or cancelled while it was translated");
-                    geminiResponseListener.onError(ErrorReason.JOB_CANCELLED);
-                  }
-                  return kotlin.Unit.INSTANCE;
-                });
-          }
-          return kotlin.Unit.INSTANCE;
-        });
-    return sent[0];
+    return sendCommonRequest(
+        QnaPrompt.build(context, action, text, history), encodedImage, geminiResponseListener);
   }
 
-  /**
-   * Sends {@code text} with the image. With {@code bridge}, the text is in English for an on-device
-   * model without the device language, and the answer is translated back before the listener gets
-   * it.
-   */
+  /** Sends {@code text} with the image. */
   private boolean sendCommonRequest(
-      String text,
-      String encodedImage,
-      GeminiResponseListener geminiResponseListener,
-      ModelTranslation.@Nullable Bridge bridge) {
-    int generation = commonRequestGeneration;
+      String text, String encodedImage, GeminiResponseListener geminiResponseListener) {
     try {
       // Set safety settings
       JSONArray safetySettings =
@@ -271,21 +195,7 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
               if (response.finishReason() != null
                   && response.finishReason().equals(FINISH_REASON_STOP)) { // Positive acknowledge
                 LogUtils.v(TAG, "Gemini succeeds");
-                if (bridge == null || TextUtils.isEmpty(response.text())) {
-                  geminiResponseListener.onResponse(FinishReason.STOP, response.text());
-                  return;
-                }
-                bridge.fromEnglish(
-                    response.text(),
-                    translated -> {
-                      if (generation == commonRequestGeneration) {
-                        geminiResponseListener.onResponse(FinishReason.STOP, translated);
-                      } else {
-                        LogUtils.d(TAG, "Answer replaced or cancelled while it was translated");
-                        geminiResponseListener.onError(ErrorReason.JOB_CANCELLED);
-                      }
-                      return kotlin.Unit.INSTANCE;
-                    });
+                geminiResponseListener.onResponse(FinishReason.STOP, response.text());
               } else { // Redefine the hint of these kinds when the use cases are understood.
                 geminiResponseListener.onResponse(FinishReason.ERROR_BLOCKED, /* response= */ null);
                 LogUtils.e(
@@ -323,8 +233,7 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
       listener.onError(ErrorReason.UNSUPPORTED);
       return false;
     }
-    if (!LocalModelManager.Companion.get(context).answersRequests()
-        && !NetworkUtils.isNetworkConnected(context)) {
+    if (!NetworkUtils.isNetworkConnected(context)) {
       listener.onError(ErrorReason.NETWORK_ERROR);
       return false;
     }
@@ -386,9 +295,7 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
       listener.onError(ErrorReason.UNSUPPORTED);
       return false;
     }
-    // The on-device model answers without a network, as for text requests.
-    if (!LocalModelManager.Companion.get(context).answersRequests()
-        && !NetworkUtils.isNetworkConnected(context)) {
+    if (!NetworkUtils.isNetworkConnected(context)) {
       listener.onError(ErrorReason.NETWORK_ERROR);
       return false;
     }
@@ -413,15 +320,11 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
 
   @Override
   public void cancelCommand() {
-    commonRequestGeneration++;
-    screenOverviewRequester.cancel();
     requestPerformer.cancelExistingRequestIfNeeded();
   }
 
   @Override
   public void cancelOnTimeout() {
-    commonRequestGeneration++;
-    screenOverviewRequester.cancel();
     requestPerformer.cancelOnTimeout();
   }
 
@@ -438,8 +341,7 @@ public class GeminiRestEndpoint implements GeminiEndpoint {
       return false;
     }
 
-    if (!LocalModelManager.Companion.get(context).answersRequests()
-        && !NetworkUtils.isNetworkConnected(context)) {
+    if (!NetworkUtils.isNetworkConnected(context)) {
       LogUtils.d(TAG, "Internet is not connected");
       geminiResponseListener.onError(ErrorReason.NETWORK_ERROR);
       return false;

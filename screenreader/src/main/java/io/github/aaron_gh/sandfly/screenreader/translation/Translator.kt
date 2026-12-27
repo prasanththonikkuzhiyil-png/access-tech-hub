@@ -344,7 +344,7 @@ class Translator(context: Context) {
     private var ai: AiTextRequests? = null
 
     fun ai(context: Context): AiTextRequests =
-      ai ?: AiTextRequests(context, use = AiUse.TRANSLATION) { speak(it) }.also { ai = it }
+      ai ?: AiTextRequests(context, use = AiUse.TRANSLATION).also { ai = it }
 
     /** An AI translation of [owner]'s, waiting for the AI service or being answered. */
     private class Ask(
