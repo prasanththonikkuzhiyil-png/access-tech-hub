@@ -41,7 +41,7 @@ Each item links to the chapter of the user guide that describes it.
 - **Braille.** An on-screen braille keyboard with dots that follow how you hold the device, braille commands and an app launcher, and braille displays over Bluetooth, USB and HID, or from another app. See [Braille](docs/user-guide/en/10-braille.md).
 - **Physical keyboards.** Access Tech Screen Reader, VoiceOver, NVDA, JAWS and Orca keymaps, custom keymaps, browse mode with fast search, object navigation and a review cursor, keyboard practice, keymaps for keyboard phones, and the Access Tech Screen Reader keyboard input method with auto-correct and word suggestions. See [Physical keyboards](docs/user-guide/en/11-keyboards.md).
 - **Notifications.** Rules for which notifications are read and how, by app, kind, time and words; repeats; schedules; and the Access Tech Screen Reader notification list. See [Notifications](docs/user-guide/en/14-notifications.md).
-- **Image and screen descriptions.** Describe images, the screen and the camera view, and ask questions about them, with Access Tech Screen Reader Pro, an AI service with your own key, or a model on the phone. See [Image and screen descriptions](docs/user-guide/en/17-descriptions.md).
+- **Image and screen descriptions.** Describe images, the screen and the camera view, and ask questions about them, with Access Tech Screen Reader Pro or an AI service with your own key. See [Image and screen descriptions](docs/user-guide/en/17-descriptions.md).
 - **Translation.** Translate the last phrase, or translate speech and notifications automatically. See [Translation](docs/user-guide/en/19-translation.md).
 - **Scripts.** Lua scripts and a script builder change how Access Tech Screen Reader reads and works in one app or in every app. See [Scripts and custom labels](docs/user-guide/en/20-scripts.md).
 - **Settings profiles and backups.** Sets of changed settings that apply in chosen apps, on web pages, while reading or while editing; BlackBerry mode, which works similarly to the BlackBerry 10 Screen Reader; and backups of all settings with custom labels, profiles, scripts and sound themes in one file. See [Settings profiles and backups](docs/user-guide/en/22-profiles-and-backup.md).
@@ -123,7 +123,7 @@ own API key. See [Image descriptions with your own AI service](#image-descriptio
 
 ## Image descriptions with your own AI service
 
-Without Access Tech Screen Reader Pro, **Describe image**, **Describe screen** and Live recognition can use an AI service with your own API key, or a model that runs on the phone. Without either, **Describe image** reads only the text in images.
+Without Access Tech Screen Reader Pro, **Describe image**, **Describe screen** and Live recognition can use an AI service with your own API key. Without either, **Describe image** reads only the text in images.
 
 To use an AI service:
 
@@ -132,7 +132,7 @@ To use an AI service:
 3. Choose the API key item. **Get a key** opens the website of the service, where the service offers one. Paste the key and choose **Save**.
 4. Choose the model item, then choose a model from the list for your key, or enter its name.
 
-Access Tech Screen Reader uses a service as soon as it is set up, if no other service is in use. **AI services** > **AI service** switches between the services that are set up. Images and screenshots that you describe are sent to the service. On the free tier of Gemini, Google can use this data to improve its products.
+Access Tech Screen Reader uses a service as soon as it is set up, if no other service is in use. **AI services** > **AI service** switches between the services that are set up. Images and screenshots that you describe are sent to the service, unless the same screen or image was described before with the same service: **AI services** > **Remember AI answers**, on by default, speaks the answer it already gave without sending anything. On the free tier of Gemini, Google can use this data to improve its products.
 
 ## Permissions through Shizuku, root or adb
 

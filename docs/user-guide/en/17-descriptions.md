@@ -171,6 +171,7 @@ The screen has these items:
 
 - **AI service**: the service in use. It lists only the services that are set up, and **None**.
 - A settings item for each service: **Gemini settings**, **Claude settings**, **OpenAI (ChatGPT) settings**, **Mistral settings**, **Groq settings**, **OpenRouter settings**, **Ollama Cloud settings**, **Qwen settings**, **Zhipu GLM settings**, **DeepSeek settings**, **Kimi settings**, **SiliconFlow settings** and **Other service settings**. The item of the service in use says **In use**; the item of a service that isn't set up says **Not set up**.
+- **Remember AI answers**: see [](#descriptions-remembered).
 - **Language of AI answers**: the language of descriptions, answers to questions, Live recognition results, replies to voice commands. **Device language** (the default); **Language of the question or text**, the language of the question, or for a description without a question, of the text on the screen or in the image, and the device language when there is no text; or a language from the list. Translation uses its own target language; see [](#translation).
 
 #### Set up a service {#descriptions-set-up-service}
@@ -214,9 +215,17 @@ When the chosen service is no longer set up, the setting shows "not set up", and
 
 On the free tier of the Gemini API, Google can keep what it receives and use it to improve its products.
 
+#### Remembered answers {#descriptions-remembered}
+
+**Remember AI answers**, on by default, in **AI services**, keeps the answer the service gave for a screen or an image, so that looking at the same thing again speaks that answer without sending anything. What makes two looks the same is their content: for a screen, the app, the items on it and their text, and for a question also the question and the conversation so far; for an image, the image itself, the crop, and for a question the question. The service, its model and the language of answers are part of it too, so an answer is never used for another service or another language.
+
+A remembered answer is spoken exactly as a new one, with no sound while it is looked up and nothing sent over the network. Any change in the content is a new request, spoken as before. Nothing is remembered when the service gave no answer. Answers are kept in memory while Access Tech Screen Reader runs, and in the app's cache for up to 14 days, up to 300 of them and 8 MB; they are deleted when the cache is cleaned. **Read text in image** and **Read text on screen** read the screen again each time.
+
+With **Remember AI answers** off, every look is sent to the service.
+
 #### What is sent {#descriptions-privacy}
 
-Images, screenshots and questions that you send are sent to the service in use. Before the first image goes to a service, Access Tech Screen Reader shows a dialog with the address of the service, such as api.anthropic.com; its own terms and privacy policy apply.
+Images, screenshots and questions that you send are sent to the service in use, except when the answer is already remembered; see [](#descriptions-remembered). Before the first image goes to a service, Access Tech Screen Reader shows a dialog with the address of the service, such as api.anthropic.com; its own terms and privacy policy apply.
 
 ### Live recognition {#descriptions-live-recognition}
 

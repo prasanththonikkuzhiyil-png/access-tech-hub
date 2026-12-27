@@ -16,6 +16,7 @@
 
 package io.github.aaron_gh.sandfly.screenreader.actor.gemini
 
+import android.content.Context
 import android.util.Base64
 import android.util.Log
 import io.github.aaron_gh.sandfly.gemineye.api.AccessibilityTree
@@ -23,7 +24,6 @@ import io.github.aaron_gh.sandfly.gemineye.screenoverview.json.MessageType
 import io.github.aaron_gh.sandfly.gemineye.screenoverview.json.ParseException
 import io.github.aaron_gh.sandfly.gemineye.screenoverview.json.Parser
 import io.github.aaron_gh.sandfly.gemineye.screenoverview.json.ScreenOverview
-import io.github.aaron_gh.sandfly.gemineye.screenoverview.json.ScreenQueryAnswer
 import io.github.aaron_gh.sandfly.screenreader.BuildConfig
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.DataFieldUtils.GeminiResponse
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor.ErrorReason
@@ -40,6 +40,7 @@ import org.json.JSONObject
  * into the types that the screen Q&A UI already uses.
  */
 internal class ScreenOverviewRequester(
+  private val context: Context,
   private val performRequest: (JSONObject, GeminiRestResponseCallback) -> Unit,
   /** What to tell the user about a failed request, or null for the general error message. */
   private val describeFailure: (GeminiFailure) -> String? = { null },
@@ -52,11 +53,13 @@ internal class ScreenOverviewRequester(
 
   fun requestOverview(command: GeminiCommand.ScreenOverview, safetySettings: JSONArray) {
     val tree = ScreenTree.fromNode(command.focusedNode)
+    val key = keyOf(command)
     val prompt =
       "$OVERVIEW_INSTRUCTIONS\n${languageInstruction(AiAnswerLanguage.Subject.SCREEN)}\n\n" +
         "Nodes:\n${tree.description}"
     send(
       prompt,
+      key,
       command.screenshot,
       safetySettings,
       command.listener,
@@ -67,6 +70,7 @@ internal class ScreenOverviewRequester(
   }
 
   fun requestQuery(command: GeminiCommand.ScreenQuery, safetySettings: JSONArray) {
+    val key = keyOf(command)
     val history =
       command.chatHistory.orEmpty().joinToString(separator = "\n") { item ->
         val speaker = if (item.messageType == MessageType.USER) "USER" else "MODEL"
@@ -78,6 +82,7 @@ internal class ScreenOverviewRequester(
         "\n\nConversation so far:\n$history\n\nQuestion: ${command.query}"
     send(
       prompt,
+      key,
       command.screenshot,
       safetySettings,
       command.listener,
@@ -93,6 +98,7 @@ internal class ScreenOverviewRequester(
 
   private fun send(
     prompt: String,
+    key: String,
     screenshot: ByteArray,
     safetySettings: JSONArray,
     listener: GeminiResponseCallback<OverviewResponse>,
@@ -140,6 +146,7 @@ internal class ScreenOverviewRequester(
               null
             }
           if (parsed != null) {
+            AiAnswerCache.put(context, key, text)
             listener.onResponse(FinishReason.STOP, parsed)
           } else {
             listener.onResponse(
@@ -178,8 +185,45 @@ internal class ScreenOverviewRequester(
   private fun languageInstruction(subject: AiAnswerLanguage.Subject): String =
     "Write all text in ${answerLanguage(subject)}. Do not use markdown."
 
+  /**
+   * The key of the answer to [command]: what the screen shows, the question and the conversation
+   * for [query], and the service and language in use. See [AiAnswerCache].
+   */
+  private fun keyOf(command: GeminiCommand): String =
+    when (command) {
+      is GeminiCommand.ScreenOverview -> AiAnswerCache.overviewKey(context, command.focusedNode)
+      is GeminiCommand.ScreenQuery ->
+        AiAnswerCache.questionKey(context, command.a11yTree, command.query, command.chatHistory)
+      else -> ""
+    }
+
   companion object {
     private const val TAG = "ScreenOverviewRequester"
+
+    /**
+     * The answer to [command] read from [json], a remembered one, or null when it cannot be read.
+     */
+    fun parseAnswer(command: GeminiCommand, json: String): OverviewResponse? =
+      try {
+        when (command) {
+          is GeminiCommand.ScreenOverview ->
+            OverviewResponse.Success(
+              Parser().parseScreenOverview(json),
+              ScreenTree.fromNode(command.focusedNode),
+              command.screenshot,
+            )
+          is GeminiCommand.ScreenQuery ->
+            OverviewResponse.QueryAnswer(
+              Parser().parseScreenQueryAnswer(json),
+              command.a11yTree,
+              command.screenshot,
+            )
+          else -> null
+        }
+      } catch (e: RuntimeException) {
+        Log.w(TAG, "A remembered answer could not be read", e)
+        null
+      }
     private const val UI_ELEMENT_FORMAT =
       """Each UI element is an object with these fields:
 - "label": the name of the control as shown on screen.
