@@ -219,7 +219,7 @@ internal constructor(context: Context, private val engine: Engine) : SpeechContr
     done: (CharSequence?) -> Unit,
   ) {
     val from = detection.language
-    val service = TranslationSettings.autoService(prefs, engine.onDeviceAvailable)
+    val service = TranslationSettings.autoService(prefs)
     val to = TranslationSettings.target(prefs)
     val key = translationKey(service, from, to, text)
     translations.get(key)?.let {
@@ -269,7 +269,7 @@ internal constructor(context: Context, private val engine: Engine) : SpeechContr
 
   /** Says the translation of [text], which was said untranslated while its model downloaded. */
   private fun sayAgain(text: String, from: String) {
-    val service = TranslationSettings.autoService(prefs, engine.onDeviceAvailable)
+    val service = TranslationSettings.autoService(prefs)
     val to = TranslationSettings.target(prefs)
     engine.translate(text, service, from, to, Translator.Downloads.NONE, {}) { result ->
       if (result !is Translator.Result.Done || lastSeen != text) return@translate
@@ -342,8 +342,6 @@ internal constructor(context: Context, private val engine: Engine) : SpeechContr
 
   /** Identifies languages and translates. Callbacks come on the main thread. */
   internal interface Engine {
-    val onDeviceAvailable: Boolean
-
     /** The language of [text], [NO_LANGUAGE] when it has none, or null when it can't be told now. */
     fun detect(text: String, done: (Detection?) -> Unit)
 
@@ -371,7 +369,6 @@ internal constructor(context: Context, private val engine: Engine) : SpeechContr
   private class PhoneEngine(context: Context) : Engine {
     private val translator = Translator(context)
     private var identifier: LanguageIdentifier? = null
-    override val onDeviceAvailable = OnDeviceTranslations.isAvailable
 
     override fun detect(text: String, done: (Detection?) -> Unit) {
       val client =

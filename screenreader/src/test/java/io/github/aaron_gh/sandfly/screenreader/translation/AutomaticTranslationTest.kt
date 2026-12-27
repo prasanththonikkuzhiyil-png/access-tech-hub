@@ -45,7 +45,6 @@ class AutomaticTranslationTest {
   private lateinit var auto: AutomaticTranslation
 
   private class FakeEngine : AutomaticTranslation.Engine {
-    override val onDeviceAvailable = true
     val languages = mutableMapOf<String, String>()
     val translations = mutableMapOf<String, String>()
     /** Translations that are answered only when the test says so. */
@@ -120,7 +119,7 @@ class AutomaticTranslationTest {
   @Before
   fun setUp() {
     TranslationSettings.setTarget(prefs, "en")
-    TranslationSettings.setService(prefs, TranslationService.ON_DEVICE)
+    TranslationSettings.setService(prefs, TranslationService.GOOGLE_CLOUD)
     engine.languages["Guten Morgen"] = "de"
     engine.languages["Bonjour tout le monde"] = "fr"
     engine.languages["Good morning"] = "en"
@@ -350,9 +349,8 @@ class AutomaticTranslationTest {
   @Test
   fun autoService_neverUsesTheAiService() {
     TranslationSettings.setService(prefs, TranslationService.AI)
-    assertEquals(TranslationService.ON_DEVICE, TranslationSettings.autoService(prefs, onDeviceAvailable = true))
-    assertEquals(TranslationService.GOOGLE_CLOUD, TranslationSettings.autoService(prefs, onDeviceAvailable = false))
+    assertEquals(TranslationService.GOOGLE_CLOUD, TranslationSettings.autoService(prefs))
     TranslationSettings.setAutoService(prefs, TranslationService.DEEPL)
-    assertEquals(TranslationService.DEEPL, TranslationSettings.autoService(prefs, onDeviceAvailable = true))
+    assertEquals(TranslationService.DEEPL, TranslationSettings.autoService(prefs))
   }
 }

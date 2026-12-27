@@ -163,8 +163,7 @@ class TranslationTest {
     assertEquals(TranslationLanguages.of(Locale.getDefault()), TranslationSettings.target(prefs))
     assertTrue(TranslationSettings.followsDevice(prefs))
     assertNull(TranslationSettings.secondTarget(prefs))
-    assertEquals(TranslationService.ON_DEVICE, TranslationSettings.service(prefs, onDeviceAvailable = true))
-    assertEquals(TranslationService.AI, TranslationSettings.service(prefs, onDeviceAvailable = false))
+    assertEquals(TranslationService.AI, TranslationSettings.service(prefs))
   }
 
   @Test

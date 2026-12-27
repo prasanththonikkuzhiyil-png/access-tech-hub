@@ -40,7 +40,6 @@ Text over 5,000 characters isn't translated; select a part of it instead. If the
 
 The services are:
 
-- **On-device**: translates on the phone with downloaded languages. The default on phones. Not on watches. See [](#translation-on-device).
 - **AI service**: the on-device AI model when **Use on-device AI** is on, otherwise the service in **AI service for translation**, below **Translation service**: **Same as AI services** (the default) uses the AI service in use in **AI services**, such as Gemini or Claude; or choose another service that is set up, and its model. The default on watches. See [](#descriptions-service-per-use).
 - **Google Cloud Translation**, **DeepL** and **Microsoft Translator**: need your API key from the service.
 - **LibreTranslate**: needs the address of a LibreTranslate server, such as `https://libretranslate.com` or your own server, and an API key if the server needs one.
@@ -51,7 +50,7 @@ When you choose a service that needs an API key or an address, Access Tech Scree
 - **Address**, for LibreTranslate: the address of the server. It must start with `https://`.
 - **Region**, for Microsoft Translator: the Azure region of your Translator resource, such as `westeurope`. Leave it empty for a global resource (**Global**).
 
-A service that isn't ready shows "not set up" after its name. Text that you translate is sent to the service, except with **On-device**, or with **AI service** while on-device AI is on. API keys stay on the phone: exported settings don't include them.
+A service that isn't ready shows "not set up" after its name. Text that you translate is sent to the service, except with **AI service** while on-device AI is on. API keys stay on the phone: exported settings don't include them.
 
 ### Choose the languages {#translation-languages}
 
@@ -60,17 +59,6 @@ A service that isn't ready shows "not set up" after its name. Text that you tran
 - **Translate text in the target language into**: a second language for text that is already in the target language, or **Don't translate** (the default). For example, an English speaker who reads German and English can choose German here. Shown only while **Translate from** is **Detect language**.
 - **Swap languages**: swaps the languages of **Translate from** and **Translate into**, and Access Tech Screen Reader says the new pair. Shown only while **Translate from** is a language.
 
-With **On-device**, the lists show the languages that on-device translation supports. Language detection runs on the phone. The first time, Access Tech Screen Reader may say "Language detection is downloading. Try again in a moment."
-
-### On-device languages {#translation-on-device}
-
-With **On-device** as the translation service or the automatic translation service, the **On-device settings** category has these items:
-
-- **On-device languages**: lists the languages and which are downloaded. Choose a language that isn't downloaded to download it, about 30 MB, or a downloaded one to delete it.
-- **Download all languages**: downloads every language that isn't downloaded, one at a time, after a dialog with their number and size. While they download, the item shows how many are done, and Access Tech Screen Reader announces each quarter while the **Translation** screen is open. The downloads continue after you leave the screen. Choose the item again to stop them.
-- **Download languages on Wi-Fi only** (off by default): languages download only on Wi-Fi.
-
-A language that is needed and isn't downloaded is downloaded the first time it is needed, with English, through which other language pairs are translated. Access Tech Screen Reader says which languages are downloading.
 
 ### Automatic translation {#translation-automatic}
 
@@ -78,7 +66,7 @@ The **Automatic translation** category has these settings:
 
 - **Automatic translation** (off by default): speech in another language than **Translate into** is translated before Access Tech Screen Reader reads it, notifications included.
 - **Translate notifications** (off by default): translates only notifications, while **Automatic translation** is off.
-- **Automatic translation service**: **On-device**, **Google Cloud Translation**, **DeepL**, **Microsoft Translator** or **LibreTranslate**. **AI service** isn't offered. The default is the translation service, or **On-device** when the translation service is **AI service**.
+- **Automatic translation service**: **Google Cloud Translation**, **DeepL**, **Microsoft Translator** or **LibreTranslate**. **AI service** isn't offered. The default is the translation service, or **Google Cloud Translation** when the translation service is **AI service**.
 - **Languages not translated**: languages that Access Tech Screen Reader reads as they are, such as languages you understand. None by default.
 
 The last two settings are available while **Automatic translation** or **Translate notifications** is on.
@@ -91,7 +79,6 @@ Access Tech Screen Reader identifies the language of each utterance on the phone
 
 The sounds and vibrations of an utterance play at once, and the words follow when the translation is ready. A translation that takes longer than 3 seconds, or fails, is replaced by the original text. Access Tech Screen Reader keeps recent translations, so moving back to an item doesn't translate it again.
 
-With **On-device**, a language that isn't downloaded starts to download once Access Tech Screen Reader is sure of it. While it downloads, speech is read untranslated, and when it has downloaded, Access Tech Screen Reader reads the item you are on again, translated, unless you moved on. A notification waits for the download for up to 30 seconds.
 
 Notifications are translated before they are queued, so they keep their place. A notification read with a voice profile keeps the voice of that profile. Private notifications aren't translated, so their text is never sent to a service. See [](#notifications).
 
@@ -112,6 +99,5 @@ When a translation fails, Access Tech Screen Reader says why, for example:
 - The service can't be reached.
 - The service doesn't translate the language.
 - "Language not detected".
-- Languages for on-device translation are still downloading, or couldn't be downloaded.
 
 For other failures, Access Tech Screen Reader says that the service couldn't translate the text, with the message of the service.

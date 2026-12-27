@@ -111,10 +111,7 @@ class TranslateFieldCommand(
 
   /** The languages the Translation service translates into, those chosen before first. */
   private fun languages(translator: Translator): List<String> {
-    val supported =
-      if (translator.service() == TranslationService.ON_DEVICE) OnDeviceTranslations.get()?.languages
-      else null
-    val sorted = TranslationLanguages.sorted(supported)
+    val sorted = TranslationLanguages.sorted(null)
     return recent.filter { it in sorted } + (sorted - recent.toSet())
   }
 

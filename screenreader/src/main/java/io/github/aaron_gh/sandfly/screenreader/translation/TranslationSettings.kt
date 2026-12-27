@@ -31,9 +31,7 @@ enum class TranslationService(
   /** Where to get an API key, or empty when the service needs none. */
   val keyUrl: String = "",
 ) {
-  /** ML Kit on the phone, with a model per language downloaded from Google when first used. */
-  ON_DEVICE("on_device", R.string.translation_service_on_device),
-  /** The on-device model or AI service that Automatic descriptions uses. */
+  /** The on-device AI model or AI service chosen for translation. */
   AI("ai", R.string.translation_service_ai),
   GOOGLE_CLOUD(
     "google_cloud",
@@ -93,16 +91,9 @@ object TranslationSettings {
 
   const val LIBRETRANSLATE_DEFAULT_ADDRESS = "https://libretranslate.com"
 
-  /** The chosen service; on-device translation on phones that have it, else the AI service. */
-  fun service(prefs: SharedPreferences, onDeviceAvailable: Boolean): TranslationService {
-    val chosen = TranslationService.of(prefs.getString(PREF_SERVICE, null))
-    return when {
-      chosen == TranslationService.ON_DEVICE && !onDeviceAvailable -> TranslationService.AI
-      chosen != null -> chosen
-      onDeviceAvailable -> TranslationService.ON_DEVICE
-      else -> TranslationService.AI
-    }
-  }
+  /** The chosen service, or the AI service when none is chosen. */
+  fun service(prefs: SharedPreferences): TranslationService =
+    TranslationService.of(prefs.getString(PREF_SERVICE, null)) ?: TranslationService.AI
 
   fun setService(prefs: SharedPreferences, service: TranslationService) =
     prefs.edit { putString(PREF_SERVICE, service.id) }
@@ -116,15 +107,14 @@ object TranslationSettings {
 
   /**
    * The service of Automatic translation: the chosen one; else the Translation service, unless it
-   * is the AI service; else on-device translation, or Google Cloud Translation without it.
+   * is the AI service; then Google Cloud Translation.
    */
-  fun autoService(prefs: SharedPreferences, onDeviceAvailable: Boolean): TranslationService {
+  fun autoService(prefs: SharedPreferences): TranslationService {
     val chosen = TranslationService.of(prefs.getString(PREF_AUTO_SERVICE, null))
-    val main = service(prefs, onDeviceAvailable)
+    val main = service(prefs)
     return when {
-      chosen != null && chosen in AUTO_SERVICES && (chosen != TranslationService.ON_DEVICE || onDeviceAvailable) -> chosen
+      chosen != null && chosen in AUTO_SERVICES -> chosen
       main in AUTO_SERVICES -> main
-      onDeviceAvailable -> TranslationService.ON_DEVICE
       else -> TranslationService.GOOGLE_CLOUD
     }
   }
@@ -212,8 +202,8 @@ object TranslationSettings {
     prefs.putOrRemove(PREF_LIBRETRANSLATE_ADDRESS, address)
 
   /**
-   * What [service] still needs before it can translate, or null when it can. The AI service and
-   * on-device translation are checked by [Translator], which knows the AI service in use.
+   * What [service] still needs before it can translate, or null when it can. The AI service is
+   * checked by [Translator], which knows the AI service in use.
    */
   fun missing(prefs: SharedPreferences, service: TranslationService): Missing? =
     when {

@@ -238,7 +238,7 @@ While **Use on-device AI** is on, **Describe image**, **Describe screen**, quest
 
 **LFM2.5-VL 450M** (0.4 GB) stays in the list as a smaller model next to **LFM3-VL 2B**. Downloading **LFM3-VL 2B** doesn't delete it.
 
-Some models support only some languages. For example, the **SmolVLM2** models support only English, and **LFM3-VL 2B** doesn't support Dutch. When the phone language isn't supported by the model and the language is downloaded in **Translation** > **On-device languages**, Access Tech Screen Reader translates questions into English on the phone and the answers back into the phone language, for **Describe image**, **Describe screen**, questions and Live recognition. Without the downloaded language, questions and answers go to the model untranslated. See [](#translation-on-device).
+Some models support only some languages. For example, the **SmolVLM2** models support only English, and **LFM3-VL 2B** doesn't support Dutch. When the phone language isn't supported by the model, questions and answers go to the model untranslated.
 
 While the model downloads, the item shows how far it is and the time left, and Access Tech Screen Reader announces each quarter of the download and "Model downloaded" at the end. A notification shows the progress. Tap the item to stop; the download continues where it stopped when you start it again. Access Tech Screen Reader checks the downloaded file and deletes it if it doesn't match the model.
 
