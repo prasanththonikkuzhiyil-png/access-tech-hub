@@ -250,8 +250,19 @@ class JumpToNextRowTest {
 
   @Test
   fun listWithoutScrollEventsWaitsBriefly() {
-    assertTrue(FocusProcessorForLogicalNavigation.listStillMoving(1179, 1000, 0, 0, 0, 0))
-    assertFalse(FocusProcessorForLogicalNavigation.listStillMoving(1180, 1000, 0, 0, 0, 0))
+    // 110 ms: Android sends scroll events at most 100 ms apart, so a list that has sent none for
+    // that long has stopped, and waiting longer only holds the next item back.
+    assertTrue(FocusProcessorForLogicalNavigation.listStillMoving(1109, 1000, 0, 0, 0, 0))
+    assertFalse(FocusProcessorForLogicalNavigation.listStillMoving(1110, 1000, 0, 0, 0, 0))
+  }
+
+  @Test
+  fun wholeListIsReadAtMostEveryFiftyMilliseconds() {
+    // The cheap path looks again every 50 ms; the whole list, which makes the app lay it out
+    // again, is read no more often than that while the scroll is followed.
+    assertTrue(FocusProcessorForLogicalNavigation.mayReadWholeList(1000, 0))
+    assertFalse(FocusProcessorForLogicalNavigation.mayReadWholeList(1049, 1000))
+    assertTrue(FocusProcessorForLogicalNavigation.mayReadWholeList(1050, 1000))
   }
 
   @Test

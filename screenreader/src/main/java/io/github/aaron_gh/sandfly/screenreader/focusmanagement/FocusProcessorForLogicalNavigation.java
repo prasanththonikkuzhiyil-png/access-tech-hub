@@ -278,14 +278,16 @@ public class FocusProcessorForLogicalNavigation {
 
   // A focused item that fills its list doesn't seem to move while the list scrolls, so the list's
   // scroll events tell whether it still moves. Android sends them at most every 100 ms while it
-  // does. The search waits while the list moves at speed, and starts once a scroll event shows it
-  // slowing down: a step less than half the one before. It waits at most MAX_MOVING_WAIT_MS from
-  // the scroll, NO_MOVE_WAIT_MS if the list sends no scroll event, and stops waiting when none has
-  // come for STOPPED_MS. The checks read nothing from the app.
+  // does, and never more than 100 ms apart, so a scroll that has sent nothing for 110 ms has
+  // stopped: waiting longer than that only holds the next item back. The search waits while the
+  // list moves at speed, and starts once a scroll event shows it slowing down: a step less than
+  // half the one before. It waits at most MAX_MOVING_WAIT_MS from the scroll, NO_MOVE_WAIT_MS if
+  // the list sends no scroll event, and stops waiting when none has come for STOPPED_MS. The checks
+  // read nothing from the app.
   private static final long MOVING_CHECK_MS = 30;
   private static final long MAX_MOVING_WAIT_MS = 270;
-  private static final long NO_MOVE_WAIT_MS = 180;
-  private static final long STOPPED_MS = 150;
+  private static final long NO_MOVE_WAIT_MS = 110;
+  private static final long STOPPED_MS = 110;
 
   // The scroll events of any window, counted on the main thread: when the last arrived, how many
   // have, how far the last two moved, and their vertical deltas added up.
@@ -6845,6 +6847,12 @@ public class FocusProcessorForLogicalNavigation {
     /** Whether the pivot's item left room past it at the last frame. */
     boolean roomBefore;
 
+    /**
+     * When the whole list was last read while the scroll followed it, in {@link
+     * SystemClock#uptimeMillis()}, or 0 before the first read.
+     */
+    long lastListRead;
+
     /** When the list's items were last read, in {@link SystemClock#uptimeMillis()}. */
     long lastLook;
 
@@ -7084,6 +7092,14 @@ public class FocusProcessorForLogicalNavigation {
       }
     }
     if (next == null) {
+      // Reading the whole list makes the app lay it out again, and doing that on every frame while
+      // it scrolls held the reader up for longer than the wait it was meant to avoid. The cheap
+      // path above still runs every frame; the whole list is read at most as often as that path
+      // looks again, which is what makes a slow frame cost one wait and not a stall.
+      if (!mayReadWholeList(now, track.lastListRead)) {
+        return false;
+      }
+      track.lastListRead = now;
       readListAgain(list);
       // Prefetch can span frames; use the list's current child IDs for the reading order.
       if (!list.refresh()) {
@@ -7495,6 +7511,16 @@ public class FocusProcessorForLogicalNavigation {
   @VisibleForTesting
   static boolean holdsPivot(Rect target, Rect pivot) {
     return !target.isEmpty() && !pivot.isEmpty() && target.contains(pivot) && !target.equals(pivot);
+  }
+
+  /**
+   * Whether the whole list may be read again while the scroll is followed: the first time, and then
+   * no more often than the cheap path looks again, so that a list that changes every frame costs
+   * one read per {@link #LOOK_AGAIN_MS} rather than one per frame.
+   */
+  @VisibleForTesting
+  static boolean mayReadWholeList(long now, long lastRead) {
+    return lastRead == 0 || now - lastRead >= LOOK_AGAIN_MS;
   }
 
   /** While the pivot's item leaves room past it, the list's items are read at most this often. */
@@ -8018,8 +8044,10 @@ public class FocusProcessorForLogicalNavigation {
   static final int LIST_NOT_SCROLLED = 2;
 
   // While the next item is watched for, a list counts as stopped once it has sent no scroll event
-  // for LIST_STOPPED_MS, or WATCH_MAX_MS after the scroll.
-  private static final long LIST_STOPPED_MS = 150;
+  // for LIST_STOPPED_MS, or WATCH_MAX_MS after the scroll. Android sends a scroll event at most
+  // every 100 ms, so 110 ms is the shortest wait that cannot mistake a moving list for a stopped
+  // one; 150 ms held the next item back for 40 ms that showed nothing.
+  private static final long LIST_STOPPED_MS = 110;
   private static final long WATCH_MAX_MS = 1500;
 
   /**
