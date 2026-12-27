@@ -340,26 +340,9 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
       chosen == Recognition.AUTOMATIC ->
         getString(R.string.dictation_recognition_automatic_using, recognitionLabel(effective))
       chosen == effective -> recognitionLabel(chosen)
-      // Only Russian uses it, which may not be the phone's language.
-      chosen == Recognition.GIGAAM ->
-        if (models.activeGigaam() != null) {
-          recognitionLabel(chosen)
-        } else {
-          getString(R.string.dictation_gigaam_needs_model)
-        }
-      // Only its languages use it, which may not include the phone's. On a phone that can't run
-      // it, such as after a restore from another phone, the choice works as Automatic.
-      chosen == Recognition.PARAKEET && !ParakeetSupport.isSupported(context) ->
-        getString(R.string.dictation_recognition_automatic_using, recognitionLabel(effective))
-      chosen == Recognition.PARAKEET ->
-        if (models.activeParakeet() != null) {
-          recognitionLabel(chosen)
-        } else {
-          getString(R.string.dictation_parakeet_needs_model)
-        }
       chosen == Recognition.GOOGLE -> getString(R.string.dictation_google_unavailable)
       chosen == Recognition.RAMBLER -> getString(R.string.dictation_rambler_needs_key)
-      else -> getString(R.string.dictation_whisper_needs_model)
+      else -> recognitionLabel(chosen)
     }
   }
 
@@ -369,21 +352,12 @@ class DictationFragment : SandFlyBaseFragment(R.xml.dictation_preferences) {
         Recognition.AUTOMATIC -> R.string.dictation_recognition_automatic
         Recognition.GOOGLE -> R.string.dictation_recognition_google
         Recognition.RAMBLER -> R.string.dictation_recognition_rambler
-        Recognition.WHISPER -> R.string.dictation_recognition_whisper
-        Recognition.GIGAAM -> R.string.dictation_recognition_gigaam
-        Recognition.PARAKEET -> R.string.dictation_recognition_parakeet
         Recognition.ANDROID -> R.string.dictation_recognition_android
       }
     )
 
   private fun chooseRecognition() {
-    val onPhone = setOf(Recognition.WHISPER, Recognition.GIGAAM, Recognition.PARAKEET)
-    val parakeet = ParakeetSupport.isSupported(requireContext())
-    val choices =
-      Recognition.entries.filter {
-        (it !in onPhone || WhisperEngines.isAvailable()) &&
-          (it != Recognition.PARAKEET || parakeet)
-      }
+    val choices = Recognition.entries
     AlertDialog.Builder(requireContext())
       .setTitle(R.string.title_pref_dictation_recognition)
       .setSingleChoiceItems(

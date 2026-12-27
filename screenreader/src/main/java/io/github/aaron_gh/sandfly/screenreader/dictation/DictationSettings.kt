@@ -64,15 +64,6 @@ object DictationSettings {
     GOOGLE("google"),
     /** Google's Gemini 3.5 Transcribe through the Gemini API, the model behind Rambler's cleanup. */
     RAMBLER("rambler"),
-    /** Whisper on the phone, with a model downloaded in Dictation settings. */
-    WHISPER("whisper"),
-    /** GigaAM on the phone, for Russian only, with a model downloaded in Dictation settings. */
-    GIGAAM("gigaam"),
-    /**
-     * Parakeet on the phone, for 25 European languages, which it tells apart itself, with a model
-     * downloaded in Dictation settings.
-     */
-    PARAKEET("parakeet"),
     /** The speech recognition service chosen in Android's settings. */
     ANDROID("android");
 
@@ -220,9 +211,9 @@ object DictationSettings {
 
   /**
    * The way speech is recognized now: the chosen one when it can be used, otherwise the first of
-   * Google on-device, Rambler, GigaAM, Parakeet, Whisper and Android speech recognition that can
-   * recognize [language], other than [skip]: one that failed, such as Google on-device without a
-   * language pack for it, or Rambler for a password.
+   * Google on-device, Rambler and Android speech recognition that can recognize [language], other
+   * than [skip]: one that failed, such as Google on-device without a language pack for it, or
+   * Rambler for a password.
    */
   fun effectiveRecognition(
     context: Context,
@@ -236,9 +227,6 @@ object DictationSettings {
           Recognition.GOOGLE ->
             googleInstalled(context) && GoogleSpeechLanguages.hasLanguage(language) != false
           Recognition.RAMBLER -> ramblerKey(prefs).isNotEmpty()
-          Recognition.WHISPER -> WhisperModels.get(context).activeWhisper() != null
-          Recognition.GIGAAM -> gigaamModel(context, language) != null
-          Recognition.PARAKEET -> parakeetModel(context, language) != null
           Recognition.ANDROID -> true
           Recognition.AUTOMATIC -> false
         }
@@ -248,9 +236,6 @@ object DictationSettings {
     return when {
       usable(Recognition.GOOGLE) -> Recognition.GOOGLE
       usable(Recognition.RAMBLER) && ramblerSupports(language) -> Recognition.RAMBLER
-      usable(Recognition.GIGAAM) -> Recognition.GIGAAM
-      usable(Recognition.PARAKEET) -> Recognition.PARAKEET
-      usable(Recognition.WHISPER) -> Recognition.WHISPER
       else -> Recognition.ANDROID
     }
   }

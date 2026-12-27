@@ -58,8 +58,8 @@ import java.util.concurrent.Executors
 /**
  * Dictate: types what the user says into the focused text field. The gesture starts recording and
  * the same gesture stops it; nothing stops it in between. The speech is then recognized as
- * Dictation settings say: by Google on-device speech recognition, Rambler (Gemini API), GigaAM,
- * Parakeet or Whisper on the phone, or Android's speech recognition. When Correct dictation with AI is on, the
+ * Dictation settings say: by Google on-device speech recognition, Rambler (Gemini API), or
+ * Android's speech recognition. When Correct dictation with AI is on, the
  * AI service chosen for dictation cleans up the text as Gboard's Rambler does before it is typed:
  * filler words, false starts and self-corrections removed, punctuation and numbers formatted.
  * Rambler (Gemini API) text arrives cleaned up already.
@@ -135,7 +135,6 @@ class AiDictation(
   private var language: Locale? = null
   private var capture: AudioCapture? = null
   private var continuous: ContinuousRecognition? = null
-  @Volatile private var transcriber: SpeechTranscriber? = null
   /** The Rambler live transcription session of the dictation being recorded, if any. */
   private var live: RamblerLive? = null
   /** Counts dictations, so that the result of one that was given up on is ignored. */
@@ -274,7 +273,6 @@ class AiDictation(
     capture = null
     live?.cancel()
     live = null
-    transcriber?.cancel()
     onText = null
     finish()
     listenSession = false
@@ -509,12 +507,8 @@ class AiDictation(
   }
 
   /**
-   * Recognizes the speech in [pcm] with [used], or on the phone when Rambler fails: with GigaAM for
-   * Russian when a GigaAM model is downloaded, else with Parakeet for its languages when a Parakeet
-   * model is downloaded, else with Whisper. Returns the text and whether it is already cleaned up,
-   * or null when it couldn't be recognized. None runs when [spoken] is false, and each is given
-   * only the audio around [speech]: Whisper makes up text for silence. Whisper is told the speech
-   * is in [locale]'s language, or detects it among [candidates], and Rambler gets [hints].
+   * Recognizes the speech in [pcm] with [used]. Returns the text and whether it is already cleaned
+   * up, or null when it couldn't be recognized. Rambler gets [hints].
    */
   private fun transcribe(
     used: Recognition,
@@ -536,52 +530,8 @@ class AiDictation(
         LogUtils.w(TAG, "Rambler failed: %s", e)
       }
     }
-    if (!spoken) {
-      LogUtils.i(TAG, "No speech recorded, so it isn't transcribed on the phone")
-      return "" to false
-    }
-    val models = WhisperModels.get(service)
-    val gigaam =
-      if (used == Recognition.WHISPER || used == Recognition.PARAKEET) null
-      else DictationSettings.gigaamModel(service, locale)
-    val parakeet =
-      if (used == Recognition.WHISPER || gigaam != null) null
-      else DictationSettings.parakeetModel(service, locale)
-    val keepMs = ModelRetention.keepLoadedMs(prefs)
-    val engine =
-      (if (gigaam != null) {
-        WhisperEngines.gigaamTranscriber(service, models.file(gigaam), keepMs)
-      } else if (parakeet != null) {
-        WhisperEngines.parakeetTranscriber(service, models.parakeetFiles(parakeet), keepMs)
-      } else {
-        val whisper = models.activeWhisper() ?: return null
-        WhisperEngines.transcriber(
-          service,
-          whisper.file,
-          DictationSettings.whisperOnGpu(prefs),
-          installKey(),
-          whisper.shortContext,
-          keepMs,
-        )
-      }) ?: return null
-    transcriber = engine
-    try {
-      val audio = AudioCapture.trim(pcm, speech, WHISPER_LEAD_MS, WHISPER_TAIL_MS)
-      return engine
-        .transcribe(AudioCapture.toFloats(audio), WhisperLanguages.code(locale), candidates)
-        ?.let { it to false }
-    } finally {
-      transcriber = null
-    }
+    return null
   }
-
-  /** When this install of SandFly was installed or updated, which tells it from others. */
-  private fun installKey(): String =
-    try {
-      service.packageManager.getPackageInfo(service.packageName, 0).lastUpdateTime.toString()
-    } catch (e: PackageManager.NameNotFoundException) {
-      ""
-    }
 
   private fun recognitionFailed(used: Recognition, error: Int) {
     continuous = null
@@ -777,7 +727,6 @@ class AiDictation(
     capture = null
     live?.cancel()
     live = null
-    transcriber?.cancel()
     if (phase == Phase.RECORDING) pipeline.returnFeedback(EVENT_ID_UNTRACKED, Feedback.speech(UNSILENCE))
     // Not finish()'s chime and unsilencing, as SandFly is turning off.
     phase = Phase.IDLE
@@ -875,12 +824,6 @@ class AiDictation(
     private const val CHIME_MS = 600L
     /** Tenths of a second of speech a recording needs before it is transcribed on the phone. */
     private const val MIN_SPEECH_TENTHS = 2
-    /**
-     * Audio kept before the first and after the last sound like speech for Whisper, for the quiet
-     * start and end of words that aren't loud enough to count as speech.
-     */
-    private const val WHISPER_LEAD_MS = 400L
-    private const val WHISPER_TAIL_MS = 600L
     /** How long progress tones play while speech is recognized or corrected. */
     private const val WORK_TONES_MS = 10 * 60_000L
     private const val HTTP_TOO_MANY_REQUESTS = 429
