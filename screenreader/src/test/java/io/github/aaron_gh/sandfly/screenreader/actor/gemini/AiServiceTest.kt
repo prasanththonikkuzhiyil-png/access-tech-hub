@@ -156,8 +156,9 @@ class AiServiceTest {
         AiProvider.SILICONFLOW,
       )
     val entries = AiProvider.entries
+    // Sarvam comes after the services in China, and Other service is still last.
     assertEquals(
-      presets,
+      presets + AiProvider.SARVAM,
       entries.subList(entries.indexOf(AiProvider.OLLAMA) + 1, entries.indexOf(AiProvider.OTHER)),
     )
     for (provider in presets) {

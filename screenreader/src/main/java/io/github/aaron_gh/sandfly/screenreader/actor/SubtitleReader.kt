@@ -34,6 +34,7 @@ import io.github.aaron_gh.sandfly.screenreader.Feedback
 import io.github.aaron_gh.sandfly.screenreader.FrontAppWindows
 import io.github.aaron_gh.sandfly.screenreader.Pipeline
 import io.github.aaron_gh.sandfly.screenreader.R
+import io.github.aaron_gh.sandfly.screenreader.actor.gemini.OcrRouter
 import io.github.aaron_gh.sandfly.screenreader.utils.FocusIndicatorUtils
 import io.github.aaron_gh.sandfly.utils.AccessibilityServiceCompatUtils
 import io.github.aaron_gh.sandfly.utils.Performance.EVENT_ID_UNTRACKED
@@ -41,6 +42,7 @@ import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
 import io.github.aaron_gh.sandfly.utils.ocr.LanguageTextRecognizer
 import io.github.aaron_gh.sandfly.utils.ocr.OcrController
 import io.github.aaron_gh.sandfly.utils.output.FeedbackItem
+import io.github.aaron_gh.sandfly.utils.output.LanguageSwitch
 import io.github.aaron_gh.sandfly.utils.output.SpeechController
 import io.github.aaron_gh.sandfly.utils.output.SpeechController.SpeakOptions
 import java.util.concurrent.LinkedBlockingQueue
@@ -48,11 +50,12 @@ import java.util.concurrent.ThreadPoolExecutor
 import java.util.concurrent.TimeUnit
 
 /**
- * Read subtitles: while on, takes a screenshot about once a second, recognizes the text in the
- * bottom third of the screen, or in the item that had focus when it started, and speaks the lines
- * that are new (see [SubtitleText]). The text is recognized on the device, as for Read text on
- * screen. Stops when the command runs again, the screen turns off, another app comes to the front
- * or screenshots keep failing. Main thread only.
+ * Read subtitles: while on, takes a screenshot about once a second, reads the text in the bottom
+ * third of the screen, or in the item that had focus when it started, and speaks the lines that are
+ * new (see [SubtitleText]). An AI service reads it first, as [OcrRouter] orders, for a few seconds
+ * at most, and the phone when no service can, all fail or take too long. Stops when the command runs
+ * again, the screen turns off, another app comes to the front or screenshots keep failing. Main
+ * thread only.
  */
 class SubtitleReader(
   private val service: AccessibilityService,
@@ -236,18 +239,33 @@ class SubtitleReader(
       return
     }
     failures = 0
+    // The image stays as it is until the read ends, and the read ends on the main thread. The next
+    // screenshot is taken only after it, so reads never overlap.
+    OcrRouter.read(
+      service,
+      image,
+      OcrRouter.language(LanguageSwitch.voiceLanguage()),
+      timeoutMs = SERVICES_TIMEOUT_MS,
+      fallback = { report -> readOnPhone(image, report) },
+      done = { text, failure ->
+        image.recycle()
+        if (id != generation) return@read
+        if (!text.isNullOrEmpty()) onText(text.lines()) else failure?.let { LogUtils.w(TAG, "No text read: %s", it) }
+        next()
+      },
+    )
+  }
+
+  /** Reads [image] on the phone, reporting its lines as text, or null when it read none. */
+  private fun readOnPhone(image: Bitmap, report: (String?) -> Unit) {
     val recognizer = recognizer ?: LanguageTextRecognizer(service).also { recognizer = it }
-    // The image stays as it is until recognition ends. The listener runs on the main thread. The
-    // next screenshot is taken only after it, so recognitions never overlap.
     recognizer.process(image, /* rotation= */ 0).addOnCompleteListener { task ->
-      image.recycle()
-      if (id != generation) return@addOnCompleteListener
       if (task.isSuccessful) {
-        onText(lines(task.result))
+        report(lines(task.result).joinToString("\n"))
       } else {
         LogUtils.w(TAG, "Text not recognized: %s", task.exception)
+        report(null)
       }
-      next()
     }
   }
 
@@ -314,6 +332,9 @@ class SubtitleReader(
 
     /** Screenshots that fail in a row before reading stops. */
     private const val MAX_FAILURES = 3
+
+    /** How long the AI services get for a line, before the phone reads it. */
+    private const val SERVICES_TIMEOUT_MS = 5_000L
 
     private const val WORKER_IDLE_SECONDS = 10L
   }

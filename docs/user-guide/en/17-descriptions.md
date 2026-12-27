@@ -70,7 +70,9 @@ To have the description read aloud without the window, run **Speak screen descri
 
 ### Read the text in an image or on the screen {#descriptions-read-text}
 
-**Read text in image** reads the text in the focused item, and **Read text on screen** the text on the whole screen. Access Tech Screen Reader takes a screenshot, recognizes the text on the phone and reads it, from top to bottom. Text in Cyrillic, Arabic, Hebrew, Greek, Thai and other scripts needs the model of the language. See [](#descriptions-text-models).
+**Read text in image** reads the text in the focused item, and **Read text on screen** the text on the whole screen. Access Tech Screen Reader takes a screenshot, reads the text and speaks it, from top to bottom. Text in Cyrillic, Arabic, Hebrew, Greek, Thai and other scripts needs the model of the language. See [](#descriptions-text-models).
+
+When an AI service that reads images has a key, it reads the screenshot first: Sarvam, then Gemini, then any other AI service with a key. Malayalam is sent as Malayalam, and everything else as English. When none of them can, the text is recognized on the phone.
 
 The AI service for descriptions, or the on-device model, transcribes the screenshot instead:
 
@@ -83,13 +85,13 @@ Both commands need Android 11 or later. Screenshots of secure windows, such as s
 
 ### Read subtitles {#descriptions-subtitles}
 
-**Read subtitles** turns subtitle reading on or off. While it is on, Access Tech Screen Reader takes a screenshot about once a second, recognizes the text in the bottom third of the screen on the phone, and reads the lines that weren't there in the previous screenshot. Text that is the same as before, or differs only in a few letters, isn't read again. Lines without letters, such as the time of a video, aren't read.
+**Read subtitles** turns subtitle reading on or off. While it is on, Access Tech Screen Reader takes a screenshot about once a second, reads the text in the bottom third of the screen, and reads the lines that weren't there in the previous screenshot. An AI service that reads images, as for **Read text on screen**, reads the screenshot first when it has a key, and the text is recognized on the phone when none can, so a line may take a second or two longer to be read. Text that is the same as before, or differs only in a few letters, isn't read again. Lines without letters, such as the time of a video, aren't read.
 
 **Read subtitles in focused item** does the same in the focused item, such as a video player that doesn't fill the screen. Move focus to the item first.
 
 Access Tech Screen Reader says "Subtitle reading on" and "Subtitle reading off". Subtitle reading stops when you run either command again, when another app comes to the front or when the screen turns off. With **Automatic translation** on, the subtitles are translated. See [](#translation-automatic).
 
-The text is recognized as for **Read text on screen**, without the AI service. Both commands need Android 11 or later. Apps that block screenshots, such as some video streaming apps, show no text.
+The text is read as for **Read text on screen**. Both commands need Android 11 or later. Apps that block screenshots, such as some video streaming apps, show no text.
 
 ### Ask questions about an image or the screen {#descriptions-questions}
 
