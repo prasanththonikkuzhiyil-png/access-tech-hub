@@ -95,12 +95,12 @@ public class EmojiSpeechTest {
   public void namesInSeveralLanguagesAtOnce() {
     SpannableStringBuilder text = new SpannableStringBuilder("👍 👍 👍 👍");
     // Each thumbs up is two UTF-16 units, with a space after it.
-    text.setSpan(new LocaleSpan(Locale.GERMAN), 3, 5, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-    text.setSpan(new LocaleSpan(Locale.FRENCH), 6, 8, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+    text.setSpan(new LocaleSpan(Locale.forLanguageTag("ml")), 3, 5, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+    text.setSpan(new LocaleSpan(Locale.forLanguageTag("hi")), 6, 8, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
     text.setSpan(
-        new LocaleSpan(Locale.forLanguageTag("es")), 9, 11, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        new LocaleSpan(Locale.forLanguageTag("ta")), 9, 11, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
     String spoken = spoken(EmojiSpeech.MODE_NAMES, text);
-    assertEquals("thumbs up Daumen hoch pouce vers le haut pulgar hacia arriba", spoken);
+    assertEquals("thumbs up കൊള്ളാം थंब्स अप சூப்பர்", spoken);
   }
 
   @Test
@@ -151,20 +151,30 @@ public class EmojiSpeechTest {
 
   @Test
   public void namesFollowTheLanguageOfTheText() {
-    SpannableStringBuilder text = new SpannableStringBuilder("Hi 👍 und 👍");
-    text.setSpan(new LocaleSpan(Locale.GERMANY), 6, text.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-    assertEquals("Hi thumbs up und Daumen hoch", spoken(EmojiSpeech.MODE_NAMES, text));
+    // The mark covers the emoji alone: Latin words in a run marked Malayalam are found to be
+    // English and marked again, and the emoji after them goes with them.
+    SpannableStringBuilder text = new SpannableStringBuilder("Hi 👍 👍");
+    text.setSpan(
+        new LocaleSpan(Locale.forLanguageTag("ml")), 6, 8, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+    assertEquals("Hi thumbs up കൊള്ളാം", spoken(EmojiSpeech.MODE_NAMES, text));
+  }
+
+  @Test
+  public void malayalamNamesAreReadForTheirLanguage() {
+    EmojiNames names = EmojiSpeech.readNames(context, Locale.forLanguageTag("ml"), 3972);
+    // CLDR's Malayalam name for 👍.
+    assertEquals("കൊള്ളാം", names.name(334));
   }
 
   @Test
   public void namesFollowTheLanguageFoundInTheText() {
-    // No language is marked: speech finds Russian from the Cyrillic letters.
+    // No language is marked: speech finds Hindi from the Devanagari letters.
     EmojiSpeech.setMode(context, EmojiSpeech.MODE_NAMES);
-    Spanned result = (Spanned) EmojiSpeech.process(context, "Добрый день 👍");
-    assertEquals("Добрый день большой палец вверх", result.toString());
+    Spanned result = (Spanned) EmojiSpeech.process(context, "नमस्ते 👍");
+    assertEquals("नमस्ते थंब्स अप", result.toString());
     LocaleSpan[] marks = result.getSpans(0, result.length(), LocaleSpan.class);
     assertEquals(1, marks.length);
-    assertEquals("ru", marks[0].getLocale().getLanguage());
+    assertEquals("hi", marks[0].getLocale().getLanguage());
     // The name at the end of the text is spoken in Russian too.
     assertEquals(0, result.getSpanStart(marks[0]));
     assertEquals(result.length(), result.getSpanEnd(marks[0]));
@@ -172,31 +182,30 @@ public class EmojiSpeechTest {
 
   @Test
   public void namesStayInTheVoicesLanguageWithoutAVoiceForTheText() {
-    LanguageSwitch.VoiceCheck russianOnly = language -> language.getLanguage().equals("ru");
-    LanguageSwitch.setVoiceCheck(russianOnly);
+    LanguageSwitch.VoiceCheck hindiOnly = language -> language.getLanguage().equals("hi");
+    LanguageSwitch.setVoiceCheck(hindiOnly);
     try {
-      assertEquals(
-          "Добрый день большой палец вверх",
-          spoken(EmojiSpeech.MODE_NAMES, "Добрый день 👍"));
-      // No voice for German: the engine says the text in English, so the name is English.
+      assertEquals("नमस्ते थंब्स अप", spoken(EmojiSpeech.MODE_NAMES, "नमस्ते 👍"));
+      // No voice for the text's language: the engine says the text in English, so is the name.
       SpannableStringBuilder text = new SpannableStringBuilder("Hallo 👍");
-      text.setSpan(new LocaleSpan(Locale.GERMANY), 0, text.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+      text.setSpan(
+          new LocaleSpan(Locale.forLanguageTag("ml")), 0, text.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
       assertEquals("Hallo thumbs up", spoken(EmojiSpeech.MODE_NAMES, text));
     } finally {
-      LanguageSwitch.clearVoiceCheck(russianOnly);
+      LanguageSwitch.clearVoiceCheck(hindiOnly);
     }
   }
 
   @Test
   public void markOfOnlyTheEmojiCoversItsName() {
     SpannableStringBuilder text = new SpannableStringBuilder("ok 👍");
-    LocaleSpan german = new LocaleSpan(Locale.GERMAN);
-    text.setSpan(german, 3, 5, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+    LocaleSpan malayalam = new LocaleSpan(Locale.forLanguageTag("ml"));
+    text.setSpan(malayalam, 3, 5, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
     EmojiSpeech.setMode(context, EmojiSpeech.MODE_NAMES);
     Spanned result = (Spanned) EmojiSpeech.process(context, text);
-    assertEquals("ok Daumen hoch", result.toString());
-    assertEquals(3, result.getSpanStart(german));
-    assertEquals(result.length(), result.getSpanEnd(german));
+    assertEquals("ok കൊള്ളാം", result.toString());
+    assertEquals(3, result.getSpanStart(malayalam));
+    assertEquals(result.length(), result.getSpanEnd(malayalam));
   }
 
   @Test

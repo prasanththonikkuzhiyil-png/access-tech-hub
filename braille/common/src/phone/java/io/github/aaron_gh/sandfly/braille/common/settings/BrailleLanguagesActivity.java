@@ -30,7 +30,6 @@ import androidx.preference.PreferenceViewHolder;
 import io.github.aaron_gh.sandfly.braille.common.BrailleUserPreferences;
 import io.github.aaron_gh.sandfly.braille.common.R;
 import io.github.aaron_gh.sandfly.braille.common.translate.BrailleLanguages.Code;
-import io.github.aaron_gh.sandfly.braille.translate.japanese.JapaneseDictionary;
 import io.github.aaron_gh.sandfly.utils.PreferenceSettingsUtils;
 import io.github.aaron_gh.sandfly.utils.preference.PreferencesActivity;
 import java.util.ArrayList;
@@ -59,7 +58,6 @@ public class BrailleLanguagesActivity extends PreferencesActivity {
     public static class BrailleLanguageFragment extends PreferenceFragmentCompat {
 
     private PreferenceCategory languagesPreferenceCategory;
-    private final Runnable dictionaryChanged = this::refresh;
 
     @Override
     public void onCreatePreferences(Bundle bundle, String rootKey) {
@@ -79,13 +77,11 @@ public class BrailleLanguagesActivity extends PreferencesActivity {
     @Override
     public void onResume() {
       super.onResume();
-      JapaneseDictionary.addListener(dictionaryChanged);
       refresh();
     }
 
     @Override
     public void onPause() {
-      JapaneseDictionary.removeListener(dictionaryChanged);
       super.onPause();
     }
 
@@ -104,36 +100,6 @@ public class BrailleLanguagesActivity extends PreferencesActivity {
       for (int i = languagesPreferenceCategory.getPreferenceCount() - 1; i >= codes.size(); i--) {
         languagesPreferenceCategory.removePreference(languagesPreferenceCategory.getPreference(i));
       }
-      Preference japanese = languagesPreferenceCategory.findPreference(Code.JAPANESE_KANA.name());
-      if (japanese != null) {
-        showDictionary(japanese);
-      }
-    }
-
-    /** Shows the state of the dictionary that Japanese braille needs; a click downloads it. */
-    private void showDictionary(Preference preference) {
-      JapaneseDictionary.State state = JapaneseDictionary.state(getContext());
-      if (state == JapaneseDictionary.State.MISSING) {
-        JapaneseDictionary.download(getContext(), /* retryNow= */ false);
-        state = JapaneseDictionary.state(getContext());
-      }
-      preference.setSummary(
-          switch (state) {
-            case MISSING -> getString(R.string.japanese_dictionary_missing);
-            case DOWNLOADING -> getString(R.string.japanese_dictionary_downloading);
-            case FAILED -> getString(R.string.japanese_dictionary_failed);
-            case READY -> null;
-          });
-      boolean retry =
-          state == JapaneseDictionary.State.MISSING || state == JapaneseDictionary.State.FAILED;
-      preference.setSelectable(retry);
-      preference.setOnPreferenceClickListener(
-          retry
-              ? p -> {
-                JapaneseDictionary.download(getContext(), /* retryNow= */ true);
-                return true;
-              }
-              : null);
     }
 
     private Preference createLanguagePreference(Code code) {

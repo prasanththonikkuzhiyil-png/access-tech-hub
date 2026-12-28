@@ -20,7 +20,6 @@ import android.content.Context;
 import androidx.annotation.Nullable;
 import io.github.aaron_gh.sandfly.braille.translate.BrailleTranslator;
 import io.github.aaron_gh.sandfly.braille.translate.TranslatorFactory;
-import io.github.aaron_gh.sandfly.braille.translate.japanese.JapaneseBrailleTranslator;
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils;
 import java.util.ArrayList;
 import java.util.List;
@@ -52,24 +51,6 @@ public class LibLouis implements TranslatorFactory {
       }
       case "BULGARIAN_COMP8" -> {
         return new LibLouisTranslator(context, codeName, "bg.tbl");
-      }
-      case "CANTONESE" -> {
-        return new LibLouisTranslator(context, codeName, "zh-hk.ctb");
-      }
-      case "CHINESE_TAIWAN" -> {
-        return new LibLouisTranslator(context, codeName, "zh-tw.ctb");
-      }
-      case "CHINESE_CHINA_CURRENT_WITH_TONES" -> {
-        return new LibLouisTranslator(context, codeName, "zhcn-g1.ctb");
-      }
-      case "CHINESE_CHINA_CURRENT_WITHOUT_TONES" -> {
-        return new LibLouisTranslator(context, codeName, "zh_CHN.tbl");
-      }
-      case "CHINESE_CHINA_TWO_CELLS" -> {
-        return new LibLouisTranslator(context, codeName, "zhcn-g2.ctb");
-      }
-      case "CHINESE_CHINA_COMMON" -> {
-        return new LibLouisTranslator(context, codeName, "zhcn-cbs.ctb");
       }
       case "CATALAN" -> {
         return new LibLouisTranslator(context, codeName, "ca.tbl");
@@ -189,25 +170,11 @@ public class LibLouis implements TranslatorFactory {
       case "ITALIAN_COMP8" -> {
         return new LibLouisTranslator(context, codeName, "it-it-comp8.utb");
       }
-      case "JAPANESE" -> {
-        return new LibLouisTranslator(context, codeName, "ja-kantenji-ucs2.utb");
-      }
-      case "JAPANESE_KANA" -> {
-        // Kana cells are the same in kantenji, so input is read back with its table.
-        return new JapaneseBrailleTranslator(
-            context, new LibLouisTranslator(context, codeName, "ja-kantenji-ucs2.utb"));
-      }
       case "KANNADA" -> {
         return new LibLouisTranslator(context, codeName, "kn.tbl");
       }
       case "KHMER" -> {
         return new LibLouisTranslator(context, codeName, "km-g1.utb");
-      }
-      case "KOREAN" -> {
-        return getBrailleTranslator(context, codeName, contractedMode, "ko-g1.ctb", "ko-g2.ctb");
-      }
-      case "KOREAN_2006" -> {
-        return getBrailleTranslator(context, codeName, contractedMode, "ko-2006-g1.ctb", "ko-2006-g2.ctb");
       }
       case "KURDISH" -> {
         return new LibLouisTranslator(context, codeName, "ckb.tbl");

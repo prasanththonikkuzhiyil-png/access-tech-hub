@@ -49,10 +49,7 @@ constructor(
    */
   enum class Script {
     LATIN,
-    CHINESE,
     DEVANAGARI,
-    JAPANESE,
-    KOREAN,
     TESSERACT,
   }
 
@@ -176,36 +173,19 @@ constructor(
     fun scriptOf(language: Locale): Script {
       val mlKit =
         when (language.script) {
-          "Hans",
-          "Hant",
-          "Hani" -> Script.CHINESE
-          "Jpan",
-          "Hira",
-          "Kana",
-          "Hrkt" -> Script.JAPANESE
-          "Kore",
-          "Hang" -> Script.KOREAN
           "Deva" -> Script.DEVANAGARI
           "" -> scriptOfLanguage(language.language)
+          // Chinese, Japanese and Korean are read online only, by the AI services, so their
+          // scripts are left to the Latin recognizer like any script without a model.
           else -> null
         }
       return mlKit
         ?: if (TesseractOcr.modelFor(language) != null) Script.TESSERACT else Script.LATIN
     }
 
-    /** The ML Kit recognizer of a language written in Chinese, Japanese, Korean or Devanagari. */
+    /** The ML Kit recognizer of a language written in Devanagari. */
     private fun scriptOfLanguage(language: String): Script? =
       when (language) {
-        "zh",
-        "yue",
-        "wuu",
-        "nan",
-        "hak",
-        "gan",
-        "hsn",
-        "cmn" -> Script.CHINESE
-        "ja" -> Script.JAPANESE
-        "ko" -> Script.KOREAN
         // Languages written in Devanagari.
         "hi",
         "mr",

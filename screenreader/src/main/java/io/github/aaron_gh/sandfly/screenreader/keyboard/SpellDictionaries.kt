@@ -106,14 +106,6 @@ object SpellDictionaries {
           552106,
           "869fe17ba4ee4b5401c60a666ee2d6a3dcc237f460b7294435df1cc6a799aa57",
         ),
-      WordLanguage.AR to
-        dictionary(
-          "ar",
-          86949,
-          "cec30b8621001e49618feb05aec1984c5fcfbf7d2ec309901d5cbf66585217a3",
-          7217161,
-          "2a3e5367f61c1583734db9d66734f5603e6be5c2d227cf5c5cd7e4ca586e34fe",
-        ),
       WordLanguage.BN to
         dictionary(
           "bn",

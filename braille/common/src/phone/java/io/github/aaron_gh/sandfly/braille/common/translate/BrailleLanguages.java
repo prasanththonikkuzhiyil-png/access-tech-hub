@@ -63,10 +63,8 @@ public class BrailleLanguages {
   public static final Locale LOCALE_IS = Locale.forLanguageTag("is");
   public static final Locale LOCALE_ID = Locale.forLanguageTag("id");
   public static final Locale LOCALE_IT = Locale.ITALIAN;
-  public static final Locale LOCALE_JP = Locale.JAPANESE;
   public static final Locale LOCALE_KA = Locale.forLanguageTag("ka");
   public static final Locale LOCALE_KM = Locale.forLanguageTag("km");
-  public static final Locale LOCALE_KO = Locale.KOREAN;
   public static final Locale LOCALE_KN = Locale.forLanguageTag("kn");
   public static final Locale LOCALE_LT = Locale.forLanguageTag("lt");
   public static final Locale LOCALE_LV = Locale.forLanguageTag("lv");
@@ -95,9 +93,6 @@ public class BrailleLanguages {
   public static final Locale LOCALE_UK = Locale.forLanguageTag("uk");
   public static final Locale LOCALE_UR = Locale.forLanguageTag("ur");
   public static final Locale LOCALE_VI = Locale.forLanguageTag("vi");
-  public static final Locale LOCALE_YUE = Locale.forLanguageTag("yue");
-  public static final Locale LOCALE_ZH_CN = Locale.SIMPLIFIED_CHINESE;
-  public static final Locale LOCALE_ZH_TW = Locale.TRADITIONAL_CHINESE;
 
   /** The locale of tables of no language, such as Unicode braille. */
   public static final Locale LOCALE_NONE = Locale.ROOT;
@@ -233,11 +228,6 @@ public class BrailleLanguages {
         R.string.code_user_facing_name_bulgarian_comp8,
         /* supportedContracted= */ false,
         /* eightDot= */ true),
-    CANTONESE(
-        LOCALE_YUE,
-        R.string.code_user_facing_name_catonese,
-        /* supportedContracted= */ false,
-        /* eightDot= */ false),
     CATALAN(
         LOCALE_CA,
         R.string.code_user_facing_name_ca_catalan,
@@ -252,31 +242,6 @@ public class BrailleLanguages {
         return new EditBufferCatalan(context, translator, sandFly);
       }
     },
-    CHINESE_CHINA_CURRENT_WITH_TONES(
-        LOCALE_ZH_CN,
-        R.string.code_user_facing_name_chinese_china_current_with_tones,
-        /* supportedContracted= */ false,
-        /* eightDot= */ false),
-    CHINESE_CHINA_CURRENT_WITHOUT_TONES(
-        LOCALE_ZH_CN,
-        R.string.code_user_facing_name_chinese_china_current_without_tones,
-        /* supportedContracted= */ false,
-        /* eightDot= */ false),
-    CHINESE_CHINA_TWO_CELLS(
-        LOCALE_ZH_CN,
-        R.string.code_user_facing_name_chinese_china_two_cells,
-        /* supportedContracted= */ false,
-        /* eightDot= */ false),
-    CHINESE_CHINA_COMMON(
-        LOCALE_ZH_CN,
-        R.string.code_user_facing_name_chinese_china_common,
-        /* supportedContracted= */ false,
-        /* eightDot= */ false),
-    CHINESE_TAIWAN(
-        LOCALE_ZH_TW,
-        R.string.code_user_facing_name_chinese_taiwan,
-        /* supportedContracted= */ false,
-        /* eightDot= */ false),
     CROATIAN(
         LOCALE_HR,
         R.string.code_user_facing_name_croatian,
@@ -610,18 +575,6 @@ public class BrailleLanguages {
         R.string.code_user_facing_name_italian_comp8,
         /* supportedContracted= */ false,
         /* eightDot= */ true),
-    // Standard Japanese braille, which reads kanji with the JTalk dictionary. First of the
-    // Japanese codes, so that it is the default for Japanese.
-    JAPANESE_KANA(
-        LOCALE_JP,
-        R.string.code_user_facing_name_japanese,
-        /* supportedContracted= */ false,
-        /* eightDot= */ false),
-    JAPANESE(
-        LOCALE_JP,
-        R.string.code_user_facing_name_japanese_kantenji,
-        /* supportedContracted= */ false,
-        /* eightDot= */ true),
     KANNADA(
         LOCALE_KN,
         R.string.code_user_facing_name_kannada,
@@ -632,23 +585,6 @@ public class BrailleLanguages {
         R.string.code_user_facing_name_khmer,
         /* supportedContracted= */ false,
         /* eightDot= */ false),
-    KOREAN_2006(
-        LOCALE_KO,
-        R.string.code_user_facing_name_korean_2006,
-        /* supportedContracted= */ true,
-        /* eightDot= */ false) {
-      @Override
-      EditBuffer createEditBuffer(
-          Context context,
-          SandFlySpeaker sandFly,
-          BrailleTranslator translator,
-          boolean contractedMode) {
-        if (contractedMode) {
-          return new EditBufferKorean2(context, translator, sandFly);
-        }
-        return new EditBufferKorean(context, translator, sandFly);
-      }
-    },
     // There are 3 kinds of Kurdish, each of them has different locale. It should be central Kurdish
     // but since it has been released, keep it as it.
     KURDISH(

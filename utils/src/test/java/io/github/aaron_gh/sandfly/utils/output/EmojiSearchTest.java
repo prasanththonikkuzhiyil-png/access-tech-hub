@@ -157,8 +157,17 @@ public class EmojiSearchTest {
 
   @Test
   public void read_namesInTheLanguage() {
+    EmojiSearch search =
+        EmojiSearch.read(RuntimeEnvironment.getApplication(), Locale.forLanguageTag("ml-IN"));
+    // CLDR's Malayalam name for 😀 starts with "കളിയാക്കി".
+    String word = "\u0D15\u0D33\u0D3F\u0D2F\u0D3E\u0D15\u0D4D\u0D15\u0D3F";
+    assertEquals("😀", search.find(word, 10).get(0).emoji());
+  }
+
+  @Test
+  public void read_usesEnglishWhereTheLanguageHasNoNames() {
+    // German names were removed, so its emoji are named in English.
     EmojiSearch search = EmojiSearch.read(RuntimeEnvironment.getApplication(), Locale.GERMAN);
-    // CLDR's German name for 😀 is "grinsendes Gesicht".
-    assertEquals("😀", search.find("grinsendes gesicht", 10).get(0).emoji());
+    assertEquals("😀", search.find("grinning face", 10).get(0).emoji());
   }
 }

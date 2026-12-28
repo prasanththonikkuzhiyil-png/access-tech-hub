@@ -196,15 +196,14 @@ public class EmojiNamesTest {
   }
 
   @Test
-  public void languagesSandFlyIsNotTranslatedInto() throws IOException {
-    assertEquals(Arrays.asList("👍🏽=bys bawd i fyny: arlliw croen canolog"), found(read("cy"), "👍🏽"));
-    assertEquals(Arrays.asList("👍=dole gumba juu"), found(read("sw"), "👍"));
+  public void namesInTheLanguagesThatStay() throws IOException {
+    assertEquals(Arrays.asList("👍=കൊള്ളാം"), found(read("ml"), "👍"));
+    assertEquals(Arrays.asList("👍=சூப்பர்"), found(read("ta"), "👍"));
   }
 
   @Test
-  public void otherLanguages() throws IOException {
-    assertEquals(
-        Arrays.asList("👍🏽=Daumen hoch: mittlere Hautfarbe"), found(read("de"), "👍🏽"));
+  public void namesInHindi() throws IOException {
+    assertEquals(Arrays.asList("👍🏽=थंब्स अप: गेहुँआ त्वचा"), found(read("hi"), "👍🏽"));
   }
 
   @Test
