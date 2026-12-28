@@ -62,31 +62,32 @@ enum class AiProvider(
     "https://openrouter.ai/settings/keys",
   ),
   OLLAMA("ollama", R.string.ai_provider_ollama, "https://ollama.com/v1", "https://ollama.com/settings/keys"),
-  // Services that can be reached from mainland China without a VPN (#62).
+  // The services below are reached at their international addresses and consoles, which anyone
+  // outside mainland China can use; their mainland addresses need a Chinese account.
   QWEN(
     "qwen",
     R.string.ai_provider_qwen,
-    "https://dashscope.aliyuncs.com/compatible-mode/v1",
-    "https://bailian.console.aliyun.com/?tab=model#/api-key",
+    "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+    "https://modelstudio.console.alibabacloud.com/",
   ),
   ZHIPU(
     "zhipu",
     R.string.ai_provider_zhipu,
-    "https://open.bigmodel.cn/api/paas/v4",
-    "https://open.bigmodel.cn/usercenter/apikeys",
+    "https://api.z.ai/api/paas/v4",
+    "https://z.ai/manage-apikey/apikey-list",
   ),
   DEEPSEEK(
     "deepseek",
     R.string.ai_provider_deepseek,
-    "https://api.deepseek.com/v1",
+    "https://api.deepseek.com",
     "https://platform.deepseek.com/api_keys",
   ),
-  KIMI("kimi", R.string.ai_provider_kimi, "https://api.moonshot.cn/v1", "https://platform.moonshot.cn/console/api-keys"),
+  KIMI("kimi", R.string.ai_provider_kimi, "https://api.moonshot.ai/v1", "https://platform.moonshot.ai/"),
   SILICONFLOW(
     "siliconflow",
     R.string.ai_provider_siliconflow,
-    "https://api.siliconflow.cn/v1",
-    "https://cloud.siliconflow.cn/account/ak",
+    "https://api.siliconflow.com/v1",
+    "https://cloud.siliconflow.com/account/ak",
   ),
   // Reads text from an image or a document through its Document AI Parse job API, rather than a chat
   // call: see SarvamOcr.

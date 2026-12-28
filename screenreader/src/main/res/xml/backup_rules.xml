@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android's backup and restore leaves the app's default preferences file out: it holds the API keys
+  the user entered, which must not travel to another device through a system backup. The app's own
+  Back up and restore excludes them too, and stays the way to carry settings across.
+-->
+<full-backup-content>
+  <exclude domain="sharedpref" path="com.accesstechhub.screenreader_preferences.xml" />
+  <exclude domain="device_sharedpref" path="com.accesstechhub.screenreader_preferences.xml" />
+</full-backup-content>

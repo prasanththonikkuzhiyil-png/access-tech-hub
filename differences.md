@@ -1813,7 +1813,7 @@ Access Tech Screen Reader Pro needs an internet connection. The agent, screen re
 
 ## Translation
 
-TalkBack has no translation commands. For these settings, see the user guide chapter [Translation](docs/user-guide/en/19-translation.md).
+TalkBack has no translation commands. For these settings, see the user guide chapter [Translation](docs/user-guide/en/18-translation.md).
 
 ### Translate the last spoken phrase
 

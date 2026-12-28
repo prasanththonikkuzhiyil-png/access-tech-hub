@@ -23,12 +23,12 @@ The app stores the following information in its own private storage on your phon
 - Your clipboard history, if you use it, which keeps items you copy until you clear it.
 - Your notification list, if you use it, which keeps notifications the app has read along with their text until you clear it.
 - Phrases that voice commands did not understand, which the app saves on your phone by default. Turning off Save phrases not understood deletes them.
-- Your scripts, sound themes, custom labels, spelling dictionaries, and any on-device AI or translation models you download.
+- Your scripts, sound themes, custom labels and spelling dictionaries.
 - The latest crash trace, if the app crashes, which stays on your phone until you clear it or choose to send a feedback report.
 
 ## Backups you export
 
-If you use Back up and restore to export your settings, the app saves a backup file to the folder you choose, outside the app's private storage. Your API keys are not included in a backup. Because you control that file, store it safely and be careful if you share or upload it elsewhere.
+If you use Back up and restore to export your settings, the app saves a backup file to the folder you choose, outside the app's private storage. Your API keys are not included in a backup. Android's own backup and device-to-device transfer leave the app's settings file out as well, so the keys in it do not travel to another device that way. Because you control that file, store it safely and be careful if you share or upload it elsewhere.
 
 ## What leaves the phone, and when
 
@@ -42,11 +42,11 @@ Once a day, or once an hour if you turn on beta builds, unless you turn it off i
 
 **AI services:** If you set up an online AI service with your own API key, for describing an image or screen, asking a question, dictation, live recognition, or understanding voice commands with AI, your API key and the relevant image, audio, screen text, or question are sent to the service you chose under its own terms. Do not use online AI screen description while sensitive information such as passwords, one-time codes, or banking screens is visible. If you do not set up an online AI service, none of this leaves your phone.
 
-**Translation:** On-device translation runs on your phone. The language models come from Google Play services, so a model is downloaded once; the text itself does not leave your phone. If you choose an online translation service, the text you translate is sent to that service under its own terms. If you turn on automatic online translation, screen text and notifications, including any sensitive text on screen, are sent to that service as they are read, which is why automatic translation stays off until you enable it.
+**Translation:** If you choose an online translation service, the text you translate is sent to that service under its own terms. If you turn on automatic online translation, screen text and notifications, including any sensitive text on screen, are sent to that service as they are read, which is why automatic translation stays off until you enable it.
 
 **Speech engines and system dictation:** If you choose a cloud-based text-to-speech engine, or use Android's system speech recognizer for dictation, the text or audio is processed by that provider under its own privacy policy.
 
-**Spelling dictionaries and on-device models:** If you choose to download a spelling dictionary, context model, or on-device AI model, the app downloads it from its public host.
+**Spelling dictionaries:** If you choose to download a spelling dictionary or context model, the app downloads it from its public host.
 
 **Scripts and sound themes:** If you fetch or update scripts or sound themes, the app connects to the source you configured. The two default sources included with the app are public GitHub pages.
 

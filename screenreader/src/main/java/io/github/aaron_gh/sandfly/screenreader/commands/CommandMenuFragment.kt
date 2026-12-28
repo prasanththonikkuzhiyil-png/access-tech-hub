@@ -31,6 +31,7 @@ import io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferen
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService
 import io.github.aaron_gh.sandfly.screenreader.commands.CommandMenus.Place
+import io.github.aaron_gh.sandfly.screenreader.documentvision.VisionCommands
 import io.github.aaron_gh.sandfly.screenreader.gesture.AppShortcutActions
 import io.github.aaron_gh.sandfly.screenreader.notifications.NotificationCodeFragment
 import io.github.aaron_gh.sandfly.screenreader.preference.PreferencesActivityUtils
@@ -137,6 +138,7 @@ class CommandMenuFragment :
     }
     if (!CommandMenus.isControl(place.menuId)) {
       screen.action(getString(R.string.menu_add_submenu)) { addSubmenu() }
+      screen.action(getString(R.string.menu_add_vision_folder)) { addVisionFolder() }
     }
 
     val current = screen.category(R.string.item_list_current)
@@ -209,6 +211,19 @@ class CommandMenuFragment :
         null
       }
     }
+  }
+
+  /**
+   * Adds the Vision folder: a submenu holding the Vision commands, for whoever wants them together
+   * in this menu. Each of them can also be added on its own, like any other command.
+   */
+  private fun addVisionFolder() {
+    val children = VisionCommands.values.map { CommandMenus.Command(it) }
+    save(
+      items() +
+        CommandMenus.Submenu(CommandMenus.newId(), getString(R.string.vision_folder), children)
+    )
+    rebuild()
   }
 
   private fun addSubmenu() {

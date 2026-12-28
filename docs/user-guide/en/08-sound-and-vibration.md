@@ -65,7 +65,7 @@ The built-in sounds are **Focus on an item**, **Focus on an actionable item**, *
 | **Unlock** | The phone is unlocked. A sound theme can give it a vibration. Not on watches. |
 | **Screen hidden** and **Screen shown** | The screen is hidden, or shown again. See [](#display). |
 | **Loading** | A description or other result is loading. |
-| **On-device AI model loading** | The on-device AI model is loading. |
+| **AI service working** | An AI service is working on a description, an answer or a transcription. |
 | **Browse mode on** and **Browse mode off** | Browse mode turns on or off. See [](#web). |
 | **Keyboard opened** and **Keyboard closed** | An on-screen keyboard opens or closes. |
 | **Access Tech Screen Reader notification** | Access Tech Screen Reader posts a notification on a notification channel without a sound. |

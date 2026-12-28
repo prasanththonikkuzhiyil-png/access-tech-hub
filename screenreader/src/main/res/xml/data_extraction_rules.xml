@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 12 and later: the default preferences file, which holds the API keys, is left out of both
+  cloud backup and device-to-device transfer.
+-->
+<data-extraction-rules>
+  <cloud-backup>
+    <exclude domain="sharedpref" path="com.accesstechhub.screenreader_preferences.xml" />
+    <exclude domain="device_sharedpref" path="com.accesstechhub.screenreader_preferences.xml" />
+  </cloud-backup>
+  <device-transfer>
+    <exclude domain="sharedpref" path="com.accesstechhub.screenreader_preferences.xml" />
+    <exclude domain="device_sharedpref" path="com.accesstechhub.screenreader_preferences.xml" />
+  </device-transfer>
+</data-extraction-rules>

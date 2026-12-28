@@ -97,7 +97,7 @@ The text is read as for **Read text on screen**. Both commands need Android 11 o
 
 **Document Vision** reads a document aloud a page at a time. It reads PDF, Word, text, Excel, PowerPoint, OpenDocument, RTF, HTML and EPUB documents, scanned pages and photographs of pages, printed or handwritten.
 
-1. Run **Document Vision**. It is in the **Vision** folder of the Functions menu, and you can assign it to a gesture or a key. See [](#descriptions-commands).
+1. Run **Document Vision**. It is a command like any other: assign it to a gesture or a key, or add it to a menu with **Commands**. To add the whole Vision group at once, use **Add the Vision folder** in a menu's editor. See [](#descriptions-commands).
 2. Choose a document. In another app, you can also share a document to Access Tech Screen Reader, or open one with it.
 
 A document is read online, where the accuracy is. The AI services set up on the phone are asked in turn: Sarvam first, because it reads Malayalam and handwriting; Gemini next, because it reads a whole document, charts and pictures included; then any other service with a key, which is given each page as a picture. A service that cannot read the document, refuses it or has run out of credits is passed over for the next one, and a document no service could read falls back to the phone's own reading, which the screen names.

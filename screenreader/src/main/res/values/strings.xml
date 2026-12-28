@@ -7421,10 +7421,11 @@
   <!-- Said at the bottom of Document Vision settings: where the voice list comes from. [CHAR LIMIT=NONE] -->
   <string name="document_vision_voice_note">The voices are the phone\'s text-to-speech voices. The AI service\'s own voices are not available yet.</string>
   <!-- Document Vision: the AI service that reads documents. -->
+  <string name="vision_folder">Vision</string>
+  <string name="menu_add_vision_folder">Add the Vision folder</string>
   <string name="document_vision_reading_heading">Reading</string>
   <string name="document_vision_provider">Reading service</string>
   <string name="document_vision_provider_automatic">Automatic, the services set up on the phone in turn</string>
   <string name="document_vision_provider_note">Automatic asks Sarvam first, then Gemini, then any other service with a key, and passes a document to the next service when one cannot read it.</string>
   <!-- The folder of the Functions menu that holds the vision commands. [CHAR LIMIT=40] -->
-  <string name="title_functions_menu_vision">Vision</string>
 </resources>

@@ -45,8 +45,7 @@ import io.github.aaron_gh.sandfly.utils.widget.DialogUtils
  * put on a gesture of its own. Clear, Paste and Input are shown disabled while no text field has
  * focus; the rest work on the focused text of any screen. The bottom buttons are Input, Cancel and
  * Recognition, one under the other so that a large font makes them taller instead of cutting their
- * names. Recognition offers the commands that describe the screen or an image, and the Vision
- * folder holds the commands of the Vision group, such as Document Vision.
+ * names. Recognition offers the commands that describe the screen or an image.
  *
  * The last item adds the item that was focused when the menu opened to the content blacklist for
  * its app, so that an announcement that is not wanted can be dropped without giving the command a
@@ -66,17 +65,10 @@ object FunctionsMenu {
    */
   internal class Item(
     @StringRes val title: Int,
-    @StringRes val command: Int?,
+    @StringRes val command: Int,
     val needsTextField: Boolean = false,
     val usesMenuFocus: Boolean = false,
-    /** The folder the row opens, or null when the row runs its command. */
-    val folder: Folder? = null,
   )
-
-  /** A folder of the menu, such as Vision, whose row opens the commands it holds. */
-  internal enum class Folder(@StringRes val title: Int) {
-    VISION(R.string.title_functions_menu_vision),
-  }
 
   /** The three buttons at the bottom of the menu, in the order it shows them. */
   internal enum class BottomButton(
@@ -108,17 +100,12 @@ object FunctionsMenu {
       Item(R.string.title_clipboard_history, R.string.shortcut_value_clipboard_history),
       Item(R.string.title_favorites, R.string.shortcut_value_favorites),
       Item(R.string.granular_editing_title, R.string.shortcut_value_granular_editing),
-      Item(R.string.title_functions_menu_vision, command = null, folder = Folder.VISION),
       Item(
         R.string.shortcut_content_blacklist_add,
         R.string.shortcut_value_content_blacklist_add,
         usesMenuFocus = true,
       ),
     )
-
-  /** The commands the Vision folder holds, in the order it shows them. */
-  internal val VISION =
-    listOf(Item(R.string.title_document_vision, R.string.shortcut_value_document_vision))
 
   /** The commands Recognition offers, in the order the chooser shows them. */
   internal val RECOGNITION =
@@ -184,17 +171,13 @@ object FunctionsMenu {
           item.title,
           enabled(item.needsTextField, hasTextField),
           onClick = {
-            val folder = item.folder
-            if (folder != null) {
-              alert?.dismiss()
-              showFolder(service, context, hasTextField, folder)
-            } else if (item.usesMenuFocus) {
+            if (item.usesMenuFocus) {
               // No wait for the focus to come back: this item needs none, and it shows the item it
               // kept with Add and Cancel, so the menu closes first to leave that dialog on its own.
               alert?.dismiss()
               service.addToContentBlacklist(focused)
             } else {
-              item.command?.let { closeAndRun(it) }
+              closeAndRun(item.command)
             }
           },
         ),
@@ -235,55 +218,15 @@ object FunctionsMenu {
           enabled(item.needsTextField, hasTextField),
           onClick = {
             alert?.dismiss()
-            val command = item.command
-            if (command != null) {
-              val value = service.getString(command)
-              Handler(Looper.getMainLooper())
-                .postDelayed({ service.performCommand(value) }, COMMAND_DELAY_MS)
-            }
+            val value = service.getString(item.command)
+            Handler(Looper.getMainLooper())
+              .postDelayed({ service.performCommand(value) }, COMMAND_DELAY_MS)
           },
         ),
       )
     }
     alert = showDialog(context, null, column)
   }
-
-  /** Offers the commands of [folder] over the screen in use, as Recognition offers its own. */
-  private fun showFolder(
-    service: SandFlyService,
-    context: Context,
-    hasTextField: Boolean,
-    folder: Folder,
-  ) {
-    var alert: A11yAlertDialogWrapper? = null
-    val column = column(context)
-    column.addView(heading(context, folder.title))
-    for (item in itemsOf(folder)) {
-      column.addView(
-        row(
-          context,
-          item.title,
-          enabled(item.needsTextField, hasTextField),
-          onClick = {
-            alert?.dismiss()
-            val command = item.command
-            if (command != null) {
-              val value = service.getString(command)
-              Handler(Looper.getMainLooper())
-                .postDelayed({ service.performCommand(value) }, COMMAND_DELAY_MS)
-            }
-          },
-        ),
-      )
-    }
-    alert = showDialog(context, null, column)
-  }
-
-  /** The items of [folder], in the order it shows them. */
-  private fun itemsOf(folder: Folder): List<Item> =
-    when (folder) {
-      Folder.VISION -> VISION
-    }
 
   /** Shows [column] in a Material dialog over the screen in use, focusing [title] first when given. */
   private fun showDialog(

@@ -69,6 +69,47 @@ class UpdateCheckerTest {
   }
 
   @Test
+  fun aBetaReleaseIsReadFromItsBetaAsset() {
+    val json = release(11, apk = UpdateChecker.BETA_PHONE_APK_NAME)
+    val update =
+      UpdateChecker.parseRelease(
+        json,
+        10,
+        "",
+        UpdateChecker.BETA_PHONE_APK_NAME,
+        UpdateChecker.PHONE_APK_NAME,
+      )
+    assertEquals(
+      "https://example.com/${UpdateChecker.BETA_PHONE_APK_NAME}",
+      update!!.downloadUrl,
+    )
+  }
+
+  @Test
+  fun aBetaBuildStillTakesAReleaseWithThePlainAsset() {
+    // A release published before the beta names existed carries the plain name only.
+    val update =
+      UpdateChecker.parseRelease(
+        release(11),
+        10,
+        "",
+        UpdateChecker.BETA_PHONE_APK_NAME,
+        UpdateChecker.PHONE_APK_NAME,
+      )
+    assertEquals("https://example.com/${UpdateChecker.PHONE_APK_NAME}", update!!.downloadUrl)
+  }
+
+  @Test
+  fun aWatchBetaTakesItsOwnNameThenTheOthers() {
+    val beta = UpdateChecker.BETA_WATCH_APK_NAME
+    val watch = UpdateChecker.WATCH_APK_NAME
+    val legacy = UpdateChecker.LEGACY_WATCH_APK_NAME
+    val update =
+      UpdateChecker.parseRelease(release(11, apk = legacy), 10, "", beta, watch, listOf(legacy))
+    assertEquals("https://example.com/$legacy", update!!.downloadUrl)
+  }
+
+  @Test
   fun olderOrSameBuildIsNotAnUpdate() {
     assertNull(UpdateChecker.parseRelease(release(10), 10, ""))
     assertNull(UpdateChecker.parseRelease(release(9), 10, ""))

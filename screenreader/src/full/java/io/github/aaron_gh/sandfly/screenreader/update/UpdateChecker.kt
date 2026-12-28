@@ -93,8 +93,12 @@ object UpdateChecker {
 
   /** The phone build. */
   @VisibleForTesting const val PHONE_APK_NAME = "AccessTechScreenReader.apk"
+  /** The phone build as the beta channel publishes it. */
+  @VisibleForTesting const val BETA_PHONE_APK_NAME = "AccessTechScreenReader-beta.apk"
   /** The watch build, so that a watch never installs the phone app. */
   @VisibleForTesting const val WATCH_APK_NAME = "AccessTechScreenReader-wear.apk"
+  /** The watch build as the beta channel publishes it. */
+  @VisibleForTesting const val BETA_WATCH_APK_NAME = "AccessTechScreenReader-wear-beta.apk"
   /**
    * The name the watch build had before. A release that does not carry the new name still carries
    * this one, and a watch takes it rather than be left on an old build.
@@ -138,7 +142,15 @@ object UpdateChecker {
         throw IOException("GitHub has no release")
       }
       try {
-        return newest(releases, BuildConfig.COMMIT_COUNT, BuildConfig.COMMIT_HASH, apkName())
+        val names = apkNames(context)
+        return newest(
+          releases,
+          BuildConfig.COMMIT_COUNT,
+          BuildConfig.COMMIT_HASH,
+          names.first(),
+          names.getOrNull(1),
+          names.drop(2),
+        )
       } catch (e: ApkMissingException) {
         // CI replaces a beta build's APK by deleting it and uploading the new one, which
         // takes a while; a check in between finds the release without it.
@@ -161,9 +173,20 @@ object UpdateChecker {
     currentBuild: Int,
     currentHash: String,
     apkName: String = PHONE_APK_NAME,
+    fallbackApkName: String? = null,
+    moreApkNames: List<String> = emptyList(),
   ): UpdateInfo? =
     releases
-      .mapNotNull { parseRelease(it, currentBuild, currentHash, apkName, otherApkName(apkName)) }
+      .mapNotNull {
+        parseRelease(
+          it,
+          currentBuild,
+          currentHash,
+          apkName,
+          fallbackApkName ?: otherApkName(apkName),
+          moreApkNames,
+        )
+      }
       .maxByOrNull { it.build }
 
   /**
@@ -226,8 +249,26 @@ object UpdateChecker {
     return connection
   }
 
-  private fun apkName(): String =
-    if (FormFactorUtils.isAndroidWear()) WATCH_APK_NAME else PHONE_APK_NAME
+  /**
+   * The names to look for in a release, best first. With Beta builds on, the beta channel's own
+   * name comes first, and the plain name after it so that a release published before the beta
+   * names existed still updates an older install. The watch keeps its oldest name last.
+   */
+  @VisibleForTesting
+  fun apkNames(context: Context): List<String> =
+    if (FormFactorUtils.isAndroidWear()) {
+      if (Updater.isDevBuildsEnabled(context)) {
+        listOf(BETA_WATCH_APK_NAME, WATCH_APK_NAME, LEGACY_WATCH_APK_NAME)
+      } else {
+        listOf(WATCH_APK_NAME, LEGACY_WATCH_APK_NAME)
+      }
+    } else {
+      if (Updater.isDevBuildsEnabled(context)) {
+        listOf(BETA_PHONE_APK_NAME, PHONE_APK_NAME)
+      } else {
+        listOf(PHONE_APK_NAME)
+      }
+    }
 
   /** The other name a release may carry the same build under, or null when there is none. */
   private fun otherApkName(apkName: String): String? =
@@ -243,6 +284,7 @@ object UpdateChecker {
     currentHash: String,
     apkName: String = PHONE_APK_NAME,
     fallbackApkName: String? = null,
+    moreApkNames: List<String> = emptyList(),
   ): UpdateInfo? {
     val release = JSONObject(json)
     val lines = release.optString("body").lines().map { it.trim() }
@@ -256,7 +298,7 @@ object UpdateChecker {
     val assets = release.getJSONArray("assets")
     val assetsByName = (0 until assets.length()).map { assets.getJSONObject(it) }
     val asset =
-      listOfNotNull(apkName, fallbackApkName).firstNotNullOfOrNull { name ->
+      (listOfNotNull(apkName, fallbackApkName) + moreApkNames).firstNotNullOfOrNull { name ->
         assetsByName.firstOrNull { it.optString("name") == name }
       } ?: throw ApkMissingException("The release has no $apkName")
     val downloadUrl = asset.getString("browser_download_url")
