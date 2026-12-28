@@ -5,8 +5,6 @@
     <!-- Title of the settings entry and screen for translation. [CHAR LIMIT=40] -->
     <string name="translation_title">Translation</string>
 
-    <!-- Translation service: ML Kit translation on the phone, with downloaded language models. [CHAR LIMIT=40] -->
-    <string name="translation_service_on_device">On-device</string>
     <!-- Translation service: the on-device AI model or AI service (Gemini, Claude and others) set up in Automatic descriptions. [CHAR LIMIT=40] -->
     <string name="translation_service_ai">AI service</string>
     <!-- Translation service. Product name. [CHAR LIMIT=40] -->
@@ -72,44 +70,6 @@
     <string name="translation_address_message">The address of a LibreTranslate server, such as https://libretranslate.com. Servers other than your own may need an API key.</string>
     <!-- Hint of the field for the LibreTranslate server address. [CHAR LIMIT=60] -->
     <string name="translation_address_hint">Address, such as https://libretranslate.com</string>
-    <!-- Setting: the languages downloaded for on-device translation. [CHAR LIMIT=40] -->
-    <string name="title_pref_translation_languages">On-device languages</string>
-    <!-- Summary of On-device languages. [CHAR LIMIT=NONE] -->
-    <string name="translation_languages_summary">Downloaded: <xliff:g id="languages" example="English, German">%1$s</xliff:g></string>
-    <!-- Action that downloads every language for on-device translation that isn't downloaded. [CHAR LIMIT=60] -->
-    <string name="title_pref_translation_download_all">Download all languages</string>
-    <!-- Message of the dialog of Download all languages: how many languages and their size. [CHAR LIMIT=NONE] -->
-    <plurals name="translation_download_all_message">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> language, about <xliff:g id="size" example="30 MB">%2$s</xliff:g>.</item>
-        <item quantity="other"><xliff:g id="count" example="57">%1$d</xliff:g> languages, about <xliff:g id="size" example="1.7 GB">%2$s</xliff:g>.</item>
-    </plurals>
-    <!-- Summary of Download all languages while they download. [CHAR LIMIT=NONE] -->
-    <string name="translation_download_all_progress">Downloading, <xliff:g id="done" example="12">%1$d</xliff:g> of <xliff:g id="total" example="57">%2$d</xliff:g></string>
-    <!-- Summary of Download all languages when every language is downloaded, and spoken when the downloads end. [CHAR LIMIT=NONE] -->
-    <string name="translation_all_downloaded">All languages downloaded</string>
-    <!-- Spoken when Download all languages ends with languages that failed to download. [CHAR LIMIT=NONE] -->
-    <plurals name="translation_download_all_failed">
-        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> language not downloaded</item>
-        <item quantity="other"><xliff:g id="count" example="3">%1$d</xliff:g> languages not downloaded</item>
-    </plurals>
-    <!-- Title of the dialog that stops Download all languages. [CHAR LIMIT=60] -->
-    <string name="translation_download_all_stop_title">Stop downloading languages?</string>
-    <!-- Button that stops Download all languages. [CHAR LIMIT=30] -->
-    <string name="translation_download_all_stop">Stop</string>
-    <!-- Switch: on-device language models download only on Wi-Fi. [CHAR LIMIT=60] -->
-    <string name="title_pref_translation_wifi_only">Download languages on Wi-Fi only</string>
-    <!-- A language in the On-device languages list whose model is on the phone. [CHAR LIMIT=NONE] -->
-    <string name="translation_language_downloaded"><xliff:g id="language" example="German">%1$s</xliff:g>, downloaded</string>
-    <!-- A language in the On-device languages list whose model is downloading. [CHAR LIMIT=NONE] -->
-    <string name="translation_language_downloading"><xliff:g id="language" example="German">%1$s</xliff:g>, downloading</string>
-    <!-- Title of the dialog that downloads a language for on-device translation. [CHAR LIMIT=60] -->
-    <string name="translation_download_title">Download <xliff:g id="language" example="German">%1$s</xliff:g>?</string>
-    <!-- Message of the dialog that downloads a language for on-device translation. [CHAR LIMIT=NONE] -->
-    <string name="translation_download_message">About 30 MB.</string>
-    <!-- Spoken when a language for on-device translation has downloaded. [CHAR LIMIT=NONE] -->
-    <string name="translation_download_done"><xliff:g id="language" example="German">%1$s</xliff:g> downloaded</string>
-    <!-- Spoken when a language for on-device translation failed to download. [CHAR LIMIT=NONE] -->
-    <string name="translation_download_failed"><xliff:g id="language" example="German">%1$s</xliff:g> not downloaded</string>
 
     <!-- Spoken when Translate last spoken phrase has no phrase. [CHAR LIMIT=NONE] -->
     <string name="translation_nothing">Nothing to translate</string>
@@ -123,8 +83,6 @@
     <string name="translation_error_no_key">Enter the <xliff:g id="service" example="DeepL">%1$s</xliff:g> API key in Translation settings.</string>
     <!-- Spoken when the LibreTranslate address is missing or invalid. [CHAR LIMIT=NONE] -->
     <string name="translation_error_no_address">Enter the <xliff:g id="service" example="LibreTranslate">%1$s</xliff:g> address in Translation settings.</string>
-    <!-- Spoken when the languages for on-device translation failed to download. [CHAR LIMIT=NONE] -->
-    <string name="translation_error_download">Languages for on-device translation could not be downloaded.</string>
     <!-- Spoken when a translation service can't be reached. [CHAR LIMIT=NONE] -->
     <string name="translation_error_connection"><xliff:g id="service" example="DeepL">%1$s</xliff:g> could not be reached.</string>
     <!-- Spoken when a translation service refuses the API key. [CHAR LIMIT=NONE] -->

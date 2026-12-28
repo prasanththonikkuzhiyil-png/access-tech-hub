@@ -31,7 +31,7 @@ enum class TranslationService(
   /** Where to get an API key, or empty when the service needs none. */
   val keyUrl: String = "",
 ) {
-  /** The on-device AI model or AI service chosen for translation. */
+  /** The AI service chosen for translation. */
   AI("ai", R.string.translation_service_ai),
   GOOGLE_CLOUD(
     "google_cloud",
@@ -69,7 +69,6 @@ object TranslationSettings {
   const val PREF_TARGET_VOICE = "pref_translation_target_voice"
   const val PREF_SAY_SOURCE = "pref_translation_say_source"
   const val PREF_COPY = "pref_translation_copy"
-  const val PREF_WIFI_ONLY = "pref_translation_wifi_only"
   const val PREF_MICROSOFT_REGION = "pref_translation_microsoft_region"
   const val PREF_LIBRETRANSLATE_ADDRESS = "pref_translation_libretranslate_address"
   const val PREF_AUTO = "pref_translation_auto"
@@ -179,8 +178,6 @@ object TranslationSettings {
   fun saySource(prefs: SharedPreferences): Boolean = prefs.getBoolean(PREF_SAY_SOURCE, false)
 
   fun copy(prefs: SharedPreferences): Boolean = prefs.getBoolean(PREF_COPY, false)
-
-  fun wifiOnly(prefs: SharedPreferences): Boolean = prefs.getBoolean(PREF_WIFI_ONLY, false)
 
   fun apiKey(prefs: SharedPreferences, service: TranslationService): String =
     GeminiApiKey.clean(prefs.getString(service.keyPref, null))

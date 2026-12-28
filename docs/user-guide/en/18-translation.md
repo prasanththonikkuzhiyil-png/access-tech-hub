@@ -1,6 +1,6 @@
 ## Translation {#translation}
 
-Access Tech Screen Reader can translate what it said last, the text of a text field, and, with automatic translation, all speech and notifications in other languages. Translations are made on the phone or by a translation service or AI service that you choose. Settings are in **Translation**.
+Access Tech Screen Reader can translate what it said last, the text of a text field, and, with automatic translation, all speech and notifications in other languages. Translations are made by a translation service or AI service that you choose. Settings are in **Translation**.
 
 ### Translate the last spoken phrase {#translation-last-phrase}
 
@@ -11,7 +11,7 @@ The command is in the **Reading** category in **Commands** and has no gesture by
 1. Move focus to an item, or let Access Tech Screen Reader read something.
 2. Run **Translate last spoken phrase**.
 
-Access Tech Screen Reader reads the translation. When the text is already in the target language, Access Tech Screen Reader says "Already in" and the language. With **On-device** and **Detect language**, text with letters in two scripts, such as English text with its role said in Arabic, is translated from the language of the script that has most of its letters. When there is nothing to translate, Access Tech Screen Reader says "Nothing to translate".
+Access Tech Screen Reader reads the translation. When the text is already in the target language, Access Tech Screen Reader says "Already in" and the language. When there is nothing to translate, Access Tech Screen Reader says "Nothing to translate".
 
 If you run the command again right after, Access Tech Screen Reader translates the same original text again, not the translation, so a language you changed in between takes effect. A translation is kept until the text or the settings change, so running the command again doesn't send the text to the service again.
 

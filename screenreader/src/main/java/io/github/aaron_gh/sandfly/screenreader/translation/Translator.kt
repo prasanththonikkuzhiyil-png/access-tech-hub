@@ -54,7 +54,6 @@ class Translator(context: Context) {
       .apply { allowCoreThreadTimeOut(true) }
   /** Counts requests, so that the result of one that was replaced is dropped. */
   private var request = 0
-  private var usedOnDevice = false
 
   sealed interface Result {
     data class Done(val translation: Translation) : Result
@@ -75,10 +74,7 @@ class Translator(context: Context) {
       else -> TranslationSettings.missing(prefs, service) == null
     }
 
-  /**
-   * Translates [text]. [onResult] gets [Result.Downloading] first when on-device models are
-   * downloaded, and then the translation or the failure.
-   */
+  /** Translates [text]. [onResult] gets the translation or the failure. */
   fun translate(text: String, onResult: (Result) -> Unit) {
     val id = ++request
     val source = TranslationSettings.source(prefs)
@@ -90,7 +86,7 @@ class Translator(context: Context) {
       if (source == null) TranslationSettings.secondTarget(prefs) else null,
       Downloads.WAIT,
     ) { result ->
-      if (id == request || result is Result.Downloading) onResult(result)
+      if (id == request) onResult(result)
     }
   }
 
@@ -234,107 +230,10 @@ class Translator(context: Context) {
     }
   }
 
-  private fun onDevice(
-    text: String,
-    source: String?,
-    target: String,
-    second: String?,
-    downloads: Downloads,
-    onDownloaded: () -> Unit,
-    report: (Result) -> Unit,
-    fail: (Kind, String) -> Unit,
-  ) {
-    val models = OnDeviceTranslations.get() ?: return fail(Kind.NOT_SET_UP, "")
-    usedOnDevice = true
-    val withSource: (String) -> Unit = { from ->
-      val to = if (second != null && from == target) second else target
-      val unsupported = listOf(from, to).firstOrNull { it !in models.languages }
-      when {
-        from == to -> report(Result.Done(Translation(text, from, to)))
-        unsupported != null -> fail(Kind.LANGUAGE, unsupported)
-        else -> withModels(models, from, to, downloads, onDownloaded, report, fail) {
-          models.translate(text, from, to) { translated ->
-            if (translated == null) fail(Kind.OTHER, "") else report(Result.Done(Translation(translated, from, to)))
-          }
-        }
-      }
-    }
-    if (source != null) {
-      withSource(source)
-    } else {
-      models.detect(text) { detected, unavailable ->
-        when {
-          detected != null && detected == target ->
-            withMajorityScript(models, text, detected, withSource)
-          detected != null -> withSource(detected)
-          unavailable -> fail(Kind.DETECTION_DOWNLOADING, "")
-          else -> fail(Kind.NOT_DETECTED, "")
-        }
-      }
-    }
-  }
-
-  /**
-   * Gives [withSource] the language of [text], identified as [detected], the target language. Text
-   * with letters in more than one script, such as an English item with its role spoken in Arabic,
-   * can be identified by its shorter part: when most of its letters are in one script, the text of
-   * that script is identified again, and the language found for it is used if it is another one.
-   */
-  private fun withMajorityScript(
-    models: OnDeviceTranslation,
-    text: String,
-    detected: String,
-    withSource: (String) -> Unit,
-  ) {
-    val majority = MixedScripts.majorityScriptText(text) ?: return withSource(detected)
-    models.detect(majority) { language, _ ->
-      val from = language?.takeIf { it in models.languages } ?: detected
-      if (from != detected) LogUtils.d(TAG, "Most letters in %s, not %s", from, detected)
-      withSource(from)
-    }
-  }
-
-  /** Runs [translate] once the models of [from] and [to], and English between them, are downloaded. */
-  private fun withModels(
-    models: OnDeviceTranslation,
-    from: String,
-    to: String,
-    downloads: Downloads,
-    onDownloaded: () -> Unit,
-    report: (Result) -> Unit,
-    fail: (Kind, String) -> Unit,
-    translate: () -> Unit,
-  ) {
-    val needed = listOf(from, to, ENGLISH).distinct()
-    if (needed.any { models.isDownloading(it) }) return fail(Kind.DOWNLOADING, "")
-    models.downloaded { downloaded ->
-      val missing = needed.filter { it !in downloaded }
-      if (missing.isEmpty()) return@downloaded translate()
-      if (downloads == Downloads.NONE) return@downloaded fail(Kind.DOWNLOADING, "")
-      report(Result.Downloading(missing))
-      val wifiOnly = TranslationSettings.wifiOnly(prefs)
-      var left = missing.size
-      var failed = false
-      for (language in missing) {
-        models.download(language, wifiOnly) { ok ->
-          failed = failed || !ok
-          if (--left > 0) return@download
-          when {
-            downloads == Downloads.START -> if (!failed) onDownloaded()
-            failed -> fail(Kind.CONNECTION, "")
-            else -> translate()
-          }
-        }
-      }
-      if (downloads == Downloads.START) fail(Kind.DOWNLOADING, "")
-    }
-  }
-
   private class FailureException(val failure: TranslationFailure) : Exception(failure.detail)
 
   private companion object {
     const val TAG = "Translator"
-    const val ENGLISH = "en"
     const val IDLE_SECONDS = 30L
 
     /**

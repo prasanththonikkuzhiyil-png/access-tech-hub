@@ -179,9 +179,9 @@ class AiServiceTest {
     assertTrue(AiService.isSetUp(prefs))
     assertEquals(AiProvider.DEEPSEEK, AiProvider.active(prefs))
     assertTrue(AiProvider.DEEPSEEK in AiProvider.choices(prefs))
-    assertEquals("https://api.deepseek.com/v1", AiService.address(prefs))
+    assertEquals("https://api.deepseek.com", AiService.address(prefs))
     assertEquals(
-      "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+      "https://api.z.ai/api/paas/v4/chat/completions",
       AiService.chatUrl(AiProvider.ZHIPU.address),
     )
   }
@@ -190,7 +190,7 @@ class AiServiceTest {
   fun theOldOtherServiceAtAServiceInChinaMovesToIt() {
     val prefs = FakeSharedPreferences()
     prefs.edit()
-      .putString("pref_ai_service_address", "https://api.moonshot.cn/v1/chat/completions")
+      .putString("pref_ai_service_address", "https://api.moonshot.ai/v1/chat/completions")
       .putString("pref_ai_service_model", "kimi")
       .putString("pref_ai_service_api_key", "key")
       .apply()
