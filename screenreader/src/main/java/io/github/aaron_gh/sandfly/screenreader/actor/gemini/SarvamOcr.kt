@@ -18,6 +18,7 @@ package io.github.aaron_gh.sandfly.screenreader.actor.gemini
 
 import android.os.Handler
 import android.os.Looper
+import androidx.annotation.VisibleForTesting
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import java.io.BufferedReader
 import java.io.IOException
@@ -77,7 +78,7 @@ object SarvamOcr {
     done: (String?, GeminiFailure?) -> Unit,
   ) {
     if (apiKey.isEmpty()) {
-      deliver(done, null, GeminiFailure(GeminiFailure.Kind.API_KEY, message = "No Sarvam key"))
+      deliver(done, null, serviceFailure(GeminiFailure.Kind.API_KEY, message = "No Sarvam key"))
       return
     }
     worker.execute {
@@ -85,15 +86,15 @@ object SarvamOcr {
       var failure: GeminiFailure? = null
       try {
         text = read(apiKey, jpeg, language, contentType)
-        if (text == null) failure = GeminiFailure(GeminiFailure.Kind.OTHER, message = "No text")
+        if (text == null) failure = serviceFailure(GeminiFailure.Kind.OTHER, message = "No text")
       } catch (e: GeminiFailureException) {
         failure = e.failure
       } catch (e: IOException) {
         LogUtils.w(TAG, "Reading failed: %s", e)
-        failure = GeminiFailure(GeminiFailure.Kind.NO_CONNECTION, message = e.message.orEmpty())
+        failure = serviceFailure(GeminiFailure.Kind.NO_CONNECTION, message = e.message.orEmpty())
       } catch (e: Exception) {
         LogUtils.w(TAG, "Reading failed: %s", e)
-        failure = GeminiFailure(GeminiFailure.Kind.OTHER, message = e.message.orEmpty())
+        failure = serviceFailure(GeminiFailure.Kind.OTHER, message = e.message.orEmpty())
       }
       deliver(done, text, failure)
     }
@@ -113,14 +114,14 @@ object SarvamOcr {
         "completed", "partially_completed" -> return results(apiKey, jobId)
         "failed", "rejected" ->
           throw GeminiFailureException(
-            GeminiFailure(GeminiFailure.Kind.OTHER, message = "Sarvam job $status.state")
+            serviceFailure(GeminiFailure.Kind.OTHER, message = "Sarvam job $status.state")
           )
         else -> {}
       }
       val left = TIMEOUT_MS - (System.currentTimeMillis() - started)
       if (left <= 0) {
         throw GeminiFailureException(
-          GeminiFailure(GeminiFailure.Kind.TIMEOUT, message = "Sarvam job took too long")
+          serviceFailure(GeminiFailure.Kind.TIMEOUT, message = "Sarvam job took too long")
         )
       }
       Thread.sleep(minOf(status.retryAfterMs ?: POLL_MS, left))
@@ -152,7 +153,7 @@ object SarvamOcr {
       val body = body(connection)
       return JSONObject(body).optString("job_id").takeIf { it.isNotEmpty() }
         ?: throw GeminiFailureException(
-          GeminiFailure(GeminiFailure.Kind.OTHER, connection.responseCode, message = "No job id")
+          serviceFailure(GeminiFailure.Kind.OTHER, connection.responseCode, message = "No job id")
         )
     } finally {
       connection.disconnect()
@@ -204,6 +205,23 @@ object SarvamOcr {
   }
 
   /** The response body, or a failure carrying the status and the service's message. */
+  /** The failure a status from the service means: 402 is an account that has run out of credits. */
+  @VisibleForTesting
+  fun kindOf(code: Int): GeminiFailure.Kind =
+    when (code) {
+      401, 403 -> GeminiFailure.Kind.API_KEY
+      402, 429 -> GeminiFailure.Kind.QUOTA
+      in 500..599 -> GeminiFailure.Kind.BUSY
+      else -> GeminiFailure.Kind.OTHER
+    }
+
+  /** A failure from Sarvam, marked as an AI service's, so that what is said of it does not say Gemini. */
+  private fun serviceFailure(
+    kind: GeminiFailure.Kind,
+    code: Int = 0,
+    message: String = "",
+  ): GeminiFailure = GeminiFailure(kind, code, message = message).fromAiService()
+
   private fun body(connection: HttpURLConnection): String {
     val code = connection.responseCode
     val stream = if (code in 200..299) connection.inputStream else connection.errorStream
@@ -212,14 +230,7 @@ object SarvamOcr {
         BufferedReader(InputStreamReader(input, Charsets.UTF_8)).readText()
       } ?: ""
     if (code !in 200..299) {
-      val kind =
-        when (code) {
-          401, 403 -> GeminiFailure.Kind.API_KEY
-          429 -> GeminiFailure.Kind.QUOTA
-          in 500..599 -> GeminiFailure.Kind.BUSY
-          else -> GeminiFailure.Kind.OTHER
-        }
-      throw GeminiFailureException(GeminiFailure(kind, code, message = text.take(200)))
+      throw GeminiFailureException(serviceFailure(kindOf(code), code, message = text.take(200)))
     }
     return text
   }

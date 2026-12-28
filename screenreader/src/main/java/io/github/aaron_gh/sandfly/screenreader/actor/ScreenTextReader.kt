@@ -33,7 +33,6 @@ import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiTextRequests
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiUse
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.DataFieldUtils
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiActor
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.GeminiFailure
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.OcrRouter
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.DefaultProgressToneProvider
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.progress.ProgressTonePlayer
@@ -205,7 +204,7 @@ class ScreenTextReader(
   }
 
   /** Speaks [answer], or why nothing was read, and recycles [image]. */
-  private fun speakAnswer(id: Int, image: Bitmap, answer: String?, failure: GeminiFailure?) {
+  private fun speakAnswer(id: Int, image: Bitmap, answer: String?, failure: OcrRouter.Refusal?) {
     image.recycle()
     if (id != generation) return
     tones.stop()

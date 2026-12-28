@@ -22,6 +22,7 @@ import android.graphics.Bitmap
 import android.os.Handler
 import android.os.Looper
 import android.util.Base64
+import androidx.annotation.VisibleForTesting
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
 import io.github.aaron_gh.sandfly.screenreader.BuildConfig
 import io.github.aaron_gh.sandfly.screenreader.R
@@ -69,22 +70,34 @@ object OcrRouter {
   fun language(locale: Locale?): String =
     if (locale != null && locale.language == "ml") SarvamOcr.MALAYALAM else SarvamOcr.DEFAULT_LANGUAGE
 
-  /** What to say when nothing was read because of [failure], or when no service could be asked. */
-  fun message(context: Context, failure: GeminiFailure?): String =
-    when {
-      failure == null -> context.getString(R.string.ocr_no_service)
-      failure.kind == GeminiFailure.Kind.NO_CONNECTION ->
-        context.getString(R.string.ocr_no_connection)
-      else -> context.getString(R.string.ocr_failed, failure.userMessage(context))
+  /** A service that could not read an image, and what it answered. */
+  class Refusal(val provider: AiProvider, val failure: GeminiFailure)
+
+  /** Thrown when a service could not read the image, so that the next one is asked. */
+  class Refused(val failure: GeminiFailure) : Exception(failure.logMessage)
+
+  /**
+   * What to say when nothing was read because of [refusal], or when no service could be asked. The
+   * service is named, so that a run-out of credits or a rejected key points at the right settings.
+   */
+  fun message(context: Context, refusal: Refusal?): String {
+    if (refusal == null) return context.getString(R.string.ocr_no_service)
+    val service = context.getString(refusal.provider.label)
+    return when (refusal.failure.kind) {
+      GeminiFailure.Kind.NO_CONNECTION -> context.getString(R.string.ocr_no_connection)
+      GeminiFailure.Kind.QUOTA -> context.getString(R.string.ocr_service_quota, service)
+      GeminiFailure.Kind.API_KEY -> context.getString(R.string.ocr_service_key, service)
+      else -> context.getString(R.string.ocr_failed, service, refusal.failure.userMessage(context))
     }
+  }
 
   /**
    * Reads the text in [image] with the AI services that can, or with [fallback] when none can or
    * all fail. [timeoutMs] caps the whole read, so a caller that can't wait, such as subtitle
    * reading, gives the services a few seconds and then has the phone read it. [fallback] reads the
    * image as the caller always has, and reports the text it read, or null. [done] gets the text, or
-   * null and the failure that ended the last attempt. Both run on the main thread, at most once
-   * each; the image is not recycled here.
+   * null and the refusal to speak when none read anything. Both run on the main thread, at most
+   * once each; the image is not recycled here.
    */
   fun read(
     context: Context,
@@ -92,7 +105,7 @@ object OcrRouter {
     language: String,
     timeoutMs: Long = DEFAULT_TIMEOUT_MS,
     fallback: ((String?) -> Unit) -> Unit,
-    done: (String?, GeminiFailure?) -> Unit,
+    done: (String?, Refusal?) -> Unit,
   ) {
     val prefs = SharedPreferencesUtils.getSharedPreferences(context.applicationContext)
     val asked = services(prefs)
@@ -103,39 +116,70 @@ object OcrRouter {
     }
     val deadline = System.currentTimeMillis() + timeoutMs
     worker.execute {
-      var failure: GeminiFailure? = null
       val jpeg = jpeg(image)
-      if (jpeg == null) {
-        failure = GeminiFailure(GeminiFailure.Kind.OTHER, message = "Image could not be read")
-      } else {
-        for (provider in asked) {
-          val left = deadline - System.currentTimeMillis()
-          if (left <= 0) {
-            failure = GeminiFailure(GeminiFailure.Kind.TIMEOUT, message = "Reading took too long")
-            break
-          }
-          try {
-            val text = ask(prefs, provider, jpeg, language, left)
-            if (!text.isNullOrBlank()) {
-              main.post { done(text, null) }
-              return@execute
+      val (text, refusal) =
+        if (jpeg == null) {
+          // The image itself could not be read, so no service is asked and the phone tries it.
+          null to
+            Refusal(
+              asked.first(),
+              GeminiFailure(GeminiFailure.Kind.OTHER, message = "Image could not be read"),
+            )
+        } else {
+          firstText(asked) { provider ->
+            val left = deadline - System.currentTimeMillis()
+            if (left <= 0) {
+              throw Refused(
+                GeminiFailure(GeminiFailure.Kind.TIMEOUT, message = "Reading took too long")
+              )
             }
-            failure = GeminiFailure(GeminiFailure.Kind.OTHER, message = "No text")
-          } catch (e: Failure) {
-            failure = e.failure
-            LogUtils.w(TAG, "%s could not read the image: %s", provider.id, e.failure)
-          } catch (e: IOException) {
-            failure = GeminiFailure(GeminiFailure.Kind.NO_CONNECTION, message = e.message.orEmpty())
-            LogUtils.w(TAG, "%s could not read the image: %s", provider.id, e)
-          } catch (e: Exception) {
-            failure = GeminiFailure(GeminiFailure.Kind.OTHER, message = e.message.orEmpty())
-            LogUtils.w(TAG, "%s could not read the image: %s", provider.id, e)
+            ask(prefs, provider, jpeg, language, left)
           }
         }
+      if (text != null) {
+        main.post { done(text, null) }
+        return@execute
       }
-      val last = failure
-      main.post { fallback { text -> main.post { done(text, if (text == null) last else null) } } }
+      main.post { fallback { phone -> main.post { done(phone, if (phone == null) refusal else null) } } }
     }
+  }
+
+  /**
+   * Reads with the first service that answers. [read] gives the text a service read, or throws
+   * [Refused] when it could not. Returns the text, or the refusal to speak when none read anything:
+   * a service that ran out of credits is preferred, so that the run-out is what the user hears.
+   */
+  @VisibleForTesting
+  fun firstText(
+    services: List<AiProvider>,
+    read: (AiProvider) -> String?,
+  ): Pair<String?, Refusal?> {
+    var last: Refusal? = null
+    var quota: Refusal? = null
+    for (provider in services) {
+      try {
+        val text = read(provider)
+        if (!text.isNullOrBlank()) return text to null
+        last = Refusal(provider, GeminiFailure(GeminiFailure.Kind.OTHER, message = "No text"))
+      } catch (e: Refused) {
+        val refusal = Refusal(provider, e.failure)
+        last = refusal
+        if (e.failure.kind == GeminiFailure.Kind.QUOTA) quota = refusal
+        LogUtils.w(TAG, "%s could not read the image: %s", provider.id, e.failure)
+      } catch (e: IOException) {
+        last =
+          Refusal(
+            provider,
+            GeminiFailure(GeminiFailure.Kind.NO_CONNECTION, message = e.message.orEmpty()),
+          )
+        LogUtils.w(TAG, "%s could not read the image: %s", provider.id, e)
+      } catch (e: Exception) {
+        last =
+          Refusal(provider, GeminiFailure(GeminiFailure.Kind.OTHER, message = e.message.orEmpty()))
+        LogUtils.w(TAG, "%s could not read the image: %s", provider.id, e)
+      }
+    }
+    return null to (quota ?: last)
   }
 
   /** The services that can read an image, in the order they are asked. */
@@ -187,10 +231,10 @@ object OcrRouter {
       latch.countDown()
     }
     if (!latch.await(left, TimeUnit.MILLISECONDS)) {
-      throw Failure(GeminiFailure(GeminiFailure.Kind.TIMEOUT, message = "Sarvam did not answer"))
+      throw Refused(GeminiFailure(GeminiFailure.Kind.TIMEOUT, message = "Sarvam did not answer"))
     }
     val error = failure
-    if (error != null) throw Failure(error)
+    if (error != null) throw Refused(error)
     return text
   }
 
@@ -198,19 +242,19 @@ object OcrRouter {
   private fun gemini(prefs: SharedPreferences, jpeg: ByteArray, left: Long): String {
     val key = GeminiApiKey.effectiveKey(prefs, BuildConfig.GEMINI_API_KEY)
     val payload = imageRequest(jpeg).toString()
-    var last: Failure? = null
+    var last: Refused? = null
     for (model in GeminiModel.chain(prefs)) {
       try {
         val answer =
           post("$GEMINI_URL$model:generateContent", mapOf("x-goog-api-key" to key), payload, left)
         return answerOf(JSONObject(answer))
-      } catch (e: Failure) {
+      } catch (e: Refused) {
         last = e
         val kind = e.failure.kind
         if (kind == GeminiFailure.Kind.API_KEY || kind == GeminiFailure.Kind.NO_CONNECTION) throw e
       }
     }
-    throw last ?: Failure(GeminiFailure(GeminiFailure.Kind.OTHER, message = "No Gemini model"))
+    throw last ?: Refused(GeminiFailure(GeminiFailure.Kind.OTHER, message = "No Gemini model"))
   }
 
   /** Reads [jpeg] with an OpenAI-compatible chat service. */
@@ -298,14 +342,14 @@ object OcrRouter {
       val kind =
         when (code) {
           401, 403 -> GeminiFailure.Kind.API_KEY
-          429 -> GeminiFailure.Kind.QUOTA
+          // 402 is an account that has run out of credits, as Sarvam answers.
+          402, 429 -> GeminiFailure.Kind.QUOTA
           in 500..599 -> GeminiFailure.Kind.BUSY
           else -> GeminiFailure.Kind.OTHER
         }
-      throw Failure(GeminiFailure(kind, code, message = text.take(200)))
+      throw Refused(GeminiFailure(kind, code, message = text.take(200)))
     }
     return text
   }
 
-  private class Failure(val failure: GeminiFailure) : Exception(failure.logMessage)
 }
