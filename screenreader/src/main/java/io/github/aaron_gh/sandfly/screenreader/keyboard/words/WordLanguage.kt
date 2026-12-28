@@ -40,94 +40,6 @@ enum class WordLanguage(
 ) {
   EN_US("en_us", "en-US", "English (US)", KeyLayout.QWERTY, capitalizedWords = setOf("i")),
   EN_GB("en_gb", "en-GB", "English (UK)", KeyLayout.QWERTY, capitalizedWords = setOf("i")),
-  DE(
-    "de",
-    "de-DE",
-    "Deutsch",
-    KeyLayout.QWERTZ,
-    variants = mapOf('a' to listOf('ä'), 'o' to listOf('ö'), 'u' to listOf('ü'), 's' to listOf('ß')),
-  ),
-  ES(
-    "es",
-    "es-ES",
-    "Español",
-    KeyLayout.QWERTY,
-    variants =
-      mapOf(
-        'a' to listOf('á'),
-        'e' to listOf('é'),
-        'i' to listOf('í'),
-        'n' to listOf('ñ'),
-        'o' to listOf('ó'),
-        'u' to listOf('ú', 'ü'),
-      ),
-  ),
-  FR(
-    "fr",
-    "fr-FR",
-    "Français",
-    KeyLayout.AZERTY,
-    variants =
-      mapOf(
-        'a' to listOf('à', 'â', 'æ'),
-        'e' to listOf('é', 'è', 'ê', 'ë'),
-        'i' to listOf('î', 'ï'),
-        'o' to listOf('ô', 'œ'),
-        'u' to listOf('ù', 'û', 'ü'),
-        'c' to listOf('ç'),
-        'y' to listOf('ÿ'),
-      ),
-  ),
-  PT_BR("pt_br", "pt-BR", "Português (Brasil)", KeyLayout.QWERTY, variants = PORTUGUESE_VARIANTS),
-  PT_PT("pt_pt", "pt-PT", "Português (Portugal)", KeyLayout.QWERTY, variants = PORTUGUESE_VARIANTS),
-  HU(
-    "hu",
-    "hu-HU",
-    "Magyar",
-    KeyLayout.QWERTZ,
-    variants =
-      mapOf(
-        'a' to listOf('á'),
-        'e' to listOf('é'),
-        'i' to listOf('í'),
-        'o' to listOf('ó', 'ö', 'ő'),
-        'u' to listOf('ú', 'ü', 'ű'),
-      ),
-  ),
-  TR(
-    "tr",
-    "tr-TR",
-    "Türkçe",
-    KeyLayout.QWERTY,
-    variants =
-      mapOf(
-        'c' to listOf('ç'),
-        'g' to listOf('ğ'),
-        'i' to listOf('ı'),
-        'ı' to listOf('i'),
-        'o' to listOf('ö'),
-        's' to listOf('ş'),
-        'u' to listOf('ü'),
-      ),
-  ),
-  RU("ru", "ru-RU", "Русский", KeyLayout.RUSSIAN, variants = mapOf('е' to listOf('ё'))),
-  UK("uk", "uk-UA", "Українська", KeyLayout.UKRAINIAN, variants = mapOf('г' to listOf('ґ'))),
-  AR(
-    "ar",
-    "ar",
-    "العربية",
-    KeyLayout.ARABIC,
-    // Hamza and the other letter forms often typed alike.
-    variants =
-      mapOf(
-        'ا' to listOf('أ', 'إ', 'آ'),
-        'د' to listOf('ذ'),
-        'ه' to listOf('ة'),
-        'ي' to listOf('ى', 'ئ'),
-        'ى' to listOf('ي'),
-        'و' to listOf('ؤ'),
-      ),
-  ),
   BN("bn", "bn-IN", "বাংলা", KeyLayout.QWERTY),
   HI("hi", "hi-IN", "हिन्दी", KeyLayout.QWERTY),
   ML("ml", "ml-IN", "മലയാളം", KeyLayout.QWERTY),
@@ -145,7 +57,7 @@ enum class WordLanguage(
 
   fun uppercase(text: String): String = text.uppercase(locale)
 
-  /** [word] with its first letter a capital, by this language's rules (Turkish i becomes İ). */
+  /** [word] with its first letter a capital, by this language's rules. */
   fun capitalize(word: String): String = word.replaceFirstChar { it.titlecase(locale) }
 
   /** [word], in lowercase, with the capital it is always written with, or null if it has none. */
@@ -169,13 +81,3 @@ enum class WordLanguage(
     fun fromCode(code: String?): WordLanguage? = entries.firstOrNull { it.code == code }
   }
 }
-
-private val PORTUGUESE_VARIANTS =
-  mapOf(
-    'a' to listOf('á', 'â', 'ã', 'à'),
-    'e' to listOf('é', 'ê'),
-    'i' to listOf('í'),
-    'o' to listOf('ó', 'ô', 'õ'),
-    'u' to listOf('ú', 'ü'),
-    'c' to listOf('ç'),
-  )

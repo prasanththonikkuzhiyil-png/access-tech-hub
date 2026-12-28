@@ -209,14 +209,6 @@ class WordSuggesterTest {
   }
 
   @Test
-  fun correctsGermanWithoutUmlauts() {
-    val list = javaClass.listFile("de.txt")
-    val suggester = WordSuggester(WordLanguage.DE, list, LearnedWords())
-    assertEquals("für", suggester.correction("fur", sentenceStart = false))
-    assertTrue(suggester.suggestions("mochte").contains("möchte"))
-  }
-
-  @Test
   fun neighbouringKeys() {
     assertTrue(KeyLayout.QWERTY.areNeighbours('e', 'r'))
     assertTrue(KeyLayout.QWERTY.areNeighbours('a', 'q'))

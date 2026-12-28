@@ -13,16 +13,17 @@ class LanguageTextRecognizerTest {
     LanguageTextRecognizer.scriptFor(tags.map(Locale::forLanguageTag))
 
   @Test
-  fun chineseLanguagesUseTheChineseRecognizer() {
-    assertEquals(Script.CHINESE, scriptFor("zh-CN"))
-    assertEquals(Script.CHINESE, scriptFor("zh-Hant-TW"))
-    assertEquals(Script.CHINESE, scriptFor("yue-HK"))
+  fun chineseJapaneseAndKoreanUseTheLatinRecognizer() {
+    // Their recognizers were removed with their models: the AI services read them online only.
+    assertEquals(Script.LATIN, scriptFor("zh-CN"))
+    assertEquals(Script.LATIN, scriptFor("zh-Hant-TW"))
+    assertEquals(Script.LATIN, scriptFor("yue-HK"))
+    assertEquals(Script.LATIN, scriptFor("ja-JP"))
+    assertEquals(Script.LATIN, scriptFor("ko-KR"))
   }
 
   @Test
   fun otherScriptsUseTheirRecognizers() {
-    assertEquals(Script.JAPANESE, scriptFor("ja-JP"))
-    assertEquals(Script.KOREAN, scriptFor("ko-KR"))
     assertEquals(Script.DEVANAGARI, scriptFor("hi-IN"))
     assertEquals(Script.DEVANAGARI, scriptFor("mr-IN"))
     assertEquals(Script.DEVANAGARI, scriptFor("ne-NP"))
@@ -125,10 +126,11 @@ class LanguageTextRecognizerTest {
   @Test
   fun theFirstLanguageInAnotherScriptIsUsed() {
     // The speech language is English and the phone's languages are English, then Chinese.
-    assertEquals(Script.CHINESE, scriptFor("en-US", "en-US", "zh-CN"))
-    assertEquals(Script.JAPANESE, scriptFor("ja-JP", "zh-CN"))
-    assertEquals(Script.KOREAN, scriptFor("fr-FR", "ko-KR", "hi-IN"))
+    assertEquals(Script.DEVANAGARI, scriptFor("en-US", "en-US", "hi-IN"))
+    assertEquals(Script.DEVANAGARI, scriptFor("fr-FR", "ne-NP", "hi-IN"))
     assertEquals(Script.DEVANAGARI, scriptFor("hi-IN", "ar-EG"))
+    // Chinese, Japanese and Korean take no recognizer of their own any more.
+    assertEquals(Script.LATIN, scriptFor("en-US", "en-US", "zh-CN"))
   }
 
   @Test
