@@ -58,7 +58,7 @@ For notifications on Samsung watches, see [](#notifications).
 
 #### Updates on watches {#devices-watch-updates}
 
-A watch updates to new builds of `AccessTechScreenReader-wear.apk`, as described in [](#updates). The watch downloads the update over its own Wi-Fi when Wi-Fi is available, not through the phone, and shows the progress in a notification. If the install prompt doesn't open, such as when the screen turned off during the download, tap the notification **Access Tech Screen Reader update downloaded**.
+A watch updates to new builds of `AccessTechScreenReader-wear.apk`, as described in [](#updates). The watch downloads the update over its own Wi-Fi when Wi-Fi is available, not through the phone, and shows the progress in the dialog of **Check for updates** and in a notification. If the install prompt doesn't open, such as when the screen turned off during the download, tap the notification **Access Tech Screen Reader update downloaded**.
 
 ### Android TV {#devices-tv}
 

@@ -221,6 +221,23 @@ class ResumableDownloadTest {
   }
 
   @Test
+  fun aCanceledDownload_stopsAndKeepsThePart() {
+    var canceled = false
+    val download =
+      ResumableDownload(
+        part,
+        ResumableDownload.identity(url, data.size.toLong()),
+        data.size.toLong(),
+        { URL(it).openConnection() as HttpURLConnection },
+        { _, _ -> canceled = true },
+        { canceled },
+      )
+    assertThrows(DownloadCancelledException::class.java) { download.attempt(url, isApi = false) }
+    assertTrue(part.isFile)
+    assertTrue("part has ${part.length()} bytes", part.length() < data.size)
+  }
+
+  @Test
   fun aCompletePart_isNotRequestedAgain() {
     val download = download()
     download.attempt(url, isApi = false)

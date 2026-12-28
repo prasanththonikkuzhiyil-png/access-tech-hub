@@ -21,6 +21,9 @@ import java.io.IOException
 /** A download failure that another attempt would not fix, such as HTTP 404. */
 internal class PermanentDownloadException(message: String) : IOException(message)
 
+/** The user canceled the download. Not a failure: the part stays, for the next download to resume. */
+internal class DownloadCancelledException : Exception("The download was canceled")
+
 /** Runs the attempts of an update download. */
 internal object DownloadRetry {
   /** The wait before each attempt after the first. Each attempt resumes what the last one left. */
@@ -48,9 +51,16 @@ internal object DownloadRetry {
    * Returns the result of [attempt], which gets the attempt number, and repeats it after an
    * [IOException] other than a [PermanentDownloadException]. Throws the exception of the last
    * attempt.
+   *
+   * [stop] ends the attempts with a [DownloadCancelledException] when it returns true, so that a
+   * download the user canceled does not wait to be tried again.
    */
   @Throws(IOException::class)
-  fun <T> run(sleep: (Long) -> Unit = { Thread.sleep(it) }, attempt: (Int) -> T): T {
+  fun <T> run(
+    sleep: (Long) -> Unit = { Thread.sleep(it) },
+    stop: () -> Boolean = { false },
+    attempt: (Int) -> T,
+  ): T {
     var retries = 0
     while (true) {
       try {
@@ -58,10 +68,12 @@ internal object DownloadRetry {
       } catch (e: PermanentDownloadException) {
         throw e
       } catch (e: IOException) {
+        if (stop()) throw DownloadCancelledException()
         if (retries == DELAYS_MS.size) {
           throw e
         }
         sleep(DELAYS_MS[retries++])
+        if (stop()) throw DownloadCancelledException()
       }
     }
   }

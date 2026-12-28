@@ -22,10 +22,11 @@
     <string name="update_notification_text_download">Build <xliff:g id="build" example="97">%1$d</xliff:g>. Tap to download and install.</string>
     <!-- Title of the dialog that offers to install a new build. [CHAR LIMIT=NONE] -->
     <string name="update_dialog_title">Access Tech Screen Reader build <xliff:g id="build" example="97">%1$d</xliff:g> is available</string>
-    <!-- Button in the update dialog that downloads and installs the new build. [CHAR LIMIT=20] -->
+    <!-- Button in the update dialog that installs the new build, which is downloaded already.
+         [CHAR LIMIT=20] -->
     <string name="update_dialog_install">Install</string>
-    <!-- Dialog button for a build that has to be downloaded before it can be installed. -->
-    <string name="update_dialog_download_install">Download and install</string>
+    <!-- Button in the update dialog that downloads the new build. [CHAR LIMIT=20] -->
+    <string name="update_dialog_download">Download</string>
 
     <!-- Toast shown when a manual update check starts. [CHAR LIMIT=NONE] -->
     <string name="update_checking">Checking for updates</string>
@@ -43,6 +44,14 @@
     <string name="update_ready_text">Tap to install.</string>
     <!-- Toast shown when the update cannot be downloaded. [CHAR LIMIT=NONE] -->
     <string name="update_download_failed">Could not download the update. Check the internet connection, then try again.</string>
+    <!-- Status line in the update dialog when the new build is downloaded. [CHAR LIMIT=NONE] -->
+    <string name="update_download_complete">Download complete</string>
+    <!-- Status line in the update dialog when the download stops because the user canceled it.
+         [CHAR LIMIT=NONE] -->
+    <string name="update_download_canceled">Download canceled</string>
+    <!-- Status line in the update dialog from the Cancel button until the download stops.
+         [CHAR LIMIT=NONE] -->
+    <string name="update_download_canceling">Stopping the download</string>
     <!-- Toast shown when the update cannot be installed. [CHAR LIMIT=NONE] -->
     <string name="update_install_failed">Could not install the update. Try again.</string>
     <!-- Toast shown when the user cancels the install. [CHAR LIMIT=NONE] -->

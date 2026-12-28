@@ -29,6 +29,9 @@ import java.net.HttpURLConnection
  * download is deleted before the first attempt. A resumed request sends the validator in
  * `If-Range`, so a server whose file changed answers with all of it. A range answer with another
  * validator deletes the part.
+ *
+ * [isCancelled] stops the download when the user cancels it, from the update window. The part keeps
+ * what arrived, so the next download continues where this one stopped.
  */
 internal class ResumableDownload(
   private val part: File,
@@ -39,6 +42,8 @@ internal class ResumableDownload(
   private val connect: (String) -> HttpURLConnection,
   /** Gets the bytes in the part so far and the whole size, or -1 when unknown. */
   private val onProgress: (Long, Long) -> Unit = { _, _ -> },
+  /** Returns true when the user canceled the download, which stops it at the next buffer. */
+  private val isCancelled: () -> Boolean = { false },
 ) {
   private val info = File(part.path + INFO_SUFFIX)
 
@@ -61,9 +66,11 @@ internal class ResumableDownload(
    * @throws PermanentDownloadException for an answer that another attempt would not change.
    * @throws IOException when the connection fails or the file is incomplete; the part keeps what
    *   arrived, for the next attempt.
+   * @throws DownloadCancelledException when [isCancelled] returns true; the part keeps what arrived.
    */
   @Throws(IOException::class)
   fun attempt(url: String, isApi: Boolean) {
+    if (isCancelled()) throw DownloadCancelledException()
     var have = if (part.isFile) part.length() else 0L
     if (expectedSize > 0 && have > expectedSize) {
       discard()
@@ -139,6 +146,7 @@ internal class ResumableDownload(
         FileOutputStream(part, append).use { output ->
           val buffer = ByteArray(BUFFER_SIZE)
           while (true) {
+            if (isCancelled()) throw DownloadCancelledException()
             val count = input.read(buffer)
             if (count < 0) break
             output.write(buffer, 0, count)

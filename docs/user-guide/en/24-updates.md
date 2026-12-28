@@ -23,7 +23,7 @@ By default, Access Tech Screen Reader offers only stable releases. To get develo
 Access Tech Screen Reader shows "Checking for updates", then one of these:
 
 - "Access Tech Screen Reader is up to date".
-- A dialog **Access Tech Screen Reader build** *number* **is available**, with the changes in the new build. For a stable release, the changes are the release notes. For a development build, they are the changes since the installed build. Choose **Install** to install it, or **Cancel**.
+- A dialog **Access Tech Screen Reader build** *number* **is available**, with the changes in the new build. For a stable release, the changes are the release notes. For a development build, they are the changes since the installed build. Choose **Download**, or **Install** when the new build is already downloaded, or **Cancel**. The dialog stays open while the new build downloads: it shows the percentage and a status line, and **Cancel** stops the download. See [](#updates-install).
 - "Could not check for updates. Check the internet connection", when GitHub can't be reached.
 
 While a new development build is being published, the check waits for it and tries again, for up to a minute.
@@ -38,18 +38,18 @@ Turn off **Auto-check for updates** to check only with **Check for updates**.
 
 ### Install an update {#updates-install}
 
-1. Tap the **Access Tech Screen Reader update available** notification, or choose **Download and install** in the dialog of **Check for updates**.
+1. Tap the **Access Tech Screen Reader update available** notification, or choose **Download** in the dialog of **Check for updates**.
 2. The first time, Android opens the setting that allows Access Tech Screen Reader to install apps, and Access Tech Screen Reader shows "Allow Access Tech Screen Reader to install apps, then try the update again". Turn on the setting, go back, and repeat step 1.
-3. Access Tech Screen Reader shows "Downloading update" and the progress of the download in a notification: the percentage, and after a few seconds the time left, such as "40%, 1 minute, 20 seconds left".
-4. When the download is complete, the Android install prompt opens. Choose **Update** or **Install**.
+3. The dialog stays open and shows the download: the percentage, and after a few seconds the time left, such as "40%, 1 minute, 20 seconds left", with **Cancel** to stop the download. Access Tech Screen Reader says the progress as it passes each 25%, and the same progress is in a notification, so that a download can be followed after the dialog is closed. A download that is stopped keeps what it downloaded, and **Download** continues it.
+4. When the download is complete, the dialog says "Download complete" and the Android install prompt opens. Choose **Update** or **Install**.
 
-If you cancel the Android prompt, the update stays downloaded. Choosing the update again installs that file instead of downloading it again, and its button says **Install**; the file is deleted once the update is installed, or when a newer build is offered.
+If you cancel the Android prompt, the update stays downloaded. Choosing the update again installs that file instead of downloading it again, and its button says **Install**; the file is deleted once the update is installed, or when a newer build is offered. The dialog stays open until the install prompt opens, so it is still there with **Install** when you come back from a cancelled prompt.
 
 From Android 10, a copy of the downloaded update is also saved in **Downloads**, in the folder **Access Tech Screen Reader**, named after the version, such as `AccessTechScreenReader-1.62.apk`, so that you can pass it to someone else. Access Tech Screen Reader installs from its own copy, not from this one. The copy in **Downloads** stays there after the update is installed, so you can pass it to someone else. When a newer update is downloaded, the older copy in that folder is deleted, so only one file sits there; the app never deletes the newest copy, so delete it yourself when you no longer need it, because it is about as large as the app. On a watch, no copy is saved.
 
 Access Tech Screen Reader restarts with the new build, with the same settings. If the install prompt doesn't open, such as when the screen turned off during the download, tap the notification **Access Tech Screen Reader update downloaded**. The notification goes away after 10 minutes.
 
-Access Tech Screen Reader installs only builds of Access Tech Screen Reader signed with the Access Tech Screen Reader key. If the download is something else, Access Tech Screen Reader shows "The download is not a build of this app, so it was not installed". When the connection drops, Access Tech Screen Reader retries up to five times, and continues the download where it stopped. If the download still fails, Access Tech Screen Reader shows "Could not download the update. Check the internet connection, then try again". Installing the same build again, before Access Tech Screen Reader restarts, continues the download.
+Access Tech Screen Reader installs only builds of Access Tech Screen Reader signed with the Access Tech Screen Reader key. If the download is something else, Access Tech Screen Reader shows "The download is not a build of this app, so it was not installed". When the connection drops, Access Tech Screen Reader retries up to five times, and continues the download where it stopped. If the download still fails, the dialog of **Check for updates** says "Could not download the update. Check the internet connection, then try again", and **Download** tries again; a download from the notification says the same in a message. Installing the same build again, before Access Tech Screen Reader restarts, continues the download.
 
 A build of Access Tech Screen Reader that you build yourself is signed with another key. Android doesn't install a Access Tech Screen Reader release over it, or the other way around. Uninstall one before you install the other.
 

@@ -95,6 +95,32 @@ class DownloadRetryTest {
   }
 
   @Test
+  fun stop_endsTheAttemptsWithoutWaiting() {
+    var attempts = 0
+    assertThrows(DownloadCancelledException::class.java) {
+      DownloadRetry.run<String>(sleep, stop = { true }) {
+        attempts++
+        throw IOException("HTTP 504")
+      }
+    }
+    assertEquals(1, attempts)
+    assertTrue(slept.isEmpty())
+  }
+
+  @Test
+  fun stop_afterTheWait_endsTheAttempts() {
+    var stopped = false
+    val sleeper: (Long) -> Unit = {
+      slept += it
+      stopped = true
+    }
+    assertThrows(DownloadCancelledException::class.java) {
+      DownloadRetry.run<String>(sleeper, stop = { stopped }) { throw IOException("HTTP 504") }
+    }
+    assertEquals(listOf(2_000L), slept)
+  }
+
+  @Test
   fun retryableStatuses() {
     listOf(408, 429, 500, 502, 503, 504).forEach { assertTrue(DownloadRetry.isRetryableStatus(it)) }
     listOf(200, 301, 400, 403, 404, 410).forEach { assertFalse(DownloadRetry.isRetryableStatus(it)) }

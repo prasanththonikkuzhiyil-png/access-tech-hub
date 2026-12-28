@@ -51,7 +51,6 @@ import io.github.aaron_gh.sandfly.screenreader.utils.NotificationUtils
 import io.github.aaron_gh.sandfly.utils.FormFactorUtils
 import io.github.aaron_gh.sandfly.utils.PreferenceSettingsUtils
 import io.github.aaron_gh.sandfly.utils.SharedPreferencesUtils
-import io.github.aaron_gh.sandfly.utils.material.A11yAlertDialogWrapper
 import io.github.aaron_gh.sandfly.screenreader.shizuku.PlayInstaller
 import io.github.aaron_gh.sandfly.screenreader.shizuku.ShizukuShell
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
@@ -267,7 +266,7 @@ object Updater {
         when {
           update == null -> toast(context, R.string.update_up_to_date)
           activity.isFinishing || activity.isDestroyed -> showNotification(context, update)
-          else -> showUpdateDialog(activity, update)
+          else -> UpdateDialog(activity, update).show()
         }
       }
     }
@@ -284,34 +283,6 @@ object Updater {
 
   private fun describe(context: Context, update: UpdateInfo): String =
     (listOf(notificationText(context, update)) + update.changes).joinToString("\n")
-
-  private fun showUpdateDialog(activity: Activity, update: UpdateInfo) {
-    val title: String
-    val message: String
-    if (update.move) {
-      title = activity.getString(R.string.update_move_title)
-      message = activity.getString(R.string.update_move_dialog_message)
-    } else {
-      title = activity.getString(R.string.update_dialog_title, update.build)
-      message =
-        update.changes
-          .joinToString("\n")
-          .ifEmpty { activity.getString(R.string.update_notification_text, update.build) }
-    }
-    A11yAlertDialogWrapper.materialDialogBuilder(activity)
-      .setTitle(title)
-      .setMessage(message)
-      .setPositiveButton(
-        if (readyApk(activity, update.build) != null) R.string.update_dialog_install
-        else R.string.update_dialog_download_install
-      ) { _, _ ->
-        install(activity, update.downloadUrl, update.apiDownloadUrl, update.size, update.build)
-      }
-      .setNegativeButton(android.R.string.cancel) { dialog, _ -> dialog.dismiss() }
-      .setCancelable(true)
-      .create()
-      .show()
-  }
 
   private fun showNotification(context: Context, update: UpdateInfo) {
     val intent =
@@ -348,6 +319,9 @@ object Updater {
   /**
    * Downloads the APK and opens the system install prompt. A build of this app updates it, and
    * SandFly installs as a new app. Anything else is refused.
+   *
+   * With [watch], an update window follows the download and can stop it; without one, the download
+   * is reported by its notification alone.
    */
   @JvmStatic
   @JvmOverloads
@@ -357,6 +331,7 @@ object Updater {
     apiDownloadUrl: String? = null,
     size: Long = -1L,
     build: Int = -1,
+    watch: DownloadWatch? = null,
   ) {
     val appContext = context.applicationContext
     // With the Play-installer setting on and Shizuku, the shell installs the update, so SandFly
@@ -378,6 +353,7 @@ object Updater {
         { toast(appContext, R.string.update_allow_install, Toast.LENGTH_LONG) },
         TOAST_AFTER_SCREEN_DELAY_MS,
       )
+      report(watch, DownloadWatch.Result.NEEDS_PERMISSION, R.string.update_allow_install)
       return
     }
     // An update downloaded before, whose install prompt was cancelled, is installed from the file
@@ -385,32 +361,45 @@ object Updater {
     val ready = if (build >= 0) readyApk(appContext, build) else null
     if (ready != null) {
       if (!installing.compareAndSet(false, true)) {
-        toast(appContext, R.string.update_already_downloading)
+        // An open window says it in its status line instead.
+        if (watch == null) toast(appContext, R.string.update_already_downloading)
+        report(watch, DownloadWatch.Result.BUSY, R.string.update_already_downloading)
         return
       }
       try {
         installApk(appContext, ready)
+        // The file is on the device already, so the install prompt follows at once, and the
+        // window has nothing left to show.
+        report(watch, DownloadWatch.Result.INSTALLING, null)
       } catch (e: WrongPackageException) {
         LogUtils.e(TAG, "Refused the update: %s", e.message)
-        mainHandler.post { toast(appContext, R.string.update_wrong_package, Toast.LENGTH_LONG) }
+        if (watch == null) {
+          mainHandler.post { toast(appContext, R.string.update_wrong_package, Toast.LENGTH_LONG) }
+        }
+        report(watch, DownloadWatch.Result.FAILED, R.string.update_wrong_package)
       } catch (e: Exception) {
         LogUtils.e(TAG, "Cannot install the update: %s", e)
-        mainHandler.post { toast(appContext, R.string.update_install_failed) }
+        if (watch == null) {
+          mainHandler.post { toast(appContext, R.string.update_install_failed) }
+        }
+        report(watch, DownloadWatch.Result.FAILED, R.string.update_install_failed)
       } finally {
         installing.set(false)
       }
       return
     }
     if (!downloading.compareAndSet(false, true)) {
-      toast(appContext, R.string.update_already_downloading)
+      if (watch == null) toast(appContext, R.string.update_already_downloading)
+      report(watch, DownloadWatch.Result.BUSY, R.string.update_already_downloading)
       return
     }
-    toast(appContext, R.string.update_downloading)
+    // An open window says that the download started in its status line.
+    if (watch == null) toast(appContext, R.string.update_downloading)
     downloadExecutor.execute {
       try {
         val apk =
           try {
-            download(appContext, downloadUrl, apiDownloadUrl, size)
+            download(appContext, downloadUrl, apiDownloadUrl, size, watch)
           } finally {
             // Set before downloading ends, so that the update counts as busy throughout.
             installing.set(true)
@@ -433,27 +422,32 @@ object Updater {
             )
           }
         }
+        // The window says the download is complete, and offers Install, until the prompt opens.
+        report(watch, DownloadWatch.Result.DOWNLOADED, R.string.update_download_complete)
         installApk(appContext, apk)
+      } catch (e: DownloadCancelledException) {
+        LogUtils.i(TAG, "The update download was canceled")
+        report(watch, DownloadWatch.Result.CANCELED, R.string.update_download_canceled)
       } catch (e: WrongPackageException) {
         LogUtils.e(TAG, "Refused the update: %s", e.message)
-        mainHandler.post { toast(appContext, R.string.update_wrong_package, Toast.LENGTH_LONG) }
+        if (watch == null) {
+          mainHandler.post { toast(appContext, R.string.update_wrong_package, Toast.LENGTH_LONG) }
+        }
+        report(watch, DownloadWatch.Result.FAILED, R.string.update_wrong_package)
       } catch (e: DownloadFailedException) {
         LogUtils.e(TAG, "Cannot download the update: %s", e)
-        mainHandler.post { toast(appContext, R.string.update_download_failed) }
+        if (watch == null) mainHandler.post { toast(appContext, R.string.update_download_failed) }
+        report(watch, DownloadWatch.Result.FAILED, R.string.update_download_failed)
       } catch (e: Exception) {
         LogUtils.e(TAG, "Cannot install the update: %s", e)
-        mainHandler.post { toast(appContext, R.string.update_install_failed) }
+        if (watch == null) mainHandler.post { toast(appContext, R.string.update_install_failed) }
+        report(watch, DownloadWatch.Result.FAILED, R.string.update_install_failed)
       } finally {
         installing.set(false)
       }
     }
   }
 
-  /**
-   * Downloads the APK, showing its progress in a notification. Each attempt resumes what the
-   * previous one downloaded, and a part left by a failed download is resumed by the next install of
-   * the same build. A watch downloads over its own Wi-Fi when it comes up, not through the phone.
-   */
   /** The APK of the update, in the app's own storage, kept until it is installed. */
   private fun apkFile(context: Context): File = UpdateFiles.apkFile(context)
 
@@ -498,7 +492,25 @@ object Updater {
     return if (action == UpdateApk.Action.INSTALL) file else null
   }
 
-  private fun download(context: Context, url: String, apiUrl: String?, size: Long): File {
+  /** Whether the update for [build] is on the device already, so the window offers Install. */
+  internal fun hasDownloadedUpdate(context: Context, build: Int): Boolean =
+    readyApk(context, build) != null
+
+  /**
+   * Downloads the APK, showing its progress in a notification and in the update window when [watch]
+   * is given. Each attempt resumes what the previous one downloaded, and a part left by a failed
+   * download is resumed by the next install of the same build. A watch downloads over its own Wi-Fi
+   * when it comes up, not through the phone.
+   *
+   * @throws DownloadCancelledException when [watch] canceled the download.
+   */
+  private fun download(
+    context: Context,
+    url: String,
+    apiUrl: String?,
+    size: Long,
+    watch: DownloadWatch?,
+  ): File {
     // Not the cache directory: with little free storage, Android deletes cache files to make room
     // for the install session, which would delete this APK before it is copied there.
     val directory = UpdateFiles.directory(context)
@@ -506,7 +518,7 @@ object Updater {
     val file = UpdateFiles.apkFile(context)
     file.delete()
     val fast = if (FormFactorUtils.isAndroidWear()) FastNetwork.request(context) else null
-    val progress = ProgressNotifier(context)
+    val progress = ProgressNotifier(context, watch)
     val download =
       ResumableDownload(
         UpdateFiles.partFile(context),
@@ -514,9 +526,10 @@ object Updater {
         size,
         { UpdateChecker.openConnection(context, it, fast?.network) },
         progress::onProgress,
+        { watch?.isCancelled() == true },
       )
     try {
-      DownloadRetry.run { attempt ->
+      DownloadRetry.run(stop = { watch?.isCancelled() == true }) { attempt ->
         val attemptUrl = DownloadRetry.urlFor(attempt, url, apiUrl)
         NetworkForeground.run { download.attempt(attemptUrl, attemptUrl == apiUrl) }
       }
@@ -533,8 +546,14 @@ object Updater {
     }
   }
 
-  /** Shows the download's percentage and time left, at most once a second. */
-  private class ProgressNotifier(private val context: Context) {
+  /**
+   * Shows the download's percentage and time left, at most once a second, in a notification and in
+   * the update window when one is open.
+   */
+  private class ProgressNotifier(
+    private val context: Context,
+    private val watch: DownloadWatch?,
+  ) {
     private val throughput = DownloadThroughput()
     private var shownAt = 0L
     private var shownText: String? = null
@@ -560,6 +579,7 @@ object Updater {
       if (text == shownText) return
       shownText = text
       showProgress(context, percent, text)
+      watch?.let { window -> mainHandler.post { window.reportProgress(percent, text) } }
     }
   }
 
@@ -843,6 +863,16 @@ object Updater {
       { toast(context, R.string.update_move_turn_on, Toast.LENGTH_LONG) },
       TOAST_AFTER_SCREEN_DELAY_MS,
     )
+  }
+
+  /** Tells the update window, when one is open, how the download it followed ended. */
+  private fun report(
+    watch: DownloadWatch?,
+    result: DownloadWatch.Result,
+    @StringRes message: Int?,
+  ) {
+    if (watch == null) return
+    mainHandler.post { watch.reportEnd(result, message) }
   }
 
   private fun toast(context: Context, @StringRes message: Int, duration: Int = Toast.LENGTH_SHORT) {
