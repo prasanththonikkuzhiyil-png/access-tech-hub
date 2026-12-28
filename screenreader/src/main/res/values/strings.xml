@@ -1218,8 +1218,6 @@
     <string name="reset_latency_settings_title">Reset all delay settings</string>
     <!-- Preference for single-tap activation. When enabled, the user can place accessibility focus on an item and activate it using a single tap, rather than the default double-tap. [CHAR LIMIT=NONE]-->
     <string name="title_pref_single_tap">Single-tap to activate</string>
-    <!-- Summary sub-text for single-tap activation. When enabled, the user can place accessibility focus on an item and activate it using a single tap, rather than the default double-tap. [CHAR LIMIT=NONE]-->
-    <string name="summary_pref_single_tap">Tap once on a focused item to activate. Faster navigation than double-tapping.</string>
     <!-- Summary of Single-tap to activate. The double-tap command is whatever the user assigned to the one-finger double-tap gesture. -->
     <string name="summary_pref_single_tap_command">A tap on or near the focused item runs the double-tap command</string>
     <!-- Title of the setting for how far from the focused item a single tap still activates it. -->
@@ -1331,8 +1329,6 @@
     <string name="title_pref_version_history">Version history</string>
     <!-- Label for the button to show help menu [CHAR LIMIT=40] -->
     <string name="title_pref_help">Help</string>
-    <!-- Label for the button to show terms of service [CHAR LIMIT=40] -->
-    <string name="title_pref_show_tos">Terms of Service</string>
     <!-- Label for the button to show privacy policy [CHAR LIMIT=40] -->
     <string name="title_pref_show_privacy_policy">Privacy policy</string>
     <!-- Category for assigning shortcuts to fingerprint sensor gestures. [CHAR LIMIT=40] -->
@@ -1721,10 +1717,6 @@
     <string name="keycombo_keymap_changes_activity_content_learn_more">Learn more about keymaps</string>
     <!-- TalkBack keyboard go to settings button. Click the button will open the TalkBack keyboard settings. [CHAR LIMIT=40] -->
     <string name="keycombo_go_to_settings">Go to Settings</string>
-    <!-- Keyboard new key map notification dialog. -->
-    <!-- TalkBack keyboard update modifier key dialog. -->
-    <!-- Content description of an icon to open TalkBack keyboard update modifier key dialog. [CHAR LIMIT=80] -->
-    <string name="keycombo_warning_content_description">More information about your modifier key</string>
 
     <!-- Keyboard key combination assignment dialog items -->
     <!-- Keymap group name title [CHAR LIMIT=40] -->
@@ -2661,7 +2653,6 @@
     Source: Summary subtext for the "Automatic descriptions" setting.
     Description: Explains what kinds of image captioning TackBack provides. [CHAR LIMIT=NONE]
   -->
-    <string name="summary_pref_auto_image_captioning">For icons, images, and text in images</string>
 
 
 
@@ -3351,18 +3342,6 @@
 
     <!-- Label for the TalkBack breakout menu when it contains no other items. [CHAR_LIMIT=100] -->
     <string name="title_local_breakout_no_items">No menu items.</string>
-    <!-- Label for the menu item to move to the next section within web content. [CHAR_LIMIT=40] -->
-    <string name="title_web_breakout_next_section">Next section</string>
-    <!-- Label for the menu item to move to the next list within web content. [CHAR_LIMIT=40] -->
-    <string name="title_web_breakout_next_list">Next list</string>
-    <!-- Label for the menu item to move to the next control within web content. [CHAR_LIMIT=40] -->
-    <string name="title_web_breakout_next_control">Next control</string>
-    <!-- Label for the menu item to move to the previous section within web content. [CHAR_LIMIT=40] -->
-    <string name="title_web_breakout_prev_section">Previous section</string>
-    <!-- Label for the menu item to move to the previous list within web content. [CHAR_LIMIT=40] -->
-    <string name="title_web_breakout_prev_list">Previous list</string>
-    <!-- Label for the menu item to move to the previous control within web content. [CHAR_LIMIT=40] -->
-    <string name="title_web_breakout_prev_control">Previous control</string>
     <!-- Label for the menu item to move the cursor to the beginning of editable text content. [CHAR_LIMIT=40] -->
     <string name="title_edittext_breakout_move_to_beginning">Move cursor to beginning</string>
     <!-- Label for the menu item to move the cursor to the end of editable text content. [CHAR_LIMIT=40] -->
@@ -6034,10 +6013,6 @@
   <!-- The hint description provided to users to report gesture issues. [CHAR_LIMIT=NONE]-->
   <string name="report_gesture_description">Here are gestures performed recently. Report which gesture is wrong and what is expected.</string>
 
-  <!-- The text about what's new in TalkBack 16.1. [CHAR_LIMIT=NONE]-->
-  <string name="update_welcome_sandfly_16.1">This Access Tech Screen Reader update introduces support for Describe screen in more languages and other quality improvements that make Access Tech Screen Reader easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Access Tech Screen Reader settings > Help and feedback > New features.</string>
-  <!-- The speech of the text about what's new in TalkBack 16.1. [CHAR_LIMIT=NONE]-->
-  <string name="update_welcome_sandfly_16.1_tts">This Access Tech Screen Reader update introduces support for Describe screen in more languages and other quality improvements that make Access Tech Screen Reader easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Access Tech Screen Reader settings then Help and feedback then New features.</string>
   <!-- The title of the Shortcut for dictation page. [CHAR_LIMIT=NONE]-->
   <string name="shortcut_for_dictation_title">Shortcut for voice typing</string>
   <!-- The content of the Shortcut for dictation page. [CHAR_LIMIT=NONE]-->

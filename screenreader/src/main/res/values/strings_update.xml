@@ -27,6 +27,9 @@
     <string name="update_dialog_install">Install</string>
     <!-- Button in the update dialog that downloads the new build. [CHAR LIMIT=20] -->
     <string name="update_dialog_download">Download</string>
+    <!-- Hint in the update dialog: the update notification carries the same download, which needs
+         no button of this dialog. [CHAR LIMIT=NONE] -->
+    <string name="update_dialog_notification_hint">The update notification can download and install it too.</string>
 
     <!-- Toast shown when a manual update check starts. [CHAR LIMIT=NONE] -->
     <string name="update_checking">Checking for updates</string>

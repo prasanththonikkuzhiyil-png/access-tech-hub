@@ -22,6 +22,7 @@ import android.view.View
 import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.ProgressBar
+import android.widget.ScrollView
 import android.widget.TextView
 import androidx.annotation.StringRes
 import io.github.aaron_gh.sandfly.libraries.utils.log.LogUtils
@@ -81,17 +82,23 @@ internal class UpdateDialog(private val activity: Activity, private val update: 
         orientation = LinearLayout.VERTICAL
         val padding = dp(24)
         setPadding(padding, 0, padding, 0)
+        // The notes scroll in an area of their own, so that the title and the buttons keep their
+        // place however long the notes are and however large the text.
+        if (!update.move) {
+          addView(notes())
+          addView(hint())
+        }
         addView(progress)
         addView(status)
       }
     val builder =
       A11yAlertDialogWrapper.materialDialogBuilder(activity)
         .setTitle(title())
-        .setMessage(message())
         .setView(column)
         .setPositiveButton(buttonLabel()) { _, _ -> }
         .setNegativeButton(android.R.string.cancel) { _, _ -> }
         .setCancelable(true)
+    if (update.move) builder.setMessage(message())
     dialog = builder.create()
     // A closed window has nothing left to show, and the download goes on without it.
     dialog.setOnDismissListener { watch.listener = null }
@@ -213,10 +220,54 @@ internal class UpdateDialog(private val activity: Activity, private val update: 
         .joinToString("\n")
         .ifEmpty { activity.getString(R.string.update_notification_text, update.build) }
 
+  /**
+   * The notes, in a scroll area no taller than [NOTES_SCREEN_SHARE] of the screen. The dialog's
+   * message held them before, and a long list of notes pushed the title above the top of the screen
+   * and the buttons below the bottom, where the screen reader could not reach them.
+   */
+  private fun notes(): ScrollView {
+    val text =
+      TextView(activity).apply {
+        setTextAppearance(android.R.style.TextAppearance_Material_Body1)
+        this.text = message()
+        val padding = dp(8)
+        setPadding(0, padding, 0, padding)
+        isFocusable = true
+      }
+    val screen = activity.resources.displayMetrics
+    val width = (screen.widthPixels - dp(24) * 2).coerceAtLeast(1)
+    text.measure(
+      View.MeasureSpec.makeMeasureSpec(width, View.MeasureSpec.AT_MOST),
+      View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED),
+    )
+    val tallest = (screen.heightPixels * NOTES_SCREEN_SHARE).toInt()
+    return ScrollView(activity).apply {
+      isFocusable = true
+      addView(text)
+      layoutParams =
+        LinearLayout.LayoutParams(
+          LinearLayout.LayoutParams.MATCH_PARENT,
+          minOf(text.measuredHeight, tallest),
+        )
+    }
+  }
+
+  /** Says that the update notification carries the same download, the way that needs no button. */
+  private fun hint(): TextView =
+    TextView(activity).apply {
+      setTextAppearance(android.R.style.TextAppearance_Material_Body2)
+      text = activity.getString(R.string.update_dialog_notification_hint)
+      val padding = dp(8)
+      setPadding(0, padding, 0, padding)
+    }
+
   private fun dp(value: Int): Int = (value * activity.resources.displayMetrics.density).toInt()
 
   companion object {
     private const val TAG = "UpdateDialog"
+
+    /** How much of the screen the notes may take, leaving the title and the buttons their room. */
+    private const val NOTES_SCREEN_SHARE = 0.55f
     private const val PERCENT_MAX = 100
     private const val SAID_QUARTER_PERCENT = 25
   }
