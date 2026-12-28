@@ -95,18 +95,18 @@ The text is read as for **Read text on screen**. Both commands need Android 11 o
 
 ### Read a document {#descriptions-document-vision}
 
-**Document Vision** reads a document aloud a page at a time. It reads PDF, Word, text, Excel, PowerPoint, OpenDocument, RTF, HTML and EPUB documents, scanned pages and photographs of pages, printed or handwritten.
+**Document Vision** reads a document aloud a page at a time. It reads PDF, Word, text, Excel, PowerPoint, OpenDocument text, RTF, HTML and EPUB documents, scanned pages and photographs of pages, printed or handwritten.
 
 1. Run **Document Vision**. It is a command like any other: assign it to a gesture or a key, or add it to a menu with **Commands**. To add the whole Vision group at once, use **Add the Vision folder** in a menu's editor. See [](#descriptions-commands).
 2. Choose a document. In another app, you can also share a document to Access Tech Screen Reader, or open one with it.
 
-A document is read online, where the accuracy is. The AI services set up on the phone are asked in turn: Sarvam first, because it reads Malayalam and handwriting; Gemini next, because it reads a whole document, charts and pictures included; then any other service with a key, which is given each page as a picture. A service that cannot read the document, refuses it or has run out of credits is passed over for the next one, and a document no service could read falls back to the phone's own reading, which the screen names.
+A document is read online, where the accuracy is. The AI services set up on the phone are asked in turn: Sarvam first, because it reads Malayalam and handwriting; Gemini next, because it reads a whole document, charts and pictures included; then any other service with a key, which is given each page as a picture. A service that cannot read the document, refuses it or has run out of credits is passed over for the next one.
 
 A PDF, a picture and a Word file are sent as they are; every other format is laid out as a PDF on the phone first and sent then. The line above the page names the service that read it, in words.
 
 Gemini, or another service that reads pictures, also looks at every page and says what the page shows, so that a chart, a table, a diagram or a picture is heard and not only its caption. What the page shows is said after the page's words, and is shown under them. A document needs an AI service key and an internet connection for this.
 
-When there is no connection, or the service can't read the document, the phone reads the text itself and the line above the page says so. That line names what read the page, such as "Page 3 of 12, read by Sarvam AI" or "Page 3 of 12, read by the phone". A document the phone read has no descriptions of its pictures.
+Without a connection, or if no service can read them, the phone itself reads Word, Excel, PowerPoint, OpenDocument text, RTF, HTML, EPUB and text files. PDFs, pictures and scans need a connection. The line above the page names what read it, such as "Page 3 of 12, read by Sarvam AI" or "Page 3 of 12, read by the phone". Pages read by the phone have no descriptions of their pictures.
 
 The page is shown as text, so any screen reader reads it, and its words can be selected and copied. The line above it says the page and what read it, such as "Page 3 of 12, read by Sarvam AI".
 
@@ -123,7 +123,7 @@ When no AI service has a key, the screen says so and offers **Settings**. A docu
 **Document Vision**, in **Image and screen descriptions**, has these settings, which are its own and not the reader's:
 
 - **Reading service**: the AI service that reads documents, or **Automatic**, which asks the services set up on the phone in turn. Choose one to try it first and still fall back on the others.
-- **Voice**: the voice Document Vision speaks with, or **The screen reader's voice**. The voices are the phone's text-to-speech voices. The voices of the AI service are not available yet.
+- **Voice**: the voice Document Vision speaks with, or **The screen reader's voice**. It uses the phone's text-to-speech engine and voices. Document Vision has its own voice, speed and volume settings, separate from the screen reader's. The voices of the AI service are not available yet.
 - **Speed**: how fast a page is read, from 50% to 200%.
 - **Volume**: how loud a page is read, from 0% to 100%.
 
