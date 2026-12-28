@@ -1307,6 +1307,12 @@ object Commands {
           R.string.title_share_screenshot,
           available = screenshots,
         )
+        // Reads a document aloud a page at a time, chosen from the phone or sent by another app.
+        gesture(
+          R.string.shortcut_value_document_vision,
+          R.string.title_document_vision,
+          available = !wear,
+        )
         // Every AI response can be reported, whichever feature gave it.
         gesture(R.string.shortcut_value_report_ai_response, R.string.shortcut_report_ai_response)
         // SandFly Pro's screen recognition commands, named by the module.

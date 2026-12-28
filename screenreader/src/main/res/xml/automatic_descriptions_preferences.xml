@@ -34,6 +34,13 @@
         android:targetPackage="@string/app_id"
         android:targetClass="io.github.aaron_gh.sandfly.screenreader.recognition.LiveRecognitionActivity" />
   </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference>
+  <!-- Document Vision reads a document aloud a page at a time; its row opens its own voice, speed
+       and volume. -->
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:fragment="io.github.aaron_gh.sandfly.screenreader.documentvision.DocumentVisionSettingsFragment"
+      android:key="pref_document_vision_screen"
+      android:persistent="false"
+      android:title="@string/title_document_vision" />
   <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
       android:fragment="io.github.aaron_gh.sandfly.screenreader.preference.base.GeminiSettingsFragment"
       android:key="@string/pref_gemini_settings_key"

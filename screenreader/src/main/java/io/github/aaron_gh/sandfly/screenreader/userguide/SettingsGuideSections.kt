@@ -193,6 +193,8 @@ object SettingsGuideSections : SettingsHelp.Provider {
       "$SANDFLY.actor.gemini.AiServicesFragment" to "descriptions-ai-services",
       "$SANDFLY.actor.gemini.AiProviderFragment" to "descriptions-set-up-service",
       "$SANDFLY.textrecognition.TextRecognitionModelsFragment" to "descriptions-text-models",
+      "$SANDFLY.documentvision.DocumentVisionSettingsFragment" to
+        "descriptions-document-vision-settings",
       // Scripts and custom labels.
       "$SANDFLY.scripting.ScriptsFragment" to "scripts",
       "$SANDFLY.scripting.ScriptSourcesFragment" to "scripts-sources",

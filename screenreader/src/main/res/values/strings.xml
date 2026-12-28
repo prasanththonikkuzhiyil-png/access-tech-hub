@@ -7361,4 +7361,70 @@
     <string name="reading_controls_standard_screen">Standard view navigation</string>
     <string name="reading_controls_web_screen">Web navigation</string>
     <string name="reading_controls_restore_default_order">Restore default order</string>
+  <!-- Document Vision: the screen that reads a document aloud a page at a time. Its name is the
+       title of the screen, of its command and of its settings. [CHAR LIMIT=40] -->
+  <string name="title_document_vision">Document Vision</string>
+  <!-- The button of the Document Vision screen that opens its menu: Translate, Copy, Share and
+       Settings. [CHAR LIMIT=20] -->
+  <string name="document_vision_more">More</string>
+  <!-- Document Vision's menu, and the four things it holds. [CHAR LIMIT=20] -->
+  <string name="document_vision_translate">Translate</string>
+  <string name="document_vision_copy">Copy</string>
+  <string name="document_vision_share">Share</string>
+  <string name="document_vision_settings">Settings</string>
+  <!-- The controls at the bottom of the Document Vision screen. [CHAR LIMIT=20] -->
+  <string name="document_vision_previous">Previous</string>
+  <string name="document_vision_play">Play</string>
+  <string name="document_vision_pause">Pause</string>
+  <string name="document_vision_next">Next</string>
+  <!-- Said on the Document Vision screen while a document is opened and read. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_reading">Reading the document</string>
+  <!-- Said on the Document Vision screen while a page is read, and until its text arrives. %1$d is the number of the page and %2$d the number of pages. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_reading_page">Reading page <xliff:g id="page" example="3">%1$d</xliff:g> of <xliff:g id="pages" example="12">%2$d</xliff:g></string>
+  <string name="document_vision_wait">Please wait</string>
+  <!-- Said above the page of a document. %1$d is the number of the page and %2$d the number of pages. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_page">Page <xliff:g id="page" example="3">%1$d</xliff:g> of <xliff:g id="pages" example="12">%2$d</xliff:g></string>
+  <string name="document_vision_page_translated">Page <xliff:g id="page" example="3">%1$d</xliff:g> of <xliff:g id="pages" example="12">%2$d</xliff:g>, translated</string>
+  <!-- Said above the page of a document, with what read it: an AI service's name, "read online", or "read on the phone" when the service could not be asked. %1$d is the number of the page, %2$d the number of pages and %3$s what read it. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_page_by">Page <xliff:g id="page" example="3">%1$d</xliff:g> of <xliff:g id="pages" example="12">%2$d</xliff:g>, read by <xliff:g id="reader" example="Sarvam AI">%3$s</xliff:g></string>
+  <!-- What read a document when the service could not be asked and the phone read it. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_read_on_phone">the phone</string>
+  <!-- What read a document when the service's name is not known, such as a page read one at a time. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_read_online">an AI service</string>
+  <!-- The description of what a page shows, under the page's words. %1$s is the description. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_picture">Picture on this page: <xliff:g id="description" example="A bar chart of sales by month">%1$s</xliff:g></string>
+  <!-- The same description, spoken after the page's words. %1$s is the description. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_picture_spoken">Picture on this page. <xliff:g id="description" example="A bar chart of sales by month">%1$s</xliff:g></string>
+  <string name="document_vision_page_empty">Nothing was read on this page.</string>
+  <string name="document_vision_no_text">No text could be read from this document.</string>
+  <string name="document_vision_unreadable">This document could not be opened.</string>
+  <string name="document_vision_copied">Page copied</string>
+  <string name="document_vision_translating">Translating the page</string>
+  <string name="document_vision_translate_failed">The page could not be translated.</string>
+  <!-- Said on the Document Vision screen when a document could not be read. %1$s is the name of the AI service. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_no_service">No AI service key is set. Add one in Settings, AI services.</string>
+  <string name="document_vision_no_connection">No internet connection.</string>
+  <string name="document_vision_quota"><xliff:g id="service" example="Sarvam AI">%1$s</xliff:g> has run out of credits.</string>
+  <string name="document_vision_key"><xliff:g id="service" example="Sarvam AI">%1$s</xliff:g> did not accept the key.</string>
+  <string name="document_vision_failed"><xliff:g id="service" example="Sarvam AI">%1$s</xliff:g> could not read this document.</string>
+  <string name="document_vision_too_large">This document is too large to read.</string>
+  <!-- Document Vision settings: the voice it speaks with, and the speed and volume it speaks at. [CHAR LIMIT=40] -->
+  <string name="document_vision_voice_heading">Voice</string>
+  <string name="document_vision_voice">Voice</string>
+  <string name="document_vision_speech_heading">Speech</string>
+  <string name="document_vision_speed">Speed</string>
+  <string name="document_vision_volume">Volume</string>
+  <!-- The voice of Document Vision when none is chosen: the reader's own. [CHAR LIMIT=60] -->
+  <string name="document_vision_voice_reader">The screen reader\'s voice</string>
+  <!-- Said in Document Vision settings when the engine's voices can't be listed, so the reader's voice is used. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_voice_unavailable">The phone\'s voices could not be listed. The screen reader\'s voice is used.</string>
+  <!-- Said at the bottom of Document Vision settings: where the voice list comes from. [CHAR LIMIT=NONE] -->
+  <string name="document_vision_voice_note">The voices are the phone\'s text-to-speech voices. The AI service\'s own voices are not available yet.</string>
+  <!-- Document Vision: the AI service that reads documents. -->
+  <string name="document_vision_reading_heading">Reading</string>
+  <string name="document_vision_provider">Reading service</string>
+  <string name="document_vision_provider_automatic">Automatic, the services set up on the phone in turn</string>
+  <string name="document_vision_provider_note">Automatic asks Sarvam first, then Gemini, then any other service with a key, and passes a document to the next service when one cannot read it.</string>
+  <!-- The folder of the Functions menu that holds the vision commands. [CHAR LIMIT=40] -->
+  <string name="title_functions_menu_vision">Vision</string>
 </resources>

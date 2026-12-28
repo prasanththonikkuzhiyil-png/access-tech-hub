@@ -107,6 +107,7 @@ import android.util.DisplayMetrics;
 import android.util.Log;
 import android.view.KeyEvent;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import io.github.aaron_gh.sandfly.screenreader.documentvision.DocumentVisionActivity;
 import io.github.aaron_gh.sandfly.screenreader.recognition.PictureDescriptionActivity;
 import io.github.aaron_gh.sandfly.screenreader.report.AiResponseReport;
 import io.github.aaron_gh.sandfly.screenreader.ActorState;
@@ -1664,6 +1665,11 @@ public class GestureController {
     } else if (action.equals(service.getString(R.string.shortcut_value_take_picture_and_describe))) {
       service.startActivity(
           new Intent(service, PictureDescriptionActivity.class)
+              .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+      result = true;
+    } else if (action.equals(service.getString(R.string.shortcut_value_document_vision))) {
+      service.startActivity(
+          new Intent(service, DocumentVisionActivity.class)
               .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
       result = true;
     } else if (action.equals(service.getString(R.string.shortcut_value_describe_image))) {

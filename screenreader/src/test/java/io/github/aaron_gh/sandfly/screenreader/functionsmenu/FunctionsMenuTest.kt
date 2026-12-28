@@ -19,6 +19,7 @@ package io.github.aaron_gh.sandfly.screenreader.functionsmenu
 import io.github.aaron_gh.sandfly.screenreader.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -26,7 +27,9 @@ import org.junit.Test
 class FunctionsMenuTest {
 
   @Test
-  fun itemsAreTheEditingCommandsInOrder() {
+  fun theEditingCommandsComeFirstInOrder() {
+    // The rows above the folder: the editing commands, in the order the menu shows them.
+    val commands = FunctionsMenu.ITEMS.takeWhile { it.folder == null }
     assertEquals(
       listOf(
         R.string.shortcut_clear_text,
@@ -37,9 +40,8 @@ class FunctionsMenuTest {
         R.string.title_clipboard_history,
         R.string.title_favorites,
         R.string.granular_editing_title,
-        R.string.shortcut_content_blacklist_add,
       ),
-      FunctionsMenu.ITEMS.map { it.title },
+      commands.map { it.title },
     )
     assertEquals(
       listOf(
@@ -51,9 +53,26 @@ class FunctionsMenuTest {
         R.string.shortcut_value_clipboard_history,
         R.string.shortcut_value_favorites,
         R.string.shortcut_value_granular_editing,
-        R.string.shortcut_value_content_blacklist_add,
       ),
-      FunctionsMenu.ITEMS.map { it.command },
+      commands.map { it.command },
+    )
+  }
+
+  @Test
+  fun theVisionFolderIsInTheMenuBeforeTheBlacklistItem() {
+    val folder = FunctionsMenu.ITEMS.single { it.folder == FunctionsMenu.Folder.VISION }
+    assertEquals(R.string.title_functions_menu_vision, folder.title)
+    assertNull(folder.command)
+    assertEquals(
+      listOf(R.string.shortcut_value_document_vision),
+      FunctionsMenu.VISION.map { it.command },
+    )
+    // After the folders come only the blacklist item, which acts on what the menu opened on.
+    assertEquals(
+      listOf(R.string.shortcut_value_content_blacklist_add),
+      FunctionsMenu.ITEMS.dropWhile { it.folder == null }
+        .filter { it.command != null }
+        .map { it.command },
     )
   }
 

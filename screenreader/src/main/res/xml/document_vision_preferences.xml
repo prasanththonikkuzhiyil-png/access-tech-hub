@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Document Vision's own reading service, voice, speed and volume. The voices are the
+     text-to-speech engine's, listed when the screen opens; the row at the bottom says which voice
+     is used while the AI service's own voices can't be listed. The reading service lists the AI
+     services set up on the phone, under Automatic. -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
+      android:key="pref_document_vision_reading_category"
+      android:title="@string/document_vision_reading_heading">
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteListPreference
+        android:defaultValue="auto"
+        android:key="pref_document_vision_provider"
+        android:summary="%s"
+        android:title="@string/document_vision_provider" />
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:key="pref_document_vision_provider_note"
+        android:selectable="false"
+        android:summary="@string/document_vision_provider_note" />
+  </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
+      android:key="pref_document_vision_voice_category"
+      android:title="@string/document_vision_voice_heading">
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteListPreference
+        android:defaultValue=""
+        android:key="pref_document_vision_voice"
+        android:summary="%s"
+        android:title="@string/document_vision_voice" />
+  </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
+      android:key="pref_document_vision_speech_category"
+      android:title="@string/document_vision_speech_heading">
+    <io.github.aaron_gh.sandfly.screenreader.preference.base.PercentSeekBarPreference
+        android:defaultValue="100"
+        android:key="pref_document_vision_speed"
+        android:title="@string/document_vision_speed" />
+    <io.github.aaron_gh.sandfly.screenreader.preference.base.PercentSeekBarPreference
+        android:defaultValue="100"
+        android:key="pref_document_vision_volume"
+        android:title="@string/document_vision_volume" />
+  </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
+  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+      android:key="pref_document_vision_voice_source"
+      android:selectable="false"
+      android:summary="@string/document_vision_voice_note" />
+</PreferenceScreen>
