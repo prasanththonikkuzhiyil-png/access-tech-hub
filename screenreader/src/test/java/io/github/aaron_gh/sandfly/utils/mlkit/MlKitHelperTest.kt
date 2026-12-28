@@ -291,7 +291,7 @@ class MlKitHelperTest {
     }
     val bitmap = Bitmap.createBitmap(20, 10, Bitmap.Config.ARGB_8888)
 
-    val task = helper.recognizeText(bitmap, 90, Script.JAPANESE)
+    val task = helper.recognizeText(bitmap, 90, Script.DEVANAGARI)
     idle()
     connector.connect(service)
     idle()
@@ -299,7 +299,7 @@ class MlKitHelperTest {
     val request = service.requests.single()
     assertEquals(MlKitProtocol.MSG_RECOGNIZE_TEXT, request.what)
     assertEquals(90, request.data.getInt(MlKitProtocol.KEY_ROTATION))
-    assertEquals("JAPANESE", request.data.getString(MlKitProtocol.KEY_SCRIPT))
+    assertEquals("DEVANAGARI", request.data.getString(MlKitProtocol.KEY_SCRIPT))
     assertEquals("Hello world\nÜber 你好", task.result.text)
     assertEquals(2, task.result.textBlocks.size)
   }

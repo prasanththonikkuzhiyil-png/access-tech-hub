@@ -48,7 +48,6 @@ public class LicencesFragment extends SandFlyBaseFragment {
     row("licence_luajava", R.string.title_licence_luajava, "luajava.txt");
     row("licence_word_lists", R.string.title_licence_word_lists, "word-lists.txt");
     row("licence_emoji_names", R.string.title_licence_emoji_names, "emoji-names.txt");
-    row("licence_libkuraji", R.string.title_licence_libkuraji, "libkuraji.txt");
     row(
         "licence_spelling_dictionaries",
         R.string.title_licence_spelling_dictionaries,

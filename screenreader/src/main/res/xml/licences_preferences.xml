@@ -24,10 +24,6 @@
       android:persistent="false"
       android:title="@string/title_licence_emoji_names" />
   <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
-      android:key="licence_libkuraji"
-      android:persistent="false"
-      android:title="@string/title_licence_libkuraji" />
-  <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
       android:key="licence_spelling_dictionaries"
       android:persistent="false"
       android:title="@string/title_licence_spelling_dictionaries" />

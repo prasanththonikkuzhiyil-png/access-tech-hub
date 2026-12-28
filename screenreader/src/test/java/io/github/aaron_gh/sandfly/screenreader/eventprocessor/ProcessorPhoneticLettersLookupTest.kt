@@ -74,14 +74,16 @@ class ProcessorPhoneticLettersLookupTest {
   }
 
   @Test
-  fun zhHansCnReadsZhCnLettersWithPosition() {
+  fun zhHansCnLettersFallBackToEnglish() {
+    // Chinese letter names were removed, so the shipped data names them in English, the last
+    // fallback of the lookup.
     assertEquals(
-      "第1个字母，alpha",
+      "alpha",
       ProcessorPhoneticLetters.getPhoneticLetterWithMap("zh-Hans-CN", "a", realPhoneticLetterMap())
         ?.toString(),
     )
     assertEquals(
-      "第26个字母，zulu",
+      "zulu",
       ProcessorPhoneticLetters.getPhoneticLetterWithMap("zh-Hans-CN", "Z", realPhoneticLetterMap())
         ?.toString(),
     )

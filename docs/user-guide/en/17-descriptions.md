@@ -31,7 +31,7 @@ The first time you run **Describe screen**, Access Tech Screen Reader shows the 
 
 ### Text recognition models {#descriptions-text-models}
 
-Text recognition on the phone reads Latin letters, Chinese, Japanese, Korean and Devanagari. For other scripts, it uses a model for the language, which you download first. Models are available for:
+Text recognition on the phone reads Latin letters and Devanagari. Chinese, Japanese and Korean text is read only online, by the AI services. For other scripts, it uses a model for the language, which you download first. Models are available for:
 
 - Cyrillic: Russian, Ukrainian, Belarusian, Bulgarian, Serbian, Macedonian, Kazakh, Kyrgyz, Tajik, Mongolian, Tatar, and Uzbek and Azerbaijani in Cyrillic. Other languages written in Cyrillic use the Russian model.
 - Arabic script: Arabic, Persian, Urdu, Pashto, Sindhi and Uyghur.

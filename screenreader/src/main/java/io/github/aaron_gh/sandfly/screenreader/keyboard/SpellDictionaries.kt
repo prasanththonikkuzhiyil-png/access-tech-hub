@@ -48,10 +48,9 @@ import java.util.concurrent.TimeUnit
  * ta.aff and ta.dic, which Hunspell does not skip. Each dictionary's licence is its
  * `<code>.LICENSE` in the same release, and is in **Licenses and credits**.
  *
- * The English and Arabic dictionaries come with a context model (a [ContextModel], gzipped), made
- * by tools/context_model.py from the Leipzig Corpora Collection, as `<code>.sfcm.gz` in the same
- * release. The Indian ones have none yet: they check spelling, but they do not suggest the next
- * word.
+ * The English dictionary comes with a context model (a [ContextModel], gzipped), made by
+ * tools/context_model.py from the Leipzig Corpora Collection, as `<code>.sfcm.gz` in the same
+ * release. The others have none yet: they check spelling, but they do not suggest the next word.
  */
 object SpellDictionaries {
   private const val TAG = "SandFlyKeyboardSpelling"
@@ -105,14 +104,6 @@ object SpellDictionaries {
           "8ae1f19d4840d957728ad90555d5a8dff6cc5c046279c95ff0c00fc0a0136c7b",
           552106,
           "869fe17ba4ee4b5401c60a666ee2d6a3dcc237f460b7294435df1cc6a799aa57",
-        ),
-      WordLanguage.AR to
-        dictionary(
-          "ar",
-          86949,
-          "cec30b8621001e49618feb05aec1984c5fcfbf7d2ec309901d5cbf66585217a3",
-          7217161,
-          "2a3e5367f61c1583734db9d66734f5603e6be5c2d227cf5c5cd7e4ca586e34fe",
         ),
       WordLanguage.BN to
         dictionary(
@@ -298,5 +289,4 @@ private val CONTEXT_MODELS: List<Triple<String, Long, String>> =
   listOf(
     Triple("en_us", 1998952L, "e8fbc071eb92ce3a9ee186a2d833ed0b30d2f66f3730fed1ba2250936e134515"),
     Triple("en_gb", 2000818L, "041c4976646229cd3e8cf15e4b010d3fbfa5be1baa738a3c6239a6b7425ea440"),
-    Triple("ar", 2004441L, "31dd469e4f4a521d0f4e461f005c7cde3fb4c5d3fe6e3cd3d112373166d79297"),
   )

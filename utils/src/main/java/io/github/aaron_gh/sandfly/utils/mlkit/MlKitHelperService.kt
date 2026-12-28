@@ -42,10 +42,7 @@ import com.google.mlkit.vision.text.Text
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.TextRecognizer
 import com.google.mlkit.vision.text.TextRecognizerOptionsInterface
-import com.google.mlkit.vision.text.chinese.ChineseTextRecognizerOptions
 import com.google.mlkit.vision.text.devanagari.DevanagariTextRecognizerOptions
-import com.google.mlkit.vision.text.japanese.JapaneseTextRecognizerOptions
-import com.google.mlkit.vision.text.korean.KoreanTextRecognizerOptions
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import java.io.File
 import java.util.concurrent.Executor
@@ -266,10 +263,7 @@ class MlKitHelperService : Service() {
     fun optionsFor(script: Script): TextRecognizerOptionsInterface =
       when (script) {
         Script.LATIN -> TextRecognizerOptions.DEFAULT_OPTIONS
-        Script.CHINESE -> ChineseTextRecognizerOptions.Builder().build()
         Script.DEVANAGARI -> DevanagariTextRecognizerOptions.Builder().build()
-        Script.JAPANESE -> JapaneseTextRecognizerOptions.Builder().build()
-        Script.KOREAN -> KoreanTextRecognizerOptions.Builder().build()
         // Read by Tesseract; never asked for.
         Script.TESSERACT ->
           throw MlKitException("Not an ML Kit recognizer", MlKitException.INVALID_ARGUMENT)

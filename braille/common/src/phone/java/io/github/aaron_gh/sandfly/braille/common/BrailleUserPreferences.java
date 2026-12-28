@@ -16,7 +16,6 @@
 
 package io.github.aaron_gh.sandfly.braille.common;
 
-import static io.github.aaron_gh.sandfly.braille.common.translate.BrailleLanguages.Code.KOREAN_2006;
 import static java.lang.Math.min;
 
 import android.content.Context;
@@ -30,7 +29,6 @@ import io.github.aaron_gh.sandfly.braille.common.Constants.BrailleType;
 import io.github.aaron_gh.sandfly.braille.common.translate.BrailleLanguages;
 import io.github.aaron_gh.sandfly.braille.common.translate.BrailleLanguages.Code;
 import io.github.aaron_gh.sandfly.braille.common.translate.GoogleTranslationResultCustomizer;
-import io.github.aaron_gh.sandfly.braille.common.translate.KoreanTranslationResultCustomizer;
 import io.github.aaron_gh.sandfly.braille.translate.GoogleBrailleTranslatorFactory;
 import io.github.aaron_gh.sandfly.braille.translate.TranslationResultCustomizer;
 import io.github.aaron_gh.sandfly.braille.translate.TranslatorFactory;
@@ -273,10 +271,6 @@ public class BrailleUserPreferences {
   }
 
   private static TranslationResultCustomizer getTranslationResultCustomizer(Context context) {
-    Code code = readCurrentActiveOutputCodeAndCorrect(context);
-    if (code == KOREAN_2006) {
-      return new KoreanTranslationResultCustomizer(context);
-    }
     return new GoogleTranslationResultCustomizer(context);
   }
 

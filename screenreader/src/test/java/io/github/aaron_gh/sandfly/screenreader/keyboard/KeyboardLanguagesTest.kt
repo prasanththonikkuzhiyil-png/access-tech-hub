@@ -62,39 +62,39 @@ class KeyboardLanguagesTest {
 
   @Test
   fun step_goesForwardAndWraps() {
-    val chosen = listOf(WordLanguage.EN_US, WordLanguage.ES, WordLanguage.FR)
-    assertEquals(WordLanguage.ES, KeyboardLanguages.step(chosen, WordLanguage.EN_US, next = true))
-    assertEquals(WordLanguage.FR, KeyboardLanguages.step(chosen, WordLanguage.ES, next = true))
-    assertEquals(WordLanguage.EN_US, KeyboardLanguages.step(chosen, WordLanguage.FR, next = true))
+    val chosen = listOf(WordLanguage.EN_US, WordLanguage.HI, WordLanguage.TA)
+    assertEquals(WordLanguage.HI, KeyboardLanguages.step(chosen, WordLanguage.EN_US, next = true))
+    assertEquals(WordLanguage.TA, KeyboardLanguages.step(chosen, WordLanguage.HI, next = true))
+    assertEquals(WordLanguage.EN_US, KeyboardLanguages.step(chosen, WordLanguage.TA, next = true))
   }
 
   @Test
   fun step_goesBackAndWraps() {
-    val chosen = listOf(WordLanguage.EN_US, WordLanguage.ES, WordLanguage.FR)
-    assertEquals(WordLanguage.FR, KeyboardLanguages.step(chosen, WordLanguage.EN_US, next = false))
-    assertEquals(WordLanguage.EN_US, KeyboardLanguages.step(chosen, WordLanguage.ES, next = false))
+    val chosen = listOf(WordLanguage.EN_US, WordLanguage.HI, WordLanguage.TA)
+    assertEquals(WordLanguage.TA, KeyboardLanguages.step(chosen, WordLanguage.EN_US, next = false))
+    assertEquals(WordLanguage.EN_US, KeyboardLanguages.step(chosen, WordLanguage.HI, next = false))
   }
 
   @Test
   fun step_fromALanguageNotChosen_startsAtAnEnd() {
-    val chosen = listOf(WordLanguage.EN_US, WordLanguage.ES)
-    assertEquals(WordLanguage.EN_US, KeyboardLanguages.step(chosen, WordLanguage.DE, next = true))
-    assertEquals(WordLanguage.ES, KeyboardLanguages.step(chosen, WordLanguage.DE, next = false))
+    val chosen = listOf(WordLanguage.EN_US, WordLanguage.HI)
+    assertEquals(WordLanguage.EN_US, KeyboardLanguages.step(chosen, WordLanguage.BN, next = true))
+    assertEquals(WordLanguage.HI, KeyboardLanguages.step(chosen, WordLanguage.BN, next = false))
     assertEquals(WordLanguage.EN_US, KeyboardLanguages.step(chosen, null, next = true))
   }
 
   @Test
   fun step_withFewerThanTwo_isNull() {
     assertNull(KeyboardLanguages.step(emptyList(), WordLanguage.EN_US, next = true))
-    assertNull(KeyboardLanguages.step(listOf(WordLanguage.ES), WordLanguage.EN_US, next = true))
-    assertNull(KeyboardLanguages.step(listOf(WordLanguage.ES), WordLanguage.ES, next = false))
+    assertNull(KeyboardLanguages.step(listOf(WordLanguage.HI), WordLanguage.EN_US, next = true))
+    assertNull(KeyboardLanguages.step(listOf(WordLanguage.HI), WordLanguage.HI, next = false))
   }
 
   @Test
   fun chosen_inTheOrderOfTheList_withoutUnknownCodes() {
     assertEquals(
-      listOf(WordLanguage.EN_US, WordLanguage.ES, WordLanguage.AR),
-      KeyboardLanguages.chosen(setOf("ar", "xx", "es", "en_us")),
+      listOf(WordLanguage.EN_US, WordLanguage.BN, WordLanguage.HI),
+      KeyboardLanguages.chosen(setOf("hi", "xx", "bn", "en_us")),
     )
     assertEquals(emptyList<WordLanguage>(), KeyboardLanguages.chosen(null))
   }
@@ -102,30 +102,30 @@ class KeyboardLanguagesTest {
   @Test
   fun switches_onlyWithTwoOrMore() {
     assertFalse(KeyboardLanguages.switches(context, prefs))
-    choose("es")
+    choose("hi")
     assertFalse(KeyboardLanguages.switches(context, prefs))
-    choose("es", "en_us")
+    choose("hi", "en_us")
     assertTrue(KeyboardLanguages.switches(context, prefs))
   }
 
   @Test
   fun switchLanguage_setsTheWordListLanguage() {
-    choose("en_us", "es")
+    choose("en_us", "hi")
     setWordList("en_us")
-    assertEquals(WordLanguage.ES, KeyboardLanguages.switchLanguage(context, prefs, next = true))
-    assertEquals(WordLanguage.ES, wordList())
+    assertEquals(WordLanguage.HI, KeyboardLanguages.switchLanguage(context, prefs, next = true))
+    assertEquals(WordLanguage.HI, wordList())
     assertEquals(WordLanguage.EN_US, KeyboardLanguages.switchLanguage(context, prefs, next = true))
     assertEquals(WordLanguage.EN_US, wordList())
-    assertEquals(WordLanguage.ES, KeyboardLanguages.switchLanguage(context, prefs, next = false))
-    assertEquals(WordLanguage.ES, wordList())
+    assertEquals(WordLanguage.HI, KeyboardLanguages.switchLanguage(context, prefs, next = false))
+    assertEquals(WordLanguage.HI, wordList())
   }
 
   @Test
   fun switchLanguage_spellCheckerFollowsUnlessSetApart() {
-    choose("en_us", "es")
+    choose("en_us", "hi")
     setWordList("en_us")
     KeyboardLanguages.switchLanguage(context, prefs, next = true)
-    assertEquals(WordLanguage.ES, SpellingSettings.language(context, prefs))
+    assertEquals(WordLanguage.HI, SpellingSettings.language(context, prefs))
     prefs.edit {
       putString(context.getString(R.string.pref_sandfly_keyboard_spell_language_key), "en_gb")
     }
@@ -136,7 +136,7 @@ class KeyboardLanguagesTest {
 
   @Test
   fun switchLanguage_withOneLanguage_changesNothing() {
-    choose("es")
+    choose("hi")
     setWordList("en_us")
     assertNull(KeyboardLanguages.switchLanguage(context, prefs, next = true))
     assertEquals(WordLanguage.EN_US, wordList())
