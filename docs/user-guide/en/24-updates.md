@@ -4,16 +4,16 @@ Access Tech Screen Reader updates itself from the Access Tech Screen Reader rele
 
 Some features need permissions that Android grants only through adb, the Android Debug Bridge. Access Tech Screen Reader can get them through Shizuku, or through root on a rooted device. The setting for root is in **Shizuku and root**.
 
-### Stable releases and development builds {#updates-channels}
+### Stable releases and beta builds {#updates-channels}
 
 Access Tech Screen Reader is published in two kinds of builds:
 
-- Stable releases, named by version, such as Access Tech Screen Reader 0.6.0. They are on the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases).
-- Development builds, built from each change to Access Tech Screen Reader. They get changes sooner than stable releases, and are tested less.
+- Stable releases, named by version, such as Access Tech Screen Reader 0.6.0. They are on the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-stable/releases).
+- Beta builds, built from each change to Access Tech Screen Reader. They get changes sooner than stable releases, and are tested less.
 
 Each build has a build number, which goes up with each change. **Updates and installation** > **Check for updates** shows the version and build number of the installed Access Tech Screen Reader, such as "Version 0.6.1, build 1234".
 
-By default, Access Tech Screen Reader offers only stable releases. To get development builds too, turn on **Updates and installation** > **Advanced** > **Development builds**. **Development builds** and **Simulate Google Play install** are under the **Advanced** heading at the end of **Updates and installation**, after **Check for updates** and **Auto-check for updates**. Access Tech Screen Reader then offers whichever build is newer, a development build or a stable release, and checks for updates about once an hour instead of once a day.
+By default, Access Tech Screen Reader offers only stable releases, from the stable releases page. To get beta builds too, turn on **Updates and installation** > **Advanced** > **Beta builds**. **Beta builds** and **Simulate Google Play install** are under the **Advanced** heading at the end of **Updates and installation**, after **Check for updates** and **Auto-check for updates**. Access Tech Screen Reader then reads the beta builds' releases as well as the stable ones, offers whichever build is newer, a beta build or a stable release, and checks for updates about once an hour instead of once a day. With **Beta builds** off, only stable releases arrive.
 
 ### Check for updates {#updates-check}
 
@@ -23,14 +23,14 @@ By default, Access Tech Screen Reader offers only stable releases. To get develo
 Access Tech Screen Reader shows "Checking for updates", then one of these:
 
 - "Access Tech Screen Reader is up to date".
-- A dialog **Access Tech Screen Reader build** *number* **is available**, with the changes in the new build. For a stable release, the changes are the release notes. For a development build, they are the changes since the installed build. Choose **Download**, or **Install** when the new build is already downloaded, or **Cancel**. The dialog stays open while the new build downloads: it shows the percentage and a status line, and **Cancel** stops the download. See [](#updates-install).
+- A dialog **Access Tech Screen Reader build** *number* **is available**, with the changes in the new build. For a stable release, the changes are the release notes. For a beta build, they are the changes since the installed build. Choose **Download**, or **Install** when the new build is already downloaded, or **Cancel**. The dialog stays open while the new build downloads: it shows the percentage and a status line, and **Cancel** stops the download. See [](#updates-install).
 - "Could not check for updates. Check the internet connection", when GitHub can't be reached.
 
-While a new development build is being published, the check waits for it and tries again, for up to a minute.
+While a new beta build is being published, the check waits for it and tries again, for up to a minute.
 
 ### Automatic update checks {#updates-automatic}
 
-**Updates and installation** > **Auto-check for updates** is on by default. While Access Tech Screen Reader is on, it checks for a new build 30 seconds after it starts and then once a day, or once an hour with **Development builds** on. When a new build is available, Access Tech Screen Reader shows the notification **Access Tech Screen Reader update available**, with the changes. Each build is announced once.
+**Updates and installation** > **Auto-check for updates** is on by default. While Access Tech Screen Reader is on, it checks for a new build 30 seconds after it starts and then once a day, or once an hour with **Beta builds** on. When a new build is available, Access Tech Screen Reader shows the notification **Access Tech Screen Reader update available**, with the changes. Each build is announced once.
 
 The notification needs permission for Access Tech Screen Reader to show notifications. If notifications are off for Access Tech Screen Reader, the build is announced when they are turned on.
 

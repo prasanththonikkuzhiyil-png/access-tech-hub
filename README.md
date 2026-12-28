@@ -111,7 +111,7 @@ The update settings are in **Updates and installation**:
 
 - **Check for updates** checks now, and shows the version and build number of the installed Access Tech Screen Reader.
 - **Automatically check for updates** turns the automatic checks on or off.
-- **Development builds** also offers development builds, which are built from each change and tested less. Access Tech Screen Reader then checks about once an hour and offers whichever build is newer. Development builds are on the [dev release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/tag/dev) page.
+- **Beta builds** also offers beta builds, which are built from each change and tested less. Access Tech Screen Reader then checks about once an hour and offers whichever build is newer. Beta builds are in the [beta repository](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-beta/releases) and stable releases in the [stable repository](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-stable/releases).
 
 `AccessTechScreenReader.apk` and `AccessTechScreenReader-wear.apk` each update to builds of their own kind. On a watch, updates download over Wi-Fi when it is available. See [Updates, Shizuku and root](docs/user-guide/en/24-updates.md).
 

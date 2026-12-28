@@ -30,7 +30,7 @@
     <string name="pref_privacy_policy_key" translatable="false">pref_privacy_policy</string>
     <string name="privacy_policy_url" translatable="false">https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md</string>
     <string name="pref_version_history_key" translatable="false">pref_version_history</string>
-    <string name="version_history_url" translatable="false">https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases</string>
+    <string name="version_history_url" translatable="false">https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-stable/releases</string>
     <!-- The ways of reaching the app's makers, and the app's social media and groups. Never shown as
          text: they are only ever the address of an intent. -->
     <string name="help_contact_phone_uri" translatable="false">tel:+919847123313</string>

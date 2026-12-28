@@ -86,7 +86,7 @@ The **Report AI response** command opens a new report with the last text that an
 
 ### Version history and privacy policy {#help-version-history}
 
-**Version history** opens the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) in the browser. It has the release notes of each release. **Privacy policy** opens the Access Tech Screen Reader privacy policy in the app, so that it is read with no connection. The dialog has **Open in browser** for the published policy at https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md, and on a watch without a browser Access Tech Screen Reader shows that address instead.
+**Version history** opens the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-stable/releases) in the browser. It has the release notes of each release. **Privacy policy** opens the Access Tech Screen Reader privacy policy in the app, so that it is read with no connection. The dialog has **Open in browser** for the published policy at https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/blob/main/privacy.md, and on a watch without a browser Access Tech Screen Reader shows that address instead.
 
 ### Licenses and credits {#help-licences}
 

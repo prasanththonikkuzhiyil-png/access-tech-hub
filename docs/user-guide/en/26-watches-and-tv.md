@@ -10,7 +10,7 @@ Watches have a Access Tech Screen Reader build of their own, `AccessTechScreenRe
 
 You install `AccessTechScreenReader-wear.apk` from a computer with adb.
 
-1. Download `AccessTechScreenReader-wear.apk` from the [latest release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/latest) to the computer.
+1. Download `AccessTechScreenReader-wear.apk` from the [latest release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-stable/releases/latest) to the computer.
 2. On the watch, turn on the developer options, then turn on **ADB debugging** and wireless debugging. The steps depend on the watch. On most watches, tap the build number in the **About** settings seven times to show the developer options.
 3. On the computer, connect to the watch with `adb connect` and the address that the wireless debugging setting of the watch shows. Some watches first need to be paired with `adb pair`.
 4. Run:
@@ -68,7 +68,7 @@ The same `AccessTechScreenReader.apk` as for phones installs on Android TV and G
 
 1. On the TV, turn on the developer options and network debugging. The steps depend on the TV.
 2. On a computer on the same network, connect to the TV with `adb connect` and the IP address of the TV.
-3. Download `AccessTechScreenReader.apk` from the [latest release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/latest) and run:
+3. Download `AccessTechScreenReader.apk` from the [latest release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-stable/releases/latest) and run:
 
    ```
    adb install AccessTechScreenReader.apk

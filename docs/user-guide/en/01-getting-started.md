@@ -14,11 +14,11 @@ Some features need a later version of Android, and some need Shizuku or root, wh
 
 ### Install Access Tech Screen Reader {#getting-started-install}
 
-Access Tech Screen Reader is published as an APK file on the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/latest). `AccessTechScreenReader.apk` is for phones, tablets and TVs, and `AccessTechScreenReader-wear.apk` is for watches.
+Access Tech Screen Reader is published as an APK file on the [Access Tech Screen Reader releases page](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-stable/releases/latest). `AccessTechScreenReader.apk` is for phones, tablets and TVs, and `AccessTechScreenReader-wear.apk` is for watches.
 
 To install Access Tech Screen Reader on a phone or tablet:
 
-1. On the phone, open the [latest release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases/latest) in a browser.
+1. On the phone, open the [latest release](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-stable/releases/latest) in a browser.
 2. Download `AccessTechScreenReader.apk`.
 3. Open the downloaded file.
 4. If Android asks, allow the browser or file manager to install apps, then go back and open the file again.
@@ -161,7 +161,7 @@ Access Tech Screen Reader replaces Backtalk Aaron, which gets no more updates. T
 3. Turn on Access Tech Screen Reader. Access Tech Screen Reader copies the settings and custom labels of Backtalk Aaron, and Backtalk Aaron turns itself off.
 4. Tap the notification **Settings copied from the old screen reader** to uninstall Backtalk Aaron.
 
-Access Tech Screen Reader gets stable releases. To get development builds as well, turn on **Updates and installation** > **Development builds**. See [](#updates-channels).
+Access Tech Screen Reader gets stable releases. To get beta builds as well, turn on **Updates and installation** > **Beta builds**. See [](#updates-channels).
 
 If you used the braille keyboard, turn it on again for Access Tech Screen Reader. See [](#braille).
 

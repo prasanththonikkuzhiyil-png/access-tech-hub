@@ -12,7 +12,7 @@ Nothing about you, your screen, or what you type is collected, sold, or shared. 
 
 Only two things connect to the internet, and only one of them runs on its own:
 
-- Once a day, or once an hour if you turn on development builds, unless you turn it off in Settings, the app checks our releases page on GitHub to see whether a newer version is available.
+- Once a day, or once an hour if you turn on beta builds, unless you turn it off in Settings, the app checks our releases page on GitHub to see whether a newer version is available.
 - When you choose to use an online feature, such as an AI service you set up with your own key, online translation, a dictionary or model download, or a feedback email, the app connects only to the service you chose.
 
 ## What stays on your phone
@@ -36,7 +36,7 @@ Whenever the app connects to the internet, the receiving server sees your IP add
 
 ### Automatic update check
 
-Once a day, or once an hour if you turn on development builds, unless you turn it off in Settings, the app checks our releases page on GitHub to see whether a newer version of Access Tech Screen Reader is available. The app does not include your name, device ID, usage data, or screen content in this request.
+Once a day, or once an hour if you turn on beta builds, unless you turn it off in Settings, the app checks our releases page on GitHub to see whether a newer version of Access Tech Screen Reader is available. The app does not include your name, device ID, usage data, or screen content in this request.
 
 ### Features that connect only when you choose to use them
 

@@ -32,15 +32,15 @@ import java.net.URL
 import org.json.JSONException
 import org.json.JSONObject
 
-/** A stable release or development build that is newer than the running one. */
+/** A stable release or beta build that is newer than the running one. */
 data class UpdateInfo(
   /** The build number, which counts the commits since the commit our build numbers count from. */
   val build: Int,
   /** Where to download the APK. */
   val downloadUrl: String,
   /**
-   * What is new: a stable release's notes, line by line, or for a development build the subjects
-   * of the commits that are newer than the running build, newest first.
+   * What is new: a stable release's notes, line by line, or for a beta build the subjects of the
+   * commits that are newer than the running build, newest first.
    */
   val changes: List<String>,
   /** True if this is the move to our app from Backtalk Aaron, which installs as a new app. */
@@ -54,33 +54,41 @@ data class UpdateInfo(
 /**
  * Checks GitHub for a newer release of Access Tech Screen Reader.
  *
- * Our latest release is always looked at. With [Updater.isDevBuildsEnabled] on, the rolling
- * development build is looked at as well, and whichever of the two has the higher build number is
- * offered. The development build is a pre-release, which GitHub never returns as the latest
- * release, so a phone with the switch off is never offered one. Backtalk Aaron first checks our
- * latest release, and offers it as a move whenever there is one.
+ * Our latest stable release is always looked at. With [Updater.isDevBuildsEnabled] on, the beta
+ * repository is looked at as well, and whichever release has the higher build number is offered.
+ * A beta build that is published as a pre-release is never returned as the latest release, so a
+ * phone with the switch off is never offered one. Backtalk Aaron first checks our latest stable
+ * release, and offers it as a move whenever there is one.
  *
  * CI writes the release notes as a line "build: <build number>". A release's notes go on with its
- * written notes: "## " headings and "* " items, and a development build with one line per commit as
+ * written notes: "## " headings and "* " items, and a beta build with one line per commit as
  * "- <7-character hash> <subject>", newest first. A release is newer only when its build number is
  * higher, so a local build of a newer commit is never offered an older build, and a phone on a
- * development build is offered the next stable release when it is published.
+ * beta build is offered the next stable release when it is published.
  */
 object UpdateChecker {
   private const val TAG = "UpdateChecker"
-  private const val RELEASES_URL =
-    "https://api.github.com/repos/prasanththonikkuzhiyil-png/access-tech-hub/releases/"
+  /** The repository of stable releases. */
+  private const val STABLE_RELEASES_URL =
+    "https://api.github.com/repos/prasanththonikkuzhiyil-png/access-tech-hub-stable/releases/"
 
-  /** Our latest release. */
-  private const val STABLE_RELEASE_URL = RELEASES_URL + "latest"
+  /** The repository of beta builds, which the Beta builds switch reads as well. */
+  private const val BETA_RELEASES_URL =
+    "https://api.github.com/repos/prasanththonikkuzhiyil-png/access-tech-hub-beta/releases/"
+
+  /** Our latest stable release. */
+  private const val STABLE_RELEASE_URL = STABLE_RELEASES_URL + "latest"
+
+  /** The beta repository's latest release, if it publishes beta builds as releases. */
+  private const val BETA_RELEASE_URL = BETA_RELEASES_URL + "latest"
 
   /**
-   * The rolling development build, which CI replaces on every push to the main branch. It is a
+   * The rolling beta build, which CI replaces on every push to the main branch. It is a
    * pre-release, so GitHub's latest release never returns it.
    */
-  private const val DEV_BUILD_URL = RELEASES_URL + "tags/dev"
+  private const val BETA_DEV_URL = BETA_RELEASES_URL + "tags/dev"
 
-  /** Our latest release, which Backtalk Aaron moves to. */
+  /** Our latest stable release, which Backtalk Aaron moves to. */
   private const val MOVE_RELEASE_URL = STABLE_RELEASE_URL
 
   /** The phone build. */
@@ -114,11 +122,15 @@ object UpdateChecker {
         return it
       }
     }
-    // Our latest release, and with Development builds on the development build as well, so that a
-    // phone that wants test builds is offered whichever of the two is newer.
+    // Our latest stable release, and with Beta builds on the beta repository as well, so that a
+    // phone that wants beta builds is offered whichever of the two is newer. Both of the beta
+    // repository's endpoints answer 404 when it has no such build, which is skipped.
     val urls =
-      if (Updater.isDevBuildsEnabled(context)) listOf(STABLE_RELEASE_URL, DEV_BUILD_URL)
-      else listOf(STABLE_RELEASE_URL)
+      if (Updater.isDevBuildsEnabled(context)) {
+        listOf(STABLE_RELEASE_URL, BETA_RELEASE_URL, BETA_DEV_URL)
+      } else {
+        listOf(STABLE_RELEASE_URL)
+      }
     var attempt = 0
     while (true) {
       val releases = urls.mapNotNull { fetchRelease(context, it) }
@@ -128,7 +140,7 @@ object UpdateChecker {
       try {
         return newest(releases, BuildConfig.COMMIT_COUNT, BuildConfig.COMMIT_HASH, apkName())
       } catch (e: ApkMissingException) {
-        // CI replaces a development build's APK by deleting it and uploading the new one, which
+        // CI replaces a beta build's APK by deleting it and uploading the new one, which
         // takes a while; a check in between finds the release without it.
         if (attempt++ >= PUBLISHING_RETRIES) throw e
         Thread.sleep(PUBLISHING_WAIT_MS)

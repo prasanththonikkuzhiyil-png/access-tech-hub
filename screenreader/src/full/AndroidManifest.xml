@@ -5,7 +5,7 @@
     <!-- Lets a watch ask for Wi-Fi to download an update. -->
     <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
 
-    <!-- Used by the updater to install new development builds. -->
+    <!-- Used by the updater to install new builds. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <application>

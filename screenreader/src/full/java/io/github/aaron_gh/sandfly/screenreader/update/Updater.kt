@@ -65,8 +65,7 @@ import java.util.concurrent.atomic.AtomicBoolean
  * Checks for a newer release, shows a notification when one is available, and installs it.
  *
  * Automatic checks run when the service starts, and then about once a day while it runs, or once an
- * hour with the Development builds switch on, which only makes the check more frequent: we publish
- * no development pre-release to offer.
+ * hour with the Beta builds switch on, which also makes the check read the beta repository.
  *
  * Backtalk Aaron installs our app next to itself. The accessibility settings for it then open, so
  * the user can turn it on.
@@ -197,8 +196,9 @@ object Updater {
     )
 
   /**
-   * Whether development builds are offered, which also makes the automatic check run once an hour
-   * instead of once a day.
+   * Whether beta builds are offered, which makes the check read the beta repository and makes the
+   * automatic check run once an hour instead of once a day. The setting keeps its key, so its state
+   * survives an update and a backup.
    */
   @JvmStatic
   fun isDevBuildsEnabled(context: Context): Boolean =
