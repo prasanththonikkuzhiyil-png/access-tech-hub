@@ -1424,6 +1424,18 @@ The braille languages include Mongolian, uncontracted and contracted, from the l
 
 **Indonesian**, uncontracted and Tusing contracted, is on the braille keyboard and on braille displays.
 
+### Bengali braille
+
+**Bengali** braille (India), uncontracted, is on the braille keyboard and on braille displays. It is Bharati braille, as the other Indian tables are: the letters that Bengali shares with Hindi use the same cells, and English text after them uses the English braille of India, as the Hindi table does.
+
+### Devanagari braille follows Bharati Braille 2.1
+
+The Devanagari table is liblouis's update for **Bharati Braille 2.1**, released by NIEPVD on 4 January 2026, so Hindi, Marathi, Nepali, Sanskrit and Konkani braille follow the current standard. **फ** is dots 1-2-4, not dots 2-3-5. The nukta letters **क़ ख़ ग़ ज़ फ़ य़** are written with dot 5 before the letter, so **क़** and **क** are no longer the same cells. **ऩ**, **ऱ** and **ऴ** have cells of their own. Devanagari digits are written with the number sign, dots 3-4-5-6, before them. Braille written with the 2014 table reads differently.
+
+### Sindhi braille
+
+**Sindhi Braille (India)** is Devanagari Sindhi braille: the Devanagari table plus **ॻ** (GGA), dot 5 then dots 1-2-4-5, the one Sindhi letter that Bharati Braille 2.1 gives a cell. The other Sindhi letters, **ॹ ॺ ॼ ॽ ॾ ॿ**, have no cell in the standard, so they aren't in the table yet.
+
 ### Unicode braille
 
 **Unicode Braille** and **Unicode 8-dot Braille** type each cell as its Unicode braille character, from U+2800 to U+28FF, such as ⠞⠡, on the braille keyboard and on a braille display. A space is the blank braille cell U+2800, which Access Tech Screen Reader speaks as "blank braille cell" wherever it is read. They are in **Add a language** > **Unicode Braille**, at the end of the list, and are for typing only: they aren't reading languages of braille displays, and switching to the next reading language skips them.

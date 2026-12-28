@@ -46,6 +46,9 @@ public class LibLouis implements TranslatorFactory {
       case "ARABIC_COMP8" -> {
         return new LibLouisTranslator(context, codeName, "ar-ar-comp8.utb");
       }
+      case "BENGALI" -> {
+        return new LibLouisTranslator(context, codeName, "bn.tbl");
+      }
       case "BULGARIAN" -> {
         return new LibLouisTranslator(context, codeName, "bg.utb");
       }
@@ -258,7 +261,7 @@ public class LibLouis implements TranslatorFactory {
         return new LibLouisTranslator(context, codeName, "sr-g1.ctb");
       }
       case "SINDHI_IN" -> {
-        return new LibLouisTranslator(context, codeName, "sd.tbl");
+        return new LibLouisTranslator(context, codeName, "sd-in-g1.utb");
       }
       case "SINHALA" -> {
         return new LibLouisTranslator(context, codeName, "sin.utb");

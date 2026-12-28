@@ -1,0 +1,27 @@
+# This table contains braille codes and rules for Devanagari Sindhi, Grade 1, and includes
+# English grade 1 of India, as the other Indian tables of this app do.
+#
+# It is the liblouis Devanagari table (devanagari.cti), which follows Bharati Braille 2.1,
+# released by the National Institute for Empowerment of Persons with Visual Disabilities
+# (NIEPVD), Dehradun, on 4 January 2026, with the one Sindhi letter that standard gives a cell.
+#
+# U+097B DEVANAGARI LETTER GGA: dot 5, then dots 1-2-4-5.
+#   Bharati Braille 2.1, Devanagari section, S.No 81 (and Bharati Braille 2.0, S.No 99).
+#
+# The other Sindhi Devanagari letters, U+0979 ZHA, U+097A HEAVY YA, U+097C JJA,
+# U+097D GLOTTAL STOP, U+097E DDDA and U+097F BBA, have no cell in Bharati Braille 2.0 or 2.1,
+# in NIEPVD's Bharati Braille book of November 2024, or in any liblouis table, so they are left
+# out until a standard or an authority gives their cells.
+#
+# This file is part of Access Tech Screen Reader, under the GNU Lesser General Public License
+# 2.1 or later, as the liblouis tables it includes are.
+
+include devanagari.cti
+include en-in-g1.ctb
+include braille-patterns.cti
+
+# Sindhi letter GGA: Bharati Braille 2.1, Devanagari S.No 81.
+letter \x097B 5-1245
+# GGA with halant: Bharati Braille 2.1 rule 26 puts the halant (dot 4) before the nukta (dot 5)
+# and the letter, as the table does for क़्.
+always \x097B\x094D 4-5-1245

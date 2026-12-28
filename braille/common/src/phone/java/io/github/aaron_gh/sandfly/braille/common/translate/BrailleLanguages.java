@@ -38,6 +38,7 @@ public class BrailleLanguages {
   public static final Locale LOCALE_AF = Locale.forLanguageTag("af");
   public static final Locale LOCALE_AR = Locale.forLanguageTag("ar");
   public static final Locale LOCALE_BG = Locale.forLanguageTag("bg");
+  public static final Locale LOCALE_BN_IN = Locale.forLanguageTag("bn-IN");
   public static final Locale LOCALE_CA = Locale.forLanguageTag("ca");
   public static final Locale LOCALE_CKB = Locale.forLanguageTag("ckb");
   public static final Locale LOCALE_CS = Locale.forLanguageTag("cs");
@@ -209,6 +210,11 @@ public class BrailleLanguages {
         R.string.code_user_facing_name_arabic_comp8,
         /* supportedContracted= */ false,
         /* eightDot= */ true),
+    BENGALI(
+        LOCALE_BN_IN,
+        R.string.code_user_facing_name_bengali_india,
+        /* supportedContracted= */ false,
+        /* eightDot= */ false),
     BULGARIAN(
         LOCALE_BG,
         R.string.code_user_facing_name_bulgarian,

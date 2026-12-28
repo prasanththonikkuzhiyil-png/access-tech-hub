@@ -36,6 +36,8 @@
   <string name="code_user_facing_name_afrikaans">Afrikaans</string>
   <!-- Language list preference item for the Arabic 8 dots computer braille language. [CHAR_LIMIT=40] -->
   <string name="code_user_facing_name_arabic_comp8">Arabic 8-dot Computer Braille</string>
+  <!-- Language list preference item for the Bengali braille language. [CHAR_LIMIT=40] -->
+  <string name="code_user_facing_name_bengali_india">Bengali Braille (India)</string>
   <!-- Language list preference item for the Bulgarian language. [CHAR_LIMIT=40] -->
   <string name="code_user_facing_name_bulgarian">Bulgarian</string>
   <!-- Language list preference item for the Bulgarian computer braille language. [CHAR_LIMIT=100] -->
