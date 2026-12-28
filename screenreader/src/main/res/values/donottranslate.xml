@@ -311,9 +311,11 @@
     <!-- "word_list" is the word list language; the others are WordLanguage's codes. -->
     <string name="pref_sandfly_keyboard_spell_language_key" translatable="false">pref_sandfly_keyboard_spell_language</string>
     <string name="pref_sandfly_keyboard_spell_language_default" translatable="false">word_list</string>
-    <!-- The word list language, then the eight languages that have a dictionary entry
-         (SpellDictionaries): English (US), English (UK), Arabic, Bengali, Hindi, Malayalam, Tamil and
-         Telugu. The word list languages without a dictionary are not offered here. -->
+    <!-- The word list language, then the languages that have a dictionary entry
+         (SpellDictionaries): English (US), English (UK), Arabic, Bengali, Hindi, Malayalam, Tamil,
+         Telugu, Kannada, Marathi, Assamese, Nepali and Sinhala. The word list languages without a
+         dictionary are not offered here. Arabic has no entry yet: choosing it leaves the spell
+         checker on the word list language. -->
     <string-array name="pref_sandfly_keyboard_spell_language_values" translatable="false">
         <item>word_list</item>
         <item>en_us</item>
@@ -324,6 +326,11 @@
         <item>ml</item>
         <item>ta</item>
         <item>te</item>
+        <item>kn</item>
+        <item>mr</item>
+        <item>as</item>
+        <item>ne</item>
+        <item>si</item>
     </string-array>
     <string-array name="pref_sandfly_keyboard_spell_language_entries" translatable="false">
         <item>@string/value_spell_language_word_list</item>
@@ -335,6 +342,11 @@
         <item>@string/word_language_ml</item>
         <item>@string/word_language_ta</item>
         <item>@string/word_language_te</item>
+        <item>@string/word_language_kn</item>
+        <item>@string/word_language_mr</item>
+        <item>@string/word_language_as</item>
+        <item>@string/word_language_ne</item>
+        <item>@string/word_language_si</item>
     </string-array>
     <string name="pref_sandfly_keyboard_download_dictionary_key" translatable="false">pref_sandfly_keyboard_download_dictionary</string>
     <string name="pref_sandfly_keyboard_delete_dictionary_key" translatable="false">pref_sandfly_keyboard_delete_dictionary</string>
@@ -377,6 +389,11 @@
     <string name="word_language_ml" translatable="false">മലയാളം</string>
     <string name="word_language_ta" translatable="false">தமிழ்</string>
     <string name="word_language_te" translatable="false">తెలుగు</string>
+    <string name="word_language_kn" translatable="false">ಕನ್ನಡ</string>
+    <string name="word_language_mr" translatable="false">मराठी</string>
+    <string name="word_language_as" translatable="false">অসমীয়া</string>
+    <string name="word_language_ne" translatable="false">नेपाली</string>
+    <string name="word_language_si" translatable="false">සිංහල</string>
     <string-array name="pref_sandfly_keyboard_word_language_entries" translatable="false">
         <item>@string/value_word_language_system</item>
         <item>@string/word_language_en_us</item>

@@ -41,12 +41,13 @@ import java.util.concurrent.TimeUnit
  * and `<code>.dic` are copies of the files of wooorm/dictionaries
  * (https://github.com/wooorm/dictionaries) at 8cfea406b505e4d7df52d5a19bce525df98c54ab, of
  * LibreOffice's dictionaries (https://github.com/LibreOffice/dictionaries) at
- * 79195b017e6d70151337856c59e7d13d311d6630 for Arabic (Ayaspell), Bengali, Hindi, Tamil and
- * Telugu, and of SMC's Malayalam package
+ * 79195b017e6d70151337856c59e7d13d311d6630 for Arabic (Ayaspell), Bengali, Hindi, Tamil, Telugu,
+ * Kannada, Marathi, Assamese, Nepali and Sinhala, and of SMC's Malayalam package
  * (https://download.savannah.gnu.org/releases/smc/Spellchecker/ooo-hunspell-ml-0.1.tar.bz2). Their
- * names are shortened to the language code, and the UTF-8 byte order mark is removed from hi.aff,
- * ta.aff and ta.dic, which Hunspell does not skip. Each dictionary's licence is its
- * `<code>.LICENSE` in the same release, and is in **Licenses and credits**.
+ * names are shortened to the language code, the UTF-8 byte order mark is removed from hi.aff,
+ * ta.aff, ta.dic and as.dic, which Hunspell does not skip, and the Windows line endings of ne.dic
+ * are turned into Unix ones. Each dictionary's licence is its `<code>.LICENSE` in the same
+ * release, and is in **Licenses and credits**.
  *
  * The English dictionary comes with a context model (a [ContextModel], gzipped), made by
  * tools/context_model.py from the Leipzig Corpora Collection, as `<code>.sfcm.gz` in the same
@@ -144,6 +145,46 @@ object SpellDictionaries {
           "24883e46a03ebb381f40ce2c0ae59c30c6e3e14808de224c0005935bf3565b1e",
           3402272,
           "d8f2eb5301199b1e8874545c9ffc5058fc1d2cc76ea1fdf0765338501906b719",
+        ),
+      WordLanguage.KN to
+        dictionary(
+          "kn",
+          9374,
+          "fb798ef1d1a23718694c03793fd5b74cfc41c2009f242f0394d8764501d0935a",
+          94099,
+          "9c02e401a4aa26bec76bca045af4a58d322c371a4267e8f1b062450001b29f51",
+        ),
+      WordLanguage.MR to
+        dictionary(
+          "mr",
+          30158,
+          "f870dde7dc0e50b15467b159c3c4c893c339936f1aa3642a4ab3303a13510ed9",
+          1036511,
+          "fe1112d88208b928dc2cca76f18bc3161b99c67b483778ed67fe5877461eb25a",
+        ),
+      WordLanguage.AS to
+        dictionary(
+          "as",
+          271,
+          "f2670a0dc8f24b2da8f89f71914f820e7bed1dfd7dc3ec1a5e7a14d371eb1ee5",
+          1912328,
+          "7eba66dd7332ec7403f580d0dc5e7d47307e73aebeaf75901b05b537547df82c",
+        ),
+      WordLanguage.NE to
+        dictionary(
+          "ne",
+          14162,
+          "ab53d76a82da5229d484ce0d4c892f6c1ffba5fddeb7bac73685cbf590ae130d",
+          861474,
+          "465e2495a2dab86623d16aa99300cd0c2acd2b97382c2b644dcd0f5ea4d6442c",
+        ),
+      WordLanguage.SI to
+        dictionary(
+          "si",
+          197175,
+          "d188ccc49f06ce50ccb80ab9f3d08808dfb5caeb039c09cde55c8664ca6d8643",
+          851377,
+          "d6ce8cef2bbf184459bb3073d2ddc246afa914efaf8fc438b32e8d7724abfcfd",
         ),
     )
 

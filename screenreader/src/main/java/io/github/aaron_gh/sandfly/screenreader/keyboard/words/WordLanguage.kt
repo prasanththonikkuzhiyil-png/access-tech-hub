@@ -21,6 +21,10 @@ import java.util.Locale
  * The languages of the SandFly keyboard's word lists, from TapType and FrequencyWords: the
  * word list file in `assets/word_lists`, letters typed for others that the keyboard may lack,
  * and words always written with a capital.
+ *
+ * Five of them, Kannada, Marathi, Assamese, Nepali and Sinhala, have a spell-check dictionary
+ * (SpellDictionaries) and no word list yet: their dictionaries check spelling, and suggestions and
+ * auto-correct still need a word list.
  */
 enum class WordLanguage(
   /** Stable identifier, stored in settings and the name of the word list file. */
@@ -44,7 +48,13 @@ enum class WordLanguage(
   HI("hi", "hi-IN", "हिन्दी", KeyLayout.QWERTY),
   ML("ml", "ml-IN", "മലയാളം", KeyLayout.QWERTY),
   TA("ta", "ta-IN", "தமிழ்", KeyLayout.QWERTY),
-  TE("te", "te-IN", "తెలుగు", KeyLayout.QWERTY);
+  TE("te", "te-IN", "తెలుగు", KeyLayout.QWERTY),
+  // With a dictionary and no word list yet.
+  KN("kn", "kn-IN", "ಕನ್ನಡ", KeyLayout.QWERTY),
+  MR("mr", "mr-IN", "मराठी", KeyLayout.QWERTY),
+  AS("as", "as-IN", "অসমীয়া", KeyLayout.QWERTY),
+  NE("ne", "ne-NP", "नेपाली", KeyLayout.QWERTY),
+  SI("si", "si-LK", "සිංහල", KeyLayout.QWERTY);
 
   val locale: Locale
     get() = Locale.forLanguageTag(localeTag)
