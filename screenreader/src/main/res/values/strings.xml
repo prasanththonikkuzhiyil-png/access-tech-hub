@@ -3100,6 +3100,9 @@
     <string name="shortcut_newer_app">Newer app</string>
     <!-- Label for the shortcut that takes a screenshot. [CHAR_LIMIT=40] -->
     <string name="shortcut_take_screenshot">Take screenshot</string>
+    <string name="title_pref_call_gestures">Answer and decline calls with gestures</string>
+    <string name="summary_pref_call_gestures">While a call rings, Swipe down answers it and Swipe up declines it, for phone calls and for calls of apps such as WhatsApp. When no call rings, the two swipes move the reading control as usual.</string>
+    <string name="call_gesture_needs_notification_access">Notification access is needed to answer or decline a call of another app. Turn it on in Settings, Notifications.</string>
     <!-- Label for the shortcut that answers the incoming phone call or app call, such as a WhatsApp call, that is ringing. [CHAR_LIMIT=40] -->
     <string name="shortcut_answer_call">Answer call</string>
     <!-- Spoken when the Answer call shortcut runs while no call is ringing. [CHAR_LIMIT=40] -->

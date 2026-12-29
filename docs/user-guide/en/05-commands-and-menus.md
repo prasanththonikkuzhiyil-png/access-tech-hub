@@ -82,6 +82,8 @@ To change the labels, choose the command in **Commands**, then **Button labels**
 - **End call** declines the ringing call, or else ends the call in progress. Access Tech Screen Reader says "No call" when there is none.
 - **Say caller** says the caller of the ringing call, also with **Verbosity** > **Announce caller** off. Access Tech Screen Reader says "No incoming call" when none rings. See [](#verbosity-announcements).
 
+While a call rings, one finger answers and declines it without these commands: **Swipe down** answers the call and **Swipe up** declines it. It works for phone calls and for the calls of apps, and it ends when the call is answered or missed. A ringing call therefore takes **Swipe up** to decline the call, and that swipe does not move the reading control until the call stops ringing. Every other gesture is unchanged. **Gestures** > **Answer and decline calls with gestures** turns it off, and then the two swipes do what they are assigned to do. See [](#gestures-call-swipes).
+
 Phone calls are answered and ended through Android. The first time, Access Tech Screen Reader requests permission to answer calls. The calls of apps are answered, declined and ended with the buttons of their call notification. Ending a call in progress needs notification access for Access Tech Screen Reader. See [](#notifications-access).
 
 ### Assign a gesture or keyboard shortcut to a command {#commands-assign}

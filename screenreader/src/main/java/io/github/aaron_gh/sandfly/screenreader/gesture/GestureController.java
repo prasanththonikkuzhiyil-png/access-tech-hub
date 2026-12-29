@@ -167,6 +167,7 @@ import io.github.aaron_gh.sandfly.screenreader.scripting.ItemInspector;
 import io.github.aaron_gh.sandfly.screenreader.scripting.ScriptCommands;
 import io.github.aaron_gh.sandfly.screenreader.scripting.Scripts;
 import io.github.aaron_gh.sandfly.screenreader.calls.AnswerCall;
+import io.github.aaron_gh.sandfly.screenreader.calls.CallGestures;
 import io.github.aaron_gh.sandfly.screenreader.calls.CallerAnnouncer;
 import io.github.aaron_gh.sandfly.screenreader.calls.EndCall;
 import io.github.aaron_gh.sandfly.screenreader.actor.voicecommands.VoiceEditing;
@@ -2028,6 +2029,20 @@ public class GestureController {
     }
 
     if (LiveRecognition.onGesture(gestureId)) {
+      return;
+    }
+    // A ringing call takes Swipe down to answer it and Swipe up to decline it, until it is
+    // answered or missed; every other gesture, and the two swipes afterwards, are as they were.
+    int callState = service.getVoiceActionMonitor().getCurrentCallState();
+    CallGestures.GestureAction callAction =
+        CallGestures.actionFor(service, gestureId, callState);
+    if (callAction != null) {
+      if (callAction.getNeedsNotificationAccess()) {
+        speakUninterruptibly(service.getString(R.string.call_gesture_needs_notification_access));
+        return;
+      }
+      stopSpeechForGesture(callAction.getValue(), eventId);
+      performGestureAction(callAction.getValue(), eventId, gestureId);
       return;
     }
     // Quick Tasks take a few gestures for the three seconds after the Quick Tasks command.

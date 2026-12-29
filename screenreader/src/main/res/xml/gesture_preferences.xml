@@ -39,6 +39,11 @@
   </PreferenceScreen>
 
     <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="@bool/pref_call_gestures_default"
+        android:key="pref_call_gestures"
+        android:summary="@string/summary_pref_call_gestures"
+        android:title="@string/title_pref_call_gestures" />
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuiteSwitchPreference
         android:key="pref_handle_two_finger_swipes"
         android:title="@string/title_pref_handle_two_finger_swipes" />
     <ListPreference

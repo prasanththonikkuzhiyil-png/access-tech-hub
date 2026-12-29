@@ -16,9 +16,11 @@
 
 package io.github.aaron_gh.sandfly.screenreader.calls
 
+import android.Manifest
 import android.app.Notification
 import android.app.PendingIntent
 import android.content.Context
+import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
 import android.os.Handler
@@ -27,8 +29,11 @@ import android.os.Parcelable
 import android.os.SystemClock
 import android.util.Log
 import androidx.annotation.MainThread
+import androidx.annotation.VisibleForTesting
+import androidx.core.content.ContextCompat
 import io.github.aaron_gh.sandfly.screenreader.notificationlist.NotificationListService
 import io.github.aaron_gh.sandfly.screenreader.notificationlist.NotificationReplyActivity
+import io.github.aaron_gh.sandfly.utils.FeatureSupport
 import java.util.function.Consumer
 
 /**
@@ -69,7 +74,12 @@ object CallNotifications {
     FAILED,
   }
 
-  private class Seen(val packageName: String, val notification: Notification, val uptime: Long)
+  private class Seen(
+    val packageName: String,
+    val notification: Notification,
+    val uptime: Long,
+    val incoming: Boolean,
+  )
 
   /** Call notifications from accessibility events, by package, oldest first. Main thread only. */
   private val seen = LinkedHashMap<String, Seen>()
@@ -84,10 +94,30 @@ object CallNotifications {
   fun onNotificationEvent(context: Context, packageName: CharSequence?, notification: Notification) {
     val name = packageName?.toString() ?: return
     if (name == context.packageName) return
-    noticeOf(name, name, System.currentTimeMillis(), notification) ?: return
+    val notice = noticeOf(name, name, System.currentTimeMillis(), notification) ?: return
     seen.remove(name)
-    seen[name] = Seen(name, notification, SystemClock.uptimeMillis())
+    seen[name] =
+      Seen(
+        name,
+        notification,
+        SystemClock.uptimeMillis(),
+        CallNotices.isIncoming(notice),
+      )
     while (seen.size > MAX_EVENTS) seen.remove(seen.keys.first())
+  }
+
+  /** Forgets a cached incoming call when its notification is removed. */
+  @JvmStatic
+  @MainThread
+  fun onNotificationRemoved(packageName: String) {
+    if (seen[packageName]?.incoming == true) seen.remove(packageName)
+  }
+
+  /** Forgets cached incoming calls when current state shows that none is ringing. */
+  @JvmStatic
+  @MainThread
+  fun forgetRinging() {
+    seen.filterValues { it.incoming }.keys.toList().forEach { seen.remove(it) }
   }
 
   /** Answers the newest ringing call of an app, and passes the result to [done]. */
@@ -220,6 +250,56 @@ object CallNotifications {
     }
   }
 
+  /**
+   * Whether an app's call is ringing now. A connected notification listener is authoritative. When
+   * it is unavailable, a recent accessibility event identifies the app, but the current phone/audio
+   * state must still show a ring; a stale event alone never takes the swipes.
+   */
+  @JvmStatic
+  @MainThread
+  fun isRingingAppCallNow(context: Context, callState: Int, audioMode: Int): Boolean {
+    val active = shadeCandidates()
+    if (active != null) {
+      val incoming =
+        active.any {
+          it.notice.packageName != context.packageName && CallNotices.isIncoming(it.notice)
+        }
+      if (!incoming) forgetRinging()
+      return incoming
+    }
+
+    val incoming =
+      cachedCandidates().any {
+        it.notice.packageName != context.packageName && CallNotices.isIncoming(it.notice)
+      }
+    val stateKnown = hasCurrentPhoneCallState(context)
+    val ringingNow = isCachedAppCallRingingNow(incoming, stateKnown, callState, audioMode)
+    if (incoming && !ringingNow && !AnswerCall.isRinging(callState, audioMode)) {
+      forgetRinging()
+    }
+    return ringingNow
+  }
+
+  /** Whether a cached app notification is backed by current ringing state, not age alone. */
+  @VisibleForTesting
+  internal fun isCachedAppCallRingingNow(
+    hasIncomingNotification: Boolean,
+    phoneCallStateKnown: Boolean,
+    callState: Int,
+    audioMode: Int,
+  ): Boolean =
+    hasIncomingNotification &&
+      phoneCallStateKnown &&
+      callState != android.telephony.TelephonyManager.CALL_STATE_RINGING &&
+      AnswerCall.isRinging(callState, audioMode)
+
+  private fun hasCurrentPhoneCallState(context: Context): Boolean {
+    if (!context.packageManager.hasSystemFeature(PackageManager.FEATURE_TELEPHONY)) return true
+    if (!FeatureSupport.callStateRequiresPermission()) return true
+    return ContextCompat.checkSelfPermission(context, Manifest.permission.READ_PHONE_STATE) ==
+      PackageManager.PERMISSION_GRANTED
+  }
+
   /** Whether [notification], from an accessibility event of [packageName], is an incoming call. */
   @JvmStatic
   fun isIncomingCall(packageName: CharSequence?, notification: Notification): Boolean {
@@ -232,10 +312,10 @@ object CallNotifications {
    * The call notifications in the shade, or without the notification listener, those of calls that
    * rang in the last [EVENT_RINGING_MS].
    */
-  private fun candidates(): List<Candidate> {
-    shadeCandidates()?.let {
-      return it
-    }
+  private fun candidates(): List<Candidate> = shadeCandidates() ?: cachedCandidates()
+
+  @MainThread
+  private fun cachedCandidates(): List<Candidate> {
     val now = SystemClock.uptimeMillis()
     seen.values.removeAll { now - it.uptime >= EVENT_RINGING_MS }
     return seen.values.mapNotNull { event ->

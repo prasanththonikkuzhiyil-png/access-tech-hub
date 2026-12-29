@@ -30,6 +30,7 @@ import android.service.notification.StatusBarNotification
 import android.util.Log
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.SandFlyService
+import io.github.aaron_gh.sandfly.screenreader.calls.CallNotifications
 import io.github.aaron_gh.sandfly.screenreader.calls.CallerAnnouncer
 import io.github.aaron_gh.sandfly.screenreader.monitor.ScreenAnnouncementSettings
 import io.github.aaron_gh.sandfly.screenreader.notifications.LockScreenNotifications
@@ -201,6 +202,7 @@ open class NotificationListService : NotificationListenerService() {
   }
 
   override fun onNotificationRemoved(notification: StatusBarNotification, ranking: RankingMap?) {
+    CallNotifications.onNotificationRemoved(notification.packageName)
     postedTexts.remove(notification.key)
     countedKeys.remove(notification.key)
     if (listEnabled()) NotificationList.onRemoved(notification, ranking)

@@ -200,6 +200,7 @@ On phones whose fingerprint sensor reports swipes, the **Fingerprint gestures** 
 - **Search**: a field that stays at the top while the list scrolls. As you type, it lists the gestures that have each word you typed in their names or in the commands they run, in place of the screen's list, and Access Tech Screen Reader says how many it found. Choosing a gesture opens its list of commands. Clear the field to see the screen's list again. See [](#getting-started-search).
 - **Gesture tools**: **Perform gesture**, **Practice gestures**, **Gesture trainer**, **Gesture layout**, **Reset gesture settings**, **Export to file** and **Import from file**, each described below. See [](#gestures-perform), [](#gestures-practice), [](#gestures-trainer), [](#gestures-layout), [](#gestures-reset) and [](#gestures-files).
 - **Handle two-finger swipes in Access Tech Screen Reader**: see [](#gestures-two-finger-swipes).
+- **Answer and decline calls with gestures**: see [](#gestures-call-swipes).
 - The timing settings: see [](#gestures-timing).
 - **Recognize swipes before lifting**: see [](#gestures-swipes-before-lift).
 - **Use Android navigation gestures**: see [](#gestures-android-navigation).
@@ -258,6 +259,14 @@ Each of these gestures gives another 3 seconds. Any other gesture ends Quick Tas
 With **Handle two-finger swipes in Access Tech Screen Reader** off, two-finger swipes go to the app, which scrolls with them, and the four two-finger swipes on the **Gestures** screen show "not customizable", except while Quick Tasks with a two-finger swipe are on; see [](#gestures-quick-tasks). With it on, two-finger swipes run the commands assigned to them, and the **2 finger angle** gestures are available. This setting needs Android 11 or later.
 
 On the lock screen and the home screen, the scroll commands send swipes, whatever gesture runs them. The gesture for **Scroll up** sends a swipe up, which unlocks the phone or shows the PIN, pattern or password, or opens the apps list. On the home screen, the gesture for **Scroll down** sends a swipe down, which opens the notification panel where the home app does that, and **Scroll left** and **Scroll right** send a swipe across the screen where no page is left to scroll to, such as the page to the left of the first page in One UI Home. **Scroll forward** and **Scroll back** on a straight swipe do the same as the scroll command for the direction of that swipe, such as **Scroll up** for the three-finger swipe up of the VoiceOver gesture layout. Lists in the home app, such as its apps list, widget list and settings, scroll as in other apps, and so does a list on the lock screen, such as the notifications, until it reaches its end.
+
+#### Answer and decline calls with gestures {#gestures-call-swipes}
+
+With **Answer and decline calls with gestures** on, which is the default, **Swipe down** answers a ringing call and **Swipe up** declines it. This works for phone calls and for the calls of apps such as WhatsApp, and it lasts only while the call rings: once it is answered or missed, **Swipe down** and **Swipe up** move the reading control again, as they do the rest of the time. Every other gesture, such as the two-finger swipes, the taps and the swipes from the edges, is unchanged while a call rings.
+
+Swipe down and Swipe up answer and decline the call even when another command is assigned to them. While a call rings, **Swipe up** declines the call instead of moving the reading control back. With the setting off, both swipes do what they are assigned to do, and **Answer call** and **End call** answer and decline the call as before; see [](#commands-calls).
+
+For the calls of apps, Access Tech Screen Reader needs notification access to answer and decline them. Without it, a swipe while such a call rings says that notification access is needed. See [](#notifications-access).
 
 #### Timing settings {#gestures-timing}
 
