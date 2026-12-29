@@ -22,7 +22,6 @@ import android.util.Base64
 import android.util.Log
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiProvider
-import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiService
 import java.io.ByteArrayOutputStream
 import java.net.HttpURLConnection
 import java.net.URL
@@ -132,7 +131,7 @@ object MediaRequests {
     prompt: String,
     done: (String?, String?) -> Unit,
   ) {
-    val key = AiService.apiKey(prefs, AiProvider.GEMINI)
+    val key = AiProvider.GEMINI.apiKey(prefs)
     if (key.isEmpty()) return done(null, context.getString(R.string.media_vision_no_key, context.getString(AiProvider.GEMINI.label)))
     val json = JSONArray()
     // The prompt first, then each picture or piece with the line that names it.
@@ -145,7 +144,7 @@ object MediaRequests {
       JSONObject()
         .put("contents", JSONArray().put(JSONObject().put("role", "user").put("parts", json)))
         .toString()
-    val url = "$GEMINI_URL${AiService.model(prefs, AiProvider.GEMINI)}:generateContent"
+    val url = "$GEMINI_URL${AiProvider.GEMINI.model(prefs)}:generateContent"
     post(context, url, body.toByteArray(), "application/json; charset=utf-8", mapOf("x-goog-api-key" to key)) { answer, failure ->
       if (answer == null) return@post done(null, failure)
       try {
@@ -165,7 +164,7 @@ object MediaRequests {
     wav: ByteArray,
     done: (String?, String?) -> Unit,
   ) {
-    val key = AiService.apiKey(prefs, AiProvider.SARVAM)
+    val key = AiProvider.SARVAM.apiKey(prefs)
     if (key.isEmpty()) return done(null, context.getString(R.string.media_vision_no_key, context.getString(AiProvider.SARVAM.label)))
     val fields = listOf(Field("model", "saaras:v4"))
     multipart(context, SARVAM_URL, wav, "audio.wav", "audio/wav", fields, mapOf(SARVAM_KEY_HEADER to key)) { answer, failure ->
@@ -186,7 +185,7 @@ object MediaRequests {
     wav: ByteArray,
     done: (String?, String?) -> Unit,
   ) {
-    val key = AiService.apiKey(prefs, provider)
+    val key = provider.apiKey(prefs)
     if (key.isEmpty()) return done(null, context.getString(R.string.media_vision_no_key, context.getString(provider.label)))
     val base = when (provider) {
       AiProvider.OPENAI -> OPENAI_URL
