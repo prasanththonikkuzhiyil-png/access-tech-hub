@@ -84,7 +84,7 @@ object CallNotifications {
   /** Call notifications from accessibility events, by package, oldest first. Main thread only. */
   private val seen = LinkedHashMap<String, Seen>()
 
-  private val handler = Handler(Looper.getMainLooper())
+  private val handler: Handler by lazy { Handler(Looper.getMainLooper()) }
 
   private class Candidate(val notice: CallNotice, val notification: Notification)
 
