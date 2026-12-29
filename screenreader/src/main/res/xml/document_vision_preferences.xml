@@ -16,6 +16,11 @@
         android:key="pref_document_vision_provider_note"
         android:selectable="false"
         android:summary="@string/document_vision_provider_note" />
+    <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreference
+        android:key="pref_document_vision_media_note"
+        android:selectable="false"
+        android:summary="@string/media_vision_settings_note"
+        android:title="@string/media_vision_settings_title" />
   </io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory>
   <io.github.aaron_gh.sandfly.material.preference.AccessibilitySuitePreferenceCategory
       android:key="pref_document_vision_voice_category"

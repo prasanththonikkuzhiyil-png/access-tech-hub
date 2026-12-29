@@ -1673,6 +1673,12 @@ public class GestureController {
           new Intent(service, DocumentVisionActivity.class)
               .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
       result = true;
+    } else if (action.equals(service.getString(R.string.shortcut_value_media_vision))) {
+      service.startActivity(
+          new Intent(service, DocumentVisionActivity.class)
+              .putExtra(DocumentVisionActivity.EXTRA_MEDIA, true)
+              .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+      result = true;
     } else if (action.equals(service.getString(R.string.shortcut_value_describe_image))) {
       result =
           pipeline.returnFeedback(

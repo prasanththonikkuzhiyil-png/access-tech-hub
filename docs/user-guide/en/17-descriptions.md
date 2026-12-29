@@ -126,6 +126,24 @@ When no AI service has a key, the screen says so and offers **Settings**. A docu
 - **Voice**: the voice Document Vision speaks with, or **The screen reader's voice**. It uses the phone's text-to-speech engine and voices. Document Vision has its own voice, speed and volume settings, separate from the screen reader's. The voices of the AI service are not available yet.
 - **Speed**: how fast a page is read, from 50% to 200%.
 - **Volume**: how loud a page is read, from 0% to 100%.
+- **Pictures, videos and recordings**: a note, not a setting. It says that Media Vision reads them with the same reading service. See [](#descriptions-media-vision).
+
+### Describe a picture, video or recording {#descriptions-media-vision}
+
+**Media Vision** describes a picture, describes a video and transcribes what it says, and transcribes a recording word for word. It opens the same screen as Document Vision, and each page is read aloud as it arrives, so a long recording is heard while the rest is still being transcribed.
+
+1. Run **Media Vision**. It is a command like any other: assign it to a gesture or a key, or add it to a menu with **Commands**, where the Vision folder holds it beside **Document Vision**. See [](#descriptions-commands).
+2. Choose a picture, a video or a recording. In another app, you can also share one to Access Tech Screen Reader, or open one with it.
+
+A picture is shrunk to 1536 pixels across, so it is sent quickly, and described by an AI service that reads pictures.
+
+A video is sent whole, picture and sound together, to a service that takes a video, when one is set up and the file is under 15 MB. Otherwise twelve pictures are taken from across the video and described, and its sound is transcribed, so a long video takes longer and is described from pictures.
+
+A recording is decoded on the phone and sent in pieces: six minutes at a time, or 30 seconds at a time with Sarvam, which takes no more. Reading starts with the first piece, and each page after the first begins "Transcript continues". A piece that could not be transcribed is named where it would have been, such as "Part 3 could not be transcribed", so nothing is joined silently.
+
+The service is the reading service chosen in Document Vision settings, or **Automatic** when none is chosen. A service that cannot read that kind of file is passed over, and when none of the services set up can read it, the screen says so. With only a service that reads 30 seconds at a time set up, the screen says before it starts that a long file will take a while.
+
+**Previous**, **Next**, **Play**, **Pause** and **More** work as they do for a document. **More** holds **Translate**, **Copy**, **Share** and **Settings**.
 
 ### Ask questions about an image or the screen {#descriptions-questions}
 
@@ -157,6 +175,7 @@ These commands are in the **Image and screen descriptions** category in **Comman
 - **Read subtitles** and **Read subtitles in focused item**: turn subtitle reading on or off. See [](#descriptions-subtitles).
 - **Share image of focused item** and **Share screenshot**: take a screenshot of the focused item or the whole screen and open the Android share sheet with it, to send it to another app. Needs Android 11 or later. Secure windows are black in the screenshot.
 - **Document Vision**: opens a document, or asks for one, and reads it aloud a page at a time. See [](#descriptions-document-vision).
+- **Media Vision**: opens a picture, a video or a recording, or asks for one, and describes it or transcribes it. See [](#descriptions-media-vision).
 - **Report AI response**: opens a problem report with the last text an AI model gave, such as a description or an answer. See [](#help).
 
 The **Live recognition** category has a command for each Live recognition mode, such as **Live recognition: Scenes**, and **Stop Live recognition**. See [](#descriptions-live-recognition).

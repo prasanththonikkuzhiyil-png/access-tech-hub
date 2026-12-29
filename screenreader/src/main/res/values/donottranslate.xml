@@ -3161,6 +3161,7 @@
   <string name="shortcut_value_read_subtitles_in_focused_item" translatable="false">READ_SUBTITLES_IN_FOCUSED_ITEM</string>
   <string name="shortcut_value_report_ai_response" translatable="false">REPORT_AI_RESPONSE</string>
   <string name="shortcut_value_document_vision" translatable="false">DOCUMENT_VISION</string>
+  <string name="shortcut_value_media_vision" translatable="false">MEDIA_VISION</string>
   <string name="shortcut_value_announce_current_time_and_date" translatable="false">ANNOUNCE_CURRENT_TIME_AND_DATE</string>
   <string name="shortcut_value_announce_battery_state" translatable="false">ANNOUNCE_BATTERY_STATE</string>
   <string name="shortcut_value_say_caller" translatable="false">SAY_CALLER</string>

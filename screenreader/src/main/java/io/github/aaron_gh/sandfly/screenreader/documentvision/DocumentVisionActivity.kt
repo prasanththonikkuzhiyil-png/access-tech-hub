@@ -38,6 +38,8 @@ import androidx.annotation.StringRes
 import androidx.appcompat.app.AlertDialog
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import io.github.aaron_gh.sandfly.screenreader.mediavision.MediaKind
+import io.github.aaron_gh.sandfly.screenreader.mediavision.MediaVision
 import io.github.aaron_gh.sandfly.screenreader.R
 import io.github.aaron_gh.sandfly.screenreader.actor.gemini.AiProvider
 import io.github.aaron_gh.sandfly.screenreader.preference.SandFlyPreferencesActivity
@@ -83,9 +85,15 @@ class DocumentVisionActivity : ComponentActivity() {
   private var describedPage = -1
   private var documentName = ""
   private var sourceName = ""
+  /** A picture, video or recording being read, and the pages it has given so far. */
+  private var media: MediaVision? = null
+  private val mediaPages = mutableListOf<String>()
 
   /** What is being said now, and what is said after it. */
   private val speechQueue = ArrayDeque<String>()
+
+  /** Whether a text is being said now, so that the next one can wait for it to end. */
+  private var speaking = false
 
   /** Counts the documents opened, so that a document that was replaced shows nothing. */
   private var generation = 0
@@ -116,6 +124,8 @@ class DocumentVisionActivity : ComponentActivity() {
 
   override fun onDestroy() {
     super.onDestroy()
+    media?.stop()
+    media = null
     generation++
     speech.shutdown()
     val pages = document
@@ -139,7 +149,8 @@ class DocumentVisionActivity : ComponentActivity() {
   private fun handleIntent(intent: Intent?) {
     val uri = sent(intent)
     if (uri == null) {
-      picker.launch(DOCUMENT_TYPES)
+      // Media Vision asks for a picture, a video or a recording; Document Vision for a document.
+      picker.launch(if (intent?.getBooleanExtra(EXTRA_MEDIA, false) == true) MEDIA_TYPES else DOCUMENT_TYPES)
     } else {
       open(uri)
     }
@@ -161,6 +172,12 @@ class DocumentVisionActivity : ComponentActivity() {
   private fun open(uri: Uri) {
     closeDocument()
     val type = contentResolver.getType(uri).orEmpty()
+    val name = displayName(uri)
+    val mediaKind = MediaKind.kindOf(type, name)
+    if (mediaKind != null) {
+      startMedia(uri, mediaKind, MediaKind.typeFor(mediaKind, type, name), name)
+      return
+    }
     documentName = displayName(uri)
     heading.text = documentName
     status.setText(R.string.document_vision_reading)
@@ -392,6 +409,82 @@ class DocumentVisionActivity : ComponentActivity() {
     status.text = pageLine()
   }
 
+  /**
+   * Reads a picture, a video or a recording: the pages come one at a time and are read aloud as they
+   * arrive, so a long recording can be heard while the rest is still being transcribed.
+   */
+  private fun startMedia(uri: Uri, kind: MediaKind.Kind, mimeType: String, name: String) {
+    closeDocument()
+    media?.stop()
+    mediaPages.clear()
+    documentName = name
+    heading.text = name
+    pageView.text = ""
+    pictureView.visibility = View.GONE
+    shownText = ""
+    shownPicture = null
+    index = 0
+    playing = true
+    updateControls()
+    status.setText(R.string.media_vision_reading)
+    document = ReadyPages(mediaPages.toList())
+    val reader =
+      MediaVision(
+        this,
+        SharedPreferencesUtils.getSharedPreferences(this),
+        uri,
+        kind,
+        mimeType,
+        object : MediaVision.Listener {
+          override fun onStatus(text: String) {
+            if (isFinishing || isDestroyed) return
+            // Shown always, and said only when nothing is being read, so that it isn't said over it.
+            status.text = text
+            if (!speaking) status.announceForAccessibility(text)
+          }
+
+          override fun onPage(text: String, continues: Boolean) {
+            if (isFinishing || isDestroyed) return
+            mediaPages.add(text)
+            sourceName = ""
+            document = ReadyPages(mediaPages.toList())
+            index = mediaPages.size - 1
+            showPage(index, speakIt = false)
+            if (playing && shownText.isNotEmpty()) {
+              // Said after whatever is being said, so a part that arrives mid-sentence waits its
+              // turn instead of cutting the part before it off.
+              speechQueue.add(shownText)
+              if (!speaking) speakNext()
+            }
+          }
+
+          override fun onFinished(sourceName: String) {
+            if (isFinishing || isDestroyed) return
+            this@DocumentVisionActivity.sourceName = sourceName
+            document = ReadyPages(mediaPages.toList())
+            val line =
+              if (mediaPages.isEmpty()) getString(R.string.media_vision_empty) else pageLine()
+            status.text = line
+            if (!speaking) status.announceForAccessibility(line)
+          }
+
+          override fun onFailed(text: String) {
+            if (isFinishing || isDestroyed) return
+            media?.stop()
+            if (mediaPages.isEmpty()) {
+              // Nothing was read at all, so the reason is the page, with the way to the settings.
+              fail(text)
+            } else {
+              // A part in the middle of a transcript: named where it is, with the reason said.
+              announce(text)
+            }
+          }
+        },
+      )
+    media = reader
+    reader.start()
+  }
+
   /** The line above the page: its number, and what read it. */
   private fun pageLine(): String =
     if (sourceName.isEmpty()) {
@@ -407,6 +500,7 @@ class DocumentVisionActivity : ComponentActivity() {
     if (target < 0 || target >= pages.count) return
     val reading = playing
     if (!reading) {
+      speaking = false
       speechQueue.clear()
       speech.stop()
     }
@@ -417,6 +511,7 @@ class DocumentVisionActivity : ComponentActivity() {
   private fun togglePlay() {
     if (playing) {
       playing = false
+      speaking = false
       speechQueue.clear()
       speech.stop()
       updateControls()
@@ -445,15 +540,18 @@ class DocumentVisionActivity : ComponentActivity() {
   private fun speakNext() {
     val next = speechQueue.removeFirstOrNull()
     if (next == null) {
+      speaking = false
       onPageSpoken()
       return
     }
     speech.start(prefs)
     speech.speak(next)
+    speaking = true
   }
 
   /** Called when a text was said to its end. */
   private fun onSpeechFinished() {
+    speaking = false
     if (!playing) return
     speakNext()
   }
@@ -733,7 +831,13 @@ class DocumentVisionActivity : ComponentActivity() {
 
   private fun dp(value: Int): Int = (value * resources.displayMetrics.density).toInt()
 
-  private companion object {
+  companion object {
+    /** Set when the screen is opened to read a picture, a video or a recording, not a document. */
+    const val EXTRA_MEDIA = "io.github.aaron_gh.sandfly.screenreader.documentvision.MEDIA"
+
+    /** The pictures, videos and recordings Media Vision asks for. */
+    val MEDIA_TYPES = arrayOf("image/*", "video/*", "audio/*")
+
     /** The documents this screen asks for, and the types another app can send to it. */
     val DOCUMENT_TYPES =
       arrayOf(

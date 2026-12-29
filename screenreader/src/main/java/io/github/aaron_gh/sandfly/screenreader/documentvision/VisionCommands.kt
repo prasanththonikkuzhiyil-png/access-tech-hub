@@ -26,9 +26,9 @@ import io.github.aaron_gh.sandfly.screenreader.R
 object VisionCommands {
   /** The commands' action values, as the commands themselves are named. */
   val values: List<String>
-    get() = listOf("DOCUMENT_VISION")
+    get() = listOf("DOCUMENT_VISION", "MEDIA_VISION")
 
   /** The titles of [values], in the same order, for a folder built from them. */
   val titles: List<Int>
-    get() = listOf(R.string.title_document_vision)
+    get() = listOf(R.string.title_document_vision, R.string.title_media_vision)
 }

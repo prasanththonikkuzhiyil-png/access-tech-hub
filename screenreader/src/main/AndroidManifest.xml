@@ -214,9 +214,10 @@
             android:label="@string/title_take_picture_and_describe"
             android:theme="@style/SandFlySettings" />
 
-        <!-- Document Vision: reads a document aloud a page at a time. It opens from its command,
-             and from another app that shares a document or opens one with it, which is why it is
-             exported and answers VIEW and SEND. Turning the phone does not close the document. -->
+        <!-- Document Vision: reads a document aloud a page at a time, and describes a picture or a
+             video and transcribes a recording. It opens from its two commands, and from another app
+             that shares a file or opens one with it, which is why it is exported and answers VIEW
+             and SEND. Turning the phone does not close the file. -->
         <activity
             android:name="io.github.aaron_gh.sandfly.screenreader.documentvision.DocumentVisionActivity"
             android:configChanges="keyboardHidden|orientation|screenSize|smallestScreenSize|screenLayout"
@@ -238,6 +239,8 @@
                 <data android:mimeType="application/vnd.oasis.opendocument.text" />
                 <data android:mimeType="application/epub+zip" />
                 <data android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+                <data android:mimeType="audio/*" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
@@ -252,6 +255,8 @@
                 <data android:mimeType="application/vnd.oasis.opendocument.text" />
                 <data android:mimeType="application/epub+zip" />
                 <data android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+                <data android:mimeType="audio/*" />
             </intent-filter>
         </activity>
 

@@ -7342,6 +7342,9 @@
   <!-- Document Vision: the screen that reads a document aloud a page at a time. Its name is the
        title of the screen, of its command and of its settings. [CHAR LIMIT=40] -->
   <string name="title_document_vision">Document Vision</string>
+  <!-- Media Vision: the command that describes a picture, a video or a recording. It opens the same
+       screen as Document Vision, asking for one of those files instead of a document. [CHAR LIMIT=40] -->
+  <string name="title_media_vision">Media Vision</string>
   <!-- The button of the Document Vision screen that opens its menu: Translate, Copy, Share and
        Settings. [CHAR LIMIT=20] -->
   <string name="document_vision_more">More</string>

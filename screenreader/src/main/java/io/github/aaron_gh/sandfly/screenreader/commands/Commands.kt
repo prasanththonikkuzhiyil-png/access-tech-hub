@@ -1313,6 +1313,13 @@ object Commands {
           R.string.title_document_vision,
           available = !wear,
         )
+        // Describes a picture or a video, and transcribes a recording, chosen from the phone or
+        // sent by another app.
+        gesture(
+          R.string.shortcut_value_media_vision,
+          R.string.title_media_vision,
+          available = !wear,
+        )
         // Every AI response can be reported, whichever feature gave it.
         gesture(R.string.shortcut_value_report_ai_response, R.string.shortcut_report_ai_response)
         // SandFly Pro's screen recognition commands, named by the module.

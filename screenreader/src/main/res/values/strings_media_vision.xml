@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Spoken when no AI service set up on the phone can read the file's kind. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_no_service">None of the AI services set up on this phone can read this file. Add an API key for a service that can, in AI services.</string>
+    <!-- Line before a picture taken from a video, so the answer can say when it was taken. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_frame_at">At <xliff:g id="seconds" example="12">%1$d</xliff:g> seconds.</string>
+    <!-- Spoken when the service chosen has no API key. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_no_key">Enter the <xliff:g id="service" example="Groq">%1$s</xliff:g> API key in AI services.</string>
+    <!-- Spoken when the service answered with nothing. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_empty">The service returned nothing.</string>
+    <!-- Spoken when the service refused the request. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_service_failed">The service could not read this file.</string>
+    <!-- Spoken when the service could not be reached. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_connection">The service could not be reached. Check the internet connection.</string>
+    <!-- Spoken when the file cannot be read at all. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_unreadable">This file could not be read.</string>
+    <!-- Spoken before a long job when only a service that takes 30 seconds at a time is set up. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_long_job">Only a service that reads 30 seconds at a time is set up, so this will take a while.</string>
+    <!-- Spoken as each part of a recording is sent, such as part 3. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_part">Part <xliff:g id="part" example="3">%1$d</xliff:g></string>
+    <!-- A page in place of a part that could not be transcribed. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_part_failed">Part <xliff:g id="part" example="3">%1$d</xliff:g> could not be transcribed.</string>
+    <!-- Spoken when a video or recording has no sound in it. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_no_sound">This file has no sound.</string>
+    <!-- Spoken when the phone cannot decode the sound. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_no_decoder">This phone cannot read the sound of this file.</string>
+    <!-- Heading of the page that describes what a video shows. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_shown">What it shows. <xliff:g id="description" example="A beach at sunset">%1$s</xliff:g></string>
+    <!-- Said at the start of the first page of each part after the first. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_continues">Transcript continues. <xliff:g id="text" example="and then we left">%1$s</xliff:g></string>
+    <!-- Said on the screen while a picture, a video or a recording is read, before the first page. [CHAR LIMIT=NONE] -->
+    <string name="media_vision_reading">Reading</string>
+    <!-- The line in Document Vision settings that says what reads a picture, a video or a recording. [CHAR LIMIT=40] -->
+    <string name="media_vision_settings_title">Pictures, videos and recordings</string>
+    <string name="media_vision_settings_note">Media Vision uses the reading service: a picture is described, a video is described and its sound transcribed, and a recording is transcribed word for word. A service that cannot read that kind is passed over.</string>
+</resources>
